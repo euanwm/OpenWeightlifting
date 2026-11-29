@@ -1,0 +1,56 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
+2026 - ChampRomand,2026-11-15,male - M55,Rayan Falfoul,22.2,13,14,-16,16,18,-20,14,18,32
+2026 - ChampRomand,2026-11-15,male - M55,Raffael Calderara,28.2,10,0,0,13,-15,15,10,15,25
+2026 - ChampRomand,2026-11-15,male - M60,Alessandro Cataldi,57.3,20,-23,-23,25,29,31,20,31,51
+2026 - ChampRomand,2026-11-15,male - M65,Jonathan Court,60.85,71,-73,-73,85,88,-91,71,88,159
+2026 - ChampRomand,2026-11-15,male - M70,Mathias Aimonetto,67.0,75,80,85,95,-100,-100,85,95,180
+2026 - ChampRomand,2026-11-15,male - M70,Corentin Schwendimann,70.0,65,68,-71,85,-90,91,68,91,159
+2026 - ChampRomand,2026-11-15,male - M70,Daniel Mastrullo,68.3,60,-65,65,83,-87,-90,65,83,148
+2026 - ChampRomand,2026-11-15,male - M75,Cristhian Gerada,72.25,95,100,105,116,122,131,105,131,236
+2026 - ChampRomand,2026-11-15,male - M75,Hernan Lavanchy,74.5,85,-90,90,110,115,121,90,121,211
+2026 - ChampRomand,2026-11-15,male - M75,Aaron Giewo ngangop,73.15,60,-64,64,80,-87,87,64,87,151
+2026 - ChampRomand,2026-11-15,male - M75,Nicolas Roulet,74.25,-58,60,65,75,-83,85,65,85,150
+2026 - ChampRomand,2026-11-15,male - M85,Dylan Sautebin,76.7,98,103,109,125,131,135,109,135,244
+2026 - ChampRomand,2026-11-15,male - M85,Yoan Labat,82.2,-93,93,98,110,117,122,98,122,220
+2026 - ChampRomand,2026-11-15,male - M85,Victor Viccaro,82.05,75,80,85,98,105,110,85,110,195
+2026 - ChampRomand,2026-11-15,male - M85,Valentin Henry,81.6,60,64,67,75,80,85,67,85,152
+2026 - ChampRomand,2026-11-15,male - M85,Félix Jaques,77.55,-86,-86,-86,0,0,0,0.0,0.0,0.0
+2026 - ChampRomand,2026-11-15,male - M95,Dominic Niemand,94.45,105,111,115,125,133,140,115,140,255
+2026 - ChampRomand,2026-11-15,male - M95,Yannick Sautebin,89.45,105,110,113,-125,128,-140,113,128,241
+2026 - ChampRomand,2026-11-15,male - M95,Colin Allaz,86.05,84,88,-92,110,115,-120,88,115,203
+2026 - ChampRomand,2026-11-15,male - M95,Julien Nydegger,92.4,80,85,-90,104,110,115,85,115,200
+2026 - ChampRomand,2026-11-15,male - M95,Suter Gil,85.91,65,-72,72,90,-100,100,72,100,172
+2026 - ChampRomand,2026-11-15,male - M95,Damien Wirz,90.1,64,67,70,-87,89,95,70,95,165
+2026 - ChampRomand,2026-11-15,male - M95,Fabio Pardo,94.25,69,-74,-74,84,89,-95,69,89,158
+2026 - ChampRomand,2026-11-15,male - M95,Olivier Taninger,94.95,55,60,65,75,80,85,65,85,150
+2026 - ChampRomand,2026-11-15,male - M95,Clovis Besnard,94.05,80,83,86,-100,0,0,86,0.0,0.0
+2026 - ChampRomand,2026-11-15,male - M110,Sylvain Lachat,107.65,115,121,126,130,135,140,126,140,266
+2026 - ChampRomand,2026-11-15,male - M110,Laurent Hayez,99.05,-86,86,-90,-105,-105,105,86,105,191
+2026 - ChampRomand,2026-11-15,male - M110,Yassin Anthonipilai,103.2,65,68,71,75,-81,82,71,82,153
+2026 - ChampRomand,2026-11-15,male - M110,Paul-Emile Bellwald,99.3,-60,65,-70,75,80,85,65,85,150
+2026 - ChampRomand,2026-11-15,male - M110,Edmond Jacot,97.8,43,45,-47,50,53,55,45,55,100
+2026 - ChampRomand,2026-11-15,female F45,Leya Bienz,25.3,15,17,-18,18,21,23,17,23,40
+2026 - ChampRomand,2026-11-15,female F49,Alyssa Briand,46.85,48,52,-55,61,65,-69,52,65,117
+2026 - ChampRomand,2026-11-15,female F53,Zora Burkhalter,50.55,-40,40,-43,54,-57,60,40,60,100
+2026 - ChampRomand,2026-11-15,female F53,Inara Ribeiro,52.35,35,39,-45,50,55,-58,39,55,94
+2026 - ChampRomand,2026-11-15,female F57,Noémie de Schoulepnikoff,56.2,51,56,58,65,-71,71,58,71,129
+2026 - ChampRomand,2026-11-15,female F57,Lisa Mayet,56.9,55,-58,-59,70,75,-80,55,75,130
+2026 - ChampRomand,2026-11-15,female F57,Pauline Dury,53.85,49,53,-56,60,64,-67,53,64,117
+2026 - ChampRomand,2026-11-15,female F57,Peyton Sautebin,55.9,37,40,42,47,53,55,42,55,97
+2026 - ChampRomand,2026-11-15,female F61,Claudia Rodriguez Iturrino,60.55,-62,62,68,78,83,-87,68,83,151
+2026 - ChampRomand,2026-11-15,female F61,Silvia Lujan Bernal Iglesias,59.1,46,-50,-50,63,-66,-67,46,63,109
+2026 - ChampRomand,2026-11-15,female F61,Elodie Pires,59.7,47,-50,50,58,-62,-65,50,58,108
+2026 - ChampRomand,2026-11-15,female F61,Anouk Wüthrich,57.3,-40,-41,41,51,-55,-56,41,51,92
+2026 - ChampRomand,2026-11-15,female F69,Emma Trujillo Fernández,63.35,69,73,-75,80,85,90,73,90,163
+2026 - ChampRomand,2026-11-15,female F69,Charlotte Monney,67.8,57,61,65,75,80,83,65,83,148
+2026 - ChampRomand,2026-11-15,female F69,Maela Morard,64.95,49,54,58,72,77,81,58,81,139
+2026 - ChampRomand,2026-11-15,female F69,Jill Lienhard,64.0,-60,62,-66,70,74,-77,62,74,136
+2026 - ChampRomand,2026-11-15,female F69,Coralie Danalet,67.95,47,50,-53,62,66,-69,50,66,116
+2026 - ChampRomand,2026-11-15,female F69,Libânia Wirz,64.85,42,44,47,56,60,-63,47,60,107
+2026 - ChampRomand,2026-11-15,female F69,Widad Lahbichi,64.3,-40,40,-43,-48,48,52,40,52,92
+2026 - ChampRomand,2026-11-15,female F69,Sujana Gagnebin,62.55,24,-26,26,34,36,-38,26,36,62
+2026 - ChampRomand,2026-11-15,female F77,Mélanie Wolf,75.7,75,-81,-81,90,-100,-100,75,90,165
+2026 - ChampRomand,2026-11-15,female F77,Marlène Charrière,76.65,59,63,-67,69,72,75,63,75,138
+2026 - ChampRomand,2026-11-15,female F77,Nathalie Tardy,70.7,-50,51,54,60,63,67,54,67,121
+2026 - ChampRomand,2026-11-15,female F86,Christine Wüthrich,84.45,35,39,-42,47,-51,53,39,53,92
+2026 - ChampRomand,2026-11-15,female F>86,Joévine Zmoos,94.15,61,-64,-67,68,-74,74,61,74,135
