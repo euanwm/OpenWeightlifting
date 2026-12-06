@@ -389,6 +389,12 @@ const docTemplate = `{
                         "name": "federation",
                         "in": "query",
                         "required": true
+                    },
+                    {
+                        "type": "string",
+                        "description": "Ages are returned as of this date's year (YYYY-MM-DD), defaults to the current year",
+                        "name": "date",
+                        "in": "query"
                     }
                 ],
                 "responses": {
@@ -674,7 +680,14 @@ const docTemplate = `{
         "structs.NameSimilarity": {
             "type": "object",
             "properties": {
+                "age": {
+                    "description": "omitted when unknown; never a date of birth",
+                    "type": "integer"
+                },
                 "federation": {
+                    "type": "string"
+                },
+                "gender": {
                     "type": "string"
                 },
                 "name": {
