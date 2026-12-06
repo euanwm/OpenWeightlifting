@@ -4,6 +4,7 @@ import (
 	"backend/structs"
 	"reflect"
 	"testing"
+	"time"
 )
 
 // todo: add more details to allow more strict testing
@@ -154,7 +155,7 @@ func TestSimilarNames(t *testing.T) {
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
-			got := SimilarNames(tt.args.nameSearch, &tt.args.roster)
+			got := SimilarNames(tt.args.nameSearch, time.Now().Year(), &tt.args.roster)
 
 			if got.Total != tt.wantSimilaritySlice.Total {
 				t.Errorf("SimilarNames() Total = %d, want %d", got.Total, tt.wantSimilaritySlice.Total)
@@ -178,5 +179,28 @@ func TestSimilarNames(t *testing.T) {
 				}
 			}
 		})
+	}
+}
+
+// Same name and federation, different ages: listed separately, with ages as of the asked year.
+func TestSimilarNamesAges(t *testing.T) {
+	thisYear := time.Now().Year()
+	older, younger, ageless := &structs.Lifter{Name: "Chris Murray", PrimaryFederation: "UK", Gender: "male"},
+		&structs.Lifter{Name: "Chris Murray", PrimaryFederation: "UK", Gender: "male"},
+		&structs.Lifter{Name: "Chris Murray", PrimaryFederation: "IWF", Gender: "male"}
+	older.SetAge(40)
+	younger.SetAge(20)
+	roster := structs.LifterRoster{Lifters: []*structs.Lifter{older, younger, ageless}}
+
+	got := SimilarNames(structs.NameSearch{NameStr: "Chris Murray"}, thisYear-2, &roster)
+	ages := map[string][]int{}
+	for _, n := range got.Names {
+		if n.Gender != "male" {
+			t.Errorf("gender = %q, want male", n.Gender)
+		}
+		ages[n.Federation] = append(ages[n.Federation], n.Age)
+	}
+	if !reflect.DeepEqual(ages, map[string][]int{"UK": {38, 18}, "IWF": {0}}) {
+		t.Errorf("ages = %v", ages)
 	}
 }

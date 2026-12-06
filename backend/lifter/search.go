@@ -3,6 +3,7 @@ package lifter
 import (
 	"backend/structs"
 	"sort"
+	"strconv"
 	"strings"
 )
 
@@ -22,14 +23,16 @@ func NameSearch(nameStr string, lifterRoster structs.LifterRoster) (nameResults 
 // It uses token sort ratio (handles IWF "LASTNAME Firstname" vs "Firstname Lastname" format)
 // combined with token-level Jaro-Winkler (typo tolerance and partial matches like Chris/Christopher)
 // and Soundex phonetic boosting for varied spellings of the same sound.
-// Results are sorted by descending score.
-func SimilarNames(nameDetails structs.NameSearch, lifterRoster *structs.LifterRoster) (similarNames structs.NameSimilarityResults) {
+// Results are sorted by descending score. Lifters sharing a name and federation are
+// listed separately when their gender or age differs; ages are as of the given year.
+func SimilarNames(nameDetails structs.NameSearch, year int, lifterRoster *structs.LifterRoster) (similarNames structs.NameSimilarityResults) {
 	seen := make(map[string]bool)
 
 	for _, entry := range lifterRoster.Lifters {
 		// todo: gender is part of the Add() function for the LifterRoster struct
 		// so we should probably run through that index map instead of this
-		key := entry.Name + "|" + entry.PrimaryFederation
+		age := entry.AgeInYear(year)
+		key := entry.Name + "|" + entry.PrimaryFederation + "|" + entry.Gender + "|" + strconv.Itoa(age)
 		if seen[key] {
 			continue
 		}
@@ -40,6 +43,8 @@ func SimilarNames(nameDetails structs.NameSearch, lifterRoster *structs.LifterRo
 			similarNames.Names = append(similarNames.Names, structs.NameSimilarity{
 				NameStr:    entry.Name,
 				Federation: entry.PrimaryFederation,
+				Gender:     entry.Gender,
+				Age:        age,
 				Score:      float32(score),
 			})
 			similarNames.Total++

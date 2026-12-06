@@ -220,6 +220,14 @@ func (e *Lifter) SetAge(age int) {
 	e.currentAge = age
 }
 
+// AgeInYear is the lifter's age in the given calendar year; 0 if unknown.
+func (e Lifter) AgeInYear(year int) int {
+	if e.currentAge == 0 {
+		return 0
+	}
+	return max(0, e.currentAge-(time.Now().Year()-year))
+}
+
 func (e Lifter) LastEventDate() string {
 	if len(e.Lifts) == 0 {
 		return ""

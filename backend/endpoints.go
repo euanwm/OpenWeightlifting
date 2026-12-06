@@ -314,6 +314,7 @@ func LeaderboardSearch(c *gin.Context) {
 //	@Tags			GET Requests
 //	@Param name query string true "Name to search for"
 //	@Param federation query string true "Federation the lifter competes in"
+//	@Param date query string false "Ages are returned as of this date's year (YYYY-MM-DD), defaults to the current year"
 //	@Accept			json
 //	@Produce		json
 //	@Success		200	{object}	structs.NameSimilarityResults
@@ -326,8 +327,17 @@ func SimilarNameSearch(c *gin.Context) {
 		c.JSON(http.StatusBadRequest, gin.H{"error": "name parameter is required"})
 		return
 	}
+	year := time.Now().Year()
+	if date := c.Query("date"); date != "" {
+		parsed, err := time.Parse("2006-01-02", date)
+		if err != nil {
+			c.JSON(http.StatusBadRequest, gin.H{"error": "date must be YYYY-MM-DD"})
+			return
+		}
+		year = parsed.Year()
+	}
 	nameSearch := structs.NameSearch{NameStr: name, Federation: federation}
-	results := lifter.SimilarNames(nameSearch, &LifterRoster)
+	results := lifter.SimilarNames(nameSearch, year, &LifterRoster)
 	if results.Total == 0 {
 		c.JSON(http.StatusNoContent, nil)
 		return

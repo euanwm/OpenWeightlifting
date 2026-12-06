@@ -161,7 +161,12 @@ definitions:
     type: object
   structs.NameSimilarity:
     properties:
+      age:
+        description: omitted when unknown; never a date of birth
+        type: integer
       federation:
+        type: string
+      gender:
         type: string
       name:
         type: string
@@ -498,6 +503,11 @@ paths:
         in: query
         name: federation
         required: true
+        type: string
+      - description: Ages are returned as of this date's year (YYYY-MM-DD), defaults
+          to the current year
+        in: query
+        name: date
         type: string
       produces:
       - application/json
