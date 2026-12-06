@@ -23,6 +23,8 @@ type NameSearchResults struct {
 type NameSimilarity struct {
 	NameStr    string  `json:"name"`
 	Federation string  `json:"federation"`
+	Gender     string  `json:"gender"`
+	Age        int     `json:"age,omitempty"` // omitted when unknown; never a date of birth
 	Score      float32 `json:"score"`
 }
 
