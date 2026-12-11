@@ -177,6 +177,23 @@ definitions:
       total:
         type: integer
     type: object
+  structs.RawEventResponse:
+    properties:
+      federation:
+        type: string
+      header:
+        items:
+          type: string
+        type: array
+      id:
+        type: string
+      rows:
+        items:
+          items:
+            type: string
+          type: array
+        type: array
+    type: object
   structs.Rival:
     properties:
       best_cj:
@@ -304,6 +321,37 @@ paths:
           schema:
             $ref: '#/definitions/structs.EventsList'
       summary: Fetch available event metadata within a set date range
+      tags:
+      - GET Requests
+  /events/raw:
+    get:
+      consumes:
+      - application/json
+      description: 'Returns the event''s CSV exactly as stored: the header row and
+        every data row, including columns that the processed results ignore, with
+        all values as text. Columns differ between federations. No results are filtered
+        out.'
+      parameters:
+      - description: Federation of the event
+        in: query
+        name: fed
+        required: true
+        type: string
+      - description: ID of the event, as returned by /events/list (e.g. 123.csv)
+        in: query
+        name: id
+        required: true
+        type: string
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/structs.RawEventResponse'
+        "204":
+          description: No Content
+      summary: Fetch an event's source file, unprocessed
       tags:
       - GET Requests
   /history:

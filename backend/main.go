@@ -44,6 +44,7 @@ func buildServer() *gin.Engine {
 	r.GET("history", LifterHistory)
 	r.GET("events/list", Events)
 	r.GET("events", SingleEvent)
+	r.GET("events/raw", RawEvent)
 	r.GET("rivals", Rival)
 	r.GET("swagger/*any", ginSwagger.WrapHandler(swaggerFiles.Handler))
 	return r

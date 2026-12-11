@@ -3,11 +3,13 @@ package main //nolint:typecheck
 import (
 	"backend/dbtools"
 	"backend/enum"
+	database "backend/event_data"
 	"backend/lifter"
 	"backend/structs"
 	"backend/utilities"
 	"log"
 	"net/http"
+	"path"
 	"strconv"
 	"time"
 
@@ -455,4 +457,45 @@ func SingleEvent(c *gin.Context) {
 		return
 	}
 	c.JSON(http.StatusOK, response)
+}
+
+// RawEvent godoc
+//
+//		@Summary	Fetch an event's source file, unprocessed
+//		@Schemes
+//		@Description	Returns the event's CSV exactly as stored: the header row and every data row, including columns that the processed results ignore, with all values as text. Columns differ between federations. No results are filtered out.
+//		@Tags			GET Requests
+//	 @Param fed query string true "Federation of the event"
+//	 @Param id query string true "ID of the event, as returned by /events/list (e.g. 123.csv)"
+//		@Accept			json
+//		@Produce		json
+//		@Success		200	{object}	structs.RawEventResponse
+//		@Failure		204	{object}	nil
+//		@Router			/events/raw [get]
+func RawEvent(c *gin.Context) {
+	federation, id := c.Query("fed"), c.Query("id")
+	// path.Ext keeps this to the embedded CSVs; fs.FS itself rejects any
+	// path containing "..", so the lookup cannot leave the event data.
+	if federation == "" || path.Ext(id) != ".csv" {
+		c.JSON(http.StatusNoContent, nil)
+		return
+	}
+	file, err := database.Database.Open(path.Join(federation, id))
+	if err != nil {
+		c.JSON(http.StatusNoContent, nil)
+		return
+	}
+	defer file.Close() //nolint:errcheck
+
+	header, rows := utilities.LoadCsvFile(file)
+	if header == nil {
+		c.JSON(http.StatusNoContent, nil)
+		return
+	}
+	c.JSON(http.StatusOK, structs.RawEventResponse{
+		Federation: federation,
+		ID:         id,
+		Header:     header,
+		Rows:       rows,
+	})
 }
