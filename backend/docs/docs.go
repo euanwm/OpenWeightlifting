@@ -108,6 +108,48 @@ const docTemplate = `{
                 }
             }
         },
+        "/events/raw": {
+            "get": {
+                "description": "Returns the event's CSV exactly as stored: the header row and every data row, including columns that the processed results ignore, with all values as text. Columns differ between federations. No results are filtered out.",
+                "consumes": [
+                    "application/json"
+                ],
+                "produces": [
+                    "application/json"
+                ],
+                "tags": [
+                    "GET Requests"
+                ],
+                "summary": "Fetch an event's source file, unprocessed",
+                "parameters": [
+                    {
+                        "type": "string",
+                        "description": "Federation of the event",
+                        "name": "fed",
+                        "in": "query",
+                        "required": true
+                    },
+                    {
+                        "type": "string",
+                        "description": "ID of the event, as returned by /events/list (e.g. 123.csv)",
+                        "name": "id",
+                        "in": "query",
+                        "required": true
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "OK",
+                        "schema": {
+                            "$ref": "#/definitions/structs.RawEventResponse"
+                        }
+                    },
+                    "204": {
+                        "description": "No Content"
+                    }
+                }
+            }
+        },
         "/history": {
             "get": {
                 "description": "Pull a lifter's history by name. The name must be an exact match and can be checked using the search endpoint.",
@@ -709,6 +751,32 @@ const docTemplate = `{
                 },
                 "total": {
                     "type": "integer"
+                }
+            }
+        },
+        "structs.RawEventResponse": {
+            "type": "object",
+            "properties": {
+                "federation": {
+                    "type": "string"
+                },
+                "header": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                },
+                "id": {
+                    "type": "string"
+                },
+                "rows": {
+                    "type": "array",
+                    "items": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
                 }
             }
         },
