@@ -1,0 +1,60 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,rank,nation,group
+Pan-American Youth Championships,2026-08-24,55 kg Men,MATANGO YAGUAPAZ Jhon Alexander,53.45,85,90,-95,105,-110,113,90,113,203,17,1,ECU,A
+Pan-American Youth Championships,2026-08-24,55 kg Men,PERSICO Damien,53.15,78,80,82,98,101,103,82,103,185,15,2,CAN,A
+Pan-American Youth Championships,2026-08-24,60 kg Men,WEYMER Andrew,59.45,93,96,-98,115,118,-121,96,118,214,16,3,USA,A
+Pan-American Youth Championships,2026-08-24,60 kg Men,YOO Diego Martin,59.25,92,95,-98,122,125,127,95,127,222,17,1,USA,A
+Pan-American Youth Championships,2026-08-24,60 kg Men,MORALES CAMPOS Jonathan Jesus,59.25,-90,90,-95,115,120,126,90,126,216,17,2,ECU,A
+Pan-American Youth Championships,2026-08-24,65 kg Men,MATRICARDI Alvaro,64.65,105,109,112,131,137,-143,112,137,249,17,1,ARG,A
+Pan-American Youth Championships,2026-08-24,65 kg Men,AYOVI ALMAN Anthony Alexander,64.75,101,106,111,-125,-125,125,111,125,236,17,2,ECU,A
+Pan-American Youth Championships,2026-08-24,65 kg Men,NEIRA RIOS Dayson Patricio,64.35,-103,103,107,119,-125,-125,107,119,226,16,3,CHI,A
+Pan-American Youth Championships,2026-08-24,65 kg Men,GARRIDO HENRIQUEZ Daniel Aaron,64.45,83,88,92,115,120,122,92,122,214,15,4,CHI,A
+Pan-American Youth Championships,2026-08-24,70 kg Men,ARROYO PERALTA Elvin Josue,69.45,107,113,117,132,140,-148,117,140,257,16,2,ECU,A
+Pan-American Youth Championships,2026-08-24,70 kg Men,MYLES Desmond,69.55,107,112,116,142,-150,150,116,150,266,17,1,USA,A
+Pan-American Youth Championships,2026-08-24,70 kg Men,CERRON MALLMA Anthony Sebastian,68.45,-80,80,84,103,107,110,84,110,194,17,3,PER,A
+Pan-American Youth Championships,2026-08-24,75 kg Men,CUJI TUNAY Oscar Julian,74.85,113,115,-117,145,148,-151,115,148,263,17,2,ECU,A
+Pan-American Youth Championships,2026-08-24,75 kg Men,TORRES VASQUEZ Alvaro,74.35,-114,114,-117,147,150,-163,114,150,264,17,1,CHI,A
+Pan-American Youth Championships,2026-08-24,75 kg Men,KING Marco,74.55,105,-110,110,135,141,146,110,146,256,17,3,CHI,A
+Pan-American Youth Championships,2026-08-24,75 kg Men,MARECO Mauricio,73.55,96,-101,-101,121,126,-131,96,126,222,17,4,ARG,A
+Pan-American Youth Championships,2026-08-24,85 kg Men,WHITLOCK Robert,83.65,120,125,130,150,-160,160,130,160,290,17,1,USA,A
+Pan-American Youth Championships,2026-08-24,85 kg Men,VELOZ SANCHEZ Jesus Geremias,84.25,110,115,-121,140,-150,150,115,150,265,17,2,ECU,A
+Pan-American Youth Championships,2026-08-24,85 kg Men,PASAPERA MORA Diego Andree,83.75,-100,100,105,-122,122,127,105,127,232,15,3,PER,A
+Pan-American Youth Championships,2026-08-24,95 kg Men,MORENO BAHAMONDES Matias Renato,94.15,135,140,-145,168,175,180,140,180,320,17,1,CHI,A
+Pan-American Youth Championships,2026-08-24,95 kg Men,MOUSINHO GOMES CORREA Isaac,90.75,125,130,-135,167,-171,174,130,174,304,17,2,BRA,A
+Pan-American Youth Championships,2026-08-24,95 kg Men,BRAULIO GIRON Alan Javier,92.95,123,127,-131,150,-155,-155,127,150,277,16,4,ECU,A
+Pan-American Youth Championships,2026-08-24,95 kg Men,BAKER Baron,93.75,120,125,-130,160,167,173,125,173,298,17,3,USA,A
+Pan-American Youth Championships,2026-08-24,95 kg Men,VILLALOBOS ORELLANA Fabian Alexander,91.75,115,120,-123,145,151,-156,120,151,271,17,5,CHI,A
+Pan-American Youth Championships,2026-08-24,+95 kg Men,ASUAGA CAMARGO Facundo,104.05,117,121,124,141,146,151,124,151,275,16,3,URU,A
+Pan-American Youth Championships,2026-08-24,+95 kg Men,PINO SILVA Nicolas Alejandro,109.25,120,-124,124,150,155,-162,124,155,279,17,1,CHI,A
+Pan-American Youth Championships,2026-08-24,+95 kg Men,CHINCHILLA MORA Thomas,134.05,115,-121,-124,-155,155,161,115,161,276,16,2,CRC,A
+Pan-American Youth Championships,2026-08-24,45 kg Women,VAN ULFT Aurora,44.85,68,72,-75,91,-94,94,72,94,166,13,1,ARU,A
+Pan-American Youth Championships,2026-08-24,45 kg Women,ARAOS VERGARA Emilia Agustina,44.05,-57,57,60,70,74,-77,60,74,134,13,2,CHI,A
+Pan-American Youth Championships,2026-08-24,45 kg Women,LIQUINCHANA ANDAGOYA Sofia Elizabeth,44.95,43,48,-50,55,-60,62,48,62,110,13,3,ECU,A
+Pan-American Youth Championships,2026-08-24,49 kg Women,REALPE MINA Thaira Sarai,48.55,65,-68,68,80,-84,84,68,84,152,14,1,ECU,A
+Pan-American Youth Championships,2026-08-24,49 kg Women,NOLE PORRAS Damariz Luciana,48.05,53,56,58,60,-64,65,58,65,123,14,2,PER,A
+Pan-American Youth Championships,2026-08-24,49 kg Women,MORALES AMACIFUEN Blanca Mileidy,47.85,48,-51,51,60,63,65,51,65,116,15,3,PER,A
+Pan-American Youth Championships,2026-08-24,53 kg Women,ZARATE PINCHEIRA Valentina Fernanda,52.95,63,67,70,80,85,89,70,89,159,16,1,CHI,B
+Pan-American Youth Championships,2026-08-24,53 kg Women,PHILLIPS Amelia,52.75,63,65,67,82,85,-87,67,85,152,17,2,USA,A
+Pan-American Youth Championships,2026-08-24,53 kg Women,LOJA CAJAMARCA Domenica Valentina,52.75,61,64,-67,80,-84,-85,64,80,144,16,4,ECU,B
+Pan-American Youth Championships,2026-08-24,53 kg Women,JONES Piper,51.45,61,64,-66,81,84,-87,64,84,148,17,3,USA,B
+Pan-American Youth Championships,2026-08-24,53 kg Women,VASQUEZ INUMA Selly,52.75,58,-61,61,77,-81,-81,61,77,138,17,5,PER,B
+Pan-American Youth Championships,2026-08-24,53 kg Women,DELGADO BARRIOS Rosa Elena Xiomara,51.15,-48,48,-51,60,63,-66,48,63,111,14,6,PER,B
+Pan-American Youth Championships,2026-08-24,57 kg Women,PEREIRA DE SOUZA ROMEIRO Laura Anita,55.65,77,81,-84,-92,92,-96,81,92,173,16,1,BRA,A
+Pan-American Youth Championships,2026-08-24,61 kg Women,DEL BALSO Chassity Telia,60.95,75,78,80,98,101,103,80,103,183,16,1,USA,B
+Pan-American Youth Championships,2026-08-24,61 kg Women,SUAREZ SEVILLANO Ariana Dayana,60.75,75,-78,79,95,-98,-98,79,95,174,15,4,ECU,A
+Pan-American Youth Championships,2026-08-24,61 kg Women,LUPIANEZ Luna Maria,59.15,75,78,-81,96,99,-102,78,99,177,17,2,ARG,B
+Pan-American Youth Championships,2026-08-24,61 kg Women,PAULINO RONCONE Maria Eduarda,59.75,-75,76,-79,95,-99,-102,76,95,171,17,5,BRA,B
+Pan-American Youth Championships,2026-08-24,61 kg Women,ANTUNES KUSTER Emily,58.35,-73,73,76,97,100,-103,76,100,176,17,3,BRA,B
+Pan-American Youth Championships,2026-08-24,61 kg Women,CATALANO Brynn Nevaeh,60.45,70,-73,73,84,87,-90,73,87,160,17,6,USA,B
+Pan-American Youth Championships,2026-08-24,69 kg Women,JONES Adelyn,68.45,86,89,91,110,114,-117,91,114,205,17,1,USA,A
+Pan-American Youth Championships,2026-08-24,69 kg Women,BOLANOS SALAZAR Beyonce Daymar,67.55,83,87,90,101,107,-111,90,107,197,17,2,ECU,A
+Pan-American Youth Championships,2026-08-24,69 kg Women,LARA PINEDA Marely Danelly,67.25,80,84,88,98,102,108,88,108,196,15,3,ECU,A
+Pan-American Youth Championships,2026-08-24,69 kg Women,ITURRA AVILA Angela,66.85,73,-77,77,96,100,-104,77,100,177,15,4,CHI,B
+Pan-American Youth Championships,2026-08-24,69 kg Women,ALTAMIRANO RODRIGUEZ Antonia,63.55,64,67,-70,85,88,90,67,90,157,15,5,CHI,B
+Pan-American Youth Championships,2026-08-24,69 kg Women,FLORES MARTINEZ Daniela Nikol,61.85,55,-59,-60,-65,65,-70,55,65,120,16,6,HON,B
+Pan-American Youth Championships,2026-08-24,77 kg Women,VALENCIA CAICEDO Iris Oriana,71.25,83,86,89,101,108,111,89,111,200,15,1,ECU,A
+Pan-American Youth Championships,2026-08-24,77 kg Women,MORTENSON Liv,76.65,72,75,78,92,95,98,78,98,176,17,3,CAN,A
+Pan-American Youth Championships,2026-08-24,77 kg Women,GAMARRA GRADOS Abril,70.40,72,75,77,94,98,100,77,100,177,17,2,PER,A
+Pan-American Youth Championships,2026-08-24,+77 kg Women,CASTRO NAZARENO Thaira Eliana,92.45,90,95,100,112,116,122,100,122,222,17,1,ECU,A
+Pan-American Youth Championships,2026-08-24,+77 kg Women,NAVARRO MCFARLAN Giulliana Mercedes,84.75,85,89,92,110,115,120,92,120,212,16,2,CHI,A
+Pan-American Youth Championships,2026-08-24,+77 kg Women,JACOBS Kaia Nicole,108.35,84,-88,88,111,115,-120,88,115,203,17,3,USA,A
+Pan-American Youth Championships,2026-08-24,+77 kg Women,RODDEN Kinsley,118.95,81,85,-88,104,-108,-111,85,104,189,17,4,USA,A
