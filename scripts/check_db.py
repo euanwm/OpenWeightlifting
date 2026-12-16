@@ -7,7 +7,7 @@ import json
 import csv
 from dataclasses import dataclass
 from os import getcwd, listdir
-from os.path import join
+from os.path import basename, join
 from typing import Optional
 
 @dataclass
@@ -74,11 +74,15 @@ def check_db() -> None:
     if (arg_db := __single_database()) is not None:
         fed_dir = arg_db
     pass_test = True
+    entry_counts: dict[str, int] = {}
     for fed in fed_dir:
         print(f"Checking {join(getcwd(), fed)} database")
         filepath = join(getcwd(), EVENT_DATA_PATH, fed)
-        if not check_files(filepath):
+        fed_pass, entry_count = check_files(filepath)
+        entry_counts[basename(fed)] = entry_count
+        if not fed_pass:
             pass_test = False
+    __print_entry_summary(entry_counts)
     if not pass_test:
         print("TEST FAILED")
         sys.exit(1)  # Apparently needed for GitHub Actions
@@ -86,6 +90,16 @@ def check_db() -> None:
         print("TEST PASSED")
         sys.exit(0)
 
+
+def __print_entry_summary(entry_counts: dict[str, int]) -> None:
+    """ Prints the final summary of the total distribution of entries across
+    the checked databases """
+    print("\nEntry distribution summary:")
+    total_entries = 0
+    for fed, count in sorted(entry_counts.items(), key=lambda item: item[1], reverse=True):
+        print(f"  {fed}: {count} entries")
+        total_entries += count
+    print(f"  Total: {total_entries} entries across {len(entry_counts)} databases")
 
 def __single_database() -> Optional[list[str]]:
     """ Checks the args passed to the script from the makefile """
@@ -106,16 +120,18 @@ def __load_gender_cats() -> list:
     return cat_list
 
 
-def check_files(folder_path: str) -> bool:
+def check_files(folder_path: str) -> tuple[bool, int]:
     """check_files() checks all CSV files within a folder and that it matches the
-    Result dataclass"""""
+    Result dataclass. Returns whether the checks passed and the number of entries"""
     valid_categories = __load_gender_cats()
     number_of_non_conforming_categories = 0
     number_of_conforming_masters_categories = 0
     pass_test = True
+    entry_count = 0
     for file in listdir(folder_path):
         csv_filepath = join(folder_path, file)
         file_data = load_result_csv_as_list(csv_filepath)
+        entry_count += len(file_data)
         for entry in file_data:
             try:
                 if entry := assign_dataclass(entry):
@@ -146,7 +162,7 @@ def check_files(folder_path: str) -> bool:
                 print(f"Error in file: {csv_filepath}")
     print("Non-conforming categories:", number_of_non_conforming_categories)
     print("Non-conforming masters categories:", number_of_conforming_masters_categories)
-    return pass_test
+    return pass_test, entry_count
 
 def partial_match(category: str, valid_categories: list) -> bool:
     for cat in valid_categories:
