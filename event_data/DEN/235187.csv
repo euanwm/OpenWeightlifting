@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+SOMMERSTÆVNE,1996-06-14,male,Jan Severinsen,81.0,97.5,0.0,0.0,115.0,0.0,0.0,97.5,115.0,212.5,16,AK Frem
+SOMMERSTÆVNE,1996-06-14,male,Mikkel Henriksen,62.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,16,AK Frem
+SOMMERSTÆVNE,1996-06-14,male,Daniel Bærentsen,50.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,14,AK Jyden
+SOMMERSTÆVNE,1996-06-14,male,Mads Henriksen,59.0,60.0,0.0,0.0,72.5,0.0,0.0,60.0,72.5,132.5,14,AK Jyden
+SOMMERSTÆVNE,1996-06-14,male,Thomas Bøgh,64.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,14,KLOKKERHOLM IF
+SOMMERSTÆVNE,1996-06-14,male,Kasper Andreasen,53.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,13,AK Jyden
+SOMMERSTÆVNE,1996-06-14,male,Christian Brix,62.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,13,AK Jyden
+SOMMERSTÆVNE,1996-06-14,male,Mads Christensen,60.0,25.0,0.0,0.0,40.0,0.0,0.0,25.0,40.0,65.0,12,AK Jyden
+SOMMERSTÆVNE,1996-06-14,male,Rasmus Rothman Larsen,28.0,12.5,0.0,0.0,15.0,0.0,0.0,12.5,15.0,27.5,10,KLOKKERHOLM IF
+SOMMERSTÆVNE,1996-06-14,female,Rikke Moosdorf,63.0,62.5,0.0,0.0,77.5,0.0,0.0,62.5,77.5,140.0,31,AK Jyden
+SOMMERSTÆVNE,1996-06-14,female,Dorthe Marie Giessing,54.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,30,AK Jyden
+SOMMERSTÆVNE,1996-06-14,female,Lisbeth Østergaard,53.0,47.5,0.0,0.0,62.5,0.0,0.0,47.5,62.5,110.0,22,AK Jyden
+SOMMERSTÆVNE,1996-06-14,female,Lisa B. Rasmussen,32.0,22.5,0.0,0.0,27.5,0.0,0.0,22.5,27.5,50.0,9,AK Jyden
+SOMMERSTÆVNE,1996-06-14,female,Pia Buth Rasmussen,109.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,38,AK Jyden
+SOMMERSTÆVNE,1996-06-14,female,Ulla Hellemann,73.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,19,AK Jyden
+SOMMERSTÆVNE,1996-06-14,female,Tanja Skov,65.0,20.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,0.0,12,KLOKKERHOLM IF

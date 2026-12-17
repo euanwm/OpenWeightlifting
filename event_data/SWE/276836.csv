@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2023 Örebro II,2023-09-02,male -73kg,Andrej SZILAGYI,68.55,80.0,85.0,-88.0,-105.0,-105.0,-112.0,85.0,0.0,0.0,26,Allmänna SK
+Serie 3 2023 Örebro II,2023-09-02,male -73kg,Jakob FJELLSTRÖM,69.05,70.0,75.0,-80.0,85.0,90.0,-95.0,75.0,90.0,165.0,37,Nyköpings AK
+Serie 3 2023 Örebro II,2023-09-02,male -81kg,Olof LINDSTRÖM,78.95,-45.0,45.0,100.0,45.0,-46.0,120.0,100.0,120.0,220.0,16,Karlstads AK
+Serie 3 2023 Örebro II,2023-09-02,male -81kg,Elias LUNDQUIST,75.05,70.0,0.0,0.0,0.0,0.0,0.0,70.0,0.0,0.0,18,Karlstads AK
+Serie 3 2023 Örebro II,2023-09-02,male -89kg,Peter SANDBERG,82.75,-90.0,90.0,95.0,112.0,117.0,-122.0,95.0,117.0,212.0,33,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,male -89kg,Carl CARLSSON,84.15,86.0,92.0,95.0,105.0,112.0,115.0,95.0,115.0,210.0,27,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,male -89kg,Adam STERNHAG,85.35,80.0,85.0,-90.0,100.0,105.0,111.0,85.0,111.0,196.0,24,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,male -96kg,Karl LIND,93.95,110.0,115.0,-120.0,135.0,140.0,145.0,115.0,145.0,260.0,26,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,male -96kg,Oscar OVEGREN,90.95,100.0,105.0,110.0,135.0,140.0,145.0,110.0,145.0,255.0,31,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,male -96kg,Fredrik OHLSSON,93.35,85.0,89.0,93.0,100.0,105.0,110.0,93.0,110.0,203.0,37,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,male -96kg,Rasmus BJERKNES,94.05,80.0,87.0,-95.0,100.0,105.0,0.0,87.0,105.0,192.0,28,Karlstads AK
+Serie 3 2023 Örebro II,2023-09-02,male -102kg,Carl-emil PERSSON,96.75,85.0,88.0,91.0,105.0,108.0,112.0,91.0,112.0,203.0,28,Karlstads AK
+Serie 3 2023 Örebro II,2023-09-02,male -109kg,Hugo OTTOSSON,103.75,135.0,140.0,144.0,175.0,-182.0,0.0,144.0,175.0,319.0,21,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,male -109kg,Ludwig ERIKSSON,102.15,85.0,90.0,95.0,115.0,120.0,125.0,95.0,125.0,220.0,24,Karlstads AK
+Serie 3 2023 Örebro II,2023-09-02,male +109kg,Anton ERIKSSON,116.75,75.0,0.0,0.0,75.0,0.0,0.0,75.0,75.0,150.0,29,Karlstads AK
+Serie 3 2023 Örebro II,2023-09-02,female -49  kg,Surya SUNDQVIST,48.15,66.0,69.0,72.0,75.0,79.0,83.0,72.0,83.0,155.0,29,Karlstads AK
+Serie 3 2023 Örebro II,2023-09-02,female -59kg,Matilda GRAHN,56.95,60.0,63.0,66.0,74.0,78.0,-84.0,66.0,78.0,144.0,23,Allmänna SK
+Serie 3 2023 Örebro II,2023-09-02,female -59kg,Frida PERSSON,55.05,60.0,-63.0,63.0,73.0,76.0,78.0,63.0,78.0,141.0,34,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,female -59kg,Elin MANNFELDT,58.25,52.0,55.0,-57.0,64.0,68.0,-71.0,55.0,68.0,123.0,28,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,female -64kg,Donna BERGLUND,59.65,75.0,-78.0,-80.0,95.0,100.0,104.0,75.0,104.0,179.0,25,Allmänna SK
+Serie 3 2023 Örebro II,2023-09-02,female -64kg,Elina ISELSJÖ,63.05,65.0,-68.0,-68.0,83.0,87.0,91.0,65.0,91.0,156.0,29,Allmänna SK
+Serie 3 2023 Örebro II,2023-09-02,female -64kg,Elin LÖFVING,61.35,-57.0,57.0,-61.0,73.0,-78.0,-78.0,57.0,73.0,130.0,26,Allmänna SK
+Serie 3 2023 Örebro II,2023-09-02,female -71kg,Emelie AHLIN,64.65,-75.0,76.0,78.0,95.0,100.0,-103.0,78.0,100.0,178.0,26,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,female -71kg,Cornelia HERLIN SAMIE,68.95,71.0,74.0,-77.0,86.0,89.0,-91.0,74.0,89.0,163.0,28,Karlstads AK
+Serie 3 2023 Örebro II,2023-09-02,female -71kg,Hanna AABAKKEN,68.05,65.0,69.0,-73.0,83.0,87.0,-90.0,69.0,87.0,156.0,25,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,female -71kg,Gada JAMEEL,67.65,59.0,61.0,64.0,-75.0,76.0,-80.0,64.0,76.0,140.0,29,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,female -81kg,Wilma EKBLAD,79.05,60.0,63.0,-68.0,80.0,84.0,-88.0,63.0,84.0,147.0,25,Örebro City´s TK
+Serie 3 2023 Örebro II,2023-09-02,female +87kg,Veronica NIKEUS,104.35,58.0,63.0,65.0,75.0,80.0,86.0,65.0,86.0,151.0,26,Örebro City´s TK

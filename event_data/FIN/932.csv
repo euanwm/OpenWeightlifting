@@ -1,0 +1,8 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kv-kilpailut,2017-12-16,female 69,Karppinen Aino,64.9,35.0,0,0,55.0,0,0,35.0,55.0,90.0,19,OAK,kv
+Kv-kilpailut,2017-12-16,male 56,Wasenius Aaron,51.4,38.0,0,0,50.0,0,0,38.0,50.0,88.0,13,OAK,kv
+Kv-kilpailut,2017-12-16,male 56,Karppinen Aapo,36.7,30.0,0,0,40.0,0,0,30.0,40.0,70.0,10,OAK,kv
+Kv-kilpailut,2017-12-16,male 69,Sotaheimo Teemu,63.2,63.0,0,0,80.0,0,0,63.0,80.0,143.0,16,OAK,kv
+Kv-kilpailut,2017-12-16,male 77,Haapakoski Jaro,76.8,76.0,0,0,85.0,0,0,76.0,85.0,161.0,14,OAK,kv
+Kv-kilpailut,2017-12-16,male 85,Suoniemi Väinö,84.2,85.0,0,0,110.0,0,0,85.0,110.0,195.0,16,OAK,kv
+Kv-kilpailut,2017-12-16,male 105,Keskitalo Hannes,101.1,126.0,0,0,170.0,0,0,126.0,170.0,296.0,21,OAK,kv

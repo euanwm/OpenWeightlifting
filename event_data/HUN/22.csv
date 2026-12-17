@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Masters EB,2025-05-02,male férfi 73 kg,Nagy Noel Gábor,72.6,93.0,-98.0,101.0,112.0,121.0,-125.0,101.0,121.0,222.0,55,Kecskeméti Testedző Egyesület,Felnőtt
+Masters EB,2025-05-02,male férfi 67 kg,Ferenczy Dániel András,66.45,-85.0,85.0,-90.0,110.0,-117.0,-118.0,85.0,110.0,195.0,37,BKV Előre Sport Club Közhasznú Szervezet,M35
+Masters EB,2025-05-02,male férfi 73 kg,Hraskó Martin,71.9,86.0,91.0,-95.0,113.0,-116.0,-116.0,91.0,113.0,204.0,37,Oroszlányi Szabadidő Egyesület,M35
+Masters EB,2025-05-02,male férfi 73 kg,Dr. Kerekes Milán,70.64,80.0,84.0,-88.0,101.0,104.0,104.0,84.0,104.0,188.0,40,Firmitas Súlyemelő Club,M40
+Masters EB,2025-05-02,male férfi 102 kg,Trényi Imre,99.3,93.0,97.0,101.0,116.0,120.0,123.0,101.0,123.0,224.0,44,Szegedi Lelkesedés SK,M40
+Masters EB,2025-05-02,male férfi 102 kg,Horváth Gergely,101.7,93.0,96.0,96.0,117.0,123.0,-129.0,96.0,123.0,219.0,40,Firmitas Súlyemelő Club,M40
+Masters EB,2025-05-02,male férfi 109 kg,Gyurkovics Ferenc,109.0,135.0,142.0,146.0,165.0,176.0,181.0,146.0,181.0,327.0,46,Pécsi Súlyemelő Egyesület,M45
+Masters EB,2025-05-02,male férfi 109 kg,Várady Zsolt,104.2,100.0,105.0,-110.0,130.0,135.0,-140.0,105.0,135.0,240.0,46,Firmitas Súlyemelő Club,M45
+Masters EB,2025-05-02,male férfi + 109 kg,Szabó Krisztián,109.15,-95.0,95.0,102.0,132.0,141.0,142.0,102.0,142.0,244.0,48,BKV Előre Sport Club Közhasznú Szervezet,M45
+Masters EB,2025-05-02,male férfi 61 kg,Papp Péter,60.8,71.0,-76.0,77.0,85.0,89.0,-91.0,77.0,89.0,166.0,52,ZTE Súlyemelő Klub,M50
+Masters EB,2025-05-02,male férfi 61 kg,Molnár Csaba,60.3,59.0,62.0,62.0,77.0,80.0,-82.0,62.0,80.0,142.0,51,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M50
+Masters EB,2025-05-02,male férfi 89 kg,Nyíri László,87.2,90.0,-93.0,93.0,110.0,113.0,117.0,93.0,117.0,210.0,50,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M50
+Masters EB,2025-05-02,male férfi 102 kg,Kovács Csaba,101.45,88.0,93.0,-95.0,118.0,120.0,-135.0,93.0,120.0,213.0,50,Tatabányai Sport Club,M50
+Masters EB,2025-05-02,male férfi 102 kg,Szabó György István,100.15,79.0,-83.0,-83.0,97.0,-103.0,-103.0,79.0,97.0,176.0,50,Fehérvár Rugby Club Sportegyesület,M50
+Masters EB,2025-05-02,male férfi 96 kg,Komonyi Norbert György,91.8,90.0,-95.0,-95.0,105.0,116.0,-122.0,90.0,116.0,206.0,55,Győri Atlétikai Club – II. kerület Dózsa,M55
+Masters EB,2025-05-02,male férfi 102 kg,Bakó Attila,99.55,93.0,96.0,99.0,110.0,116.0,120.0,99.0,120.0,219.0,55,BKV Előre Sport Club Közhasznú Szervezet,M55
+Masters EB,2025-05-02,male férfi + 109 kg,Magát János,147.0,70.0,73.0,-78.0,85.0,-92.0,-92.0,73.0,85.0,158.0,59,Testvériség-Újpalota SE,M55
+Masters EB,2025-05-02,male férfi 89 kg,Dr. Rosanics Péter,87.8,80.0,-85.0,85.0,100.0,-108.0,108.0,85.0,108.0,193.0,61,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M60
+Masters EB,2025-05-02,male férfi 96 kg,Gacsádi Ferenc,91.75,80.0,85.0,87.0,97.0,103.0,-110.0,87.0,103.0,190.0,60,Testvériség-Újpalota SE,M60
+Masters EB,2025-05-02,male férfi 67 kg,Pátrovics Géza,64.85,48.0,51.0,54.0,62.0,66.0,69.0,54.0,69.0,123.0,71,Kazincbarcikai Városi Sport Egyesület,M70
+Masters EB,2025-05-02,female női 64 kg,Laczi Katalin,63.95,54.0,-56.0,-57.0,-66.0,66.0,69.0,54.0,69.0,123.0,50,Kecskeméti Testedző Egyesület,Felnőtt
+Masters EB,2025-05-02,female női 55 kg,Janics Tímea,54.8,54.0,56.0,-59.0,64.0,68.0,-71.0,56.0,68.0,124.0,37,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,W35
+Masters EB,2025-05-02,female női 64 kg,Csillag Anett,63.4,68.0,71.0,74.0,80.0,84.0,86.0,74.0,86.0,160.0,36,BKV Előre Sport Club Közhasznú Szervezet,W35
+Masters EB,2025-05-02,female női 64 kg,Banyó Gabriella,62.35,46.0,-50.0,-51.0,60.0,-65.0,65.0,46.0,65.0,111.0,44,Oroszlányi Szabadidő Egyesület,W40
+Masters EB,2025-05-02,female női 59 kg,Kovácsné Fábián Mária,57.55,47.0,49.0,-51.0,62.0,-65.0,65.0,49.0,65.0,114.0,49,Kazincbarcikai Városi Sport Egyesület,W45
+Masters EB,2025-05-02,female női 64 kg,Szabóné Dósa Anna,61.8,40.0,42.0,-45.0,50.0,-52.0,54.0,42.0,54.0,96.0,48,Gyömrő Városi Sport Klub,W45
+Masters EB,2025-05-02,female női 87 kg,Bódis-Szabó Katinka,85.55,60.0,66.0,-70.0,82.0,85.0,-90.0,66.0,85.0,151.0,47,Fehérvár Rugby Club Sportegyesület,W45
+Masters EB,2025-05-02,female női 55 kg,Ronyecz Ákosné,53.95,-33.0,-33.0,33.0,49.0,-52.0,-52.0,33.0,49.0,82.0,55,Tatabányai Sport Club,W55

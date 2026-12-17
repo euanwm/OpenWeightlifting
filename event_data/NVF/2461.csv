@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Leangen AK Nasjonalt stevne,2024-01-11,female - Senior Kvinner,Andrine Sandved Hestenes,71,63,65,68,86,89,-91,68,89,157
-Leangen AK Nasjonalt stevne,2024-01-11,female - Senior Kvinner,Marthe Arnes Pettersen,71,50,-53,-54,58,62,-65,50,62,112
-Leangen AK Nasjonalt stevne,2024-01-11,female - Senior Kvinner,Pernille Kristoffersen,76,65,-70,-70,-85,0,0,65,0.0,0.0
-Leangen AK Nasjonalt stevne,2024-01-11,male - Veteran Menn over 45,Øyvind Berg,89,50,60,65,70,75,80,65,80,145
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Leangen AK Nasjonalt stevne,2024-01-11,female - Senior Kvinner 71kg,Andrine Sandved Hestenes,0,63,65,68,86,89,-91,68,89,157,0,Leangen AK,Senior Kvinner,MaxPuls
+Leangen AK Nasjonalt stevne,2024-01-11,female - Senior Kvinner 71kg,Marthe Arnes Pettersen,0,50,-53,-54,58,62,-65,50,62,112,0,Leangen AK,Senior Kvinner,MaxPuls
+Leangen AK Nasjonalt stevne,2024-01-11,female - Senior Kvinner 76kg,Pernille Kristoffersen,0,65,-70,-70,-85,0,0,65,0.0,0.0,0,Leangen AK,Senior Kvinner,MaxPuls
+Leangen AK Nasjonalt stevne,2024-01-11,male - Veteran Menn over 45 89kg,Øyvind Berg,0,50,60,65,70,75,80,65,80,145,0,Leangen AK,Veteran Menn over 45,MaxPuls

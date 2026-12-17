@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2024-06-28,female - Ungdom Kvinner,Elnaz Tajik,64,35,38,0,45,-47,0,38,45,83
-Tønsberg-Kam. Seriestevne,2024-06-28,male - Senior Menn,Emil Strandskog,89,75,80,82,95,100,103,82,103,185
-Tønsberg-Kam. Seriestevne,2024-06-28,female - Senior Kvinner,Heidi Johansen,87,-62,62,-65,80,84,0,62,84,146
-Tønsberg-Kam. Seriestevne,2024-06-28,male - Ungdom Menn,Oliver Mitseim-Haugan,81,80,-85,-87,102,105,-110,80,105,185
-Tønsberg-Kam. Seriestevne,2024-06-28,female - Veteran Kvinner over 40,Ruth Kasirye,76,63,65,68,85,90,0,68,90,158
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2024-06-28,female - Ungdom Kvinner 64kg,Elnaz Tajik,0,35,38,0,45,-47,0,38,45,83,0,Tønsberg-Kam.,Ungdom Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-06-28,male - Senior Menn 89kg,Emil Strandskog,0,75,80,82,95,100,103,82,103,185,0,Tønsberg-Kam.,Senior Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-06-28,female - Senior Kvinner 87kg,Heidi Johansen,0,-62,62,-65,80,84,0,62,84,146,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-06-28,female - Veteran Kvinner over 40 76kg,Ruth Kasirye,0,63,65,68,85,90,0,68,90,158,0,Tønsberg-Kam.,Veteran Kvinner over 40,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-06-28,male - Ungdom Menn 81kg,Oliver Mitseim-Haugan,0,80,-85,-87,102,105,-110,80,105,185,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg

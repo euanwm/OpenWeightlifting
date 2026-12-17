@@ -1,0 +1,13 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+UNGDOMS-5-KAMP,1994-08-20,male,Jacob Jensen,78.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,15,VK 49
+UNGDOMS-5-KAMP,1994-08-20,male,Jan Severinsen,62.0,70.0,0.0,0.0,90.5,0.0,0.0,70.0,90.5,160.5,14,AK Frem
+UNGDOMS-5-KAMP,1994-08-20,male,Kenneth Hansen,62.0,57.5,0.0,0.0,75.0,0.0,0.0,57.5,75.0,132.5,14,AK Jyden
+UNGDOMS-5-KAMP,1994-08-20,male,Mikkel Henriksen,54.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,14,AK Frem
+UNGDOMS-5-KAMP,1994-08-20,male,Michael Buth Rasmussen,48.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,12,AK Jyden
+UNGDOMS-5-KAMP,1994-08-20,male,Brian Severinsen,35.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,10,AK Frem
+UNGDOMS-5-KAMP,1994-08-20,male,Rasmus Kriegbaum,48.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,14,KLOKKERHOLM IF
+UNGDOMS-5-KAMP,1994-08-20,male,Peter Hundebøl,65.0,30.0,0.0,0.0,50.0,0.0,0.0,30.0,50.0,80.0,14,VK 49
+UNGDOMS-5-KAMP,1994-08-20,male,Peter Knudsen,50.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,13,VK 49
+UNGDOMS-5-KAMP,1994-08-20,male,Thomas Hundebøl,50.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,11,VK 49
+UNGDOMS-5-KAMP,1994-08-20,male,Christian Birkebæk,49.0,17.5,0.0,0.0,22.5,0.0,0.0,17.5,22.5,40.0,10,VK 49
+UNGDOMS-5-KAMP,1994-08-20,female,Astrid Kriegbaum,27.0,10.0,0.0,0.0,15.0,0.0,0.0,10.0,15.0,25.0,9,KLOKKERHOLM IF

@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Veteran Kvinner K1 87kg,Ingeborg Endresen,0,56.0,0,0,71.0,0,0,56.0,71.0,127.0,0,AK Bjørgvin,Veteran Kvinner K1,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Veteran Kvinner K2 64kg,Siren Loy,0,50.0,0,0,67.0,0,0,50.0,67.0,117.0,0,AK Bjørgvin,Veteran Kvinner K2,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Veteran Kvinner K2 76kg,Larisa Izumrudova,0,47.0,0,0,69.0,0,0,47.0,69.0,116.0,0,Vigrestad IK,Veteran Kvinner K2,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Veteran Kvinner K5 +87kg,Margit Skjervheim,0,43.0,0,0,59.0,0,0,43.0,59.0,102.0,0,AK Bjørgvin,Veteran Kvinner K5,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Veteran Menn M1 96kg,Øystein Sæten Hoff,0,92.0,0,0,115.0,0,0,92.0,115.0,207.0,0,AK Bjørgvin,Veteran Menn M1,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Veteran Menn M2 81kg,Fredrik Enger,0,82.0,0,0,106.0,0,0,82.0,106.0,188.0,0,AK Bjørgvin,Veteran Menn M2,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Veteran Menn M2 +109kg,Svein Gunnar Standnes,0,88.0,0,0,105.0,0,0,88.0,105.0,193.0,0,AK Bjørgvin,Veteran Menn M2,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Veteran Menn M4 109kg,Dag Rønnevik,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Tysvær VK,Veteran Menn M4,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Veteran Menn M6 89kg,Vidar Sæland,0,80.0,0,0,113.0,0,0,80.0,113.0,193.0,0,Vigrestad IK,Veteran Menn M6,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 49kg,Mathilde Loy Enger,0,25.0,0,0,35.0,0,0,25.0,35.0,60.0,0,AK Bjørgvin,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 49kg,Sandra Nævdal,0,42.0,0,0,54.0,0,0,42.0,54.0,96.0,0,AK Bjørgvin,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 49kg,Emma Reiakvam,0,37.0,0,0,47.0,0,0,37.0,47.0,84.0,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 55kg,Emilie Sandvik,0,34.0,0,0,44.0,0,0,34.0,44.0,78.0,0,Jølster IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 55kg,Trine Endestad Hellevang,0,39.0,0,0,47.0,0,0,39.0,47.0,86.0,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 59kg,Julia Jordanger Loen,0,59.0,0,0,80.0,0,0,59.0,80.0,139.0,0,Breimsbygda IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 59kg,Nora Ferkingstad Liknes,0,45.0,0,0,51.0,0,0,45.0,51.0,96.0,0,Tysvær VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 59kg,Iselin Mehl Brekkhus,0,32.0,0,0,43.0,0,0,32.0,43.0,75.0,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 64kg,Tuva Sandvik Sørdal,0,38.0,0,0,45.0,0,0,38.0,45.0,83.0,0,Tysvær VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 71kg,Emilie Jensen,0,35.0,0,0,51.0,0,0,35.0,51.0,86.0,0,Breimsbygda IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 71kg,Anette Skjærli,0,38.0,0,0,46.0,0,0,38.0,46.0,84.0,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 71kg,Sunniva Nyheim,0,40.0,0,0,52.0,0,0,40.0,52.0,92.0,0,Breimsbygda IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner 71kg,Tine Rognaldsen Pedersen,0,46.0,0,0,50.0,0,0,46.0,50.0,96.0,0,Tysvær VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner +81kg,Carmen Grimseth,0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Ungdom Kvinner +81kg,Erika Jellestad,0,51.0,0,0,65.0,0,0,51.0,65.0,116.0,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Junior Kvinner 55kg,Tiril Boge,0,68.0,0,0,0,0,0,68.0,0.0,0.0,0,AK Bjørgvin,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Junior Kvinner 59kg,Oda Helene Sunde Svendsen,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,Jølster IL,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Junior Kvinner 64kg,Marthe Knutsen,0,0,0,0,70.0,0,0,0.0,70.0,0.0,0,Tysvær VK,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Junior Kvinner 71kg,Andrine Sandved Hestenes,0,55.0,0,0,75.0,0,0,55.0,75.0,130.0,0,Tysvær VK,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Junior Kvinner 81kg,Vilde Sårheim,0,56.0,0,0,70.0,0,0,56.0,70.0,126.0,0,Breimsbygda IL,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,female - Junior Kvinner 81kg,Kristina Støfring,0,60.0,0,0,70.0,0,0,60.0,70.0,130.0,0,Jølster IL,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 49kg,Even Loy Enger,0,17.0,0,0,23.0,0,0,17.0,23.0,40.0,0,AK Bjørgvin,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 49kg,Nima Berentsen Lama,0,24.0,0,0,29.0,0,0,24.0,29.0,53.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 49kg,Brede Lesto Tengel,0,20.0,0,0,26.0,0,0,20.0,26.0,46.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 49kg,Aksel Svorstøl,0,31.0,0,0,47.0,0,0,31.0,47.0,78.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 49kg,Isak Baustad,0,28.0,0,0,34.0,0,0,28.0,34.0,62.0,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 55kg,Stefan Rønnevik,0,34.0,0,0,44.0,0,0,34.0,44.0,78.0,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 55kg,Sigve Muldsvor,0,31.0,0,0,48.0,0,0,31.0,48.0,79.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 55kg,Jakob Sandvik,0,28.0,0,0,0,0,0,28.0,0.0,0.0,0,Jølster IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 61kg,Elias Ravndal,0,37.0,0,0,45.0,0,0,37.0,45.0,82.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 61kg,Thomas Baustad,0,42.0,0,0,50.0,0,0,42.0,50.0,92.0,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 61kg,Lars Reiakvam,0,31.0,0,0,40.0,0,0,31.0,40.0,71.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Vestlandsmesterskapet,2019-01-26,male - Ungdom Menn 61kg,Kristian Lunde Aven,0,50.0,0,0,60.0,0,0,50.0,60.0,110.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen

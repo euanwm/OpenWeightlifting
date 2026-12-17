@@ -1,0 +1,41 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+NM Ungdom 2013,2013-11-02,male -50kg,Joonas Kankaanpää,48.7,-62.0,63.0,-71.0,79.0,-83.0,-83.0,63.0,79.0,142.0,16,Andre
+NM Ungdom 2013,2013-11-02,male -56           kg,Daniel Kristensen,53.3,70.0,74.0,76.0,85.0,-0.0,-0.0,76.0,85.0,161.0,16,VK 49
+NM Ungdom 2013,2013-11-02,male -56           kg,Samuel Kaikkonen,55.2,58.0,61.0,63.0,74.0,77.0,80.0,63.0,80.0,143.0,14,Andre
+NM Ungdom 2013,2013-11-02,male -56           kg,Casper Dokkedal,55.4,56.0,59.0,-63.0,65.0,70.0,-75.0,59.0,70.0,129.0,14,VK 49
+NM Ungdom 2013,2013-11-02,male -62           kg,Omed Alam,60.6,86.0,89.0,-93.0,103.0,107.0,111.0,89.0,111.0,200.0,14,Ålholm IF
+NM Ungdom 2013,2013-11-02,male -62           kg,Runar Klungervik,61.5,75.0,-79.0,79.0,98.0,-104.0,-104.0,79.0,98.0,177.0,16,Andre
+NM Ungdom 2013,2013-11-02,male -62           kg,Eskil Andersen,60.9,64.0,67.0,70.0,85.0,88.0,90.0,70.0,90.0,160.0,14,Andre
+NM Ungdom 2013,2013-11-02,male -62           kg,Mark Schmidt,57.0,65.0,68.0,-70.0,-78.0,80.0,83.0,68.0,83.0,151.0,15,Forum
+NM Ungdom 2013,2013-11-02,male -62           kg,Daniel Abrahamsson,60.0,-80.0,80.0,85.0,-105.0,-105.0,-105.0,85.0,0.0,0.0,17,Andre
+NM Ungdom 2013,2013-11-02,male -69           kg,Valtteri Jonninen,67.6,85.0,90.0,95.0,105.0,110.0,-115.0,95.0,110.0,205.0,17,Andre
+NM Ungdom 2013,2013-11-02,male -69           kg,Alfred Århäll,66.6,75.0,78.0,80.0,98.0,101.0,104.0,80.0,104.0,184.0,15,Andre
+NM Ungdom 2013,2013-11-02,male -69           kg,Jasper Kosonen,65.7,75.0,-80.0,80.0,95.0,100.0,103.0,80.0,103.0,183.0,15,Andre
+NM Ungdom 2013,2013-11-02,male -69           kg,Oliver Bach Larsen,68.0,75.0,80.0,-85.0,87.0,-96.0,-96.0,80.0,87.0,167.0,17,AK Atlas
+NM Ungdom 2013,2013-11-02,male -77           kg,Jesse Nykänen,75.3,-106.0,106.0,-115.0,-125.0,125.0,131.0,106.0,131.0,237.0,17,Andre
+NM Ungdom 2013,2013-11-02,male -77           kg,Ville Seppälä,75.5,85.0,90.0,-95.0,105.0,112.0,-117.0,90.0,112.0,202.0,15,Andre
+NM Ungdom 2013,2013-11-02,male -77           kg,Jo-Magne Elden Rønning,73.7,-79.0,79.0,-83.0,103.0,106.0,108.0,79.0,108.0,187.0,17,Andre
+NM Ungdom 2013,2013-11-02,male -77           kg,Kasper Bredahl,75.5,78.0,-83.0,-83.0,97.0,103.0,-110.0,78.0,103.0,181.0,17,VK 49
+NM Ungdom 2013,2013-11-02,male -85           kg,Otto Saarela,82.3,95.0,100.0,-105.0,115.0,120.0,-125.0,100.0,120.0,220.0,17,Andre
+NM Ungdom 2013,2013-11-02,male -85           kg,Hans Sande,78.5,85.0,89.0,91.0,113.0,117.0,120.0,91.0,120.0,211.0,17,Andre
+NM Ungdom 2013,2013-11-02,male -94kg,Hannes Keskitalo,88.7,-106.0,106.0,-111.0,135.0,143.0,149.0,106.0,149.0,255.0,16,Andre
+NM Ungdom 2013,2013-11-02,male -94kg,Robert Lindqvist,93.4,100.0,108.0,-116.0,120.0,-130.0,130.0,108.0,130.0,238.0,17,Andre
+NM Ungdom 2013,2013-11-02,male -94kg,Ole Magnus Strand,92.2,91.0,95.0,97.0,118.0,-124.0,-124.0,97.0,118.0,215.0,16,Andre
+NM Ungdom 2013,2013-11-02,male -94kg,Lasse Elster Skovgaard,91.5,85.0,91.0,94.0,105.0,113.0,-115.0,94.0,113.0,207.0,17,Ålholm IF
+NM Ungdom 2013,2013-11-02,male 94+kg,Phillip Heiberg,150.7,120.0,-125.0,-125.0,130.0,140.0,145.0,120.0,145.0,265.0,17,IK 99
+NM Ungdom 2013,2013-11-02,female -40kg,Kirsi-Marja Mukkala,37.9,37.0,40.0,-42.0,47.0,50.0,-52.0,40.0,50.0,90.0,13,Andre
+NM Ungdom 2013,2013-11-02,female -48           kg,Rebekka Jacobsen,47.7,53.0,-54.0,-55.0,64.0,67.0,-69.0,53.0,67.0,120.0,17,Andre
+NM Ungdom 2013,2013-11-02,female -48           kg,Siri Sytelä,47.0,42.0,-45.0,45.0,52.0,56.0,57.0,45.0,57.0,102.0,13,Andre
+NM Ungdom 2013,2013-11-02,female -48           kg,Sasha Suckow-Breum,44.7,33.0,35.0,37.0,40.0,42.0,44.0,37.0,44.0,81.0,12,AK Atlas
+NM Ungdom 2013,2013-11-02,female -53kg,Susanne Johansson,51.7,45.0,48.0,-51.0,-61.0,63.0,-66.0,48.0,63.0,111.0,17,Andre
+NM Ungdom 2013,2013-11-02,female -53kg,Freja Obel Rosendahl,49.1,42.0,44.0,-46.0,50.0,53.0,55.0,44.0,55.0,99.0,14,AK Viking
+NM Ungdom 2013,2013-11-02,female -58kg,Emma Enberg,57.3,57.0,-60.0,60.0,73.0,75.0,80.0,60.0,80.0,140.0,17,Andre
+NM Ungdom 2013,2013-11-02,female -58kg,Suvi Talasterå,53.5,-58.0,-58.0,58.0,-70.0,70.0,-73.0,58.0,70.0,128.0,14,Andre
+NM Ungdom 2013,2013-11-02,female -58kg,Jessie Sarah Larsen,55.8,52.0,54.0,-56.0,68.0,71.0,-75.0,54.0,71.0,125.0,15,Ålholm IF
+NM Ungdom 2013,2013-11-02,female -58kg,Frederikke Jønsson,55.8,42.0,45.0,-47.0,55.0,-58.0,-60.0,45.0,55.0,100.0,16,Ringsted IF
+NM Ungdom 2013,2013-11-02,female -58kg,Victoria Obel Rosendahl,53.1,54.0,-57.0,-57.0,-58.0,-58.0,-0.0,54.0,0.0,0.0,16,AK Viking
+NM Ungdom 2013,2013-11-02,female -63kg,Hanna Ögren,59.5,-55.0,-55.0,55.0,70.0,-74.0,74.0,55.0,74.0,129.0,16,Andre
+NM Ungdom 2013,2013-11-02,female -63kg,Maria Pihl,62.1,-44.0,44.0,47.0,54.0,-57.0,-59.0,47.0,54.0,101.0,17,Ringsted IF
+NM Ungdom 2013,2013-11-02,female -69kg,Marte Dagsland,63.1,53.0,56.0,58.0,63.0,66.0,-68.0,58.0,66.0,124.0,14,Andre
+NM Ungdom 2013,2013-11-02,female +69kg,Lilja Lind Helgadóttir,77.1,70.0,-73.0,-76.0,85.0,90.0,-94.0,70.0,90.0,160.0,17,Andre
+NM Ungdom 2013,2013-11-02,female +69kg,Annina Nisander,72.7,50.0,54.0,-56.0,64.0,-67.0,67.0,54.0,67.0,121.0,15,Andre

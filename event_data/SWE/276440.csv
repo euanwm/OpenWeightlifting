@@ -1,0 +1,28 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 4 2020 Ronneby,2020-10-24,male,Carl MÖLLERSTEDT,77.5,95.0,-100.0,103.0,120.0,126.0,132.0,103.0,132.0,235.0,23,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Jonas MAZETTI,87.2,90.0,95.0,100.0,115.0,120.0,-125.0,100.0,120.0,220.0,35,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Max BONA,83.25,80.0,85.0,90.0,105.0,110.0,112.0,90.0,112.0,202.0,16,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Mikael OLSSON,73.2,68.0,73.0,77.0,95.0,100.0,105.0,77.0,105.0,182.0,49,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Andreas ELIASSON,91.3,80.0,84.0,88.0,105.0,109.0,113.0,88.0,113.0,201.0,22,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Mikael ANDERSSON,90.9,80.0,85.0,-88.0,100.0,108.0,112.0,85.0,112.0,197.0,38,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Piotr ANDRUKIEWICZ,83.3,75.0,80.0,-83.0,105.0,-110.0,-110.0,80.0,105.0,185.0,41,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,male,Elias AXELSSON,102.05,85.0,90.0,-92.0,100.0,-107.0,110.0,90.0,110.0,200.0,16,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Ville STYRLIND,77.8,65.0,70.0,75.0,85.0,90.0,-95.0,75.0,90.0,165.0,18,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Rickard LÖVDAHL,79.3,65.0,70.0,-75.0,80.0,90.0,-95.0,70.0,90.0,160.0,43,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Per KARLSSON,85.5,60.0,65.0,-70.0,80.0,85.0,90.0,65.0,90.0,155.0,21,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Elvis PERSSON,101.2,58.0,60.0,63.0,82.0,85.0,90.0,63.0,90.0,153.0,14,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,male,Kevin DAHL,72.2,44.0,46.0,-49.0,57.0,60.0,62.0,46.0,62.0,108.0,14,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,male,Caspian RASMUSSEN,37.75,18.0,-21.0,-21.0,24.0,-27.0,27.0,18.0,27.0,45.0,10,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,male,Izack KOSKELA,29.55,12.0,14.0,15.0,15.0,17.0,19.0,15.0,19.0,34.0,10,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,male,Milton ARVIDSSON,80.5,26.0,28.0,30.0,37.0,39.0,40.0,30.0,40.0,70.0,12,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,male,Samuel SVENSSON,64.45,18.0,20.0,22.0,25.0,30.0,32.0,22.0,32.0,54.0,11,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,female,Sara LUNDGREN,57.7,43.0,46.0,50.0,58.0,62.0,66.0,50.0,66.0,116.0,24,Växjö AK
+Serie 4 2020 Ronneby,2020-10-24,female,Matilda MADRUSAN,80.1,60.0,63.0,-66.0,70.0,74.0,-77.0,63.0,74.0,137.0,18,Ronneby AK
+Serie 4 2020 Ronneby,2020-10-24,female,Chanica NORD,58.45,43.0,46.0,-50.0,61.0,63.0,-67.0,46.0,63.0,109.0,44,Växjö AK
+Serie 4 2020 Ronneby,2020-10-24,female,Heidi JOHANSEN,75.5,45.0,50.0,53.0,-65.0,-68.0,70.0,53.0,70.0,123.0,29,Växjö AK
+Serie 4 2020 Ronneby,2020-10-24,female,Freya KOSKELA,53.45,35.0,37.0,39.0,50.0,53.0,55.0,39.0,55.0,94.0,12,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,female,Millie KARLSSON,55.35,26.0,28.0,30.0,36.0,39.0,42.0,30.0,42.0,72.0,13,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,female,Saga HEISKANEN,34.6,-18.0,18.0,-20.0,26.0,28.0,30.0,18.0,30.0,48.0,11,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,female,Alicia TÖRGREN,47.35,23.0,25.0,-26.0,27.0,29.0,31.0,25.0,31.0,56.0,12,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,female,Mikaela TJÄRNBORG OLOFSSON,45.95,18.0,20.0,21.0,26.0,28.0,30.0,21.0,30.0,51.0,12,Olofströms FK
+Serie 4 2020 Ronneby,2020-10-24,female,Josefine HASSESSON,78.3,63.0,66.0,-69.0,-80.0,-0.0,-0.0,66.0,0.0,0.0,31,Ronneby AK

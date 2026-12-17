@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EM masters 2025,2025-05-02,male 35-39år  -81kg,Tim Kring,76.25,125.0,130.0,-135.0,147.0,154.0,-157.0,130.0,154.0,284.0,34,Alfa Omega
+EM masters 2025,2025-05-02,male 35-39år  -81kg,Danni Persson,79.45,90.0,93.0,-97.0,110.0,-114.0,115.0,93.0,115.0,208.0,36,Alfa Omega
+EM masters 2025,2025-05-02,male 35-39år  -89kg,Waqas Farooqui,84.7,93.0,-97.0,98.0,-123.0,125.0,-130.0,98.0,125.0,223.0,35,Bagsværd VK
+EM masters 2025,2025-05-02,male 40-44år  -89kg,Lars Ottesen,87.7,88.0,-92.0,-93.0,114.0,117.0,-120.0,88.0,117.0,205.0,41,Alfa Omega
+EM masters 2025,2025-05-02,male 50-54år  -96kg,Tomas Holm Pilsborg,94.65,-80.0,80.0,-85.0,105.0,-110.0,-110.0,80.0,105.0,185.0,51,Alfa Omega
+EM masters 2025,2025-05-02,male 55-59år  -96kg,Claus Kappel,94.9,-70.0,70.0,-75.0,-85.0,-85.0,-85.0,70.0,0.0,0.0,58,VK 49
+EM masters 2025,2025-05-02,male 55-59år  +109kg,Niels Juel Arge,125.4,77.0,82.0,-86.0,107.0,112.0,-118.0,82.0,112.0,194.0,59,AK Atlas
+EM masters 2025,2025-05-02,male 60-64år  -73kg,Klaus Lambæk,72.25,56.0,58.0,62.0,69.0,-72.0,-75.0,62.0,69.0,131.0,63,Gladsaxe Crossfit
+EM masters 2025,2025-05-02,male 65-69år  +109kg,Tom O. Jensen,110.9,-70.0,70.0,-74.0,85.0,-92.0,95.0,70.0,95.0,165.0,65,VK 49
+EM masters 2025,2025-05-02,female 35-39år  -59kg,Lenny Crisostomo Thusholt,59.0,-53.0,-54.0,54.0,68.0,70.0,72.0,54.0,72.0,126.0,36,VK Kono
+EM masters 2025,2025-05-02,female 35-39år  -59kg,Kamilla Müller,58.15,44.0,-47.0,47.0,61.0,64.0,67.0,47.0,67.0,114.0,35,Alfa Omega
+EM masters 2025,2025-05-02,female 35-39år  -64kg,Barba Jansdóttir Andreasen,63.05,-58.0,-58.0,58.0,78.0,82.0,-85.0,58.0,82.0,140.0,35,AK Atlas
+EM masters 2025,2025-05-02,female 40-44år  -55kg,Tina Himmelstrup Jensen,54.65,55.0,-58.0,59.0,73.0,76.0,-79.0,59.0,76.0,135.0,42,Alfa Omega
+EM masters 2025,2025-05-02,female 40-44år  -59kg,Eline Thorn,57.9,-55.0,-55.0,55.0,69.0,-72.0,72.0,55.0,72.0,127.0,41,Alfa Omega
+EM masters 2025,2025-05-02,female 40-44år  -87kg,Louisa Simonsen,85.75,77.0,80.0,82.0,95.0,99.0,102.0,82.0,102.0,184.0,43,AK Jyden
+EM masters 2025,2025-05-02,female 45-49år  -59kg,Kristina Hauge Smith Hansen,58.55,54.0,-57.0,57.0,68.0,71.0,-73.0,57.0,71.0,128.0,47,Alfa Omega
+EM masters 2025,2025-05-02,female 45-49år  -71kg,Cristina Gonzalez,69.65,62.0,65.0,-69.0,78.0,82.0,-86.0,65.0,82.0,147.0,44,Ålholm IF
+EM masters 2025,2025-05-02,female 45-49år  -71kg,Mie Kruse Skaaning,66.8,44.0,47.0,-50.0,55.0,58.0,61.0,47.0,61.0,108.0,44,Alfa Omega
+EM masters 2025,2025-05-02,female 45-49år  -76kg,Jeanette Uhrig,73.95,56.0,59.0,-61.0,73.0,79.0,83.0,59.0,83.0,142.0,45,Århus Crossfit Vægtløftning
+EM masters 2025,2025-05-02,female 45-49år  -87kg,Gitte Büchmann-Møller,85.65,64.0,-67.0,67.0,-80.0,80.0,83.0,67.0,83.0,150.0,44,AK Heros
+EM masters 2025,2025-05-02,female 55-59år  -59kg,Mette Brynjolf Jepsen,58.65,56.0,60.0,63.0,69.0,72.0,-75.0,63.0,72.0,135.0,54,Gladsaxe Crossfit
+EM masters 2025,2025-05-02,female 55-59år  -64kg,Lis Glasdam Jensen,62.5,38.0,41.0,-43.0,49.0,52.0,53.0,41.0,53.0,94.0,57,Alfa Omega
+EM masters 2025,2025-05-02,female 55-59år  -76kg,Henriette Davidsen,72.0,-45.0,45.0,47.0,54.0,56.0,-58.0,47.0,56.0,103.0,57,Gladsaxe Crossfit
+EM masters 2025,2025-05-02,female 60-64år  -64kg,Amanda Obel Rosendahl,62.0,36.0,38.0,-39.0,49.0,51.0,52.0,38.0,52.0,90.0,63,AK Viking
+EM masters 2025,2025-05-02,female 70-74år  -59kg,Marga Jørgensen,55.05,25.0,28.0,30.0,35.0,38.0,-40.0,30.0,38.0,68.0,69,Ringsted IF
+EM masters 2025,2025-05-02,female 70-74år  -71kg,Lene Dorit Larsen,67.65,24.0,26.0,-27.0,32.0,34.0,35.0,26.0,35.0,61.0,70,Ringsted IF

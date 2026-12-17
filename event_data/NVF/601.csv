@@ -1,2 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Haugesund VK Seriestevne,2024-02-21,male - Junior Menn,Reinert Travieso Olsen,96,-92,-92,-92,-110,-110,-110,0.0,0.0,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Haugesund VK Seriestevne,2024-02-21,male - Junior Menn 96kg,Reinert Travieso Olsen,0,-92,-92,-92,-110,-110,-110,0.0,0.0,0.0,0,Haugesund VK,Junior Menn,Haraldshallen
+Haugesund VK Seriestevne,2024-02-21,male - Junior Menn 109kg,Alexander Eide,0,115,-121,-121,125,132,-138,115,132,247,0,Haugesund VK,Junior Menn,Haraldshallen
+Haugesund VK Seriestevne,2024-02-21,male - Junior Menn 73kg,William Furdal-Ervik,0,-65,67,-71,85,-88,-88,67,85,152,0,Haugesund VK,Junior Menn,Haraldshallen
+Haugesund VK Seriestevne,2024-02-21,male - Junior Menn 81kg,Sander Vatland,0,63,68,70,88,90,93,70,93,163,0,Haugesund VK,Junior Menn,Haraldshallen

@@ -1,13 +1,19 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn,Nicolai Schjetne Kristiansen,56,10,12,15,15,17,19,15,19,34
-Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn,Alexander Stormoen Bruun,65,55,58,60,78,81,-83,60,81,141
-Nidelv IL Klubbmesterskap,2026-04-18,male - Veteran Menn over 45,Arve Kristoffersen,65,74,78,-81,94,101,-103,78,101,179
-Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn,Naser Mohammed,65,35,42,45,53,57,60,45,60,105
-Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn,Herman Wedvik,79,72,75,78,90,95,98,78,98,176
-Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn,Sondre Elias Fredriksen,88,95,101,-103,113,117,-121,101,117,218
-Nidelv IL Klubbmesterskap,2026-04-18,male - Veteran Menn over 65,Svein Sørensen,88,45,50,-55,65,70,73,50,73,123
-Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn,Eivind Balstad,79,55,60,65,75,85,90,65,90,155
-Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn,Rasmus Heggvik Aune,79,95,102,-106,125,132,140,102,140,242
-Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn,Elijah Nhat Hoang,79,85,90,93,105,115,-125,93,115,208
-Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn,Ragnar Dreier,94,90,95,101,120,130,135,101,135,236
-Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn,William Hjelde Stormoen,110,100,-105,-105,120,0,0,100,120,220
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn 56kg,Nicolai Schjetne Kristiansen,0,10,12,15,15,17,19,15,19,34,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn 65kg,Alexander Stormoen Bruun,0,55,58,60,78,81,-83,60,81,141,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Veteran Menn over 45 65kg,Arve Kristoffersen,0,74,78,-81,94,101,-103,78,101,179,0,Nidelv IL,Veteran Menn over 45,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn 65kg,Naser Mohammed,0,35,42,45,53,57,60,45,60,105,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn 79kg,Herman Wedvik,0,72,75,78,90,95,98,78,98,176,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Ungdom Menn 88kg,Sondre Elias Fredriksen,0,95,101,-103,113,117,-121,101,117,218,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Veteran Menn over 65 88kg,Svein Sørensen,0,45,50,-55,65,70,73,50,73,123,0,Nidelv IL,Veteran Menn over 65,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn 79kg,Eivind Balstad,0,55,60,65,75,85,90,65,90,155,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn 79kg,Rasmus Heggvik Aune,0,95,102,-106,125,132,140,102,140,242,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn 79kg,Elijah Nhat Hoang,0,85,90,93,105,115,-125,93,115,208,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn 94kg,Ragnar Dreier,0,90,95,101,120,130,135,101,135,236,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,male - Senior Menn 110kg,William Hjelde Stormoen,0,100,-105,-105,120,0,0,100,120,220,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,female - Ungdom Kvinner 48kg,June Danielsen,0,12,14,16,20,23,26,16,26,42,0,Nidelv IL,Ungdom Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,female - Ungdom Kvinner 53kg,Anine Sofie Fritz Almås,0,32,34,36,38,40,43,36,43,79,0,Nidelv IL,Ungdom Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,female - Senior Kvinner 77kg,Thea Fagerholt,0,73,76,-80,84,87,90,76,90,166,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,female - Veteran Kvinner over 35 77kg,Hanna Sletvold,0,60,63,-66,80,83,85,63,85,148,0,Nidelv IL,Veteran Kvinner over 35,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,female - Senior Kvinner 77kg,Marte A. Walseth,0,56,-60,60,-68,71,-75,60,71,131,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2026-04-18,female - Junior Kvinner 86kg,Nora Riiber,0,50,54,56,55,60,62,56,62,118,0,Nidelv IL,Junior Kvinner,Tempebanen

@@ -1,0 +1,20 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KM BEGYNDER 1997,1997-04-19,male,Michael Knudsen,109.0,125.0,0.0,0.0,135.0,0.0,0.0,125.0,135.0,260.0,30,IK 99
+KM BEGYNDER 1997,1997-04-19,male,Laus Hansson,91.0,90.0,0.0,0.0,107.5,0.0,0.0,90.0,107.5,197.5,27,AK Viking
+KM BEGYNDER 1997,1997-04-19,male,Michael Nielsen,98.0,92.5,0.0,0.0,105.0,0.0,0.0,92.5,105.0,197.5,31,AK Viking
+KM BEGYNDER 1997,1997-04-19,male,Tommy Andreasen,89.0,75.0,0.0,0.0,110.0,0.0,0.0,75.0,110.0,185.0,36,AK Viking
+KM BEGYNDER 1997,1997-04-19,male,Søren Henriksen,56.0,57.5,0.0,0.0,77.5,0.0,0.0,57.5,77.5,135.0,13,AK Dan
+KM BEGYNDER 1997,1997-04-19,male,Mikkel Petersen,78.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,26,IK 99
+KM BEGYNDER 1997,1997-04-19,male,Rene Dress Madsen,84.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,15,AK Gotha
+KM BEGYNDER 1997,1997-04-19,male,Jacob Møller,85.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,17,AK Viking
+KM BEGYNDER 1997,1997-04-19,male,Jesper Taxbøl,76.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,18,AK Viking
+KM BEGYNDER 1997,1997-04-19,male,Henrik Jensen,60.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,16,AK Gotha
+KM BEGYNDER 1997,1997-04-19,male,Leonardo Rossel,69.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,18,IK 99
+KM BEGYNDER 1997,1997-04-19,male,Gulsher Khan,58.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,15,AK Gotha
+KM BEGYNDER 1997,1997-04-19,male,Hans Henriksen,64.0,42.5,0.0,0.0,57.5,0.0,0.0,42.5,57.5,100.0,13,AK Gotha
+KM BEGYNDER 1997,1997-04-19,male,Jimi Nielsen,73.0,50.0,0.0,0.0,55.0,0.0,0.0,50.0,55.0,105.0,24,AK Viking
+KM BEGYNDER 1997,1997-04-19,male,Thomas Graugaard,90.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,25,AK Gotha
+KM BEGYNDER 1997,1997-04-19,male,Erik Pedersen,80.0,0.0,0.0,0.0,85.0,0.0,0.0,0.0,85.0,0.0,30,IK 99
+KM BEGYNDER 1997,1997-04-19,female,Lisa Giessing,68.0,35.0,0.0,0.0,52.5,0.0,0.0,35.0,52.5,87.5,26,AK Viking
+KM BEGYNDER 1997,1997-04-19,female,Tanja Pedersen,65.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,16,AK Gotha
+KM BEGYNDER 1997,1997-04-19,female,Pernille Palme,72.0,25.0,0.0,0.0,40.0,0.0,0.0,25.0,40.0,65.0,23,AK Gotha

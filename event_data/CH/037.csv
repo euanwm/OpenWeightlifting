@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 88,Karl Nölle,84.15,97,101,-106,120,-130,130,101,130,231
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 94,Gabriel Keller,90.05,-101,103,-107,131,-136,-137,103,131,234
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 79,Jan Künzler,74.85,92,96,100,108,-112,-113,100,108,208
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 88,David Ochsner,85.25,94,-98,98,113,118,122,98,122,220
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 79,David Müller,78.65,90,94,-99,110,114,-120,94,114,208
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 110,Patrick Raguth,103.15,95,105,-113,115,120,125,105,125,230
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 88,Attila Trösch,84.15,83,86,-90,113,118,122,86,122,208
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 94,Diego Pallas,93.75,88,92,-96,-115,115,119,92,119,211
-2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 94,Sven Gubler,90.75,90,-95,-95,110,114,117,90,117,207
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 88,Karl Nölle,84.15,97,101,-106,120,-130,130,101,130,231,22,VIS NOVA,1
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 94,Gabriel Keller,90.05,-101,103,-107,131,-136,-137,103,131,234,38,VZG ZURICH,2
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 79,Jan Künzler,74.85,92,96,100,108,-112,-113,100,108,208,22,VZG ZURICH,3
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 88,David Ochsner,85.25,94,-98,98,113,118,122,98,122,220,32,GEWICHT LUZERN,4
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 79,David Müller,78.65,90,94,-99,110,114,-120,94,114,208,31,GKS ZURICH,5
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 110,Patrick Raguth,103.15,95,105,-113,115,120,125,105,125,230,33,VZG ZURICH,6
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 88,Attila Trösch,84.15,83,86,-90,113,118,122,86,122,208,37,GKS ZURICH,7
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 94,Diego Pallas,93.75,88,92,-96,-115,115,119,92,119,211,25,VZG ZURICH,8
+2025/26 - R - Z4 - 1 - L1M,2025-11-15,male - M 94,Sven Gubler,90.75,90,-95,-95,110,114,117,90,117,207,21,VZG ZURICH,9

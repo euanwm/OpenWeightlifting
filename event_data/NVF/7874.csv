@@ -1,8 +1,16 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Klubbmesterskap,2025-12-31,female - Ungdom Kvinner,Kristina Sætre Fjell,44,10,11,12,12,13,14,12,14,26
-Stavanger AK Klubbmesterskap,2025-12-31,female - Veteran Kvinner over 40,Nhu Tran Sundt,63,50,53,-56,70,73,-77,53,73,126
-Stavanger AK Klubbmesterskap,2025-12-31,female - Veteran Kvinner over 35,Iselin Brogeland,63,65,68,71,84,87,91,71,91,162
-Stavanger AK Klubbmesterskap,2025-12-31,female - Senior Kvinner,Camilla Eiane Larsen,63,43,47,50,55,60,-67,50,60,110
-Stavanger AK Klubbmesterskap,2025-12-31,female - Veteran Kvinner over 40,Inger Marie Godeseth,69,32,33,-34,40,42,44,33,44,77
-Stavanger AK Klubbmesterskap,2025-12-31,female - Senior Kvinner,Camilla Vågan Klævold,77,25,27,29,45,47,49,29,49,78
-Stavanger AK Klubbmesterskap,2025-12-31,female - Senior Kvinner,Birgit Rodvelt,999,20,21,22,30,-32,32,22,32,54
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Klubbmesterskap,2025-12-31,female - Ungdom Kvinner 44kg,Kristina Sætre Fjell,0,10,11,12,12,13,14,12,14,26,0,Stavanger AK,Ungdom Kvinner,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,female - Veteran Kvinner over 40 63kg,Nhu Tran Sundt,0,50,53,-56,70,73,-77,53,73,126,0,Stavanger AK,Veteran Kvinner over 40,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,female - Veteran Kvinner over 35 63kg,Iselin Brogeland,0,65,68,71,84,87,91,71,91,162,0,Stavanger AK,Veteran Kvinner over 35,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,female - Senior Kvinner 63kg,Camilla Eiane Larsen,0,43,47,50,55,60,-67,50,60,110,0,Stavanger AK,Senior Kvinner,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,female - Veteran Kvinner over 40 69kg,Inger Marie Godeseth,0,32,33,-34,40,42,44,33,44,77,0,Stavanger AK,Veteran Kvinner over 40,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,female - Senior Kvinner 77kg,Camilla Vågan Klævold,0,25,27,29,45,47,49,29,49,78,0,Stavanger AK,Senior Kvinner,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,female - Senior Kvinner +86kg,Birgit Rodvelt,0,20,21,22,30,-32,32,22,32,54,0,Stavanger AK,Senior Kvinner,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,male - Veteran Menn over 45 88kg,Yngve Sundt,0,65,70,74,85,93,100,74,100,174,0,Stavanger AK,Veteran Menn over 45,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,male - Veteran Menn over 55 88kg,Jan Gunnar Reke,0,50,-55,-55,70,-75,0,50,70,120,0,Stavanger AK,Veteran Menn over 55,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,male - Veteran Menn over 60 94kg,Dag A Klinkenberg,0,60,-67,67,80,85,88,67,88,155,0,Stavanger AK,Veteran Menn over 60,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,male - Veteran Menn over 65 110kg,Bernt Petter Andersen,0,60,-70,-70,0,0,0,60,0.0,0.0,0,Stavanger AK,Veteran Menn over 65,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,male - Senior Menn 79kg,Andreas Klinkenberg,0,96,99,102,125,130,-135,102,130,232,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,male - Senior Menn 94kg,Lars Espedal,0,84,88,92,105,110,-115,92,110,202,0,AK Bjørgvin,Senior Menn,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,male - Senior Menn 94kg,Eskil Andersen,0,102,110,114,128,140,150,114,150,264,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Klubbmesterskap,2025-12-31,male - Ungdom Menn 65kg,Matteus Espedal,0,30,33,-36,33,37,41,33,41,74,0,Stavanger AK,Ungdom Menn,Siddishallen

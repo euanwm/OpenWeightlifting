@@ -1,11 +1,19 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn,Jacob T. Sverdrup,55,35,37,40,43,45,47,40,47,87
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn,Oliver Mitseim-Haugan,89,83,86,-90,107,112,-115,86,112,198
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn,René Myhre,73,53,56,60,95,-100,-100,60,95,155
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Senior Menn,Tarjei Breivik,96,100,105,110,125,130,-135,110,130,240
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Veteran Menn over 55,Tom Danielsen,81,70,72,-74,80,87,90,72,90,162
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Junior Menn,Ulrik Lie-Haugen,96,89,93,97,110,115,120,97,120,217
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn,William A. Christiansen,96,110,-115,115,-138,142,146,115,146,261
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Senior Menn,Dennis Åkre Danielsen,109,80,90,0,140,-150,-150,90,140,230
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Junior Menn,Emil Strandskog,89,65,70,75,85,90,95,75,95,170
-Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn,Even R. Kaasa,89,56,60,64,82,86,90,64,90,154
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn 89kg,Oliver Mitseim-Haugan,0,83,86,-90,107,112,-115,86,112,198,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn 73kg,René Myhre,0,53,56,60,95,-100,-100,60,95,155,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Senior Menn 96kg,Tarjei Breivik,0,100,105,110,125,130,-135,110,130,240,0,Tønsberg-Kam.,Senior Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Junior Menn 96kg,Ulrik Lie-Haugen,0,89,93,97,110,115,120,97,120,217,0,Larvik AK,Junior Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn 96kg,William A. Christiansen,0,110,-115,115,-138,142,146,115,146,261,0,Larvik AK,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Senior Menn 109kg,Dennis Åkre Danielsen,0,80,90,0,140,-150,-150,90,140,230,0,Grenland AK,Senior Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Junior Menn 89kg,Emil Strandskog,0,65,70,75,85,90,95,75,95,170,0,Tønsberg-Kam.,Junior Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn 89kg,Even R. Kaasa,0,56,60,64,82,86,90,64,90,154,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Veteran Menn over 55 81kg,Tom Danielsen,0,70,72,-74,80,87,90,72,90,162,0,Larvik AK,Veteran Menn over 55,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,male - Ungdom Menn 55kg,Jacob T. Sverdrup,0,35,37,40,43,45,47,40,47,87,0,Larvik AK,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,female - Ungdom Kvinner 64kg,Elnaz Tajik,0,30,33,36,43,46,-49,36,46,82,0,Tønsberg-Kam.,Ungdom Kvinner,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,female - Senior Kvinner +87kg,Heidi Johansen,0,58,65,-68,82,87,-90,65,87,152,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,female - Ungdom Kvinner 59kg,Julie Rahbeck Eriksen,0,-34,-34,36,41,44,-46,36,44,80,0,Larvik AK,Ungdom Kvinner,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,female - Junior Kvinner 81kg,Linn Christina Larssen,0,73,76,-80,-93,-95,95,76,95,171,0,Larvik AK,Junior Kvinner,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,female - Ungdom Kvinner +81kg,Maria-Isabel Velasquez Lie,0,62,-65,-65,76,82,0,62,82,144,0,Spydeberg Atletene,Ungdom Kvinner,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,female - Senior Kvinner 76kg,Mia Mundal,0,70,75,-80,0,0,0,75,0.0,0.0,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,female - Senior Kvinner 71kg,Nora Skuggedal,0,78,83,85,97,102,108,85,108,193,0,Larvik AK,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Nasjonalt stevne,2023-12-29,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,75,78,80,101,105,-108,80,105,185,0,Larvik AK,Senior Kvinner,Tønsberg

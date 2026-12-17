@@ -1,7 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Oslo AK Seriestevne,2023-11-29,female - Veteran Kvinner over 40,Aurora Foss,71,35,38,40,48,51,54,40,54,94
-Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner,Frida Baade,71,64,-67,67,-83,83,-87,67,83,150
-Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner,Karoline Merli,71,-56,-57,57,70,74,-79,57,74,131
-Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner,Lisbet Mølmann Lervik,76,60,64,-67,70,74,76,64,76,140
-Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner,Ragnhild Haug Lillegård,64,66,69,71,86,90,-92,71,90,161
-Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner,Victoria Wille Waage,81,53,56,-60,75,77,80,56,80,136
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Oslo AK Seriestevne,2023-11-29,female - Veteran Kvinner over 40 71kg,Aurora Foss,0,35,38,40,48,51,54,40,54,94,0,Oslo AK,Veteran Kvinner over 40,"Økern, Oslo"
+Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner 71kg,Frida Baade,0,64,-67,67,-83,83,-87,67,83,150,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner 71kg,Karoline Merli,0,-56,-57,57,70,74,-79,57,74,131,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner 76kg,Lisbet Mølmann Lervik,0,60,64,-67,70,74,76,64,76,140,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner 64kg,Ragnhild Haug Lillegård,0,66,69,71,86,90,-92,71,90,161,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-11-29,female - Senior Kvinner 81kg,Victoria Wille Waage,0,53,56,-60,75,77,80,56,80,136,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-11-29,male - Senior Menn 96kg,Simen Leithe Tajet,0,100,-105,110,120,130,-140,110,130,240,0,Oslo AK,Senior Menn,"Økern, Oslo"
+Oslo AK Seriestevne,2023-11-29,male - Senior Menn +109kg,Tor Johan Stokke,0,100,-105,-110,105,0,0,100,105,205,0,Oslo AK,Senior Menn,"Økern, Oslo"
+Oslo AK Seriestevne,2023-11-29,male - Senior Menn 73kg,Trygve Stenrud Nilsen,0,71,75,-78,89,92,95,75,95,170,0,Oslo AK,Senior Menn,"Økern, Oslo"

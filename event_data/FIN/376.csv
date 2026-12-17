@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Keravan kansalliset,2015-01-31,female 75+,Paukkala Karoliina,92.75,49.0,0,0,75.0,0,0,49.0,75.0,124.0,41,Herakles,ks
+Keravan kansalliset,2015-01-31,male 56,Haatanen Yrjö,55.0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,82,Bodonos,ks
+Keravan kansalliset,2015-01-31,male 77,Seppälä Antti,73.3,86.0,0,0,110.0,0,0,86.0,110.0,196.0,33,Bodonos,ks
+Keravan kansalliset,2015-01-31,male 77,Suihkonen Werneri,76.5,72.0,0,0,85.0,0,0,72.0,85.0,157.0,16,Bodonos,ks
+Keravan kansalliset,2015-01-31,male 77,Nieminen Jarkko,76.5,106.0,0,0,0.0,0,0,106.0,0.0,0.0,39,Herakles,ks
+Keravan kansalliset,2015-01-31,male 85,Laurila Jussi,81.9,107.0,0,0,143.0,0,0,107.0,143.0,250.0,27,LoLif,ks
+Keravan kansalliset,2015-01-31,male 85,Akonniemi Antti,84.45,67.0,0,0,106.0,0,0,67.0,106.0,173.0,36,Herakles,ks
+Keravan kansalliset,2015-01-31,male 85,Walamies Markku,83.75,61.0,0,0,79.0,0,0,61.0,79.0,140.0,63,Atomi,ks
+Keravan kansalliset,2015-01-31,male 85,Hakala Ismo,84.45,42.0,0,0,40.0,0,0,42.0,40.0,82.0,81,Bodonos,ks
+Keravan kansalliset,2015-01-31,male 94,Huuskonen Jukka-Pekka,89.71,90.0,0,0,125.0,0,0,90.0,125.0,215.0,38,HPV,ks
+Keravan kansalliset,2015-01-31,male 94,Minkkinen Ilpo,92.8,87.0,0,0,102.0,0,0,87.0,102.0,189.0,62,Bodonos,ks
+Keravan kansalliset,2015-01-31,male 94,Malin Jari,89.9,85.0,0,0,102.0,0,0,85.0,102.0,187.0,48,Bodonos,ks
+Keravan kansalliset,2015-01-31,male 94,Saarinen Erkki,93.6,71.0,0,0,87.0,0,0,71.0,87.0,158.0,60,Atomi,ks
+Keravan kansalliset,2015-01-31,male 105,Kallio Valtteri,102.8,115.0,0,0,155.0,0,0,115.0,155.0,270.0,26,Herakles,ks

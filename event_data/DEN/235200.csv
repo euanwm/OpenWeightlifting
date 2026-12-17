@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JUB.STÆVNE,1996-08-06,male,Daniel Bærentsen,49.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,15,AK Jyden
+JUB.STÆVNE,1996-08-06,male,Svend Pedersen,45.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,12,Ålholm IF
+JUB.STÆVNE,1996-08-06,male,Alex Engell Thomsen,44.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,13,HG Vægtløftning/Styrkeløft

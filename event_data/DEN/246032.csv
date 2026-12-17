@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+VM senior 2017,2017-11-27,male -77kg,Tim Kring,76.21,138.0,142.0,-145.0,166.0,171.0,175.0,142.0,175.0,317.0,27,IK 99
+VM senior 2017,2017-11-27,male -105          kg,Mikkel Andersen,104.73,143.0,148.0,-152.0,175.0,-180.0,182.0,148.0,182.0,330.0,28,AK Viking
+VM senior 2017,2017-11-27,female -53           kg,Katrine Bruhn,52.91,71.0,74.0,76.0,-89.0,89.0,93.0,76.0,93.0,169.0,25,AK Atlas

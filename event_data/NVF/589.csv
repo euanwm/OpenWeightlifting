@@ -1,7 +1,14 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2024-02-24,female - Veteran Kvinner over 45,Andrea Wensberg,71,35,38,43,48,50,53,43,53,96
-Stavanger AK Seriestevne,2024-02-24,female - Veteran Kvinner over 40,Anna Szigeti,71,58,60,62,65,68,70,62,70,132
-Stavanger AK Seriestevne,2024-02-24,female - Senior Kvinner,Camilla Eiane Larsen,59,44,48,52,58,62,66,52,66,118
-Stavanger AK Seriestevne,2024-02-24,female - Veteran Kvinner over 50,Jorunn Alvilde Meling,64,25,-28,-28,-32,32,-34,25,32,57
-Stavanger AK Seriestevne,2024-02-24,female - Ungdom Kvinner,Mia Wensberg,64,29,31,33,-48,48,50,33,50,83
-Stavanger AK Seriestevne,2024-02-24,female - Veteran Kvinner over 40,Nhu Tran,64,50,-55,55,70,75,-77,55,75,130
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2024-02-24,female - Veteran Kvinner over 45 71kg,Andrea Wensberg,0,35,38,43,48,50,53,43,53,96,0,Stavanger AK,Veteran Kvinner over 45,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,female - Veteran Kvinner over 40 71kg,Anna Szigeti,0,58,60,62,65,68,70,62,70,132,0,Stavanger AK,Veteran Kvinner over 40,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,female - Senior Kvinner 59kg,Camilla Eiane Larsen,0,44,48,52,58,62,66,52,66,118,0,Stavanger AK,Senior Kvinner,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,female - Veteran Kvinner over 50 64kg,Jorunn Alvilde Meling,0,25,-28,-28,-32,32,-34,25,32,57,0,Stavanger AK,Veteran Kvinner over 50,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,female - Ungdom Kvinner 64kg,Mia Wensberg,0,29,31,33,-48,48,50,33,50,83,0,Stavanger AK,Ungdom Kvinner,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,female - Veteran Kvinner over 40 64kg,Nhu Tran,0,50,-55,55,70,75,-77,55,75,130,0,Stavanger AK,Veteran Kvinner over 40,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,male - Senior Menn 96kg,Eskil Andersen,0,110,115,0,140,145,0,115,145,260,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,male - Senior Menn 89kg,Sondre Andersen Gysland,0,89,93,-95,115,118,-121,93,118,211,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,male - Senior Menn 109kg,Sander Skjørestad,0,82,-88,-89,110,116,-119,82,116,198,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,male - Senior Menn 89kg,Sajjid Zeynolabedini,0,80,-85,85,100,110,-115,85,110,195,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,male - Veteran Menn over 45 96kg,Juraj Szigeti,0,90,93,-96,112,115,-118,93,115,208,0,Stavanger AK,Veteran Menn over 45,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,male - Veteran Menn over 40 96kg,Edvin Eimstad Riisem,0,80,87,-89,105,-115,-115,87,105,192,0,Stavanger AK,Veteran Menn over 40,Siddishallen
+Stavanger AK Seriestevne,2024-02-24,male - Veteran Menn over 40 81kg,Mikal Bellesen Nygaard,0,76,81,84,96,102,0,84,102,186,0,Stavanger AK,Veteran Menn over 40,Siddishallen

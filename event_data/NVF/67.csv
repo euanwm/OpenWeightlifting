@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2023-01-15,female - Senior Kvinner,Hanna Jørstad,71,-66,66,-67,-83,83,0,66,83,149
-Spydeberg Atletene Seriestevne,2023-01-15,male - Veteran Menn over 70,Johan Thonerud,96,58,60,64,70,0,0,64,70,134
-Spydeberg Atletene Seriestevne,2023-01-15,female - Senior Kvinner,Karoline Merli,64,-62,62,-65,-75,-75,-79,62,0.0,0.0
-Spydeberg Atletene Seriestevne,2023-01-15,male - Senior Menn,Roy Sømme Ommedal,96,100,105,0,135,0,0,105,135,240
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2023-01-15,female - Senior Kvinner 71kg,Hanna Jørstad,0,-66,66,-67,-83,83,0,66,83,149,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2023-01-15,male - Veteran Menn over 70 96kg,Johan Thonerud,0,58,60,64,70,0,0,64,70,134,0,Spydeberg Atletene,Veteran Menn over 70,Spydeberghallen
+Spydeberg Atletene Seriestevne,2023-01-15,female - Senior Kvinner 64kg,Karoline Merli,0,-62,62,-65,-75,-75,-79,62,0.0,0.0,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2023-01-15,male - Senior Menn 96kg,Roy Sømme Ommedal,0,100,105,0,135,0,0,105,135,240,0,Vigrestad IK,Senior Menn,Spydeberghallen

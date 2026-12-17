@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+EM-kilpailut,2015-04-11,female 48,Kukkonen Sini,47.58,64.0,0,0,82.0,0,0,64.0,82.0,146.0,29,PaPu,EM
+EM-kilpailut,2015-04-11,female 53,Utoslahti Pauliina,52.74,71.0,0,0,87.0,0,0,71.0,87.0,158.0,26,TP,EM
+EM-kilpailut,2015-04-11,female 58,Puputti Jenni,56.9,82.0,0,0,91.0,0,0,82.0,91.0,173.0,29,TP,EM
+EM-kilpailut,2015-04-11,female 58,Leskinen Saara,57.6,73.0,0,0,91.0,0,0,73.0,91.0,164.0,22,KelVi,EM
+EM-kilpailut,2015-04-11,female 63,Everi Anna,61.18,88.0,0,0,105.0,0,0,88.0,105.0,193.0,28,PuKa,EM
+EM-kilpailut,2015-04-11,female 69,Vuohijoki Anni,67.0,86.0,0,0,108.0,0,0,86.0,108.0,194.0,27,RoRe,EM
+EM-kilpailut,2015-04-11,female 75,Ilmarinen Meri,74.32,93.0,0,0,114.0,0,0,93.0,114.0,207.0,24,LoLif,EM
+EM-kilpailut,2015-04-11,male 94,Antti-Roiko Miika,93.34,150.0,0,0,195.0,0,0,150.0,195.0,345.0,27,KJ,EM
+EM-kilpailut,2015-04-11,male 94,Retulainen Eero,93.74,145.0,0,0,191.0,0,0,145.0,191.0,336.0,23,TAK,EM
+EM-kilpailut,2015-04-11,male 105+,Roininen Teemu,142.52,155.0,0,0,201.0,0,0,155.0,201.0,356.0,29,LeKi,EM

@@ -1,0 +1,46 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 71kg,Charlotte Nevland,0,75.0,0,0,93.0,0,0,75.0,93.0,168.0,0,Kvadraturen IK,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 71kg,Lisbeth Lervik,0,62.0,0,0,80.0,0,0,62.0,80.0,142.0,0,Lørenskog AK,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 71kg,Veslemøy Kollstad,0,70.0,0,0,99.0,0,0,70.0,99.0,169.0,0,Kvadraturen IK,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 71kg,Julie Alexandra Klæboe,0,63.0,0,0,74.0,0,0,63.0,74.0,137.0,0,Trondheim AK,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 71kg,Iselin Hatlenes,0,71.0,0,0,86.0,0,0,71.0,86.0,157.0,0,AK Bjørgvin,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 71kg,Julie Kristine Brotangen,0,60.0,0,0,85.0,0,0,60.0,85.0,145.0,0,Gjøvik AK,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 71kg,Marit Årdalsbakke,0,92.0,0,0,103.0,0,0,92.0,103.0,195.0,0,Tambarskjelvar IL,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Veteran Kvinner K1 71kg,Ruth Kasirye,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Tønsberg-Kam.,Veteran Kvinner K1,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 76kg,Rebecca Tiffin,0,66.0,0,0,82.0,0,0,66.0,82.0,148.0,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 76kg,Elisabeth Settem,0,74.0,0,0,86.0,0,0,74.0,86.0,160.0,0,Trondheim AK,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 76kg,Camilla Reboli Kløvstad,0,61.0,0,0,73.0,0,0,61.0,73.0,134.0,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Junior Kvinner 76kg,Maren Fikse,0,83.0,0,0,90.0,0,0,83.0,90.0,173.0,0,Gjøvik AK,Junior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 76kg,Melissa Schanche,0,84.0,0,0,98.0,0,0,84.0,98.0,182.0,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 81kg,Stine Mari Hasfjord,0,72.0,0,0,94.0,0,0,72.0,94.0,166.0,0,AK Bjørgvin,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 81kg,Marianne Hasfjord,0,72.0,0,0,101.0,0,0,72.0,101.0,173.0,0,AK Bjørgvin,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,female - Senior Kvinner 87kg,Lone Kalland,0,84.0,0,0,110.0,0,0,84.0,110.0,194.0,0,Tambarskjelvar IL,Senior Kvinner,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Veteran Menn M1 96kg,Kenneth Friberg,0,103.0,0,0,128.0,0,0,103.0,128.0,231.0,0,Oslo AK,Veteran Menn M1,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 96kg,Kim Helge Moe,0,111.0,0,0,136.0,0,0,111.0,136.0,247.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 96kg,Åsmund Rykhus,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Gjøvik AK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 96kg,Sebastian Fløysvik,0,107.0,0,0,148.0,0,0,107.0,148.0,255.0,0,AK Bjørgvin,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Junior Menn 96kg,Vetle Andersen,0,103.0,0,0,127.0,0,0,103.0,127.0,230.0,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 96kg,Eirik Mølmshaug,0,116.0,0,0,0,0,0,116.0,0.0,0.0,0,Lørenskog AK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 96kg,Leik Simon Aas,0,116.0,0,0,152.0,0,0,116.0,152.0,268.0,0,T&IL National,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 96kg,Tore Gjøringbø,0,113.0,0,0,140.0,0,0,113.0,140.0,253.0,0,Tambarskjelvar IL,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 96kg,Sjur Djupedal,0,108.0,0,0,146.0,0,0,108.0,146.0,254.0,0,Lørenskog AK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Veteran Menn M4 96kg,Alexander Bahmanyar,0,98.0,0,0,127.0,0,0,98.0,127.0,225.0,0,Spydeberg Atletene,Veteran Menn M4,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 102kg,Andreas Hidle,0,106.0,0,0,125.0,0,0,106.0,125.0,231.0,0,Lørenskog AK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 102kg,Kristoffer Ytterbø,0,100.0,0,0,130.0,0,0,100.0,130.0,230.0,0,Trondheim AK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 102kg,Phillip Houghton,0,117.0,0,0,161.0,0,0,117.0,161.0,278.0,0,AK Bjørgvin,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 102kg,Magnus Opstad Frantzen Ask,0,108.0,0,0,137.0,0,0,108.0,137.0,245.0,0,Kvadraturen IK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Veteran Menn M2 102kg,Børge Aadland,0,117.0,0,0,156.0,0,0,117.0,156.0,273.0,0,AK Bjørgvin,Veteran Menn M2,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 102kg,Jørgen Kjellevand,0,122.0,0,0,150.0,0,0,122.0,150.0,272.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 109kg,Thomas Bankhaug,0,102.0,0,0,135.0,0,0,102.0,135.0,237.0,0,Larvik AK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 109kg,Geir Amund Svan Hasle,0,109.0,0,0,141.0,0,0,109.0,141.0,250.0,0,Nidelv IL,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 109kg,John Anders Terland,0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,0,T&IL National,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 109kg,Lars Joachim Nilsen,0,115.0,0,0,147.0,0,0,115.0,147.0,262.0,0,T&IL National,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 109kg,Tor Kristoffer Klethagen,0,130.0,0,0,150.0,0,0,130.0,150.0,280.0,0,Gjøvik AK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn 109kg,Laurits Hamre,0,108.0,0,0,155.0,0,0,108.0,155.0,263.0,0,AK Bjørgvin,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Veteran Menn M3 109kg,Ronny Fevåg,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Trondheim AK,Veteran Menn M3,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn +109kg,Marius Haave,0,108.0,0,0,125.0,0,0,108.0,125.0,233.0,0,Lørenskog AK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn +109kg,Jan Egil Austerheim,0,110.0,0,0,145.0,0,0,110.0,145.0,255.0,0,Tysvær VK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn +109kg,Tord Gravdal,0,121.0,0,0,166.0,0,0,121.0,166.0,287.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Junior Menn +109kg,Ragnar Holme,0,130.0,0,0,170.0,0,0,130.0,170.0,300.0,0,Tambarskjelvar IL,Junior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Senior Menn +109kg,Kim Eirik Tollefsen,0,155.0,0,0,200.0,0,0,155.0,200.0,355.0,0,Tønsberg-Kam.,Senior Menn,Stavernhallen
+Larvik AK NM senior,2019-03-03,male - Veteran Menn M2 96kg,Jon Boye,0,104.0,0,0,128.0,0,0,104.0,128.0,232.0,0,Arendal S & V,Veteran Menn M2,Stavernhallen

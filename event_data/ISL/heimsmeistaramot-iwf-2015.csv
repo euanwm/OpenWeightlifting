@@ -1,0 +1,25 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Heimsmeistaramót (IWF),2015-11-29,female 53 kg,Christina Trier Ejstrup,52.69,65.0,-67.0,-68.0,83.0,-85.0,-86.0,65.0,83.0,148.0,30,DEN,S
+Heimsmeistaramót (IWF),2015-11-29,female 58 kg,Angelica Roos,57.77,84.0,-87.0,-87.0,109.0,-113.0,113.0,84.0,113.0,197.0,26,SWE,S
+Heimsmeistaramót (IWF),2015-11-29,female 58 kg,Tia-Clair Toomey,57.8,82.0,0.0,0.0,105.0,0.0,0.0,82.0,105.0,187.0,22,AUS,U23
+Heimsmeistaramót (IWF),2015-11-29,female 58 kg,Þuríður Erla Helgadóttir,57.57,73.0,77.0,81.0,96.0,100.0,-104.0,81.0,100.0,181.0,24,ICE,S
+Heimsmeistaramót (IWF),2015-11-29,female 58 kg,Jenni Puputti,57.19,-79.0,80.0,83.0,93.0,97.0,-101.0,83.0,97.0,180.0,30,FIN,S
+Heimsmeistaramót (IWF),2015-11-29,female 58 kg,Kristina Larsen,56.47,62.0,-65.0,65.0,85.0,-88.0,88.0,65.0,88.0,153.0,28,DEN,S
+Heimsmeistaramót (IWF),2015-11-29,female 63 kg,Patricia Strenius,62.83,85.0,88.0,-91.0,115.0,-118.0,118.0,88.0,118.0,206.0,26,SWE,S
+Heimsmeistaramót (IWF),2015-11-29,female 63 kg,Anna Tokola,62.76,85.0,-88.0,88.0,106.0,109.0,-111.0,88.0,109.0,197.0,28,FIN,S
+Heimsmeistaramót (IWF),2015-11-29,female 63 kg,Hjördís Ósk Óskarsdóttir,62.53,67.0,72.0,75.0,100.0,-105.0,-106.0,75.0,100.0,175.0,31,ICE,S
+Heimsmeistaramót (IWF),2015-11-29,female 69 kg,Ruth Kasirye,68.81,-101.0,101.0,103.0,123.0,126.0,-131.0,103.0,126.0,229.0,33,NOR,S
+Heimsmeistaramót (IWF),2015-11-29,female 69 kg,Carita Angelica Thoren,68.26,97.0,100.0,-102.0,118.0,-122.0,122.0,100.0,122.0,222.0,24,SWE,S
+Heimsmeistaramót (IWF),2015-11-29,female 69 kg,Annie Mist Þórisdóttir,68.05,78.0,84.0,88.0,100.0,105.0,108.0,88.0,108.0,196.0,26,ICE,S
+Heimsmeistaramót (IWF),2015-11-29,female 69 kg,Katrín Tanja Davíðsdóttir,68.68,78.0,84.0,-87.0,90.0,94.0,-98.0,84.0,94.0,178.0,22,ICE,U23
+Heimsmeistaramót (IWF),2015-11-29,female 69 kg,Karina Hauge,68.33,74.0,77.0,-79.0,95.0,99.0,-101.0,77.0,99.0,176.0,27,DEN,S
+Heimsmeistaramót (IWF),2015-11-29,female 69 kg,Anni Vuohijoki,67.43,-86.0,-87.0,-89.0,105.0,-111.0,-111.0,0.0,105.0,0.0,27,FIN,S
+Heimsmeistaramót (IWF),2015-11-29,female 75 kg,Meri Ilmarinen,74.0,-90.0,90.0,92.0,110.0,-112.0,-112.0,92.0,110.0,202.0,24,FIN,S
+Heimsmeistaramót (IWF),2015-11-29,female 75 kg,Ragnheiður Sara Sigmundsdóttir,70.89,80.0,-85.0,-85.0,100.0,105.0,-110.0,80.0,105.0,185.0,23,ICE,U23
+Heimsmeistaramót (IWF),2015-11-29,male 62 kg,Dimitris Minasidis,62.0,119.0,-123.0,123.0,-145.0,-145.0,145.0,123.0,145.0,268.0,26,CYP,S
+Heimsmeistaramót (IWF),2015-11-29,male 77 kg,Tim Kring,74.52,129.0,-133.0,-133.0,155.0,159.0,163.0,129.0,163.0,292.0,25,DEN,S
+Heimsmeistaramót (IWF),2015-11-29,male 94 kg,Eero Retulainen,93.37,143.0,-148.0,-148.0,177.0,0.0,0.0,143.0,177.0,320.0,23,FIN,U23
+Heimsmeistaramót (IWF),2015-11-29,male 94 kg,Jeppe Norgaard,93.7,-135.0,135.0,-140.0,165.0,-170.0,-170.0,135.0,165.0,300.0,27,DEN,S
+Heimsmeistaramót (IWF),2015-11-29,male 94 kg,Miika Antti-Roiko,93.91,-148.0,-148.0,-148.0,191.0,-196.0,-196.0,0.0,191.0,0.0,27,FIN,S
+Heimsmeistaramót (IWF),2015-11-29,male 105+ kg,Teemu Roininen,139.82,-155.0,-155.0,155.0,196.0,200.0,-203.0,155.0,200.0,355.0,29,ICE,S
+Heimsmeistaramót (IWF),2015-11-29,male 105+ kg,Kim Eirik Tollefsen,115.96,154.0,-159.0,-159.0,190.0,197.0,-201.0,154.0,197.0,351.0,26,NOR,S

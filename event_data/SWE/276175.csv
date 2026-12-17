@@ -1,0 +1,54 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2019 Vallentuna,2019-02-02,male,Petter SLUUG,105.25,120.0,125.0,-130.0,150.0,155.0,157.0,125.0,157.0,282.0,35,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Rasmus OLOFSSON,93.65,115.0,120.0,125.0,140.0,145.0,-150.0,125.0,145.0,270.0,34,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Marcus NILSSON,66.75,90.0,95.0,100.0,120.0,125.0,-129.0,100.0,125.0,225.0,27,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Emir KURTI,113.3,118.0,123.0,-128.0,155.0,160.0,-165.0,123.0,160.0,283.0,24,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Viktor DROUGGE,87.2,95.0,-105.0,105.0,125.0,135.0,145.0,105.0,145.0,250.0,30,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Samir RAHBI,86.7,-100.0,100.0,107.0,125.0,132.0,139.0,107.0,139.0,246.0,19,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Erik JONSSON,78.65,100.0,105.0,-110.0,120.0,125.0,-130.0,105.0,125.0,230.0,27,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Eric WEIL,79.7,100.0,105.0,-110.0,125.0,-135.0,-135.0,105.0,125.0,230.0,21,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Tomas KARLSSON,130.85,110.0,115.0,-118.0,140.0,145.0,-150.0,115.0,145.0,260.0,46,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Anton ASTRÉN,85.55,93.0,-98.0,-102.0,115.0,119.0,122.0,93.0,122.0,215.0,23,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Christian SILFVERSKJÖLD,96.7,95.0,-100.0,102.0,108.0,114.0,117.0,102.0,117.0,219.0,29,IK Birka
+Serie 1 2019 Vallentuna,2019-02-02,male,Raimo KORTELAINEN,66.6,72.0,76.0,80.0,92.0,96.0,-100.0,80.0,96.0,176.0,57,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Toni JOHANSSON,81.7,70.0,75.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,59,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Gyula BERCSENYI,95.45,82.0,86.0,89.0,100.0,104.0,-107.0,89.0,104.0,193.0,49,Vega AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Peter WAHLGREN,70.2,65.0,68.0,70.0,84.0,88.0,90.0,70.0,90.0,160.0,63,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Christian SKYMAN,117.35,78.0,83.0,88.0,100.0,105.0,108.0,88.0,108.0,196.0,46,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Andreas SCHNEIDER WIRÉN,84.6,80.0,-83.0,-84.0,-90.0,92.0,-96.0,80.0,92.0,172.0,42,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Jorma KORTELAINEN,80.15,-68.0,68.0,-74.0,90.0,96.0,-101.0,68.0,96.0,164.0,58,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Lars BREMBERG,66.4,55.0,-63.0,63.0,83.0,-87.0,-87.0,63.0,83.0,146.0,61,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Stefan BERGLUND,82.5,50.0,55.0,-60.0,-60.0,-62.0,62.0,55.0,62.0,117.0,52,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Mikael LARSSON,75.1,40.0,45.0,-48.0,55.0,-60.0,62.0,45.0,62.0,107.0,49,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,male,Hans MAGNUSSON,80.6,38.0,40.0,42.0,58.0,60.0,62.0,42.0,62.0,104.0,73,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,male,Leif ANDERSSON,94.35,38.0,42.0,-45.0,58.0,62.0,65.0,42.0,65.0,107.0,67,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,female,Jenny ADOLFSSON,59.9,80.0,-82.0,82.0,100.0,103.0,-105.0,82.0,103.0,185.0,36,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Cecilia LANDGREN,56.35,69.0,-72.0,73.0,-90.0,90.0,95.0,73.0,95.0,168.0,31,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Jessica BORGSTRÖM,55.65,68.0,72.0,-75.0,80.0,-85.0,-85.0,72.0,80.0,152.0,26,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Marica MERKEL JOHANSSON,63.15,-69.0,69.0,73.0,84.0,87.0,-90.0,73.0,87.0,160.0,28,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Karin NYLÉN,63.5,68.0,71.0,-73.0,-80.0,-80.0,80.0,71.0,80.0,151.0,45,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,female,Mimmi LIWENDAHL,73.0,72.0,-76.0,-76.0,88.0,-90.0,-0.0,72.0,88.0,160.0,19,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Therese LINDELL,64.4,62.0,65.0,-68.0,76.0,-80.0,80.0,65.0,80.0,145.0,29,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,female,Hanna JANSSON,85.7,60.0,65.0,70.0,80.0,85.0,-90.0,70.0,85.0,155.0,31,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,female,Maria LILJEQVIST,62.65,50.0,54.0,-57.0,68.0,71.0,73.0,54.0,73.0,127.0,41,IK Birka
+Serie 1 2019 Vallentuna,2019-02-02,female,Lise PEDERSEN,64.5,53.0,56.0,59.0,70.0,-75.0,-75.0,59.0,70.0,129.0,39,IK Birka
+Serie 1 2019 Vallentuna,2019-02-02,female,Olivia FALK,60.75,43.0,46.0,51.0,62.0,66.0,69.0,51.0,69.0,120.0,41,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,female,Lova ALLO,65.55,45.0,48.0,51.0,70.0,74.0,-80.0,51.0,74.0,125.0,26,Become an Athlete SS
+Serie 1 2019 Vallentuna,2019-02-02,female,Amanda GUSTAVSSON,67.8,54.0,56.0,-58.0,67.0,70.0,-72.0,56.0,70.0,126.0,25,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Linnea HUUSKO,78.8,50.0,54.0,58.0,65.0,70.0,75.0,58.0,75.0,133.0,21,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,female,My CHRISTENSEN,63.4,45.0,48.0,50.0,62.0,65.0,67.0,50.0,67.0,117.0,29,Become an Athlete SS
+Serie 1 2019 Vallentuna,2019-02-02,female,Sara ELFSTRAND,61.65,45.0,48.0,52.0,55.0,60.0,63.0,52.0,63.0,115.0,28,IK Birka
+Serie 1 2019 Vallentuna,2019-02-02,female,Lina PETRELL,67.0,-53.0,55.0,-58.0,65.0,-69.0,-70.0,55.0,65.0,120.0,45,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,female,Elin JUNSJÖ BJÄRKSTEDT,55.5,42.0,45.0,-47.0,-55.0,55.0,60.0,45.0,60.0,105.0,41,IK Birka
+Serie 1 2019 Vallentuna,2019-02-02,female,Kristine GUSTAFSSON,59.35,40.0,45.0,-51.0,50.0,55.0,60.0,45.0,60.0,105.0,29,IK Birka
+Serie 1 2019 Vallentuna,2019-02-02,female,Rebecca BLOMSTRAND,80.2,43.0,-45.0,45.0,68.0,70.0,73.0,45.0,73.0,118.0,29,Become an Athlete SS
+Serie 1 2019 Vallentuna,2019-02-02,female,Josefin SASSE,63.05,44.0,-46.0,46.0,56.0,-58.0,-58.0,46.0,56.0,102.0,25,IK Birka
+Serie 1 2019 Vallentuna,2019-02-02,female,Lisa NYQVIST,76.9,45.0,48.0,-52.0,65.0,-68.0,-68.0,48.0,65.0,113.0,33,Become an Athlete SS
+Serie 1 2019 Vallentuna,2019-02-02,female,Nasaa ZVGZEE,65.7,42.0,45.0,48.0,48.0,52.0,55.0,48.0,55.0,103.0,37,Vallentuna TK
+Serie 1 2019 Vallentuna,2019-02-02,female,Mia TAKEI,57.95,35.0,-37.0,37.0,48.0,51.0,-55.0,37.0,51.0,88.0,40,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Karin OSCARSSON,69.95,37.0,-39.0,-39.0,50.0,53.0,55.0,37.0,55.0,92.0,39,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Jona ELINGS KNUTSON,78.6,37.0,40.0,-42.0,45.0,48.0,50.0,40.0,50.0,90.0,41,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Hanna SILLÉN,66.4,-30.0,30.0,33.0,40.0,44.0,48.0,33.0,48.0,81.0,42,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Louise DAHL LINDVALL,75.6,-22.0,22.0,24.0,27.0,29.0,31.0,24.0,31.0,55.0,35,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Paula JUNHOV RINDBERG,86.3,90.0,-93.0,-93.0,0.0,-0.0,-0.0,90.0,0.0,0.0,30,Stockholms AK
+Serie 1 2019 Vallentuna,2019-02-02,female,Maria SKOGLUND,92.45,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,48,Stockholms AK

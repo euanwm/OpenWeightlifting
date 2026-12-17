@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-CVL - 3e Challenge Avenir CD45  - (Orléans),2022-02-27,U13 Men 45,PAUVRET Valentin,42.9,12.0,14.0,16.0,16.0,18.0,20.0,16.0,20.0,36.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,nation,region,level
+CVL - 3e Challenge Avenir CD45  - (Orléans),2022-02-27,U13 Men 45,PAUVRET Valentin,42.9,12.0,14.0,16.0,16.0,18.0,20.0,16.0,20.0,36.0,12,CLUB DES STAGIAIRES,FR,CENTRE-VAL DE LOIRE,NAT

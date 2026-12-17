@@ -1,3 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Oslo AK Seriestevne,2025-01-08,female - Senior Kvinner,Eva Kristin Erikson,87,67,-69,-70,85,-93,-93,67,85,152
-Oslo AK Seriestevne,2025-01-08,male - Senior Menn,Simen Leithe Tajet,96,100,-105,-110,100,110,-120,100,110,210
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Oslo AK Seriestevne,2025-01-08,female - Senior Kvinner 87kg,Eva Kristin Erikson,0,67,-69,-70,85,-93,-93,67,85,152,0,Spydeberg Atletene,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2025-01-08,male - Senior Menn 96kg,Simen Leithe Tajet,0,100,-105,-110,100,110,-120,100,110,210,0,Oslo AK,Senior Menn,"Økern, Oslo"
+Oslo AK Seriestevne,2025-01-08,male - Veteran Menn over 40 96kg,Andreas Nordmo Skauen,0,70,75,78,85,90,95,78,95,173,0,Oslo AK,Veteran Menn over 40,"Økern, Oslo"
+Oslo AK Seriestevne,2025-01-08,male - Veteran Menn over 55 96kg,Lars-Thomas Grønlien,0,65,70,0,75,80,85,70,85,155,0,Oslo AK,Veteran Menn over 55,"Økern, Oslo"
+Oslo AK Seriestevne,2025-01-08,male - Veteran Menn over 65 102kg,Pål Andersen,0,40,47,-52,55,60,0,47,60,107,0,Oslo AK,Veteran Menn over 65,"Økern, Oslo"

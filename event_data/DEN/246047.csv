@@ -1,0 +1,51 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM masters 2018,2018-02-24,male 35-39år  -94kg,Jimmi Peter Henriksen,89.0,92.0,100.0,-105.0,115.0,120.0,-125.0,100.0,120.0,220.0,34,IK 99
+DM masters 2018,2018-02-24,male 35-39år  +105kg,Michael Buth Rasmussen,123.3,105.0,110.0,115.0,135.0,140.0,145.0,115.0,145.0,260.0,36,AK Atlas
+DM masters 2018,2018-02-24,male 40-44år  -77kg,Rasmus Nørgaard Christiansen,76.0,80.0,85.0,-90.0,101.0,106.0,111.0,85.0,111.0,196.0,42,Ålholm IF
+DM masters 2018,2018-02-24,male 40-44år  -85kg,Ioan Lazar,84.4,85.0,90.0,95.0,105.0,110.0,120.0,95.0,120.0,215.0,42,AK Gotha
+DM masters 2018,2018-02-24,male 40-44år  -85kg,Thomas Styrk,81.4,65.0,59.0,73.0,81.0,84.0,87.0,73.0,87.0,160.0,41,IK 99
+DM masters 2018,2018-02-24,male 40-44år  -94kg,Morten Trolle Ahrenkiel,93.3,100.0,105.0,110.0,120.0,125.0,-130.0,110.0,125.0,235.0,40,AK Gotha
+DM masters 2018,2018-02-24,male 40-44år  -94kg,Daniel Dokkedal,89.2,100.0,-105.0,-105.0,120.0,-125.0,-0.0,100.0,120.0,220.0,42,VK 49
+DM masters 2018,2018-02-24,male 40-44år  -94kg,Allan Flittner,87.9,85.0,95.0,-101.0,110.0,120.0,126.0,95.0,126.0,221.0,41,HG Vægtløftning/Styrkeløft
+DM masters 2018,2018-02-24,male 40-44år  -105kg,Morten Winston Bligaard,100.8,80.0,86.0,91.0,95.0,102.0,-111.0,91.0,102.0,193.0,43,Aalborg VLF
+DM masters 2018,2018-02-24,male 40-44år  -105kg,Thomas Prehn,102.4,70.0,-75.0,75.0,90.0,95.0,100.0,75.0,100.0,175.0,43,IK 99
+DM masters 2018,2018-02-24,male 40-44år  -105kg,Tobias Dige Heiberg,102.8,75.0,-78.0,78.0,-95.0,95.0,100.0,78.0,100.0,178.0,41,AK Atlas
+DM masters 2018,2018-02-24,male 45-49år  -77kg,Henrik Eriksen,74.7,75.0,79.0,83.0,95.0,102.0,107.0,83.0,107.0,190.0,44,VK 49
+DM masters 2018,2018-02-24,male 45-49år  -85kg,Henrik Schmidt-Lund,84.0,70.0,74.0,77.0,90.0,94.0,-98.0,77.0,94.0,171.0,44,IK 99
+DM masters 2018,2018-02-24,male 45-49år  -85kg,Torben Kibøl,84.2,66.0,-69.0,-70.0,82.0,86.0,-90.0,66.0,86.0,152.0,45,IK 99
+DM masters 2018,2018-02-24,male 45-49år  -105kg,Frederik Skov-Larsen,94.8,-77.0,-77.0,77.0,98.0,-105.0,106.0,77.0,106.0,183.0,44,Fighters
+DM masters 2018,2018-02-24,male 50-54år  -77kg,Esben Madsen,75.6,-70.0,70.0,75.0,90.0,95.0,-98.0,75.0,95.0,170.0,49,AK Dan
+DM masters 2018,2018-02-24,male 50-54år  -77kg,Henrik Lerche,74.5,55.0,63.0,-67.0,70.0,73.0,-76.0,63.0,73.0,136.0,49,Svendborg Atlet Club
+DM masters 2018,2018-02-24,male 55-59år  -77kg,Hans Henrik Jensen,75.7,40.0,-45.0,-45.0,55.0,60.0,-62.0,40.0,60.0,100.0,57,AK Gotha
+DM masters 2018,2018-02-24,male 55-59år  -85kg,Hans Jørgensen,79.2,-85.0,85.0,90.0,105.0,-112.0,112.0,90.0,112.0,202.0,57,Ålholm IF
+DM masters 2018,2018-02-24,male 55-59år  -85kg,Henrik Høst,81.6,-65.0,65.0,-67.0,75.0,78.0,-80.0,65.0,78.0,143.0,57,Ålholm IF
+DM masters 2018,2018-02-24,male 55-59år  -94kg,Georg Olesen,93.3,70.0,77.0,-0.0,90.0,-97.0,97.0,77.0,97.0,174.0,57,AK Jyden
+DM masters 2018,2018-02-24,male 55-59år  -94kg,Steen Sonne,88.7,63.0,-65.0,65.0,82.0,87.0,90.0,65.0,90.0,155.0,54,AK Gotha
+DM masters 2018,2018-02-24,male 55-59år  -94kg,Poul Knudsgaard,89.7,40.0,45.0,51.0,55.0,60.0,-66.0,51.0,60.0,111.0,58,Aalborg VLF
+DM masters 2018,2018-02-24,male 55-59år  -105kg,Bjørn Nielsen,94.7,65.0,71.0,-74.0,75.0,83.0,87.0,71.0,87.0,158.0,59,Roskilde AK
+DM masters 2018,2018-02-24,male 60-64år  -85kg,Keld Petersen,77.8,45.0,-55.0,-55.0,-55.0,55.0,-65.0,45.0,55.0,100.0,63,AK Teutonia
+DM masters 2018,2018-02-24,male 65-69år  -77kg,Erik Lennett,75.7,50.0,-55.0,55.0,65.0,70.0,72.0,55.0,72.0,127.0,68,Ringsted IF
+DM masters 2018,2018-02-24,male 65-69år  +105kg,Preben Krebs,106.4,73.0,80.0,-82.0,96.0,-106.0,106.0,80.0,106.0,186.0,66,AK Jyden
+DM masters 2018,2018-02-24,male 70-74år  -85kg,Erling Johansen,81.8,55.0,-61.0,61.0,80.0,86.0,-91.0,61.0,86.0,147.0,73,HG Vægtløftning/Styrkeløft
+DM masters 2018,2018-02-24,male 70-74år  -94kg,Rene Hansen,90.3,56.0,57.0,-58.0,60.0,-62.0,62.0,57.0,62.0,119.0,73,AK Viking
+DM masters 2018,2018-02-24,male 75-79år  -85kg,Preben Bejlegård Petersen,83.9,48.0,51.0,53.0,63.0,66.0,68.0,53.0,68.0,121.0,78,Ringsted IF
+DM masters 2018,2018-02-24,male 75-79år  -94kg,Ole Carstensen,89.2,40.0,42.0,44.0,52.0,54.0,56.0,44.0,56.0,100.0,74,VK Esbern Snare
+DM masters 2018,2018-02-24,male 80-84år  -77kg,Erling Hansen,76.4,30.0,32.0,33.0,40.0,43.0,44.0,33.0,44.0,77.0,79,VK Esbern Snare
+DM masters 2018,2018-02-24,female Junior  -75kg,Tina Hansen,72.5,58.0,61.0,-64.0,66.0,-69.0,-71.0,61.0,66.0,127.0,19,AK Atlas
+DM masters 2018,2018-02-24,female 35-39år  -53kg,Tina Himmelstrup Jensen,51.5,51.0,-53.0,54.0,61.0,-65.0,65.0,54.0,65.0,119.0,34,IK 99
+DM masters 2018,2018-02-24,female 35-39år  -69kg,Birthe Carstensen,68.8,48.0,52.0,-56.0,62.0,-66.0,-67.0,52.0,62.0,114.0,35,VK 49
+DM masters 2018,2018-02-24,female 35-39år  -69kg,Charlotte Lykke Nielsen,64.5,43.0,-45.0,-45.0,50.0,-53.0,53.0,43.0,53.0,96.0,36,AK Viking
+DM masters 2018,2018-02-24,female 40-44år  -63kg,Louise Cloos Toftdal,62.5,46.0,48.0,50.0,60.0,64.0,-67.0,50.0,64.0,114.0,41,AK Atlas
+DM masters 2018,2018-02-24,female 40-44år  -69kg,Karina Fuhr,68.6,60.0,-63.0,63.0,70.0,-74.0,-74.0,63.0,70.0,133.0,42,AK Jyden
+DM masters 2018,2018-02-24,female 40-44år  -69kg,Kristina Hauge Smith Hansen,65.7,-48.0,48.0,52.0,60.0,64.0,66.0,52.0,66.0,118.0,39,AK Atlas
+DM masters 2018,2018-02-24,female 40-44år  -75kg,Tine Rindholm,72.1,42.0,45.0,47.0,55.0,60.0,63.0,47.0,63.0,110.0,39,Bagsværd VK
+DM masters 2018,2018-02-24,female 40-44år  -90kg,Mariana Cartuliares,79.2,48.0,51.0,-55.0,58.0,61.0,65.0,51.0,65.0,116.0,40,Fighters
+DM masters 2018,2018-02-24,female 40-44år  -90kg,Louise Gjelstrup,77.5,38.0,42.0,45.0,50.0,55.0,60.0,45.0,60.0,105.0,40,AK Atlas
+DM masters 2018,2018-02-24,female 45-49år  -69kg,Mette Brynjolf Jepsen,64.4,60.0,64.0,68.0,75.0,80.0,-85.0,68.0,80.0,148.0,47,Bagsværd VK
+DM masters 2018,2018-02-24,female 45-49år  -90kg,Sofia Denoux Newson,75.2,32.0,34.0,-36.0,38.0,-40.0,40.0,34.0,40.0,74.0,47,AK Viking
+DM masters 2018,2018-02-24,female 45-49år  +90kg,Dorthe Salin Lauridsen,123.5,35.0,39.0,42.0,54.0,57.0,-60.0,42.0,57.0,99.0,48,IK 99
+DM masters 2018,2018-02-24,female 50-54år  -58kg,Birgitte Bundgaard,55.0,50.0,-52.0,-52.0,60.0,-62.0,62.0,50.0,62.0,112.0,51,Ålholm IF
+DM masters 2018,2018-02-24,female 50-54år  -58kg,Mariann Nash,56.8,31.0,-34.0,-34.0,39.0,42.0,44.0,31.0,44.0,75.0,51,AK Jyden
+DM masters 2018,2018-02-24,female 55-59år  -63kg,Amanda Obel Rosendahl,62.9,33.0,35.0,37.0,48.0,51.0,-54.0,37.0,51.0,88.0,55,AK Viking
+DM masters 2018,2018-02-24,female 60-64år  -58kg,Marga Jørgensen,55.1,35.0,38.0,41.0,48.0,51.0,-54.0,41.0,51.0,92.0,62,Ringsted IF
+DM masters 2018,2018-02-24,female 60-64år  -69kg,Lene Dorit Larsen,63.3,29.0,-31.0,31.0,40.0,42.0,-44.0,31.0,42.0,73.0,63,Ringsted IF

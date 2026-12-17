@@ -1,0 +1,30 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 45kg,Henrik Herikstad,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,Vigrestad IK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 45kg,Tommy Hodne,0,27.5,0,0,35.0,0,0,27.5,35.0,62.5,0,Voll IL,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 50kg,Petter Schawland,0,32.5,0,0,50.0,0,0,32.5,50.0,82.5,0,Stavanger VK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 50kg,Sven Otto Omland,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,Vigrestad IK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 56kg,Christer Andersen,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,Stavanger VK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,female - Ungdom Kvinner 58kg,Brit Elise Rasmussen,0,20.0,0,0,30.0,0,0,20.0,30.0,50.0,0,Stavanger VK,Ungdom Kvinner,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 62kg,Renè Mikalsen,0,40.0,0,0,50.0,0,0,40.0,50.0,90.0,0,Stavanger VK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 62kg,Ingve Sæland,0,40.0,0,0,55.0,0,0,40.0,55.0,95.0,0,Vigrestad IK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 69kg,Jørn Petter Rasmussen,0,45.0,0,0,62.5,0,0,45.0,62.5,107.5,0,Stavanger VK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 69kg,Jarleif Amdal,0,92.5,0,0,110.0,0,0,92.5,110.0,202.5,0,Vigrestad IK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 77kg,Preben Jørgensen,0,27.5,0,0,37.5,0,0,27.5,37.5,65.0,0,Voll IL,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 77kg,Kim Eirik Jonassen,0,67.5,0,0,85.0,0,0,67.5,85.0,152.5,0,Stavanger VK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 77kg,Tor Eirik Rasmussen,0,55.0,0,0,72.5,0,0,55.0,72.5,127.5,0,Stavanger VK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 77kg,Lars K. Bekker,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Stavanger VK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 77kg,Roy Kenneth Salte,0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,0,Vigrestad IK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 85kg,Svein Ove Fuglestad,0,60.0,0,0,85.0,0,0,60.0,85.0,145.0,0,Vigrestad IK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn 85kg,Jon Peter Ueland,0,52.5,0,0,70.0,0,0,52.5,70.0,122.5,0,Vigrestad IK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Ungdom Menn +85kg,Kim Helge Moe,0,92.5,0,0,112.5,0,0,92.5,112.5,205.0,0,Vigrestad IK,Ungdom Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Junior Menn 69kg,Kenneth Vold,0,80.0,0,0,95.0,0,0,80.0,95.0,175.0,0,Vigrestad IK,Junior Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Junior Menn 69kg,Edvin L. Jæger-Hansen,0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,Haugesund VK,Junior Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Junior Menn +105kg,Andreas Haugen,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Haugesund VK,Junior Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Senior Menn 85kg,Antony Antolia,0,55.0,0,0,75.0,0,0,55.0,75.0,130.0,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Senior Menn 94kg,Sigve Nedrebø,0,85.0,0,0,102.5,0,0,85.0,102.5,187.5,0,Voll IL,Senior Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Senior Menn 94kg,Ørjan Østhus,0,130.0,0,0,160.0,0,0,130.0,160.0,290.0,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Senior Menn 105kg,Jarle Hammersvik,0,132.5,0,0,162.5,0,0,132.5,162.5,295.0,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Senior Menn +105kg,Per Olav Dagsland,0,135.0,0,0,160.0,0,0,135.0,160.0,295.0,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK KM,2003-10-18,male - Veteran Menn M3 85kg,Vidar Sæland,0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,Vigrestad IK,Veteran Menn M3,Haugesund
+Haugesund VK KM,2003-10-18,male - Veteran Menn M1 85kg,Tor Steinar Herikstad,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Vigrestad IK,Veteran Menn M1,Haugesund
+Haugesund VK KM,2003-10-18,male - Veteran Menn M1 +105kg,Dag Rønnevik,0,110.0,0,0,145.0,0,0,110.0,145.0,255.0,0,Haugesund VK,Veteran Menn M1,Haugesund

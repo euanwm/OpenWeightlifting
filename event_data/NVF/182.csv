@@ -1,5 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2023-03-23,male - Ungdom Menn,Erik A. F. Johansson,73,75,80,83,95,-100,-100,83,95,178
-AK Bjørgvin Seriestevne,2023-03-23,male - Senior Menn,Simen Vik,73,85,-88,88,105,-108,-108,88,105,193
-AK Bjørgvin Seriestevne,2023-03-23,male - Senior Menn,Sindre K. Nesheim,102,103,-107,-107,132,139,142,103,142,245
-AK Bjørgvin Seriestevne,2023-03-23,male - Veteran Menn over 45,Svein Gunnar Standnes,102,75,80,-85,95,100,-105,80,100,180
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2023-03-23,male - Ungdom Menn 73kg,Erik A. F. Johansson,0,75,80,83,95,-100,-100,83,95,178,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,male - Senior Menn 73kg,Simen Vik,0,85,-88,88,105,-108,-108,88,105,193,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,male - Senior Menn 102kg,Sindre K. Nesheim,0,103,-107,-107,132,139,142,103,142,245,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,male - Veteran Menn over 45 102kg,Svein Gunnar Standnes,0,75,80,-85,95,100,-105,80,100,180,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,female - Ungdom Kvinner 64kg,Camilla Skaftå,0,60,64,-67,71,75,78,64,78,142,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,female - Senior Kvinner 71kg,Ida Johannessen,0,40,-43,-43,52,55,-57,40,55,95,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,female - Senior Kvinner 71kg,Caroline Røsbø,0,60,63,65,80,83,-85,65,83,148,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,female - Senior Kvinner 71kg,Hilde Meinert Odland,0,50,55,61,70,76,80,61,80,141,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,female - Senior Kvinner 76kg,Kaia Arnøy Høyheim,0,48,52,56,64,68,-72,56,68,124,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,female - Senior Kvinner 81kg,Julie Birkeland,0,28,32,35,50,53,56,35,56,91,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,female - Veteran Kvinner over 55 81kg,Margit Skjervheim,0,-47,-47,-47,57,60,-63,0.0,60,0.0,0,AK Bjørgvin,Veteran Kvinner over 55,Bergenshallen
+AK Bjørgvin Seriestevne,2023-03-23,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,-63,63,65,75,79,82,65,82,147,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen

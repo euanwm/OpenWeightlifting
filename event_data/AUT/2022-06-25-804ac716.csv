@@ -1,0 +1,52 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+ASKÖ Bundesmeisterschaft,2022-06-25,female -45,Petscher Jasmin,44.1,34.0,0,0,46.0,0,0,34.0,46.0,80.0,14,AKH Vösendorf,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -55,Cervinka Annika,53.7,41.0,0,0,47.0,0,0,41.0,47.0,88.0,22,SVS OMV Schwechat,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -59,Krepper Claudia,57.8,52.0,0,0,68.0,0,0,52.0,68.0,120.0,38,WSV-ATSV Ranshofen,OÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -59,Bergonzi Alina,57.6,40.0,0,0,64.0,0,0,40.0,64.0,104.0,21,AK Innsbruck,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -64,Lamparter Anna,62.3,64.0,0,0,75.0,0,0,64.0,75.0,139.0,18,KSV Rum,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -71,Dirnböck Selina,64.1,41.0,0,0,50.0,0,0,41.0,50.0,91.0,23,AK Nord Wien,W,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -71,Steiner Victoria,70.2,83.0,0,0,105.0,0,0,83.0,105.0,188.0,19,KSV Rum,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -76,Kirchner Nadine,75.8,76.0,0,0,91.0,0,0,76.0,91.0,167.0,25,SC Kroftlaggl,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -76,Meissner Vivienne,74.1,75.0,0,0,92.0,0,0,75.0,92.0,167.0,27,FAK Goliath,W,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -76,Diglas Katrin,73.8,35.0,0,0,49.0,0,0,35.0,49.0,84.0,35,AC ASKÖ Feldkirchen,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -81,Norz Tamara,76.7,53.0,0,0,65.0,0,0,53.0,65.0,118.0,32,KSV Rum,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -81,Franek Klara,80.8,78.0,0,0,94.0,0,0,78.0,94.0,172.0,24,ATUS Bruck / Mur,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -87,Dröxler Stefanie,81.2,48.0,0,0,62.0,0,0,48.0,62.0,110.0,29,ATUS Bruck / Mur,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female -87,Priesching Daniela,82.1,53.0,0,0,67.0,0,0,53.0,67.0,120.0,32,SC Harland,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,female +87,Pfeilstöcker Johanna,102.4,0.0,0,0,100.0,0,0,0.0,100.0,0.0,17,ATUS Bruck / Mur,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -89,Tischler Maximilian,81.8,70.0,0,0,106.0,0,0,70.0,106.0,176.0,25,ATUS Bruck / Mur,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -89,Winkler Peter,87.8,60.0,0,0,90.0,0,0,60.0,90.0,150.0,40,SC Kroftlaggl,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -89,Tröger Ludwig,87.6,94.0,0,0,105.0,0,0,94.0,105.0,199.0,24,AK Innsbruck,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -89,Graf Franz,84.6,50.0,0,0,51.0,0,0,50.0,51.0,101.0,74,SVS OMV Schwechat,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -89,Najemnik Christoph,83.0,104.0,0,0,115.0,0,0,104.0,115.0,219.0,25,SVS OMV Schwechat,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -89,Pöcher Stefan,85.0,66.0,0,0,93.0,0,0,66.0,93.0,159.0,25,AC ASKÖ Feldkirchen,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -89,"Kathrein Christian, Mag.",88.6,112.0,0,0,130.0,0,0,112.0,130.0,242.0,30,ATUS Bruck / Mur,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -96,Mörth Gerhard,92.1,68.0,0,0,87.0,0,0,68.0,87.0,155.0,65,KSV Rum,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -96,Orth Pavol,89.2,105.0,0,0,125.0,0,0,105.0,125.0,230.0,33,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -102,Diana Ciprian,97.9,96.0,0,0,120.0,0,0,96.0,120.0,216.0,43,WSV-ATSV Ranshofen,OÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -102,Barth Florian,96.6,0.0,0,0,0.0,0,0,0.0,0.0,0.0,17,KSV Rum,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -102,Gök Cemil,96.6,90.0,0,0,115.0,0,0,90.0,115.0,205.0,27,FAK Goliath,W,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -102,Scharf Christian,96.2,70.0,0,0,90.0,0,0,70.0,90.0,160.0,43,AK Innsbruck,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -102,Giacomuzzi Markus,97.5,91.0,0,0,118.0,0,0,91.0,118.0,209.0,47,SC Kroftlaggl,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -102,Stöllberger Raphael,96.3,98.0,0,0,125.0,0,0,98.0,125.0,223.0,28,ASKÖ SK Salzburg,SBG,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -109,Speigner Levin,102.4,76.0,0,0,111.0,0,0,76.0,111.0,187.0,25,WSV-ATSV Ranshofen,OÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -109,Pfeilstöcker Michael,108.9,82.0,0,0,105.0,0,0,82.0,105.0,187.0,51,ATUS Bruck / Mur,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -109,Schinhan Roman,107.2,76.0,0,0,92.0,0,0,76.0,92.0,168.0,58,KSK Eiche Wien Ottakring,W,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -109,Walkam Lukas,108.1,76.0,0,0,100.0,0,0,76.0,100.0,176.0,24,KSV Rum,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -109,Fischer Thomas,103.7,75.0,0,0,95.0,0,0,75.0,95.0,170.0,50,SVS OMV Schwechat,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male +109,Greiner Thomas,118.9,57.0,0,0,73.0,0,0,57.0,73.0,130.0,49,AC ASKÖ Feldkirchen,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -55,Sadat Sayed Hilal,53.5,63.0,0,0,85.0,0,0,63.0,85.0,148.0,17,SC Harland,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -55,Jöbstl Alexander,51.2,55.0,0,0,70.0,0,0,55.0,70.0,125.0,16,AC ASKÖ Feldkirchen,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -61,Fenzl Josef sen.,59.5,28.0,0,0,39.0,0,0,28.0,39.0,67.0,62,SVS OMV Schwechat,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -67,Bohatschek Kurt,61.4,37.0,0,0,41.0,0,0,37.0,41.0,78.0,87,STK Breitenfurt,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -73,Modrey Luca,72.1,90.0,0,0,115.0,0,0,90.0,115.0,205.0,17,SK Vöest,OÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -73,Reichel Andreas,69.5,73.0,0,0,100.0,0,0,73.0,100.0,173.0,30,FAK Goliath,W,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -73,Yesil Deniz,67.3,68.0,0,0,88.0,0,0,68.0,88.0,156.0,25,AK Innsbruck,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -73,Wechselberger Hannes,72.6,83.0,0,0,105.0,0,0,83.0,105.0,188.0,28,SC Kroftlaggl,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -81,Manalo John-Carlo,80.8,0.0,0,0,105.0,0,0,0.0,105.0,0.0,27,AK Nord Wien,W,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -81,Pabst Alexander,76.4,73.0,0,0,96.0,0,0,73.0,96.0,169.0,48,AC ASKÖ Feldkirchen,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -81,Sathianathan Marc,79.6,71.0,0,0,96.0,0,0,71.0,96.0,167.0,45,KSV Rum,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -81,Najemnik Matthias,79.2,75.0,0,0,100.0,0,0,75.0,100.0,175.0,50,SVS OMV Schwechat,NÖ,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -81,Bayer Monty,80.2,77.0,0,0,103.0,0,0,77.0,103.0,180.0,33,KSV Rum,T,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -81,Diglas Ernst,80.4,68.0,0,0,79.0,0,0,68.0,79.0,147.0,39,AC ASKÖ Feldkirchen,STM,no
+ASKÖ Bundesmeisterschaft,2022-06-25,male -81,Descher Hubert,78.6,95.0,0,0,121.0,0,0,95.0,121.0,216.0,29,KSV Rum,T,no

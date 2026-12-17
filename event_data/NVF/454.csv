@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2023-11-17,female - Ungdom Kvinner,Elnaz Tajik,64,22,25,27,33,35,37,27,37,64
-Tønsberg-Kam. Seriestevne,2023-11-17,male - Ungdom Menn,Even R. Kaasa,96,55,58,-60,80,83,0,58,83,141
-Tønsberg-Kam. Seriestevne,2023-11-17,male - Veteran Menn over 40,Klaus Halbakken,109,75,80,-83,85,90,93,80,93,173
-Tønsberg-Kam. Seriestevne,2023-11-17,male - Veteran Menn over 50,Leiv Jørund Myhre,89,40,0,0,70,0,0,40,70,110
-Tønsberg-Kam. Seriestevne,2023-11-17,female - Senior Kvinner,Mia Mundal,76,-70,70,75,100,105,0,75,105,180
-Tønsberg-Kam. Seriestevne,2023-11-17,male - Ungdom Menn,René Myhre,73,40,45,50,70,75,80,50,80,130
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2023-11-17,female - Ungdom Kvinner 64kg,Elnaz Tajik,0,22,25,27,33,35,37,27,37,64,0,Tønsberg-Kam.,Ungdom Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-11-17,male - Ungdom Menn 96kg,Even R. Kaasa,0,55,58,-60,80,83,0,58,83,141,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-11-17,male - Veteran Menn over 40 109kg,Klaus Halbakken,0,75,80,-83,85,90,93,80,93,173,0,Tønsberg-Kam.,Veteran Menn over 40,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-11-17,male - Veteran Menn over 50 89kg,Leiv Jørund Myhre,0,40,0,0,70,0,0,40,70,110,0,Tønsberg-Kam.,Veteran Menn over 50,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-11-17,female - Senior Kvinner 76kg,Mia Mundal,0,-70,70,75,100,105,0,75,105,180,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-11-17,male - Ungdom Menn 73kg,René Myhre,0,40,45,50,70,75,80,50,80,130,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg

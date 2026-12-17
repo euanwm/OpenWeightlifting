@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Copenhagen Weightlifting Cup (CWC),2009-01-17,male 77 kg,Hrannar Gudmundsson,75.5,91.0,95.0,97.0,118.0,123.0,-127.0,97.0,123.0,220.0,23,ARM,U23
+Copenhagen Weightlifting Cup (CWC),2009-01-17,male 85 kg,Erlendur Helgi Jóhannesson,81.1,80.0,86.0,-91.0,100.0,105.0,-108.0,86.0,105.0,191.0,18,ARM,U20
+Copenhagen Weightlifting Cup (CWC),2009-01-17,male 105+ kg,Gísli Kristjánsson,113.2,-135.0,-138.0,138.0,155.0,160.0,-165.0,138.0,160.0,298.0,45,ARM,M45

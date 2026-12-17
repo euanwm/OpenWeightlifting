@@ -1,6 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Klubbmesterskap,2023-04-29,female - Senior Kvinner,Ida Regine Thorstensen,81,66,70,74,83,87,91,74,91,165
-Nidelv IL Klubbmesterskap,2023-04-29,male - Veteran Menn over 50,Jonny Block,89,80,85,87,95,100,106,87,106,193
-Nidelv IL Klubbmesterskap,2023-04-29,female - Junior Kvinner,Marte Walseth,76,57,60,63,70,73,-75,63,73,136
-Nidelv IL Klubbmesterskap,2023-04-29,male - Veteran Menn over 45,Trond Viggo Pettersen,102,45,50,55,75,80,-82,55,80,135
-Nidelv IL Klubbmesterskap,2023-04-29,female - Veteran Kvinner over 40,Lill-Beate Søttar Unhjem,87,35,-38,38,45,48,-50,38,48,86
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Klubbmesterskap,2023-04-29,female - Senior Kvinner 81kg,Ida Regine Thorstensen,0,66,70,74,83,87,91,74,91,165,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Veteran Menn over 50 89kg,Jonny Block,0,80,85,87,95,100,106,87,106,193,0,Nidelv IL,Veteran Menn over 50,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,female - Junior Kvinner 76kg,Marte Walseth,0,57,60,63,70,73,-75,63,73,136,0,Nidelv IL,Junior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Veteran Menn over 45 102kg,Trond Viggo Pettersen,0,45,50,55,75,80,-82,55,80,135,0,Nidelv IL,Veteran Menn over 45,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,female - Veteran Kvinner over 40 87kg,Lill-Beate Søttar Unhjem,0,35,-38,38,45,48,-50,38,48,86,0,Nidelv IL,Veteran Kvinner over 40,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Junior Menn 96kg,William Stormoen,0,-85,85,-90,110,115,-120,85,115,200,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Ungdom Menn 73kg,Henrik Kjeldsberg,0,55,60,-62,65,70,-72,60,70,130,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Senior Menn 102kg,Oskar Emil Wavold,0,100,105,-110,116,120,125,105,125,230,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Senior Menn 81kg,Elijah Nhat Hoang,0,75,80,0,100,0,0,80,100,180,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Ungdom Menn 81kg,Ruben Bjerkan,0,83,87,-90,100,105,-108,87,105,192,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Ungdom Menn 81kg,Sondre Fredriksen,0,43,46,48,54,57,60,48,60,108,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2023-04-29,male - Senior Menn 81kg,Tor Erik Grimen,0,86,90,-93,106,109,110,90,110,200,0,Nidelv IL,Senior Menn,Tempebanen

@@ -1,4 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2024-03-30,female - Veteran Kvinner over 45,Andrea Wensberg,71,33,35,-38,50,52,-54,35,52,87
-Stavanger AK Seriestevne,2024-03-30,female - Veteran Kvinner over 50,Jorunn Alvilde Meling,64,25,-27,-28,30,-35,35,25,35,60
-Stavanger AK Seriestevne,2024-03-30,female - Ungdom Kvinner,Mia Wensberg,64,33,35,38,50,52,-54,38,52,90
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2024-03-30,female - Veteran Kvinner over 45 71kg,Andrea Wensberg,0,33,35,-38,50,52,-54,35,52,87,0,Stavanger AK,Veteran Kvinner over 45,Siddishallen
+Stavanger AK Seriestevne,2024-03-30,female - Veteran Kvinner over 50 64kg,Jorunn Alvilde Meling,0,25,-27,-28,30,-35,35,25,35,60,0,Stavanger AK,Veteran Kvinner over 50,Siddishallen
+Stavanger AK Seriestevne,2024-03-30,female - Ungdom Kvinner 64kg,Mia Wensberg,0,33,35,38,50,52,-54,38,52,90,0,Stavanger AK,Ungdom Kvinner,Siddishallen
+Stavanger AK Seriestevne,2024-03-30,male - Veteran Menn over 45 102kg,Juraj Szigeti,0,91,94,-98,109,-115,-117,94,109,203,0,Stavanger AK,Veteran Menn over 45,Siddishallen
+Stavanger AK Seriestevne,2024-03-30,male - Senior Menn 96kg,Lars Espedal,0,-98,-98,-98,0,0,0,0.0,0.0,0.0,0,AK Bjørgvin,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2024-03-30,male - Veteran Menn over 40 89kg,Edvin Eimstad Riisem,0,82,85,87,105,108,-111,87,108,195,0,Stavanger AK,Veteran Menn over 40,Siddishallen
+Stavanger AK Seriestevne,2024-03-30,male - Veteran Menn over 35 102kg,Tor Faafeng,0,100,103,105,114,119,122,105,122,227,0,Stavanger AK,Veteran Menn over 35,Siddishallen
+Stavanger AK Seriestevne,2024-03-30,male - Senior Menn 89kg,Sajjid Zeynolabedini,0,80,85,-90,110,115,120,85,120,205,0,Stavanger AK,Senior Menn,Siddishallen

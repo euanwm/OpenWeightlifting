@@ -1,4 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2023-06-18,male - Veteran Menn over 40,Kristian Lauknes,999,48,-53,53,63,67,72,53,72,125
-Tromsø AK Seriestevne,2023-06-18,male - Veteran Menn over 50,Ståle Eriksen,67,73,-76,76,87,90,-94,76,90,166
-Tromsø AK Seriestevne,2023-06-18,male - Senior Menn,Thomas Nilsen,89,49,52,-55,70,72,74,52,74,126
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2023-06-18,male - Veteran Menn over 40 +109kg,Kristian Lauknes,0,48,-53,53,63,67,72,53,72,125,0,Tromsø AK,Veteran Menn over 40,klubblokalet
+Tromsø AK Seriestevne,2023-06-18,male - Veteran Menn over 50 67kg,Ståle Eriksen,0,73,-76,76,87,90,-94,76,90,166,0,Alta AK,Veteran Menn over 50,klubblokalet
+Tromsø AK Seriestevne,2023-06-18,male - Senior Menn 89kg,Thomas Nilsen,0,49,52,-55,70,72,74,52,74,126,0,Tromsø AK,Senior Menn,klubblokalet
+Tromsø AK Seriestevne,2023-06-18,female - Ungdom Kvinner +81kg,Hedda Øverli,0,57,-60,62,-78,80,83,62,83,145,0,Tromsø AK,Ungdom Kvinner,klubblokalet
+Tromsø AK Seriestevne,2023-06-18,female - Veteran Kvinner over 45 87kg,Ingvild Bratterud,0,48,52,-55,64,68,71,52,71,123,0,Tromsø AK,Veteran Kvinner over 45,klubblokalet
+Tromsø AK Seriestevne,2023-06-18,female - Veteran Kvinner over 40 87kg,Vibeke Aune,0,35,-38,38,55,58,60,38,60,98,0,Tromsø AK,Veteran Kvinner over 40,klubblokalet

@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2023-10-29,female - Ungdom Kvinner,Anna Siqveland,40,12,14,16,16,18,20,16,20,36
-Vigrestad IK Seriestevne,2023-10-29,female - Ungdom Kvinner,Ingrid Emilie Haugland,40,19,21,-23,20,22,25,21,25,46
-Vigrestad IK Seriestevne,2023-10-29,male - Ungdom Menn,Nawat Mangmee,81,-70,-70,70,-85,85,-90,70,85,155
-Vigrestad IK Seriestevne,2023-10-29,female - Ungdom Kvinner,Nora Kristin Haugland,55,34,36,37,38,41,-44,37,41,78
-Vigrestad IK Seriestevne,2023-10-29,male - Ungdom Menn,Oliver Andre Håland Stokkeland,998,40,45,-48,50,-55,55,45,55,100
-Vigrestad IK Seriestevne,2023-10-29,male - Ungdom Menn,Ruben Skjørestad,55,37,40,-43,47,50,52,40,52,92
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2023-10-29,female - Ungdom Kvinner 40kg,Anna Siqveland,0,12,14,16,16,18,20,16,20,36,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-10-29,female - Ungdom Kvinner 40kg,Ingrid Emilie Haugland,0,19,21,-23,20,22,25,21,25,46,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-10-29,female - Ungdom Kvinner 55kg,Nora Kristin Haugland,0,34,36,37,38,41,-44,37,41,78,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-10-29,male - Ungdom Menn +102kg,Oliver Andre Håland Stokkeland,0,40,45,-48,50,-55,55,45,55,100,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-10-29,male - Ungdom Menn 81kg,Nawat Mangmee,0,-70,-70,70,-85,85,-90,70,85,155,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-10-29,male - Ungdom Menn 55kg,Ruben Skjørestad,0,37,40,-43,47,50,52,40,52,92,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

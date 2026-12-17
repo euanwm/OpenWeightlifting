@@ -1,0 +1,64 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg Cup,2006-10-07,male -56kg,Kim André Carlsen,53.2,40.0,47.0,52.0,60.0,65.0,-68.0,52.0,65.0,117.0,15,AK Bjørgvin
+Aalborg Cup,2006-10-07,male -56kg,Tommy Hodne,54.2,48.0,51.0,53.0,60.0,63.0,-65.0,53.0,63.0,116.0,14,Voll IL
+Aalborg Cup,2006-10-07,male -56kg,Noraldin Nia,53.7,40.0,45.0,-47.0,55.0,-60.0,60.0,45.0,60.0,105.0,15,Stavanger VK
+Aalborg Cup,2006-10-07,male -56kg,Kristian Helleren,55.9,44.0,-46.0,-46.0,53.0,55.0,57.0,44.0,57.0,101.0,13,Vigrestad IK
+Aalborg Cup,2006-10-07,male -56kg,Gareth Riakely,43.1,40.0,-45.0,45.0,-50.0,50.0,55.0,45.0,55.0,100.0,15,KilWinning
+Aalborg Cup,2006-10-07,male -56kg,Mikkel Dolmeyer,51.7,35.0,38.0,-41.0,46.0,50.0,52.0,38.0,52.0,90.0,13,AK Viking
+Aalborg Cup,2006-10-07,male -56kg,Andreas Appelt,53.5,35.0,38.0,-41.0,46.0,50.0,52.0,38.0,52.0,90.0,12,AK Viking
+Aalborg Cup,2006-10-07,male -56kg,Andre Halberg,48.7,-30.0,30.0,32.0,40.0,45.0,49.0,32.0,49.0,81.0,12,AK Viking
+Aalborg Cup,2006-10-07,male -56kg,Kasper Hansen,45.4,35.0,-38.0,-38.0,39.0,41.0,43.0,35.0,43.0,78.0,11,AK Viking
+Aalborg Cup,2006-10-07,male -56kg,Oskar Petersen,49.9,-27.0,27.0,31.0,39.0,43.0,45.0,31.0,45.0,76.0,12,IK 99
+Aalborg Cup,2006-10-07,male -56kg,Thomas Eide,40.0,30.0,32.0,-34.0,37.0,40.0,43.0,32.0,43.0,75.0,14,Stavanger VK
+Aalborg Cup,2006-10-07,male -56kg,Glenn Henning Salte,40.1,30.0,32.0,34.0,39.0,41.0,-43.0,34.0,41.0,75.0,13,Vigrestad IK
+Aalborg Cup,2006-10-07,male -56kg,Shimal Ado,37.2,22.0,25.0,27.0,35.0,38.0,40.0,27.0,40.0,67.0,12,AK Viking
+Aalborg Cup,2006-10-07,male -62kg,Lasse Lessel Larsen,62.0,60.0,65.0,-70.0,85.0,-93.0,93.0,65.0,93.0,158.0,16,IK 99
+Aalborg Cup,2006-10-07,male -62kg,Halvor Hodne,61.6,38.0,40.0,42.0,45.0,48.0,50.0,42.0,50.0,92.0,14,Voll IL
+Aalborg Cup,2006-10-07,male -69kg,Mark Lessel Nielsen,68.4,-90.0,90.0,97.0,110.0,116.0,120.0,97.0,120.0,217.0,18,IK 99
+Aalborg Cup,2006-10-07,male -69kg,Jonas Glad,68.0,65.0,-70.0,70.0,75.0,80.0,85.0,70.0,85.0,155.0,15,AK Viking
+Aalborg Cup,2006-10-07,male -69kg,Jerry Andersen,64.1,64.0,68.0,-72.0,80.0,85.0,-89.0,68.0,85.0,153.0,19,AK Viking
+Aalborg Cup,2006-10-07,male -69kg,Stefan Lykke,62.2,55.0,-60.0,-60.0,67.0,72.0,77.0,55.0,77.0,132.0,16,Lillerød Vægtløfter Klub
+Aalborg Cup,2006-10-07,male -69kg,Chris Jackson,63.0,55.0,60.0,-62.0,65.0,70.0,72.0,60.0,72.0,132.0,16,KilWinning
+Aalborg Cup,2006-10-07,male -69kg,Elias Grindheim,65.4,50.0,-55.0,55.0,65.0,71.0,74.0,55.0,74.0,129.0,15,Stavanger VK
+Aalborg Cup,2006-10-07,male -69kg,Lars Ole Reve,67.5,43.0,46.0,-49.0,56.0,58.0,60.0,46.0,60.0,106.0,14,Voll IL
+Aalborg Cup,2006-10-07,male -77kg,Daniel Bærentsen,71.7,-115.0,117.0,-123.0,138.0,145.0,-0.0,117.0,145.0,262.0,25,AK Jyden
+Aalborg Cup,2006-10-07,male -77kg,Runar Stikkholmen,74.3,105.0,110.0,-113.0,127.0,-132.0,132.0,110.0,132.0,242.0,17,AK Bjørgvin
+Aalborg Cup,2006-10-07,male -77kg,Uffe Vilhelmsen,76.4,95.0,-100.0,-100.0,-120.0,120.0,-125.0,95.0,120.0,215.0,32,VK Herkules
+Aalborg Cup,2006-10-07,male -77kg,Henrik Jensen,70.7,85.0,92.0,95.0,110.0,115.0,-120.0,95.0,115.0,210.0,22,Ålholm IF
+Aalborg Cup,2006-10-07,male -77kg,Martin Baltzer Hansen,74.0,85.0,90.0,93.0,100.0,105.0,110.0,93.0,110.0,203.0,25,Ålholm IF
+Aalborg Cup,2006-10-07,male -77kg,Thomas Christensen,71.5,70.0,75.0,80.0,85.0,90.0,-95.0,80.0,90.0,170.0,18,Bagsværd VK
+Aalborg Cup,2006-10-07,male -77kg,Nikolai Hansen,73.6,68.0,71.0,74.0,85.0,88.0,90.0,74.0,90.0,164.0,16,AK Viking
+Aalborg Cup,2006-10-07,male -77kg,Allan Schmidt,73.5,64.0,67.0,-71.0,80.0,85.0,-90.0,67.0,85.0,152.0,42,VK 49
+Aalborg Cup,2006-10-07,male -77kg,Erik M. Birkeland,70.2,60.0,-65.0,65.0,75.0,80.0,85.0,65.0,85.0,150.0,15,Stavanger VK
+Aalborg Cup,2006-10-07,male -85kg,Niels Jacobsen,85.0,97.0,101.0,-105.0,130.0,135.0,137.0,101.0,137.0,238.0,46,AK Jyden
+Aalborg Cup,2006-10-07,male -85kg,Ian Robertson,82.8,95.0,100.0,102.0,120.0,126.0,-131.0,102.0,126.0,228.0,36,Pitlochry
+Aalborg Cup,2006-10-07,male -85kg,Tor Erik Rasmussen,78.7,80.0,-85.0,-85.0,100.0,105.0,-0.0,80.0,105.0,185.0,20,Stavanger VK
+Aalborg Cup,2006-10-07,male -85kg,Jørn Peter Rasmussen,83.0,-70.0,70.0,75.0,90.0,95.0,100.0,75.0,100.0,175.0,18,Stavanger VK
+Aalborg Cup,2006-10-07,male -85kg,Michael Andersen,80.7,70.0,-74.0,-76.0,-93.0,93.0,100.0,70.0,100.0,170.0,19,AK Viking
+Aalborg Cup,2006-10-07,male -94           kg,Peter Banke,91.8,90.0,-100.0,105.0,150.0,160.0,170.0,105.0,170.0,275.0,37,VK 49
+Aalborg Cup,2006-10-07,male -94           kg,Lasse Møller,89.9,115.0,-120.0,122.0,-145.0,145.0,150.0,122.0,150.0,272.0,24,Ålholm IF
+Aalborg Cup,2006-10-07,male -94           kg,Martin Hatle,92.9,115.0,119.0,122.0,130.0,133.0,136.0,122.0,136.0,258.0,29,Hitra VK
+Aalborg Cup,2006-10-07,male -94           kg,Colin Campbell,93.3,105.0,-110.0,-110.0,137.0,145.0,-148.0,105.0,145.0,250.0,36,Glasgow
+Aalborg Cup,2006-10-07,male -94           kg,Mikkel Andersen,93.4,108.0,112.0,-115.0,128.0,133.0,136.0,112.0,136.0,248.0,17,AK Viking
+Aalborg Cup,2006-10-07,male -94           kg,Paw Møller,93.9,-95.0,-98.0,98.0,105.0,112.0,119.0,98.0,119.0,217.0,16,Lillerød Vægtløfter Klub
+Aalborg Cup,2006-10-07,male -94           kg,Michael Nyborg,93.4,66.0,-71.0,71.0,78.0,83.0,-85.0,71.0,83.0,154.0,14,AK Jyden
+Aalborg Cup,2006-10-07,male -105          kg,Jan Nissen,95.5,117.0,125.0,130.0,145.0,-153.0,155.0,130.0,155.0,285.0,33,Ålholm IF
+Aalborg Cup,2006-10-07,male -105          kg,Kim Eirik Jonassen,94.9,107.0,112.0,117.0,137.0,142.0,-150.0,117.0,142.0,259.0,16,Stavanger VK
+Aalborg Cup,2006-10-07,male -105          kg,Ove Hordnes,102.4,105.0,-110.0,111.0,135.0,-140.0,-142.0,111.0,135.0,246.0,17,AK Bjørgvin
+Aalborg Cup,2006-10-07,male -105          kg,Paul Rae,95.0,-100.0,105.0,-108.0,130.0,-136.0,136.0,105.0,136.0,241.0,30,Pitlochry
+Aalborg Cup,2006-10-07,male -105          kg,Michael Knudsen,98.8,100.0,-110.0,-110.0,120.0,125.0,-130.0,100.0,125.0,225.0,39,IK 99
+Aalborg Cup,2006-10-07,male -105          kg,Thomas Hjort,94.1,85.0,90.0,-96.0,115.0,-125.0,125.0,90.0,125.0,215.0,33,AK Viking
+Aalborg Cup,2006-10-07,male -105          kg,Erik Lau Kelner,95.2,80.0,85.0,95.0,100.0,105.0,-115.0,95.0,105.0,200.0,20,IK 99
+Aalborg Cup,2006-10-07,male +105kg,Børge Aadland,107.2,122.0,126.0,-129.0,175.0,-180.0,-180.0,126.0,175.0,301.0,30,AK Bjørgvin
+Aalborg Cup,2006-10-07,male +105kg,Markus P Hansen,111.3,125.0,-130.0,-136.0,147.0,157.0,-161.0,125.0,157.0,282.0,18,Bagsværd VK
+Aalborg Cup,2006-10-07,female -53           kg,Christina Trier Ejstrup,52.7,-50.0,50.0,53.0,65.0,69.0,-72.0,53.0,69.0,122.0,21,Bagsværd VK
+Aalborg Cup,2006-10-07,female -53           kg,Camilla Carlsen,49.9,50.0,53.0,54.0,62.0,65.0,67.0,54.0,67.0,121.0,18,AK Bjørgvin
+Aalborg Cup,2006-10-07,female -58           kg,Ingrid Teeuwen,53.4,42.0,-46.0,46.0,52.0,-56.0,-56.0,46.0,52.0,98.0,25,Wik Veldhoven
+Aalborg Cup,2006-10-07,female -58           kg,Lucie Larsen,56.0,-35.0,-35.0,35.0,-45.0,45.0,-50.0,35.0,45.0,80.0,14,AK Bjørgvin
+Aalborg Cup,2006-10-07,female -63           kg,Mette Brynjolf Jepsen,61.9,57.0,60.0,-63.0,73.0,77.0,82.0,60.0,82.0,142.0,36,IK 99
+Aalborg Cup,2006-10-07,female -69           kg,Anja Evelin Jordalen,67.7,73.0,78.0,80.0,94.0,100.0,-102.0,80.0,100.0,180.0,18,AK Bjørgvin
+Aalborg Cup,2006-10-07,female -69           kg,Signe Refsgaard Bech,64.5,-55.0,55.0,59.0,65.0,70.0,-74.0,59.0,70.0,129.0,26,IK 99
+Aalborg Cup,2006-10-07,female -69           kg,Ingrid Voll,64.7,28.0,30.0,33.0,37.0,-40.0,-40.0,33.0,37.0,70.0,13,Vigrestad IK
+Aalborg Cup,2006-10-07,female -69           kg,Hege Herikstad,68.0,27.0,29.0,31.0,36.0,38.0,39.0,31.0,39.0,70.0,13,Vigrestad IK
+Aalborg Cup,2006-10-07,female +75kg,Ramona Wolther,100.0,50.0,-55.0,55.0,65.0,-70.0,-73.0,55.0,65.0,120.0,27,VK Herkules
+Aalborg Cup,2006-10-07,female +75kg,Dorthe Salin Lauridsen,115.3,45.0,50.0,52.0,55.0,61.0,-67.0,52.0,61.0,113.0,36,IK 99

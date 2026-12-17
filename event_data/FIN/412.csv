@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Tampereen Sisun jv-kilpailut,2015-05-08,female 48,Hollmérus Elisabet,35.0,15.0,0,0,17.0,0,0,15.0,17.0,32.0,10,TaSi,jv
+Tampereen Sisun jv-kilpailut,2015-05-08,male 56,Hollmérus Jean,29.0,13.0,0,0,15.0,0,0,13.0,15.0,28.0,7,TaSi,jv
+Tampereen Sisun jv-kilpailut,2015-05-08,male 62,Oksanen Matti,58.0,30.0,0,0,32.0,0,0,30.0,32.0,62.0,75,TaSi,jv
+Tampereen Sisun jv-kilpailut,2015-05-08,male 85,Kannasoja Kalevi,81.0,105.0,0,0,120.0,0,0,105.0,120.0,225.0,58,TaSi,jv
+Tampereen Sisun jv-kilpailut,2015-05-08,male 105,Kattilakoski Olli,102.0,80.0,0,0,95.0,0,0,80.0,95.0,175.0,23,TaSi,jv

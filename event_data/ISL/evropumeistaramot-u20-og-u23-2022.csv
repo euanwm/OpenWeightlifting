@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Giulia Miserendino,70.55,100.0,-105.0,106.0,115.0,120.0,-125.0,106.0,120.0,226.0,20,ITA,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Monika Marach,68.9,95.0,100.0,-104.0,114.0,-117.0,-117.0,100.0,114.0,214.0,18,POL,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Aysel Ozkan,69.55,-94.0,-94.0,94.0,112.0,115.0,-117.0,94.0,115.0,209.0,20,TUR,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Adelina Gabriela Trandac,69.75,85.0,89.0,91.0,107.0,111.0,-114.0,91.0,111.0,202.0,18,ROU,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Amalie Susann Horner,70.45,87.0,90.0,92.0,107.0,-111.0,-113.0,92.0,107.0,199.0,20,GER,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Dalit Kugel,70.15,-84.0,85.0,89.0,97.0,103.0,-106.0,89.0,103.0,192.0,20,ISR,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Elisa Sundas,69.96,82.0,-86.0,-88.0,-105.0,106.0,-112.0,82.0,106.0,188.0,20,ITA,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Erin Freil,70.5,-79.0,79.0,82.0,102.0,-105.0,105.0,82.0,105.0,187.0,18,GBR,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Úlfhildur Arna Unnarsdóttir,69.95,83.0,-87.0,-87.0,101.0,-104.0,-105.0,83.0,101.0,184.0,17,ICE,U17
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Lena Raidel,68.45,72.0,75.0,78.0,90.0,-94.0,95.0,78.0,95.0,173.0,18,AUT,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Mona Saar,70.5,67.0,71.0,74.0,83.0,87.0,-89.0,74.0,87.0,161.0,20,EST,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Kamela Koci,70.75,57.0,60.0,-65.0,62.0,66.0,-70.0,60.0,66.0,126.0,17,ALB,U17
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Victoria Steiner,70.7,82.0,-85.0,-85.0,-102.0,-105.0,-105.0,82.0,0.0,0.0,19,AUT,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Janette Ylisoini,70.25,86.0,-89.0,-90.0,-110.0,-111.0,-111.0,86.0,0.0,0.0,16,FIN,U17
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Suren Grigoryan,88.8,153.0,155.0,-158.0,185.0,-190.0,0.0,155.0,185.0,340.0,19,ARM,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Ulas Can Kurnaz,88.75,150.0,-154.0,155.0,184.0,-186.0,-190.0,155.0,184.0,339.0,20,TUR,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Hakan Sukru Kurnaz,88.1,157.0,-162.0,-162.0,180.0,-185.0,-185.0,157.0,180.0,337.0,18,TUR,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Manuchar Gogokhia,88.3,146.0,151.0,154.0,175.0,181.0,-185.0,154.0,181.0,335.0,20,GEO,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Gevorg Ghahramanyan,88.75,140.0,-145.0,-145.0,-185.0,185.0,-187.0,140.0,185.0,325.0,20,ARM,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Stefano Cataldi,88.25,135.0,140.0,-145.0,168.0,173.0,177.0,140.0,177.0,317.0,19,GBR,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Sergio Fernandez Velasco,86.6,-143.0,143.0,-147.0,-171.0,171.0,-176.0,143.0,171.0,314.0,19,ESP,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Patryk Baranski,88.05,137.0,141.0,-143.0,165.0,-170.0,171.0,141.0,171.0,312.0,18,POL,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Brynjar Logi Halldórsson,87.55,129.0,132.0,135.0,151.0,156.0,-161.0,135.0,156.0,291.0,20,ICE,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Ilja Sokolovs,86.95,120.0,-125.0,125.0,150.0,-155.0,-156.0,125.0,150.0,275.0,20,LAT,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Emmanouil Damoulakis,83.35,-113.0,113.0,116.0,146.0,151.0,154.0,116.0,154.0,270.0,20,GRE,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Juuso Hartikainen,88.4,-117.0,117.0,-121.0,145.0,150.0,-158.0,117.0,150.0,267.0,20,FIN,U20
+Evrópumeistaramót U20 og U23,2022-10-31,male 89 kg,Victor Arvid Sundh,88.3,-127.0,-128.0,-129.0,150.0,-160.0,-160.0,0.0,150.0,0.0,19,SWE,U20
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Eygló Fanndal Sturludóttir,70.45,90.0,94.0,97.0,114.0,117.0,120.0,97.0,120.0,217.0,21,ICE,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Lara Dancz,70.05,90.0,93.0,95.0,107.0,-110.0,110.0,95.0,110.0,205.0,22,GER,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Vicky Graillot,64.95,89.0,-92.0,-93.0,114.0,-117.0,-117.0,89.0,114.0,203.0,22,FRA,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Sonja Bjelic,70.1,85.0,90.0,94.0,-103.0,-103.0,103.0,94.0,103.0,197.0,23,SRB,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Alice Glenna Aitchison,70.1,82.0,-85.0,85.0,107.0,110.0,-115.0,85.0,110.0,195.0,23,GBR,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Alina Kirychuk,70.15,84.0,86.0,-88.0,104.0,-108.0,-109.0,86.0,104.0,190.0,23,UKR,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Wilma Antfolk,69.75,-79.0,79.0,81.0,102.0,105.0,108.0,81.0,108.0,189.0,22,SWE,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Tinna Henriette Ringsaker,70.35,82.0,-85.0,-85.0,-100.0,-100.0,100.0,82.0,100.0,182.0,23,NOR,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Jiske Van Velzen,69.65,72.0,75.0,-78.0,-96.0,96.0,-103.0,75.0,96.0,171.0,22,HOL,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Ivona Gavran,71.0,80.0,-83.0,-84.0,90.0,-95.0,-95.0,80.0,90.0,170.0,23,CRO,U23
+Evrópumeistaramót U20 og U23,2022-10-31,female 71 kg,Emma Dungan,69.4,70.0,72.0,74.0,90.0,93.0,-96.0,74.0,93.0,167.0,23,IRL,U23

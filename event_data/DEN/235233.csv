@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Allan Schmidt,61.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,32,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Kim Thomsen,70.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,27,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Dennis Thomsen,69.0,85.0,0.0,0.0,102.5,0.0,0.0,85.0,102.5,187.5,21,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Martin Mikkelsen,70.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,19,AK Frem
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Bo Dokkedal,71.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,47,VK 49
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Rune Petersen,69.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,24,VK 49
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Stefan Borup,58.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,15,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Jesper Brandt,70.0,57.5,0.0,0.0,75.0,0.0,0.0,57.5,75.0,132.5,16,VK 49
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Leif Petersen,66.0,52.5,0.0,0.0,62.5,0.0,0.0,52.5,62.5,115.0,51,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Christian Brix,64.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,13,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Kasper Andreasen,54.0,35.0,0.0,0.0,50.0,0.0,0.0,35.0,50.0,85.0,14,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,male,Mads Christensen,63.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,12,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,female,Rikke Moosdorf,64.0,60.0,0.0,0.0,77.5,0.0,0.0,60.0,77.5,137.5,32,AK Jyden
+LIGATURN.1.DIV+2.DIV,1996-09-07,female,Annitta Henriksen,63.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,29,AK Heros
+LIGATURN.1.DIV+2.DIV,1996-09-07,female,Yvonne Jensen,58.0,30.0,0.0,0.0,45.0,0.0,0.0,30.0,45.0,75.0,29,AK Jyden

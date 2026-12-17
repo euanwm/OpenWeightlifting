@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Reykjavíkurmeistaramót,1987-12-27,female 67.5 kg,Íris Inga Grönfeldt,67.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,24,ARM,S
+Reykjavíkurmeistaramót,1987-12-27,male 52 kg,Ingólfur Jónsson,52.0,35.0,0.0,0.0,35.0,0.0,0.0,35.0,35.0,70.0,0,ARM,
+Reykjavíkurmeistaramót,1987-12-27,male 56 kg,Birgir Eiríksson,56.0,40.5,0.0,0.0,45.0,0.0,0.0,40.5,45.0,85.5,13,ARM,U15
+Reykjavíkurmeistaramót,1987-12-27,male 60 kg,Þorkell Þórisson,60.0,80.0,0.0,0.0,90.0,0.0,0.0,80.0,90.0,170.0,24,ARM,S
+Reykjavíkurmeistaramót,1987-12-27,male 67.5 kg,Þorvaldur B. Rögnvaldsson,67.5,90.0,0.0,0.0,120.0,0.0,0.0,90.0,120.0,210.0,25,KR,S
+Reykjavíkurmeistaramót,1987-12-27,male 75 kg,Leifur Björnsson,75.0,82.5,0.0,0.0,97.5,0.0,0.0,82.5,97.5,180.0,26,ARM,S
+Reykjavíkurmeistaramót,1987-12-27,male 82.5 kg,Þorsteinn Leifsson,82.5,105.0,0.0,0.0,150.0,0.0,0.0,105.0,150.0,255.0,26,KR,S
+Reykjavíkurmeistaramót,1987-12-27,male 90 kg,Guðmundur Sigurðsson,90.0,122.5,0.0,0.0,155.0,0.0,0.0,122.5,155.0,277.5,41,ARM,M40
+Reykjavíkurmeistaramót,1987-12-27,male 100 kg,Guðmundur Helgi Helgason,100.0,155.0,0.0,0.0,195.0,0.0,0.0,155.0,195.0,350.0,26,KR,S
+Reykjavíkurmeistaramót,1987-12-27,male 110+ kg,Valbjörn Jónsson,110.1,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,27,ARM,S

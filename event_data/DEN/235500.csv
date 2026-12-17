@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM-SENIOR,2002-02-23,male,Henrik Nobel,109.0,150.0,0.0,0.0,170.0,0.0,0.0,150.0,170.0,320.0,28,AK Gotha
+DM-SENIOR,2002-02-23,male,Peter Banke,91.0,130.0,0.0,0.0,165.0,0.0,0.0,130.0,165.0,295.0,32,VK 49
+DM-SENIOR,2002-02-23,male,Hans Jørgensen,85.0,120.0,0.0,0.0,162.5,0.0,0.0,120.0,162.5,282.5,41,Ålholm IF
+DM-SENIOR,2002-02-23,male,Henrik Herr,103.0,132.5,0.0,0.0,170.0,0.0,0.0,132.5,170.0,302.5,36,AK Viking
+DM-SENIOR,2002-02-23,male,Jan Nissen,95.0,130.0,0.0,0.0,157.5,0.0,0.0,130.0,157.5,287.5,28,Ålholm IF
+DM-SENIOR,2002-02-23,male,Niels Jacobsen,76.0,110.0,0.0,0.0,135.0,0.0,0.0,110.0,135.0,245.0,42,AK Jyden
+DM-SENIOR,2002-02-23,male,Sonny Hartmann,68.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,33,AK Odin
+DM-SENIOR,2002-02-23,male,Dennis Thomsen,77.0,112.5,0.0,0.0,125.0,0.0,0.0,112.5,125.0,237.5,26,AK Jyden
+DM-SENIOR,2002-02-23,male,Mads Henriksen,83.0,115.0,0.0,0.0,127.5,0.0,0.0,115.0,127.5,242.5,19,AK Jyden
+DM-SENIOR,2002-02-23,male,Jesper Bojsen,91.0,112.5,0.0,0.0,135.0,0.0,0.0,112.5,135.0,247.5,17,VK 49
+DM-SENIOR,2002-02-23,male,Kristian Kofod,76.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,18,Bagsværd VK
+DM-SENIOR,2002-02-23,male,David Troelsen,81.0,102.5,0.0,0.0,127.5,0.0,0.0,102.5,127.5,230.0,24,AK Gotha
+DM-SENIOR,2002-02-23,male,Lasse Møller,84.0,100.0,0.0,0.0,132.5,0.0,0.0,100.0,132.5,232.5,19,Ålholm IF
+DM-SENIOR,2002-02-23,male,Alex Engell Thomsen,76.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,18,HG Vægtløftning/Styrkeløft
+DM-SENIOR,2002-02-23,male,Henrik Eriksen,76.0,90.0,0.0,0.0,120.0,0.0,0.0,90.0,120.0,210.0,28,VK 49
+DM-SENIOR,2002-02-23,male,Danny Petersen,86.0,102.5,0.0,0.0,120.0,0.0,0.0,102.5,120.0,222.5,22,AK Atlas
+DM-SENIOR,2002-02-23,male,Gordon Lund,91.0,107.5,0.0,0.0,120.0,0.0,0.0,107.5,120.0,227.5,35,AK Gotha
+DM-SENIOR,2002-02-23,male,Jan Toft,68.0,90.0,0.0,0.0,105.0,0.0,0.0,90.0,105.0,195.0,32,Bagsværd VK
+DM-SENIOR,2002-02-23,male,Anders Knudsen,68.0,77.5,0.0,0.0,110.0,0.0,0.0,77.5,110.0,187.5,19,VK 49
+DM-SENIOR,2002-02-23,male,Thomas Ravn,101.0,97.5,0.0,0.0,120.0,0.0,0.0,97.5,120.0,217.5,27,VK Esbern Snare
+DM-SENIOR,2002-02-23,male,Tom O. Jensen,109.0,102.5,0.0,0.0,120.0,0.0,0.0,102.5,120.0,222.5,42,VK 49
+DM-SENIOR,2002-02-23,male,Alexey Boubnov,69.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,17,IK 99
+DM-SENIOR,2002-02-23,male,Lasse Andersen,61.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,18,AK Jyden
+DM-SENIOR,2002-02-23,male,Magnus Rasmussen,76.0,82.5,0.0,0.0,95.0,0.0,0.0,82.5,95.0,177.5,17,HG Vægtløftning/Styrkeløft
+DM-SENIOR,2002-02-23,male,Bjørn Nielsen,106.0,87.5,0.0,0.0,112.5,0.0,0.0,87.5,112.5,200.0,43,Roskilde AK
+DM-SENIOR,2002-02-23,male,Lars Bojsen,61.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,14,VK 49
+DM-SENIOR,2002-02-23,male,Mikkel Andersen,54.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,13,AK Viking
+DM-SENIOR,2002-02-23,male,Nicolai Grue Nymark,51.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,13,AK Jyden
+DM-SENIOR,2002-02-23,male,Jerry Andersen,47.0,30.0,0.0,0.0,45.0,0.0,0.0,30.0,45.0,75.0,14,AK Viking
+DM-SENIOR,2002-02-23,male,Martin Faber,81.0,97.5,0.0,0.0,0.0,0.0,0.0,97.5,0.0,0.0,30,Ålholm IF
+DM-SENIOR,2002-02-23,male,Bjarne B. Petersen,75.0,72.5,0.0,0.0,0.0,0.0,0.0,72.5,0.0,0.0,53,Roskilde AK

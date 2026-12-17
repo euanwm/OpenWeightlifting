@@ -1,0 +1,46 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B-DM 2020,2020-02-01,male -55kg,David Styrmisson,46.2,27.0,31.0,35.0,35.0,41.0,45.0,35.0,45.0,80.0,14,VK 49
+B-DM 2020,2020-02-01,male -55kg,Christian Jensen,41.6,25.0,30.0,33.0,32.0,37.0,41.0,33.0,41.0,74.0,13,VK 49
+B-DM 2020,2020-02-01,male -73kg,Nicolai Hermann Rasmussen,71.7,-60.0,62.0,-65.0,-90.0,90.0,-93.0,62.0,90.0,152.0,24,Aalborg VLF
+B-DM 2020,2020-02-01,male -73kg,Matti Ørnkow,68.4,32.0,36.0,-40.0,42.0,46.0,-50.0,36.0,46.0,82.0,24,Sportshøjskolen
+B-DM 2020,2020-02-01,male -81kg,Marco Pedersen,76.9,103.0,107.0,110.0,130.0,-135.0,135.0,110.0,135.0,245.0,20,IK 99
+B-DM 2020,2020-02-01,male -81kg,Marcus Traber,80.8,85.0,92.0,100.0,115.0,122.0,-130.0,100.0,122.0,222.0,18,VK Esbern Snare
+B-DM 2020,2020-02-01,male -81kg,Martin Bjerrum,79.9,-85.0,85.0,90.0,120.0,123.0,126.0,90.0,126.0,216.0,26,AK Jyden
+B-DM 2020,2020-02-01,male -81kg,Mikkel Frank,75.1,80.0,85.0,92.0,105.0,113.0,116.0,92.0,116.0,208.0,23,VK 49
+B-DM 2020,2020-02-01,male -81kg,Kevin Nielsen,80.1,-88.0,88.0,92.0,-115.0,-115.0,115.0,92.0,115.0,207.0,20,AK Jyden
+B-DM 2020,2020-02-01,male -81kg,Allain Mwiseneza,80.1,85.0,90.0,-95.0,105.0,110.0,115.0,90.0,115.0,205.0,20,VK Esbern Snare
+B-DM 2020,2020-02-01,male -81kg,Ryan Sebastian Abbas,77.7,55.0,60.0,65.0,85.0,92.0,100.0,65.0,100.0,165.0,21,Århus Atlet Klub
+B-DM 2020,2020-02-01,male -81kg,Frederik Birk Poulsen,80.4,-60.0,60.0,66.0,75.0,85.0,-92.0,66.0,85.0,151.0,20,VK Heden
+B-DM 2020,2020-02-01,male -89kg,peder Ebeling,85.9,100.0,105.0,110.0,130.0,135.0,140.0,110.0,140.0,250.0,21,AK Atlas
+B-DM 2020,2020-02-01,male -89kg,Jannik Unger,86.9,88.0,94.0,-101.0,120.0,126.0,-132.0,94.0,126.0,220.0,24,Aalborg VLF
+B-DM 2020,2020-02-01,male -89kg,August Smidt,83.2,85.0,90.0,93.0,105.0,-110.0,-110.0,93.0,105.0,198.0,19,VK Esbern Snare
+B-DM 2020,2020-02-01,male -89kg,Hariesh Arulanantham,82.4,60.0,66.0,-71.0,93.0,97.0,101.0,66.0,101.0,167.0,25,Aalborg VLF
+B-DM 2020,2020-02-01,male -89kg,Ioannis Kanellopoulos,87.0,65.0,69.0,72.0,75.0,80.0,86.0,72.0,86.0,158.0,28,Bagsværd VK
+B-DM 2020,2020-02-01,male -96kg,Andreas Lindhardt Mogensen,89.3,90.0,95.0,100.0,130.0,135.0,138.0,100.0,138.0,238.0,21,Sportshøjskolen
+B-DM 2020,2020-02-01,male -96kg,Alexander Andersen,90.7,-95.0,95.0,-100.0,120.0,125.0,-128.0,95.0,125.0,220.0,26,Bagsværd VK
+B-DM 2020,2020-02-01,male -96kg,Magnus Pedersen,92.1,90.0,94.0,97.0,110.0,-115.0,-0.0,97.0,110.0,207.0,20,AK Jyden
+B-DM 2020,2020-02-01,male -96kg,Jonas Jensen,94.2,-87.0,87.0,-91.0,107.0,-112.0,-115.0,87.0,107.0,194.0,24,AK Jyden
+B-DM 2020,2020-02-01,male -102kg,Simon Zepernick,96.6,80.0,84.0,87.0,100.0,106.0,111.0,87.0,111.0,198.0,27,AK Jyden
+B-DM 2020,2020-02-01,male -109kg,Anders Laursen Rindom,104.6,-65.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,23,Århus Atlet Klub
+B-DM 2020,2020-02-01,male +109kg,Martin Minkwitz,113.7,115.0,-122.0,125.0,135.0,143.0,150.0,125.0,150.0,275.0,27,IK 99
+B-DM 2020,2020-02-01,male +109kg,Nicklas Brodersen,112.6,60.0,65.0,70.0,70.0,-75.0,77.0,70.0,77.0,147.0,24,Ringsted IF
+B-DM 2020,2020-02-01,female -55kg,Anna Høj Nielsen,54.9,46.0,49.0,52.0,64.0,67.0,70.0,52.0,70.0,122.0,24,WL 8600
+B-DM 2020,2020-02-01,female -55kg,Sine Thordal,54.6,42.0,-45.0,45.0,62.0,65.0,-70.0,45.0,65.0,110.0,29,Aalborg VLF
+B-DM 2020,2020-02-01,female -59kg,Lenny Crisostomo Thusholt,58.3,53.0,-57.0,57.0,63.0,66.0,70.0,57.0,70.0,127.0,31,VK Kono
+B-DM 2020,2020-02-01,female -59kg,Julie Støttrup,58.9,35.0,38.0,-42.0,50.0,53.0,-56.0,38.0,53.0,91.0,19,AK Jyden
+B-DM 2020,2020-02-01,female -59kg,Liv Staun,56.5,-25.0,28.0,31.0,40.0,43.0,-47.0,31.0,43.0,74.0,14,Dannebrog lifters
+B-DM 2020,2020-02-01,female -64kg,Birgitte Poulsen,62.7,55.0,57.0,-59.0,67.0,70.0,73.0,57.0,73.0,130.0,23,AK Jyden
+B-DM 2020,2020-02-01,female -64kg,Helene Pihl Badsberg,63.0,-51.0,51.0,53.0,64.0,-67.0,-67.0,53.0,64.0,117.0,30,Sportshøjskolen
+B-DM 2020,2020-02-01,female -64kg,Sarah Stokvad,59.2,44.0,46.0,-50.0,55.0,59.0,62.0,46.0,62.0,108.0,20,Århus Styrke og Vægtløfter klub
+B-DM 2020,2020-02-01,female -64kg,Emma Knudsen,63.5,38.0,41.0,-46.0,53.0,-0.0,-0.0,41.0,53.0,94.0,20,AK Jyden
+B-DM 2020,2020-02-01,female -64kg,Alberte Norlyk,59.7,33.0,36.0,40.0,43.0,47.0,-51.0,40.0,47.0,87.0,17,Århus Atlet Klub
+B-DM 2020,2020-02-01,female -71kg,Stine Vangkilde,69.5,55.0,58.0,62.0,78.0,82.0,85.0,62.0,85.0,147.0,34,Hobro SVF
+B-DM 2020,2020-02-01,female -71kg,Maria Kristiansen,68.7,-49.0,49.0,-51.0,67.0,70.0,-73.0,49.0,70.0,119.0,30,AK Jyden
+B-DM 2020,2020-02-01,female -76kg,Caroline Barslund,73.5,59.0,62.0,-64.0,77.0,80.0,-83.0,62.0,80.0,142.0,26,AK Jyden
+B-DM 2020,2020-02-01,female -81kg,Veronika Storm,76.9,68.0,72.0,-75.0,86.0,90.0,93.0,72.0,93.0,165.0,21,AK Atlas
+B-DM 2020,2020-02-01,female -81kg,Malene Bjørnholdt Knudsen,80.8,60.0,64.0,67.0,78.0,-81.0,82.0,67.0,82.0,149.0,26,AK Jyden
+B-DM 2020,2020-02-01,female -81kg,Julie Wensien Andersen,79.9,50.0,53.0,57.0,60.0,63.0,-67.0,57.0,63.0,120.0,26,VK Kono
+B-DM 2020,2020-02-01,female -81kg,Lise Dokkedahl Christensen,78.5,40.0,43.0,45.0,50.0,53.0,56.0,45.0,56.0,101.0,27,VK Kono
+B-DM 2020,2020-02-01,female -87kg,Frederikke Emilie Bach,85.2,57.0,-61.0,63.0,75.0,78.0,80.0,63.0,80.0,143.0,23,CF North Vægtløftning
+B-DM 2020,2020-02-01,female +87kg,Diana Regitze Kjærulff,123.9,48.0,-51.0,51.0,58.0,63.0,-68.0,51.0,63.0,114.0,38,Dannebrog lifters
+B-DM 2020,2020-02-01,female +87kg,Julie Toft Petersen,89.9,40.0,45.0,48.0,55.0,60.0,-65.0,48.0,60.0,108.0,20,Sportshøjskolen

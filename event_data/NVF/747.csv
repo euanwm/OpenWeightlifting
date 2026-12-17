@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tysvær VK Seriestevne,2024-08-28,male - Junior Menn,Alexander Eide,109,-118,-122,122,140,-145,-145,122,140,262
-Tysvær VK Seriestevne,2024-08-28,male - Veteran Menn over 55,Dag Rønnevik,102,70,75,-78,95,101,105,75,105,180
-Tysvær VK Seriestevne,2024-08-28,male - Senior Menn,Maksym Marek Krueger,999,45,-48,50,50,57,-60,50,57,107
-Tysvær VK Seriestevne,2024-08-28,female - Ungdom Kvinner,Martine Nordal Hetland,64,23,26,-28,28,-32,-34,26,28,54
-Tysvær VK Seriestevne,2024-08-28,male - Ungdom Menn,Ove Berge Christiansen,998,58,63,65,80,85,-90,65,85,150
-Tysvær VK Seriestevne,2024-08-28,female - Junior Kvinner,Rina Tysse,64,42,44,-49,53,-56,-56,44,53,97
-Tysvær VK Seriestevne,2024-08-28,male - Ungdom Menn,Thomas Kongsvik Vihovde,49,19,22,-25,23,26,28,22,28,50
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Seriestevne,2024-08-28,male - Junior Menn 109kg,Alexander Eide,0,-118,-122,122,140,-145,-145,122,140,262,0,Haugesund VK,Junior Menn,Tysværtunet
+Tysvær VK Seriestevne,2024-08-28,male - Veteran Menn over 55 102kg,Dag Rønnevik,0,70,75,-78,95,101,105,75,105,180,0,Tysvær VK,Veteran Menn over 55,Tysværtunet
+Tysvær VK Seriestevne,2024-08-28,male - Senior Menn +109kg,Maksym Marek Krueger,0,45,-48,50,50,57,-60,50,57,107,0,Tysvær VK,Senior Menn,Tysværtunet
+Tysvær VK Seriestevne,2024-08-28,female - Ungdom Kvinner 64kg,Martine Nordal Hetland,0,23,26,-28,28,-32,-34,26,28,54,0,Tysvær VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2024-08-28,male - Ungdom Menn +102kg,Ove Berge Christiansen,0,58,63,65,80,85,-90,65,85,150,0,Tysvær VK,Ungdom Menn,Tysværtunet
+Tysvær VK Seriestevne,2024-08-28,female - Junior Kvinner 64kg,Rina Tysse,0,42,44,-49,53,-56,-56,44,53,97,0,Tysvær VK,Junior Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2024-08-28,male - Ungdom Menn 49kg,Thomas Kongsvik Vihovde,0,19,22,-25,23,26,28,22,28,50,0,Haugesund VK,Ungdom Menn,Tysværtunet

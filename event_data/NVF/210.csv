@@ -1,13 +1,62 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner,Amelia Mjølstad Khriss,59,59,-62,-63,78,81,-83,59,81,140
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner,Eline Mundal Melle,59,45,49,-52,55,59,62,49,62,111
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner,Hanna Maroofi,59,70,73,-75,85,88,92,73,92,165
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner,Heidi Nævdal,49,28,31,34,37,40,42,34,42,76
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner,Julie Dingstad,55,40,43,45,53,57,-60,45,57,102
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner,Lea B. Jensen,55,44,-48,-49,56,59,61,44,61,105
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner,Lisa Siqveland,55,27,30,-33,33,36,-40,30,36,66
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner,Rina Tysse,59,35,-38,38,42,-46,47,38,47,85
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner,Ronja Lenvik,55,70,72,-74,87,90,93,72,93,165
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner,Sandra Nævdal,59,70,-73,73,87,89,93,73,93,166
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner,Thea Emilie Hansen Gjørtz,55,30,33,35,39,42,45,35,45,80
-Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner,Vilma Kornelie Hetle,55,30,32,34,40,43,47,34,47,81
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 59kg,Sandra Nævdal,0,70,-73,73,87,89,93,73,93,166,0,AK Bjørgvin,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 55kg,Ronja Lenvik,0,70,72,-74,87,90,93,72,93,165,0,Hitra VK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 59kg,Rina Tysse,0,35,-38,38,42,-46,47,38,47,85,0,Tysvær VK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 55kg,Lisa Siqveland,0,27,30,-33,33,36,-40,30,36,66,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 55kg,Lea B. Jensen,0,44,-48,-49,56,59,61,44,61,105,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 55kg,Thea Emilie Hansen Gjørtz,0,30,33,35,39,42,45,35,45,80,0,Larvik AK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 49kg,Heidi Nævdal,0,28,31,34,37,40,42,34,42,76,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 55kg,Vilma Kornelie Hetle,0,30,32,34,40,43,47,34,47,81,0,Trondheim AK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 59kg,Amelia Mjølstad Khriss,0,59,-62,-63,78,81,-83,59,81,140,0,Christiania AK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 55kg,Julie Dingstad,0,40,43,45,53,57,-60,45,57,102,0,Spydeberg Atletene,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 59kg,Hanna Maroofi,0,70,73,-75,85,88,92,73,92,165,0,Christiania AK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 59kg,Eline Mundal Melle,0,45,49,-52,55,59,62,49,62,111,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 81kg,Nikolai K. Aadland,0,85,89,-93,107,-111,114,89,114,203,0,AK Bjørgvin,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 73kg,Rasmus Heggvik Aune,0,-103,103,106,-135,135,139,106,139,245,0,Hitra VK,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 73kg,Aksel Svorstøl,0,-83,83,-85,-103,103,-107,83,103,186,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 73kg,Stefan Rønnevik,0,-100,100,-105,112,120,-127,100,120,220,0,Tysvær VK,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 81kg,Ruben Bjerkan,0,78,83,86,100,104,-107,86,104,190,0,Nidelv IL,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 61kg,Erik Orasmäe,0,56,58,-60,68,71,-73,58,71,129,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 73kg,Brede Lesto,0,64,-66,66,83,86,-88,66,86,152,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 67kg,Noah Svanholm,0,64,67,-71,72,78,-84,67,78,145,0,Gjøvik AK,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 73kg,Olai Aamot,0,62,65,67,84,-87,-87,67,84,151,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 73kg,Sean Elliot Paudel,0,-61,-65,-65,0,0,0,0.0,0.0,0.0,0,Tysvær VK,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 61kg,Emil Viktor Sveum,0,70,76,-80,90,-96,96,76,96,172,0,Gjøvik AK,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 73kg,Erik A.F. Johansson,0,77,80,-83,95,99,-103,80,99,179,0,AK Bjørgvin,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 67kg,Tomack Sand,0,66,70,-73,86,90,95,70,95,165,0,Hitra VK,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 73kg,Rene Djupå,0,66,-69,-70,-80,80,-83,66,80,146,0,Hitra VK,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 71kg,Emma Vittring,0,68,-70,-70,-85,85,0,68,85,153,0,Tromsø AK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 64kg,Eline Høien,0,53,56,-58,-67,67,-73,56,67,123,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 71kg,Mariell Endestad Hellevang,0,59,62,-64,76,80,-83,62,80,142,0,Tambarskjelvar IL,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 64kg,Eline Svendsen,0,48,-53,54,57,62,-65,54,62,116,0,Tysvær VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 71kg,Edle Eik Litland,0,64,68,73,87,92,97,73,97,170,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 71kg,Malin Amundsen,0,-55,55,-59,-70,-70,70,55,70,125,0,AK Bjørgvin,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 64kg,Siv-Helene Haaland,0,38,40,41,-45,-45,45,41,45,86,0,Tysvær VK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 64kg,Sandra Amundsen,0,44,-47,47,55,58,-60,47,58,105,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 64kg,Camilla Skaftå,0,63,67,70,-75,75,80,70,80,150,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 71kg,Tuva Loodtz,0,70,72,74,90,95,-98,74,95,169,0,AK Bjørgvin,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 64kg,Alice Fossen,0,49,52,-55,-65,67,-70,52,67,119,0,Kvadraturen IK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 71kg,Mariell Hetlesæter Morken,0,-57,57,-60,75,-78,-78,57,75,132,0,Breimsbygda IL,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 96kg,Reinert Travieso Olsen,0,-85,-85,-88,0,0,0,0.0,0.0,0.0,0,Haugesund VK,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 89kg,Kristen Røyseth,0,-107,-107,107,-133,133,136,107,136,243,0,Tambarskjelvar IL,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 102kg,Alexander Eide,0,105,110,-115,-125,-125,125,110,125,235,0,Haugesund VK,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 109kg,Emil Strandskog,0,73,77,82,-95,95,100,82,100,182,0,Tønsberg-Kam.,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 89kg,Ulrik Lie-Haugen,0,82,86,90,102,107,112,90,112,202,0,Larvik AK,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 96kg,William A. Christiansen,0,100,-105,-105,125,-131,-131,100,125,225,0,Larvik AK,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 89kg,Adrian Skauge,0,88,92,-95,103,107,-110,92,107,199,0,Nidelv IL,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 96kg,Jakub Kudyba,0,-80,80,84,98,-102,102,84,102,186,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 89kg,Oliver Haugan,0,70,75,81,90,96,101,81,101,182,0,Tønsberg-Kam.,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 89kg,Christian Karrestad,0,100,105,-109,130,-135,-139,105,130,235,0,Spydeberg Atletene,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Junior Menn 102kg,William Stormoen,0,85,0,0,105,110,115,85,115,200,0,Nidelv IL,Junior Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,male - Ungdom Menn 89kg,Nima Berntsen,0,95,-100,100,-115,-115,-115,100,0.0,0.0,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 76kg,Marte Walseth,0,57,60,-63,-70,70,73,60,73,133,0,Nidelv IL,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 76kg,Tine Rognaldsen Pedersen,0,83,-86,-86,96,0,0,83,96,179,0,Tambarskjelvar IL,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 76kg,Trine Endestad Hellevang,0,68,-71,71,86,-90,-90,71,86,157,0,Tambarskjelvar IL,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 87kg,Hedda Øverli,0,57,60,-62,76,79,82,60,82,142,0,Tromsø AK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 76kg,Lea Berle Horne,0,84,-87,-89,114,-118,-118,84,114,198,0,Tromsø AK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner 81kg,Karoline Kroken,0,64,-67,-67,84,88,90,64,90,154,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 81kg,Linn Christina Larssen,0,67,70,72,88,-91,-92,72,88,160,0,Larvik AK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 76kg,Laila Therese Bjørnarheim,0,-73,-73,73,-94,95,-97,73,95,168,0,Breimsbygda IL,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Ungdom Kvinner +87kg,Maria Lie,0,47,50,-53,52,57,62,50,62,112,0,Spydeberg Atletene,Ungdom Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 81kg,Hanna Kongsvik Vihovde,0,68,-72,72,81,-85,-87,72,81,153,0,Haugesund VK,Junior Kvinner,Tysværtunet
+Tysvær VK Norgesmesterskap Junior,2023-04-22,female - Junior Kvinner 81kg,Anita Haugseth,0,68,-71,72,-87,-87,87,72,87,159,0,Kvadraturen IK,Junior Kvinner,Tysværtunet

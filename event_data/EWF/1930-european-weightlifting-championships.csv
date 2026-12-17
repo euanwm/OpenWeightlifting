@@ -1,0 +1,41 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,nation,rank
+EWF Senior Championships Munich,1930-10-23,male 60kg,MUHLBERGER Eugen,0.0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,GER,1
+EWF Senior Championships Munich,1930-10-23,male 60kg,WOLPERT Hans,0.0,82.5,0,0,112.5,0,0,82.5,112.5,195.0,0,GER,2
+EWF Senior Championships Munich,1930-10-23,male 60kg,SUVIGNY Raymond,0.0,80.0,0,0,110.0,0,0,80.0,110.0,190.0,0,FRA,3
+EWF Senior Championships Munich,1930-10-23,male 60kg,VACEK Josef,0.0,80.0,0,0,105.0,0,0,80.0,105.0,185.0,0,TCH,4
+EWF Senior Championships Munich,1930-10-23,male 60kg,VITASEK Frantisek,0.0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,TCH,5
+EWF Senior Championships Munich,1930-10-23,male 60kg,SCHAFER Helmut,0.0,80.0,0,0,110.0,0,0,80.0,110.0,190.0,0,GER,6
+EWF Senior Championships Munich,1930-10-23,male 60kg,BRIZZI Umberto,0.0,72.5,0,0,105.0,0,0,72.5,105.0,177.5,0,ITA,7
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,HAAS Hans,0.0,100.0,0,0,130.0,0,0,100.0,130.0,230.0,0,AUT,1
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,DUVERGER Rene,0.0,90.0,0,0,117.5,0,0,90.0,117.5,207.5,0,FRA,2
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,FEIN Robert,0.0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,AUT,3
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,SCHWIEGER Albert,0.0,90.0,0,0,125.0,0,0,90.0,125.0,215.0,0,GER,4
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,GABETTI Pierino,0.0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,ITA,5
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,TROPPERT Rudolf,0.0,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,AUT,6
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,JORDAN Eugen,0.0,87.5,0,0,115.0,0,0,87.5,115.0,202.5,0,GER,7
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,EBERTH Frantisek,0.0,82.5,0,0,110.0,0,0,82.5,110.0,192.5,0,TCH,8
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,VIESER Fritz,0.0,87.5,0,0,105.0,0,0,87.5,105.0,192.5,0,GER,9
+EWF Senior Championships Munich,1930-10-23,male 67.5kg,FRYCHEL Ernest,0.0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,POL,10
+EWF Senior Championships Munich,1930-10-23,male 75kg,HELBIG Kurt,0.0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,GER,1
+EWF Senior Championships Munich,1930-10-23,male 75kg,GALIMBERTI Carlo,0.0,97.5,0,0,125.0,0,0,97.5,125.0,222.5,0,ITA,2
+EWF Senior Championships Munich,1930-10-23,male 75kg,HIPFINGER Karl,0.0,92.5,0,0,132.5,0,0,92.5,132.5,225.0,0,AUT,3
+EWF Senior Championships Munich,1930-10-23,male 75kg,REINFRANK Wilhelm,0.0,95.0,0,0,125.0,0,0,95.0,125.0,220.0,0,GER,4
+EWF Senior Championships Munich,1930-10-23,male 75kg,HERDLITZKA,0.0,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,AUT,5
+EWF Senior Championships Munich,1930-10-23,male 75kg,SYKORA Bohumil,0.0,92.5,0,0,115.0,0,0,92.5,115.0,207.5,0,TCH,6
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,HOSTIN Louis,0.0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,FRA,1
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,ZEMANN Josef,0.0,107.5,0,0,142.5,0,0,107.5,142.5,250.0,0,AUT,2
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,VOGT Jakob,0.0,100.0,0,0,135.0,0,0,100.0,135.0,235.0,0,GER,3
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,PSENICKA Vaclav,81.5,105.0,0,0,132.5,0,0,105.0,132.5,237.5,0,TCH,4
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,BIERWIRTH Karl,0.0,105.0,0,0,135.0,0,0,105.0,135.0,240.0,0,GER,5
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,HIRN Franz,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,6
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,ZINNER Franz,0.0,105.0,0,0,132.5,0,0,105.0,132.5,237.5,0,GER,7
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,SCHEITLER Nicolas,0.0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,LUX,8
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,KNABL,0.0,90.0,0,0,125.0,0,0,90.0,125.0,215.0,0,AUT,9
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,HUSSEIN,0.0,0.0,0,0,142.5,0,0,0.0,142.5,0.0,0,EGY,10
+EWF Senior Championships Munich,1930-10-23,male 82.5kg,MINC Jehuda,0.0,85.0,0,0,0.0,0,0,85.0,0.0,0.0,0,POL,nc
+EWF Senior Championships Munich,1930-10-23,male +82.5kg,NOSSEIR El Sayed Mohammed,0.0,120.0,0,0,150.0,0,0,120.0,150.0,270.0,0,EGY,1
+EWF Senior Championships Munich,1930-10-23,male +82.5kg,SCHILBERG Rudolf,0.0,107.5,0,0,135.0,0,0,107.5,135.0,242.5,0,AUT,2
+EWF Senior Championships Munich,1930-10-23,male +82.5kg,STRASSBERGER Josef,0.0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,GER,3
+EWF Senior Championships Munich,1930-10-23,male +82.5kg,SKOBLA Jaroslav,0.0,107.5,0,0,145.0,0,0,107.5,145.0,252.5,0,TCH,4
+EWF Senior Championships Munich,1930-10-23,male +82.5kg,RIESS Nikolaus,0.0,115.0,0,0,145.0,0,0,115.0,145.0,260.0,0,GER,5
+EWF Senior Championships Munich,1930-10-23,male +82.5kg,MANKA Wilhelm,0.0,92.5,0,0,125.0,0,0,92.5,125.0,217.5,0,POL,6

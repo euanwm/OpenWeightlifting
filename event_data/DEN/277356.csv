@@ -1,0 +1,116 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM masters 2026,2026-02-28,male 35-39år  -71kg,Jesper Nordentoft Jespersen,66.55,75.0,77.0,-81.0,95.0,100.0,-104.0,77.0,100.0,177.0,38,AK Jyden
+DM masters 2026,2026-02-28,male 35-39år  -79kg,Tim Kring,73.75,120.0,125.0,-128.0,135.0,140.0,-0.0,125.0,140.0,265.0,35,Alfa Omega
+DM masters 2026,2026-02-28,male 35-39år  -79kg,Frederico Volpin,78.15,70.0,75.0,80.0,80.0,85.0,90.0,80.0,90.0,170.0,34,Bagsværd VK
+DM masters 2026,2026-02-28,male 35-39år  -88kg,Waqas Farooqui,83.15,100.0,105.0,-107.0,123.0,130.0,-135.0,105.0,130.0,235.0,36,Bagsværd VK
+DM masters 2026,2026-02-28,male 35-39år  -88kg,Jonas Marker,79.35,70.0,74.0,-80.0,90.0,95.0,100.0,74.0,100.0,174.0,34,VL365
+DM masters 2026,2026-02-28,male 35-39år  -88kg,Jonas Amundsen,84.15,75.0,79.0,-83.0,95.0,99.0,-106.0,79.0,99.0,178.0,35,Alfa Omega
+DM masters 2026,2026-02-28,male 35-39år  -88kg,Jesper Marker,83.65,35.0,39.0,45.0,45.0,49.0,-55.0,45.0,49.0,94.0,38,VK 49
+DM masters 2026,2026-02-28,male 35-39år  -94kg,Mikkel Beyer Jakobsen,92.35,95.0,101.0,110.0,130.0,135.0,-143.0,110.0,135.0,245.0,34,VL365
+DM masters 2026,2026-02-28,male 35-39år  -94kg,Stefan Hovaldt,93.45,100.0,105.0,-110.0,127.0,131.0,135.0,105.0,135.0,240.0,34,AK Jyden
+DM masters 2026,2026-02-28,male 35-39år  -110kg,Joen Funder,101.35,91.0,94.0,102.0,115.0,119.0,125.0,102.0,125.0,227.0,38,Ålholm IF
+DM masters 2026,2026-02-28,male 35-39år  -110kg,Nicolaj Bogh Bøgelund,105.45,88.0,-91.0,93.0,118.0,125.0,-135.0,93.0,125.0,218.0,37,VK Kono
+DM masters 2026,2026-02-28,male 35-39år  -110kg,Kasper Skovmann,107.55,87.0,-90.0,-91.0,116.0,119.0,-122.0,87.0,119.0,206.0,36,AK Thor
+DM masters 2026,2026-02-28,male 40-44år  -71kg,Silviu Calin,67.95,70.0,-0.0,-0.0,90.0,-0.0,-0.0,70.0,90.0,160.0,41,Alfa Omega
+DM masters 2026,2026-02-28,male 40-44år  -79kg,Kristian Wilkenloh,73.15,65.0,69.0,-73.0,85.0,89.0,-93.0,69.0,89.0,158.0,39,Alfa Omega
+DM masters 2026,2026-02-28,male 40-44år  -88kg,Mikkel Larsen,86.65,88.0,92.0,95.0,110.0,115.0,120.0,95.0,120.0,215.0,42,AK Dan
+DM masters 2026,2026-02-28,male 40-44år  -88kg,Lennert Schultz,85.65,75.0,79.0,82.0,105.0,-110.0,-116.0,82.0,105.0,187.0,39,Ringsted IF
+DM masters 2026,2026-02-28,male 40-44år  -94kg,Mikkel Rosenløv Bondo,93.15,87.0,91.0,-95.0,114.0,121.0,-125.0,91.0,121.0,212.0,40,Bagsværd VK
+DM masters 2026,2026-02-28,male 40-44år  -94kg,Lars Ottesen,89.25,45.0,-0.0,-0.0,56.0,-0.0,-0.0,45.0,56.0,101.0,42,AK Thor
+DM masters 2026,2026-02-28,male 40-44år  -110kg,Morten Salling Gudnitz,98.45,95.0,102.0,107.0,115.0,125.0,-135.0,107.0,125.0,232.0,43,AK Dan
+DM masters 2026,2026-02-28,male 40-44år  -110kg,Jacob Midtgaard,104.35,90.0,-95.0,-95.0,117.0,-126.0,-126.0,90.0,117.0,207.0,41,VL365
+DM masters 2026,2026-02-28,male 45-49år  -71kg,David Mumm Brodersen,69.75,45.0,-48.0,-49.0,60.0,65.0,-70.0,45.0,65.0,110.0,46,HG Vægtløftning/Styrkeløft
+DM masters 2026,2026-02-28,male 45-49år  -79kg,Walther Bjerre,78.75,-56.0,-56.0,57.0,75.0,-80.0,-80.0,57.0,75.0,132.0,47,Alfa Omega
+DM masters 2026,2026-02-28,male 45-49år  -88kg,Kristian Stokholm,86.95,80.0,85.0,88.0,96.0,100.0,-105.0,88.0,100.0,188.0,44,Ålholm IF
+DM masters 2026,2026-02-28,male 45-49år  -88kg,Lasse Vincent Wøbbe-Lange,80.35,77.0,-81.0,-82.0,85.0,90.0,-95.0,77.0,90.0,167.0,44,Alfa Omega
+DM masters 2026,2026-02-28,male 45-49år  -94kg,Christoffer Riis,90.85,68.0,72.0,-75.0,75.0,83.0,88.0,72.0,88.0,160.0,46,Alfa Omega
+DM masters 2026,2026-02-28,male 45-49år  -94kg,Brian Nielsen,89.85,66.0,70.0,74.0,77.0,80.0,85.0,74.0,85.0,159.0,46,AK Jyden
+DM masters 2026,2026-02-28,male 45-49år  -94kg,Jesper Kristensen,88.25,50.0,55.0,-60.0,50.0,58.0,-63.0,55.0,58.0,113.0,45,Alfa Omega
+DM masters 2026,2026-02-28,male 45-49år  -110kg,Martin Søgaard,100.05,45.0,50.0,55.0,-78.0,78.0,82.0,55.0,82.0,137.0,48,Bagsværd VK
+DM masters 2026,2026-02-28,male 45-49år  -110kg,Stefan Daugaard Poulsen,96.95,52.0,55.0,-58.0,-75.0,-75.0,75.0,55.0,75.0,130.0,45,Århus Atlet Klub
+DM masters 2026,2026-02-28,male 45-49år  +110kg,Jacob Jensen,117.65,85.0,90.0,95.0,105.0,115.0,125.0,95.0,125.0,220.0,47,VK 49
+DM masters 2026,2026-02-28,male 50-54år  -79kg,Søren Nissen,78.45,77.0,80.0,82.0,97.0,100.0,103.0,82.0,103.0,185.0,50,IK 99
+DM masters 2026,2026-02-28,male 50-54år  -79kg,Henrik Eriksen,74.15,70.0,-75.0,75.0,88.0,93.0,-94.0,75.0,93.0,168.0,52,VK 49
+DM masters 2026,2026-02-28,male 50-54år  -79kg,Jakob Lønbro,78.55,-77.0,77.0,80.0,92.0,-97.0,100.0,80.0,100.0,180.0,49,Alfa Omega
+DM masters 2026,2026-02-28,male 50-54år  -88kg,Janick Navne,80.05,68.0,72.0,75.0,88.0,-92.0,-96.0,75.0,88.0,163.0,51,AK Thor
+DM masters 2026,2026-02-28,male 50-54år  -88kg,Morten Enevoldsen,85.05,69.0,-73.0,73.0,87.0,-91.0,-92.0,73.0,87.0,160.0,49,Bagsværd VK
+DM masters 2026,2026-02-28,male 50-54år  -94kg,Maciej Makinia,93.35,105.0,110.0,-112.0,130.0,-140.0,140.0,110.0,140.0,250.0,49,AK Atlas
+DM masters 2026,2026-02-28,male 50-54år  -94kg,Torben Kibøl,93.35,67.0,71.0,75.0,91.0,96.0,100.0,75.0,100.0,175.0,53,Alfa Omega
+DM masters 2026,2026-02-28,male 50-54år  -94kg,Anders Richardt Møller Madsen,92.05,69.0,72.0,-75.0,95.0,100.0,-104.0,72.0,100.0,172.0,53,Alfa Omega
+DM masters 2026,2026-02-28,male 50-54år  -94kg,Stefan Vierø,91.25,43.0,46.0,-50.0,63.0,65.0,68.0,46.0,68.0,114.0,49,AK Dan
+DM masters 2026,2026-02-28,male 55-59år  -65kg,Jan Toft,64.05,58.0,59.0,65.0,65.0,70.0,-75.0,65.0,70.0,135.0,56,Bagsværd VK
+DM masters 2026,2026-02-28,male 55-59år  -79kg,Esben Madsen,77.55,62.0,65.0,67.0,85.0,88.0,-91.0,67.0,88.0,155.0,57,AK Dan
+DM masters 2026,2026-02-28,male 55-59år  -79kg,Lars Dreymann,76.75,54.0,57.0,60.0,70.0,73.0,-75.0,60.0,73.0,133.0,57,AK Heros
+DM masters 2026,2026-02-28,male 55-59år  -88kg,Kent Rømer,86.05,65.0,69.0,73.0,80.0,88.0,-96.0,73.0,88.0,161.0,57,Ålholm IF
+DM masters 2026,2026-02-28,male 55-59år  -88kg,Brian Lund Nielsen,87.65,57.0,60.0,-63.0,75.0,-78.0,80.0,60.0,80.0,140.0,56,Bagsværd VK
+DM masters 2026,2026-02-28,male 55-59år  -88kg,Frederik Christian Krebs,82.65,55.0,60.0,-63.0,70.0,-73.0,75.0,60.0,75.0,135.0,56,Bagsværd VK
+DM masters 2026,2026-02-28,male 55-59år  -94kg,Hans Sanderson,91.55,55.0,61.0,63.0,85.0,-91.0,92.0,63.0,92.0,155.0,57,Bagsværd VK
+DM masters 2026,2026-02-28,male 55-59år  -110kg,Jesper Ottosen,95.05,58.0,60.0,63.0,-80.0,80.0,83.0,63.0,83.0,146.0,54,Ålholm IF
+DM masters 2026,2026-02-28,male 60-64år  -88kg,Benjamin Rasmussen,81.95,45.0,-48.0,48.0,60.0,65.0,70.0,48.0,70.0,118.0,59,Butchers lab
+DM masters 2026,2026-02-28,male 60-64år  -94kg,Claus Kappel,91.95,-70.0,70.0,-75.0,85.0,-90.0,-90.0,70.0,85.0,155.0,59,VK 49
+DM masters 2026,2026-02-28,male 60-64år  -110kg,Thomas Sandager,101.15,-68.0,-68.0,68.0,85.0,93.0,100.0,68.0,100.0,168.0,63,HG Vægtløftning/Styrkeløft
+DM masters 2026,2026-02-28,male 60-64år  +110kg,Niels Juel Arge,125.65,76.0,81.0,86.0,105.0,112.0,-119.0,86.0,112.0,198.0,60,AK Atlas
+DM masters 2026,2026-02-28,male 65-69år  -79kg,Klaus Lambæk,76.85,56.0,58.0,61.0,70.0,74.0,-79.0,61.0,74.0,135.0,64,Gladsaxe Crossfit
+DM masters 2026,2026-02-28,male 65-69år  -79kg,Hans Henrik Jensen,71.65,30.0,35.0,-40.0,38.0,-44.0,45.0,35.0,45.0,80.0,65,AK Gotha
+DM masters 2026,2026-02-28,male 65-69år  -79kg,Peter Ursus,78.15,-60.0,-60.0,-60.0,-77.0,-77.0,77.0,0.0,77.0,0.0,64,AK Heros
+DM masters 2026,2026-02-28,male 65-69år  -88kg,Søren Lind Jensen,87.05,48.0,-51.0,51.0,70.0,76.0,-77.0,51.0,76.0,127.0,66,VK Herkules
+DM masters 2026,2026-02-28,male 65-69år  -110kg,Per Hansen,103.45,45.0,50.0,53.0,63.0,69.0,-0.0,53.0,69.0,122.0,68,VK 49
+DM masters 2026,2026-02-28,male 65-69år  -110kg,Bent Raben,103.15,46.0,-50.0,51.0,60.0,63.0,-69.0,51.0,63.0,114.0,68,Alfa Omega
+DM masters 2026,2026-02-28,male 65-69år  +110kg,Tom O. Jensen,110.65,60.0,65.0,-67.0,70.0,80.0,90.0,65.0,90.0,155.0,66,VK 49
+DM masters 2026,2026-02-28,male 70-74år  -79kg,Keld Petersen,77.55,35.0,-38.0,-38.0,40.0,43.0,46.0,35.0,46.0,81.0,71,AK Teutonia
+DM masters 2026,2026-02-28,male 70-74år  -88kg,Michael Bræmer,79.15,32.0,34.0,36.0,45.0,48.0,-50.0,36.0,48.0,84.0,71,Alfa Omega
+DM masters 2026,2026-02-28,male 70-74år  -94kg,Dennis Wind,92.65,34.0,-40.0,40.0,45.0,48.0,51.0,40.0,51.0,91.0,72,Alfa Omega
+DM masters 2026,2026-02-28,male 70-74år  -94kg,Jan Borgholt,88.15,35.0,-37.0,37.0,44.0,48.0,-51.0,37.0,48.0,85.0,73,Bagsværd VK
+DM masters 2026,2026-02-28,male 75-79år  -71kg,Bo Dokkedal,69.05,32.0,35.0,-37.0,33.0,36.0,38.0,35.0,38.0,73.0,76,VK 49
+DM masters 2026,2026-02-28,male 75-79år  -79kg,Erik Lennett,75.75,38.0,41.0,43.0,50.0,53.0,55.0,43.0,55.0,98.0,76,Ringsted IF
+DM masters 2026,2026-02-28,male 75-79år  -88kg,Niels Yde,86.65,36.0,40.0,43.0,46.0,-50.0,50.0,43.0,50.0,93.0,74,Alfa Omega
+DM masters 2026,2026-02-28,male 75-79år  -110kg,Jørgen Carstensen,107.05,32.0,34.0,36.0,45.0,48.0,50.0,36.0,50.0,86.0,74,Alfa Omega
+DM masters 2026,2026-02-28,male 80-84år  -88kg,Erling Johansen,81.55,45.0,-50.0,50.0,60.0,-66.0,-66.0,50.0,60.0,110.0,81,HG Vægtløftning/Styrkeløft
+DM masters 2026,2026-02-28,female 35-39år  -58kg,Lenny Crisostomo Thusholt,57.65,54.0,56.0,58.0,71.0,73.0,-75.0,58.0,73.0,131.0,37,VK Kono
+DM masters 2026,2026-02-28,female 35-39år  -58kg,Katrin Hovland,56.15,43.0,-46.0,46.0,56.0,60.0,63.0,46.0,63.0,109.0,36,AK Atlas
+DM masters 2026,2026-02-28,female 35-39år  -63kg,Barba Jansdóttir Andreasen,62.05,61.0,64.0,66.0,81.0,-85.0,85.0,66.0,85.0,151.0,36,AK Atlas
+DM masters 2026,2026-02-28,female 35-39år  -63kg,Kamilla Müller,60.15,48.0,-50.0,50.0,64.0,-67.0,-68.0,50.0,64.0,114.0,36,Alfa Omega
+DM masters 2026,2026-02-28,female 35-39år  -63kg,Katrine Folmann Finne,62.25,47.0,-49.0,49.0,65.0,-68.0,68.0,49.0,68.0,117.0,35,AK Dan
+DM masters 2026,2026-02-28,female 35-39år  -63kg,Ida Wellendorph Bertram,61.35,41.0,44.0,-47.0,61.0,-65.0,-66.0,44.0,61.0,105.0,36,Ålholm IF
+DM masters 2026,2026-02-28,female 35-39år  -63kg,Emine Dogan,61.45,26.0,28.0,30.0,34.0,37.0,-40.0,30.0,37.0,67.0,38,Alfa Omega
+DM masters 2026,2026-02-28,female 35-39år  -69kg,Thamis Maria Lindorf,68.05,58.0,-61.0,-61.0,-77.0,77.0,-80.0,58.0,77.0,135.0,38,Butchers lab
+DM masters 2026,2026-02-28,female 35-39år  -77kg,Rebekka Holmbom,71.25,60.0,-64.0,64.0,78.0,82.0,85.0,64.0,85.0,149.0,35,Butchers lab
+DM masters 2026,2026-02-28,female 35-39år  -86kg,Karina Riemenschneider,83.15,48.0,51.0,53.0,71.0,74.0,-76.0,53.0,74.0,127.0,38,Butchers lab
+DM masters 2026,2026-02-28,female 35-39år  +86kg,Maria Egelund Kristensen,107.55,52.0,55.0,-59.0,62.0,66.0,-70.0,55.0,66.0,121.0,34,IK 99
+DM masters 2026,2026-02-28,female 35-39år  +86kg,Cecilie Maria Madsen,94.55,42.0,46.0,-50.0,52.0,56.0,60.0,46.0,60.0,106.0,38,AK Gotha
+DM masters 2026,2026-02-28,female 40-44år  -53kg,Hadia Soria,52.25,48.0,51.0,-55.0,60.0,65.0,-70.0,51.0,65.0,116.0,41,Bagsværd VK
+DM masters 2026,2026-02-28,female 40-44år  -58kg,Eline Thorn,57.05,54.0,-57.0,-57.0,67.0,70.0,-74.0,54.0,70.0,124.0,41,Alfa Omega
+DM masters 2026,2026-02-28,female 40-44år  -58kg,Laila Dahl,56.75,-47.0,-47.0,-47.0,60.0,63.0,-66.0,0.0,63.0,0.0,39,AK Dan
+DM masters 2026,2026-02-28,female 40-44år  -63kg,Janany Jeyasingam,62.15,54.0,57.0,60.0,72.0,-75.0,75.0,60.0,75.0,135.0,39,AK Dan
+DM masters 2026,2026-02-28,female 40-44år  -63kg,Jordana Brooke Freemantle,62.45,50.0,53.0,56.0,-61.0,61.0,-65.0,56.0,61.0,117.0,42,IK 99
+DM masters 2026,2026-02-28,female 40-44år  -63kg,Zeinab Montazer,61.35,42.0,44.0,46.0,55.0,-58.0,-60.0,46.0,55.0,101.0,40,AK Dan
+DM masters 2026,2026-02-28,female 40-44år  -69kg,Nina Babore Skyhøj,67.75,68.0,71.0,73.0,87.0,-90.0,-90.0,73.0,87.0,160.0,41,Alfa Omega
+DM masters 2026,2026-02-28,female 40-44år  -77kg,Camilla Christensen,72.25,50.0,54.0,-57.0,75.0,77.0,-81.0,54.0,77.0,131.0,39,Århus Atlet Klub
+DM masters 2026,2026-02-28,female 40-44år  -86kg,Solveig Røgild Madsen,77.85,50.0,-56.0,-58.0,65.0,70.0,74.0,50.0,74.0,124.0,39,AK Gotha
+DM masters 2026,2026-02-28,female 45-49år  -58kg,Kristina Hauge Smith Hansen,56.65,53.0,56.0,-58.0,66.0,-68.0,-68.0,56.0,66.0,122.0,47,Alfa Omega
+DM masters 2026,2026-02-28,female 45-49år  -63kg,Arijana Stajbel Klindt,62.55,43.0,46.0,48.0,55.0,-58.0,58.0,48.0,58.0,106.0,45,Århus Atlet Klub
+DM masters 2026,2026-02-28,female 45-49år  -63kg,Jenny Thers Rée,59.85,38.0,39.0,-40.0,45.0,47.0,-48.0,39.0,47.0,86.0,45,Alfa Omega
+DM masters 2026,2026-02-28,female 45-49år  -63kg,Sun Nicolaisen,61.85,-52.0,-52.0,-52.0,67.0,70.0,-72.0,0.0,70.0,0.0,47,Butchers lab
+DM masters 2026,2026-02-28,female 45-49år  -69kg,Cristina Gonzalez,68.15,-65.0,-65.0,65.0,84.0,87.0,-90.0,65.0,87.0,152.0,45,Ålholm IF
+DM masters 2026,2026-02-28,female 45-49år  -69kg,Mie Kruse Skaaning,66.25,54.0,56.0,58.0,67.0,70.0,-72.0,58.0,70.0,128.0,45,Alfa Omega
+DM masters 2026,2026-02-28,female 45-49år  -69kg,Line Marie Daugaard Poulsen,65.45,33.0,35.0,38.0,43.0,47.0,-50.0,38.0,47.0,85.0,44,Århus Atlet Klub
+DM masters 2026,2026-02-28,female 45-49år  -77kg,Birgitte Johansen,74.45,61.0,65.0,-70.0,85.0,90.0,-95.0,65.0,90.0,155.0,46,Butchers lab
+DM masters 2026,2026-02-28,female 45-49år  -77kg,Jeanette Uhrig,75.35,55.0,58.0,-61.0,73.0,77.0,-80.0,58.0,77.0,135.0,46,Århus Crossfit Vægtløftning
+DM masters 2026,2026-02-28,female 45-49år  -77kg,Vinnie Davida Søndergaard,76.85,-48.0,48.0,-50.0,63.0,67.0,-70.0,48.0,67.0,115.0,45,Bagsværd VK
+DM masters 2026,2026-02-28,female 45-49år  -86kg,Louisa Simonsen,85.25,76.0,78.0,-80.0,94.0,-97.0,-97.0,78.0,94.0,172.0,44,AK Jyden
+DM masters 2026,2026-02-28,female 45-49år  +86kg,Tine Rindholm,86.05,55.0,58.0,-61.0,73.0,77.0,81.0,58.0,81.0,139.0,47,Alfa Omega
+DM masters 2026,2026-02-28,female 45-49år  +86kg,Line Kristine Petersen,91.05,45.0,47.0,-49.0,59.0,-62.0,62.0,47.0,62.0,109.0,45,Alfa Omega
+DM masters 2026,2026-02-28,female 50-54år  -53kg,Rikke Jakobsen,52.75,45.0,-48.0,48.0,55.0,58.0,60.0,48.0,60.0,108.0,51,Ålholm IF
+DM masters 2026,2026-02-28,female 50-54år  -63kg,Tulle Weisbjerg,62.45,55.0,58.0,61.0,70.0,73.0,76.0,61.0,76.0,137.0,51,IK 99
+DM masters 2026,2026-02-28,female 50-54år  -77kg,Sarah Møller,73.25,35.0,37.0,41.0,53.0,56.0,60.0,41.0,60.0,101.0,50,Alfa Omega
+DM masters 2026,2026-02-28,female 50-54år  -77kg,Ann Frank Andresen,76.75,34.0,37.0,-40.0,50.0,54.0,56.0,37.0,56.0,93.0,52,Alfa Omega
+DM masters 2026,2026-02-28,female 55-59år  -63kg,Mette Brynjolf Jepsen,60.75,57.0,61.0,-63.0,67.0,71.0,74.0,61.0,74.0,135.0,55,Gladsaxe Crossfit
+DM masters 2026,2026-02-28,female 55-59år  -69kg,Lis Glasdam Jensen,64.35,38.0,41.0,-43.0,51.0,54.0,-56.0,41.0,54.0,95.0,58,Alfa Omega
+DM masters 2026,2026-02-28,female 55-59år  -77kg,Henriette Davidsen,74.55,43.0,-46.0,46.0,53.0,56.0,58.0,46.0,58.0,104.0,58,Gladsaxe Crossfit
+DM masters 2026,2026-02-28,female 55-59år  -86kg,May Mogensen,84.55,45.0,46.0,-47.0,63.0,65.0,-68.0,46.0,65.0,111.0,54,Butchers lab
+DM masters 2026,2026-02-28,female 60-64år  -63kg,Amanda Obel Rosendahl,62.75,36.0,38.0,-39.0,48.0,50.0,52.0,38.0,52.0,90.0,63,AK Viking
+DM masters 2026,2026-02-28,female 65-69år  -63kg,Maibritt Jacobsen,61.55,19.0,21.0,-23.0,21.0,-23.0,23.0,21.0,23.0,44.0,65,Alfa Omega
+DM masters 2026,2026-02-28,female 70-74år  -63kg,Kirsten Krebs Hansen,61.35,18.0,-20.0,-20.0,20.0,-22.0,22.0,18.0,22.0,40.0,73,Alfa Omega
+DM masters 2026,2026-02-28,female 70-74år  -77kg,Lene Dorit Larsen,71.35,20.0,22.0,-24.0,26.0,28.0,30.0,22.0,30.0,52.0,71,Ringsted IF
+DM masters 2026,2026-02-28,female 75-79år  -58kg,Else Dokkedal,55.35,15.0,-17.0,-17.0,20.0,22.0,23.0,15.0,23.0,38.0,76,VK 49
+DM masters 2026,2026-02-28,female 75-79år  -69kg,Anita Lorenz Lützhøft,63.85,18.0,-19.0,19.0,19.0,20.0,21.0,19.0,21.0,40.0,78,AK Viking

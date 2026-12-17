@@ -1,0 +1,25 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KVF SENIOR,2001-11-03,male,Henrik Nobel,108.0,140.0,0.0,0.0,170.0,0.0,0.0,140.0,170.0,310.0,27,AK Gotha
+KVF SENIOR,2001-11-03,male,Søren Henriksen,85.0,112.5,0.0,0.0,132.5,0.0,0.0,112.5,132.5,245.0,18,AK Dan
+KVF SENIOR,2001-11-03,male,David Troelsen,82.0,107.5,0.0,0.0,132.5,0.0,0.0,107.5,132.5,240.0,23,AK Gotha
+KVF SENIOR,2001-11-03,male,Mikkel Vesterdal Poulsen,97.0,110.0,0.0,0.0,140.0,0.0,0.0,110.0,140.0,250.0,26,IK 99
+KVF SENIOR,2001-11-03,male,Gordon Lund,94.0,100.0,0.0,0.0,140.0,0.0,0.0,100.0,140.0,240.0,35,AK Gotha
+KVF SENIOR,2001-11-03,male,Roland Giessing,114.0,110.0,0.0,0.0,132.5,0.0,0.0,110.0,132.5,242.5,35,AK Viking
+KVF SENIOR,2001-11-03,male,Bo Hegnsborg,98.0,107.5,0.0,0.0,120.0,0.0,0.0,107.5,120.0,227.5,26,AK Viking
+KVF SENIOR,2001-11-03,male,Morten Siemoniet Christensen,79.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,33,AK Dan
+KVF SENIOR,2001-11-03,male,Alexey Boubnov,68.0,77.5,0.0,0.0,85.0,0.0,0.0,77.5,85.0,162.5,17,IK 99
+KVF SENIOR,2001-11-03,male,Jørn Herløv Jensen,61.0,62.5,0.0,0.0,80.0,0.0,0.0,62.5,80.0,142.5,53,AK Dan
+KVF SENIOR,2001-11-03,male,Leonardo Rossel,71.0,67.5,0.0,0.0,87.5,0.0,0.0,67.5,87.5,155.0,23,IK 99
+KVF SENIOR,2001-11-03,male,Atif Mirza,77.0,70.0,0.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,18,AK Gotha
+KVF SENIOR,2001-11-03,male,Lasse Andersen,56.0,57.5,0.0,0.0,72.5,0.0,0.0,57.5,72.5,130.0,17,AK Viking
+KVF SENIOR,2001-11-03,male,Michael Andersen,60.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,14,AK Viking
+KVF SENIOR,2001-11-03,male,Mikkel Andersen,54.0,37.5,0.0,0.0,45.0,0.0,0.0,37.5,45.0,82.5,12,AK Viking
+KVF SENIOR,2001-11-03,male,Kevin Simonsen,69.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,13,AK Viking
+KVF SENIOR,2001-11-03,male,Jerry Andersen,44.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,14,AK Viking
+KVF SENIOR,2001-11-03,male,Michael Chapman,39.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,13,AK Viking
+KVF SENIOR,2001-11-03,male,Desire Assi,66.0,40.0,0.0,0.0,45.0,0.0,0.0,40.0,45.0,85.0,13,AK Viking
+KVF SENIOR,2001-11-03,male,Patrik Andreasen,70.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,12,AK Viking
+KVF SENIOR,2001-11-03,female,Tina Beiter,74.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,32,IK 99
+KVF SENIOR,2001-11-03,female,Birgitte Bundgaard,60.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,35,VK Ares
+KVF SENIOR,2001-11-03,female,Katja Kokholm,63.0,45.0,0.0,0.0,62.5,0.0,0.0,45.0,62.5,107.5,33,IK 99
+KVF SENIOR,2001-11-03,female,Berit Hjort Bek,84.0,37.5,0.0,0.0,45.0,0.0,0.0,37.5,45.0,82.5,26,IK 99

@@ -1,0 +1,30 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Tallinna meistrivõistlused,2026-12-05,female N -59,Jana Kesvatera,58.55,58.0,61.0,-63.0,68.0,-72.0,72.0,61.0,72.0,133.0,34,SK +35
+Tallinna meistrivõistlused,2026-12-05,female N -59,Una Bassila,57.85,73.0,-76.0,-76.0,84.0,87.0,-90.0,73.0,87.0,160.0,0,Sparta/ind
+Tallinna meistrivõistlused,2026-12-05,female N -69,Marta Tõnurist,66.65,50.0,-53.0,-53.0,60.0,62.0,-64.0,50.0,62.0,112.0,16,EDU
+Tallinna meistrivõistlused,2026-12-05,female N -69,Sofia Merilo,67.35,55.0,59.0,61.0,78.0,-82.0,-86.0,61.0,78.0,139.0,17,SK +35
+Tallinna meistrivõistlused,2026-12-05,female N -77,Emely Raud,76.15,63.0,66.0,-70.0,84.0,-88.0,-88.0,66.0,84.0,150.0,20,EDU
+Tallinna meistrivõistlused,2026-12-05,female N -77,Maigi Kaljuste,74.85,52.0,-55.0,55.0,77.0,82.0,-85.0,55.0,82.0,137.0,42,SK +35
+Tallinna meistrivõistlused,2026-12-05,female N -77,Kati Kivikas,75.45,48.0,50.0,-52.0,60.0,-63.0,63.0,50.0,63.0,113.0,0,Sparta
+Tallinna meistrivõistlused,2026-12-05,female N -77,Alice Trei,75.35,63.0,67.0,-70.0,-82.0,82.0,86.0,67.0,86.0,153.0,0,Sparta
+Tallinna meistrivõistlused,2026-12-05,female N -86,Helen Karu,77.65,55.0,58.0,-60.0,80.0,-84.0,86.0,58.0,86.0,144.0,0,CF
+Tallinna meistrivõistlused,2026-12-05,female N -86,Anna Günter,81.65,52.0,55.0,-58.0,63.0,65.0,-67.0,55.0,65.0,120.0,0,SK +35
+Tallinna meistrivõistlused,2026-12-05,female N +86,Merti Hein,106.15,-40.0,-40.0,40.0,50.0,55.0,-60.0,40.0,55.0,95.0,15,EDU
+Tallinna meistrivõistlused,2026-12-05,male M -60,Daniel Purk,58.35,75.0,80.0,-82.0,90.0,95.0,-100.0,80.0,95.0,175.0,16,Vargamäe
+Tallinna meistrivõistlused,2026-12-05,male M -60,Timur Aršavski,58.85,55.0,-60.0,-60.0,65.0,-70.0,-70.0,55.0,65.0,120.0,0,EDU
+Tallinna meistrivõistlused,2026-12-05,male M -65,Denis Tomberg,61.15,48.0,51.0,53.0,55.0,60.0,-62.0,53.0,60.0,113.0,0,EDU
+Tallinna meistrivõistlused,2026-12-05,male M -75,Ivan Vorobjov,72.05,80.0,85.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,0,SK Edu
+Tallinna meistrivõistlused,2026-12-05,male M -75,Adrian Lopez Sanchez-Canete,73.15,75.0,80.0,-83.0,85.0,-87.0,87.0,80.0,87.0,167.0,0,Individuaal
+Tallinna meistrivõistlused,2026-12-05,male M -85,Hendrik Gunin,81.25,-65.0,65.0,-70.0,85.0,-90.0,-90.0,65.0,85.0,150.0,0,Vargamäe
+Tallinna meistrivõistlused,2026-12-05,male M -85,Andre Polver,81.95,83.0,88.0,-90.0,100.0,-105.0,105.0,88.0,105.0,193.0,0,Sparta
+Tallinna meistrivõistlused,2026-12-05,male M -85,Leon Kann,81.95,85.0,-90.0,-91.0,110.0,118.0,125.0,85.0,125.0,210.0,0,SK Edu
+Tallinna meistrivõistlused,2026-12-05,male M -85,Taaniel Uleksin,82.05,77.0,84.0,-90.0,108.0,-115.0,-116.0,84.0,108.0,192.0,0,Tallinn CrossFit
+Tallinna meistrivõistlused,2026-12-05,male M -85,Gregor Vandel,82.15,57.0,-61.0,62.0,70.0,75.0,-80.0,62.0,75.0,137.0,0,Sparta
+Tallinna meistrivõistlused,2026-12-05,male M -85,Lauri Naarits,83.45,-92.0,92.0,95.0,120.0,125.0,0.0,95.0,125.0,220.0,0,SK Edu
+Tallinna meistrivõistlused,2026-12-05,male M -85,Kait Viks,84.15,-90.0,90.0,95.0,115.0,120.0,-123.0,95.0,120.0,215.0,0,Vargamäe
+Tallinna meistrivõistlused,2026-12-05,male M -95,Artjom Jeršov,89.45,80.0,-85.0,-85.0,-100.0,-100.0,100.0,80.0,100.0,180.0,0,SK Edu
+Tallinna meistrivõistlused,2026-12-05,male M -95,Lembit Pent,90.35,90.0,96.0,101.0,110.0,115.0,-119.0,101.0,115.0,216.0,0,Vargamäe
+Tallinna meistrivõistlused,2026-12-05,male M -95,Richard Maala,90.35,102.0,107.0,112.0,122.0,127.0,132.0,112.0,132.0,244.0,0,SK Edu
+Tallinna meistrivõistlused,2026-12-05,male M -95,Markus Arm,92.15,105.0,-109.0,111.0,127.0,-135.0,-135.0,111.0,127.0,238.0,0,Sparta
+Tallinna meistrivõistlused,2026-12-05,male M -95,Mati Karbus,93.65,110.0,-115.0,115.0,130.0,135.0,-140.0,115.0,135.0,250.0,0,Vargamäe
+Tallinna meistrivõistlused,2026-12-05,male M -95,Aimar Kiivits,93.95,103.0,108.0,111.0,-125.0,129.0,134.0,111.0,134.0,245.0,0,Mäksa

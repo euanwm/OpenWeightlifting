@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2024-05-31,male - Senior Menn,Emil Strandskog,89,77,82,-86,101,106,-111,82,106,188
-Tønsberg-Kam. Seriestevne,2024-05-31,female - Senior Kvinner,Heidi Johansen,87,63,-65,-65,84,88,0,63,88,151
-Tønsberg-Kam. Seriestevne,2024-05-31,male - Veteran Menn over 50,Leiv Jørund Myhre,89,40,45,0,65,70,0,45,70,115
-Tønsberg-Kam. Seriestevne,2024-05-31,male - Ungdom Menn,Oliver Mitseim-Haugan,81,80,-85,85,95,100,-110,85,100,185
-Tønsberg-Kam. Seriestevne,2024-05-31,male - Ungdom Menn,René Myhre,73,40,45,50,50,0,0,50,50,100
-Tønsberg-Kam. Seriestevne,2024-05-31,female - Veteran Kvinner over 40,Ruth Kasirye,76,65,0,0,85,0,0,65,85,150
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2024-05-31,male - Senior Menn 89kg,Emil Strandskog,0,77,82,-86,101,106,-111,82,106,188,0,Tønsberg-Kam.,Senior Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-05-31,female - Senior Kvinner 87kg,Heidi Johansen,0,63,-65,-65,84,88,0,63,88,151,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-05-31,male - Veteran Menn over 50 89kg,Leiv Jørund Myhre,0,40,45,0,65,70,0,45,70,115,0,Tønsberg-Kam.,Veteran Menn over 50,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-05-31,male - Ungdom Menn 73kg,René Myhre,0,40,45,50,50,0,0,50,50,100,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-05-31,female - Veteran Kvinner over 40 76kg,Ruth Kasirye,0,65,0,0,85,0,0,65,85,150,0,Tønsberg-Kam.,Veteran Kvinner over 40,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-05-31,male - Ungdom Menn 81kg,Oliver Mitseim-Haugan,0,80,-85,85,95,100,-110,85,100,185,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg

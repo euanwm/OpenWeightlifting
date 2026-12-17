@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2025-04-03,male - Ungdom Menn,Troy Aleksander Paulsen,49,16,18,-20,20,22,24,18,24,42
-Larvik AK Seriestevne,2025-04-03,male - Ungdom Menn,Leo-Alander Fjelløve,55,20,22,24,25,28,30,24,30,54
-Larvik AK Seriestevne,2025-04-03,male - Veteran Menn over 45,Kent Raymond Fjelløve,999,40,45,-48,55,60,63,45,63,108
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2025-04-03,male - Veteran Menn over 45 +109kg,Kent Raymond Fjelløve,0,40,45,-48,55,60,63,45,63,108,0,Larvik AK,Veteran Menn over 45,Stavernhallen
+Larvik AK Seriestevne,2025-04-03,male - Ungdom Menn 49kg,Troy Aleksander Paulsen,0,16,18,-20,20,22,24,18,24,42,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2025-04-03,male - Ungdom Menn 55kg,Leo-Alander Fjelløve,0,20,22,24,25,28,30,24,30,54,0,Larvik AK,Ungdom Menn,Stavernhallen

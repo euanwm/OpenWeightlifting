@@ -1,0 +1,26 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Göcsej Kupa,2025-05-11,male férfi 55 kg,Kocsi Gábor,53.9,53.0,56.0,58.0,73.0,78.0,80.0,58.0,80.0,138.0,15,Tamási Koppány Sportegyesület,Serdülő
+Göcsej Kupa,2025-05-11,male férfi 61 kg,György János István,60.5,55.0,58.0,60.0,70.0,75.0,-77.0,60.0,75.0,135.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+Göcsej Kupa,2025-05-11,male férfi 67 kg,Bán Gergely,65.8,-80.0,81.0,-84.0,90.0,-96.0,-0.0,81.0,90.0,171.0,14,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Serdülő
+Göcsej Kupa,2025-05-11,male férfi 89 kg,Simai Attila Kende,87.7,90.0,93.0,95.0,110.0,-115.0,115.0,95.0,115.0,210.0,15,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Serdülő
+Göcsej Kupa,2025-05-11,male férfi 67 kg,Lombosi Titusz,66.8,-78.0,78.0,83.0,96.0,100.0,-0.0,83.0,100.0,183.0,16,Vállalkozók Sportegyesülete Kisbér,Ifjúsági
+Göcsej Kupa,2025-05-11,male férfi 89 kg,Gulyás Milán Attila,88.6,-122.0,125.0,131.0,151.0,157.0,162.0,131.0,162.0,293.0,16,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Göcsej Kupa,2025-05-11,male férfi 81 kg,Vindich Martin,78.9,90.0,-95.0,-96.0,112.0,117.0,120.0,90.0,120.0,210.0,20,Vállalkozók Sportegyesülete Kisbér,Junior
+Göcsej Kupa,2025-05-11,male férfi 96 kg,Tamtom Péter Marcell,94.6,120.0,125.0,-128.0,160.0,165.0,-168.0,125.0,165.0,290.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+Göcsej Kupa,2025-05-11,male férfi + 109 kg,Mánomics Gergő,122.7,130.0,-137.0,-137.0,-165.0,165.0,-171.0,130.0,165.0,295.0,20,Vállalkozók Sportegyesülete Kisbér,Junior
+Göcsej Kupa,2025-05-11,male férfi 81 kg,Pungor Péter Mihály,77.7,100.0,-103.0,-103.0,115.0,120.0,-126.0,100.0,120.0,220.0,22,Körmend Impulzus Sport Egyesület,Felnőtt
+Göcsej Kupa,2025-05-11,male férfi 81 kg,Gyömörei Marcell,79.8,90.0,-97.0,-101.0,115.0,120.0,125.0,90.0,125.0,215.0,34,Vállalkozók Sportegyesülete Kisbér,Felnőtt
+Göcsej Kupa,2025-05-11,male férfi 89 kg,Szabó Mihály,87.8,90.0,94.0,-97.0,120.0,125.0,128.0,94.0,128.0,222.0,36,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Göcsej Kupa,2025-05-11,male férfi 96 kg,Nagy Ferenc,95.3,100.0,-106.0,-106.0,115.0,121.0,-126.0,100.0,121.0,221.0,22,Fehérvár Rugby Club Sportegyesület,Felnőtt
+Göcsej Kupa,2025-05-11,male férfi 102 kg,Zsolnai Máté Zoltán,101.7,105.0,-110.0,-112.0,125.0,-135.0,-135.0,105.0,125.0,230.0,22,Fehérvár Rugby Club Sportegyesület,Felnőtt
+Göcsej Kupa,2025-05-11,male férfi 109 kg,Kalamár Krisztián,103.2,-111.0,111.0,116.0,140.0,145.0,150.0,116.0,150.0,266.0,30,Oroszlányi Szabadidő Egyesület,Felnőtt
+Göcsej Kupa,2025-05-11,female női 45 kg,Ari Amanda Iringó,42.0,28.0,30.0,33.0,37.0,-40.0,40.0,33.0,40.0,73.0,13,Vállalkozók Sportegyesülete Kisbér,Serdülő
+Göcsej Kupa,2025-05-11,female női 45 kg,Szopkó Eszter,44.0,28.0,30.0,33.0,37.0,40.0,-41.0,33.0,40.0,73.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+Göcsej Kupa,2025-05-11,female női 64 kg,Török Fanni,63.2,56.0,58.0,-60.0,70.0,-73.0,73.0,58.0,73.0,131.0,15,Fehérvár Rugby Club Sportegyesület,Serdülő
+Göcsej Kupa,2025-05-11,female női 55 kg,Pakó-Vajda Hanna,53.7,40.0,43.0,45.0,54.0,58.0,-60.0,45.0,58.0,103.0,16,Gyömrő Városi Sport Klub,Ifjúsági
+Göcsej Kupa,2025-05-11,female női + 81 kg,Nagy Korina,123.1,60.0,63.0,-65.0,80.0,-83.0,-83.0,63.0,80.0,143.0,16,Vállalkozók Sportegyesülete Kisbér,Ifjúsági
+Göcsej Kupa,2025-05-11,female női 59 kg,Lukács Boglárka,57.2,48.0,51.0,53.0,60.0,67.0,70.0,53.0,70.0,123.0,19,Körmend Impulzus Sport Egyesület,Junior
+Göcsej Kupa,2025-05-11,female női 59 kg,Breitner Vivien,58.9,55.0,59.0,-61.0,75.0,78.0,80.0,59.0,80.0,139.0,25,Oroszlányi Szabadidő Egyesület,Felnőtt
+Göcsej Kupa,2025-05-11,female női 59 kg,Mosonyi Marietta,57.6,50.0,52.0,54.0,61.0,-64.0,-64.0,54.0,61.0,115.0,35,Baranyai Sportegyesület Tata,Felnőtt
+Göcsej Kupa,2025-05-11,female női 64 kg,Szrnka Vanessza,64.0,57.0,60.0,-63.0,70.0,73.0,76.0,60.0,76.0,136.0,28,Baranyai Sportegyesület Tata,Felnőtt
+Göcsej Kupa,2025-05-11,female női 76 kg,Nyíri Dóra Petra,74.0,-53.0,-53.0,53.0,-73.0,-73.0,-73.0,53.0,0.0,0.0,28,Pécsi Súlyemelő Egyesület,Felnőtt

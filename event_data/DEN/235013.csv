@@ -1,0 +1,26 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+ÅLHOLM-CUP,1993-09-04,male,Lars Lynghøj,68.0,97.5,0.0,0.0,115.0,0.0,0.0,97.5,115.0,212.5,16,AK Jyden
+ÅLHOLM-CUP,1993-09-04,male,Kenneth Nielsen,76.0,90.0,0.0,0.0,132.5,0.0,0.0,90.0,132.5,222.5,17,AK Frem
+ÅLHOLM-CUP,1993-09-04,male,David Troelsen,84.0,107.5,0.0,0.0,125.0,0.0,0.0,107.5,125.0,232.5,15,AK Gotha
+ÅLHOLM-CUP,1993-09-04,male,Peter Clausen,64.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,16,AK Jyden
+ÅLHOLM-CUP,1993-09-04,male,Jakob Bolther,58.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,17,AK Frem
+ÅLHOLM-CUP,1993-09-04,male,Søren Poder,45.0,50.0,0.0,0.0,62.5,0.0,0.0,50.0,62.5,112.5,12,AK Viking
+ÅLHOLM-CUP,1993-09-04,male,Martin Mikkelsen,57.0,57.5,0.0,0.0,77.5,0.0,0.0,57.5,77.5,135.0,16,AK Frem
+ÅLHOLM-CUP,1993-09-04,male,Allan Flittner,66.0,67.5,0.0,0.0,80.0,0.0,0.0,67.5,80.0,147.5,17,HG Vægtløftning/Styrkeløft
+ÅLHOLM-CUP,1993-09-04,male,Dennis Østergård,64.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,16,AK Frem
+ÅLHOLM-CUP,1993-09-04,male,Jan Severinsen,53.0,55.0,0.0,0.0,65.0,0.0,0.0,55.0,65.0,120.0,13,AK Frem
+ÅLHOLM-CUP,1993-09-04,male,Stefan Rennebod,63.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,17,VK Kono
+ÅLHOLM-CUP,1993-09-04,male,Daniel Bærentsen,34.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,12,AK Jyden
+ÅLHOLM-CUP,1993-09-04,male,Lars Enevoldsen,63.0,50.0,0.0,0.0,72.5,0.0,0.0,50.0,72.5,122.5,16,Ålholm IF
+ÅLHOLM-CUP,1993-09-04,male,Kenneth Hansen,54.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,13,AK Jyden
+ÅLHOLM-CUP,1993-09-04,male,Allan Grauengaard,59.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,15,AK Atlas
+ÅLHOLM-CUP,1993-09-04,male,Benno Thomsen,68.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,16,AK Jyden
+ÅLHOLM-CUP,1993-09-04,male,Steffen Sejer Hansen,80.0,55.0,0.0,0.0,60.0,0.0,0.0,55.0,60.0,115.0,14,VK Esbern Snare
+ÅLHOLM-CUP,1993-09-04,male,Søren Gandrup,58.0,32.5,0.0,0.0,52.5,0.0,0.0,32.5,52.5,85.0,14,AK Frem
+ÅLHOLM-CUP,1993-09-04,male,Allan Hansen,74.0,40.0,0.0,0.0,52.5,0.0,0.0,40.0,52.5,92.5,14,VK Kono
+ÅLHOLM-CUP,1993-09-04,male,Kristian Sjøstrøm,37.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,12,Ålholm IF
+ÅLHOLM-CUP,1993-09-04,male,Micki Grandt,60.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,14,Ålholm IF
+ÅLHOLM-CUP,1993-09-04,male,Stefan Pedersen,36.0,20.0,0.0,0.0,22.5,0.0,0.0,20.0,22.5,42.5,12,Ålholm IF
+ÅLHOLM-CUP,1993-09-04,male,Michael Nielsen,46.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,12,Ålholm IF
+ÅLHOLM-CUP,1993-09-04,female,Anja Bærentsen,53.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,14,AK Jyden
+ÅLHOLM-CUP,1993-09-04,female,Maj Hansen,62.0,50.0,0.0,0.0,62.5,0.0,0.0,50.0,62.5,112.5,17,AK Viking

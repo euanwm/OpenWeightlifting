@@ -1,11 +1,21 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Haugesund VK Seriestevne,2023-12-18,female - Veteran Kvinner over 45,Christine Berge Christiansen,87,30,35,-37,42,46,-50,35,46,81
-Haugesund VK Seriestevne,2023-12-18,female - Ungdom Kvinner,Eline Svendsen,64,47,50,-52,57,-61,-61,50,57,107
-Haugesund VK Seriestevne,2023-12-18,female - Ungdom Kvinner,Emma Aurora Hansen,71,45,50,-53,63,-66,66,50,66,116
-Haugesund VK Seriestevne,2023-12-18,female - Junior Kvinner,Hanna Kongsvik Vihovde,81,63,67,-70,80,-85,-85,67,80,147
-Haugesund VK Seriestevne,2023-12-18,female - Senior Kvinner,Hanna Rullestad,64,45,-50,50,60,65,70,50,70,120
-Haugesund VK Seriestevne,2023-12-18,female - Veteran Kvinner over 45,Monika Zakrzewska,87,40,-43,43,60,65,68,43,68,111
-Haugesund VK Seriestevne,2023-12-18,female - Ungdom Kvinner,Monika Øvrebø,55,25,-30,-30,35,38,41,25,41,66
-Haugesund VK Seriestevne,2023-12-18,female - Junior Kvinner,Rina Tysse,64,36,40,-44,45,48,50,40,50,90
-Haugesund VK Seriestevne,2023-12-18,female - Junior Kvinner,Siv-Helene Haaland,59,-36,37,40,40,45,-48,40,45,85
-Haugesund VK Seriestevne,2023-12-18,female - Ungdom Kvinner,Veslemøy Susort Toskedal,55,27,30,33,35,38,41,33,41,74
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Haugesund VK Seriestevne,2023-12-18,female - Veteran Kvinner over 45 87kg,Christine Berge Christiansen,0,30,35,-37,42,46,-50,35,46,81,0,Tysvær VK,Veteran Kvinner over 45,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Ungdom Kvinner 64kg,Eline Svendsen,0,47,50,-52,57,-61,-61,50,57,107,0,Tysvær VK,Ungdom Kvinner,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Ungdom Kvinner 71kg,Emma Aurora Hansen,0,45,50,-53,63,-66,66,50,66,116,0,Tysvær VK,Ungdom Kvinner,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Junior Kvinner 81kg,Hanna Kongsvik Vihovde,0,63,67,-70,80,-85,-85,67,80,147,0,Haugesund VK,Junior Kvinner,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Senior Kvinner 64kg,Hanna Rullestad,0,45,-50,50,60,65,70,50,70,120,0,Haugesund VK,Senior Kvinner,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Veteran Kvinner over 45 87kg,Monika Zakrzewska,0,40,-43,43,60,65,68,43,68,111,0,Tysvær VK,Veteran Kvinner over 45,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Ungdom Kvinner 55kg,Monika Øvrebø,0,25,-30,-30,35,38,41,25,41,66,0,Tysvær VK,Ungdom Kvinner,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Junior Kvinner 64kg,Rina Tysse,0,36,40,-44,45,48,50,40,50,90,0,Tysvær VK,Junior Kvinner,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Junior Kvinner 59kg,Siv-Helene Haaland,0,-36,37,40,40,45,-48,40,45,85,0,Tysvær VK,Junior Kvinner,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,female - Ungdom Kvinner 55kg,Veslemøy Susort Toskedal,0,27,30,33,35,38,41,33,41,74,0,Tysvær VK,Ungdom Kvinner,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Junior Menn 102kg,Alexander Eide,0,115,120,-123,136,140,-145,120,140,260,0,Haugesund VK,Junior Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Senior Menn 89kg,Heine Martin Hauge Junge,0,80,-86,86,100,106,-111,86,106,192,0,Haugesund VK,Senior Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Senior Menn +109kg,Kim Eirik Tollefsen,0,135,140,145,170,180,-185,145,180,325,0,Tønsberg-Kam.,Senior Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Ungdom Menn +102kg,Ove Berge Christiansen,0,57,-62,62,76,-81,-81,62,76,138,0,Tysvær VK,Ungdom Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Junior Menn 96kg,Reinert Travieso Olsen,0,-90,-95,-95,110,-115,116,0.0,116,0.0,0,Haugesund VK,Junior Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Ungdom Menn 73kg,Sean Elliot Rafols Paudel,0,-75,77,80,-95,-95,-95,80,0.0,0.0,0,Tysvær VK,Ungdom Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Junior Menn 73kg,Stefan Rønnevik,0,103,-110,-110,120,127,-135,103,127,230,0,Tysvær VK,Junior Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Junior Menn 73kg,William Furdal-Ervik,0,63,67,70,80,85,87,70,87,157,0,Haugesund VK,Junior Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Ungdom Menn 73kg,William Kyvik,0,60,65,67,80,85,-88,67,85,152,0,Tysvær VK,Ungdom Menn,"Haugesund, HTG."
+Haugesund VK Seriestevne,2023-12-18,male - Ungdom Menn 49kg,Thomas Kongsvik Vihovde,0,12,14,-17,15,18,21,14,21,35,0,Haugesund VK,Ungdom Menn,"Haugesund, HTG."

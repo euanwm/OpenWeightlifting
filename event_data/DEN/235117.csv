@@ -1,0 +1,8 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+TRIANGELMATCH,1995-04-01,male,Henrik Kaus,95.0,120.0,0.0,0.0,140.0,0.0,0.0,120.0,140.0,260.0,19,AK Viking
+TRIANGELMATCH,1995-04-01,male,Bo Hegnsborg,86.0,105.0,0.0,0.0,127.5,0.0,0.0,105.0,127.5,232.5,19,AK Viking
+TRIANGELMATCH,1995-04-01,male,Morten Siemoniet Christensen,74.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,26,AK Dan
+TRIANGELMATCH,1995-04-01,male,Søren Poder,58.0,70.0,0.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,14,AK Viking
+TRIANGELMATCH,1995-04-01,male,Morten Jacobsen,78.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,17,AK Gotha
+TRIANGELMATCH,1995-04-01,male,Jacob Klarup,48.0,37.5,0.0,0.0,45.0,0.0,0.0,37.5,45.0,82.5,14,IK 99
+TRIANGELMATCH,1995-04-01,male,Søren Henriksen,40.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,11,AK Dan

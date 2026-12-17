@@ -1,0 +1,22 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B-MATCH,1997-10-18,male,Peter Koch Pedersen,85.0,110.0,0.0,0.0,135.0,0.0,0.0,110.0,135.0,245.0,42,Bagsværd VK
+B-MATCH,1997-10-18,male,Morten Jacobsen,88.0,105.0,0.0,0.0,125.0,0.0,0.0,105.0,125.0,230.0,20,AK Gotha
+B-MATCH,1997-10-18,male,David Troelsen,75.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,19,AK Gotha
+B-MATCH,1997-10-18,male,Robert Kofod,84.0,90.0,0.0,0.0,125.0,0.0,0.0,90.0,125.0,215.0,18,Bagsværd VK
+B-MATCH,1997-10-18,male,Mads Henriksen,69.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,15,AK Jyden
+B-MATCH,1997-10-18,male,Jan Hartmann,95.0,85.0,0.0,0.0,115.0,0.0,0.0,85.0,115.0,200.0,36,AK Odin
+B-MATCH,1997-10-18,male,Kristian Kofod,66.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,14,Bagsværd VK
+B-MATCH,1997-10-18,male,Søren Henriksen,60.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,13,AK Dan
+B-MATCH,1997-10-18,male,Kasper Pulz Jensen,125.0,75.0,0.0,0.0,130.0,0.0,0.0,75.0,130.0,205.0,28,Ringsted IF
+B-MATCH,1997-10-18,male,Christian Ohlsson,77.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,23,AK Gotha
+B-MATCH,1997-10-18,male,Stefan Borup,63.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,16,AK Jyden
+B-MATCH,1997-10-18,male,Danny Petersen,74.0,67.5,0.0,0.0,90.0,0.0,0.0,67.5,90.0,157.5,17,HG Vægtløftning/Styrkeløft
+B-MATCH,1997-10-18,male,Rudi Hansen,79.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,1996,Ålholm IF
+B-MATCH,1997-10-18,male,Lasse Møller,66.0,62.5,0.0,0.0,80.0,0.0,0.0,62.5,80.0,142.5,15,Ålholm IF
+B-MATCH,1997-10-18,male,Hans Henriksen,66.0,57.5,0.0,0.0,65.0,0.0,0.0,57.5,65.0,122.5,14,AK Gotha
+B-MATCH,1997-10-18,male,Lars Damgaard,55.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,14,AK Atlas
+B-MATCH,1997-10-18,male,Asbjørn Sander Ettrup,57.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,13,AK Jyden
+B-MATCH,1997-10-18,male,Jesper Bojsen,49.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,13,VK 49
+B-MATCH,1997-10-18,male,Henrik Jensen,68.0,45.0,0.0,0.0,70.0,0.0,0.0,45.0,70.0,115.0,16,AK Gotha
+B-MATCH,1997-10-18,male,Anders Knudsen,52.0,40.0,0.0,0.0,52.5,0.0,0.0,40.0,52.5,92.5,14,VK 49
+B-MATCH,1997-10-18,female,Tanja Pedersen,64.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,17,AK Gotha

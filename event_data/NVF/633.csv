@@ -1,6 +1,19 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Klubbmesterskap,2024-04-13,female - Senior Kvinner,Ida Regine Thorstensen,76,55,58,60,65,68,70,60,70,130
-Nidelv IL Klubbmesterskap,2024-04-13,female - Senior Kvinner,Lovisa Hansen Dadadottir,87,31,33,35,48,50,52,35,52,87
-Nidelv IL Klubbmesterskap,2024-04-13,female - Junior Kvinner,Marte A. Walseth,81,56,59,-62,67,-71,71,59,71,130
-Nidelv IL Klubbmesterskap,2024-04-13,female - Senior Kvinner,Natasha-Anne Robson Moe,81,33,35,-37,45,48,51,35,51,86
-Nidelv IL Klubbmesterskap,2024-04-13,female - Senior Kvinner,Vilde Elisabeth Davidsen,76,60,64,-67,79,83,0,64,83,147
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Klubbmesterskap,2024-04-13,female - Senior Kvinner 76kg,Ida Regine Thorstensen,0,55,58,60,65,68,70,60,70,130,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,female - Senior Kvinner 87kg,Lovisa Hansen Dadadottir,0,31,33,35,48,50,52,35,52,87,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,female - Junior Kvinner 81kg,Marte A. Walseth,0,56,59,-62,67,-71,71,59,71,130,0,Nidelv IL,Junior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,female - Senior Kvinner 81kg,Natasha-Anne Robson Moe,0,33,35,-37,45,48,51,35,51,86,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,female - Senior Kvinner 76kg,Vilde Elisabeth Davidsen,0,60,64,-67,79,83,0,64,83,147,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Ungdom Menn 61kg,Alexander Stormoen Bruun,0,33,36,-38,40,43,45,36,45,81,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Ungdom Menn 73kg,Sondre Elias Fredriksen,0,65,69,71,77,81,83,71,83,154,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Ungdom Menn 49kg,Casper Moe-Akselsen,0,13,-14,14,16,18,20,14,20,34,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Ungdom Menn 55kg,Kevin Moe-Akselsen,0,13,14,15,16,18,20,15,20,35,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Ungdom Menn 55kg,Markus Emil Brennvik,0,35,37,40,40,44,47,40,47,87,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Junior Menn 89kg,Adrian Rosmæl Skauge,0,-94,94,0,106,0,0,94,106,200,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Veteran Menn over 50 89kg,Jonny Block,0,80,85,88,100,105,108,88,108,196,0,Nidelv IL,Veteran Menn over 50,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Senior Menn 96kg,Oskar Emil Wavold,0,98,-102,102,117,124,-132,102,124,226,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Veteran Menn over 60 89kg,Trond Kvilhaug,0,55,-60,-60,67,-73,0,55,67,122,0,Nidelv IL,Veteran Menn over 60,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Junior Menn 102kg,William Hjelde Stormoen,0,-100,-100,100,-124,-124,124,100,124,224,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Senior Menn 81kg,Elijah Nhat Hoang,0,88,92,-95,115,120,-123,92,120,212,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Junior Menn 81kg,Henrik F. Kjeldsberg,0,60,-64,64,70,75,-77,64,75,139,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Klubbmesterskap,2024-04-13,male - Junior Menn 81kg,Ruben Vikhals Bjerkan,0,93,97,100,116,120,123,100,123,223,0,Nidelv IL,Junior Menn,Tempebanen

@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2024-09-21,female - Junior Kvinner,Linn Christina Larssen,71,50,54,57,70,73,0,57,73,130
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2024-09-21,female - Junior Kvinner 71kg,Linn Christina Larssen,0,50,54,57,70,73,0,57,73,130,0,Larvik AK,Junior Kvinner,Stavernhallen

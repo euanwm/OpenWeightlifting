@@ -1,0 +1,54 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Savaria Kupa,2025-03-08,male férfi 55 kg,Kocsi Gábor,52.6,48.0,51.0,-53.0,65.0,70.0,-75.0,51.0,70.0,121.0,15,Tamási Koppány Sportegyesület,Serdülő
+Savaria Kupa,2025-03-08,male férfi 89 kg,Kis Botond,81.9,63.0,67.0,70.0,93.0,97.0,-100.0,70.0,97.0,167.0,14,Kecskeméti Testedző Egyesület,Serdülő
+Savaria Kupa,2025-03-08,male férfi 61 kg,Újfalvi Martin,57.3,74.0,77.0,-80.0,84.0,90.0,-96.0,77.0,90.0,167.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Savaria Kupa,2025-03-08,male férfi 61 kg,Borsos Áron Koppány,60.0,-65.0,66.0,69.0,78.0,82.0,85.0,69.0,85.0,154.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Savaria Kupa,2025-03-08,male férfi 67 kg,Lombosi Titusz,66.5,77.0,80.0,-83.0,93.0,-99.0,-100.0,80.0,93.0,173.0,16,Vállalkozók Sportegyesülete Kisbér,Ifjúsági
+Savaria Kupa,2025-03-08,male férfi 73 kg,Országh Botond,72.0,85.0,90.0,-93.0,103.0,107.0,-110.0,90.0,107.0,197.0,17,Kecskeméti Testedző Egyesület,Ifjúsági
+Savaria Kupa,2025-03-08,male férfi 73 kg,Boros Barnabás,72.7,76.0,-80.0,80.0,80.0,85.0,-90.0,80.0,85.0,165.0,16,Győri Atlétikai Club – II. kerület Dózsa,Ifjúsági
+Savaria Kupa,2025-03-08,male férfi 73 kg,Czisztler Dániel,69.4,-85.0,85.0,88.0,-95.0,95.0,100.0,88.0,100.0,188.0,18,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,Junior
+Savaria Kupa,2025-03-08,male férfi 81 kg,Borsos Borisz Boldizsár,77.7,-93.0,93.0,100.0,113.0,117.0,120.0,100.0,120.0,220.0,19,Kecskeméti Testedző Egyesület,Junior
+Savaria Kupa,2025-03-08,male férfi 81 kg,Vindich Martin,76.4,86.0,90.0,-92.0,108.0,112.0,-114.0,90.0,112.0,202.0,20,Vállalkozók Sportegyesülete Kisbér,Junior
+Savaria Kupa,2025-03-08,male férfi 89 kg,Lepkó Bence,86.1,120.0,125.0,128.0,145.0,-150.0,150.0,128.0,150.0,278.0,19,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Junior
+Savaria Kupa,2025-03-08,male férfi 89 kg,Kovács Tamás Bálint,87.0,93.0,97.0,100.0,121.0,125.0,-128.0,100.0,125.0,225.0,19,Pécsi Súlyemelő Egyesület,Junior
+Savaria Kupa,2025-03-08,male férfi 96 kg,Tamtom Péter Marcell,94.8,115.0,120.0,-125.0,150.0,-155.0,-160.0,120.0,150.0,270.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+Savaria Kupa,2025-03-08,male férfi 109 kg,Schmidt Raul,108.5,-93.0,-94.0,-95.0,-0.0,-0.0,-0.0,0.0,0.0,0.0,19,Pécsi Súlyemelő Egyesület,Junior
+Savaria Kupa,2025-03-08,male férfi + 109 kg,Mánomics Gergő,125.9,130.0,-135.0,-136.0,165.0,170.0,-172.0,130.0,170.0,300.0,20,Vállalkozók Sportegyesülete Kisbér,Junior
+Savaria Kupa,2025-03-08,male férfi + 109 kg,Bakó Szebasztián,161.4,110.0,-115.0,115.0,141.0,-150.0,-150.0,115.0,141.0,256.0,18,Kecskeméti Testedző Egyesület,Junior
+Savaria Kupa,2025-03-08,male férfi + 109 kg,Horváth Márk,138.5,-103.0,103.0,107.0,133.0,138.0,141.0,107.0,141.0,248.0,18,Pécsi Súlyemelő Egyesület,Junior
+Savaria Kupa,2025-03-08,male férfi 67 kg,Ferenczy Dániel András,67.0,83.0,87.0,-90.0,110.0,-115.0,-115.0,87.0,110.0,197.0,37,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 73 kg,Bojti Vilmos Marcell,71.9,100.0,105.0,108.0,130.0,135.0,140.0,108.0,140.0,248.0,29,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 73 kg,Pusztai Szabolcs,72.9,77.0,80.0,83.0,104.0,110.0,-113.0,83.0,110.0,193.0,36,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 81 kg,Cserpes Norbert,78.8,100.0,103.0,-105.0,120.0,125.0,-0.0,103.0,125.0,228.0,32,Baranyai Sportegyesület Tata,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 81 kg,Pungor Péter Mihály,78.8,-98.0,98.0,-102.0,120.0,123.0,126.0,98.0,126.0,224.0,22,Körmend Impulzus Sport Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 81 kg,Szijártó Szabolcs,80.4,95.0,-100.0,-100.0,117.0,-122.0,122.0,95.0,122.0,217.0,33,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 89 kg,Fehér Ákos,85.4,120.0,-125.0,126.0,150.0,155.0,158.0,126.0,158.0,284.0,26,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 89 kg,Pólya Márton András,89.0,105.0,-110.0,-111.0,136.0,-140.0,-140.0,105.0,136.0,241.0,27,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 89 kg,Harasztovics Gergő Tibor,84.8,-100.0,100.0,-105.0,-120.0,120.0,-125.0,100.0,120.0,220.0,23,Soroksári Súlyemelő és Szabadidősport Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 96 kg,Szücs Róbert,95.9,120.0,130.0,-140.0,155.0,-161.0,-161.0,130.0,155.0,285.0,33,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 96 kg,Kocsis Bálint,95.4,105.0,-110.0,-110.0,145.0,150.0,-160.0,105.0,150.0,255.0,25,Kecskeméti Testedző Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi 96 kg,Antal Botond,95.4,112.0,-117.0,118.0,135.0,-140.0,-142.0,118.0,135.0,253.0,21,Pécsi Súlyemelő Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,male férfi + 109 kg,Tölli László Sándor,109.3,120.0,-125.0,125.0,-150.0,150.0,-160.0,125.0,150.0,275.0,37,Kecskeméti Testedző Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,female női 45 kg,Szopkó Eszter,43.4,28.0,30.0,-32.0,36.0,-40.0,-40.0,30.0,36.0,66.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+Savaria Kupa,2025-03-08,female női 64 kg,Török Fanni,63.6,-55.0,55.0,-57.0,65.0,67.0,68.0,55.0,68.0,123.0,15,Fehérvár Rugby Club Sportegyesület,Serdülő
+Savaria Kupa,2025-03-08,female női 55 kg,Pakó-Vajda Hanna,52.6,33.0,-35.0,35.0,50.0,53.0,55.0,35.0,55.0,90.0,16,Gyömrő Városi Sport Klub,Ifjúsági
+Savaria Kupa,2025-03-08,female női + 81 kg,Nagy Korina,120.1,58.0,-61.0,-62.0,75.0,80.0,-82.0,58.0,80.0,138.0,16,Vállalkozók Sportegyesülete Kisbér,Ifjúsági
+Savaria Kupa,2025-03-08,female női 45 kg,Tóth Léna Gréta,41.7,33.0,35.0,-36.0,44.0,46.0,48.0,35.0,48.0,83.0,19,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Savaria Kupa,2025-03-08,female női 55 kg,Ari Éva Olívia,51.8,57.0,60.0,62.0,70.0,-75.0,-75.0,62.0,70.0,132.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+Savaria Kupa,2025-03-08,female női 59 kg,Tomasovszki Franciska,59.0,53.0,56.0,58.0,73.0,76.0,-80.0,58.0,76.0,134.0,19,Testvériség-Újpalota SE,Junior
+Savaria Kupa,2025-03-08,female női 59 kg,Lukács Boglárka,56.9,-48.0,-48.0,48.0,60.0,64.0,67.0,48.0,67.0,115.0,19,Körmend Impulzus Sport Egyesület,Junior
+Savaria Kupa,2025-03-08,female női 64 kg,Keresztes Dóra,62.5,60.0,-65.0,65.0,80.0,85.0,88.0,65.0,88.0,153.0,19,Baranyai Sportegyesület Tata,Junior
+Savaria Kupa,2025-03-08,female női 71 kg,Kun Kata,64.5,53.0,57.0,-60.0,64.0,68.0,70.0,57.0,70.0,127.0,18,Baranyai Sportegyesület Tata,Junior
+Savaria Kupa,2025-03-08,female női 76 kg,Molnár Kinga,75.2,57.0,60.0,60.0,82.0,-86.0,86.0,60.0,86.0,146.0,20,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Savaria Kupa,2025-03-08,female női 55 kg,Árva Cintia Andrea,51.9,72.0,-74.0,74.0,92.0,96.0,98.0,74.0,98.0,172.0,23,Kecskeméti Testedző Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,female női 55 kg,Janics Tímea,54.4,52.0,55.0,-58.0,62.0,64.0,-66.0,55.0,64.0,119.0,37,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,female női 59 kg,Győrfi Ágnes,58.5,-48.0,48.0,51.0,58.0,-61.0,61.0,51.0,61.0,112.0,39,Kecskeméti Testedző Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,female női 64 kg,Csillag Anett,63.4,68.0,-71.0,71.0,88.0,93.0,-97.0,71.0,93.0,164.0,36,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+Savaria Kupa,2025-03-08,female női 64 kg,Tóth Adrienn,63.8,-67.0,-67.0,67.0,85.0,-88.0,-0.0,67.0,85.0,152.0,30,Kecskeméti Testedző Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,female női 71 kg,Szalai Lili,70.6,88.0,92.0,94.0,-108.0,108.0,112.0,94.0,112.0,206.0,21,Baranyai Sportegyesület Tata,Felnőtt
+Savaria Kupa,2025-03-08,female női 71 kg,Halmos Vivien,70.1,63.0,68.0,-70.0,76.0,80.0,83.0,68.0,83.0,151.0,27,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+Savaria Kupa,2025-03-08,female női 71 kg,Kaszás Dóra,65.1,63.0,65.0,-70.0,80.0,-84.0,84.0,65.0,84.0,149.0,27,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+Savaria Kupa,2025-03-08,female női 76 kg,Horváth Laura,76.0,84.0,87.0,90.0,110.0,114.0,118.0,90.0,118.0,208.0,28,Kecskeméti Testedző Egyesület,Felnőtt
+Savaria Kupa,2025-03-08,female női 81 kg,Boros Viktória,81.0,83.0,86.0,88.0,103.0,-107.0,-107.0,88.0,103.0,191.0,24,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Savaria Kupa,2025-03-08,female női 87 kg,Mitykó Veronika,83.3,96.0,100.0,103.0,108.0,112.0,114.0,103.0,114.0,217.0,25,Baranyai Sportegyesület Tata,Felnőtt
+Savaria Kupa,2025-03-08,female női + 87 kg,Gyürüs Barbara,124.4,70.0,75.0,80.0,90.0,94.0,-96.0,80.0,94.0,174.0,27,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt

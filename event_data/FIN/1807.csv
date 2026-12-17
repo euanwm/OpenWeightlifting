@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-kilpailut,2021-10-16,female 55,Sankamo Maija,54.6,30.0,0,0,38.0,0,0,30.0,38.0,68.0,65,KuKisa,EM
+Masters EM-kilpailut,2021-10-16,male 89,Salo Pekka,81.4,38.0,0,0,45.0,0,0,38.0,45.0,83.0,80,RiKi,EM
+Masters EM-kilpailut,2021-10-16,male 96,Tiainen Risto,93.2,62.0,0,0,61.0,0,0,62.0,61.0,123.0,76,Herakles,EM
+Masters EM-kilpailut,2021-10-16,male 109,Kasanen Heikki,108.1,55.0,0,0,76.0,0,0,55.0,76.0,131.0,66,Bodonos,EM

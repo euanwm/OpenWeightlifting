@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (KJ),2023-02-02,female 45,Heikkilä Sandra,41.97,21.0,0,0,29.0,0,0,21.0,29.0,50.0,14,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,female 45,Sorvari Silvia,38.81,14.0,0,0,16.0,0,0,14.0,16.0,30.0,12,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,female 45,Junnikkala Milja,32.17,10.0,0,0,16.0,0,0,10.0,16.0,26.0,13,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,female 45,Kamunen Elli,40.0,10.0,0,0,12.0,0,0,10.0,12.0,22.0,12,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,female 49,Isopahkala Veera,47.65,16.0,0,0,24.0,0,0,16.0,24.0,40.0,13,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,female 49,Koutonen Lotta,47.15,10.0,0,0,15.0,0,0,10.0,15.0,25.0,11,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,female 87,Nikkarikoski Aurora,84.51,31.0,0,0,40.0,0,0,31.0,40.0,71.0,16,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 55,Kallio Arttu,49.94,26.0,0,0,32.0,0,0,26.0,32.0,58.0,14,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 55,Kannus Santeri,41.96,23.0,0,0,35.0,0,0,23.0,35.0,58.0,12,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 55,Ippolitov Mikhail,45.41,16.0,0,0,21.0,0,0,16.0,21.0,37.0,13,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 55,Sorvari Jonathan,40.77,13.0,0,0,20.0,0,0,13.0,20.0,33.0,15,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 55,Anneberg Lauri,36.62,14.0,0,0,17.0,0,0,14.0,17.0,31.0,10,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 55,Takkunen Max,46.28,11.0,0,0,12.0,0,0,11.0,12.0,23.0,10,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 55,Kulju Jussi,22.15,7.0,0,0,10.0,0,0,7.0,10.0,17.0,9,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 61,Tuura Timi,60.62,18.0,0,0,24.0,0,0,18.0,24.0,42.0,13,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 61,Nuorala Aku,59.77,20.0,0,0,22.0,0,0,20.0,22.0,42.0,11,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 61,Kähtävä Jerry,59.27,8.0,0,0,13.0,0,0,8.0,13.0,21.0,10,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 73,Kyösti Juho,69.2,75.0,0,0,85.0,0,0,75.0,85.0,160.0,17,KJ,pk
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 73,Kulju Janne,70.77,45.0,0,0,66.0,0,0,45.0,66.0,111.0,39,KJ,pk
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 73,Oja Veikka,70.95,31.0,0,0,39.0,0,0,31.0,39.0,70.0,12,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 73,Lankila Elmeri,72.35,27.0,0,0,33.0,0,0,27.0,33.0,60.0,14,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 81,Okkonen Santeri,78.95,50.0,0,0,64.0,0,0,50.0,64.0,114.0,14,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 81,Heikkinen Leevi,76.75,22.0,0,0,24.0,0,0,22.0,24.0,46.0,13,KJ,jv
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 89,Viio Julius,85.35,85.0,0,0,123.0,0,0,85.0,123.0,208.0,16,KJ,pk
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 102,Hakkarainen Petri,99.75,60.0,0,0,60.0,0,0,60.0,60.0,120.0,47,AnsU,pk
+Piirikunnallinen kilpailu (KJ),2023-02-02,male 109+,Kähtävä Aki,111.04,50.0,0,0,70.0,0,0,50.0,70.0,120.0,59,KJ,pk

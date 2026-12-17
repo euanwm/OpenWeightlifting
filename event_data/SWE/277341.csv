@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 Kalmar 2026,2026-02-28,male -60kg,Martin GUSTAVSSON,60.0,48.0,-51.0,51.0,58.0,-61.0,61.0,51.0,61.0,112.0,37,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,male -60kg,Denys SHCHERBAKOV,54.15,41.0,44.0,46.0,52.0,55.0,-59.0,46.0,55.0,101.0,13,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,male -65kg,Ebbe EDMUNDSSON,62.75,56.0,-59.0,-60.0,65.0,68.0,71.0,56.0,71.0,127.0,14,Olofströms FK
+Serie 2 Kalmar 2026,2026-02-28,male -79kg,Caspian RASMUSSEN,74.55,87.0,90.0,-94.0,-104.0,-104.0,104.0,90.0,104.0,194.0,16,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,male -79kg,Magnus SCHÖN,76.05,78.0,81.0,-84.0,100.0,103.0,-106.0,81.0,103.0,184.0,46,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male -79kg,Edvin AXELSSON,78.1,50.0,54.0,-57.0,70.0,73.0,75.0,54.0,75.0,129.0,14,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,male -88kg,Ted OLSSON GUNHAMN,83.85,-95.0,95.0,-102.0,120.0,125.0,-130.0,95.0,125.0,220.0,32,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male -88kg,Daniel PERSSON,81.15,70.0,75.0,-80.0,90.0,97.0,101.0,75.0,101.0,176.0,37,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male -88kg,Tor ADRIANSSON,83.95,65.0,68.0,-71.0,87.0,90.0,93.0,68.0,93.0,161.0,14,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male -94kg,Martin BERGSTRÖM,89.3,95.0,100.0,-105.0,125.0,130.0,-134.0,100.0,130.0,230.0,33,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male -94kg,Filip RUDBRATT,92.5,93.0,98.0,-101.0,118.0,123.0,-127.0,98.0,123.0,221.0,31,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male -94kg,Ville STYRLIND,89.3,82.0,85.0,88.0,-102.0,103.0,-106.0,88.0,103.0,191.0,23,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,male -94kg,Mikael ANDERSSON,90.0,75.0,80.0,83.0,100.0,107.0,-112.0,83.0,107.0,190.0,44,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,male -94kg,Svante RAGNARSSON,92.4,55.0,60.0,-63.0,70.0,0.0,0.0,60.0,70.0,130.0,78,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male -110kg,Karl ROSENQUIST,102.3,108.0,-112.0,-112.0,135.0,140.0,-145.0,108.0,140.0,248.0,31,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male +110kg,Emil ANDERSSON,132.1,115.0,120.0,125.0,132.0,137.0,-145.0,125.0,137.0,262.0,27,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,male +110kg,Elias AXELSSON,110.1,85.0,88.0,92.0,103.0,108.0,112.0,92.0,112.0,204.0,21,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female -44kg,Klara ADRIANSSON,40.4,26.0,28.0,30.0,33.0,35.0,37.0,30.0,37.0,67.0,12,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,female -44kg,Kellie KOSKELA,35.25,16.0,18.0,20.0,20.0,22.0,25.0,20.0,25.0,45.0,9,Olofströms FK
+Serie 2 Kalmar 2026,2026-02-28,female -44kg,Minna SVENSSON,40.05,-13.0,13.0,14.0,-18.0,18.0,20.0,14.0,20.0,34.0,11,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female -48kg,Wintra RASMUSSEN,47.9,17.0,19.0,20.0,26.0,-28.0,28.0,20.0,28.0,48.0,12,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female -53kg,Wilma SVENSSON,52.7,22.0,25.0,-27.0,28.0,30.0,-32.0,25.0,30.0,55.0,11,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female -53kg,Nelly WINGQVIST,48.1,18.0,20.0,-22.0,26.0,-28.0,-28.0,20.0,26.0,46.0,11,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,female -53kg,Hedda MATHIASSON,48.75,15.0,16.0,-17.0,20.0,21.0,-22.0,16.0,21.0,37.0,11,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female -58kg,Sally NEANDER,56.7,45.0,-48.0,-48.0,55.0,-58.0,0.0,45.0,55.0,100.0,15,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,female -58kg,Maya ANDERSSON,57.1,20.0,22.0,24.0,29.0,-31.0,31.0,24.0,31.0,55.0,11,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female -63kg,Lisa NYSTRÖM,61.15,52.0,56.0,58.0,64.0,67.0,70.0,58.0,70.0,128.0,36,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,female -63kg,Tuwa FRENNESSON,58.9,42.0,45.0,48.0,50.0,53.0,-55.0,48.0,53.0,101.0,18,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,female -63kg,Marielle BIZANGA SCHÖN,58.35,35.0,38.0,40.0,45.0,48.0,50.0,40.0,50.0,90.0,10,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,female -69kg,Katarina VUORENSYRJÄ EMILSSON,63.9,70.0,74.0,77.0,85.0,90.0,93.0,77.0,93.0,170.0,31,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,female -77kg,Maria HJALMARSSON,70.9,60.0,64.0,68.0,75.0,78.0,-83.0,68.0,78.0,146.0,34,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female -77kg,Astrid KARLSSON,75.5,43.0,45.0,-47.0,58.0,61.0,-64.0,45.0,61.0,106.0,17,Kalmar AK
+Serie 2 Kalmar 2026,2026-02-28,female -86kg,Emmie OLSSON,79.35,45.0,49.0,52.0,55.0,60.0,-65.0,52.0,60.0,112.0,21,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female +86kg,Elina BÖRJESSON,116.0,60.0,64.0,67.0,75.0,80.0,85.0,67.0,85.0,152.0,23,Ronneby AK
+Serie 2 Kalmar 2026,2026-02-28,female +86kg,Ellen ARNLUND,98.5,-34.0,34.0,35.0,42.0,45.0,48.0,35.0,48.0,83.0,15,Ronneby AK

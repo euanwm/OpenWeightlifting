@@ -1,0 +1,53 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC,2003-01-18,male,Henrik Nobel,108.0,145.0,0.0,0.0,175.0,0.0,0.0,145.0,175.0,320.0,29,AK Gotha
+CWC,2003-01-18,male,Kim Lynge Pedersen,102.0,140.0,0.0,0.0,172.5,0.0,0.0,140.0,172.5,312.5,37,AK Jyden
+CWC,2003-01-18,male,Jesper Jørgensen,84.0,127.5,0.0,0.0,157.5,0.0,0.0,127.5,157.5,285.0,25,AK Jyden
+CWC,2003-01-18,male,Hans Jørgensen,85.0,125.0,0.0,0.0,150.0,0.0,0.0,125.0,150.0,275.0,42,Ålholm IF
+CWC,2003-01-18,male,Jan Nissen,88.0,120.0,0.0,0.0,152.5,0.0,0.0,120.0,152.5,272.5,29,Ålholm IF
+CWC,2003-01-18,male,Lasse Møller,88.0,115.0,0.0,0.0,150.0,0.0,0.0,115.0,150.0,265.0,20,Ålholm IF
+CWC,2003-01-18,male,Jesper Bojsen,91.0,117.5,0.0,0.0,145.0,0.0,0.0,117.5,145.0,262.5,18,VK 49
+CWC,2003-01-18,male,Alex Engell Thomsen,78.0,107.5,0.0,0.0,130.0,0.0,0.0,107.5,130.0,237.5,19,HG Vægtløftning/Styrkeløft
+CWC,2003-01-18,male,Gordon Lund,85.0,105.0,0.0,0.0,135.0,0.0,0.0,105.0,135.0,240.0,36,AK Gotha
+CWC,2003-01-18,male,David Troelsen,84.0,105.0,0.0,0.0,132.5,0.0,0.0,105.0,132.5,237.5,25,AK Gotha
+CWC,2003-01-18,male,Henrik Eriksen,75.0,95.0,0.0,0.0,125.0,0.0,0.0,95.0,125.0,220.0,29,VK 49
+CWC,2003-01-18,male,Daniel Bærentsen,68.0,92.5,0.0,0.0,110.0,0.0,0.0,92.5,110.0,202.5,21,AK Jyden
+CWC,2003-01-18,male,Rasmus Nørgaard Christiansen,78.0,95.0,0.0,0.0,120.0,0.0,0.0,95.0,120.0,215.0,27,Ålholm IF
+CWC,2003-01-18,male,Henrik Bruun Knudsen,101.0,105.0,0.0,0.0,135.0,0.0,0.0,105.0,135.0,240.0,36,AK Heros
+CWC,2003-01-18,male,Martin Faber,82.0,97.5,0.0,0.0,120.0,0.0,0.0,97.5,120.0,217.5,31,Ålholm IF
+CWC,2003-01-18,male,Anders Knudsen,68.0,85.0,0.0,0.0,107.5,0.0,0.0,85.0,107.5,192.5,20,VK 49
+CWC,2003-01-18,male,Preben Krebs,97.0,102.5,0.0,0.0,127.5,0.0,0.0,102.5,127.5,230.0,51,AK Jyden
+CWC,2003-01-18,male,Magnus Rasmussen,78.0,97.5,0.0,0.0,105.0,0.0,0.0,97.5,105.0,202.5,18,HG Vægtløftning/Styrkeløft
+CWC,2003-01-18,male,Kenneth Abel Gersager,83.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,33,IK 99
+CWC,2003-01-18,male,Michael Knudsen,104.0,105.0,0.0,0.0,120.0,0.0,0.0,105.0,120.0,225.0,35,IK 99
+CWC,2003-01-18,male,Lars Bojsen,72.0,80.0,0.0,0.0,107.5,0.0,0.0,80.0,107.5,187.5,15,VK 49
+CWC,2003-01-18,male,Jens Peter Larsen,98.0,102.5,0.0,0.0,110.0,0.0,0.0,102.5,110.0,212.5,37,AK Heros
+CWC,2003-01-18,male,Daniel Dokkedal,83.0,92.5,0.0,0.0,105.0,0.0,0.0,92.5,105.0,197.5,27,VK 49
+CWC,2003-01-18,male,Anders B. Nielsen,107.0,87.5,0.0,0.0,130.0,0.0,0.0,87.5,130.0,217.5,31,IK 99
+CWC,2003-01-18,male,Lars Andersen,82.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,25,AK Heros
+CWC,2003-01-18,male,Adam Nielsen,77.0,77.5,0.0,0.0,100.0,0.0,0.0,77.5,100.0,177.5,30,AK Gotha
+CWC,2003-01-18,male,Steen Sonne,86.0,80.0,0.0,0.0,107.5,0.0,0.0,80.0,107.5,187.5,39,AK Gotha
+CWC,2003-01-18,male,Mark Lessel Nielsen,56.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,14,IK 99
+CWC,2003-01-18,male,Jakob Ege Sørensen,72.0,65.0,0.0,0.0,87.5,0.0,0.0,65.0,87.5,152.5,14,Ålholm IF
+CWC,2003-01-18,male,Kennie Dahlmann,44.0,42.5,0.0,0.0,60.0,0.0,0.0,42.5,60.0,102.5,14,Ringsted IF
+CWC,2003-01-18,male,Erik Lau Kelner,77.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,16,Ålholm IF
+CWC,2003-01-18,male,Lasse Slaikjer,63.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,16,AK Jyden
+CWC,2003-01-18,male,Jon Pedersen,64.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,14,Ringsted IF
+CWC,2003-01-18,male,Michael Andersen,65.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,15,AK Viking
+CWC,2003-01-18,male,Casper Rønhof,94.0,67.5,0.0,0.0,77.5,0.0,0.0,67.5,77.5,145.0,13,AK Viking
+CWC,2003-01-18,male,Jerry Andersen,53.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,15,AK Viking
+CWC,2003-01-18,male,Lasse Lessel Larsen,42.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,13,IK 99
+CWC,2003-01-18,male,Stefan Petersen,35.0,25.0,0.0,0.0,37.5,0.0,0.0,25.0,37.5,62.5,10,HG Vægtløftning/Styrkeløft
+CWC,2003-01-18,male,Antonio Olivera,62.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,15,IK 99
+CWC,2003-01-18,male,Jacob Jensen,59.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,15,AK Jyden
+CWC,2003-01-18,male,Niels Jacobsen,80.0,105.0,0.0,0.0,0.0,0.0,0.0,105.0,0.0,0.0,43,AK Jyden
+CWC,2003-01-18,female,Lisbeth Østergaard,55.0,75.0,0.0,0.0,87.5,0.0,0.0,75.0,87.5,162.5,29,AK Jyden
+CWC,2003-01-18,female,Tulle Krøyer,83.0,72.5,0.0,0.0,95.0,0.0,0.0,72.5,95.0,167.5,28,AK Jyden
+CWC,2003-01-18,female,Anja Bærentsen,62.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,23,AK Jyden
+CWC,2003-01-18,female,Tina Hansen,62.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,29,AK Jyden
+CWC,2003-01-18,female,Marga Jørgensen,52.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,47,Ringsted IF
+CWC,2003-01-18,female,Birgitte Bundgaard,62.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,36,VK Ares
+CWC,2003-01-18,female,Jelena Babko,60.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,24,AK Jyden
+CWC,2003-01-18,female,Mia Ørvad Jensen,49.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,23,AK Jyden
+CWC,2003-01-18,female,Mona Al-Haj,60.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,23,AK Jyden
+CWC,2003-01-18,female,Merethe Alexandersen,64.0,25.0,0.0,0.0,42.5,0.0,0.0,25.0,42.5,67.5,34,AK Jyden
+CWC,2003-01-18,female,Susanne Aagaard,69.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,33,AK Jyden

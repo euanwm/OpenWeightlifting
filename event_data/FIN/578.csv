@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+TAK:n jäsentenväliset kilpailut,2016-05-15,male 77,Salminen Aleksi,74.5,70.0,0,0,100.0,0,0,70.0,100.0,170.0,25,TAK,jv
+TAK:n jäsentenväliset kilpailut,2016-05-15,male 94,Lindstedt Viljo,85.8,92.0,0,0,123.0,0,0,92.0,123.0,215.0,24,TAK,jv
+TAK:n jäsentenväliset kilpailut,2016-05-15,male 94,Sainio Joni,92.8,95.0,0,0,115.0,0,0,95.0,115.0,210.0,28,TAK,jv
+TAK:n jäsentenväliset kilpailut,2016-05-15,male 94,Suominen Hans,86.2,73.0,0,0,95.0,0,0,73.0,95.0,168.0,26,TAK,jv

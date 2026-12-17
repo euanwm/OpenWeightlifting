@@ -1,0 +1,21 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JVF SENIOR,1999-11-06,male,Armenak Takhmazian,70.0,130.0,0.0,0.0,150.0,0.0,0.0,130.0,150.0,280.0,27,AK Jyden
+JVF SENIOR,1999-11-06,male,Jesper Jørgensen,85.0,122.5,0.0,0.0,155.0,0.0,0.0,122.5,155.0,277.5,22,AK Jyden
+JVF SENIOR,1999-11-06,male,Kim Lynge Pedersen,100.0,135.0,0.0,0.0,160.0,0.0,0.0,135.0,160.0,295.0,34,AK Jyden
+JVF SENIOR,1999-11-06,male,Henrik Bruun Knudsen,94.0,120.0,0.0,0.0,150.0,0.0,0.0,120.0,150.0,270.0,33,AK Heros
+JVF SENIOR,1999-11-06,male,Niels Jacobsen,81.0,112.5,0.0,0.0,135.0,0.0,0.0,112.5,135.0,247.5,39,AK Jyden
+JVF SENIOR,1999-11-06,male,Jan Severinsen,91.0,115.0,0.0,0.0,145.0,0.0,0.0,115.0,145.0,260.0,20,AK Frem
+JVF SENIOR,1999-11-06,male,Finn Olsen,92.0,107.5,0.0,0.0,135.0,0.0,0.0,107.5,135.0,242.5,34,AK Heros
+JVF SENIOR,1999-11-06,male,Jimmi Foldberg,74.0,100.0,0.0,0.0,110.0,0.0,0.0,100.0,110.0,210.0,34,AK Jyden
+JVF SENIOR,1999-11-06,male,Kåre Ettrup,91.0,102.5,0.0,0.0,125.0,0.0,0.0,102.5,125.0,227.5,22,AK Jyden
+JVF SENIOR,1999-11-06,male,Steen Krogh Noisen,81.0,87.5,0.0,0.0,102.5,0.0,0.0,87.5,102.5,190.0,44,AK Jyden
+JVF SENIOR,1999-11-06,male,Stefan Borup,68.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,18,AK Jyden
+JVF SENIOR,1999-11-06,male,Kasper Andreasen,57.0,62.5,0.0,0.0,75.0,0.0,0.0,62.5,75.0,137.5,17,AK Jyden
+JVF SENIOR,1999-11-06,male,Michael Rasmussen,55.0,52.5,0.0,0.0,77.5,0.0,0.0,52.5,77.5,130.0,30,AK Heros
+JVF SENIOR,1999-11-06,male,Asbjørn Sander Ettrup,72.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,15,AK Jyden
+JVF SENIOR,1999-11-06,male,Anders Knudsen,62.0,55.0,0.0,0.0,77.5,0.0,0.0,55.0,77.5,132.5,16,VK 49
+JVF SENIOR,1999-11-06,male,Stefan Down,51.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,14,AK Jyden
+JVF SENIOR,1999-11-06,male,Preben Krebs,98.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,48,AK Jyden
+JVF SENIOR,1999-11-06,female,Lisbeth Østergaard,53.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,25,AK Jyden
+JVF SENIOR,1999-11-06,female,Annitta Henriksen,57.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,32,AK Heros
+JVF SENIOR,1999-11-06,female,Rikke Moosdorf,63.0,62.5,0.0,0.0,65.0,0.0,0.0,62.5,65.0,127.5,35,AK Jyden

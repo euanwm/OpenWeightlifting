@@ -1,10 +1,28 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,Jonathan Ree,67,42,46,50,45,-46,0,50,45,95
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,Kristian Ege,73,65,-68,68,75,-78,78,68,78,146
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,Nawat Mangmee,81,65,-70,-70,80,84,86,65,86,151
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,Ove Berge Christiansen,998,55,61,-63,70,76,-78,61,76,137
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,Sean Elliot Rafols Paudel,73,70,76,-80,89,-93,-93,76,89,165
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,Sondre K. Friestad,89,63,-66,-66,80,83,-85,63,83,146
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,Thor Engelsvoll,67,21,23,25,28,30,33,25,33,58
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,Tord Risdal,55,23,-25,25,30,32,34,25,34,59
-Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn,William Kyvik,73,59,-64,-65,77,80,84,59,84,143
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 67kg,Jonathan Ree,0,42,46,50,45,-46,0,50,45,95,0,Tysvær VK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 73kg,Kristian Ege,0,65,-68,68,75,-78,78,68,78,146,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn +102kg,Ove Berge Christiansen,0,55,61,-63,70,76,-78,61,76,137,0,Tysvær VK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 73kg,Sean Elliot Rafols Paudel,0,70,76,-80,89,-93,-93,76,89,165,0,Tysvær VK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 89kg,Sondre K. Friestad,0,63,-66,-66,80,83,-85,63,83,146,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 67kg,Thor Engelsvoll,0,21,23,25,28,30,33,25,33,58,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 73kg,William Kyvik,0,59,-64,-65,77,80,84,59,84,143,0,Tysvær VK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 81kg,Nawat Mangmee,0,65,-70,-70,80,84,86,65,86,151,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 55kg,Tord Risdal,0,23,-25,25,30,32,34,25,34,59,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 55kg,Isabell Stavnem Rød,0,17,19,21,19,22,25,21,25,46,0,Vigrestad IK,Ungdom Kvinner,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 55kg,Lea Berge Jensen,0,50,-53,54,62,-65,65,54,65,119,0,Vigrestad IK,Ungdom Kvinner,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 64kg,Eline Svendsen,0,45,-50,50,55,-60,60,50,60,110,0,Tysvær VK,Ungdom Kvinner,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 64kg,Eline Høien,0,56,59,-61,-68,68,70,59,70,129,0,Vigrestad IK,Ungdom Kvinner,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,29,31,34,42,44,46,34,46,80,0,Vigrestad IK,Ungdom Kvinner,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Junior Kvinner 64kg,Rina Tysse,0,35,-41,41,-45,45,48,41,48,89,0,Tysvær VK,Junior Kvinner,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Senior Kvinner 59kg,Camilla Eiane Larsen,0,44,-47,48,56,59,64,48,64,112,0,Stavanger AK,Senior Kvinner,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 64kg,Nhu Tran,0,-47,47,-51,68,71,73,47,73,120,0,Stavanger AK,Veteran Kvinner over 40,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 45 76kg,Larisa Izumrudova,0,40,43,46,56,59,62,46,62,108,0,Vigrestad IK,Veteran Kvinner over 45,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 45 87kg,Monika Zakrzewska,0,41,-44,44,61,64,67,44,67,111,0,Tysvær VK,Veteran Kvinner over 45,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Senior Kvinner +87kg,Anette F. Høyland,0,70,74,-78,90,94,98,74,98,172,0,Kvadraturen IK,Senior Kvinner,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 71kg,Merete Ree,0,48,55,59,60,65,68,59,68,127,0,Tysvær VK,Veteran Kvinner over 40,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Junior Menn 73kg,Stefan Rønnevik,0,100,105,107,120,130,-135,107,130,237,0,Tysvær VK,Junior Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Junior Menn 96kg,Reinert Travieso Olsen,0,85,92,-100,-113,-113,113,92,113,205,0,Haugesund VK,Junior Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Junior Menn 102kg,Alexander Eide,0,-112,115,-119,130,-137,-137,115,130,245,0,Haugesund VK,Junior Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Veteran Menn over 55 102kg,Dag Rønnevik,0,65,72,-76,90,97,-105,72,97,169,0,Tysvær VK,Veteran Menn over 55,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Senior Menn 96kg,Eskil Andersen,0,105,111,-115,125,134,140,111,140,251,0,Stavanger AK,Senior Menn,Stavanger
+Stavanger AK Regionsmesterskap,2023-10-14,male - Senior Menn 109kg,Tord Gravdal,0,110,117,-120,135,140,0,117,140,257,0,Vigrestad IK,Senior Menn,Stavanger

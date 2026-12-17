@@ -1,0 +1,72 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 69kg,Henrik Reiakvam,0,52.0,0,0,70.0,0,0,52.0,70.0,122.0,0,Tambarskjelvar IL,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 85kg,Mathias Dale,0,56.0,0,0,65.0,0,0,56.0,65.0,121.0,0,Breimsbygda IL,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 94kg,Dennis Lauritsen,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 77kg,Øystein Aleksander Skauge,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Nidelv IL,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 62kg,Kim Alexander Kværnø,0,77.0,0,0,98.0,0,0,77.0,98.0,175.0,0,Hitra VK,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 69kg,Robert Andre Moldestad,0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,Breimsbygda IL,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 62kg,Marcus Bratli,0,95.0,0,0,116.0,0,0,95.0,116.0,211.0,0,AK Bjørgvin,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn +94kg,Leiv Arne Støyva Sårheim,0,90.0,0,0,125.0,0,0,90.0,125.0,215.0,0,Breimsbygda IL,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 77kg,Hans Kristian Lorentzen,0,78.0,0,0,100.0,0,0,78.0,100.0,178.0,0,AK Bjørgvin,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 85kg,Vetle Andersen,0,75.0,0,0,95.0,0,0,75.0,95.0,170.0,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Ungdom Menn 94kg,Daniel S. Solberg,0,65.0,0,0,90.0,0,0,65.0,90.0,155.0,0,Tønsberg-Kam.,Ungdom Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 77kg,Daniel Roness,0,115.0,0,0,150.0,0,0,115.0,150.0,265.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 77kg,Christian Lysenstøen,0,90.0,0,0,107.0,0,0,90.0,107.0,197.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 77kg,Aleksander Tkachenko,0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 85kg,Anders Albert,0,100.0,0,0,130.0,0,0,100.0,130.0,230.0,0,Nidelv IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Veteran Menn M4 85kg,Bjørnar Olsen,0,96.0,0,0,110.0,0,0,96.0,110.0,206.0,0,Grenland Atletklubb,Veteran Menn M4,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 105kg,Hans Magnus Kleven,0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 105kg,Tom-Erik Lysenstøen,0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Ungdom Kvinner 44kg,Iben Karete Karlsen,0,16.0,0,0,18.0,0,0,16.0,18.0,34.0,0,Gjøvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Ungdom Kvinner 58kg,Agathe Skuggedal,0,34.0,0,0,40.0,0,0,34.0,40.0,74.0,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Ungdom Kvinner 69kg,Camilla Eie,0,33.0,0,0,46.0,0,0,33.0,46.0,79.0,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Ungdom Kvinner 58kg,Helene Skuggedal,0,55.0,0,0,78.0,0,0,55.0,78.0,133.0,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Ungdom Kvinner 63kg,Sofie Prytz Løwer,0,63.0,0,0,75.0,0,0,63.0,75.0,138.0,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Ungdom Kvinner 53kg,Tiril Boge,0,0,0,0,0,0,0,0.0,0.0,0.0,0,AK Bjørgvin,Ungdom Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Ungdom Kvinner 75kg,Vilde Sårheim,0,47.0,0,0,62.0,0,0,47.0,62.0,109.0,0,Breimsbygda IL,Ungdom Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Veteran Kvinner K4 90kg,Eva Grøndahl Lundberg,0,26.0,0,0,34.0,0,0,26.0,34.0,60.0,0,Spydeberg Atletene,Veteran Kvinner K4,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 53kg,Ingvild Bang,0,44.0,0,0,52.0,0,0,44.0,52.0,96.0,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Veteran Kvinner K1 63kg,Camilla Pedersen,0,49.0,0,0,61.0,0,0,49.0,61.0,110.0,0,Christiania AK,Veteran Kvinner K1,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 90kg,Marita Strømmen,0,46.0,0,0,61.0,0,0,46.0,61.0,107.0,0,T&IL National,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 53kg,Vibeke Carlsen,0,56.0,0,0,68.0,0,0,56.0,68.0,124.0,0,Tønsberg-Kam.,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 53kg,Sandra Trædal,0,62.0,0,0,82.0,0,0,62.0,82.0,144.0,0,Tambarskjelvar IL,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Veteran Kvinner K2 69kg,Larisa Izumrudova,0,55.0,0,0,66.0,0,0,55.0,66.0,121.0,0,Vigrestad IK,Veteran Kvinner K2,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 75kg,Ingvild Skoe,0,58.0,0,0,70.0,0,0,58.0,70.0,128.0,0,Nidelv IL,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 63kg,Hanna Sletvold,0,60.0,0,0,71.0,0,0,60.0,71.0,131.0,0,Christiania AK,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 58kg,Ragnhild Haug Lillegård,0,61.0,0,0,78.0,0,0,61.0,78.0,139.0,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 75kg,Janicke Waale Jensen,0,56.0,0,0,76.0,0,0,56.0,76.0,132.0,0,Christiania AK,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 63kg,Anna-Lykke Sandvik,0,61.0,0,0,0,0,0,61.0,0.0,0.0,0,Tønsberg-Kam.,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 75kg,Rebecca Tiffin,0,68.0,0,0,84.0,0,0,68.0,84.0,152.0,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 63kg,Kristin Solbakken,0,63.0,0,0,82.0,0,0,63.0,82.0,145.0,0,Nidelv IL,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 90kg,Lone Elise Kalland,0,66.0,0,0,80.0,0,0,66.0,80.0,146.0,0,Nidelv IL,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 75kg,Tiril Tøien,0,67.0,0,0,87.0,0,0,67.0,87.0,154.0,0,Nidelv IL,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 58kg,Rebekka Tao Jacobsen,0,73.0,0,0,98.0,0,0,73.0,98.0,171.0,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 53kg,Sarah Hovden Øvsthus,0,78.0,0,0,97.0,0,0,78.0,97.0,175.0,0,AK Bjørgvin,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 90kg,Marianne Hasfjord,0,74.0,0,0,99.0,0,0,74.0,99.0,173.0,0,AK Bjørgvin,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 75kg,Melissa Schanche,0,84.0,0,0,95.0,0,0,84.0,95.0,179.0,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,female - Senior Kvinner 69kg,Marit Årdalsbakke,0,84.0,0,0,94.0,0,0,84.0,94.0,178.0,0,Tambarskjelvar IL,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Veteran Menn M1 62kg,Harald Borgebund,0,55.0,0,0,68.0,0,0,55.0,68.0,123.0,0,T&IL National,Veteran Menn M1,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 77kg,Johan Fredrik Murberg,0,95.0,0,0,102.0,0,0,95.0,102.0,197.0,0,Larvik AK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 77kg,Trygve Stenrud Nilsen,0,80.0,0,0,105.0,0,0,80.0,105.0,185.0,0,Oslo AK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 94kg,Andreas Nordmo Skauen,0,87.0,0,0,112.0,0,0,87.0,112.0,199.0,0,Oslo AK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 105kg,Kristoffer Solheimsnes,0,77.0,0,0,104.0,0,0,77.0,104.0,181.0,0,Gjøvik AK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 85kg,Bjarne Bergheim,0,79.0,0,0,107.0,0,0,79.0,107.0,186.0,0,Breimsbygda IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 94kg,Arne Fless Prestholt,0,100.0,0,0,130.0,0,0,100.0,130.0,230.0,0,Nidelv IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 77kg,Runar Klungervik,0,100.0,0,0,117.0,0,0,100.0,117.0,217.0,0,Hitra VK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 77kg,Jantsen Øverås,0,100.0,0,0,130.0,0,0,100.0,130.0,230.0,0,Tambarskjelvar IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 105kg,Geir Amund Svan Hasle,0,103.0,0,0,128.0,0,0,103.0,128.0,231.0,0,Nidelv IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn +105kg,John Anders Terland,0,95.0,0,0,128.0,0,0,95.0,128.0,223.0,0,T&IL National,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 77kg,Patrik Wevelstad,0,100.0,0,0,125.0,0,0,100.0,125.0,225.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 105kg,Kim Helge Moe,0,112.0,0,0,136.0,0,0,112.0,136.0,248.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 94kg,Ole Morten Joneid,0,110.0,0,0,144.0,0,0,110.0,144.0,254.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 94kg,Peter Wilke,0,117.0,0,0,130.0,0,0,117.0,130.0,247.0,0,IF Brodd,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn +105kg,Bjørn Christian Stabo-Eeg,0,116.0,0,0,130.0,0,0,116.0,130.0,246.0,0,Gjøvik AK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Junior Menn 94kg,Ole Magnus Strand,0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,Hitra VK,Junior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn +105kg,Tord Gravdal,0,118.0,0,0,153.0,0,0,118.0,153.0,271.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 94kg,Fabian Fosse,0,116.0,0,0,143.0,0,0,116.0,143.0,259.0,0,AK Bjørgvin,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 94kg,Leik Simon Aas,0,121.0,0,0,142.0,0,0,121.0,142.0,263.0,0,T&IL National,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn +105kg,Lars Joachim Nilsen,0,114.0,0,0,148.0,0,0,114.0,148.0,262.0,0,T&IL National,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 94kg,Tore Gjøringbø,0,127.0,0,0,155.0,0,0,127.0,155.0,282.0,0,Tambarskjelvar IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 85kg,Roger B. Myrholt,0,125.0,0,0,160.0,0,0,125.0,160.0,285.0,0,Tønsberg-Kam.,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn 105kg,Håvard Grostad,0,138.0,0,0,165.0,0,0,138.0,165.0,303.0,0,Nidelv IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp-NC 3,2017-09-15,male - Senior Menn +105kg,Kim Eirik Tollefsen,0,155.0,0,0,196.0,0,0,155.0,196.0,351.0,0,Tønsberg-Kam.,Senior Menn,Stavernhallen

@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM-SENIOR-HOLD,1993-02-20,male,Kim Lynge Pedersen,94.0,155.0,0.0,0.0,182.5,0.0,0.0,155.0,182.5,337.5,27,AK Jyden
+DM-SENIOR-HOLD,1993-02-20,male,Henrik Andersen,77.0,127.5,0.0,0.0,162.5,0.0,0.0,127.5,162.5,290.0,25,AK Jyden
+DM-SENIOR-HOLD,1993-02-20,male,Jacob Asp,75.0,120.0,0.0,0.0,152.5,0.0,0.0,120.0,152.5,272.5,22,Ålholm IF
+DM-SENIOR-HOLD,1993-02-20,male,Hans Jørgensen,83.0,120.0,0.0,0.0,147.5,0.0,0.0,120.0,147.5,267.5,32,Ålholm IF
+DM-SENIOR-HOLD,1993-02-20,male,Ronni Bærentsen,66.0,107.5,0.0,0.0,127.5,0.0,0.0,107.5,127.5,235.0,18,AK Jyden
+DM-SENIOR-HOLD,1993-02-20,male,Peter Petersen,93.0,130.0,0.0,0.0,145.0,0.0,0.0,130.0,145.0,275.0,34,HG Vægtløftning/Styrkeløft
+DM-SENIOR-HOLD,1993-02-20,male,Jesper Hein Jørgensen,82.0,117.5,0.0,0.0,140.0,0.0,0.0,117.5,140.0,257.5,23,VK Kono
+DM-SENIOR-HOLD,1993-02-20,male,Nils Erlandsen,119.0,120.0,0.0,0.0,170.0,0.0,0.0,120.0,170.0,290.0,22,Ringsted IF
+DM-SENIOR-HOLD,1993-02-20,male,Jan Nissen,77.0,105.0,0.0,0.0,135.0,0.0,0.0,105.0,135.0,240.0,19,Ålholm IF
+DM-SENIOR-HOLD,1993-02-20,male,Jan Bundgård Løve,72.0,100.0,0.0,0.0,130.0,0.0,0.0,100.0,130.0,230.0,31,AK Jyden
+DM-SENIOR-HOLD,1993-02-20,male,Jabbar Yazdani,85.0,120.0,0.0,0.0,130.0,0.0,0.0,120.0,130.0,250.0,31,VK Kono
+DM-SENIOR-HOLD,1993-02-20,male,Rene Petersen,93.0,115.0,0.0,0.0,142.5,0.0,0.0,115.0,142.5,257.5,26,Ålholm IF
+DM-SENIOR-HOLD,1993-02-20,male,Niels Jacobsen,83.0,105.0,0.0,0.0,137.5,0.0,0.0,105.0,137.5,242.5,33,AK Jyden
+DM-SENIOR-HOLD,1993-02-20,male,Søren Hendriksen,118.0,130.0,0.0,0.0,140.0,0.0,0.0,130.0,140.0,270.0,25,AK Jyden
+DM-SENIOR-HOLD,1993-02-20,male,Johnny Tøgersen,87.0,107.5,0.0,0.0,130.0,0.0,0.0,107.5,130.0,237.5,25,HG Vægtløftning/Styrkeløft
+DM-SENIOR-HOLD,1993-02-20,male,Johnny Larsen,82.0,100.0,0.0,0.0,130.0,0.0,0.0,100.0,130.0,230.0,28,Ringsted IF
+DM-SENIOR-HOLD,1993-02-20,male,Jan Jørgensen,76.0,97.5,0.0,0.0,122.5,0.0,0.0,97.5,122.5,220.0,32,AK Atlas
+DM-SENIOR-HOLD,1993-02-20,male,Allan Kristensen,94.0,107.5,0.0,0.0,135.0,0.0,0.0,107.5,135.0,242.5,29,AK Atlas
+DM-SENIOR-HOLD,1993-02-20,male,Kenneth Abel Gersager,76.0,95.0,0.0,0.0,122.5,0.0,0.0,95.0,122.5,217.5,23,HG Vægtløftning/Styrkeløft
+DM-SENIOR-HOLD,1993-02-20,male,Martin Faber,65.0,85.0,0.0,0.0,112.5,0.0,0.0,85.0,112.5,197.5,21,Ålholm IF
+DM-SENIOR-HOLD,1993-02-20,male,Tommy Darling Larsen,64.0,82.5,0.0,0.0,107.5,0.0,0.0,82.5,107.5,190.0,25,Ringsted IF
+DM-SENIOR-HOLD,1993-02-20,male,Kim Thomsen,58.0,80.0,0.0,0.0,90.0,0.0,0.0,80.0,90.0,170.0,23,AK Jyden
+DM-SENIOR-HOLD,1993-02-20,male,Allan Schmidt,63.0,77.5,0.0,0.0,102.5,0.0,0.0,77.5,102.5,180.0,28,AK Jyden
+DM-SENIOR-HOLD,1993-02-20,male,John Englund,106.0,97.5,0.0,0.0,127.5,0.0,0.0,97.5,127.5,225.0,27,Ålholm IF
+DM-SENIOR-HOLD,1993-02-20,male,Henrik Eriksen,68.0,75.0,0.0,0.0,97.5,0.0,0.0,75.0,97.5,172.5,19,VK Kono
+DM-SENIOR-HOLD,1993-02-20,male,Poul Erik Hansen,99.0,90.0,0.0,0.0,112.5,0.0,0.0,90.0,112.5,202.5,30,VK Kono
+DM-SENIOR-HOLD,1993-02-20,male,Henrik Nielsen,69.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,20,HG Vægtløftning/Styrkeløft
+DM-SENIOR-HOLD,1993-02-20,male,Jan Molin,62.0,70.0,0.0,0.0,82.5,0.0,0.0,70.0,82.5,152.5,29,VK Kono
+DM-SENIOR-HOLD,1993-02-20,male,Allan Grauengaard,56.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,15,AK Atlas
+DM-SENIOR-HOLD,1993-02-20,male,Jacob Mortensen,58.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,19,Ringsted IF
+DM-SENIOR-HOLD,1993-02-20,male,Jens Ibsen,59.0,40.0,0.0,0.0,60.0,0.0,0.0,40.0,60.0,100.0,17,Ålholm IF

@@ -1,0 +1,68 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JSM 2019 Eskilstuna,2019-09-21,male -55kg,Isac BACKMAN,47.85,54.0,-56.0,56.0,68.0,-71.0,71.0,56.0,71.0,127.0,16,Borlänge AK
+JSM 2019 Eskilstuna,2019-09-21,male -55kg,Melker LUNDIN,49.25,50.0,52.0,54.0,63.0,66.0,68.0,54.0,68.0,122.0,13,Spårvägens TLK
+JSM 2019 Eskilstuna,2019-09-21,male -55kg,Nils ANDERSSON,46.95,42.0,45.0,-50.0,55.0,-60.0,60.0,45.0,60.0,105.0,14,Landskrona AK
+JSM 2019 Eskilstuna,2019-09-21,male -61kg,Liam MAGNUSSON,58.65,-77.0,-77.0,77.0,95.0,-100.0,-100.0,77.0,95.0,172.0,18,Borlänge AK
+JSM 2019 Eskilstuna,2019-09-21,male -61kg,Linus PERSSON,58.8,58.0,62.0,65.0,78.0,85.0,-88.0,65.0,85.0,150.0,14,Sörby BoIS
+JSM 2019 Eskilstuna,2019-09-21,male -61kg,Andy TOHA,57.25,-56.0,58.0,61.0,75.0,-82.0,83.0,61.0,83.0,144.0,18,Jönköpings AK
+JSM 2019 Eskilstuna,2019-09-21,male -61kg,Alexander BERGSTRÖM,56.8,60.0,-65.0,65.0,70.0,77.0,-81.0,65.0,77.0,142.0,15,Mockfjärds AK
+JSM 2019 Eskilstuna,2019-09-21,male -67kg,Kevin KURULA,63.85,90.0,-95.0,-95.0,100.0,-104.0,106.0,90.0,106.0,196.0,16,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,male -67kg,Noa FRANZÉN,63.95,55.0,61.0,-66.0,73.0,80.0,-89.0,61.0,80.0,141.0,16,Jönköpings AK
+JSM 2019 Eskilstuna,2019-09-21,male -67kg,Hady MOOSAWY,64.45,55.0,-60.0,60.0,65.0,-70.0,-70.0,60.0,65.0,125.0,20,Jönköpings AK
+JSM 2019 Eskilstuna,2019-09-21,male -73kg,Fabian CABRÉ,72.15,96.0,101.0,104.0,127.0,-130.0,-132.0,104.0,127.0,231.0,18,Spårvägens TLK
+JSM 2019 Eskilstuna,2019-09-21,male -73kg,Mark VILLAROSA,72.84,87.0,91.0,-95.0,103.0,109.0,-115.0,91.0,109.0,200.0,19,HAK Greppet
+JSM 2019 Eskilstuna,2019-09-21,male -73kg,Eric SVENSSON,72.57,77.0,82.0,86.0,93.0,-99.0,104.0,86.0,104.0,190.0,15,Trelleborgs ABK
+JSM 2019 Eskilstuna,2019-09-21,male -81kg,Alvin BROMAN,76.67,-104.0,104.0,111.0,126.0,131.0,-135.0,111.0,131.0,242.0,16,Landskrona AK
+JSM 2019 Eskilstuna,2019-09-21,male -81kg,Adrian ÖSTER,77.9,103.0,107.0,-109.0,120.0,-126.0,-126.0,107.0,120.0,227.0,19,HAK Greppet
+JSM 2019 Eskilstuna,2019-09-21,male -81kg,Lukas CARLSROTH,79.4,92.0,96.0,-100.0,-125.0,128.0,-132.0,96.0,128.0,224.0,18,Trosa AIF
+JSM 2019 Eskilstuna,2019-09-21,male -81kg,Gabriel JOHANNESSON,76.52,92.0,95.0,-98.0,115.0,120.0,-122.0,95.0,120.0,215.0,18,Landskrona AK
+JSM 2019 Eskilstuna,2019-09-21,male -81kg,Ayob HUSEIN,79.3,80.0,85.0,-90.0,100.0,-105.0,-105.0,85.0,100.0,185.0,17,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,male -81kg,Max MEHLIN,75.55,75.0,-80.0,80.0,93.0,97.0,-100.0,80.0,97.0,177.0,24,Spårvägens TLK
+JSM 2019 Eskilstuna,2019-09-21,male -81kg,Mohammad MUSAVI,79.67,50.0,55.0,60.0,-60.0,60.0,66.0,60.0,66.0,126.0,14,Jönköpings AK
+JSM 2019 Eskilstuna,2019-09-21,male -89kg,Sokrates GRIGORIADIS,88.69,111.0,-116.0,-118.0,135.0,138.0,-143.0,111.0,138.0,249.0,19,Fyshuset klubb Gefle
+JSM 2019 Eskilstuna,2019-09-21,male -89kg,Christian-roberto ERICSSON,85.18,110.0,-115.0,117.0,130.0,-136.0,-138.0,117.0,130.0,247.0,20,Malmö LK
+JSM 2019 Eskilstuna,2019-09-21,male -89kg,Samir RAHBI,85.89,103.0,107.0,112.0,131.0,-137.0,-142.0,112.0,131.0,243.0,20,Vallentuna TK
+JSM 2019 Eskilstuna,2019-09-21,male -89kg,Joen VIKINGSSON SJÖBLOM,85.27,-105.0,105.0,-111.0,125.0,130.0,-135.0,105.0,130.0,235.0,16,C4 KS
+JSM 2019 Eskilstuna,2019-09-21,male -89kg,Linus VIKANDER,83.3,-102.0,-103.0,103.0,122.0,126.0,-130.0,103.0,126.0,229.0,18,Örebro City´s TK
+JSM 2019 Eskilstuna,2019-09-21,male -89kg,Kevin ZEMANN,84.42,92.0,97.0,102.0,118.0,123.0,-126.0,102.0,123.0,225.0,16,HAK Greppet
+JSM 2019 Eskilstuna,2019-09-21,male -89kg,Carl MELIN,86.95,75.0,80.0,83.0,100.0,105.0,108.0,83.0,108.0,191.0,19,Värnamo AK
+JSM 2019 Eskilstuna,2019-09-21,male -89kg,Anton ERIKSSON,88.92,75.0,-81.0,-81.0,105.0,-110.0,-110.0,75.0,105.0,180.0,19,Fyshuset klubb Gefle
+JSM 2019 Eskilstuna,2019-09-21,male -96kg,Olle NILSSON,95.67,105.0,-110.0,-111.0,126.0,130.0,-140.0,105.0,130.0,235.0,18,Sundsvalls AK
+JSM 2019 Eskilstuna,2019-09-21,male -96kg,Theodore LÖÖV VON HAGE,95.12,100.0,106.0,110.0,-120.0,-120.0,120.0,110.0,120.0,230.0,16,Spårvägens TLK
+JSM 2019 Eskilstuna,2019-09-21,male -96kg,Theodor NILSSON,92.12,90.0,95.0,-100.0,110.0,115.0,120.0,95.0,120.0,215.0,20,Växjö AK
+JSM 2019 Eskilstuna,2019-09-21,male -96kg,David FORCADO,94.47,80.0,85.0,-88.0,95.0,100.0,105.0,85.0,105.0,190.0,18,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,male -102kg,Oliwer ANDERSSON,96.01,65.0,71.0,75.0,95.0,101.0,-105.0,75.0,101.0,176.0,17,Landskrona AK
+JSM 2019 Eskilstuna,2019-09-21,male -102kg,Albin LEO,96.02,82.0,-87.0,87.0,76.0,-0.0,-0.0,87.0,76.0,163.0,19,Landskrona AK
+JSM 2019 Eskilstuna,2019-09-21,male -109kg,Jonathan BERGKVIST,103.0,125.0,-130.0,130.0,158.0,-169.0,-0.0,130.0,158.0,288.0,19,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,male -109kg,Ludwig ERIKSSON,108.09,85.0,90.0,95.0,122.0,129.0,-135.0,95.0,129.0,224.0,20,Karlstads AK
+JSM 2019 Eskilstuna,2019-09-21,male -109kg,Pontus BERGVALL,108.36,102.0,-107.0,-107.0,-121.0,-121.0,121.0,102.0,121.0,223.0,19,Norrköpings AK
+JSM 2019 Eskilstuna,2019-09-21,female -45kg,Emely PERSSON,43.6,35.0,37.0,40.0,45.0,48.0,-51.0,40.0,48.0,88.0,13,Mora AK
+JSM 2019 Eskilstuna,2019-09-21,female -45kg,Elisa DONNERHAG,41.0,29.0,32.0,-34.0,34.0,37.0,-40.0,32.0,37.0,69.0,12,Landskrona AK
+JSM 2019 Eskilstuna,2019-09-21,female -55kg,Dio RATSAMI,53.35,50.0,54.0,-57.0,60.0,65.0,70.0,54.0,70.0,124.0,20,AK Nilas
+JSM 2019 Eskilstuna,2019-09-21,female -55kg,Hanna BRODIN,50.15,42.0,45.0,-47.0,53.0,-56.0,56.0,45.0,56.0,101.0,15,Landskrona AK
+JSM 2019 Eskilstuna,2019-09-21,female -55kg,Zejna TURKOVIC,52.8,42.0,45.0,-48.0,47.0,50.0,-53.0,45.0,50.0,95.0,15,Landskrona AK
+JSM 2019 Eskilstuna,2019-09-21,female -55kg,Tindra WESSMAN,49.3,36.0,-38.0,38.0,51.0,-53.0,53.0,38.0,53.0,91.0,17,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,female -55kg,Wilda QUIST,51.65,-42.0,-42.0,-42.0,50.0,53.0,56.0,0.0,56.0,0.0,13,Spårvägens TLK
+JSM 2019 Eskilstuna,2019-09-21,female -59kg,Lina BACKLUND,58.85,63.0,65.0,67.0,73.0,76.0,78.0,67.0,78.0,145.0,17,Nordic AK
+JSM 2019 Eskilstuna,2019-09-21,female -59kg,Tilde MUHRMAN,57.7,55.0,58.0,61.0,-71.0,72.0,77.0,61.0,77.0,138.0,15,Falu AK
+JSM 2019 Eskilstuna,2019-09-21,female -59kg,Ella FRIGGHE,57.75,55.0,-60.0,60.0,68.0,71.0,75.0,60.0,75.0,135.0,16,Spårvägens TLK
+JSM 2019 Eskilstuna,2019-09-21,female -59kg,Jennifer ORRGÅRDE,59.0,56.0,59.0,61.0,66.0,-69.0,69.0,61.0,69.0,130.0,18,Borlänge AK
+JSM 2019 Eskilstuna,2019-09-21,female -59kg,Elin ALMROTH,58.0,-51.0,51.0,53.0,69.0,-72.0,-72.0,53.0,69.0,122.0,20,Sörby BoIS
+JSM 2019 Eskilstuna,2019-09-21,female -59kg,Tova MÅNSSON,57.2,40.0,43.0,45.0,62.0,65.0,-67.0,45.0,65.0,110.0,17,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,female -64kg,Alva CEDERHOLM,63.95,68.0,73.0,-76.0,80.0,83.0,85.0,73.0,85.0,158.0,20,Bifrost AK
+JSM 2019 Eskilstuna,2019-09-21,female -64kg,Nora BASIL,63.5,-56.0,56.0,60.0,63.0,67.0,72.0,60.0,72.0,132.0,15,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,female -64kg,Tuva DEVAD,62.55,50.0,54.0,58.0,60.0,65.0,67.0,58.0,67.0,125.0,15,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,female -64kg,Ida MELIN SJÖ,61.1,45.0,49.0,-53.0,55.0,60.0,66.0,49.0,66.0,115.0,14,Jönköpings AK
+JSM 2019 Eskilstuna,2019-09-21,female -64kg,Emelie SVENSSON,62.35,45.0,48.0,-52.0,55.0,-60.0,60.0,48.0,60.0,108.0,18,Jönköpings AK
+JSM 2019 Eskilstuna,2019-09-21,female -71kg,Wilma ANTFOLK,65.16,72.0,76.0,78.0,90.0,94.0,-97.0,78.0,94.0,172.0,18,AK Nilas
+JSM 2019 Eskilstuna,2019-09-21,female -71kg,My NORDBERG,69.45,-60.0,60.0,-63.0,70.0,-75.0,-75.0,60.0,70.0,130.0,17,Östersunds AK
+JSM 2019 Eskilstuna,2019-09-21,female -71kg,Johanna ANDERSSON,66.15,58.0,-61.0,-63.0,-68.0,68.0,-71.0,58.0,68.0,126.0,18,Borlänge AK
+JSM 2019 Eskilstuna,2019-09-21,female -76kg,Mimmi LIWENDAHL,74.3,72.0,-75.0,76.0,88.0,91.0,93.0,76.0,93.0,169.0,19,Stockholms AK
+JSM 2019 Eskilstuna,2019-09-21,female -76kg,Hillevi CARLSSON,72.32,68.0,71.0,74.0,88.0,-91.0,93.0,74.0,93.0,167.0,17,AK Nilas
+JSM 2019 Eskilstuna,2019-09-21,female -76kg,Nicol ERICSSON,73.12,70.0,-74.0,75.0,85.0,90.0,-93.0,75.0,90.0,165.0,16,Malmö LK
+JSM 2019 Eskilstuna,2019-09-21,female -76kg,Tyra HOLST,73.3,65.0,71.0,-73.0,78.0,83.0,86.0,71.0,86.0,157.0,18,Norrköpings AK
+JSM 2019 Eskilstuna,2019-09-21,female -76kg,Alice GRÖNQUIST,72.93,60.0,-65.0,66.0,70.0,-74.0,-74.0,66.0,70.0,136.0,20,Norrköpings AK
+JSM 2019 Eskilstuna,2019-09-21,female -81kg,Thea BERG,79.76,-52.0,53.0,56.0,60.0,64.0,-66.0,56.0,64.0,120.0,17,Allmänna SK
+JSM 2019 Eskilstuna,2019-09-21,female -87kg,Ebba BENGTSSON,83.48,65.0,-70.0,-72.0,85.0,-91.0,-0.0,65.0,85.0,150.0,20,Norrköpings AK
+JSM 2019 Eskilstuna,2019-09-21,female +87kg,Ellen ERIKSSON,97.92,57.0,61.0,-65.0,75.0,79.0,82.0,61.0,82.0,143.0,17,Karlstads AK
+JSM 2019 Eskilstuna,2019-09-21,female +87kg,Maja NILSSON,110.24,57.0,-62.0,62.0,72.0,75.0,80.0,62.0,80.0,142.0,16,Mariestads AIF

@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2024 Borlänge,2024-02-03,male -55kg,Leonel KNÖÖS,31.2,21.0,22.0,23.0,25.0,27.0,-28.0,23.0,27.0,50.0,11,Lugnet och Kristinegymnasiets IF
+Serie 1 2024 Borlänge,2024-02-03,male -73kg,Linus HAGSTRÖM,71.0,85.0,91.0,-96.0,110.0,115.0,120.0,91.0,120.0,211.0,31,Falu AK
+Serie 1 2024 Borlänge,2024-02-03,male -73kg,Milton KARLSSON,67.5,60.0,63.0,65.0,74.0,77.0,80.0,65.0,80.0,145.0,13,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,male -81kg,Noah VIKLUND,80.3,95.0,105.0,-111.0,117.0,122.0,127.0,105.0,127.0,232.0,21,Falu AK
+Serie 1 2024 Borlänge,2024-02-03,male -81kg,Viktor SÖDERBERG,76.05,60.0,65.0,67.0,80.0,85.0,88.0,67.0,88.0,155.0,15,Lugnet och Kristinegymnasiets IF
+Serie 1 2024 Borlänge,2024-02-03,male -81kg,Tomas BRUHN,80.75,45.0,50.0,54.0,65.0,-70.0,70.0,54.0,70.0,124.0,59,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,male -89kg,Simon JOHANSSON,88.4,106.0,112.0,-115.0,135.0,143.0,0.0,112.0,143.0,255.0,32,Falu AK
+Serie 1 2024 Borlänge,2024-02-03,male -89kg,Hamilton ENGSTRÖM WALLMAN,85.9,85.0,-93.0,95.0,105.0,-113.0,115.0,95.0,115.0,210.0,21,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,male -89kg,Matts STOOR,88.9,45.0,-50.0,50.0,55.0,60.0,65.0,50.0,65.0,115.0,59,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,male -96kg,Anton WIBERG,95.7,115.0,120.0,123.0,135.0,-142.0,142.0,123.0,142.0,265.0,27,Falu AK
+Serie 1 2024 Borlänge,2024-02-03,male -96kg,Umut ADMIS,91.7,110.0,-115.0,0.0,135.0,-142.0,142.0,110.0,142.0,252.0,24,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,male -96kg,Arda ADMIS,93.9,80.0,85.0,89.0,104.0,111.0,115.0,89.0,115.0,204.0,16,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,male -102kg,Christopher VILAGI,97.7,125.0,-130.0,130.0,150.0,160.0,0.0,130.0,160.0,290.0,28,Falu AK
+Serie 1 2024 Borlänge,2024-02-03,male -102kg,Felix ENGSTRÖM WALLMAN,97.0,94.0,101.0,106.0,115.0,123.0,130.0,106.0,130.0,236.0,18,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,male -109kg,Matti KUHA,108.95,75.0,80.0,85.0,90.0,-95.0,0.0,85.0,90.0,175.0,16,Vikmanshyttans AK
+Serie 1 2024 Borlänge,2024-02-03,female -49  kg,Lina DOTZSKY,46.0,39.0,42.0,-44.0,48.0,-51.0,51.0,42.0,51.0,93.0,14,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,female -55kg,Emely PERSSON,53.9,57.0,-62.0,62.0,72.0,76.0,-80.0,62.0,76.0,138.0,17,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,female -55kg,Esmeralda KNÖÖS,52.8,48.0,51.0,-52.0,-60.0,60.0,62.0,51.0,62.0,113.0,16,Lugnet och Kristinegymnasiets IF
+Serie 1 2024 Borlänge,2024-02-03,female -59kg,Tilde MUHRMAN,58.05,72.0,-76.0,76.0,95.0,-100.0,102.0,76.0,102.0,178.0,19,Falu AK
+Serie 1 2024 Borlänge,2024-02-03,female -59kg,Cassandra DANNBERG,57.4,45.0,50.0,-55.0,55.0,60.0,65.0,50.0,65.0,115.0,18,Sandvikens AK
+Serie 1 2024 Borlänge,2024-02-03,female -59kg,Stina BERGREN,57.3,43.0,44.0,45.0,55.0,58.0,60.0,45.0,60.0,105.0,18,Lugnet och Kristinegymnasiets IF
+Serie 1 2024 Borlänge,2024-02-03,female -64kg,Ebba LINDGREN,63.3,52.0,55.0,58.0,70.0,75.0,80.0,58.0,80.0,138.0,20,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,female -64kg,Michelle NYBERG,63.4,60.0,-64.0,65.0,65.0,70.0,73.0,65.0,73.0,138.0,32,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,female -64kg,Alice SJÖDIN,60.0,48.0,50.0,53.0,58.0,63.0,66.0,53.0,66.0,119.0,25,Sandvikens AK
+Serie 1 2024 Borlänge,2024-02-03,female -64kg,Tindra PERSSON,61.4,50.0,53.0,55.0,56.0,61.0,-64.0,55.0,61.0,116.0,14,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,female -64kg,Michaela ALWQVIST,62.7,40.0,42.0,-43.0,50.0,52.0,53.0,42.0,53.0,95.0,19,Lugnet och Kristinegymnasiets IF
+Serie 1 2024 Borlänge,2024-02-03,female -71kg,Lovisa LARSSON,69.85,60.0,-65.0,-67.0,78.0,83.0,88.0,60.0,88.0,148.0,19,Vikmanshyttans AK
+Serie 1 2024 Borlänge,2024-02-03,female -71kg,Beata SZÖCS,67.4,55.0,57.0,60.0,73.0,77.0,81.0,60.0,81.0,141.0,36,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,female -71kg,Anna KOLSTAD,64.7,38.0,40.0,42.0,50.0,53.0,-55.0,42.0,53.0,95.0,18,Lugnet och Kristinegymnasiets IF
+Serie 1 2024 Borlänge,2024-02-03,female -71kg,Farah ALBREJY,69.1,35.0,38.0,-40.0,45.0,48.0,50.0,38.0,50.0,88.0,17,Sandvikens AK
+Serie 1 2024 Borlänge,2024-02-03,female -76kg,Minna HELOAHO,75.3,58.0,62.0,66.0,75.0,80.0,-85.0,66.0,80.0,146.0,18,Borlänge AK
+Serie 1 2024 Borlänge,2024-02-03,female -76kg,Felicia GRÖNING,72.1,48.0,51.0,53.0,55.0,58.0,61.0,53.0,61.0,114.0,12,Borlänge AK

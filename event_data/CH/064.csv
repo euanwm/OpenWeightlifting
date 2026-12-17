@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 94,Nikolay Atanasaov,89.75,78,82,-85,97,103,107,82,107,189
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 88,Andreas Tapfer,83.35,68,71,75,85,88,92,75,92,167
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 79,Patrik Schmuck,71.55,62,-64,64,80,83,86,64,86,150
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 71,Samuel Büchler,65.45,58,64,-68,68,72,75,64,75,139
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 71,Urs Kern,69.25,55,59,62,68,73,77,62,77,139
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 110,Lukas Fritschti,99.85,60,63,-67,78,82,85,63,85,148
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 79,Hector Medranda Delgado,73.45,48,51,53,65,68,-70,53,68,121
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 56,Niklaus Graber,51.45,32,35,-37,36,40,44,35,44,79
-2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 79,Sredjan Dudukovic,74.15,-70,-72,-72,85,91,-95,0.0,91,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 94,Nikolay Atanasaov,89.75,78,82,-85,97,103,107,82,107,189,27,AS RORSCHACH,1
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 88,Andreas Tapfer,83.35,68,71,75,85,88,92,75,92,167,57,GKS ZURICH,2
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 79,Patrik Schmuck,71.55,62,-64,64,80,83,86,64,86,150,38,GKS ZURICH,3
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 71,Samuel Büchler,65.45,58,64,-68,68,72,75,64,75,139,38,AS RORSCHACH,4
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 71,Urs Kern,69.25,55,59,62,68,73,77,62,77,139,59,AS RORSCHACH,5
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 110,Lukas Fritschti,99.85,60,63,-67,78,82,85,63,85,148,17,VZG ZURICH,6
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 79,Hector Medranda Delgado,73.45,48,51,53,65,68,-70,53,68,121,18,VZG ZURICH,7
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 56,Niklaus Graber,51.45,32,35,-37,36,40,44,35,44,79,16,AS RORSCHACH,8
+2025/26 - R - Z4 - 2 - L3M,2026-02-08,male - M 79,Sredjan Dudukovic,74.15,-70,-72,-72,85,91,-95,0.0,91,0.0,31,VZG ZURICH,9

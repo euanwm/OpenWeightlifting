@@ -1,0 +1,30 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Kasza György Emlékverseny,2025-02-22,male férfi 55 kg,Lukács Szabolcs,53.9,58.0,61.0,63.0,-70.0,70.0,73.0,63.0,73.0,136.0,15,Szolnoki MÁV SE,Serdülő
+Kasza György Emlékverseny,2025-02-22,male férfi 55 kg,Szabó Erik Zalán,54.8,36.0,38.0,40.0,42.0,46.0,50.0,40.0,50.0,90.0,15,Kecskeméti Testedző Egyesület,Serdülő
+Kasza György Emlékverseny,2025-02-22,male férfi 81 kg,Túri Tamás,79.5,58.0,63.0,-66.0,74.0,79.0,81.0,63.0,81.0,144.0,15,Szegedi Lelkesedés SK,Serdülő
+Kasza György Emlékverseny,2025-02-22,male férfi 89 kg,Kis Botond,82.6,63.0,67.0,70.0,90.0,-94.0,95.0,70.0,95.0,165.0,14,Kecskeméti Testedző Egyesület,Serdülő
+Kasza György Emlékverseny,2025-02-22,male férfi 96 kg,Borók János,95.0,40.0,45.0,48.0,60.0,63.0,65.0,48.0,65.0,113.0,14,Kisújszállási Súlyemelő és Szabadidő Sportegyesület,Serdülő
+Kasza György Emlékverseny,2025-02-22,male férfi 55 kg,Barna Merse Tamás,54.7,63.0,66.0,-69.0,73.0,76.0,79.0,66.0,79.0,145.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Kasza György Emlékverseny,2025-02-22,male férfi 67 kg,Horváth Miksa,64.8,55.0,60.0,-62.0,65.0,70.0,72.0,60.0,72.0,132.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Kasza György Emlékverseny,2025-02-22,male férfi 96 kg,Mórocz Nándor,91.0,76.0,-80.0,-80.0,85.0,90.0,95.0,76.0,95.0,171.0,16,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Kasza György Emlékverseny,2025-02-22,male férfi 102 kg,Halász Gábor Zalán,101.6,48.0,52.0,55.0,65.0,-70.0,70.0,55.0,70.0,125.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Kasza György Emlékverseny,2025-02-22,male férfi + 102 kg,Tóth Balázs Bálint,140.0,65.0,70.0,75.0,85.0,-92.0,92.0,75.0,92.0,167.0,16,Kisújszállási Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Kasza György Emlékverseny,2025-02-22,male férfi + 102 kg,Kiss József,106.3,55.0,58.0,60.0,65.0,70.0,75.0,60.0,75.0,135.0,17,Kecskeméti Testedző Egyesület,Ifjúsági
+Kasza György Emlékverseny,2025-02-22,male férfi 67 kg,Szabó Kende,64.6,60.0,65.0,-68.0,80.0,85.0,90.0,65.0,90.0,155.0,20,Kisújszállási Súlyemelő és Szabadidő Sportegyesület,Junior
+Kasza György Emlékverseny,2025-02-22,male férfi 81 kg,Borsos Borisz Boldizsár,76.4,-90.0,-90.0,90.0,110.0,115.0,117.0,90.0,117.0,207.0,19,Kecskeméti Testedző Egyesület,Junior
+Kasza György Emlékverseny,2025-02-22,male férfi 89 kg,Kapás Dávid Donát,88.7,70.0,75.0,-80.0,-93.0,93.0,96.0,75.0,96.0,171.0,18,Kecskeméti Testedző Egyesület,Junior
+Kasza György Emlékverseny,2025-02-22,male férfi 96 kg,Nagy Zsolt,94.0,100.0,110.0,120.0,130.0,140.0,145.0,120.0,145.0,265.0,19,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Kasza György Emlékverseny,2025-02-22,male férfi + 109 kg,ifj. Tyukodi András,125.0,120.0,130.0,135.0,160.0,-165.0,-165.0,135.0,160.0,295.0,19,Kisújszállási Súlyemelő és Szabadidő Sportegyesület,Junior
+Kasza György Emlékverseny,2025-02-22,male férfi + 109 kg,Kun Nándor,137.0,-75.0,-75.0,-75.0,-0.0,-0.0,-0.0,0.0,0.0,0.0,20,Kisújszállási Súlyemelő és Szabadidő Sportegyesület,Junior
+Kasza György Emlékverseny,2025-02-22,male férfi 61 kg,Papp Róbert Mihály,60.2,72.0,77.0,82.0,91.0,96.0,100.0,82.0,100.0,182.0,34,Szegedi Lelkesedés SK,Felnőtt
+Kasza György Emlékverseny,2025-02-22,male férfi 73 kg,Kémeri Mihály,73.0,80.0,-85.0,-85.0,105.0,110.0,115.0,80.0,115.0,195.0,21,Kisújszállási Súlyemelő és Szabadidő Sportegyesület,Felnőtt
+Kasza György Emlékverseny,2025-02-22,male férfi 81 kg,Nagy Dániel,80.2,100.0,110.0,-120.0,130.0,140.0,-150.0,110.0,140.0,250.0,25,Kecskeméti Testedző Egyesület,Felnőtt
+Kasza György Emlékverseny,2025-02-22,male férfi 89 kg,Tóth Bence József,85.8,80.0,85.0,88.0,110.0,115.0,120.0,88.0,120.0,208.0,23,Szegedi Lelkesedés SK,Felnőtt
+Kasza György Emlékverseny,2025-02-22,male férfi 96 kg,Hoffmann Károly,95.1,75.0,-80.0,-80.0,95.0,100.0,-0.0,75.0,100.0,175.0,51,Kecskeméti Testedző Egyesület,Felnőtt
+Kasza György Emlékverseny,2025-02-22,male férfi 102 kg,Balázs Ádám,101.8,100.0,105.0,-110.0,115.0,120.0,-125.0,105.0,120.0,225.0,31,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Felnőtt
+Kasza György Emlékverseny,2025-02-22,male férfi 102 kg,Jenei Zsigmond,98.0,50.0,52.0,-55.0,50.0,-60.0,-0.0,52.0,50.0,102.0,38,Kisújszállási Súlyemelő és Szabadidő Sportegyesület,Felnőtt
+Kasza György Emlékverseny,2025-02-22,male férfi 109 kg,Tölli László Sándor,108.8,115.0,-120.0,120.0,150.0,-160.0,-165.0,120.0,150.0,270.0,37,Kecskeméti Testedző Egyesület,Felnőtt
+Kasza György Emlékverseny,2025-02-22,female női 49 kg,Országh Arina Lilla,48.9,-25.0,25.0,26.0,33.0,35.0,37.0,26.0,37.0,63.0,14,Kecskeméti Testedző Egyesület,Serdülő
+Kasza György Emlékverseny,2025-02-22,female női 55 kg,Danics Boglárka,51.2,28.0,30.0,32.0,35.0,40.0,-43.0,32.0,40.0,72.0,18,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Kasza György Emlékverseny,2025-02-22,female női + 87 kg,Mórocz Noémi,89.0,60.0,62.0,64.0,70.0,75.0,78.0,64.0,78.0,142.0,18,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Kasza György Emlékverseny,2025-02-22,female női 64 kg,Vrazsovits Rita,64.0,37.0,42.0,44.0,47.0,52.0,54.0,44.0,54.0,98.0,34,Szegedi Lelkesedés SK,Felnőtt

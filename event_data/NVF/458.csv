@@ -1,9 +1,60 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner,Emmelin Kleppenes-Rygg,59,20,21,23,25,26,28,23,28,51
-Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner,Heidi Nævdal,49,37,40,42,46,-49,49,42,49,91
-Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner,Julie Erdal Dingstad,59,45,-47,47,55,59,63,47,63,110
-Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner,Lea Berge Jensen,55,-51,51,54,-64,64,66,54,66,120
-Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner,Lilje Kristine M. Røyseth,59,35,38,40,54,-57,57,40,57,97
-Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner,Mathea Dyvik Kvaale,55,29,31,33,38,41,43,33,43,76
-Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner,Nora Kristin Haugland,55,34,36,38,43,46,48,38,48,86
-Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,59,52,55,57,-64,64,-68,57,64,121
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 55kg,Nora Kristin Haugland,0,34,36,38,43,46,48,38,48,86,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 55kg,Lea Berge Jensen,0,-51,51,54,-64,64,66,54,66,120,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 59kg,Lilje Kristine M. Røyseth,0,35,38,40,54,-57,57,40,57,97,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 59kg,Sandra Viktoria N. Amundsen,0,52,55,57,-64,64,-68,57,64,121,0,AK Bjørgvin,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 55kg,Mathea Dyvik Kvaale,0,29,31,33,38,41,43,33,43,76,0,Hitra VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 49kg,Heidi Nævdal,0,37,40,42,46,-49,49,42,49,91,0,AK Bjørgvin,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 59kg,Emmelin Kleppenes-Rygg,0,20,21,23,25,26,28,23,28,51,0,Breimsbygda IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 59kg,Julie Erdal Dingstad,0,45,-47,47,55,59,63,47,63,110,0,Spydeberg Atletene,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 67kg,Erik Orasmäe,0,67,70,-72,79,82,85,70,85,155,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 61kg,Jørgen Bysveen,0,50,53,55,63,67,72,55,72,127,0,T&IL National,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 55kg,Roland Siska,0,42,45,-47,59,62,65,45,65,110,0,Hitra VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 61kg,Anders Lysø Sletvold,0,41,-44,-44,58,60,-62,41,60,101,0,Hitra VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 61kg,Ruben Skjørestad,0,35,38,40,47,50,52,40,52,92,0,Vigrestad IK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 67kg,Noah Mathias R. Svanholm,0,-71,-71,-71,-85,0,0,0.0,0.0,0.0,0,Gjøvik AK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 55kg,Alexander Stormoen Bruun,0,24,28,-30,33,-38,38,28,38,66,0,Nidelv IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 61kg,Emil Viktor Sveum,0,73,82,-85,90,100,101,82,101,183,0,Gjøvik AK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 55kg,Jacob T. Sverdrup,0,35,37,39,42,44,46,39,46,85,0,Larvik AK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 67kg,Tomack Sand,0,71,73,76,95,100,102,76,102,178,0,Hitra VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 61kg,Marius Karagiannis,0,-42,42,-45,-52,52,56,42,56,98,0,T&IL National,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 64kg,Eline Høien,0,54,57,-61,60,65,-73,57,65,122,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 81kg,Mille Østbye Dekke,0,38,41,44,50,56,-58,44,56,100,0,Spydeberg Atletene,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,35,38,-41,46,48,50,38,50,88,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner +81kg,Maria-Isabel Velasquez Lie,0,58,62,65,72,77,-82,65,77,142,0,Spydeberg Atletene,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 76kg,Mariell Endestad Hellevang,0,62,65,67,81,84,-86,67,84,151,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 64kg,Hannah-Emilie D. Iversen,0,35,40,-42,50,55,-60,40,55,95,0,Gjøvik AK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,29,31,33,40,42,44,33,44,77,0,Hitra VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Ungdom Kvinner 71kg,Martine Kollbotn,0,20,22,25,30,31,33,25,33,58,0,Breimsbygda IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,William Kyvik,0,63,67,-70,79,83,-88,67,83,150,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,Aksel Lykkebø Svorstøl,0,84,87,90,105,110,115,90,115,205,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,Andreas Kvamsås Savland,0,59,62,-65,-70,70,-74,62,70,132,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,Sondre Elias Fredriksen,0,52,56,58,65,70,72,58,72,130,0,Nidelv IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,Aaron Jensen Fauske,0,69,72,-75,81,86,-90,72,86,158,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,Sean Elliot Rafols Paudel,0,72,76,-80,89,96,-101,76,96,172,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,Erik A.F. Johansson,0,-75,75,78,93,97,-100,78,97,175,0,AK Bjørgvin,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,Rene A. Rand Djupå,0,69,-72,72,85,88,90,72,90,162,0,Hitra VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 73kg,Lyder Slagstad Aamot,0,44,46,48,52,-56,-56,48,52,100,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 81kg,Alvolai Myrvang Røyseth,0,106,-109,110,127,132,136,110,136,246,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 81kg,Ruben Vikhals Bjerkan,0,92,95,-98,115,118,-120,95,118,213,0,Nidelv IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 81kg,Brede Tengel Lesto,0,70,-74,-74,90,94,97,70,97,167,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 81kg,Sondre K. Friestad,0,65,67,-70,-85,-85,-85,67,0.0,0.0,0,Vigrestad IK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 81kg,Kristian Ege,0,70,-73,73,78,80,82,73,82,155,0,Vigrestad IK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,71,74,76,94,100,-105,76,100,176,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 81kg,Henrik F. Kjeldsberg,0,57,62,-65,67,-72,72,62,72,134,0,Nidelv IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 81kg,Emilian V Roulet-Dubonet,0,70,-73,73,-91,91,-94,73,91,164,0,Nidelv IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,94,98,101,120,127,-131,101,127,228,0,AK Bjørgvin,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 102kg,William A. Christiansen,0,108,-112,112,136,141,-145,112,141,253,0,Larvik AK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 89kg,Adrian Rosmæl Skauge,0,-93,93,97,108,112,-115,97,112,209,0,Nidelv IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 96kg,Jakub Karol Kudyba,0,88,92,-95,97,101,106,92,106,198,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn +102kg,Ove Berge Christiansen,0,58,62,-65,73,77,81,62,81,143,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 89kg,Oliver Mitseim-Haugan,0,-80,80,84,100,108,-116,84,108,192,0,Tønsberg-Kam.,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 89kg,Nima Berntsen Lama,0,99,102,105,118,-122,122,105,122,227,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Ungdom Menn 96kg,Anton Bruntland Gustavson,0,83,86,-90,96,100,103,86,103,189,0,Vigrestad IK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Junior Menn 81kg,Rasmus Heggvik Aune,0,104,-108,108,130,135,0,108,135,243,0,Hitra VK,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Junior Kvinner 81kg,Trine Endestad Hellevang,0,71,74,77,-89,90,94,77,94,171,0,Tambarskjelvar IL,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Junior Kvinner 55kg,Ronja Lenvik,0,64,67,70,83,87,90,70,90,160,0,Hitra VK,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Junior Menn 73kg,Stefan Rønnevik,0,100,105,110,125,-134,-134,110,125,235,0,Tysvær VK,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Junior Kvinner 81kg,Linn Christina Larssen,0,73,75,77,92,95,97,77,97,174,0,Larvik AK,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,female - Junior Kvinner 81kg,Laila Therese K. Bjørnarheim,0,-73,75,-81,93,97,-101,75,97,172,0,Breimsbygda IL,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Norgesmesterskap Ungdom,2023-11-25,male - Junior Menn 102kg,William Hjelde Stormoen,0,92,97,102,117,122,127,102,127,229,0,Nidelv IL,Junior Menn,Naustdalshallen

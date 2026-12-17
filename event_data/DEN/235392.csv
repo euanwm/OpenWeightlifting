@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+VM SENIOR,1999-11-28,male,Henrik Nobel,105.0,147.5,0.0,0.0,185.0,0.0,0.0,147.5,185.0,332.5,25,AK Gotha
+VM SENIOR,1999-11-28,male,Bo Hegnsborg,109.0,142.5,0.0,0.0,170.0,0.0,0.0,142.5,170.0,312.5,24,AK Viking
+VM SENIOR,1999-11-28,male,Henrik Kaus,116.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,24,AK Viking
+VM SENIOR,1999-11-28,female,Claudia Mues Jørgensen,93.0,95.0,0.0,0.0,107.5,0.0,0.0,95.0,107.5,202.5,24,Ålholm IF

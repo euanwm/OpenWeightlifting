@@ -1,4 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 45,Ingvild Bratterud,997,48,51,54,60,64,68,54,68,122
-Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 45,Maria Israelsson,87,43,-46,-48,47,-50,-50,43,47,90
-Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 55,Eva Bjørkeng,59,45,48,50,55,58,-62,50,58,108
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 45 +87kg,Ingvild Bratterud,0,48,51,54,60,64,68,54,68,122,0,Tromsø AK,Veteran Kvinner over 45,Alfheim
+Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 45 87kg,Maria Israelsson,0,43,-46,-48,47,-50,-50,43,47,90,0,Tromsø AK,Veteran Kvinner over 45,Alfheim
+Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 55 59kg,Eva Bjørkeng,0,45,48,50,55,58,-62,50,58,108,0,Tromsø AK,Veteran Kvinner over 55,Alfheim
+Tromsø AK Seriestevne,2025-02-22,female - Junior Kvinner 81kg,Hedda Øverli,0,-80,-80,80,101,-103,0,80,101,181,0,Tromsø AK,Junior Kvinner,Alfheim
+Tromsø AK Seriestevne,2025-02-22,female - Junior Kvinner 76kg,Lea Berle Horne,0,85,89,92,110,116,-120,92,116,208,0,Tromsø AK,Junior Kvinner,Alfheim
+Tromsø AK Seriestevne,2025-02-22,female - Senior Kvinner 81kg,Elise Lindberg,0,33,35,38,47,50,55,38,55,93,0,Tromsø AK,Senior Kvinner,Alfheim
+Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 35 87kg,Renate Skagseth,0,-43,43,45,55,-60,60,45,60,105,0,Tromsø AK,Veteran Kvinner over 35,Alfheim
+Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 40 76kg,Hannah Ming Siu Vickers,0,39,41,43,51,54,-57,43,54,97,0,Tromsø AK,Veteran Kvinner over 40,Alfheim
+Tromsø AK Seriestevne,2025-02-22,female - Veteran Kvinner over 35 71kg,Susann Skagseth,0,37,-40,-40,45,47,51,37,51,88,0,Tromsø AK,Veteran Kvinner over 35,Alfheim

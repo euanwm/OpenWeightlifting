@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+MM-kilpailut,2013-10-26,female 69,Vuohijoki Anni,68.61,79.0,0,0,97.0,0,0,79.0,97.0,176.0,25,TP,MM
+MM-kilpailut,2013-10-26,male 105+,Roininen Teemu,132.03,147.0,0,0,189.0,0,0,147.0,189.0,336.0,27,LeKi,MM
+MM-kilpailut,2013-10-26,male 105+,Oja Eero,122.76,150.0,0,0,185.0,0,0,150.0,185.0,335.0,22,OAK,MM

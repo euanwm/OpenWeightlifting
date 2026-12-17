@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset kilpailut,2012-01-12,female 53,Niemelä Laura,51.22,53.0,0,0,60.0,0,0,53.0,60.0,113.0,29,LoLif,ks
+Kansalliset kilpailut,2012-01-12,male 77,Keränen Silja,74.22,40.0,0,0,53.0,0,0,40.0,53.0,93.0,0,NuVo,ks
+Kansalliset kilpailut,2012-01-12,male 105,Välilä Kerkko,94.34,105.0,0,0,120.0,0,0,105.0,120.0,225.0,29,Herakles,ks
+Kansalliset kilpailut,2012-01-12,male 105+,Hynni Pertti,127.35,130.0,0,0,171.0,0,0,130.0,171.0,301.0,52,Herakles,ks
+Kansalliset kilpailut,2012-01-12,male 105+,Kasanen Heikki,107.63,67.0,0,0,95.0,0,0,67.0,95.0,162.0,57,Bodonos,ks

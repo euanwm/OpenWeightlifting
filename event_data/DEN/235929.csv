@@ -1,0 +1,65 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Femkamp 2015,2015-06-13,male -56kg,Hamza Hassan,47.5,35.0,38.0,41.0,52.0,-55.0,-55.0,41.0,52.0,93.0,14,AK Viking
+DM Femkamp 2015,2015-06-13,male -56kg,Ludvig Edelman,50.5,31.0,33.0,35.0,41.0,45.0,47.0,35.0,47.0,82.0,12,Forum
+DM Femkamp 2015,2015-06-13,male -56kg,Benjamin Oved,48.1,20.0,23.0,26.0,25.0,29.0,31.0,26.0,31.0,57.0,12,Bagsværd VK
+DM Femkamp 2015,2015-06-13,male -56kg,Alexander Schandorph,46.1,18.0,20.0,-22.0,24.0,26.0,-28.0,20.0,26.0,46.0,11,AK Viking
+DM Femkamp 2015,2015-06-13,male -56kg,Magnus Johansen,28.1,12.0,13.0,14.0,14.0,16.0,18.0,14.0,18.0,32.0,9,AK Viking
+DM Femkamp 2015,2015-06-13,male -56kg,Christian Petersen,36.1,12.0,13.0,-14.0,14.0,16.0,17.0,13.0,17.0,30.0,8,AK Viking
+DM Femkamp 2015,2015-06-13,male -56kg,Noah Mortensen,30.2,10.0,-0.0,-0.0,10.0,11.0,12.0,10.0,12.0,22.0,8,AK Viking
+DM Femkamp 2015,2015-06-13,male -69kg,Mathias Strøm,68.6,97.0,102.0,-106.0,125.0,131.0,-136.0,102.0,131.0,233.0,25,IK 99
+DM Femkamp 2015,2015-06-13,male -69kg,Samuel Gyldenris,64.9,65.0,70.0,-74.0,85.0,-90.0,90.0,70.0,90.0,160.0,15,AK Atlas
+DM Femkamp 2015,2015-06-13,male -69kg,Arne Skou Pedersen,63.9,62.0,66.0,-70.0,73.0,77.0,80.0,66.0,80.0,146.0,18,Forum
+DM Femkamp 2015,2015-06-13,male -69kg,Dion Wibling,66.7,60.0,-65.0,-65.0,75.0,78.0,82.0,60.0,82.0,142.0,17,AK Viking
+DM Femkamp 2015,2015-06-13,male -69kg,Anders Warberg Johansen,67.2,48.0,51.0,53.0,58.0,61.0,63.0,53.0,63.0,116.0,14,AK Viking
+DM Femkamp 2015,2015-06-13,male -69kg,Sebastian Schmidt,64.1,20.0,22.0,24.0,24.0,26.0,28.0,24.0,28.0,52.0,13,AK Viking
+DM Femkamp 2015,2015-06-13,male -77kg,Glen Poulsen,75.2,-100.0,100.0,-103.0,125.0,128.0,131.0,100.0,131.0,231.0,26,AK Atlas
+DM Femkamp 2015,2015-06-13,male -77kg,Emil Matthews,76.3,80.0,86.0,-92.0,110.0,120.0,-125.0,86.0,120.0,206.0,21,AK Atlas
+DM Femkamp 2015,2015-06-13,male -77kg,Kevin Nielsen,75.2,85.0,89.0,92.0,105.0,-110.0,-110.0,92.0,105.0,197.0,15,AK Jyden
+DM Femkamp 2015,2015-06-13,male -77kg,David Havmand,71.0,-80.0,80.0,-90.0,100.0,111.0,-116.0,80.0,111.0,191.0,31,IK 99
+DM Femkamp 2015,2015-06-13,male -77kg,Magnus Wedfald,75.1,-73.0,73.0,-77.0,95.0,-102.0,-102.0,73.0,95.0,168.0,16,AK Jyden
+DM Femkamp 2015,2015-06-13,male -77kg,Peter Eskam,73.8,55.0,-60.0,-60.0,75.0,-80.0,82.0,55.0,82.0,137.0,36,AK Viking
+DM Femkamp 2015,2015-06-13,male -77kg,Thomas Jensen,76.1,46.0,-50.0,50.0,62.0,-66.0,66.0,50.0,66.0,116.0,44,Fighters
+DM Femkamp 2015,2015-06-13,male -85kg,Christian Madsen,83.2,93.0,98.0,102.0,120.0,125.0,130.0,102.0,130.0,232.0,21,AK Jyden
+DM Femkamp 2015,2015-06-13,male -85kg,Kasper Bredahl,81.0,86.0,90.0,96.0,105.0,110.0,-114.0,96.0,110.0,206.0,18,VK 49
+DM Femkamp 2015,2015-06-13,male -85kg,Thomas Stig Jacobsen,81.9,85.0,-90.0,-90.0,-110.0,110.0,-116.0,85.0,110.0,195.0,23,Sportshøjskolen
+DM Femkamp 2015,2015-06-13,male -85kg,Lasse Boelck Paulsen,80.2,-80.0,80.0,85.0,103.0,106.0,-0.0,85.0,106.0,191.0,21,Bagsværd VK
+DM Femkamp 2015,2015-06-13,male -85kg,Natthawut Buasai Mikkelsen,83.4,68.0,72.0,75.0,83.0,88.0,92.0,75.0,92.0,167.0,15,Bagsværd VK
+DM Femkamp 2015,2015-06-13,male -85kg,Niels Rask,77.6,70.0,74.0,76.0,90.0,-95.0,-95.0,76.0,90.0,166.0,27,AK Viking
+DM Femkamp 2015,2015-06-13,male -85kg,Kris Suckow-Breum,83.0,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,20,AK Atlas
+DM Femkamp 2015,2015-06-13,male -85kg,Mads Mortensen,79.6,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,45,AK Viking
+DM Femkamp 2015,2015-06-13,male -94           kg,Søren Larsen,91.2,-105.0,105.0,-110.0,125.0,-130.0,130.0,105.0,130.0,235.0,27,Sportshøjskolen
+DM Femkamp 2015,2015-06-13,male -94           kg,Kasper Skovmann,91.8,84.0,88.0,-92.0,110.0,115.0,-118.0,88.0,115.0,203.0,25,Napoleon Complex Barbell Club
+DM Femkamp 2015,2015-06-13,male -94           kg,Martin Edwers Rasmussen,87.4,75.0,82.0,-90.0,100.0,105.0,-110.0,82.0,105.0,187.0,29,HG Vægtløftning/Styrkeløft
+DM Femkamp 2015,2015-06-13,male -94           kg,Morten Østfeldt,85.3,70.0,76.0,-80.0,88.0,93.0,-96.0,76.0,93.0,169.0,40,AK Atlas
+DM Femkamp 2015,2015-06-13,male -94           kg,Frederik Skov-Larsen,88.7,45.0,-52.0,54.0,75.0,82.0,85.0,54.0,85.0,139.0,41,Fighters
+DM Femkamp 2015,2015-06-13,male -94           kg,Rene Hansen,90.2,57.0,58.0,59.0,66.0,-0.0,-0.0,59.0,66.0,125.0,71,AK Viking
+DM Femkamp 2015,2015-06-13,male -105          kg,Mikkel Andersen,104.9,135.0,140.0,143.0,165.0,170.0,-175.0,143.0,170.0,313.0,26,AK Viking
+DM Femkamp 2015,2015-06-13,male -105          kg,Max Hildebrand,100.1,125.0,130.0,-133.0,147.0,-151.0,-153.0,130.0,147.0,277.0,25,Sportshøjskolen
+DM Femkamp 2015,2015-06-13,male -105          kg,Jakob Helin,104.3,100.0,105.0,110.0,120.0,-123.0,-123.0,110.0,120.0,230.0,19,AK Jyden
+DM Femkamp 2015,2015-06-13,male -105          kg,Casper Forum Zindel,95.0,99.0,104.0,-106.0,114.0,-119.0,121.0,104.0,121.0,225.0,25,Bagsværd VK
+DM Femkamp 2015,2015-06-13,male -105          kg,Henrik Breddam,95.6,-85.0,85.0,90.0,-110.0,110.0,116.0,90.0,116.0,206.0,24,Napoleon Complex Barbell Club
+DM Femkamp 2015,2015-06-13,male -105          kg,Niels N. Pleimert,102.1,85.0,-90.0,-90.0,-110.0,-110.0,110.0,85.0,110.0,195.0,32,Napoleon Complex Barbell Club
+DM Femkamp 2015,2015-06-13,male -105          kg,Bjørn Nielsen,95.0,60.0,66.0,71.0,60.0,70.0,75.0,71.0,75.0,146.0,56,Roskilde AK
+DM Femkamp 2015,2015-06-13,male -105          kg,Jeppe Nørgaard,94.9,135.0,140.0,-145.0,-175.0,-176.0,-178.0,140.0,0.0,0.0,27,Sportshøjskolen
+DM Femkamp 2015,2015-06-13,male +105kg,Patrick Schnipper,110.6,85.0,-89.0,-90.0,105.0,-110.0,110.0,85.0,110.0,195.0,26,IK 99
+DM Femkamp 2015,2015-06-13,male +105kg,Frank Rasmussen,108.6,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,50,Bagsværd VK
+DM Femkamp 2015,2015-06-13,male +105kg,Steven Borgwardt,126.5,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,25,Napoleon Complex Barbell Club
+DM Femkamp 2015,2015-06-13,female -48kg,Siff Wibling,41.0,33.0,35.0,37.0,38.0,41.0,-44.0,37.0,41.0,78.0,12,AK Viking
+DM Femkamp 2015,2015-06-13,female -48kg,Samia Danris,40.2,26.0,28.0,30.0,33.0,35.0,-37.0,30.0,35.0,65.0,13,AK Viking
+DM Femkamp 2015,2015-06-13,female -53           kg,Christina Trier Ejstrup,51.6,64.0,67.0,-70.0,80.0,83.0,-85.0,67.0,83.0,150.0,30,AK Viking
+DM Femkamp 2015,2015-06-13,female -53           kg,Tina Himmelstrup Jensen,51.5,53.0,56.0,-59.0,65.0,69.0,71.0,56.0,71.0,127.0,32,IK 99
+DM Femkamp 2015,2015-06-13,female -58           kg,Marina Andersen,55.7,56.0,59.0,-61.0,68.0,70.0,72.0,59.0,72.0,131.0,23,Sportshøjskolen
+DM Femkamp 2015,2015-06-13,female -58           kg,Freja Obel Rosendahl,57.2,53.0,56.0,-58.0,62.0,64.0,66.0,56.0,66.0,122.0,15,AK Viking
+DM Femkamp 2015,2015-06-13,female -63           kg,Ine Andersson,61.8,75.0,78.0,-81.0,91.0,96.0,-100.0,78.0,96.0,174.0,25,Sportshøjskolen
+DM Femkamp 2015,2015-06-13,female -63           kg,Cecilie Claville Christiansen,58.5,66.0,70.0,-72.0,-80.0,81.0,85.0,70.0,85.0,155.0,23,Sportshøjskolen
+DM Femkamp 2015,2015-06-13,female -63           kg,Sara Ellegaard,60.0,-62.0,62.0,65.0,78.0,81.0,-84.0,65.0,81.0,146.0,22,AK Jyden
+DM Femkamp 2015,2015-06-13,female -63           kg,Ida Marie Wellendorph Bertram,58.8,48.0,-51.0,-53.0,70.0,-72.0,-73.0,48.0,70.0,118.0,25,Ålholm IF
+DM Femkamp 2015,2015-06-13,female -63           kg,Amanda Obel Rosendahl,61.5,35.0,-37.0,-37.0,50.0,52.0,54.0,35.0,54.0,89.0,53,AK Viking
+DM Femkamp 2015,2015-06-13,female -63           kg,Christina Mortensen,58.5,35.0,37.0,40.0,40.0,43.0,45.0,40.0,45.0,85.0,38,AK Viking
+DM Femkamp 2015,2015-06-13,female -69           kg,Mette Fasmila Pedersen,68.1,-68.0,-69.0,70.0,79.0,82.0,-84.0,70.0,82.0,152.0,22,AK Viking
+DM Femkamp 2015,2015-06-13,female -69           kg,Belinda Ervolder,66.7,-48.0,50.0,-52.0,55.0,-58.0,-58.0,50.0,55.0,105.0,20,Ålholm IF
+DM Femkamp 2015,2015-06-13,female -69           kg,Caroline Gernsøe,64.5,27.0,31.0,35.0,35.0,40.0,45.0,35.0,45.0,80.0,16,Bagsværd VK
+DM Femkamp 2015,2015-06-13,female -69           kg,Jessie Sarah Larsen,66.8,-61.0,-61.0,-61.0,0.0,-0.0,-0.0,0.0,0.0,0.0,16,Ålholm IF
+DM Femkamp 2015,2015-06-13,female -75           kg,Monica Mazzoli,72.3,40.0,-43.0,-43.0,-52.0,52.0,-55.0,40.0,52.0,92.0,23,AK Viking
+DM Femkamp 2015,2015-06-13,female +75kg,Anette Maria Christensen,88.0,68.0,70.0,-72.0,80.0,83.0,-0.0,70.0,83.0,153.0,30,Napoleon Complex Barbell Club
+DM Femkamp 2015,2015-06-13,female +75kg,Nicole Kaare Frømming,80.1,58.0,62.0,-65.0,-68.0,68.0,71.0,62.0,71.0,133.0,25,IK 99

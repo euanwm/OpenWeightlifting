@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JUBI-CUP,1993-08-21,male,Jacob Asp,75.0,117.5,0.0,0.0,152.5,0.0,0.0,117.5,152.5,270.0,22,Ålholm IF
+JUBI-CUP,1993-08-21,male,Henrik Herr,90.0,130.0,0.0,0.0,162.5,0.0,0.0,130.0,162.5,292.5,28,AK Viking
+JUBI-CUP,1993-08-21,male,Gordon Lund,83.0,120.0,0.0,0.0,152.5,0.0,0.0,120.0,152.5,272.5,27,AK Gotha
+JUBI-CUP,1993-08-21,male,Hans Jørgensen,81.0,115.0,0.0,0.0,152.5,0.0,0.0,115.0,152.5,267.5,33,Ålholm IF
+JUBI-CUP,1993-08-21,male,Henrik Nobel,89.0,125.0,0.0,0.0,150.0,0.0,0.0,125.0,150.0,275.0,19,AK Gotha
+JUBI-CUP,1993-08-21,male,Jesper Hein Jørgensen,84.0,115.0,0.0,0.0,140.0,0.0,0.0,115.0,140.0,255.0,23,VK Kono
+JUBI-CUP,1993-08-21,male,Nils Erlandsen,118.0,120.0,0.0,0.0,162.5,0.0,0.0,120.0,162.5,282.5,22,Ringsted IF
+JUBI-CUP,1993-08-21,male,Roland Giessing,106.0,125.0,0.0,0.0,147.5,0.0,0.0,125.0,147.5,272.5,27,AK Viking
+JUBI-CUP,1993-08-21,male,Jan Nissen,79.0,107.5,0.0,0.0,130.0,0.0,0.0,107.5,130.0,237.5,20,Ålholm IF
+JUBI-CUP,1993-08-21,male,Johnny Larsen,82.0,105.0,0.0,0.0,125.0,0.0,0.0,105.0,125.0,230.0,28,Ringsted IF
+JUBI-CUP,1993-08-21,male,Henrik Høst,78.0,95.0,0.0,0.0,127.5,0.0,0.0,95.0,127.5,222.5,32,Lillerød Vægtløfter Klub
+JUBI-CUP,1993-08-21,male,Martin Faber,63.0,85.0,0.0,0.0,107.5,0.0,0.0,85.0,107.5,192.5,21,Ålholm IF
+JUBI-CUP,1993-08-21,male,Bo Hegnsborg,83.0,105.0,0.0,0.0,120.0,0.0,0.0,105.0,120.0,225.0,18,AK Viking
+JUBI-CUP,1993-08-21,male,Tommy Darling Larsen,70.0,90.0,0.0,0.0,112.5,0.0,0.0,90.0,112.5,202.5,26,Ringsted IF
+JUBI-CUP,1993-08-21,male,Peter Pfeiffer,88.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,22,IK 99
+JUBI-CUP,1993-08-21,male,Søren Nymand,78.0,95.0,0.0,0.0,110.0,0.0,0.0,95.0,110.0,205.0,19,Ålholm IF
+JUBI-CUP,1993-08-21,male,Mike Lodberg,67.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,22,Ålholm IF
+JUBI-CUP,1993-08-21,male,Lars Bromose,76.0,85.0,0.0,0.0,110.0,0.0,0.0,85.0,110.0,195.0,33,Lillerød Vægtløfter Klub
+JUBI-CUP,1993-08-21,male,John Englund,107.0,100.0,0.0,0.0,122.5,0.0,0.0,100.0,122.5,222.5,27,Ålholm IF
+JUBI-CUP,1993-08-21,male,Henrik Eriksen,72.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,19,VK Kono
+JUBI-CUP,1993-08-21,male,Ole Carstensen,83.0,80.0,0.0,0.0,112.5,0.0,0.0,80.0,112.5,192.5,49,VK Esbern Snare
+JUBI-CUP,1993-08-21,male,Jens Ibsen,64.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,17,Ålholm IF
+JUBI-CUP,1993-08-21,male,Mikkel Vesterdal Poulsen,78.0,85.0,0.0,0.0,95.0,0.0,0.0,85.0,95.0,180.0,18,Lillerød Vægtløfter Klub
+JUBI-CUP,1993-08-21,male,Jan Molin,62.0,70.0,0.0,0.0,82.5,0.0,0.0,70.0,82.5,152.5,30,VK Kono
+JUBI-CUP,1993-08-21,male,Lennert Schultz,88.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,7,Ringsted IF
+JUBI-CUP,1993-08-21,male,Per Klembo Nielsen,52.0,60.0,0.0,0.0,72.5,0.0,0.0,60.0,72.5,132.5,18,VK Esbern Snare
+JUBI-CUP,1993-08-21,male,Erling Hansen,74.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,54,VK Esbern Snare
+JUBI-CUP,1993-08-21,male,Allan Flittner,65.0,65.0,0.0,0.0,82.5,0.0,0.0,65.0,82.5,147.5,17,HG Vægtløftning/Styrkeløft
+JUBI-CUP,1993-08-21,male,Søren Poder,45.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,12,AK Viking
+JUBI-CUP,1993-08-21,male,Kasper Pulz Jensen,116.0,75.0,0.0,0.0,110.0,0.0,0.0,75.0,110.0,185.0,24,Ringsted IF
+JUBI-CUP,1993-08-21,male,Stefan Rennebod,63.0,52.5,0.0,0.0,75.0,0.0,0.0,52.5,75.0,127.5,17,VK Kono
+JUBI-CUP,1993-08-21,male,Martin Fisker Schmidt,70.0,57.5,0.0,0.0,77.5,0.0,0.0,57.5,77.5,135.0,19,Lillerød Vægtløfter Klub
+JUBI-CUP,1993-08-21,male,Steen Jocumsen,67.0,50.0,0.0,0.0,75.0,0.0,0.0,50.0,75.0,125.0,26,Lillerød Vægtløfter Klub
+JUBI-CUP,1993-08-21,male,Frank Flittner,78.0,55.0,0.0,0.0,80.0,0.0,0.0,55.0,80.0,135.0,21,HG Vægtløftning/Styrkeløft
+JUBI-CUP,1993-08-21,male,Lars Enevoldsen,63.0,45.0,0.0,0.0,72.5,0.0,0.0,45.0,72.5,117.5,16,Ålholm IF
+JUBI-CUP,1993-08-21,male,Allan Grauengaard,58.0,52.5,0.0,0.0,40.0,0.0,0.0,52.5,40.0,92.5,15,AK Atlas
+JUBI-CUP,1993-08-21,male,Joachim Hansen,66.0,47.5,0.0,0.0,50.0,0.0,0.0,47.5,50.0,97.5,1992,Lillerød Vægtløfter Klub
+JUBI-CUP,1993-08-21,male,Steffen Sejer Hansen,79.0,50.0,0.0,0.0,55.0,0.0,0.0,50.0,55.0,105.0,14,VK Esbern Snare
+JUBI-CUP,1993-08-21,male,Allan Hansen,73.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,14,VK Kono
+JUBI-CUP,1993-08-21,male,Peter Vintersborg,89.0,110.0,0.0,0.0,0.0,0.0,0.0,110.0,0.0,0.0,52,HG Vægtløftning/Styrkeløft
+JUBI-CUP,1993-08-21,female,Birgitte Olsen,74.0,50.0,0.0,0.0,75.0,0.0,0.0,50.0,75.0,125.0,26,Roskilde AK
+JUBI-CUP,1993-08-21,female,Charlotte Brüel-Holler,63.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,31,Ålholm IF

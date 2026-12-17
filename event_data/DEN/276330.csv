@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC junior 2020,2020-01-18,male,Natthawut Buasai Mikkelsen,100.3,115.0,120.0,-124.0,144.0,-151.0,151.0,120.0,151.0,271.0,19,Bagsværd VK
+CWC junior 2020,2020-01-18,male,Joseph Margaryan,95.6,116.0,-121.0,-121.0,-145.0,147.0,-151.0,116.0,147.0,263.0,19,AK Viking
+CWC junior 2020,2020-01-18,male,Andreas Panayotis,94.5,108.0,113.0,-119.0,143.0,148.0,-151.0,113.0,148.0,261.0,19,Århus Atlet Klub
+CWC junior 2020,2020-01-18,male,Bastian Trudslev,73.7,88.0,-92.0,94.0,113.0,117.0,-121.0,94.0,117.0,211.0,18,AK Jyden
+CWC junior 2020,2020-01-18,male,Cameron Tappin,70.9,70.0,-75.0,75.0,90.0,-95.0,-100.0,75.0,90.0,165.0,19,St Birinus
+CWC junior 2020,2020-01-18,male,Nicky Chengde ye,67.2,60.0,65.0,-68.0,85.0,90.0,-93.0,65.0,90.0,155.0,17,AK Viking
+CWC junior 2020,2020-01-18,male,Marcus Strömberg,102.2,75.0,80.0,85.0,95.0,100.0,105.0,85.0,105.0,190.0,17,Trelleborgs ABK
+CWC junior 2020,2020-01-18,female,Jasmin Agertoft,63.7,62.0,65.0,67.0,78.0,83.0,-85.0,67.0,83.0,150.0,18,Bagsværd VK
+CWC junior 2020,2020-01-18,female,Sandra Krause,57.0,50.0,53.0,55.0,68.0,72.0,-75.0,55.0,72.0,127.0,19,Frankfurt
+CWC junior 2020,2020-01-18,female,Victoria Gjørtsvang,86.1,63.0,67.0,-70.0,-86.0,86.0,90.0,67.0,90.0,157.0,19,Århus Atlet Klub
+CWC junior 2020,2020-01-18,female,Line Gertz,61.6,45.0,48.0,51.0,60.0,63.0,68.0,51.0,68.0,119.0,18,IK 99

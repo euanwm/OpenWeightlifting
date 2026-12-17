@@ -1,0 +1,60 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM senior 2020,2020-11-14,male -61kg,Alexander Nyberg,59.4,70.0,74.0,76.0,91.0,95.0,-98.0,76.0,95.0,171.0,15,Århus Crossfit Vægtløftning
+DM senior 2020,2020-11-14,male -61kg,Kasper Lund,59.4,55.0,-58.0,60.0,70.0,73.0,75.0,60.0,75.0,135.0,16,Århus Crossfit Vægtløftning
+DM senior 2020,2020-11-14,male -67kg,Jack Xu,67.0,85.0,89.0,-93.0,114.0,119.0,123.0,89.0,123.0,212.0,29,Bagsværd VK
+DM senior 2020,2020-11-14,male -67kg,Micklas Grandorf Hansen,65.4,76.0,79.0,81.0,95.0,100.0,-103.0,81.0,100.0,181.0,15,IK 99
+DM senior 2020,2020-11-14,male -67kg,Jesper Nordentoft Jespersen,65.7,-77.0,-77.0,77.0,-95.0,-95.0,-95.0,77.0,0.0,0.0,32,Aalborg VLF
+DM senior 2020,2020-11-14,male -73kg,Nicky Chengde ye,68.8,-70.0,70.0,75.0,-100.0,100.0,105.0,75.0,105.0,180.0,18,AK Viking
+DM senior 2020,2020-11-14,male -81kg,Tim Kring,76.8,120.0,125.0,-130.0,150.0,160.0,-0.0,125.0,160.0,285.0,30,IK 99
+DM senior 2020,2020-11-14,male -81kg,Martin Phuc Tran,80.7,112.0,116.0,121.0,135.0,-140.0,141.0,121.0,141.0,262.0,25,Sportshøjskolen
+DM senior 2020,2020-11-14,male -81kg,Marco Pedersen,78.0,110.0,-114.0,-117.0,133.0,137.0,141.0,110.0,141.0,251.0,21,IK 99
+DM senior 2020,2020-11-14,male -81kg,Lasse Yassine Bräuner,79.5,103.0,108.0,114.0,125.0,130.0,-133.0,114.0,130.0,244.0,26,AK Atlas
+DM senior 2020,2020-11-14,male -89kg,Omed Alam,84.0,143.0,147.0,-151.0,170.0,176.0,-181.0,147.0,176.0,323.0,21,Sportshøjskolen
+DM senior 2020,2020-11-14,male -89kg,Rasmus Knudsen,86.5,110.0,115.0,120.0,135.0,-140.0,-141.0,120.0,135.0,255.0,23,AK Heros
+DM senior 2020,2020-11-14,male -89kg,Sebastian Agersø,87.6,105.0,111.0,115.0,129.0,135.0,140.0,115.0,140.0,255.0,23,Bagsværd VK
+DM senior 2020,2020-11-14,male -96kg,Tobias Spedtsberg,93.0,133.0,137.0,-141.0,-160.0,160.0,170.0,137.0,170.0,307.0,28,IK 99
+DM senior 2020,2020-11-14,male -96kg,Esben Bragason,95.0,115.0,-119.0,119.0,138.0,142.0,-147.0,119.0,142.0,261.0,25,IK 99
+DM senior 2020,2020-11-14,male -96kg,Mathias Constantin Lindhardt,94.6,-120.0,120.0,-134.0,130.0,139.0,-146.0,120.0,139.0,259.0,26,AK Atlas
+DM senior 2020,2020-11-14,male -96kg,Andreas Panayotis,95.7,105.0,110.0,-116.0,135.0,140.0,145.0,110.0,145.0,255.0,20,Århus Atlet Klub
+DM senior 2020,2020-11-14,male -96kg,Gustav Jørgensen,95.1,-108.0,-108.0,110.0,132.0,135.0,-140.0,110.0,135.0,245.0,23,Bagsværd VK
+DM senior 2020,2020-11-14,male -102kg,Jacob Alexander Panayotis Diakovasilis,101.8,130.0,137.0,143.0,-170.0,171.0,-181.0,143.0,171.0,314.0,24,Århus Atlet Klub
+DM senior 2020,2020-11-14,male -102kg,Ole Lykke Thomsen,97.4,-115.0,115.0,121.0,148.0,-153.0,-153.0,121.0,148.0,269.0,23,Bagsværd VK
+DM senior 2020,2020-11-14,male -102kg,Morten Trolle Ahrenkiel,98.5,110.0,120.0,-122.0,135.0,145.0,-147.0,120.0,145.0,265.0,43,AK Gotha
+DM senior 2020,2020-11-14,male -109kg,Johannes Birk Poulsen,108.2,123.0,128.0,133.0,-160.0,161.0,-167.0,133.0,161.0,294.0,22,Århus Atlet Klub
+DM senior 2020,2020-11-14,male -109kg,Natthawut Buasai Mikkelsen,105.6,115.0,-123.0,123.0,140.0,-148.0,-152.0,123.0,140.0,263.0,20,Bagsværd VK
+DM senior 2020,2020-11-14,male -109kg,Bora Batur,103.7,105.0,109.0,-113.0,122.0,-128.0,-131.0,109.0,122.0,231.0,21,Ålholm IF
+DM senior 2020,2020-11-14,male +109kg,Thomas Kronborg Larsen,115.0,142.0,147.0,-150.0,170.0,-177.0,-177.0,147.0,170.0,317.0,31,Sportshøjskolen
+DM senior 2020,2020-11-14,male +109kg,Martin Minkwitz,117.4,121.0,-126.0,-126.0,-150.0,151.0,160.0,121.0,160.0,281.0,27,IK 99
+DM senior 2020,2020-11-14,male +109kg,Michael Buth Rasmussen,126.6,110.0,116.0,121.0,140.0,146.0,-152.0,121.0,146.0,267.0,38,AK Atlas
+DM senior 2020,2020-11-14,female -55kg,Katrine Bruhn,54.0,-74.0,74.0,-77.0,92.0,95.0,-100.0,74.0,95.0,169.0,28,AK Atlas
+DM senior 2020,2020-11-14,female -55kg,Sandra Høgfeldt Jensen,53.1,73.0,75.0,-80.0,85.0,90.0,93.0,75.0,93.0,168.0,26,AK Atlas
+DM senior 2020,2020-11-14,female -55kg,Luna Ohm Lydestad,53.6,59.0,-62.0,-63.0,72.0,-75.0,-77.0,59.0,72.0,131.0,16,IK 99
+DM senior 2020,2020-11-14,female -55kg,Simone von Linstow,53.0,-55.0,55.0,59.0,65.0,69.0,-73.0,59.0,69.0,128.0,26,Ålholm IF
+DM senior 2020,2020-11-14,female -59kg,Amalie Løvind,59.0,-75.0,75.0,-78.0,90.0,96.0,-101.0,75.0,96.0,171.0,26,Ålholm IF
+DM senior 2020,2020-11-14,female -59kg,Natascha Toft Simonsen,58.6,60.0,63.0,65.0,78.0,-81.0,-81.0,65.0,78.0,143.0,27,Bagsværd VK
+DM senior 2020,2020-11-14,female -59kg,Pia Melin Mortensen,58.6,-53.0,53.0,-57.0,63.0,66.0,-68.0,53.0,66.0,119.0,33,Ålholm IF
+DM senior 2020,2020-11-14,female -59kg,Siff Wibling,58.1,63.0,66.0,68.0,-75.0,-75.0,-0.0,68.0,0.0,0.0,17,AK Viking
+DM senior 2020,2020-11-14,female -64kg,Amanda Novakowska Poulsen,62.8,80.0,83.0,85.0,100.0,102.0,-0.0,85.0,102.0,187.0,27,IK 99
+DM senior 2020,2020-11-14,female -64kg,Mille Celina Søgaard,60.9,76.0,-79.0,79.0,-97.0,97.0,101.0,79.0,101.0,180.0,26,IK 99
+DM senior 2020,2020-11-14,female -64kg,Helena Isabell Zoffmann Rønnebæk,63.0,70.0,74.0,78.0,90.0,94.0,-98.0,78.0,94.0,172.0,24,IK 99
+DM senior 2020,2020-11-14,female -64kg,Jasmin Agertoft,63.4,66.0,69.0,71.0,79.0,84.0,-88.0,71.0,84.0,155.0,19,Bagsværd VK
+DM senior 2020,2020-11-14,female -64kg,Emilia Wodzka,63.1,67.0,-71.0,-71.0,81.0,-84.0,-84.0,67.0,81.0,148.0,26,Bagsværd VK
+DM senior 2020,2020-11-14,female -64kg,Maibrit Reynheim Petersen,63.7,60.0,63.0,-66.0,75.0,-80.0,80.0,63.0,80.0,143.0,23,AK Atlas
+DM senior 2020,2020-11-14,female -64kg,Nana Juel Ibsen,62.3,-65.0,-65.0,-65.0,80.0,-83.0,-85.0,0.0,80.0,0.0,24,IK 99
+DM senior 2020,2020-11-14,female -64kg,Kiki Andersen,63.0,-77.0,-78.0,-78.0,-89.0,91.0,94.0,0.0,94.0,0.0,27,IK 99
+DM senior 2020,2020-11-14,female -71kg,Mette Fasmila Pedersen,70.9,78.0,83.0,-86.0,93.0,-97.0,97.0,83.0,97.0,180.0,27,Bagsværd VK
+DM senior 2020,2020-11-14,female -71kg,Nanna Lønstrup Vigild,70.9,70.0,74.0,-79.0,90.0,95.0,-97.0,74.0,95.0,169.0,25,AK Atlas
+DM senior 2020,2020-11-14,female -71kg,Lærke Busk Christensen,68.8,61.0,-65.0,65.0,78.0,81.0,84.0,65.0,84.0,149.0,24,AK Heros
+DM senior 2020,2020-11-14,female -71kg,Amalie Breiner Havmand,65.4,60.0,63.0,-65.0,77.0,80.0,-84.0,63.0,80.0,143.0,26,IK 99
+DM senior 2020,2020-11-14,female -71kg,Daniela Nicole Sørensen,66.4,60.0,-65.0,-65.0,-75.0,-75.0,-77.0,60.0,0.0,0.0,28,IK 99
+DM senior 2020,2020-11-14,female -76kg,Clara Jul Andreasen,74.9,85.0,89.0,-92.0,102.0,105.0,-107.0,89.0,105.0,194.0,23,IK 99
+DM senior 2020,2020-11-14,female -76kg,Maiken Buch Christensen,73.4,-82.0,-82.0,82.0,-103.0,103.0,-108.0,82.0,103.0,185.0,22,Sportshøjskolen
+DM senior 2020,2020-11-14,female -76kg,Clara Boch-Jakobsen,75.1,67.0,-71.0,72.0,75.0,78.0,81.0,72.0,81.0,153.0,22,IK 99
+DM senior 2020,2020-11-14,female -81kg,Veronika Storm,80.9,72.0,75.0,78.0,94.0,98.0,102.0,78.0,102.0,180.0,22,AK Atlas
+DM senior 2020,2020-11-14,female -87kg,Anne Sofie Vejsgaard Jensen,85.7,82.0,87.0,-90.0,95.0,101.0,-106.0,87.0,101.0,188.0,22,Hobro SVF
+DM senior 2020,2020-11-14,female +87kg,Louise Vennekilde,91.5,85.0,90.0,95.0,105.0,110.0,115.0,95.0,115.0,210.0,34,AK Atlas
+DM senior 2020,2020-11-14,female +87kg,Anette Maria Christensen,92.4,71.0,74.0,-77.0,91.0,94.0,-97.0,74.0,94.0,168.0,36,Bagsværd VK
+DM senior 2020,2020-11-14,male udenfor konkurrence,Mathias Klitskov,102.6,113.0,117.0,120.0,130.0,-135.0,-138.0,120.0,130.0,250.0,27,Sportshøjskolen
+DM senior 2020,2020-11-14,female udenfor konkurrence,Marie Ravn Pedersen,69.7,58.0,62.0,65.0,77.0,81.0,-83.0,65.0,81.0,146.0,20,Sportshøjskolen
+DM senior 2020,2020-11-14,female udenfor konkurrence,Ida Vinkel Averhoff,69.4,57.0,63.0,-66.0,72.0,76.0,81.0,63.0,81.0,144.0,21,Sportshøjskolen
+DM senior 2020,2020-11-14,female udenfor konkurrence,Anne Sofie Skjellerup,72.3,58.0,62.0,-67.0,75.0,-80.0,82.0,62.0,82.0,144.0,20,Sportshøjskolen

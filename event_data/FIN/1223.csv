@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kymintehtaan piirikunnalinen kilpailu,2019-02-23,female 81,Paananen Mari,80.5,50.0,0,0,65.0,0,0,50.0,65.0,115.0,43,ÄH,pk
+Kymintehtaan piirikunnalinen kilpailu,2019-02-23,male 89,Liljeqvist Henrik,84.7,55.0,0,0,95.0,0,0,55.0,95.0,150.0,37,KuKisa,pk
+Kymintehtaan piirikunnalinen kilpailu,2019-02-23,male 109,Inkeroinen Markku,103.2,70.0,0,0,100.0,0,0,70.0,100.0,170.0,47,KuKisa,pk

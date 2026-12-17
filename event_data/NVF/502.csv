@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Nasjonalt stevne,2023-12-28,male - Ungdom Menn,Cornelis Belsby,55,22,24,-26,30,34,36,24,36,60
-T&IL National Nasjonalt stevne,2023-12-28,male - Veteran Menn over 35,Erlend Nordrum,89,55,60,62,85,-90,90,62,90,152
-T&IL National Nasjonalt stevne,2023-12-28,male - Veteran Menn over 40,Harald Borgebund,67,55,58,60,70,72,75,60,75,135
-T&IL National Nasjonalt stevne,2023-12-28,male - Ungdom Menn,Jørgen Bysveen,61,50,55,-57,70,74,-76,55,74,129
-T&IL National Nasjonalt stevne,2023-12-28,female - Ungdom Kvinner,Luna Wangberg Møgster,55,15,16,17,18,20,22,17,22,39
-T&IL National Nasjonalt stevne,2023-12-28,male - Ungdom Menn,Marius Karagiannis,61,43,46,48,53,57,-59,48,57,105
-T&IL National Nasjonalt stevne,2023-12-28,male - Veteran Menn over 45,Roy Arne Bysveen,67,35,38,40,45,50,52,40,52,92
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Nasjonalt stevne,2023-12-28,male - Veteran Menn over 35 89kg,Erlend Nordrum,0,55,60,62,85,-90,90,62,90,152,0,T&IL National,Veteran Menn over 35,Sarpsborg
+T&IL National Nasjonalt stevne,2023-12-28,male - Veteran Menn over 40 67kg,Harald Borgebund,0,55,58,60,70,72,75,60,75,135,0,T&IL National,Veteran Menn over 40,Sarpsborg
+T&IL National Nasjonalt stevne,2023-12-28,male - Ungdom Menn 61kg,Jørgen Bysveen,0,50,55,-57,70,74,-76,55,74,129,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Nasjonalt stevne,2023-12-28,female - Ungdom Kvinner 55kg,Luna Wangberg Møgster,0,15,16,17,18,20,22,17,22,39,0,T&IL National,Ungdom Kvinner,Sarpsborg
+T&IL National Nasjonalt stevne,2023-12-28,male - Ungdom Menn 61kg,Marius Karagiannis,0,43,46,48,53,57,-59,48,57,105,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Nasjonalt stevne,2023-12-28,male - Veteran Menn over 45 67kg,Roy Arne Bysveen,0,35,38,40,45,50,52,40,52,92,0,T&IL National,Veteran Menn over 45,Sarpsborg
+T&IL National Nasjonalt stevne,2023-12-28,male - Ungdom Menn 55kg,Cornelis Belsby,0,22,24,-26,30,34,36,24,36,60,0,T&IL National,Ungdom Menn,Sarpsborg

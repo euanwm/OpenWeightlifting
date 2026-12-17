@@ -1,0 +1,41 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Hugo OTTOSSON,105.71,145.0,150.0,155.0,185.0,195.0,-202.0,155.0,195.0,350.0,23,Örebro City´s TK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Christopher VILAGI,98.08,135.0,140.0,145.0,160.0,-168.0,170.0,145.0,170.0,315.0,29,Falu AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Ivar OLSSON,98.14,125.0,132.0,140.0,155.0,165.0,175.0,140.0,175.0,315.0,30,Mossebergs AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Victor AHLM,80.83,112.0,-117.0,-117.0,145.0,150.0,155.0,112.0,155.0,267.0,28,HAK Greppet
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Simon LANG,89.78,110.0,118.0,122.0,140.0,148.0,151.0,122.0,151.0,273.0,17,HAK Greppet
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Adrian ÖSTER,83.47,110.0,115.0,120.0,140.0,-145.0,-145.0,120.0,140.0,260.0,24,HAK Greppet
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Oscar OVEGREN,88.33,114.0,-118.0,-118.0,144.0,-148.0,148.0,114.0,148.0,262.0,32,Örebro City´s TK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Klas EKBERG,104.32,115.0,121.0,126.0,145.0,150.0,155.0,126.0,155.0,281.0,28,Falu AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Robin RIDELL,105.3,120.0,125.0,-130.0,150.0,155.0,-166.0,125.0,155.0,280.0,29,HAK Greppet
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Anton WIBERG,98.45,115.0,120.0,-125.0,140.0,146.0,150.0,120.0,150.0,270.0,28,Falu AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Linus HAGSTRÖM,70.81,90.0,95.0,-100.0,120.0,126.0,131.0,95.0,131.0,226.0,31,Falu AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Felix HENRIKSSON,83.56,100.0,-107.0,107.0,130.0,135.0,140.0,107.0,140.0,247.0,28,Mossebergs AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Andreas DYBERG,118.01,115.0,121.0,125.0,145.0,153.0,-160.0,125.0,153.0,278.0,30,HAK Greppet
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Robin ÅKESÄTER,86.75,95.0,100.0,105.0,120.0,130.0,140.0,105.0,140.0,245.0,32,HAK Greppet
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Karl LIND,99.1,110.0,115.0,-120.0,135.0,140.0,145.0,115.0,145.0,260.0,27,Örebro City´s TK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Noah VIKLUND,81.68,100.0,106.0,110.0,125.0,-130.0,-132.0,110.0,125.0,235.0,21,Falu AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Martin JÄPPINEN,135.88,115.0,120.0,125.0,145.0,155.0,-165.0,125.0,155.0,280.0,26,Örebro City´s TK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Mathias BERGMAN,96.52,100.0,110.0,117.0,125.0,133.0,-136.0,117.0,133.0,250.0,36,Mossebergs AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Jonathan PERSSON,72.07,-82.0,82.0,-86.0,105.0,112.0,118.0,82.0,118.0,200.0,28,Falu AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Andreas ERIKSSON,89.38,90.0,95.0,100.0,115.0,120.0,-125.0,100.0,120.0,220.0,32,Mossebergs AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Albin ENERBÄCK,75.63,80.0,-85.0,85.0,103.0,-108.0,108.0,85.0,108.0,193.0,27,Mossebergs AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,David SCHNEIDER,80.26,80.0,87.0,93.0,100.0,-110.0,-110.0,93.0,100.0,193.0,33,Mossebergs AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Adam STERNHAG,91.65,80.0,85.0,90.0,105.0,110.0,115.0,90.0,115.0,205.0,25,Örebro City´s TK
+LAG-SM Final 2024 Helsingborg,2024-11-23,male,Andreas JOHANSSON,94.53,-85.0,85.0,90.0,110.0,115.0,-118.0,90.0,115.0,205.0,43,Örebro City´s TK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Jennifer ANDERSSON,66.4,92.0,96.0,98.0,113.0,117.0,-122.0,98.0,117.0,215.0,23,AK Nilas
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Ida ÅKERLUND,73.05,85.0,90.0,93.0,105.0,-110.0,111.0,93.0,111.0,204.0,31,Allmänna SK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Donna BERGLUND,59.45,72.0,75.0,78.0,90.0,95.0,100.0,78.0,100.0,178.0,26,Allmänna SK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Maria HESKETH,68.0,80.0,85.0,-88.0,98.0,103.0,105.0,85.0,105.0,190.0,34,Allmänna SK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Marica MERKEL JOHANSSON,61.15,72.0,75.0,77.0,88.0,91.0,93.0,77.0,93.0,170.0,33,Stockholms AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Åsa MÅRTENSSON,70.17,72.0,76.0,80.0,96.0,-100.0,102.0,80.0,102.0,182.0,39,AK Nilas
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Antonia FÄLT KOTTULINSKY,76.45,75.0,81.0,86.0,96.0,103.0,-110.0,86.0,103.0,189.0,32,Allmänna SK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Melissa KAHILAINEN,63.75,68.0,71.0,74.0,88.0,92.0,96.0,74.0,96.0,170.0,26,Stockholms AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Anna YANG,51.65,58.0,61.0,64.0,81.0,-85.0,-85.0,64.0,81.0,145.0,29,AK Nilas
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Paula JUNHOV RINDBERG,85.0,80.0,-85.0,85.0,98.0,102.0,106.0,85.0,106.0,191.0,36,Stockholms AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Lisa RADOJEWSKA,72.1,70.0,74.0,78.0,93.0,97.0,-101.0,78.0,97.0,175.0,27,Stockholms AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Katarina VUORENSYRJÄ EMILSSON,62.15,-69.0,-69.0,69.0,88.0,-91.0,91.0,69.0,91.0,160.0,30,Kalmar AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Jasmine GRACIA,57.85,-58.0,58.0,61.0,80.0,84.0,-88.0,61.0,84.0,145.0,27,AK Nilas
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Emmie ÅKESSON,68.5,60.0,63.0,66.0,77.0,81.0,85.0,66.0,85.0,151.0,27,Kalmar AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Moa PETERSÉN,82.05,68.0,-70.0,-70.0,85.0,88.0,-90.0,68.0,88.0,156.0,25,Kalmar AK
+LAG-SM Final 2024 Helsingborg,2024-11-23,female,Lisa NYSTRÖM,63.6,56.0,60.0,-63.0,68.0,72.0,75.0,60.0,75.0,135.0,34,Kalmar AK

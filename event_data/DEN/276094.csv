@@ -1,0 +1,45 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM ungdom 2019,2019-02-23,male,Esben Helmø-Larsen,70.5,85.0,90.0,95.0,105.0,115.0,118.0,95.0,118.0,213.0,15,Bagsværd VK
+DM ungdom 2019,2019-02-23,male,Baldur Freyr Finsson,79.6,70.0,75.0,80.0,100.0,-103.0,103.0,80.0,103.0,183.0,15,Bagsværd VK
+DM ungdom 2019,2019-02-23,male,Mads Menke,79.7,78.0,82.0,-85.0,90.0,95.0,100.0,82.0,100.0,182.0,15,WL 8600
+DM ungdom 2019,2019-02-23,male,Frederik Stein,64.1,-65.0,68.0,71.0,80.0,85.0,88.0,71.0,88.0,159.0,15,Ringsted IF
+DM ungdom 2019,2019-02-23,male,Adam Muratov,75.9,73.0,76.0,79.0,85.0,90.0,-95.0,79.0,90.0,169.0,15,Ålholm IF
+DM ungdom 2019,2019-02-23,male,Jonathan Bach Andersen,50.9,44.0,47.0,49.0,60.0,64.0,-66.0,49.0,64.0,113.0,15,AK Jyden
+DM ungdom 2019,2019-02-23,male,Jakob Bergstedt,71.8,50.0,56.0,62.0,72.0,77.0,-82.0,62.0,77.0,139.0,17,VK 49
+DM ungdom 2019,2019-02-23,male,Nikolaj Lerche,48.6,38.0,40.0,42.0,50.0,53.0,56.0,42.0,56.0,98.0,14,Svendborg Atlet Club
+DM ungdom 2019,2019-02-23,male,William Kofoed Fich-Olsen,60.7,45.0,48.0,51.0,-62.0,62.0,65.0,51.0,65.0,116.0,15,AK Dan
+DM ungdom 2019,2019-02-23,male,Alexander Nyberg,47.6,37.0,-40.0,-41.0,47.0,51.0,54.0,37.0,54.0,91.0,13,Århus Crossfit Vægtløftning
+DM ungdom 2019,2019-02-23,male,Luka Tiago Jensen,35.9,28.0,30.0,-32.0,35.0,-0.0,-0.0,30.0,35.0,65.0,13,IK 99
+DM ungdom 2019,2019-02-23,male,Noah Vincent,73.0,45.0,49.0,53.0,60.0,-65.0,-65.0,53.0,60.0,113.0,15,Bagsværd VK
+DM ungdom 2019,2019-02-23,male,Gustav Bendix Beiter,102.4,48.0,52.0,55.0,65.0,70.0,75.0,55.0,75.0,130.0,16,IK 99
+DM ungdom 2019,2019-02-23,male,Alfred Høj,29.3,20.0,22.0,-23.0,24.0,26.0,28.0,22.0,28.0,50.0,10,AK Viking
+DM ungdom 2019,2019-02-23,male,Magnus Olesen,52.1,35.0,-37.0,37.0,45.0,50.0,-55.0,37.0,50.0,87.0,13,Svendborg Atlet Club
+DM ungdom 2019,2019-02-23,male,Oliver Ege Hedman,49.6,33.0,35.0,-38.0,43.0,47.0,-53.0,35.0,47.0,82.0,13,Ålholm IF
+DM ungdom 2019,2019-02-23,male,Silas Hansen,62.3,26.0,28.0,-31.0,37.0,39.0,-41.0,28.0,39.0,67.0,10,AK Viking
+DM ungdom 2019,2019-02-23,male,Rasmus Borgkvist Hansen,42.9,17.0,19.0,21.0,22.0,24.0,26.0,21.0,26.0,47.0,12,Århus Crossfit Vægtløftning
+DM ungdom 2019,2019-02-23,male,Malthe Kairies,33.5,15.0,17.0,-19.0,19.0,-21.0,-21.0,17.0,19.0,36.0,10,Ålholm IF
+DM ungdom 2019,2019-02-23,male,Simon Bie Midtgaard,47.9,15.0,17.0,19.0,23.0,25.0,27.0,19.0,27.0,46.0,12,Århus Crossfit Vægtløftning
+DM ungdom 2019,2019-02-23,female,Siff Wibling,57.2,60.0,64.0,-67.0,70.0,-74.0,74.0,64.0,74.0,138.0,15,AK Viking
+DM ungdom 2019,2019-02-23,female,Luna Ohm Lydestad,50.1,47.0,49.0,51.0,59.0,61.0,63.0,51.0,63.0,114.0,14,IK 99
+DM ungdom 2019,2019-02-23,female,Maya Bjørnvik,54.7,44.0,48.0,50.0,57.0,60.0,62.0,50.0,62.0,112.0,16,Bagsværd VK
+DM ungdom 2019,2019-02-23,female,Sophie Lerche,31.8,26.0,27.0,29.0,35.0,37.0,40.0,29.0,40.0,69.0,11,Svendborg Atlet Club
+DM ungdom 2019,2019-02-23,female,Emilie Schmidt-Lund,63.1,50.0,53.0,-55.0,59.0,-63.0,63.0,53.0,63.0,116.0,15,IK 99
+DM ungdom 2019,2019-02-23,female,Samia Danris,53.7,40.0,43.0,46.0,52.0,-56.0,56.0,46.0,56.0,102.0,16,AK Viking
+DM ungdom 2019,2019-02-23,female,Emily lykke Nielsen,38.3,29.0,31.0,33.0,39.0,41.0,-44.0,33.0,41.0,74.0,11,AK Viking
+DM ungdom 2019,2019-02-23,female,Ronja Leutert,66.7,40.0,43.0,45.0,55.0,58.0,60.0,45.0,60.0,105.0,15,AK Viking
+DM ungdom 2019,2019-02-23,female,Leyla Muratov,33.8,24.0,-26.0,-27.0,31.0,33.0,-35.0,24.0,33.0,57.0,10,Ålholm IF
+DM ungdom 2019,2019-02-23,female,Ida Caroline Mørck,40.7,25.0,27.0,29.0,33.0,35.0,37.0,29.0,37.0,66.0,12,Bagsværd VK
+DM ungdom 2019,2019-02-23,female,Sophia Lidlgruber Agertoft,46.7,23.0,25.0,27.0,32.0,35.0,37.0,27.0,37.0,64.0,13,Bagsværd VK
+DM ungdom 2019,2019-02-23,female,Tiana Nihøj Stockford,43.2,22.0,24.0,26.0,29.0,32.0,-34.0,26.0,32.0,58.0,9,AK Viking
+DM ungdom 2019,2019-02-23,female,Alberte Saugmann Schmidt,25.8,-13.0,13.0,-14.0,17.0,-19.0,20.0,13.0,20.0,33.0,9,AK Viking
+DM ungdom 2019,2019-02-23,female,Elin Franzen Nilsson,27.2,14.0,15.0,-16.0,17.0,19.0,-20.0,15.0,19.0,34.0,8,AK Viking
+DM ungdom 2019,2019-02-23,female,Emma Victoria Brøchner,49.5,23.0,25.0,-27.0,31.0,33.0,35.0,25.0,35.0,60.0,12,AK Viking
+DM ungdom 2019,2019-02-23,female,Frida Viola Brøchner,32.0,14.0,15.0,16.0,20.0,22.0,24.0,16.0,24.0,40.0,9,AK Viking
+DM ungdom 2019,2019-02-23,female,Selma O Steenberg,34.3,16.0,18.0,19.0,22.0,24.0,-26.0,19.0,24.0,43.0,12,AK Viking
+DM ungdom 2019,2019-02-23,female,Frida Styrk Høecke,52.2,22.0,24.0,26.0,29.0,32.0,34.0,26.0,34.0,60.0,13,IK 99
+DM ungdom 2019,2019-02-23,female,Vigga Klitgaard,33.0,16.0,17.0,18.0,19.0,20.0,21.0,18.0,21.0,39.0,9,IK 99
+DM ungdom 2019,2019-02-23,female,Karoline Klintø,48.3,22.0,24.0,-26.0,27.0,29.0,30.0,24.0,30.0,54.0,11,AK Viking
+DM ungdom 2019,2019-02-23,female,Malou Gørtler,44.5,18.0,20.0,-22.0,24.0,26.0,-28.0,20.0,26.0,46.0,12,AK Viking
+DM ungdom 2019,2019-02-23,female,Isabella Olsen,66.3,22.0,24.0,26.0,30.0,32.0,-34.0,26.0,32.0,58.0,13,AK Viking
+DM ungdom 2019,2019-02-23,female,Silje Styrk,60.5,20.0,22.0,24.0,25.0,28.0,30.0,24.0,30.0,54.0,15,IK 99
+DM ungdom 2019,2019-02-23,female,Rosa Magrethe Sparrewath,52.3,13.0,15.0,17.0,17.0,-19.0,20.0,17.0,20.0,37.0,11,Århus Crossfit Vægtløftning

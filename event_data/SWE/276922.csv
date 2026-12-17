@@ -1,0 +1,44 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2024 Vinslöv,2024-01-27,male -55kg,Enzo PEDERSEN,51.17,43.0,45.0,46.0,52.0,54.0,56.0,46.0,56.0,102.0,14,C4 KS
+Serie 1 2024 Vinslöv,2024-01-27,male -55kg,Ensio RAMQUIST,53.49,40.0,43.0,46.0,48.0,52.0,55.0,46.0,55.0,101.0,12,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,male -55kg,Fabian PERSSON,48.27,12.0,13.0,14.0,12.0,13.0,14.0,14.0,14.0,28.0,9,C4 KS
+Serie 1 2024 Vinslöv,2024-01-27,male -55kg,Sebastian persson,39.71,11.0,12.0,13.0,12.0,13.0,14.0,13.0,14.0,27.0,11,C4 KS
+Serie 1 2024 Vinslöv,2024-01-27,male -73kg,Ronald SANDERBERG,71.65,55.0,59.0,62.0,70.0,74.0,76.0,62.0,76.0,138.0,73,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,male -73kg,Tor PERSSON,71.6,53.0,-56.0,-56.0,68.0,71.0,74.0,53.0,74.0,127.0,14,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male -73kg,Otis NILSSON,67.8,32.0,34.0,37.0,41.0,43.0,46.0,37.0,46.0,83.0,12,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male -81kg,Victor AHLM,80.35,103.0,110.0,113.0,140.0,-145.0,145.0,113.0,145.0,258.0,27,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male -81kg,Simon LANG,80.9,98.0,-102.0,103.0,120.0,126.0,130.0,103.0,130.0,233.0,17,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male -81kg,Lucas AXELSSON,79.9,70.0,74.0,76.0,88.0,91.0,-93.0,76.0,91.0,167.0,22,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male -81kg,Ronnie ISAKSSON,77.25,50.0,-55.0,55.0,70.0,75.0,80.0,55.0,80.0,135.0,65,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male -89kg,Adrian ÖSTER,83.85,102.0,108.0,112.0,135.0,140.0,-143.0,112.0,140.0,252.0,23,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male -89kg,Oliver PERSSON,85.3,105.0,111.0,-116.0,125.0,132.0,-137.0,111.0,132.0,243.0,16,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,male -89kg,Malte SANDBERG,82.6,-83.0,83.0,91.0,106.0,116.0,-120.0,91.0,116.0,207.0,16,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male -96kg,Per MAGNUSSON,89.75,110.0,120.0,-123.0,131.0,-145.0,-145.0,120.0,131.0,251.0,31,C4 KS
+Serie 1 2024 Vinslöv,2024-01-27,male -96kg,Linus PERSSON,95.65,95.0,100.0,-105.0,140.0,-150.0,-150.0,100.0,140.0,240.0,19,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,male -96kg,Benny PERSSON,89.8,93.0,98.0,103.0,120.0,130.0,-140.0,103.0,130.0,233.0,47,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,male -96kg,Victor GÖRANSSON MÖLLER,93.45,75.0,80.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,19,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,male -102kg,Rickard PERSSON,101.35,85.0,90.0,95.0,115.0,120.0,125.0,95.0,125.0,220.0,52,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,male -109kg,Joen VIKINGSSON SJÖBLOM,103.9,145.0,150.0,154.0,170.0,180.0,188.0,154.0,188.0,342.0,20,C4 KS
+Serie 1 2024 Vinslöv,2024-01-27,male -109kg,Anders BRORSSON,104.15,103.0,107.0,111.0,123.0,127.0,131.0,111.0,131.0,242.0,36,C4 KS
+Serie 1 2024 Vinslöv,2024-01-27,male -109kg,Henrik NORBERG,107.45,75.0,80.0,-83.0,95.0,100.0,-105.0,80.0,100.0,180.0,59,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male +109kg,Robin RIDELL,109.45,-125.0,126.0,-133.0,150.0,160.0,-170.0,126.0,160.0,286.0,28,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male +109kg,Andreas DYBERG,115.3,110.0,118.0,-125.0,143.0,152.0,-162.0,118.0,152.0,270.0,29,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,male +109kg,Eddie FOGELBERG,118.1,95.0,105.0,115.0,135.0,145.0,-151.0,115.0,145.0,260.0,17,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -45kg,Wilma ARVIDSSON,44.49,45.0,47.0,48.0,53.0,55.0,57.0,48.0,57.0,105.0,12,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -55kg,Sofia HOLST,54.35,57.0,60.0,62.0,70.0,-74.0,75.0,62.0,75.0,137.0,32,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,female -59kg,Zoe BEJMO,56.69,41.0,-43.0,43.0,56.0,59.0,-62.0,43.0,59.0,102.0,22,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,female -59kg,Greta ANDERSSON,58.39,37.0,40.0,-44.0,48.0,53.0,57.0,40.0,57.0,97.0,14,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -59kg,Miranda MALMBERG,58.19,36.0,39.0,41.0,46.0,-48.0,-48.0,41.0,46.0,87.0,16,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -64kg,Margareta HAMMER,63.35,-55.0,-56.0,56.0,77.0,81.0,83.0,56.0,83.0,139.0,36,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -64kg,Åsa KALDERSTAM,60.25,30.0,34.0,36.0,40.0,46.0,48.0,36.0,48.0,84.0,43,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -71kg,Filippa STRANDBERG,69.8,73.0,-76.0,-77.0,83.0,86.0,88.0,73.0,88.0,161.0,22,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,female -71kg,Johanna HANSSON,66.05,60.0,65.0,-68.0,82.0,86.0,90.0,65.0,90.0,155.0,33,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -71kg,Sandra MÅRTENSSON,66.8,57.0,60.0,63.0,78.0,82.0,-85.0,63.0,82.0,145.0,41,C4 KS
+Serie 1 2024 Vinslöv,2024-01-27,female -71kg,Marie ERIKSSON,64.25,-53.0,53.0,55.0,67.0,70.0,72.0,55.0,72.0,127.0,52,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,female -71kg,Sofie ERIKSSON,64.7,50.0,54.0,-57.0,60.0,65.0,69.0,54.0,69.0,123.0,19,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -71kg,Cecilia JÖNSSON,66.15,25.0,27.0,-30.0,30.0,33.0,35.0,27.0,35.0,62.0,53,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -76kg,Wenche MALMGREN,72.95,70.0,-74.0,74.0,-87.0,87.0,92.0,74.0,92.0,166.0,32,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -76kg,Elsa EICHHOLZER,74.2,57.0,59.0,61.0,67.0,72.0,-75.0,61.0,72.0,133.0,15,HAK Greppet
+Serie 1 2024 Vinslöv,2024-01-27,female -76kg,Johanna BAGER-BJÖRZÉN,73.85,41.0,-42.0,42.0,51.0,53.0,55.0,42.0,55.0,97.0,35,C4 KS
+Serie 1 2024 Vinslöv,2024-01-27,female -81kg,Siri FOGELBERG,79.25,-63.0,63.0,65.0,75.0,80.0,83.0,65.0,83.0,148.0,15,Sörby BoIS
+Serie 1 2024 Vinslöv,2024-01-27,female -81kg,Sigridur JÓNSDÓTTIR,76.9,50.0,52.0,-54.0,66.0,69.0,-71.0,52.0,69.0,121.0,56,HAK Greppet

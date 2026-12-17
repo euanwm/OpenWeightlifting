@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Alex Engell Thomsen,66.0,82.5,0.0,0.0,105.0,0.0,0.0,82.5,105.0,187.5,17,HG Vægtløftning/Styrkeløft
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Mikkel Andersen,76.0,82.5,0.0,0.0,105.0,0.0,0.0,82.5,105.0,187.5,12,AK Viking
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Theis Larsen,67.0,65.0,0.0,0.0,92.5,0.0,0.0,65.0,92.5,157.5,14,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Asger L. Christoffersen,72.0,67.5,0.0,0.0,85.0,0.0,0.0,67.5,85.0,152.5,15,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Kristoffer Storm Olsen,42.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,12,AK Atlas
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Lasse Lessel Larsen,51.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,11,IK 99
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Jacob Larsen,60.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,13,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Lasse Skibsbye,68.0,45.0,0.0,0.0,77.5,0.0,0.0,45.0,77.5,122.5,17,Lillerød Vægtløfter Klub
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Dennis Kristensen,90.0,50.0,0.0,0.0,75.0,0.0,0.0,50.0,75.0,125.0,19,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Brian Steffen,108.0,50.0,0.0,0.0,77.5,0.0,0.0,50.0,77.5,127.5,15,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Frank Madsen,67.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,15,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Joen Funder,35.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,12,Ålholm IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Simon Petersen,57.0,42.5,0.0,0.0,45.0,0.0,0.0,42.5,45.0,87.5,13,AK Atlas
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Kennie Dahlmann,35.0,22.5,0.0,0.0,32.5,0.0,0.0,22.5,32.5,55.0,12,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Stefan Lykke,33.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,10,Ålholm IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Jerry Andersen,40.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,13,AK Viking
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Michael Andersen,50.0,32.5,0.0,0.0,37.5,0.0,0.0,32.5,37.5,70.0,13,AK Viking
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Søren Mortensen,58.0,30.0,0.0,0.0,47.5,0.0,0.0,30.0,47.5,77.5,14,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Sebastian Jensen,39.0,22.5,0.0,0.0,32.5,0.0,0.0,22.5,32.5,55.0,11,AK Viking
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Jon Pedersen,54.0,27.5,0.0,0.0,42.5,0.0,0.0,27.5,42.5,70.0,12,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Kenneth Hansen,74.0,30.0,0.0,0.0,50.0,0.0,0.0,30.0,50.0,80.0,13,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Michael Simonsen,48.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,13,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Jonas Glad,37.0,17.5,0.0,0.0,22.5,0.0,0.0,17.5,22.5,40.0,9,AK Viking
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Mads Simonsen,33.0,12.5,0.0,0.0,22.5,0.0,0.0,12.5,22.5,35.0,10,Ringsted IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Daniel Metzler,45.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,11,AK Viking
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Rasmus Cramer,47.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,9,Ålholm IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Mikkel Ringsted,45.0,17.5,0.0,0.0,22.5,0.0,0.0,17.5,22.5,40.0,11,AK Viking
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Simon Hansen,38.0,12.5,0.0,0.0,20.0,0.0,0.0,12.5,20.0,32.5,11,Ålholm IF
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Allan Kerstein,61.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,1999,HG Vægtløftning/Styrkeløft
+RIF BEGYNDERSTÆVNE,2000-12-02,male,Patrik Andreasen,69.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,12,AK Viking

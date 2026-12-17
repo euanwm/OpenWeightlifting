@@ -1,0 +1,91 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JSM 2023 Jönköping,2023-12-16,male -55kg,Enzo PEDERSEN,49.9,40.0,42.0,44.0,50.0,52.0,54.0,44.0,54.0,98.0,14,C4 KS
+JSM 2023 Jönköping,2023-12-16,male -55kg,Ensio RAMQUIST,52.35,39.0,42.0,-44.0,48.0,51.0,54.0,42.0,54.0,96.0,12,Sörby BoIS
+JSM 2023 Jönköping,2023-12-16,male -61kg,Tobias BROMAN,55.55,44.0,47.0,50.0,57.0,61.0,65.0,50.0,65.0,115.0,17,Sundbybergs TK
+JSM 2023 Jönköping,2023-12-16,male -61kg,Albin VALRYGG,57.05,45.0,49.0,51.0,55.0,60.0,63.0,51.0,63.0,114.0,15,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,male -67kg,Alexander LIEBSCH,64.4,63.0,-70.0,-70.0,73.0,76.0,79.0,63.0,79.0,142.0,20,Jönköpings AK
+JSM 2023 Jönköping,2023-12-16,male -67kg,Milton KARLSSON,65.15,62.0,-65.0,-65.0,70.0,75.0,-79.0,62.0,75.0,137.0,13,Borlänge AK
+JSM 2023 Jönköping,2023-12-16,male -73kg,Vilgot LUTZ,72.0,100.0,-105.0,-105.0,-120.0,120.0,-131.0,100.0,120.0,220.0,17,Spårvägens TLK
+JSM 2023 Jönköping,2023-12-16,male -73kg,Milo ENGZELL,72.95,-100.0,100.0,-105.0,115.0,-120.0,-121.0,100.0,115.0,215.0,17,Sandvikens AK
+JSM 2023 Jönköping,2023-12-16,male -73kg,Ture FRIBERG,72.95,83.0,87.0,91.0,103.0,107.0,-116.0,91.0,107.0,198.0,18,Bergsjö AK
+JSM 2023 Jönköping,2023-12-16,male -73kg,Elis LINDSTRÖM,71.7,-95.0,95.0,-105.0,100.0,101.0,-102.0,95.0,101.0,196.0,18,Karlstads AK
+JSM 2023 Jönköping,2023-12-16,male -73kg,Simon SPARELIUS,69.45,75.0,-80.0,81.0,100.0,-105.0,-105.0,81.0,100.0,181.0,16,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,male -73kg,Viktor KIRKEGAARD SVALENBERG,69.9,50.0,53.0,57.0,64.0,67.0,70.0,57.0,70.0,127.0,15,Landskrona AK
+JSM 2023 Jönköping,2023-12-16,male -81kg,Simon LANG,79.7,100.0,103.0,-106.0,124.0,129.0,-131.0,103.0,129.0,232.0,16,HAK Greppet
+JSM 2023 Jönköping,2023-12-16,male -81kg,David STÅL,79.6,-101.0,102.0,105.0,118.0,123.0,-126.0,105.0,123.0,228.0,19,Dönje AK
+JSM 2023 Jönköping,2023-12-16,male -81kg,August QVIST,78.35,96.0,100.0,-103.0,123.0,-126.0,-126.0,100.0,123.0,223.0,19,Bergsjö AK
+JSM 2023 Jönköping,2023-12-16,male -81kg,Noah VIKLUND,77.95,100.0,105.0,-111.0,-115.0,116.0,-121.0,105.0,116.0,221.0,20,Falu AK
+JSM 2023 Jönköping,2023-12-16,male -81kg,Andy CHRIS BASUKO,80.85,-96.0,96.0,100.0,-120.0,121.0,-127.0,100.0,121.0,221.0,17,Falköpings AIK
+JSM 2023 Jönköping,2023-12-16,male -81kg,Oliver PERSSON,81.0,95.0,-102.0,103.0,118.0,-124.0,-124.0,103.0,118.0,221.0,16,Sörby BoIS
+JSM 2023 Jönköping,2023-12-16,male -81kg,Malte SANDBERG,80.8,80.0,85.0,90.0,105.0,110.0,115.0,90.0,115.0,205.0,16,HAK Greppet
+JSM 2023 Jönköping,2023-12-16,male -81kg,Ceasar THORP,76.4,80.0,84.0,87.0,98.0,-103.0,-106.0,87.0,98.0,185.0,16,Vagnhallen AK
+JSM 2023 Jönköping,2023-12-16,male -81kg,Viktor SÖDERBERG,76.3,76.0,78.0,-79.0,98.0,100.0,102.0,78.0,102.0,180.0,15,Lugnet och Kristinegymnasiets IF
+JSM 2023 Jönköping,2023-12-16,male -81kg,Alfred GRABAR,76.8,65.0,68.0,73.0,80.0,90.0,95.0,73.0,95.0,168.0,16,Jönköpings AK
+JSM 2023 Jönköping,2023-12-16,male -81kg,Mahdi MUSAVI,80.3,67.0,72.0,-77.0,-85.0,-85.0,-85.0,72.0,0.0,0.0,15,Jönköpings AK
+JSM 2023 Jönköping,2023-12-16,male -81kg,Olof LINDSTRÖM,80.4,110.0,115.0,-120.0,-120.0,-120.0,-122.0,115.0,0.0,0.0,16,Karlstads AK
+JSM 2023 Jönköping,2023-12-16,male -89kg,Mohammad MUSAVI,89.0,109.0,111.0,-120.0,135.0,144.0,0.0,111.0,144.0,255.0,18,Jönköpings AK
+JSM 2023 Jönköping,2023-12-16,male -89kg,Alexander LEYTON,84.25,101.0,106.0,110.0,123.0,130.0,-137.0,110.0,130.0,240.0,19,HAK Greppet
+JSM 2023 Jönköping,2023-12-16,male -89kg,Lage VIKLUND,87.95,-100.0,100.0,-105.0,118.0,-127.0,127.0,100.0,127.0,227.0,20,Spårvägens TLK
+JSM 2023 Jönköping,2023-12-16,male -89kg,Olle JERNBERG LINDEGREN,86.4,-87.0,87.0,90.0,105.0,-110.0,110.0,90.0,110.0,200.0,19,Mariestads AIF
+JSM 2023 Jönköping,2023-12-16,male -89kg,Jakob JÄNES,87.25,-85.0,88.0,-91.0,105.0,-109.0,110.0,88.0,110.0,198.0,20,Sundsvalls AK
+JSM 2023 Jönköping,2023-12-16,male -89kg,Philip SVENSSON,82.1,80.0,85.0,90.0,100.0,106.0,-111.0,90.0,106.0,196.0,20,Jönköpings AK
+JSM 2023 Jönköping,2023-12-16,male -89kg,Gustav RYDÅKER,88.85,85.0,-89.0,89.0,-100.0,-101.0,101.0,89.0,101.0,190.0,18,Lugnet och Kristinegymnasiets IF
+JSM 2023 Jönköping,2023-12-16,male -89kg,Harry HADENIUS,85.65,82.0,-86.0,-87.0,-96.0,96.0,100.0,82.0,100.0,182.0,18,Visby AK
+JSM 2023 Jönköping,2023-12-16,male -89kg,Marcus GRELA,83.7,68.0,73.0,-77.0,-93.0,97.0,-100.0,73.0,97.0,170.0,15,Stockholms AK
+JSM 2023 Jönköping,2023-12-16,male -89kg,Lukas TYDAL,82.15,-61.0,64.0,66.0,76.0,80.0,83.0,66.0,83.0,149.0,16,Sundbybergs TK
+JSM 2023 Jönköping,2023-12-16,male -96kg,Victor SUNDH,96.0,125.0,-132.0,-133.0,165.0,174.0,-182.0,125.0,174.0,299.0,20,Spårvägens TLK
+JSM 2023 Jönköping,2023-12-16,male -96kg,Linus PERSSON,95.95,95.0,100.0,-103.0,131.0,140.0,142.0,100.0,142.0,242.0,19,Sörby BoIS
+JSM 2023 Jönköping,2023-12-16,male -96kg,Eric SVENSSON,93.75,107.0,111.0,-115.0,130.0,-140.0,-140.0,111.0,130.0,241.0,20,Trelleborgs ABK
+JSM 2023 Jönköping,2023-12-16,male -96kg,Ludwig HÖIJER,90.0,81.0,86.0,-90.0,-101.0,-101.0,101.0,86.0,101.0,187.0,17,Sundbybergs TK
+JSM 2023 Jönköping,2023-12-16,male -96kg,Arda ADMIS,92.35,73.0,77.0,-82.0,93.0,-102.0,102.0,77.0,102.0,179.0,16,Borlänge AK
+JSM 2023 Jönköping,2023-12-16,male -96kg,Milton ARVIDSSON,90.55,68.0,72.0,76.0,88.0,-92.0,92.0,76.0,92.0,168.0,15,Olofströms FK
+JSM 2023 Jönköping,2023-12-16,male -102kg,Max BONA,101.0,-105.0,105.0,112.0,125.0,132.0,-140.0,112.0,132.0,244.0,19,Ronneby AK
+JSM 2023 Jönköping,2023-12-16,male -102kg,Victor GÖRANSSON MÖLLER,96.2,90.0,94.0,98.0,120.0,0.0,0.0,98.0,120.0,218.0,19,Sörby BoIS
+JSM 2023 Jönköping,2023-12-16,male -109kg,Joen VIKINGSSON SJÖBLOM,104.9,152.0,156.0,160.0,188.0,-196.0,196.0,160.0,196.0,356.0,20,C4 KS
+JSM 2023 Jönköping,2023-12-16,male -109kg,Adam HELLBOM,104.65,105.0,-111.0,111.0,130.0,-135.0,136.0,111.0,136.0,247.0,19,Lugnet och Kristinegymnasiets IF
+JSM 2023 Jönköping,2023-12-16,male -109kg,Matti KUHA,105.85,72.0,-77.0,82.0,85.0,92.0,97.0,82.0,97.0,179.0,16,Vikmanshyttans AK
+JSM 2023 Jönköping,2023-12-16,male +109kg,Eddie FOGELBERG,118.6,95.0,105.0,110.0,130.0,140.0,145.0,110.0,145.0,255.0,17,Sörby BoIS
+JSM 2023 Jönköping,2023-12-16,female -45kg,Lina DOTZSKY,45.0,33.0,37.0,40.0,42.0,47.0,-50.0,40.0,47.0,87.0,14,Borlänge AK
+JSM 2023 Jönköping,2023-12-16,female -45kg,Adelé PERSSON,42.2,25.0,27.0,29.0,35.0,38.0,40.0,29.0,40.0,69.0,11,Sundbybergs TK
+JSM 2023 Jönköping,2023-12-16,female -49  kg,Azjargal JARGALSAIKHAN,48.0,45.0,47.0,-48.0,54.0,57.0,-60.0,47.0,57.0,104.0,15,Sundbybergs TK
+JSM 2023 Jönköping,2023-12-16,female -49  kg,Bianca WASBERGER,47.7,28.0,31.0,-34.0,39.0,42.0,44.0,31.0,44.0,75.0,15,Landskrona AK
+JSM 2023 Jönköping,2023-12-16,female -55kg,Emely PERSSON,54.6,55.0,58.0,61.0,70.0,73.0,75.0,61.0,75.0,136.0,17,Borlänge AK
+JSM 2023 Jönköping,2023-12-16,female -55kg,Ester BURÉN,53.0,55.0,-59.0,60.0,68.0,72.0,-75.0,60.0,72.0,132.0,15,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -55kg,Felicia WÄRNEHULT,53.8,-45.0,45.0,50.0,54.0,58.0,61.0,50.0,61.0,111.0,15,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -55kg,Esmeralda KNÖÖS,53.6,47.0,49.0,-51.0,58.0,60.0,-63.0,49.0,60.0,109.0,16,Lugnet och Kristinegymnasiets IF
+JSM 2023 Jönköping,2023-12-16,female -55kg,Milou BRINKEBACK,55.0,43.0,47.0,-50.0,53.0,57.0,59.0,47.0,59.0,106.0,13,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -55kg,Sandra SKÖLD,51.2,44.0,-48.0,-48.0,54.0,-57.0,-60.0,44.0,54.0,98.0,19,Borlänge AK
+JSM 2023 Jönköping,2023-12-16,female -55kg,Melina KLEMETSEN,52.3,28.0,31.0,33.0,40.0,42.0,45.0,33.0,45.0,78.0,14,Örebro KK
+JSM 2023 Jönköping,2023-12-16,female -55kg,Benji SVALENBERG,54.5,32.0,35.0,-38.0,-39.0,-40.0,-40.0,35.0,0.0,0.0,13,Landskrona AK
+JSM 2023 Jönköping,2023-12-16,female -59kg,Tilde MUHRMAN,58.7,70.0,-74.0,75.0,92.0,97.0,-102.0,75.0,97.0,172.0,19,Falu AK
+JSM 2023 Jönköping,2023-12-16,female -59kg,Isel GUSTAFSSON,56.9,53.0,-57.0,58.0,65.0,70.0,73.0,58.0,73.0,131.0,14,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -59kg,Julia SPARELIUS,59.0,50.0,-54.0,55.0,60.0,64.0,67.0,55.0,67.0,122.0,13,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -59kg,Cassandra DANNBERG,56.4,47.0,-50.0,50.0,58.0,-64.0,-64.0,50.0,58.0,108.0,18,Sandvikens AK
+JSM 2023 Jönköping,2023-12-16,female -59kg,Gabriella DANNBERG,55.5,-49.0,-51.0,-52.0,57.0,-62.0,62.0,0.0,62.0,0.0,18,Sandvikens AK
+JSM 2023 Jönköping,2023-12-16,female -59kg,Tuwa FRENNESSON,56.6,42.0,44.0,-46.0,-47.0,-47.0,-47.0,44.0,0.0,0.0,16,Kalmar AK
+JSM 2023 Jönköping,2023-12-16,female -64kg,Freya KOSKELA,60.2,-69.0,69.0,72.0,90.0,93.0,-96.0,72.0,93.0,165.0,15,Olofströms FK
+JSM 2023 Jönköping,2023-12-16,female -64kg,Ida JOHANSSON,62.4,70.0,-74.0,74.0,85.0,90.0,-93.0,74.0,90.0,164.0,19,Fyshuset klubb Gefle
+JSM 2023 Jönköping,2023-12-16,female -64kg,Alisa ROTHSTEIN,62.8,68.0,-71.0,-73.0,82.0,84.0,87.0,68.0,87.0,155.0,20,Vagnhallen AK
+JSM 2023 Jönköping,2023-12-16,female -64kg,Caroline GRAVELEY,63.6,-55.0,56.0,59.0,72.0,77.0,83.0,59.0,83.0,142.0,20,Become an Athlete SS
+JSM 2023 Jönköping,2023-12-16,female -64kg,Amanda LJUNGGREN,60.3,55.0,58.0,-61.0,-67.0,67.0,70.0,58.0,70.0,128.0,14,Örebro KK
+JSM 2023 Jönköping,2023-12-16,female -64kg,Sofie ERIKSSON,63.2,-53.0,53.0,57.0,-65.0,65.0,69.0,57.0,69.0,126.0,19,Sörby BoIS
+JSM 2023 Jönköping,2023-12-16,female -64kg,Tindra PERSSON,59.6,-56.0,56.0,-60.0,61.0,-66.0,-66.0,56.0,61.0,117.0,14,Borlänge AK
+JSM 2023 Jönköping,2023-12-16,female -64kg,Ellen LIBERG,62.8,46.0,49.0,-51.0,-55.0,55.0,-58.0,49.0,55.0,104.0,20,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -64kg,Alice MATTSSON,62.9,43.0,-46.0,-46.0,52.0,55.0,-57.0,43.0,55.0,98.0,15,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -64kg,Della VALLIN,59.6,35.0,38.0,41.0,48.0,51.0,-53.0,41.0,51.0,92.0,14,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -64kg,Klara HÖVIK,59.7,30.0,33.0,36.0,38.0,41.0,-44.0,36.0,41.0,77.0,12,Sundbybergs TK
+JSM 2023 Jönköping,2023-12-16,female -71kg,Olivia WÄRNEHULT,68.9,70.0,73.0,76.0,89.0,93.0,96.0,76.0,96.0,172.0,17,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -71kg,Lovisa LARSSON,70.6,58.0,63.0,67.0,75.0,80.0,85.0,67.0,85.0,152.0,19,Vikmanshyttans AK
+JSM 2023 Jönköping,2023-12-16,female -71kg,Evelina NORDSTRÖM,68.45,-50.0,50.0,54.0,65.0,69.0,73.0,54.0,73.0,127.0,17,Nordic AK
+JSM 2023 Jönköping,2023-12-16,female -71kg,Mira HÄGGDAHL,67.65,50.0,53.0,55.0,60.0,64.0,-66.0,55.0,64.0,119.0,20,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -71kg,Alea HAGBERG,68.55,40.0,43.0,46.0,58.0,63.0,65.0,46.0,65.0,111.0,17,Norrköpings AK
+JSM 2023 Jönköping,2023-12-16,female -76kg,Ida MELIN SJÖ,76.0,75.0,-80.0,80.0,91.0,97.0,100.0,80.0,100.0,180.0,18,Jönköpings AK
+JSM 2023 Jönköping,2023-12-16,female -76kg,Elsa EICHHOLZER,74.65,60.0,-63.0,64.0,75.0,79.0,-81.0,64.0,79.0,143.0,14,HAK Greppet
+JSM 2023 Jönköping,2023-12-16,female -76kg,Felicia GRÖNING,71.55,40.0,44.0,47.0,48.0,53.0,58.0,47.0,58.0,105.0,12,Borlänge AK
+JSM 2023 Jönköping,2023-12-16,female -81kg,Fanny KÖHLER,80.65,79.0,83.0,86.0,-95.0,-97.0,97.0,86.0,97.0,183.0,17,Falköpings AIK
+JSM 2023 Jönköping,2023-12-16,female -81kg,Alice ENGSTRÖM,77.35,-60.0,60.0,63.0,80.0,83.0,86.0,63.0,86.0,149.0,18,Växjö AK
+JSM 2023 Jönköping,2023-12-16,female -81kg,Minna HELOAHO,77.55,56.0,58.0,61.0,74.0,80.0,-86.0,61.0,80.0,141.0,18,Borlänge AK
+JSM 2023 Jönköping,2023-12-16,female -81kg,Greta QVIST,79.6,52.0,55.0,57.0,58.0,61.0,64.0,57.0,64.0,121.0,16,Bergsjö AK
+JSM 2023 Jönköping,2023-12-16,female -87kg,Leah HELLER,86.1,65.0,68.0,-71.0,80.0,83.0,84.0,68.0,84.0,152.0,16,Spårvägens TLK
+JSM 2023 Jönköping,2023-12-16,female -87kg,Siri FOGELBERG,82.9,58.0,62.0,66.0,78.0,-83.0,-84.0,66.0,78.0,144.0,15,Sörby BoIS
+JSM 2023 Jönköping,2023-12-16,female +87kg,Felicia UDD,105.2,40.0,-43.0,-43.0,45.0,-48.0,48.0,40.0,48.0,88.0,15,Borlänge AK

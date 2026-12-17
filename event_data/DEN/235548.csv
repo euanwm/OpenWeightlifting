@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM JUNIOR,2003-02-01,male,Jesper Bojsen,91.0,115.0,0.0,0.0,151.0,0.0,0.0,115.0,151.0,266.0,18,VK 49
+JM JUNIOR,2003-02-01,male,Lars Bojsen,71.0,90.0,0.0,0.0,107.5,0.0,0.0,90.0,107.5,197.5,15,VK 49
+JM JUNIOR,2003-02-01,male,Jan Severinsen,84.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,23,VK 49
+JM JUNIOR,2003-02-01,male,Jimmie Lund,68.0,62.5,0.0,0.0,80.0,0.0,0.0,62.5,80.0,142.5,16,AK Frem
+JM JUNIOR,2003-02-01,male,Lasse Slaikjer,63.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,16,AK Jyden
+JM JUNIOR,2003-02-01,male,Bjørn Peters,61.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,14,AK Jyden
+JM JUNIOR,2003-02-01,male,Morten Henge,70.0,57.5,0.0,0.0,70.0,0.0,0.0,57.5,70.0,127.5,18,AK Frem
+JM JUNIOR,2003-02-01,male,Søren Slaikjer,66.0,50.0,0.0,0.0,67.5,0.0,0.0,50.0,67.5,117.5,18,AK Jyden
+JM JUNIOR,2003-02-01,male,Mike Lund Olesen,51.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,15,VK 49
+JM JUNIOR,2003-02-01,male,Henrik Pedersen,94.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,15,VK 49
+JM JUNIOR,2003-02-01,male,Jacob Jensen,59.0,40.0,0.0,0.0,52.5,0.0,0.0,40.0,52.5,92.5,15,AK Jyden
+JM JUNIOR,2003-02-01,male,Lass Esbensen,70.0,42.5,0.0,0.0,60.0,0.0,0.0,42.5,60.0,102.5,14,AK Jyden
+JM JUNIOR,2003-02-01,male,Mark Lund Olesen,40.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,11,VK 49
+JM JUNIOR,2003-02-01,male,Michael Nyborg,77.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,11,AK Jyden
+JM JUNIOR,2003-02-01,male,Christoffer Bachmann,56.0,20.0,0.0,0.0,32.5,0.0,0.0,20.0,32.5,52.5,12,VK 49

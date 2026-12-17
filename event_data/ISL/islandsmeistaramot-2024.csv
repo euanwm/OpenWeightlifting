@@ -1,0 +1,40 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,2024-05-12,female 55 kg,Birna Ólafsdóttir,50.7,43.0,45.0,48.0,55.0,58.0,-60.0,48.0,58.0,106.0,16,LFK,U17
+Íslandsmeistaramót,2024-05-12,female 59 kg,Snædís Líf P. Dison,59.0,68.0,-71.0,-71.0,75.0,81.0,86.0,68.0,86.0,154.0,24,LFR,S
+Íslandsmeistaramót,2024-05-12,female 59 kg,Helga Hlín Hákonardóttir,58.1,50.0,52.0,-56.0,63.0,-65.0,65.0,52.0,65.0,117.0,52,STJ,M50
+Íslandsmeistaramót,2024-05-12,female 59 kg,Elísa Magnúsdóttir Dison,57.05,41.0,44.0,47.0,50.0,55.0,-58.0,47.0,55.0,102.0,17,ARM,U17
+Íslandsmeistaramót,2024-05-12,female 59 kg,Thelma Mist Oddsdóttir,58.5,-70.0,-70.0,-73.0,-85.0,0.0,0.0,0.0,0.0,0.0,22,LFK,U23
+Íslandsmeistaramót,2024-05-12,female 59 kg,Eva María Elíasdóttir,57.0,25.0,0.0,0.0,0.0,0.0,0.0,25.0,0.0,0.0,15,ÍA,U15
+Íslandsmeistaramót,2024-05-12,female 64 kg,Amalía Ósk Sigurðardóttir,64.0,80.0,83.0,-86.0,100.0,105.0,-112.0,83.0,105.0,188.0,27,LFM,S
+Íslandsmeistaramót,2024-05-12,female 64 kg,Olga Ýr Georgsdóttir,63.2,60.0,-65.0,65.0,75.0,80.0,-85.0,65.0,80.0,145.0,30,MAS,S
+Íslandsmeistaramót,2024-05-12,female 64 kg,Erna Freydís Traustadóttir,60.1,59.0,-63.0,63.0,75.0,78.0,80.0,63.0,80.0,143.0,25,MAS,S
+Íslandsmeistaramót,2024-05-12,female 64 kg,Emilía Nótt Davíðsdóttir,63.7,54.0,58.0,-60.0,70.0,-75.0,-78.0,58.0,70.0,128.0,18,LFK,U20
+Íslandsmeistaramót,2024-05-12,female 64 kg,Valdís María Sigurðardóttir,62.96,-53.0,53.0,-56.0,61.0,65.0,-69.0,53.0,65.0,118.0,20,LFR,U20
+Íslandsmeistaramót,2024-05-12,female 71 kg,Eygló Fanndal Sturludóttir,70.85,90.0,95.0,98.0,115.0,120.0,0.0,98.0,120.0,218.0,23,LFR,U23
+Íslandsmeistaramót,2024-05-12,female 71 kg,Guðný Björk Stefánsdóttir,69.6,93.0,96.0,-100.0,-108.0,-112.0,112.0,96.0,112.0,208.0,23,LFK,U23
+Íslandsmeistaramót,2024-05-12,female 71 kg,Aldís Huld Höskuldsdóttir,69.7,65.0,69.0,72.0,85.0,89.0,-92.0,72.0,89.0,161.0,26,ÍFV,S
+Íslandsmeistaramót,2024-05-12,female 71 kg,Steindís Elín Magnúsdóttir,69.7,50.0,53.0,56.0,72.0,75.0,-76.0,56.0,75.0,131.0,16,LFR,U17
+Íslandsmeistaramót,2024-05-12,female 76 kg,Hrund Scheving,73.6,68.0,-71.0,71.0,86.0,-90.0,-91.0,71.0,86.0,157.0,46,LFK,M45
+Íslandsmeistaramót,2024-05-12,female 76 kg,Hólmfríður K. Kjartansdóttir,73.7,60.0,63.0,-65.0,68.0,71.0,-74.0,63.0,71.0,134.0,29,LFK,S
+Íslandsmeistaramót,2024-05-12,female 76 kg,Melkorka Mist Gunnarsdóttir,71.6,50.0,54.0,58.0,64.0,68.0,71.0,58.0,71.0,129.0,29,LFK,S
+Íslandsmeistaramót,2024-05-12,female 76 kg,Sólveig Þórðardóttir,72.5,52.0,-55.0,-57.0,70.0,-73.0,0.0,52.0,70.0,122.0,20,LFR,U20
+Íslandsmeistaramót,2024-05-12,female 81 kg,Ásdís Hjálmsdóttir Annerud,79.5,-70.0,71.0,74.0,92.0,95.0,98.0,74.0,98.0,172.0,39,ARM,M35
+Íslandsmeistaramót,2024-05-12,female 81 kg,Indíana Lind Gylfadóttir,79.65,67.0,-70.0,73.0,83.0,87.0,90.0,73.0,90.0,163.0,24,LFK,S
+Íslandsmeistaramót,2024-05-12,female 87 kg,Ásta Sachi Jónasdóttir,85.05,-68.0,-68.0,-68.0,-85.0,-89.0,-91.0,0.0,0.0,0.0,24,LFR,S
+Íslandsmeistaramót,2024-05-12,female 87+ kg,Erla Ágústsdóttir,115.45,95.0,98.0,101.0,115.0,-120.0,-120.0,101.0,115.0,216.0,23,LFK,U23
+Íslandsmeistaramót,2024-05-12,female 87+ kg,Unnur Sjöfn Jónasdóttir,100.4,58.0,63.0,-66.0,83.0,86.0,89.0,63.0,89.0,152.0,20,STJ,U20
+Íslandsmeistaramót,2024-05-12,female 87+ kg,Máney Dögg Björvinsdóttir,89.3,45.0,-50.0,50.0,63.0,67.0,-70.0,50.0,67.0,117.0,29,MAS,S
+Íslandsmeistaramót,2024-05-12,male 81 kg,Brynjar Logi Halldórsson,80.3,132.0,-136.0,-140.0,154.0,-164.0,-164.0,132.0,154.0,286.0,22,LFR,U23
+Íslandsmeistaramót,2024-05-12,male 81 kg,Bjarki Breiðfjörð,81.0,115.0,-120.0,-120.0,135.0,140.0,-146.0,115.0,140.0,255.0,21,LFR,U23
+Íslandsmeistaramót,2024-05-12,male 81 kg,Viktor Jónsson,75.9,93.0,96.0,-100.0,110.0,115.0,120.0,96.0,120.0,216.0,20,LFR,U20
+Íslandsmeistaramót,2024-05-12,male 81 kg,Guðjón Gauti Vignisson,78.5,52.0,57.0,62.0,68.0,74.0,80.0,62.0,80.0,142.0,15,ÍA,U15
+Íslandsmeistaramót,2024-05-12,male 89 kg,Tómas Stitelmann,84.85,88.0,94.0,100.0,111.0,120.0,-130.0,100.0,120.0,220.0,22,LFR,U23
+Íslandsmeistaramót,2024-05-12,male 89 kg,Konráð Krummi Sigurðsson,87.55,90.0,-95.0,95.0,115.0,120.0,-122.0,95.0,120.0,215.0,21,LFK,U23
+Íslandsmeistaramót,2024-05-12,male 96 kg,Þórbergur Ernir Hlynsson,95.65,120.0,125.0,-130.0,148.0,153.0,-156.0,125.0,153.0,278.0,19,LFR,U20
+Íslandsmeistaramót,2024-05-12,male 96 kg,Hafliði Jökull Jóhannesson,95.55,87.0,92.0,96.0,118.0,-123.0,-124.0,96.0,118.0,214.0,22,MAS,U23
+Íslandsmeistaramót,2024-05-12,male 96 kg,Ingvar Svavarsson,92.5,80.0,90.0,-100.0,115.0,120.0,-130.0,90.0,120.0,210.0,41,ÍA,M40
+Íslandsmeistaramót,2024-05-12,male 96 kg,Jóel Jens Guðbjartsson,95.45,75.0,-80.0,85.0,105.0,-112.0,-116.0,85.0,105.0,190.0,22,LFK,U23
+Íslandsmeistaramót,2024-05-12,male 96 kg,Suthaphat Saengchueapo,95.95,-100.0,-103.0,-105.0,125.0,130.0,-135.0,0.0,130.0,0.0,30,LFK,S
+Íslandsmeistaramót,2024-05-12,male 102 kg,Viktor Ýmir Elíasson,99.75,90.0,97.0,-105.0,130.0,140.0,-150.0,97.0,140.0,237.0,33,ÍA,S
+Íslandsmeistaramót,2024-05-12,male 102 kg,Sigurkarl Róbert Jóhannesson,100.2,85.0,90.0,-100.0,112.0,118.0,-125.0,90.0,118.0,208.0,26,MAS,S
+Íslandsmeistaramót,2024-05-12,male 102 kg,Ingólfur Pétursson,100.4,82.0,-86.0,86.0,115.0,-120.0,-122.0,86.0,115.0,201.0,37,ÍA,M35

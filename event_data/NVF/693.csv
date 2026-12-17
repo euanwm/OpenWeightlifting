@@ -1,8 +1,19 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn,Kristian Ege,81,-76,76,78,90,93,96,78,96,174
-Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn,Kåre Jan Hansen,102,45,48,51,60,64,-68,51,64,115
-Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn,Nawat Mangmee,81,70,-75,-75,90,-93,-93,70,90,160
-Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn,Oliver Andre Håland Stokkeland,998,55,-58,58,60,-63,-63,58,60,118
-Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn,Sondre K. Friestad,89,70,-73,-73,80,85,-87,70,85,155
-Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn,Tord Risdal,55,25,28,-30,30,34,36,28,36,64
-Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn,William Kyvik,81,73,75,-80,83,87,-93,75,87,162
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn 102kg,Kåre Jan Hansen,0,45,48,51,60,64,-68,51,64,115,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn +102kg,Oliver Andre Håland Stokkeland,0,55,-58,58,60,-63,-63,58,60,118,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn 89kg,Sondre K. Friestad,0,70,-73,-73,80,85,-87,70,85,155,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn 81kg,Kristian Ege,0,-76,76,78,90,93,96,78,96,174,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn 81kg,Nawat Mangmee,0,70,-75,-75,90,-93,-93,70,90,160,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn 81kg,William Kyvik,0,73,75,-80,83,87,-93,75,87,162,0,Tysvær VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Ungdom Menn 55kg,Tord Risdal,0,25,28,-30,30,34,36,28,36,64,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 45kg,Anna Siqveland,0,16,18,19,16,18,20,19,20,39,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 71kg,Eline Svendsen,0,45,50,53,55,60,-62,53,60,113,0,Tysvær VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 64kg,Gina Risdal,0,-25,25,30,35,38,40,30,40,70,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,44,47,-50,59,-63,63,47,63,110,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 55kg,Lilly Stokka,0,25,30,33,33,35,38,33,38,71,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 64kg,Mia Wensberg,0,38,41,43,52,55,-57,43,55,98,0,Stavanger AK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,female - Junior Kvinner 59kg,Rina Tysse,0,42,-44,-46,47,51,-55,42,51,93,0,Tysvær VK,Junior Kvinner,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Senior Menn 89kg,Andreas Klinkenberg,0,95,-100,-100,127,133,137,95,137,232,0,Stavanger AK,Senior Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Junior Menn 73kg,Stefan Rønnevik,0,105,110,115,130,135,140,115,140,255,0,Tysvær VK,Junior Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Senior Menn 81kg,Aron Süssmann,0,95,100,103,110,115,120,103,120,223,0,Stavanger AK,Senior Menn,Vigrestadhallen
+Vigrestad IK Regionsmesterskap,2024-06-08,male - Veteran Menn over 40 81kg,Mikal Bellesen Nygaard,0,81,-85,-85,100,-105,105,81,105,186,0,Stavanger AK,Veteran Menn over 40,Vigrestadhallen

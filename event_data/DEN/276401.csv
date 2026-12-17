@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Øst senior 2020,2020-09-20,male -67kg,Jack Xu,66.7,80.0,85.0,88.0,108.0,112.0,116.0,88.0,116.0,204.0,29,Bagsværd VK
+Øst senior 2020,2020-09-20,male -73kg,Tim Andersen,69.5,70.0,-75.0,75.0,88.0,91.0,-95.0,75.0,91.0,166.0,27,AK Atlas
+Øst senior 2020,2020-09-20,male -81kg,Marco Pedersen,76.9,-110.0,-110.0,110.0,133.0,140.0,-145.0,110.0,140.0,250.0,21,IK 99
+Øst senior 2020,2020-09-20,male -81kg,Niklas Boris,78.6,90.0,95.0,-100.0,105.0,110.0,-115.0,95.0,110.0,205.0,29,IK 99
+Øst senior 2020,2020-09-20,male -81kg,Mads Ragnar,79.8,80.0,84.0,-88.0,-100.0,100.0,-106.0,84.0,100.0,184.0,29,AK Atlas
+Øst senior 2020,2020-09-20,male -89kg,Thomas Strøier,88.7,115.0,-120.0,-120.0,120.0,-127.0,-127.0,115.0,120.0,235.0,24,IK 99
+Øst senior 2020,2020-09-20,male -89kg,Martin Sørensen,86.0,80.0,-86.0,-86.0,105.0,110.0,115.0,80.0,115.0,195.0,29,Alfa Omega
+Øst senior 2020,2020-09-20,male -89kg,Ioannis Kanellopoulos,86.6,70.0,73.0,76.0,85.0,88.0,91.0,76.0,91.0,167.0,28,Bagsværd VK
+Øst senior 2020,2020-09-20,male -96kg,Esben Bragason,93.5,105.0,110.0,115.0,135.0,143.0,-147.0,115.0,143.0,258.0,25,IK 99
+Øst senior 2020,2020-09-20,male -102kg,Michael Harbo Lassen,99.6,80.0,85.0,88.0,-100.0,100.0,-106.0,88.0,100.0,188.0,30,AK Viking
+Øst senior 2020,2020-09-20,male -109kg,Marc Jensen,102.1,52.0,55.0,58.0,75.0,78.0,81.0,58.0,81.0,139.0,27,Alfa Omega
+Øst senior 2020,2020-09-20,male +109kg,Martin Minkwitz,116.5,-120.0,-120.0,120.0,-150.0,150.0,155.0,120.0,155.0,275.0,27,IK 99
+Øst senior 2020,2020-09-20,male +109kg,Michael Buth Rasmussen,128.5,105.0,110.0,115.0,135.0,142.0,-147.0,115.0,142.0,257.0,38,AK Atlas
+Øst senior 2020,2020-09-20,female -55kg,Lan Thuy Pham,53.0,40.0,43.0,45.0,50.0,55.0,58.0,45.0,58.0,103.0,31,Alfa Omega
+Øst senior 2020,2020-09-20,female -59kg,Mille Celina Søgaard,58.9,-75.0,75.0,-80.0,95.0,-99.0,-99.0,75.0,95.0,170.0,26,IK 99
+Øst senior 2020,2020-09-20,female -59kg,Biance Mia Andersen,56.2,-38.0,38.0,40.0,45.0,49.0,52.0,40.0,52.0,92.0,30,AK Atlas
+Øst senior 2020,2020-09-20,female -64kg,Helena Isabell Zoffmann Rønnebæk,62.3,68.0,71.0,-74.0,88.0,92.0,-95.0,71.0,92.0,163.0,23,IK 99
+Øst senior 2020,2020-09-20,female -64kg,Nana Juel Ibsen,62.5,62.0,-66.0,68.0,80.0,84.0,-87.0,68.0,84.0,152.0,24,IK 99
+Øst senior 2020,2020-09-20,female -64kg,Mie Lyborg,60.9,45.0,48.0,59.0,55.0,58.0,61.0,59.0,61.0,120.0,28,Alfa Omega
+Øst senior 2020,2020-09-20,female -64kg,Amalie Skjold,62.7,37.0,39.0,41.0,55.0,57.0,-59.0,41.0,57.0,98.0,22,Alfa Omega
+Øst senior 2020,2020-09-20,female -64kg,Kiki Andersen,63.0,77.0,-81.0,-81.0,-88.0,-88.0,-89.0,77.0,0.0,0.0,27,IK 99
+Øst senior 2020,2020-09-20,female -71kg,Emilie Birk Thode,69.0,70.0,75.0,78.0,85.0,89.0,93.0,78.0,93.0,171.0,24,IK 99
+Øst senior 2020,2020-09-20,female -71kg,Maja Thomassen,69.4,65.0,-68.0,68.0,75.0,78.0,80.0,68.0,80.0,148.0,30,AK Atlas
+Øst senior 2020,2020-09-20,female -71kg,Amalie Breiner Havmand,66.7,57.0,60.0,62.0,78.0,-82.0,-82.0,62.0,78.0,140.0,25,IK 99
+Øst senior 2020,2020-09-20,female -71kg,Maibrit Reynheim Petersen,65.8,53.0,56.0,-60.0,70.0,74.0,77.0,56.0,77.0,133.0,23,AK Atlas
+Øst senior 2020,2020-09-20,female -71kg,Amanda Drisgaard Hansen,68.9,-53.0,53.0,-55.0,-73.0,73.0,77.0,53.0,77.0,130.0,32,IK 99
+Øst senior 2020,2020-09-20,female -71kg,Camillla Schmeltz,68.0,48.0,52.0,55.0,60.0,-64.0,-65.0,55.0,60.0,115.0,31,Alfa Omega
+Øst senior 2020,2020-09-20,female -71kg,Ida Kruse Syhler,70.0,43.0,47.0,50.0,58.0,61.0,63.0,50.0,63.0,113.0,26,Alfa Omega
+Øst senior 2020,2020-09-20,female -71kg,Sif Maj Bukhave,69.1,40.0,45.0,-49.0,60.0,-65.0,-67.0,45.0,60.0,105.0,28,IK 99
+Øst senior 2020,2020-09-20,female -76kg,Mette Fasmila Pedersen,73.3,78.0,82.0,-86.0,95.0,100.0,-103.0,82.0,100.0,182.0,27,Bagsværd VK
+Øst senior 2020,2020-09-20,female -76kg,My Silje Krog,74.8,-43.0,43.0,46.0,-58.0,58.0,61.0,46.0,61.0,107.0,25,Alfa Omega
+Øst senior 2020,2020-09-20,female -81kg,Veronika Storm,80.1,71.0,74.0,77.0,92.0,-95.0,-95.0,77.0,92.0,169.0,22,AK Atlas
+Øst senior 2020,2020-09-20,female +87kg,Anette Maria Christensen,93.0,72.0,-75.0,76.0,89.0,93.0,-96.0,76.0,93.0,169.0,36,Bagsværd VK

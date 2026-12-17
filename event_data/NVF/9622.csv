@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2026-04-03,male - Junior Menn,Oliver Mitseim-Haugan,94,55,65,75,70,80,90,75,90,165
-Tønsberg-Kam. Seriestevne,2026-04-03,female - Junior Kvinner,Elnaz Tajik,69,-47,47,-50,-61,-64,-64,47,0.0,0.0
-Tønsberg-Kam. Seriestevne,2026-04-03,male - Veteran Menn over 55,Jan Robert Solli,79,50,55,60,85,90,0,60,90,150
-Tønsberg-Kam. Seriestevne,2026-04-03,male - Senior Menn,Emil Martin Harcourt,88,90,100,-105,120,125,130,100,130,230
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2026-04-03,male - Junior Menn 94kg,Oliver Mitseim-Haugan,0,55,65,75,70,80,90,75,90,165,0,Tønsberg-Kam.,Junior Menn,Tk-Hallen
+Tønsberg-Kam. Seriestevne,2026-04-03,female - Junior Kvinner 69kg,Elnaz Tajik,0,-47,47,-50,-61,-64,-64,47,0.0,0.0,0,Tønsberg-Kam.,Junior Kvinner,Tk-Hallen
+Tønsberg-Kam. Seriestevne,2026-04-03,male - Veteran Menn over 55 79kg,Jan Robert Solli,0,50,55,60,85,90,0,60,90,150,0,Tønsberg-Kam.,Veteran Menn over 55,Tk-Hallen
+Tønsberg-Kam. Seriestevne,2026-04-03,male - Senior Menn 88kg,Emil Martin Harcourt,0,90,100,-105,120,125,130,100,130,230,0,Tønsberg-Kam.,Senior Menn,Tk-Hallen

@@ -1,3 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Haugesund VK Seriestevne,2026-02-26,male - Senior Menn,Alexander Eide,110,120,125,-129,140,145,-150,125,145,270
-Haugesund VK Seriestevne,2026-02-26,male - Ungdom Menn,Thomas Kongsvik Vihovde,56,33,36,-38,41,44,45,36,45,81
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Haugesund VK Seriestevne,2026-02-26,male - Senior Menn 110kg,Alexander Eide,0,120,125,-129,140,145,-150,125,145,270,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK Seriestevne,2026-02-26,male - Ungdom Menn 56kg,Thomas Kongsvik Vihovde,0,33,36,-38,41,44,45,36,45,81,0,Haugesund VK,Ungdom Menn,Haugesund
+Haugesund VK Seriestevne,2026-02-26,female - Senior Kvinner 77kg,Hanna Kongsvik Vihovde,0,-65,65,68,75,80,82,68,82,150,0,Haugesund VK,Senior Kvinner,Haugesund
+Haugesund VK Seriestevne,2026-02-26,male - Veteran Menn over 50 88kg,Frode Vihovde,0,45,50,-55,75,78,0,50,78,128,0,Haugesund VK,Veteran Menn over 50,Haugesund

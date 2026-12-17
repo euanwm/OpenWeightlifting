@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-02-18,female - Senior Kvinner,Ane Westrheim,71,60,65,67,85,91,-96,67,91,158
-Spydeberg Atletene Seriestevne,2024-02-18,female - Senior Kvinner,Ina-Kristin Aasvang,71,63,-66,-66,84,88,-92,63,88,151
-Spydeberg Atletene Seriestevne,2024-02-18,male - Senior Menn,Jonas Grønstad,81,100,-105,-106,120,125,130,100,130,230
-Spydeberg Atletene Seriestevne,2024-02-18,male - Senior Menn,Jørgen Kjellevand,999,130,135,-138,160,165,-170,135,165,300
-Spydeberg Atletene Seriestevne,2024-02-18,female - Senior Kvinner,Sara Broe Østvold,71,-63,-63,-63,78,-81,81,0.0,81,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-02-18,female - Senior Kvinner 71kg,Ane Westrheim,0,60,65,67,85,91,-96,67,91,158,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-18,female - Senior Kvinner 71kg,Ina-Kristin Aasvang,0,63,-66,-66,84,88,-92,63,88,151,0,Christiania AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-18,male - Senior Menn +109kg,Jørgen Kjellevand,0,130,135,-138,160,165,-170,135,165,300,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-18,female - Senior Kvinner 71kg,Sara Broe Østvold,0,-63,-63,-63,78,-81,81,0.0,81,0.0,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-18,male - Senior Menn 81kg,Jonas Grønstad,0,100,-105,-106,120,125,130,100,130,230,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

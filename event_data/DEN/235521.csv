@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EM VETERANER,2002-05-27,male,Peter Vintersborg,93.0,95.0,0.0,0.0,120.0,0.0,0.0,95.0,120.0,215.0,61,HG Vægtløftning/Styrkeløft
+EM VETERANER,2002-05-27,male,Esbern Hansen,77.0,75.0,0.0,0.0,92.5,0.0,0.0,75.0,92.5,167.5,63,Bagsværd VK
+EM VETERANER,2002-05-27,male,Preben Bejlegård Petersen,91.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,62,Roskilde AK
+EM VETERANER,2002-05-27,male,Erling Bell Petersen,68.0,57.5,0.0,0.0,75.0,0.0,0.0,57.5,75.0,132.5,60,AK Atlas

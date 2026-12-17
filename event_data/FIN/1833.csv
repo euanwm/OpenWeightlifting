@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansallinen kilpailu (NuVo),2021-11-20,female 49,Cederlöf Veera,46.1,24.0,0,0,36.0,0,0,24.0,36.0,60.0,14,NuVo,jv
+Kansallinen kilpailu (NuVo),2021-11-20,female 64,Rauhamäki Pauliina,60.7,45.0,0,0,55.0,0,0,45.0,55.0,100.0,41,VPNK,ks
+Kansallinen kilpailu (NuVo),2021-11-20,male 67,Helin Mikael,65.3,64.0,0,0,0.0,0,0,64.0,0.0,0.0,21,NuVo,ks
+Kansallinen kilpailu (NuVo),2021-11-20,male 73,Helin Harri,67.3,58.0,0,0,80.0,0,0,58.0,80.0,138.0,57,NuVo,ks
+Kansallinen kilpailu (NuVo),2021-11-20,male 73,Rekola Arttu,73.0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,27,NuVo,jv
+Kansallinen kilpailu (NuVo),2021-11-20,male 89,Sillanpää Petri,88.3,63.0,0,0,80.0,0,0,63.0,80.0,143.0,51,NuVo,jv
+Kansallinen kilpailu (NuVo),2021-11-20,male 96,Sundberg Peter,93.6,105.0,0,0,130.0,0,0,105.0,130.0,235.0,29,NuVo,jv
+Kansallinen kilpailu (NuVo),2021-11-20,male 102,Saarinen Erkki,98.9,64.0,0,0,76.0,0,0,64.0,76.0,140.0,66,Atomi,ks
+Kansallinen kilpailu (NuVo),2021-11-20,male 109+,Malmberg Pekka,120.5,53.0,0,0,83.0,0,0,53.0,83.0,136.0,60,NuVo,jv

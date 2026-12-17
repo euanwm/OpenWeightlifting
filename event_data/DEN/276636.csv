@@ -1,0 +1,70 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DVF 5-kamp 2022,2022-06-11,male,Alexander Underwood,96.9,120.0,125.0,130.0,147.0,-155.0,-155.0,130.0,147.0,277.0,30,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,male,Esben Bragason,97.9,115.0,120.0,125.0,135.0,-140.0,145.0,125.0,145.0,270.0,26,IK 99
+DVF 5-kamp 2022,2022-06-11,male,Gustav Jørgensen,96.2,112.0,116.0,121.0,132.0,138.0,-146.0,121.0,138.0,259.0,24,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,male,Alexander Nyberg,61.3,82.0,86.0,-88.0,104.0,107.0,-111.0,86.0,107.0,193.0,16,AK Atlas
+DVF 5-kamp 2022,2022-06-11,male,Morten Salling Gudnitz,96.3,100.0,105.0,108.0,-120.0,124.0,-135.0,108.0,124.0,232.0,39,Ålholm IF
+DVF 5-kamp 2022,2022-06-11,male,Glenn Søndergård,88.0,90.0,97.0,102.0,110.0,117.0,-122.0,102.0,117.0,219.0,29,Onshore WL Club
+DVF 5-kamp 2022,2022-06-11,male,Waqas Farooqui,83.0,89.0,95.0,-100.0,110.0,117.0,-123.0,95.0,117.0,212.0,32,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,male,Valdemar Faurholt,86.3,-90.0,95.0,101.0,105.0,110.0,115.0,101.0,115.0,216.0,19,Ålholm IF
+DVF 5-kamp 2022,2022-06-11,male,Christoffer Vind Allsø,79.7,81.0,86.0,90.0,107.0,114.0,-121.0,90.0,114.0,204.0,29,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,male,Frederik Breinholt Juhl,79.2,-85.0,85.0,-90.0,105.0,112.0,118.0,85.0,118.0,203.0,21,Onshore WL Club
+DVF 5-kamp 2022,2022-06-11,male,William Hichmann Madsen,79.0,83.0,87.0,90.0,100.0,-105.0,110.0,90.0,110.0,200.0,14,IK 99
+DVF 5-kamp 2022,2022-06-11,male,Micklas Grandorf Hansen,74.0,80.0,84.0,86.0,100.0,104.0,-106.0,86.0,104.0,190.0,17,IK 99
+DVF 5-kamp 2022,2022-06-11,male,Gustav Bendix Beiter,104.3,-95.0,95.0,-102.0,115.0,123.0,-130.0,95.0,123.0,218.0,19,IK 99
+DVF 5-kamp 2022,2022-06-11,male,Kristian Stokholm,93.0,85.0,90.0,95.0,107.0,112.0,-117.0,95.0,112.0,207.0,40,Ålholm IF
+DVF 5-kamp 2022,2022-06-11,male,Johannes Bjørn Schwerin,80.0,78.0,82.0,-85.0,100.0,105.0,-111.0,82.0,105.0,187.0,16,IK 99
+DVF 5-kamp 2022,2022-06-11,male,Mikkel Rosenløv Bondo,95.3,83.0,88.0,-93.0,106.0,110.0,116.0,88.0,116.0,204.0,36,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,male,Mathias Fosbo,83.4,80.0,83.0,85.0,90.0,95.0,99.0,85.0,99.0,184.0,29,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,male,Marcos Pombo,77.3,75.0,-80.0,80.0,82.0,90.0,95.0,80.0,95.0,175.0,27,Onshore WL Club
+DVF 5-kamp 2022,2022-06-11,male,Stian Jørgensen,81.9,70.0,75.0,77.0,90.0,95.0,100.0,77.0,100.0,177.0,27,Ringsted IF
+DVF 5-kamp 2022,2022-06-11,male,Michael Harbo Lassen,104.0,85.0,-90.0,90.0,100.0,-106.0,106.0,90.0,106.0,196.0,32,AK Viking
+DVF 5-kamp 2022,2022-06-11,male,Mikkel Gårdbo,77.0,65.0,68.0,71.0,87.0,91.0,95.0,71.0,95.0,166.0,26,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,male,Tommy Molter Thiesen,77.6,50.0,55.0,60.0,90.0,95.0,100.0,60.0,100.0,160.0,25,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,male,Alfred Høj,47.4,45.0,48.0,50.0,55.0,58.0,61.0,50.0,61.0,111.0,13,AK Viking
+DVF 5-kamp 2022,2022-06-11,male,Mikkel Marryat Johansen,81.7,69.0,72.0,-75.0,81.0,85.0,90.0,72.0,90.0,162.0,16,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,male,Thomas Herskind-Carlsen,99.9,73.0,77.0,82.0,91.0,-96.0,-96.0,82.0,91.0,173.0,44,Ålholm IF
+DVF 5-kamp 2022,2022-06-11,male,Sylvester Hede-Toftdal,81.7,-67.0,67.0,-74.0,-75.0,81.0,86.0,67.0,86.0,153.0,18,Ålholm IF
+DVF 5-kamp 2022,2022-06-11,male,Nicklas Brodersen,113.2,60.0,65.0,70.0,80.0,90.0,95.0,70.0,95.0,165.0,27,Ringsted IF
+DVF 5-kamp 2022,2022-06-11,male,Frederik Dilling Hansen,98.9,62.0,66.0,70.0,75.0,80.0,84.0,70.0,84.0,154.0,27,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,male,Lars Kjærulf,89.2,58.0,62.0,65.0,73.0,77.0,-80.0,65.0,77.0,142.0,54,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,male,Rene Hansen,92.3,46.0,47.0,48.0,-51.0,51.0,52.0,48.0,52.0,100.0,78,AK Viking
+DVF 5-kamp 2022,2022-06-11,male,Konrad Hvolbøl Nielsen,53.9,27.0,-30.0,-30.0,26.0,28.0,30.0,27.0,30.0,57.0,13,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,male,Frederik per Christiani,42.7,12.0,14.0,16.0,20.0,23.0,-25.0,16.0,23.0,39.0,9,AK Viking
+DVF 5-kamp 2022,2022-06-11,male,Morten Enevoldsen,80.9,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,45,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,female,Mille Celina Søgaard,60.4,70.0,73.0,76.0,90.0,93.0,96.0,76.0,96.0,172.0,28,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Nina Babore Skyhøj,70.1,71.0,-74.0,75.0,90.0,93.0,97.0,75.0,97.0,172.0,37,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,female,Amalie Breiner Havmand,64.2,67.0,70.0,-73.0,86.0,90.0,92.0,70.0,92.0,162.0,27,IK 99
+DVF 5-kamp 2022,2022-06-11,female,Ida Caroline Mørck,53.4,58.0,61.0,63.0,74.0,77.0,80.0,63.0,80.0,143.0,15,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,female,Siff Wibling,62.9,68.0,70.0,73.0,80.0,83.0,-85.0,73.0,83.0,156.0,19,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Pernille Birch,63.5,65.0,68.0,71.0,79.0,83.0,-86.0,71.0,83.0,154.0,28,AK Thor
+DVF 5-kamp 2022,2022-06-11,female,Emily lykke Nielsen,62.6,64.0,68.0,-70.0,80.0,84.0,-86.0,68.0,84.0,152.0,14,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Tina Himmelstrup Jensen,56.3,54.0,57.0,-59.0,71.0,74.0,-77.0,57.0,74.0,131.0,39,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,female,Kristina Hauge Smith Hansen,61.3,58.0,61.0,64.0,70.0,-74.0,74.0,64.0,74.0,138.0,44,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,female,Alberte Saugmann Schmidt,34.1,-33.0,-33.0,33.0,45.0,47.0,50.0,33.0,50.0,83.0,12,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Chiara Stevanato,61.4,57.0,60.0,-63.0,70.0,74.0,-77.0,60.0,74.0,134.0,35,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,female,Tilde Hansen,53.5,47.0,50.0,52.0,60.0,63.0,-66.0,52.0,63.0,115.0,15,IK 99
+DVF 5-kamp 2022,2022-06-11,female,Samia Danris,58.5,55.0,58.0,-60.0,63.0,-66.0,-69.0,58.0,63.0,121.0,20,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Tulle Weisbjerg,62.0,52.0,55.0,-58.0,68.0,-71.0,-71.0,55.0,68.0,123.0,47,IK 99
+DVF 5-kamp 2022,2022-06-11,female,Elin Franzen Nilsson,40.0,35.0,-38.0,-39.0,45.0,48.0,50.0,35.0,50.0,85.0,12,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Leyla Muratov,51.6,42.0,46.0,-49.0,51.0,55.0,-57.0,46.0,55.0,101.0,14,Ålholm IF
+DVF 5-kamp 2022,2022-06-11,female,Simone Alexandra Jørholt,62.7,-46.0,46.0,50.0,61.0,65.0,-69.0,50.0,65.0,115.0,31,Gladsaxe Crossfit
+DVF 5-kamp 2022,2022-06-11,female,Sørine Blinkenberg Rossing,74.9,50.0,-53.0,-55.0,68.0,71.0,-74.0,50.0,71.0,121.0,25,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,female,Hadia Soria,54.1,39.0,42.0,45.0,46.0,50.0,54.0,45.0,54.0,99.0,37,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,female,Frida Tolba,49.6,-36.0,36.0,38.0,50.0,53.0,-55.0,38.0,53.0,91.0,15,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Katrine Kristensen,67.1,-48.0,48.0,51.0,60.0,-63.0,-63.0,51.0,60.0,111.0,27,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,female,Dicte Aviaaja Bech,40.7,30.0,32.0,-34.0,40.0,42.0,-44.0,32.0,42.0,74.0,12,IK 99
+DVF 5-kamp 2022,2022-06-11,female,Li Ying Wu,62.3,37.0,-39.0,39.0,48.0,50.0,52.0,39.0,52.0,91.0,43,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Mette Pind,82.9,45.0,-50.0,50.0,55.0,-62.0,-64.0,50.0,55.0,105.0,27,Onshore WL Club
+DVF 5-kamp 2022,2022-06-11,female,Line Bornemann,62.9,34.0,36.0,-38.0,48.0,51.0,-53.0,36.0,51.0,87.0,47,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,female,Sarah Møller,72.4,38.0,-40.0,40.0,46.0,-51.0,51.0,40.0,51.0,91.0,47,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,female,Sofia Hansen,58.7,32.0,34.0,-36.0,38.0,40.0,42.0,34.0,42.0,76.0,15,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Ida Marie Bjørnstrup,31.3,15.0,-17.0,17.0,20.0,23.0,25.0,17.0,25.0,42.0,10,Ålholm IF
+DVF 5-kamp 2022,2022-06-11,female,Kira Gall Henriksen,79.6,33.0,36.0,-39.0,42.0,45.0,48.0,36.0,48.0,84.0,51,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Smilla Olavsgaard,66.4,32.0,34.0,-36.0,40.0,42.0,-44.0,34.0,42.0,76.0,15,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Edith Ilsøe Simmelkjær,43.1,22.0,24.0,-26.0,26.0,28.0,30.0,24.0,30.0,54.0,11,Bagsværd VK
+DVF 5-kamp 2022,2022-06-11,female,Line Kristine Petersen,105.3,33.0,36.0,-39.0,39.0,42.0,45.0,36.0,45.0,81.0,41,Alfa Omega
+DVF 5-kamp 2022,2022-06-11,female,Selina Lund Hansen,42.5,18.0,20.0,-22.0,21.0,23.0,25.0,20.0,25.0,45.0,10,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Rikke Christiani,55.3,18.0,20.0,22.0,25.0,28.0,30.0,22.0,30.0,52.0,12,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Eleanor Nørløv,30.0,10.0,11.0,12.0,10.0,12.0,14.0,12.0,14.0,26.0,7,AK Viking
+DVF 5-kamp 2022,2022-06-11,female,Amanda Obel Rosendahl,62.0,-36.0,-36.0,-36.0,44.0,46.0,48.0,0.0,48.0,0.0,60,AK Viking

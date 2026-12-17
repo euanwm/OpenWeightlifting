@@ -1,0 +1,51 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Vest Senior 2021,2021-11-06,male -67kg,Jesper Nordentoft Jespersen,66.3,-70.0,70.0,-75.0,90.0,95.0,-100.0,70.0,95.0,165.0,33,Aalborg VLF
+Vest Senior 2021,2021-11-06,male -67kg,Lucas Versluis,66.6,55.0,60.0,65.0,72.0,75.0,78.0,65.0,78.0,143.0,20,Sportshøjskolen
+Vest Senior 2021,2021-11-06,male -73kg,Matias Hauge Böttcher,71.5,84.0,88.0,-92.0,107.0,111.0,-116.0,88.0,111.0,199.0,23,Århus Crossfit Vægtløftning
+Vest Senior 2021,2021-11-06,male -73kg,Christian Møller,72.9,-75.0,75.0,80.0,95.0,103.0,-110.0,80.0,103.0,183.0,24,Sportshøjskolen
+Vest Senior 2021,2021-11-06,male -81kg,Ronni Bærentsen,80.2,95.0,100.0,104.0,125.0,-131.0,131.0,104.0,131.0,235.0,47,AK Jyden
+Vest Senior 2021,2021-11-06,male -81kg,Jacob Duelund Lassesen,79.1,98.0,104.0,-109.0,124.0,-130.0,-131.0,104.0,124.0,228.0,22,Århus Crossfit Vægtløftning
+Vest Senior 2021,2021-11-06,male -81kg,Jonas Koch Kragelund,80.8,-80.0,81.0,85.0,92.0,96.0,99.0,85.0,99.0,184.0,28,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,male -81kg,Rasmus Brøgger,79.3,70.0,75.0,-81.0,88.0,94.0,-100.0,75.0,94.0,169.0,20,Sportshøjskolen
+Vest Senior 2021,2021-11-06,male -81kg,Mark Kirketerp Sørensen,78.5,43.0,48.0,-55.0,60.0,68.0,-75.0,48.0,68.0,116.0,21,Sportshøjskolen
+Vest Senior 2021,2021-11-06,male -89kg,Rasmus Knudsen,88.6,115.0,-120.0,121.0,148.0,154.0,160.0,121.0,160.0,281.0,24,AK Heros
+Vest Senior 2021,2021-11-06,male -89kg,Nikolaj Lindbjerg,88.3,92.0,-96.0,-100.0,110.0,115.0,-120.0,92.0,115.0,207.0,30,VK Heden
+Vest Senior 2021,2021-11-06,male -89kg,Frederik Birk Poulsen,85.1,-77.0,79.0,82.0,98.0,-103.0,-105.0,82.0,98.0,180.0,22,VK Heden
+Vest Senior 2021,2021-11-06,male -89kg,Emil Grønvald Horstmann,87.5,56.0,59.0,62.0,72.0,76.0,80.0,62.0,80.0,142.0,22,Sportshøjskolen
+Vest Senior 2021,2021-11-06,male -89kg,Dan Jespersen,88.6,40.0,45.0,-48.0,45.0,55.0,60.0,45.0,60.0,105.0,35,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,male -89kg,Lars Søndertoft Nielsen,84.5,40.0,-45.0,-45.0,45.0,50.0,55.0,40.0,55.0,95.0,31,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,male -96kg,Anders Holm Meiltoft,91.3,130.0,133.0,136.0,160.0,166.0,-172.0,136.0,166.0,302.0,29,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,male -96kg,Holger Schwartz,94.0,112.0,117.0,121.0,148.0,153.0,159.0,121.0,159.0,280.0,27,Århus Crossfit Vægtløftning
+Vest Senior 2021,2021-11-06,male -96kg,Lasse Lindblad Riemenschneider,90.4,70.0,75.0,-81.0,82.0,-87.0,-87.0,75.0,82.0,157.0,21,Sportshøjskolen
+Vest Senior 2021,2021-11-06,male -102kg,Andreas Panayotis,97.6,113.0,118.0,-122.0,115.0,120.0,-0.0,118.0,120.0,238.0,21,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,male -109kg,Jacob Alexander Panayotis Diakovasilis,105.5,120.0,125.0,130.0,155.0,165.0,170.0,130.0,170.0,300.0,25,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,male -109kg,Rasmus Bunde Nielsen,106.2,70.0,75.0,81.0,82.0,87.0,90.0,81.0,90.0,171.0,21,Sportshøjskolen
+Vest Senior 2021,2021-11-06,male +109kg,Martin Aksel Jensen,134.8,80.0,85.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,35,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -55kg,Diana Brogaard,54.3,60.0,64.0,67.0,78.0,81.0,83.0,67.0,83.0,150.0,26,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -59kg,Jeanett Dahl Nielsen,58.9,67.0,70.0,-74.0,85.0,90.0,-95.0,70.0,90.0,160.0,31,Århus Crossfit Vægtløftning
+Vest Senior 2021,2021-11-06,female -59kg,Elisa Kofod Mogensen,58.6,54.0,57.0,60.0,74.0,77.0,-80.0,60.0,77.0,137.0,36,VK Heden
+Vest Senior 2021,2021-11-06,female -59kg,Agnete Andreassen,58.2,48.0,51.0,54.0,55.0,59.0,62.0,54.0,62.0,116.0,20,VK Heden
+Vest Senior 2021,2021-11-06,female -59kg,Julie Skjellerup Jacobsen,57.1,-43.0,43.0,45.0,58.0,60.0,62.0,45.0,62.0,107.0,19,Sportshøjskolen
+Vest Senior 2021,2021-11-06,female -59kg,Sofia Pedersen,55.5,35.0,-38.0,-38.0,45.0,48.0,51.0,35.0,51.0,86.0,26,Sportshøjskolen
+Vest Senior 2021,2021-11-06,female -64kg,Sofie Amalie Møller Laugesen,62.9,71.0,-73.0,74.0,80.0,83.0,-85.0,74.0,83.0,157.0,29,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -64kg,Anna Barta,62.0,55.0,-58.0,58.0,77.0,81.0,85.0,58.0,85.0,143.0,24,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -64kg,Nanna Lüttermann Poulsen,61.2,55.0,58.0,60.0,66.0,69.0,72.0,60.0,72.0,132.0,27,VK Heden
+Vest Senior 2021,2021-11-06,female -64kg,Alberte Norlyk,63.9,46.0,-51.0,-51.0,58.0,63.0,-67.0,46.0,63.0,109.0,18,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -64kg,Julie Forstholm Laursen,63.0,28.0,31.0,-35.0,37.0,42.0,46.0,31.0,46.0,77.0,17,Dannebrog lifters
+Vest Senior 2021,2021-11-06,female -71kg,Line Ravn Gude,70.2,86.0,90.0,94.0,108.0,113.0,-119.0,94.0,113.0,207.0,23,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -71kg,Lærke Busk Christensen,68.8,-60.0,60.0,66.0,80.0,85.0,-90.0,66.0,85.0,151.0,25,AK Heros
+Vest Senior 2021,2021-11-06,female -71kg,Vanja Elvira Knudsen,68.0,48.0,53.0,57.0,70.0,75.0,-80.0,57.0,75.0,132.0,23,Sportshøjskolen
+Vest Senior 2021,2021-11-06,female -71kg,Susanne Khalaf,68.6,52.0,54.0,-56.0,73.0,76.0,-78.0,54.0,76.0,130.0,23,AK Jyden
+Vest Senior 2021,2021-11-06,female -71kg,Signe Ravnholt Gram,70.6,40.0,45.0,51.0,64.0,68.0,72.0,51.0,72.0,123.0,20,Sportshøjskolen
+Vest Senior 2021,2021-11-06,female -71kg,Victoria Everine Lynggaard,70.0,28.0,31.0,33.0,-32.0,33.0,-35.0,33.0,33.0,66.0,19,Sportshøjskolen
+Vest Senior 2021,2021-11-06,female -76kg,Laura Vest Tolstrup,71.1,82.0,86.0,-90.0,93.0,97.0,100.0,86.0,100.0,186.0,24,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -76kg,Freja Eggert Krog,73.9,70.0,74.0,-78.0,90.0,95.0,-100.0,74.0,95.0,169.0,24,Århus Crossfit Vægtløftning
+Vest Senior 2021,2021-11-06,female -76kg,Johanne Nielsen,73.3,64.0,68.0,-71.0,-80.0,82.0,-88.0,68.0,82.0,150.0,25,Århus Crossfit Vægtløftning
+Vest Senior 2021,2021-11-06,female -81kg,Simone Foged Mogensen,80.7,64.0,70.0,-74.0,80.0,-86.0,-87.0,70.0,80.0,150.0,30,AK Heros
+Vest Senior 2021,2021-11-06,female -81kg,Thuy My Vu,77.2,52.0,56.0,-60.0,70.0,72.0,74.0,56.0,74.0,130.0,32,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -81kg,Tilde Busk,78.3,55.0,-58.0,-60.0,60.0,64.0,-67.0,55.0,64.0,119.0,24,Sportshøjskolen
+Vest Senior 2021,2021-11-06,female -81kg,Lise Dokkedahl Christensen,76.4,47.0,-50.0,50.0,60.0,64.0,-66.0,50.0,64.0,114.0,29,AK Heros
+Vest Senior 2021,2021-11-06,female -81kg,Maj Julie Jensen Brohus,76.2,40.0,-45.0,-50.0,52.0,56.0,60.0,40.0,60.0,100.0,25,Århus Atlet Klub
+Vest Senior 2021,2021-11-06,female -87kg,Malene Bjørnholdt Knudsen,85.2,-62.0,-62.0,63.0,80.0,84.0,87.0,63.0,87.0,150.0,27,AK Jyden
+Vest Senior 2021,2021-11-06,female -87kg,Monique Skytte Nilsson,84.1,35.0,40.0,-46.0,45.0,50.0,55.0,40.0,55.0,95.0,24,Sportshøjskolen
+Vest Senior 2021,2021-11-06,female +87kg,Laura Albrecht Møller Nielsen,95.8,57.0,62.0,-66.0,65.0,70.0,75.0,62.0,75.0,137.0,16,Hobro SVF

@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Kaisa Kivirand,58.6,35.0,40.0,43.0,45.0,50.0,52.0,43.0,52.0,95.0,18,Vargamäe
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Loore-Lii Aviste,63.15,-50.0,51.0,-56.0,66.0,71.0,-72.0,51.0,71.0,122.0,14,Mäksa
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Jekaterina Gritsinina,62.75,-55.0,-55.0,55.0,78.0,82.0,85.0,55.0,85.0,140.0,26,Sparta
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Emma Kivirand,64.2,45.0,49.0,-51.0,55.0,-60.0,-60.0,49.0,55.0,104.0,15,Vargamäe
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Ave Bombul,75.6,48.0,-51.0,51.0,68.0,72.0,-75.0,51.0,72.0,123.0,25,Vargamäe
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Kelly Pedak,71.75,52.0,55.0,57.0,67.0,71.0,74.0,57.0,74.0,131.0,18,Jõud Junior
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Emely Raud,72.85,60.0,-63.0,-63.0,78.0,81.0,83.0,60.0,83.0,143.0,15,EDU
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Eliise Peterson,82.95,85.0,90.0,-95.0,105.0,110.0,115.0,90.0,115.0,205.0,29,Sparta
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Liisbeth Rosenstein,87.2,47.0,51.0,-52.0,59.0,61.0,64.0,51.0,64.0,115.0,16,Mäksa
+Eesti võistkondlikud meistrivõistlused,2021-12-11,female Naised,Adelle Ader,91.95,-52.0,-52.0,-52.0,60.0,63.0,-65.0,0.0,63.0,0.0,18,Sparta
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed I grupp,Daniil Masjukov,73.0,95.0,-100.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,20,Jõud Junior
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed I grupp,Kait Viks,76.3,70.0,75.0,-78.0,85.0,-90.0,-90.0,75.0,85.0,160.0,14,Vargamäe
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed I grupp,Leon Kann,81.0,90.0,-97.0,97.0,110.0,117.0,124.0,97.0,124.0,221.0,24,EDU
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed I grupp,Kaspar Parm,80.75,77.0,-82.0,-82.0,105.0,110.0,-115.0,77.0,110.0,187.0,0,Mäksa
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed I grupp,Maiko Sepp,78.6,91.0,-98.0,98.0,115.0,-118.0,125.0,98.0,125.0,223.0,24,Mäksa
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed I grupp,Aleksei Kuzmin,78.45,98.0,103.0,-105.0,-120.0,-120.0,0.0,103.0,0.0,0.0,14,EDU
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed I grupp,Alexander Moiseenko,80.25,125.0,131.0,135.0,147.0,-152.0,152.0,135.0,152.0,287.0,18,Jõud Junior
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Aimar Kiivits,82.05,75.0,81.0,83.0,95.0,101.0,-103.0,83.0,101.0,184.0,16,Mäksa
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Viljar Roosmaa,86.25,90.0,-95.0,95.0,115.0,120.0,125.0,95.0,125.0,220.0,36,SK Olustvere
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Sergei Rumjantsev,83.2,90.0,95.0,100.0,110.0,-115.0,120.0,100.0,120.0,220.0,36,EDU
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Martin Metsma,88.5,108.0,-114.0,-114.0,-128.0,128.0,-133.0,108.0,128.0,236.0,32,Vargamäe
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Vladislav Maznik,85.35,115.0,120.0,125.0,140.0,145.0,-151.0,125.0,145.0,270.0,15,Jõud Junior
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Gabriel Künnapuu,90.9,80.0,-85.0,90.0,95.0,101.0,-105.0,90.0,101.0,191.0,18,SK Olustvere
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Allan Keng,92.6,95.0,105.0,-114.0,126.0,131.0,-140.0,105.0,131.0,236.0,33,SK Olustvere
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Tõnis Veerme,94.8,105.0,110.0,0.0,110.0,120.0,-130.0,110.0,120.0,230.0,32,SK Olustvere
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Teet Karbus,90.5,106.0,112.0,-117.0,135.0,141.0,-148.0,112.0,141.0,253.0,23,Vargamäe
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed II grupp,Andres Viksi,93.75,120.0,130.0,0.0,142.0,150.0,155.0,130.0,155.0,285.0,32,SK Olustvere
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed III grupp,Kerto Pärl,97.8,100.0,105.0,111.0,135.0,140.0,-145.0,111.0,140.0,251.0,28,Mäksa
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed III grupp,Mati Karbus,96.3,110.0,-115.0,-115.0,137.0,141.0,-146.0,110.0,141.0,251.0,25,Vargamäe
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed III grupp,Roomet Väli,108.7,100.0,105.0,110.0,-125.0,125.0,-130.0,110.0,125.0,235.0,16,Vargamäe
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed III grupp,Riho Kägo,108.45,120.0,125.0,-130.0,145.0,-150.0,0.0,125.0,145.0,270.0,37,Jõud Junior
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed III grupp,Raido Pärl,114.45,100.0,105.0,109.0,120.0,-125.0,125.0,109.0,125.0,234.0,29,Mäksa
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed III grupp,Džan Baškirov,114.1,108.0,-113.0,113.0,-140.0,-140.0,140.0,113.0,140.0,253.0,17,Jõud Junior
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed III grupp,Lauri Rant,109.05,110.0,114.0,117.0,130.0,-135.0,-135.0,117.0,130.0,247.0,31,Sparta
+Eesti võistkondlikud meistrivõistlused,2021-12-11,male Mehed III grupp,Kristjan Pikhof,135.5,115.0,120.0,-127.0,145.0,152.0,157.0,120.0,157.0,277.0,26,EDU

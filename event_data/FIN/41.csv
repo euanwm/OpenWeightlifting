@@ -1,0 +1,14 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,female 48,Lämsä Marika,45.9,44.0,0,0,56.0,0,0,44.0,56.0,100.0,21,OAK,ks
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,female 58,Utoslahti Pauliina,54.2,58.0,0,0,70.0,0,0,58.0,70.0,128.0,23,TP,ks
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,female 63,Koski Piia,61.4,38.0,0,0,50.0,0,0,38.0,50.0,88.0,16,KPK,ks
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 56,Koski Matias,41.6,25.0,0,0,32.0,0,0,25.0,32.0,57.0,15,OAK,ks
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 56,Nurmela Viljami,46.8,16.0,0,0,25.0,0,0,16.0,25.0,41.0,11,OAK,jv
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 56,Sirkka Santeri,47.9,15.0,0,0,20.0,0,0,15.0,20.0,35.0,10,OAK,jv
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 56,Haapakoski Jaro,49.7,13.0,0,0,18.0,0,0,13.0,18.0,31.0,9,OAK,jv
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 62,Hintsala Jesse,61.1,41.0,0,0,55.0,0,0,41.0,55.0,96.0,15,OAK,ks
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 69,Horsma Joona,64.3,73.0,0,0,97.0,0,0,73.0,97.0,170.0,26,OAK,jv
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 77,Leppiaho Juhana,75.5,110.0,0,0,130.0,0,0,110.0,130.0,240.0,30,OAK,ks
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 77,Keskitalo Hannes,74.5,80.0,0,0,100.0,0,0,80.0,100.0,180.0,16,OAK,ks
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 94,Syväniemi Jussi,90.7,80.0,0,0,95.0,0,0,80.0,95.0,175.0,27,OAK,jv
+Kansalliset (Suomen cup) + jäsentenväliset,2012-10-13,male 105,Lambacka Pasi,94.3,80.0,0,0,100.0,0,0,80.0,100.0,180.0,41,OAK,ks

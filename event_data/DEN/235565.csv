@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM 5-Kamp 2003,2003-06-14,male -56kg,Nicolai Jørgensen,52.5,52.5,52.5,52.5,70.0,70.0,-70.0,52.5,70.0,122.5,15,AK Atlas
+DM 5-Kamp 2003,2003-06-14,male -56kg,Kennie Dahlmann,47.7,52.5,52.5,52.5,65.0,65.0,-65.0,52.5,65.0,117.5,14,Ringsted IF
+DM 5-Kamp 2003,2003-06-14,male -56kg,Joen Funder,45.2,45.0,45.0,45.0,57.5,57.5,-57.5,45.0,57.5,102.5,15,Ålholm IF
+DM 5-Kamp 2003,2003-06-14,male -56kg,Simon Hansen,49.9,32.5,32.5,32.5,47.5,47.5,-47.5,32.5,47.5,80.0,14,Ålholm IF
+DM 5-Kamp 2003,2003-06-14,male -56kg,Lasse Lessel Larsen,42.6,32.5,32.5,32.5,40.0,40.0,-40.0,32.5,40.0,72.5,13,IK 99
+DM 5-Kamp 2003,2003-06-14,male -56kg,Stefan Petersen,35.3,30.0,30.0,30.0,40.0,40.0,-40.0,30.0,40.0,70.0,11,HG Vægtløftning/Styrkeløft
+DM 5-Kamp 2003,2003-06-14,male -56kg,Karsten Bastberg,52.9,30.0,30.0,30.0,40.0,40.0,-40.0,30.0,40.0,70.0,14,AK Viking
+DM 5-Kamp 2003,2003-06-14,male -56kg,Kenneth Ullehus,51.6,27.5,27.5,27.5,40.0,40.0,-40.0,27.5,40.0,67.5,14,AK Atlas
+DM 5-Kamp 2003,2003-06-14,male -56kg,Mark Lund Olesen,33.8,25.0,25.0,25.0,40.0,40.0,-40.0,25.0,40.0,65.0,11,VK 49
+DM 5-Kamp 2003,2003-06-14,male -56kg,Jonas Glad,33.8,25.0,25.0,25.0,37.5,37.5,-37.5,25.0,37.5,62.5,12,AK Viking
+DM 5-Kamp 2003,2003-06-14,male -56kg,Stefan Lykke,42.3,25.0,25.0,25.0,35.0,35.0,-35.0,25.0,35.0,60.0,13,Bagsværd VK
+DM 5-Kamp 2003,2003-06-14,male -56kg,Simon Bek,41.1,22.5,22.5,22.5,30.0,30.0,-30.0,22.5,30.0,52.5,11,AK Atlas
+DM 5-Kamp 2003,2003-06-14,male -56kg,Alexander Herbst,40.7,22.5,22.5,22.5,27.5,27.5,-27.5,22.5,27.5,50.0,10,AK Viking
+DM 5-Kamp 2003,2003-06-14,male -56kg,Patrick Suckow Breum,28.2,17.5,17.5,17.5,25.0,25.0,-25.0,17.5,25.0,42.5,10,AK Atlas
+DM 5-Kamp 2003,2003-06-14,male -62kg,Jon Pedersen,61.2,57.5,57.5,57.5,82.5,82.5,-82.5,57.5,82.5,140.0,14,Ringsted IF
+DM 5-Kamp 2003,2003-06-14,male -62kg,Mark Lessel Nielsen,57.5,60.0,60.0,60.0,80.0,80.0,-80.0,60.0,80.0,140.0,15,IK 99
+DM 5-Kamp 2003,2003-06-14,male -62kg,Jacob Jensen,60.0,45.0,45.0,45.0,62.5,62.5,-62.5,45.0,62.5,107.5,15,AK Jyden
+DM 5-Kamp 2003,2003-06-14,male -69kg,Jimmie Lund,67.7,60.0,60.0,60.0,77.5,77.5,-77.5,60.0,77.5,137.5,17,AK Frem
+DM 5-Kamp 2003,2003-06-14,male -69kg,Mikkel Andersen,65.3,62.5,62.5,62.5,72.5,72.5,-72.5,62.5,72.5,135.0,14,AK Viking
+DM 5-Kamp 2003,2003-06-14,male -69kg,Lasse Slaikjer,65.3,62.5,62.5,62.5,72.5,72.5,-72.5,62.5,72.5,135.0,16,AK Jyden
+DM 5-Kamp 2003,2003-06-14,male -69kg,Michael Andersen,63.6,57.5,57.5,57.5,75.0,75.0,-75.0,57.5,75.0,132.5,16,AK Viking
+DM 5-Kamp 2003,2003-06-14,male -69kg,Daniel Metzler,65.4,45.0,45.0,45.0,52.5,52.5,-52.5,45.0,52.5,97.5,14,AK Viking
+DM 5-Kamp 2003,2003-06-14,male -69kg,Dennis Ullehus,65.6,42.5,42.5,42.5,50.0,50.0,-50.0,42.5,50.0,92.5,16,AK Atlas
+DM 5-Kamp 2003,2003-06-14,male -69kg,Marck Madsen,65.0,30.0,30.0,30.0,45.0,45.0,-45.0,30.0,45.0,75.0,11,VK 49
+DM 5-Kamp 2003,2003-06-14,male -77kg,Lars Bojsen,75.2,90.0,90.0,90.0,110.0,110.0,-110.0,90.0,110.0,200.0,15,VK 49
+DM 5-Kamp 2003,2003-06-14,male -77kg,Jakob Ege Sørensen,72.8,67.5,67.5,67.5,85.0,85.0,-85.0,67.5,85.0,152.5,14,Ålholm IF
+DM 5-Kamp 2003,2003-06-14,male -77kg,Gunnar Jensen,71.9,50.0,50.0,50.0,67.5,67.5,-67.5,50.0,67.5,117.5,15,VK 49
+DM 5-Kamp 2003,2003-06-14,male -77kg,Lass Esbensen,70.9,42.5,42.5,42.5,57.5,57.5,-57.5,42.5,57.5,100.0,14,AK Jyden
+DM 5-Kamp 2003,2003-06-14,male -77kg,Jacob Hermann Olesen,69.9,35.0,35.0,35.0,45.0,45.0,-45.0,35.0,45.0,80.0,15,Ålholm IF
+DM 5-Kamp 2003,2003-06-14,male -77kg,Carsten Nyborg,69.9,35.0,35.0,35.0,42.5,42.5,-42.5,35.0,42.5,77.5,13,AK Jyden
+DM 5-Kamp 2003,2003-06-14,male -77kg,Nicolai Christiansen,70.6,30.0,30.0,30.0,35.0,35.0,-35.0,30.0,35.0,65.0,14,Ålholm IF
+DM 5-Kamp 2003,2003-06-14,male -85kg,Ramin Alam,83.4,30.0,30.0,30.0,42.5,42.5,-42.5,30.0,42.5,72.5,12,Ålholm IF
+DM 5-Kamp 2003,2003-06-14,male -94           kg,Asger L. Christoffersen,85.7,85.0,85.0,85.0,100.0,100.0,-100.0,85.0,100.0,185.0,18,Ringsted IF
+DM 5-Kamp 2003,2003-06-14,male -105          kg,Casper Rønhof,95.7,67.5,67.5,67.5,87.5,87.5,-87.5,67.5,87.5,155.0,14,AK Viking
+DM 5-Kamp 2003,2003-06-14,male +105kg,Casper Andersen,157.2,90.0,90.0,90.0,115.0,115.0,-115.0,90.0,115.0,205.0,17,AK Atlas

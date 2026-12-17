@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM  hold 2019,2019-05-10,male,Tim Kring,76.5,130.0,-137.0,137.0,155.0,-163.0,163.0,137.0,163.0,300.0,28,IK 99
+DM  hold 2019,2019-05-10,male,Tobias Spedtsberg,88.8,132.0,137.0,-140.0,162.0,-168.0,173.0,137.0,173.0,310.0,27,IK 99
+DM  hold 2019,2019-05-10,male,Thomas Kronborg Larsen,115.25,140.0,-146.0,146.0,170.0,177.0,-182.0,146.0,177.0,323.0,29,Sportshøjskolen
+DM  hold 2019,2019-05-10,male,Simon Kastbjerg Darville,96.05,126.0,134.0,140.0,155.0,-0.0,-0.0,140.0,155.0,295.0,25,Bagsværd VK
+DM  hold 2019,2019-05-10,male,Jeppe Nørgaard,92.9,125.0,-133.0,-135.0,150.0,-160.0,162.0,125.0,162.0,287.0,31,Sportshøjskolen
+DM  hold 2019,2019-05-10,male,Ole Lykke Thomsen,99.65,115.0,122.0,129.0,160.0,-166.0,166.0,129.0,166.0,295.0,21,Bagsværd VK
+DM  hold 2019,2019-05-10,male,Max Hildebrand,103.55,130.0,135.0,-138.0,153.0,160.0,-165.0,135.0,160.0,295.0,29,Sportshøjskolen
+DM  hold 2019,2019-05-10,male,Sebastian Robert Skærlund,80.9,108.0,113.0,-120.0,140.0,145.0,150.0,113.0,150.0,263.0,24,IK 99
+DM  hold 2019,2019-05-10,male,Martin Phuc Tran,82.65,115.0,119.0,-122.0,140.0,-145.0,145.0,119.0,145.0,264.0,23,Sportshøjskolen
+DM  hold 2019,2019-05-10,male,Mathias Strøm,72.65,105.0,-109.0,109.0,131.0,136.0,-140.0,109.0,136.0,245.0,29,IK 99
+DM  hold 2019,2019-05-10,male,Anders Holm Meiltoft,89.35,111.0,116.0,121.0,140.0,145.0,150.0,121.0,150.0,271.0,27,Århus Atlet Klub
+DM  hold 2019,2019-05-10,male,Esben Helmø-Larsen,71.5,98.0,-102.0,102.0,120.0,125.0,132.0,102.0,132.0,234.0,15,Bagsværd VK
+DM  hold 2019,2019-05-10,male,Andreas Panayotis,92.05,100.0,-105.0,105.0,140.0,145.0,150.0,105.0,150.0,255.0,19,Århus Atlet Klub
+DM  hold 2019,2019-05-10,male,Jonathan Manfeld Groves,100.25,110.0,-115.0,115.0,135.0,142.0,-145.0,115.0,142.0,257.0,25,Bagsværd VK
+DM  hold 2019,2019-05-10,male,Frederik Jakobsen,84.55,95.0,100.0,-105.0,127.0,132.0,-137.0,100.0,132.0,232.0,33,Århus Atlet Klub
+DM  hold 2019,2019-05-10,male,Mathias Feraran Agersø,94.75,-110.0,-110.0,111.0,130.0,-135.0,-140.0,111.0,130.0,241.0,23,Århus Atlet Klub
+DM  hold 2019,2019-05-10,female,Katrine Bruhn,56.65,72.0,75.0,77.0,92.0,95.0,98.0,77.0,98.0,175.0,27,AK Atlas
+DM  hold 2019,2019-05-10,female,Amanda Novakowska Poulsen,63.05,80.0,-83.0,83.0,100.0,-105.0,-105.0,83.0,100.0,183.0,26,IK 99
+DM  hold 2019,2019-05-10,female,Sandra Høgfeldt Jensen,55.0,70.0,-73.0,-73.0,85.0,88.0,90.0,70.0,90.0,160.0,25,AK Atlas
+DM  hold 2019,2019-05-10,female,Julie Hougård Nielsen,71.45,80.0,-84.0,88.0,-98.0,98.0,-102.0,88.0,98.0,186.0,27,IK 99
+DM  hold 2019,2019-05-10,female,Mille Celina Søgaard,61.75,71.0,-75.0,-75.0,90.0,-94.0,94.0,71.0,94.0,165.0,25,IK 99
+DM  hold 2019,2019-05-10,female,Nanna Lønstrup Vigild,69.8,72.0,75.0,78.0,90.0,94.0,97.0,78.0,97.0,175.0,24,AK Atlas
+DM  hold 2019,2019-05-10,female,Louise Vennekilde,87.8,85.0,89.0,-91.0,105.0,-0.0,-0.0,89.0,105.0,194.0,33,AK Atlas
+DM  hold 2019,2019-05-10,female,Mette Fasmila Pedersen,71.0,76.0,79.0,82.0,89.0,93.0,-96.0,82.0,93.0,175.0,26,Bagsværd VK
+DM  hold 2019,2019-05-10,female,Line Ravn Gude,70.6,73.0,-76.0,77.0,97.0,-101.0,-103.0,77.0,97.0,174.0,21,Århus Atlet Klub
+DM  hold 2019,2019-05-10,female,Laura Vest Tolstrup,70.9,74.0,-78.0,-79.0,93.0,97.0,100.0,74.0,100.0,174.0,21,Århus Atlet Klub
+DM  hold 2019,2019-05-10,female,Fie Cecilie Holmberg Hansen,60.05,61.0,65.0,68.0,82.0,-86.0,88.0,68.0,88.0,156.0,24,Sportshøjskolen
+DM  hold 2019,2019-05-10,female,Line Leth Nielsen,70.2,72.0,-75.0,75.0,89.0,93.0,-95.0,75.0,93.0,168.0,27,Sportshøjskolen
+DM  hold 2019,2019-05-10,female,Karina Hauge,70.4,70.0,-74.0,76.0,90.0,-93.0,-94.0,76.0,90.0,166.0,30,IK 99
+DM  hold 2019,2019-05-10,female,Maya Marquard Nielsen,70.4,-75.0,75.0,79.0,-85.0,86.0,-90.0,79.0,86.0,165.0,21,Århus Atlet Klub
+DM  hold 2019,2019-05-10,female,Amanda Manfeld Groves,66.95,65.0,69.0,-72.0,82.0,87.0,90.0,69.0,90.0,159.0,27,Bagsværd VK
+DM  hold 2019,2019-05-10,female,Maja Fjeldsøe Tønnesen,55.15,58.0,61.0,-64.0,74.0,-77.0,77.0,61.0,77.0,138.0,27,Århus Atlet Klub
+DM  hold 2019,2019-05-10,female,Anne Sofie Vejsgaard Jensen,84.45,75.0,80.0,83.0,83.0,88.0,91.0,83.0,91.0,174.0,20,Sportshøjskolen
+DM  hold 2019,2019-05-10,female,Jasmin Agertoft,63.6,60.0,63.0,64.0,77.0,80.0,82.0,64.0,82.0,146.0,17,Bagsværd VK
+DM  hold 2019,2019-05-10,female,Mia Thimes,74.7,65.0,70.0,-74.0,85.0,-89.0,89.0,70.0,89.0,159.0,27,Sportshøjskolen
+DM  hold 2019,2019-05-10,female,Anette Maria Christensen,91.8,69.0,73.0,75.0,89.0,93.0,97.0,75.0,97.0,172.0,34,Bagsværd VK

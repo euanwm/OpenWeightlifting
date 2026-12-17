@@ -1,9 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2025-02-27,male - Senior Menn,Lars Espedal,102,104,107,-110,120,-126,-126,107,120,227
-Stavanger AK Seriestevne,2025-02-27,male - Veteran Menn over 65,Bernt Petter Andersen,109,60,70,-72,80,90,0,70,90,160
-Stavanger AK Seriestevne,2025-02-27,male - Veteran Menn over 45,Yngve Sundt,89,70,75,80,90,95,-104,80,95,175
-Stavanger AK Seriestevne,2025-02-27,male - Veteran Menn over 60,Dag A Klinkenberg,89,65,70,73,83,87,-90,73,87,160
-Stavanger AK Seriestevne,2025-02-27,male - Veteran Menn over 50,John Kåre Monsen,96,73,78,-81,80,86,0,78,86,164
-Stavanger AK Seriestevne,2025-02-27,male - Senior Menn,Joachim Meling Monsen,96,55,-60,-62,70,75,78,55,78,133
-Stavanger AK Seriestevne,2025-02-27,male - Senior Menn,Sondre Andersen Gysland,96,90,95,-100,115,121,-126,95,121,216
-Stavanger AK Seriestevne,2025-02-27,female - Veteran Kvinner over 50,Anita Kristoffersen,64,30,35,-38,40,45,47,35,47,82
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2025-02-27,male - Senior Menn 102kg,Lars Espedal,0,104,107,-110,120,-126,-126,107,120,227,0,AK Bjørgvin,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2025-02-27,male - Veteran Menn over 65 109kg,Bernt Petter Andersen,0,60,70,-72,80,90,0,70,90,160,0,Stavanger AK,Veteran Menn over 65,Siddishallen
+Stavanger AK Seriestevne,2025-02-27,male - Veteran Menn over 45 89kg,Yngve Sundt,0,70,75,80,90,95,-104,80,95,175,0,Stavanger AK,Veteran Menn over 45,Siddishallen
+Stavanger AK Seriestevne,2025-02-27,male - Veteran Menn over 60 89kg,Dag A Klinkenberg,0,65,70,73,83,87,-90,73,87,160,0,Stavanger AK,Veteran Menn over 60,Siddishallen
+Stavanger AK Seriestevne,2025-02-27,male - Veteran Menn over 50 96kg,John Kåre Monsen,0,73,78,-81,80,86,0,78,86,164,0,Stavanger AK,Veteran Menn over 50,Siddishallen
+Stavanger AK Seriestevne,2025-02-27,male - Senior Menn 96kg,Joachim Meling Monsen,0,55,-60,-62,70,75,78,55,78,133,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2025-02-27,male - Senior Menn 96kg,Sondre Andersen Gysland,0,90,95,-100,115,121,-126,95,121,216,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2025-02-27,female - Veteran Kvinner over 50 64kg,Anita Kristoffersen,0,30,35,-38,40,45,47,35,47,82,0,Stavanger AK,Veteran Kvinner over 50,Siddishallen

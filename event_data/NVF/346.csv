@@ -1,13 +1,15 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Senior Menn,Adrian Henneli,89,112,-116,116,130,135,-140,116,135,251
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn,Andreas Kvamsås Savland,73,53,56,58,62,-65,-65,58,62,120
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner,Hedda Stubhaug Bruflot,64,-20,20,23,25,28,-30,23,28,51
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn,Jakub Kudyba,96,82,85,88,-100,-100,-100,88,0.0,0.0
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn,Kim Falkenstein Grønfur,49,20,23,25,32,35,37,25,37,62
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner,Live Thune Vaulen,45,17,20,-22,22,25,27,20,27,47
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn,Lyder Aamot,73,27,30,-33,37,42,45,30,45,75
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner,Mariell Endestad Hellevang,71,55,58,60,75,-79,-79,60,75,135
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner,Nathalie Taigla Endestad,49,28,-30,-30,37,39,-41,28,39,67
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn,Nikolai Stubbhaug,61,25,28,30,34,37,40,30,40,70
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn,Olai Aamot,73,65,69,73,88,93,-98,73,93,166
-Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner,Tina Sægrov,40,16,18,-20,18,21,-23,18,21,39
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Senior Menn 89kg,Adrian Henneli,0,112,-116,116,130,135,-140,116,135,251,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn 73kg,Andreas Kvamsås Savland,0,53,56,58,62,-65,-65,58,62,120,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner 64kg,Hedda Stubhaug Bruflot,0,-20,20,23,25,28,-30,23,28,51,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn 96kg,Jakub Kudyba,0,82,85,88,-100,-100,-100,88,0.0,0.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner 45kg,Live Thune Vaulen,0,17,20,-22,22,25,27,20,27,47,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn 73kg,Lyder Aamot,0,27,30,-33,37,42,45,30,45,75,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner 71kg,Mariell Endestad Hellevang,0,55,58,60,75,-79,-79,60,75,135,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner 49kg,Nathalie Taigla Endestad,0,28,-30,-30,37,39,-41,28,39,67,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn 61kg,Nikolai Stubbhaug,0,25,28,30,34,37,40,30,40,70,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn 73kg,Olai Aamot,0,65,69,73,88,93,-98,73,93,166,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,female - Ungdom Kvinner 40kg,Tina Sægrov,0,16,18,-20,18,21,-23,18,21,39,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn 49kg,Kim Falkenstein Grønfur,0,20,23,25,32,35,37,25,37,62,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Ungdom Menn 73kg,Aksel Svorstøl,0,85,-88,-88,100,-106,-111,85,100,185,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne 5-kamp,2023-06-29,male - Veteran Menn over 50 89kg,Odd Gunnar Røyseth,0,75,80,85,90,95,100,85,100,185,0,Tambarskjelvar IL,Veteran Menn over 50,Naustdal

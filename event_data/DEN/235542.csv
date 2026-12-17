@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JVF JUNIOR,2002-02-02,male,Mads Henriksen,82.0,112.5,0.0,0.0,130.0,0.0,0.0,112.5,130.0,242.5,19,AK Jyden
+JVF JUNIOR,2002-02-02,male,Jesper Bojsen,86.0,107.5,0.0,0.0,130.0,0.0,0.0,107.5,130.0,237.5,17,VK 49
+JVF JUNIOR,2002-02-02,male,Anders Knudsen,69.0,82.5,0.0,0.0,100.0,0.0,0.0,82.5,100.0,182.5,19,VK 49
+JVF JUNIOR,2002-02-02,male,Rune Rasmussen,73.0,75.0,0.0,0.0,92.5,0.0,0.0,75.0,92.5,167.5,17,AK Frem
+JVF JUNIOR,2002-02-02,male,Lars Bojsen,64.0,67.5,0.0,0.0,75.0,0.0,0.0,67.5,75.0,142.5,14,VK 49
+JVF JUNIOR,2002-02-02,male,Jimmie Lund,75.0,57.5,0.0,0.0,75.0,0.0,0.0,57.5,75.0,132.5,15,AK Frem
+JVF JUNIOR,2002-02-02,male,Nicolai Grue Nymark,50.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,13,AK Jyden
+JVF JUNIOR,2002-02-02,male,Lasse Slaikjer,56.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,15,AK Jyden
+JVF JUNIOR,2002-02-02,male,Matthias Down,43.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,13,AK Jyden
+JVF JUNIOR,2002-02-02,male,Mike Lund Olesen,45.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,14,VK 49
+JVF JUNIOR,2002-02-02,male,Gunnar Jensen,62.0,30.0,0.0,0.0,50.0,0.0,0.0,30.0,50.0,80.0,14,VK 49
+JVF JUNIOR,2002-02-02,male,Mark Lund Olesen,32.0,15.0,0.0,0.0,25.0,0.0,0.0,15.0,25.0,40.0,10,VK 49
+JVF JUNIOR,2002-02-02,male,Christoffer Bachmann,49.0,15.0,0.0,0.0,22.5,0.0,0.0,15.0,22.5,37.5,11,VK 49
+JVF JUNIOR,2002-02-02,male,Marck Madsen,62.0,12.5,0.0,0.0,22.5,0.0,0.0,12.5,22.5,35.0,10,VK 49

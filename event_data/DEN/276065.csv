@@ -1,0 +1,90 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg Cup 2018,2018-09-08,male -56kg,Gustav Wang,54.8,69.0,-73.0,73.0,91.0,-96.0,-96.0,73.0,91.0,164.0,16,Holstebro styrkesport
+Aalborg Cup 2018,2018-09-08,male -56kg,Thomas Joon,55.6,70.0,-74.0,-75.0,90.0,-95.0,-96.0,70.0,90.0,160.0,27,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male -69kg,Mathias Strøm,69.0,105.0,-108.0,-110.0,125.0,130.0,135.0,105.0,135.0,240.0,28,IK 99
+Aalborg Cup 2018,2018-09-08,male -69kg,Thor Dal Wellendorph,62.6,-88.0,91.0,-95.0,110.0,115.0,-118.0,91.0,115.0,206.0,25,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -69kg,Andreas Klikkenborg,68.6,78.0,82.0,85.0,95.0,99.0,102.0,85.0,102.0,187.0,21,Hilevåg AK
+Aalborg Cup 2018,2018-09-08,male -69kg,Eric Beck,66.2,50.0,53.0,56.0,85.0,-90.0,90.0,56.0,90.0,146.0,25,Herrnburger Athletenverein 77
+Aalborg Cup 2018,2018-09-08,male -77kg,Sebastian Robert Skærlund,76.5,111.0,116.0,118.0,140.0,145.0,-0.0,118.0,145.0,263.0,23,AK Atlas
+Aalborg Cup 2018,2018-09-08,male -77kg,Victor Ahlm,72.7,110.0,115.0,-118.0,135.0,-144.0,-144.0,115.0,135.0,250.0,22,HAK-Greppet
+Aalborg Cup 2018,2018-09-08,male -77kg,Arne Skou Pedersen,73.7,-85.0,85.0,-88.0,115.0,121.0,124.0,85.0,124.0,209.0,21,Forum
+Aalborg Cup 2018,2018-09-08,male -77kg,Buster Andreas Thorsen,72.4,87.0,91.0,94.0,105.0,111.0,114.0,94.0,114.0,208.0,19,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -77kg,Daniel Aagaard Rasmussen,76.5,80.0,83.0,88.0,100.0,-107.0,-107.0,88.0,100.0,188.0,32,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male -77kg,Bastian Trudslev,74.3,78.0,81.0,-84.0,97.0,101.0,104.0,81.0,104.0,185.0,17,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -77kg,Daniel Mohnwitz,77.0,77.0,-81.0,84.0,95.0,-102.0,-102.0,84.0,95.0,179.0,32,Herrnburger Athletenverein 77
+Aalborg Cup 2018,2018-09-08,male -85kg,Klaus Uggerhøj,84.9,-115.0,116.0,-121.0,142.0,-147.0,-147.0,116.0,142.0,258.0,27,CF North Vægtløftning
+Aalborg Cup 2018,2018-09-08,male -85kg,Mads Rasmussen,83.2,105.0,108.0,-112.0,130.0,134.0,-136.0,108.0,134.0,242.0,29,CF North Vægtløftning
+Aalborg Cup 2018,2018-09-08,male -85kg,Christian Madsen,85.0,95.0,100.0,-106.0,125.0,-130.0,-130.0,100.0,125.0,225.0,24,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male -85kg,Kasper Elstrøm,84.5,-91.0,93.0,98.0,112.0,117.0,-122.0,98.0,117.0,215.0,27,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male -85kg,Martin Bjerrum,82.0,78.0,82.0,85.0,110.0,114.0,116.0,85.0,116.0,201.0,24,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -85kg,Timur Muratov,85.0,65.0,-70.0,-70.0,85.0,88.0,91.0,65.0,91.0,156.0,43,Ålholm IF
+Aalborg Cup 2018,2018-09-08,male -94           kg,Tobias Spedtsberg,89.9,126.0,131.0,-136.0,-161.0,161.0,-169.0,131.0,161.0,292.0,26,IK 99
+Aalborg Cup 2018,2018-09-08,male -94           kg,Anders Holm Meiltoft,89.3,120.0,125.0,129.0,150.0,156.0,160.0,129.0,160.0,289.0,26,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male -94           kg,Ole Lykke Thomsen,94.0,124.0,-128.0,-128.0,156.0,162.0,-166.0,124.0,162.0,286.0,21,Bagsværd VK
+Aalborg Cup 2018,2018-09-08,male -94           kg,Andreas Panayotis,91.6,105.0,-110.0,112.0,133.0,138.0,143.0,112.0,143.0,255.0,18,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male -94           kg,Gustav Jørgensen,93.9,100.0,104.0,107.0,115.0,120.0,125.0,107.0,125.0,232.0,21,Bagsværd VK
+Aalborg Cup 2018,2018-09-08,male -94           kg,Mads Holm Jensen,90.4,100.0,104.0,-107.0,125.0,-129.0,-129.0,104.0,125.0,229.0,30,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -94           kg,Simon Zepernick,89.6,90.0,-95.0,96.0,107.0,112.0,-115.0,96.0,112.0,208.0,25,Sportshøjskolen
+Aalborg Cup 2018,2018-09-08,male -94           kg,Kim Kaldahl,87.0,85.0,88.0,91.0,-107.0,108.0,-111.0,91.0,108.0,199.0,35,CF North Vægtløftning
+Aalborg Cup 2018,2018-09-08,male -94           kg,Frederik Nygaard,92.9,80.0,84.0,87.0,100.0,104.0,107.0,87.0,107.0,194.0,26,AK Viking
+Aalborg Cup 2018,2018-09-08,male -94           kg,Frederik Platz,90.6,71.0,75.0,-78.0,90.0,95.0,98.0,75.0,98.0,173.0,22,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -94           kg,Kristian Hans Behrenthz Frederiksen,92.1,-114.0,-114.0,-114.0,-140.0,146.0,-150.0,0.0,146.0,0.0,25,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -94           kg,Alex Nielsen,92.8,60.0,64.0,-67.0,73.0,-77.0,79.0,64.0,79.0,143.0,47,Ålholm IF
+Aalborg Cup 2018,2018-09-08,male -94           kg,Jacob Alexander Panayotis Diakovasilis,90.9,-120.0,120.0,124.0,-155.0,-155.0,-0.0,124.0,0.0,0.0,21,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male -94           kg,Bjørn Hoffmann,91.1,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,23,Preetzer TSV
+Aalborg Cup 2018,2018-09-08,male -105          kg,Mathias Constantin Lindhardt,97.7,115.0,120.0,125.0,135.0,140.0,145.0,125.0,145.0,270.0,24,AK Atlas
+Aalborg Cup 2018,2018-09-08,male -105          kg,Mathias Nancke Nilsson,103.7,107.0,110.0,115.0,139.0,145.0,150.0,115.0,150.0,265.0,24,AK Viking
+Aalborg Cup 2018,2018-09-08,male -105          kg,Max Schneider,102.5,-95.0,95.0,100.0,115.0,121.0,127.0,100.0,127.0,227.0,25,Herrnburger Athletenverein 77
+Aalborg Cup 2018,2018-09-08,male -105          kg,Claus Skallerup,96.3,100.0,-106.0,-106.0,-120.0,120.0,125.0,100.0,125.0,225.0,28,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -105          kg,Henrik Jewkes,102.4,95.0,-100.0,100.0,110.0,-115.0,115.0,100.0,115.0,215.0,19,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -105          kg,Morten Winston Bligaard,101.1,82.0,87.0,92.0,100.0,-106.0,-111.0,92.0,100.0,192.0,44,Aalborg VLF
+Aalborg Cup 2018,2018-09-08,male -105          kg,Stefan Hovaldt,103.5,112.0,116.0,118.0,-138.0,-139.0,-139.0,118.0,0.0,0.0,26,AK Jyden
+Aalborg Cup 2018,2018-09-08,male -105          kg,Thomas Holdersen,94.1,108.0,113.0,-118.0,0.0,-0.0,-0.0,113.0,0.0,0.0,24,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male +105kg,Mikkel Andersen,110.7,125.0,130.0,135.0,155.0,160.0,165.0,135.0,165.0,300.0,29,AK Viking
+Aalborg Cup 2018,2018-09-08,male +105kg,Mick Thimes Kristiansen,115.3,115.0,120.0,-122.0,155.0,-162.0,162.0,120.0,162.0,282.0,28,Sportshøjskolen
+Aalborg Cup 2018,2018-09-08,male +105kg,Andreas Kofod,114.6,-125.0,-125.0,125.0,150.0,153.0,156.0,125.0,156.0,281.0,23,CF North Vægtløftning
+Aalborg Cup 2018,2018-09-08,male +105kg,Michael Buth Rasmussen,125.2,112.0,-116.0,116.0,140.0,145.0,149.0,116.0,149.0,265.0,36,AK Atlas
+Aalborg Cup 2018,2018-09-08,male +105kg,Mathias Kleinsøe,125.2,94.0,98.0,-102.0,110.0,114.0,-117.0,98.0,114.0,212.0,22,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,male +105kg,John Kåre Monsen,106.5,-90.0,90.0,97.0,105.0,110.0,113.0,97.0,113.0,210.0,45,Hilevåg AK
+Aalborg Cup 2018,2018-09-08,male +105kg,Nico Geske,109.3,88.0,92.0,-96.0,104.0,-110.0,-112.0,92.0,104.0,196.0,20,Herrnburger Athletenverein 77
+Aalborg Cup 2018,2018-09-08,female -48kg,Sara Dietz Pedersen,47.3,40.0,-42.0,-42.0,45.0,48.0,50.0,40.0,50.0,90.0,29,CF North Vægtløftning
+Aalborg Cup 2018,2018-09-08,female -53           kg,Maja Fjeldsøe Tønnesen,52.6,54.0,58.0,61.0,67.0,71.0,-75.0,61.0,71.0,132.0,27,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -53           kg,Linn Abildtrup,52.7,45.0,47.0,49.0,58.0,-60.0,61.0,49.0,61.0,110.0,41,AK Jyden
+Aalborg Cup 2018,2018-09-08,female -58           kg,Sol Anette Waaler,58.0,80.0,-83.0,83.0,101.0,-104.0,-104.0,83.0,101.0,184.0,26,Trondheim AK
+Aalborg Cup 2018,2018-09-08,female -58           kg,Katrine Bruhn,56.5,72.0,-76.0,-78.0,91.0,96.0,-101.0,72.0,96.0,168.0,26,AK Atlas
+Aalborg Cup 2018,2018-09-08,female -58           kg,Sofia Enocksson-Rito,55.4,69.0,72.0,-74.0,-85.0,86.0,89.0,72.0,89.0,161.0,32,Eskildstuna TK
+Aalborg Cup 2018,2018-09-08,female -58           kg,Sandra Høgfeldt Jensen,56.1,68.0,71.0,-74.0,84.0,86.0,88.0,71.0,88.0,159.0,24,AK Atlas
+Aalborg Cup 2018,2018-09-08,female -58           kg,Donna Berglund,57.9,60.0,-65.0,-65.0,80.0,86.0,88.0,60.0,88.0,148.0,20,Bifrost AK
+Aalborg Cup 2018,2018-09-08,female -58           kg,Julia Engel,57.9,52.0,55.0,-58.0,70.0,74.0,-78.0,55.0,74.0,129.0,24,Preetzer TSV
+Aalborg Cup 2018,2018-09-08,female -58           kg,Katia Thanild,53.4,-52.0,52.0,-57.0,72.0,-76.0,76.0,52.0,76.0,128.0,26,IK 99
+Aalborg Cup 2018,2018-09-08,female -58           kg,Marleen Engler,55.4,30.0,-33.0,33.0,40.0,43.0,-46.0,33.0,43.0,76.0,26,Herrnburger Athletenverein 77
+Aalborg Cup 2018,2018-09-08,female -63           kg,Ine Andersson,59.6,77.0,82.0,-85.0,105.0,-109.0,-0.0,82.0,105.0,187.0,29,Tambarskjelvar IL
+Aalborg Cup 2018,2018-09-08,female -63           kg,Kamilla Strostein Grønnestad,58.4,-69.0,-69.0,69.0,85.0,88.0,-91.0,69.0,88.0,157.0,22,Tysvær VK
+Aalborg Cup 2018,2018-09-08,female -63           kg,Sofie Amalie Møller Laugesen,62.3,-63.0,63.0,-66.0,69.0,72.0,-74.0,63.0,72.0,135.0,26,AK Jyden
+Aalborg Cup 2018,2018-09-08,female -63           kg,Elisa Kofod Mogensen,61.3,51.0,-55.0,55.0,71.0,-75.0,-75.0,55.0,71.0,126.0,32,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -63           kg,Sabine Devantier Christensen,62.4,-50.0,-50.0,51.0,68.0,-71.0,72.0,51.0,72.0,123.0,26,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -63           kg,Birgitte Poulsen,63.0,49.0,-52.0,-52.0,65.0,69.0,70.0,49.0,70.0,119.0,22,AK Jyden
+Aalborg Cup 2018,2018-09-08,female -63           kg,Helene Pihl Badsberg,62.0,46.0,49.0,-51.0,53.0,56.0,-58.0,49.0,56.0,105.0,29,Sportshøjskolen
+Aalborg Cup 2018,2018-09-08,female -63           kg,Nadine Notbom,61.0,34.0,37.0,-40.0,45.0,48.0,52.0,37.0,52.0,89.0,24,Herrnburger Athletenverein 77
+Aalborg Cup 2018,2018-09-08,female -69           kg,Amanda Novakowska Poulsen,63.1,75.0,79.0,-82.0,98.0,-103.0,103.0,79.0,103.0,182.0,25,AK Atlas
+Aalborg Cup 2018,2018-09-08,female -69           kg,Pernille Sølund Wahlgren,68.7,70.0,73.0,-77.0,92.0,97.0,-103.0,73.0,97.0,170.0,28,Løfteriet Vægtløftning
+Aalborg Cup 2018,2018-09-08,female -69           kg,Lotte Rolighed,68.6,64.0,67.0,70.0,85.0,-88.0,88.0,70.0,88.0,158.0,24,CF North Vægtløftning
+Aalborg Cup 2018,2018-09-08,female -69           kg,Laura Vest Tolstrup,66.8,68.0,-71.0,-72.0,83.0,87.0,89.0,68.0,89.0,157.0,20,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -69           kg,Maya Marquard Nielsen,68.3,67.0,-72.0,72.0,79.0,82.0,-85.0,72.0,82.0,154.0,21,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -69           kg,Laura Muratov,66.7,38.0,42.0,45.0,50.0,54.0,56.0,45.0,56.0,101.0,40,Ålholm IF
+Aalborg Cup 2018,2018-09-08,female -75           kg,Melissa Schanche,70.2,83.0,86.0,89.0,97.0,-101.0,101.0,89.0,101.0,190.0,29,Spydeberg Atletene
+Aalborg Cup 2018,2018-09-08,female -75           kg,Ida Larsson,73.5,70.0,74.0,77.0,80.0,84.0,87.0,77.0,87.0,164.0,27,Eskildstuna TK
+Aalborg Cup 2018,2018-09-08,female -75           kg,Lærke Sofie Glamann,72.7,62.0,65.0,-68.0,75.0,80.0,-83.0,65.0,80.0,145.0,29,AK Jyden
+Aalborg Cup 2018,2018-09-08,female -75           kg,Thuy My Vu,72.5,58.0,62.0,-66.0,75.0,-79.0,79.0,62.0,79.0,141.0,29,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -75           kg,Karina Fuhr,70.1,60.0,63.0,65.0,-72.0,72.0,-75.0,65.0,72.0,137.0,43,AK Jyden
+Aalborg Cup 2018,2018-09-08,female -75           kg,Signe Løgstrup Nordahl Jensen,73.6,55.0,58.0,61.0,64.0,68.0,-71.0,61.0,68.0,129.0,28,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -75           kg,Lotte Schødt Jeppesen,70.6,-52.0,52.0,55.0,63.0,67.0,-71.0,55.0,67.0,122.0,26,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -90kg,Louise Vennekilde,87.5,88.0,-94.0,95.0,108.0,-112.0,112.0,95.0,112.0,207.0,32,AK Atlas
+Aalborg Cup 2018,2018-09-08,female -90kg,Lone Kalland,87.1,72.0,75.0,77.0,-97.0,-97.0,97.0,77.0,97.0,174.0,25,Tambarskjelvar IL
+Aalborg Cup 2018,2018-09-08,female -90kg,Jannie Holm Nielsen,87.6,68.0,-73.0,-74.0,88.0,93.0,96.0,68.0,96.0,164.0,31,Aalborg VLF
+Aalborg Cup 2018,2018-09-08,female -90kg,Amanda Hautamaki,81.3,63.0,68.0,-70.0,80.0,-83.0,83.0,68.0,83.0,151.0,25,Eskildstuna TK
+Aalborg Cup 2018,2018-09-08,female -90kg,Malene Bjørnholdt Knudsen,82.7,55.0,60.0,65.0,70.0,75.0,80.0,65.0,80.0,145.0,24,VL 8500
+Aalborg Cup 2018,2018-09-08,female -90kg,Ariane Stammer,78.2,50.0,53.0,-55.0,60.0,-63.0,-63.0,53.0,60.0,113.0,26,Herrnburger Athletenverein 77
+Aalborg Cup 2018,2018-09-08,female -90kg,Maria Sparrevath,89.7,40.0,44.0,48.0,-58.0,58.0,63.0,48.0,63.0,111.0,38,Århus Atlet Klub
+Aalborg Cup 2018,2018-09-08,female -90kg,Jorumm Monsen,85.8,26.0,-31.0,-31.0,35.0,40.0,-46.0,26.0,40.0,66.0,48,Hilevåg AK
+Aalborg Cup 2018,2018-09-08,female +90kg,Anette Maria Christensen,92.8,67.0,70.0,72.0,85.0,88.0,91.0,72.0,91.0,163.0,34,Bagsværd VK

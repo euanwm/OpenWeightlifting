@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM SENIOR 2000,2000-11-04,male,Kim Lynge Pedersen,97.0,137.5,0.0,0.0,162.5,0.0,0.0,137.5,162.5,300.0,35,AK Jyden
+JM SENIOR 2000,2000-11-04,male,Jesper Jørgensen,85.0,127.5,0.0,0.0,155.0,0.0,0.0,127.5,155.0,282.5,23,AK Jyden
+JM SENIOR 2000,2000-11-04,male,Niels Jacobsen,83.0,110.0,0.0,0.0,140.0,0.0,0.0,110.0,140.0,250.0,40,AK Jyden
+JM SENIOR 2000,2000-11-04,male,Dennis Thomsen,74.0,105.0,0.0,0.0,125.0,0.0,0.0,105.0,125.0,230.0,25,AK Jyden
+JM SENIOR 2000,2000-11-04,male,Sonny Hartmann,66.0,90.0,0.0,0.0,120.0,0.0,0.0,90.0,120.0,210.0,32,AK Odin
+JM SENIOR 2000,2000-11-04,male,Henrik Bruun Knudsen,95.0,112.5,0.0,0.0,140.0,0.0,0.0,112.5,140.0,252.5,34,AK Heros
+JM SENIOR 2000,2000-11-04,male,Paul Bengtsson,83.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,26,AK Heros
+JM SENIOR 2000,2000-11-04,male,Jesper Bojsen,77.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,16,VK 49
+JM SENIOR 2000,2000-11-04,male,Finn Olsen,90.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,35,AK Heros
+JM SENIOR 2000,2000-11-04,male,Jens Peter Larsen,105.0,105.0,0.0,0.0,122.5,0.0,0.0,105.0,122.5,227.5,34,AK Heros
+JM SENIOR 2000,2000-11-04,male,Daniel Dokkedal,80.0,92.5,0.0,0.0,110.0,0.0,0.0,92.5,110.0,202.5,25,VK 49
+JM SENIOR 2000,2000-11-04,male,Benny Jensen,100.0,87.5,0.0,0.0,125.0,0.0,0.0,87.5,125.0,212.5,36,AK Jyden
+JM SENIOR 2000,2000-11-04,male,Anders Knudsen,69.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,17,VK 49
+JM SENIOR 2000,2000-11-04,male,Mads Henriksen,79.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,18,AK Jyden
+JM SENIOR 2000,2000-11-04,male,Preben Krebs,99.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,49,AK Jyden
+JM SENIOR 2000,2000-11-04,female,Lisbeth Østergaard,52.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,26,AK Jyden
+JM SENIOR 2000,2000-11-04,female,Anja Bærentsen,64.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,21,AK Jyden
+JM SENIOR 2000,2000-11-04,female,Annitta Henriksen,61.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,33,AK Heros

@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM-ungdomsfemkamp,2004-06-12,male,Lars Bojsen,83.0,102.5,0.0,0.0,120.0,0.0,0.0,102.5,120.0,222.5,16,VK 49
+DM-ungdomsfemkamp,2004-06-12,male,Mark Lessel Nielsen,62.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,16,IK 99
+DM-ungdomsfemkamp,2004-06-12,male,Mikkel Andersen,73.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,15,AK Viking
+DM-ungdomsfemkamp,2004-06-12,male,Erik Lau Kelner,88.0,82.5,0.0,0.0,110.0,0.0,0.0,82.5,110.0,192.5,18,Ålholm IF
+DM-ungdomsfemkamp,2004-06-12,male,Nicolai Jørgensen,58.0,60.0,0.0,0.0,85.0,0.0,0.0,60.0,85.0,145.0,16,AK Atlas
+DM-ungdomsfemkamp,2004-06-12,male,Jakob Ege Sørensen,78.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,15,Ålholm IF
+DM-ungdomsfemkamp,2004-06-12,male,Henrik Pedersen,97.0,87.5,0.0,0.0,95.0,0.0,0.0,87.5,95.0,182.5,16,VK 49
+DM-ungdomsfemkamp,2004-06-12,male,Casper Rønhof,104.0,82.5,0.0,0.0,102.5,0.0,0.0,82.5,102.5,185.0,15,AK Viking
+DM-ungdomsfemkamp,2004-06-12,male,Kenneth Ullehus,60.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,15,AK Atlas
+DM-ungdomsfemkamp,2004-06-12,male,Mike Lund Olesen,58.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,16,VK 49
+DM-ungdomsfemkamp,2004-06-12,male,Mark Lund Olesen,37.0,33.0,0.0,0.0,48.0,0.0,0.0,33.0,48.0,81.0,12,VK 49
+DM-ungdomsfemkamp,2004-06-12,male,Lasse Lessel Larsen,49.0,40.0,0.0,0.0,57.5,0.0,0.0,40.0,57.5,97.5,14,IK 99
+DM-ungdomsfemkamp,2004-06-12,male,Thomas Jensen,78.0,60.0,0.0,0.0,72.5,0.0,0.0,60.0,72.5,132.5,16,AK Jyden
+DM-ungdomsfemkamp,2004-06-12,male,Carsten Nyborg,71.0,57.5,0.0,0.0,67.5,0.0,0.0,57.5,67.5,125.0,14,AK Jyden
+DM-ungdomsfemkamp,2004-06-12,male,Lass Esbensen,78.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,15,AK Jyden
+DM-ungdomsfemkamp,2004-06-12,male,Daniel Metzler,69.0,55.0,0.0,0.0,57.5,0.0,0.0,55.0,57.5,112.5,15,AK Viking
+DM-ungdomsfemkamp,2004-06-12,male,Karsten Bastberg,56.0,37.5,0.0,0.0,55.0,0.0,0.0,37.5,55.0,92.5,15,AK Viking
+DM-ungdomsfemkamp,2004-06-12,male,Patrick Suckow Breum,31.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,11,AK Atlas
+DM-ungdomsfemkamp,2004-06-12,male,Stefan Lykke,50.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,14,Lillerød Vægtløfter Klub
+DM-ungdomsfemkamp,2004-06-12,male,Nikolai Hansen,66.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,13,AK Viking
+DM-ungdomsfemkamp,2004-06-12,male,Jonas Glad,52.0,37.5,0.0,0.0,42.5,0.0,0.0,37.5,42.5,80.0,13,AK Viking
+DM-ungdomsfemkamp,2004-06-12,male,Rasmus Cramer,71.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,13,Ålholm IF
+DM-ungdomsfemkamp,2004-06-12,male,Jacob Hermann Olesen,79.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,16,Ålholm IF
+DM-ungdomsfemkamp,2004-06-12,male,Ramin Alam,95.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,13,Ålholm IF
+DM-ungdomsfemkamp,2004-06-12,male,Rune Larsen,42.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,12,Freja VF
+DM-ungdomsfemkamp,2004-06-12,male,Michael Nyborg,76.0,40.0,0.0,0.0,47.5,0.0,0.0,40.0,47.5,87.5,12,AK Jyden
+DM-ungdomsfemkamp,2004-06-12,male,Nicolai Helsinghoff,58.0,30.0,0.0,0.0,42.5,0.0,0.0,30.0,42.5,72.5,14,VK 49
+DM-ungdomsfemkamp,2004-06-12,male,Danni Hansen,35.0,20.0,0.0,0.0,22.5,0.0,0.0,20.0,22.5,42.5,9,AK Viking
+DM-ungdomsfemkamp,2004-06-12,male,Kris Suckow-Breum,30.0,15.0,0.0,0.0,20.0,0.0,0.0,15.0,20.0,35.0,9,AK Atlas
+DM-ungdomsfemkamp,2004-06-12,male,Jack Olsen,39.0,20.0,0.0,0.0,25.0,0.0,0.0,20.0,25.0,45.0,12,AK Viking
+DM-ungdomsfemkamp,2004-06-12,male,Mads Bo Andersen,65.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,13,Ålholm IF
+DM-ungdomsfemkamp,2004-06-12,male,Martin Nielsen,61.0,17.5,0.0,0.0,30.0,0.0,0.0,17.5,30.0,47.5,12,VK 49

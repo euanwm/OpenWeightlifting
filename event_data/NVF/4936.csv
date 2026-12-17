@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2025-06-05,female - Ungdom Kvinner,Othilie Løvik,44,11,13,16,15,17,19,16,19,35
-AK Bjørgvin Seriestevne,2025-06-05,female - Ungdom Kvinner,Ingrid Skag Skjefstad,44,-40,41,-43,50,-53,-53,41,50,91
-AK Bjørgvin Seriestevne,2025-06-05,female - Ungdom Kvinner,Astrid Hermansen,48,11,13,16,15,17,-19,16,17,33
-AK Bjørgvin Seriestevne,2025-06-05,female - Senior Kvinner,Maria Sæterstøl,53,39,41,43,50,53,55,43,55,98
-AK Bjørgvin Seriestevne,2025-06-05,female - Senior Kvinner,Laila Therese K. Bjørnarheim,77,66,70,-74,87,90,93,70,93,163
-AK Bjørgvin Seriestevne,2025-06-05,female - Veteran Kvinner over 55,Line Søfteland,63,41,-43,-45,56,58,60,41,60,101
-AK Bjørgvin Seriestevne,2025-06-05,male - Ungdom Menn,Vinjar Kronen,56,12,14,-16,16,18,-20,14,18,32
-AK Bjørgvin Seriestevne,2025-06-05,male - Ungdom Menn,Ådne Rydland Kalstveit,56,10,12,-14,15,16,17,12,17,29
-AK Bjørgvin Seriestevne,2025-06-05,male - Ungdom Menn,Gard Røsjø-Magnusson,56,10,12,15,15,17,19,15,19,34
-AK Bjørgvin Seriestevne,2025-06-05,male - Ungdom Menn,Anton Rivera,60,18,21,-25,28,-32,32,21,32,53
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2025-06-05,female - Ungdom Kvinner 44kg,Othilie Løvik,0,11,13,16,15,17,19,16,19,35,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,female - Ungdom Kvinner 44kg,Ingrid Skag Skjefstad,0,-40,41,-43,50,-53,-53,41,50,91,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,female - Ungdom Kvinner 48kg,Astrid Hermansen,0,11,13,16,15,17,-19,16,17,33,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,female - Senior Kvinner 53kg,Maria Sæterstøl,0,39,41,43,50,53,55,43,55,98,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,female - Senior Kvinner 77kg,Laila Therese K. Bjørnarheim,0,66,70,-74,87,90,93,70,93,163,0,Breimsbygda IL,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,female - Veteran Kvinner over 55 63kg,Line Søfteland,0,41,-43,-45,56,58,60,41,60,101,0,AK Bjørgvin,Veteran Kvinner over 55,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,male - Ungdom Menn 56kg,Vinjar Kronen,0,12,14,-16,16,18,-20,14,18,32,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,male - Ungdom Menn 56kg,Ådne Rydland Kalstveit,0,10,12,-14,15,16,17,12,17,29,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,male - Ungdom Menn 56kg,Gard Røsjø-Magnusson,0,10,12,15,15,17,19,15,19,34,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-06-05,male - Ungdom Menn 60kg,Anton Rivera,0,18,21,-25,28,-32,32,21,32,53,0,AK Bjørgvin,Ungdom Menn,Bergenshallen

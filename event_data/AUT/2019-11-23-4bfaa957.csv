@@ -1,0 +1,61 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+"STEM der Herren, Linz",2019-11-23,male +109,Martirosjan Sargis,111.4,173.0,0,0,195.0,0,0,173.0,195.0,368.0,33,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -109,Forster Philipp,108.4,156.0,0,0,194.0,0,0,156.0,194.0,350.0,25,FAC Gitti-City,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -102,Dürnberger Patrick,101.3,141.0,0,0,191.0,0,0,141.0,191.0,332.0,26,WSV-ATSV Ranshofen,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Secka Stefan,84.9,141.0,0,0,162.0,0,0,141.0,162.0,303.0,26,AKH Vösendorf,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Trojan Dominik,87.9,134.0,0,0,170.0,0,0,134.0,170.0,304.0,26,AKH Vösendorf,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -96,Reisecker Florian,95.0,145.0,0,0,164.0,0,0,145.0,164.0,309.0,26,Union SV Lochen,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Littringer Manuel,88.6,135.0,0,0,163.0,0,0,135.0,163.0,298.0,29,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -102,Zivkovic Milos,100.4,140.0,0,0,170.0,0,0,140.0,170.0,310.0,27,KSV Klosterneuburg,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -96,Heidenbauer Julian,95.9,132.0,0,0,170.0,0,0,132.0,170.0,302.0,20,AC ASKÖ Feldkirchen,STM,no
+"STEM der Herren, Linz",2019-11-23,male -81,Grielenberger Erik,77.3,120.0,0,0,149.0,0,0,120.0,149.0,269.0,19,SC Harland,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -81,Rottner Michael,80.0,124.0,0,0,144.0,0,0,124.0,144.0,268.0,28,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -81,Ritzer Armin,79.2,116.0,0,0,150.0,0,0,116.0,150.0,266.0,21,KSC Bad Häring,T,no
+"STEM der Herren, Linz",2019-11-23,male -81,Kathrein Christian,80.8,120.0,0,0,141.0,0,0,120.0,141.0,261.0,27,ATUS Bruck / Mur,STM,no
+"STEM der Herren, Linz",2019-11-23,male -81,Tischler Maximilian,80.3,119.0,0,0,141.0,0,0,119.0,141.0,260.0,22,ATUS Bruck / Mur,STM,no
+"STEM der Herren, Linz",2019-11-23,male -81,Certov Dominik,79.6,121.0,0,0,135.0,0,0,121.0,135.0,256.0,25,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -73,Gril Nicolas-Noah,70.0,101.0,0,0,130.0,0,0,101.0,130.0,231.0,19,SC Harland,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Gugerbauer Gerald,88.3,117.0,0,0,142.0,0,0,117.0,142.0,259.0,26,Union SV Lochen,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -67,Schober Johannes,66.8,95.0,0,0,124.0,0,0,95.0,124.0,219.0,23,AK Weng / CrossFit96,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Pöttinger Mario,86.5,113.0,0,0,137.0,0,0,113.0,137.0,250.0,22,FAC Gitti-City,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -81,Reiter Georg,80.3,107.0,0,0,134.0,0,0,107.0,134.0,241.0,26,AKH Vösendorf,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Moldaschl Maximilian,88.3,114.0,0,0,135.0,0,0,114.0,135.0,249.0,19,HSV Langenlebarn-Kraftsport,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -67,Schäffer Lukas,66.8,101.0,0,0,113.0,0,0,101.0,113.0,214.0,17,Union Buchkirchen,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -81,Modrey Manuel,80.7,104.0,0,0,130.0,0,0,104.0,130.0,234.0,37,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -61,Kehrer Nicolas,60.9,86.0,0,0,110.0,0,0,86.0,110.0,196.0,27,ASKÖ Vöcklabruck,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -96,Hofwimmer Florian,94.3,112.0,0,0,136.0,0,0,112.0,136.0,248.0,22,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -73,Sauerlachner Thomas,72.3,97.0,0,0,118.0,0,0,97.0,118.0,215.0,28,WSV-ATSV Ranshofen,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -102,Genc Orhan,96.3,107.0,0,0,135.0,0,0,107.0,135.0,242.0,22,Post SV Wien,W,no
+"STEM der Herren, Linz",2019-11-23,male -102,Friesenhahn Martin,97.5,110.0,0,0,128.0,0,0,110.0,128.0,238.0,36,ASKÖ Friefit Athletik Klub BGLD,B,no
+"STEM der Herren, Linz",2019-11-23,male +109,Tacho Harald,109.6,115.0,0,0,132.0,0,0,115.0,132.0,247.0,33,KSK Milon St.Pölten,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -67,"Moser Stefan, Mag.BSc",65.4,85.0,0,0,108.0,0,0,85.0,108.0,193.0,34,ASKÖ SK Salzburg,SBG,no
+"STEM der Herren, Linz",2019-11-23,male -81,Fischl Lorenz,80.0,98.0,0,0,116.0,0,0,98.0,116.0,214.0,22,KSK Eiche Wien Ottakring,W,no
+"STEM der Herren, Linz",2019-11-23,male +109,Unger Hannes,111.4,107.0,0,0,135.0,0,0,107.0,135.0,242.0,33,ASKÖ AK Traiskirchen,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -81,Wurzinger Christian,80.2,96.0,0,0,115.0,0,0,96.0,115.0,211.0,27,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Moser Michael,88.1,95.0,0,0,125.0,0,0,95.0,125.0,220.0,22,Union SV Lochen,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male +109,Nathanailidis Alexandros,109.5,108.0,0,0,130.0,0,0,108.0,130.0,238.0,28,KSV Rum,T,no
+"STEM der Herren, Linz",2019-11-23,male -81,Najemnik Christoph,81.0,100.0,0,0,110.0,0,0,100.0,110.0,210.0,22,SVS OMV Schwechat,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Cerhan Thomas,87.0,90.0,0,0,123.0,0,0,90.0,123.0,213.0,25,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -55,Modrey Luca,54.7,67.0,0,0,90.0,0,0,67.0,90.0,157.0,14,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -81,El-Fekei Karim,80.4,90.0,0,0,110.0,0,0,90.0,110.0,200.0,19,Post SV Wien,W,no
+"STEM der Herren, Linz",2019-11-23,male -73,Kanyka Mario,67.8,82.0,0,0,98.0,0,0,82.0,98.0,180.0,17,1. KSV Mödling,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -81,Hansalek Patrick,79.0,82.0,0,0,114.0,0,0,82.0,114.0,196.0,16,ESV Wels,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -61,Neuhauser Siegfried,58.4,69.0,0,0,92.0,0,0,69.0,92.0,161.0,26,SK Loosdorf,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -96,Kettlgruber Gerald,94.9,87.0,0,0,121.0,0,0,87.0,121.0,208.0,31,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -61,Pinther Mario,60.1,71.0,0,0,87.0,0,0,71.0,87.0,158.0,32,AKH Vösendorf,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -61,Baumgartner Michael,60.1,71.0,0,0,86.0,0,0,71.0,86.0,157.0,45,KSK Eiche Wien Ottakring,W,no
+"STEM der Herren, Linz",2019-11-23,male -73,Pruckmoser Felix,73.0,80.0,0,0,95.0,0,0,80.0,95.0,175.0,16,KSV Klosterneuburg,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -109,Slawitz Markus,105.2,86.0,0,0,115.0,0,0,86.0,115.0,201.0,26,Post SV Wien,W,no
+"STEM der Herren, Linz",2019-11-23,male -73,Pöltl Philipp,72.0,72.0,0,0,91.0,0,0,72.0,91.0,163.0,14,HSV Langenlebarn-Kraftsport,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -73,Pöcher Stefan,69.2,58.0,0,0,96.0,0,0,58.0,96.0,154.0,22,AC ASKÖ Feldkirchen,STM,no
+"STEM der Herren, Linz",2019-11-23,male +109,Hoda Hans,124.9,85.0,0,0,105.0,0,0,85.0,105.0,190.0,43,KSK Eiche Wien Ottakring,W,no
+"STEM der Herren, Linz",2019-11-23,male -55,Aigelsreiter Martin,53.5,57.0,0,0,67.0,0,0,57.0,67.0,124.0,16,ESV Wels,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -109,Schinhan Roman,107.1,80.0,0,0,95.0,0,0,80.0,95.0,175.0,55,KSK Eiche Wien Ottakring,W,no
+"STEM der Herren, Linz",2019-11-23,male -73,Uran Maximilian,71.2,60.0,0,0,71.0,0,0,60.0,71.0,131.0,15,KSV Rum,T,no
+"STEM der Herren, Linz",2019-11-23,male -55,Morina Erdonit,43.9,35.0,0,0,49.0,0,0,35.0,49.0,84.0,14,AKH Vösendorf,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -73,Oberparleiter Nicolas,68.5,50.0,0,0,63.0,0,0,50.0,63.0,113.0,14,AKH Vösendorf,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -102,"Wurm Lukas, Mag.",102.0,88.0,0,0,0.0,0,0,88.0,0.0,0.0,29,AKH Vösendorf,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -96,Gigl Markus,92.1,0.0,0,0,135.0,0,0,0.0,135.0,0.0,44,SK Vöest,OÖ,no
+"STEM der Herren, Linz",2019-11-23,male -89,Hrdlicka Christoph,84.7,102.0,0,0,0.0,0,0,102.0,0.0,0.0,34,KSK Brunn/Gebirge,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -81,Boresch Phillip,80.7,0.0,0,0,139.0,0,0,0.0,139.0,0.0,26,Union KSV Pressbaum,NÖ,no
+"STEM der Herren, Linz",2019-11-23,male -73,Stippinger Manuel,73.0,74.0,0,0,90.0,0,0,74.0,90.0,164.0,21,KSK Milon St.Pölten,NÖ,no

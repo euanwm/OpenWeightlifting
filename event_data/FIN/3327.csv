@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset kilpailut (JoPuPo),2026-08-01,female 61,Kirkanen Anette,60.25,75.0,0,0,97.0,0,0,75.0,97.0,172.0,26,RoRe,ks
+Kansalliset kilpailut (JoPuPo),2026-08-01,female 86,Kinnunen Eve,80.6,70.0,0,0,93.0,0,0,70.0,93.0,163.0,26,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2026-08-01,male 85,Turunen Antti,83.8,96.0,0,0,126.0,0,0,96.0,126.0,222.0,37,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2026-08-01,male 95,Hartikainen Iiro,86.0,101.0,0,0,128.0,0,0,101.0,128.0,229.0,48,JoPuPo,ks

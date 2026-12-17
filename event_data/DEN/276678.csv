@@ -1,0 +1,65 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg cup 2022,2022-10-01,male -67kg,Jesper Nordentoft Jespersen,65.8,74.0,77.0,79.0,-95.0,95.0,98.0,79.0,98.0,177.0,34,AK Jyden
+Aalborg cup 2022,2022-10-01,male -73kg,Gustav Wang,72.5,112.0,116.0,120.0,140.0,145.0,-148.0,120.0,145.0,265.0,20,Holstebro styrkesport
+Aalborg cup 2022,2022-10-01,male -73kg,Pól Hendrikur Andreasen,72.8,85.0,-90.0,-91.0,110.0,115.0,-120.0,85.0,115.0,200.0,27,AK Atlas
+Aalborg cup 2022,2022-10-01,male -81kg,Ronni Bærentsen,80.2,100.0,105.0,107.0,130.0,-137.0,137.0,107.0,137.0,244.0,48,AK Jyden
+Aalborg cup 2022,2022-10-01,male -81kg,Buster Andreas Thorsen,79.9,95.0,100.0,105.0,123.0,128.0,132.0,105.0,132.0,237.0,23,AK Jyden
+Aalborg cup 2022,2022-10-01,male -81kg,Jacob Steenberg,79.3,100.0,-105.0,-105.0,-120.0,120.0,-125.0,100.0,120.0,220.0,21,AK Heros
+Aalborg cup 2022,2022-10-01,male -81kg,Rasmus Brøgger,78.3,-91.0,91.0,96.0,115.0,-120.0,121.0,96.0,121.0,217.0,21,Sportshøjskolen
+Aalborg cup 2022,2022-10-01,male -81kg,Kevin Gissel,79.3,87.0,92.0,94.0,108.0,-114.0,114.0,94.0,114.0,208.0,22,AK Jyden
+Aalborg cup 2022,2022-10-01,male -81kg,Thomas Skov Schmitto,75.8,73.0,-77.0,77.0,90.0,95.0,100.0,77.0,100.0,177.0,22,Bagsværd VK
+Aalborg cup 2022,2022-10-01,male -81kg,Benjamin Bach,76.9,-67.0,67.0,72.0,85.0,90.0,-95.0,72.0,90.0,162.0,20,AK Jyden
+Aalborg cup 2022,2022-10-01,male -81kg,Christoffer Vind Allsø,79.3,-88.0,-88.0,-88.0,107.0,112.0,115.0,0.0,115.0,0.0,29,Bagsværd VK
+Aalborg cup 2022,2022-10-01,male -89kg,Janus Møller,88.8,105.0,110.0,-115.0,-140.0,140.0,-150.0,110.0,140.0,250.0,31,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,male -89kg,Marcus Bang,87.3,98.0,102.0,105.0,128.0,-134.0,134.0,105.0,134.0,239.0,21,AK Atlas
+Aalborg cup 2022,2022-10-01,male -89kg,Christian Madsen,89.0,100.0,104.0,107.0,127.0,-132.0,-133.0,107.0,127.0,234.0,28,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,male -89kg,Valdemar Faurholt,83.9,97.0,102.0,-106.0,108.0,-112.0,114.0,102.0,114.0,216.0,19,Ålholm IF
+Aalborg cup 2022,2022-10-01,male -89kg,Waqas Farooqui,81.7,90.0,-95.0,95.0,113.0,-117.0,118.0,95.0,118.0,213.0,32,Bagsværd VK
+Aalborg cup 2022,2022-10-01,male -89kg,Arne Skou Pedersen,81.9,87.0,90.0,-94.0,120.0,-125.0,-126.0,90.0,120.0,210.0,25,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,male -89kg,Jonas Koch Kragelund,85.1,88.0,92.0,-95.0,105.0,108.0,111.0,92.0,111.0,203.0,29,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,male -89kg,Johannes Bjørn Schwerin,81.3,-80.0,84.0,87.0,103.0,107.0,-111.0,87.0,107.0,194.0,17,IK 99
+Aalborg cup 2022,2022-10-01,male -96kg,Rasmus Knudsen,92.6,120.0,-125.0,125.0,150.0,155.0,160.0,125.0,160.0,285.0,25,AK Heros
+Aalborg cup 2022,2022-10-01,male -96kg,Andreas Panayotis,94.4,118.0,122.0,-125.0,149.0,154.0,-159.0,122.0,154.0,276.0,22,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,male -96kg,Benjamin Bennetzen,94.5,118.0,122.0,-125.0,140.0,146.0,-150.0,122.0,146.0,268.0,22,AK Jyden
+Aalborg cup 2022,2022-10-01,male -96kg,Gustav Jørgensen,94.2,110.0,115.0,118.0,130.0,137.0,142.0,118.0,142.0,260.0,25,Bagsværd VK
+Aalborg cup 2022,2022-10-01,male -96kg,Oliver Weigelt,92.4,100.0,-110.0,110.0,135.0,140.0,-145.0,110.0,140.0,250.0,25,AK Heros
+Aalborg cup 2022,2022-10-01,male -96kg,Mathias Kjeldsen,93.2,106.0,110.0,-114.0,131.0,-135.0,135.0,110.0,135.0,245.0,29,Bagsværd VK
+Aalborg cup 2022,2022-10-01,male -96kg,Mads William Rasmussen,95.8,87.0,-91.0,-91.0,113.0,117.0,-120.0,87.0,117.0,204.0,29,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,male -96kg,Mikkel Rosenløv Bondo,95.8,80.0,83.0,86.0,104.0,-108.0,-108.0,86.0,104.0,190.0,36,Bagsværd VK
+Aalborg cup 2022,2022-10-01,male -102kg,Jacob Hansen,101.5,-112.0,112.0,-116.0,140.0,-145.0,145.0,112.0,145.0,257.0,27,Sportshøjskolen
+Aalborg cup 2022,2022-10-01,male -109kg,Jacob Alexander Panayotis Diakovasilis,108.2,125.0,130.0,135.0,155.0,161.0,165.0,135.0,165.0,300.0,25,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,male -109kg,Mick Thimes Kristiansen,105.5,106.0,111.0,116.0,145.0,155.0,-163.0,116.0,155.0,271.0,32,Sportshøjskolen
+Aalborg cup 2022,2022-10-01,male -109kg,Bora Batur,104.6,118.0,-123.0,-125.0,137.0,141.0,-145.0,118.0,141.0,259.0,23,Ålholm IF
+Aalborg cup 2022,2022-10-01,male -109kg,Anders Laursen Rindom,108.8,87.0,91.0,-97.0,105.0,-111.0,-113.0,91.0,105.0,196.0,25,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,male +109kg,Asger Søderberg,110.3,86.0,91.0,96.0,110.0,116.0,-122.0,96.0,116.0,212.0,24,Bagsværd VK
+Aalborg cup 2022,2022-10-01,female -55kg,Diana Brogaard,55.0,61.0,64.0,-66.0,83.0,-86.0,86.0,64.0,86.0,150.0,27,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,female -55kg,Hadia Soria,51.7,40.0,-43.0,-43.0,48.0,53.0,55.0,40.0,55.0,95.0,37,Bagsværd VK
+Aalborg cup 2022,2022-10-01,female -59kg,Rebekka Tao Jacobsen,56.6,77.0,79.0,-80.0,99.0,102.0,103.0,79.0,103.0,182.0,26,Larvik Atletklubb
+Aalborg cup 2022,2022-10-01,female -59kg,Ida Caroline Mørck,56.2,57.0,60.0,62.0,73.0,77.0,80.0,62.0,80.0,142.0,15,Bagsværd VK
+Aalborg cup 2022,2022-10-01,female -59kg,Agnete Andreassen,59.0,60.0,63.0,-65.0,68.0,71.0,73.0,63.0,73.0,136.0,20,VK Heden
+Aalborg cup 2022,2022-10-01,female -59kg,Sarah Oparah,59.0,-52.0,52.0,55.0,70.0,74.0,-77.0,55.0,74.0,129.0,27,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,female -59kg,Maya Bjørnvik,57.6,-55.0,-55.0,55.0,67.0,70.0,73.0,55.0,73.0,128.0,19,Bagsværd VK
+Aalborg cup 2022,2022-10-01,female -59kg,Simone von Linstow,55.7,50.0,54.0,-57.0,60.0,65.0,69.0,54.0,69.0,123.0,28,Ålholm IF
+Aalborg cup 2022,2022-10-01,female -59kg,Julie Skjellerup Jacobsen,59.0,45.0,48.0,51.0,63.0,66.0,-68.0,51.0,66.0,117.0,20,VK Kono
+Aalborg cup 2022,2022-10-01,female -59kg,Asta Egilstoft Nielsen,58.9,40.0,43.0,47.0,52.0,57.0,62.0,47.0,62.0,109.0,18,AK Atlas
+Aalborg cup 2022,2022-10-01,female -64kg,Emilia Wodzka,62.9,75.0,79.0,81.0,90.0,95.0,99.0,81.0,99.0,180.0,28,Bagsværd VK
+Aalborg cup 2022,2022-10-01,female -64kg,Rikke Lund Hansen,63.0,61.0,64.0,66.0,78.0,81.0,84.0,66.0,84.0,150.0,21,Holstebro styrkesport
+Aalborg cup 2022,2022-10-01,female -64kg,Pernille Birch,64.0,65.0,68.0,-71.0,80.0,-84.0,-84.0,68.0,80.0,148.0,29,AK Thor
+Aalborg cup 2022,2022-10-01,female -64kg,Anna Barta,61.5,59.0,61.0,-62.0,81.0,83.0,-87.0,61.0,83.0,144.0,25,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,female -64kg,Emilie Bøgholm Hansen,61.2,53.0,58.0,-61.0,73.0,78.0,81.0,58.0,81.0,139.0,16,Onshore WL Club
+Aalborg cup 2022,2022-10-01,female -71kg,Laura Vest Tolstrup,70.9,82.0,86.0,89.0,95.0,100.0,105.0,89.0,105.0,194.0,25,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,female -71kg,Sofie Amalie Møller Laugesen,66.2,-72.0,72.0,75.0,82.0,86.0,-89.0,75.0,86.0,161.0,30,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,female -71kg,Sandra Sørensen,65.9,67.0,70.0,72.0,78.0,82.0,85.0,72.0,85.0,157.0,21,AK Jyden
+Aalborg cup 2022,2022-10-01,female -71kg,Kirstine Mose Schade,71.0,64.0,67.0,-69.0,-80.0,80.0,-83.0,67.0,80.0,147.0,27,AK Thor
+Aalborg cup 2022,2022-10-01,female -71kg,Celine Lythje,65.6,59.0,61.0,63.0,-75.0,75.0,80.0,63.0,80.0,143.0,17,AK Jyden
+Aalborg cup 2022,2022-10-01,female -71kg,Nina Stig Vishart,67.0,54.0,56.0,58.0,77.0,80.0,-83.0,58.0,80.0,138.0,23,AK Jyden
+Aalborg cup 2022,2022-10-01,female -71kg,Alberte Norlyk,65.0,55.0,59.0,61.0,68.0,70.0,72.0,61.0,72.0,133.0,19,Århus Atlet Klub
+Aalborg cup 2022,2022-10-01,female -76kg,Maiken Buch Christensen,72.1,80.0,84.0,-88.0,103.0,106.0,-0.0,84.0,106.0,190.0,24,IK 99
+Aalborg cup 2022,2022-10-01,female -76kg,Mette Fasmila Pedersen,74.6,80.0,83.0,86.0,98.0,102.0,-105.0,86.0,102.0,188.0,29,IK 99
+Aalborg cup 2022,2022-10-01,female -76kg,Caroline Gernsøe,74.4,77.0,80.0,82.0,90.0,96.0,99.0,82.0,99.0,181.0,23,Bagsværd VK
+Aalborg cup 2022,2022-10-01,female -76kg,Maja Feil,74.4,70.0,-73.0,-73.0,-88.0,88.0,92.0,70.0,92.0,162.0,21,IK 99
+Aalborg cup 2022,2022-10-01,female -76kg,Sørine Blinkenberg Rossing,75.8,53.0,55.0,57.0,68.0,73.0,-76.0,57.0,73.0,130.0,25,Bagsværd VK
+Aalborg cup 2022,2022-10-01,female -76kg,Astrid Sofie Thuesen,73.3,55.0,58.0,60.0,63.0,-67.0,-67.0,60.0,63.0,123.0,23,Sportshøjskolen
+Aalborg cup 2022,2022-10-01,female -81kg,Tilde Busk,78.4,61.0,63.0,-65.0,66.0,-69.0,-69.0,63.0,66.0,129.0,25,Sportshøjskolen
+Aalborg cup 2022,2022-10-01,female -87kg,Anne Sofie Vejsgaard Jensen,86.2,88.0,94.0,100.0,105.0,109.0,-118.0,100.0,109.0,209.0,24,Hobro SVF
+Aalborg cup 2022,2022-10-01,female +87kg,Laura Albrecht Møller Nielsen,106.6,65.0,68.0,70.0,76.0,79.0,82.0,70.0,82.0,152.0,17,AK Atlas

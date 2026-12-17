@@ -1,7 +1,22 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Regionsmesterskap,2025-10-18,female - Junior Kvinner,Elnaz Tajik,69,42,46,49,57,61,64,49,64,113
-Larvik AK Regionsmesterskap,2025-10-18,female - Junior Kvinner,Linn Christina Larssen,77,53,57,60,65,70,75,60,75,135
-Larvik AK Regionsmesterskap,2025-10-18,female - Senior Kvinner,Rebekka Tao Jacobsen,58,71,74,76,94,98,100,76,100,176
-Larvik AK Regionsmesterskap,2025-10-18,female - Senior Kvinner,Oda Wiig,63,65,70,-73,85,90,92,70,92,162
-Larvik AK Regionsmesterskap,2025-10-18,female - Senior Kvinner,Fride Olsen Mork,86,63,66,-70,83,86,-90,66,86,152
-Larvik AK Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 40,Heidrun S. Sigurdardottir,86,67,70,-72,88,93,-96,70,93,163
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Regionsmesterskap,2025-10-18,female - Junior Kvinner 69kg,Elnaz Tajik,0,42,46,49,57,61,64,49,64,113,0,Tønsberg-Kam.,Junior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,female - Junior Kvinner 77kg,Linn Christina Larssen,0,53,57,60,65,70,75,60,75,135,0,Larvik AK,Junior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,female - Senior Kvinner 58kg,Rebekka Tao Jacobsen,0,71,74,76,94,98,100,76,100,176,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,female - Senior Kvinner 63kg,Oda Wiig,0,65,70,-73,85,90,92,70,92,162,0,Tønsberg-Kam.,Senior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,female - Senior Kvinner 86kg,Fride Olsen Mork,0,63,66,-70,83,86,-90,66,86,152,0,Grenland AK,Senior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 40 86kg,Heidrun S. Sigurdardottir,0,67,70,-72,88,93,-96,70,93,163,0,Larvik AK,Veteran Kvinner over 40,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 56kg,Troy Aleksander Paulsen,0,18,20,22,27,29,31,22,31,53,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 60kg,Leo-Alander Fjelløve,0,28,30,32,32,35,37,32,37,69,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 65kg,Jacob T. Sverdrup,0,49,51,54,58,61,64,54,64,118,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 71kg,Mikkel Lynum Refsdal,0,44,47,50,52,55,58,50,58,108,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Junior Menn 88kg,Emil Martin Harcourt,0,90,95,100,120,125,-130,100,125,225,0,Tønsberg-Kam.,Junior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Junior Menn 79kg,Sindre Snekkestad-Bjønness,0,55,60,-65,70,75,78,60,78,138,0,Tønsberg-Kam.,Junior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Junior Menn 110kg,Yuri Petukhov,0,57,-62,62,68,73,-76,62,73,135,0,Grenland AK,Junior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Senior Menn 71kg,Even Herlin Walaker,0,85,92,97,100,-105,106,97,106,203,0,Tønsberg-Kam.,Senior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Senior Menn 79kg,Filip Ekrem,0,55,61,66,80,-90,-95,66,80,146,0,Tønsberg-Kam.,Senior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 35 110kg,Szymon Aleksander Korzeniowski,0,-83,84,-90,102,108,-113,84,108,192,0,Grenland AK,Veteran Menn over 35,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Senior Menn 94kg,Steinar Fredriksen,0,90,95,100,115,120,125,100,125,225,0,Grenland AK,Senior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 40 110kg,Pavel Petukhov,0,82,86,-90,100,-105,105,86,105,191,0,Grenland AK,Veteran Menn over 40,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 45 110kg,Kent Raymond Fjelløve,0,45,-48,-48,65,70,75,45,75,120,0,Larvik AK,Veteran Menn over 45,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 55 94kg,Frode Thorsås,0,-65,66,69,85,88,91,69,91,160,0,Larvik AK,Veteran Menn over 55,Stavernhallen
+Larvik AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 70 110kg,Terje Grimstad,0,-60,60,65,83,90,0,65,90,155,0,Larvik AK,Veteran Menn over 70,Stavernhallen

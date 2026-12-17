@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JYLLANDSTURN.,2003-11-08,male,Jan Severinsen,80.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,24,AK Frem
+JYLLANDSTURN.,2003-11-08,male,Arn Hylleberg,98.0,67.5,0.0,0.0,82.5,0.0,0.0,67.5,82.5,150.0,20,AK Jyden
+JYLLANDSTURN.,2003-11-08,female,Jeanette Riis Nielsen,80.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,19,AK Jyden

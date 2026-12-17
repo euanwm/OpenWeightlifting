@@ -1,11 +1,49 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 65,Arne Larsen,89,50,55,-60,70,75,78,55,78,133
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60,Bjørnar Olsen,81,88,92,-94,104,-109,109,92,109,201
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 65,Egon Vee-Haugen,73,55,60,-66,70,75,0,60,75,135
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60,Geir Hestmann,102,80,85,-88,92,-97,97,85,97,182
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60,Jørn Helgheim,89,45,50,-54,55,60,65,50,65,115
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 75,Kåre Sagmyr,73,40,43,-45,50,53,-55,43,53,96
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60,Lars Hage,89,50,55,-60,70,75,-80,55,75,130
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 80,Ole Kolbjørn Bjerkholt,102,48,51,-53,60,64,66,51,66,117
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 80,Roald Bjerkholt,96,32,35,-37,35,-40,40,35,40,75
-Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60,Terje Gulvik,89,72,-77,-77,92,96,98,72,98,170
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 65 89kg,Arne Larsen,0,50,55,-60,70,75,78,55,78,133,0,Tambarskjelvar IL,Veteran Menn over 65,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 65 73kg,Egon Vee-Haugen,0,55,60,-66,70,75,0,60,75,135,0,Grenland AK,Veteran Menn over 65,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60 102kg,Geir Hestmann,0,80,85,-88,92,-97,97,85,97,182,0,Oslo AK,Veteran Menn over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60 89kg,Jørn Helgheim,0,45,50,-54,55,60,65,50,65,115,0,Tambarskjelvar IL,Veteran Menn over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 75 73kg,Kåre Sagmyr,0,40,43,-45,50,53,-55,43,53,96,0,Nidelv IL,Veteran Menn over 75,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60 89kg,Lars Hage,0,50,55,-60,70,75,-80,55,75,130,0,Grenland AK,Veteran Menn over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 80 102kg,Ole Kolbjørn Bjerkholt,0,48,51,-53,60,64,66,51,66,117,0,Larvik AK,Veteran Menn over 80,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 80 96kg,Roald Bjerkholt,0,32,35,-37,35,-40,40,35,40,75,0,Larvik AK,Veteran Menn over 80,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60 89kg,Terje Gulvik,0,72,-77,-77,92,96,98,72,98,170,0,Larvik AK,Veteran Menn over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,88,92,-94,104,-109,109,92,109,201,0,Grenland AK,Veteran Menn over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 50 81kg,Hege Norman-Stormbringer,0,37,40,43,48,52,-55,43,52,95,0,Elverum AK,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 50 71kg,Jorunn Alvilde Meling,0,25,-28,-28,30,35,-37,25,35,60,0,Stavanger AK,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 50 76kg,Lindis Heggvik Aune,0,25,27,29,35,38,-40,29,38,67,0,Hitra VK,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 50 64kg,Line Søfteland,0,40,-43,-43,53,56,-58,40,56,96,0,AK Bjørgvin,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 55 76kg,Margit Skjervheim,0,45,48,-50,55,58,60,48,60,108,0,AK Bjørgvin,Veteran Kvinner over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 55 87kg,Rita Alnes,0,48,-52,52,60,-63,63,52,63,115,0,Christiania AK,Veteran Kvinner over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 50 64kg,Anita Kristoffersen,0,30,33,35,40,43,45,35,45,80,0,Stavanger AK,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 50 +87kg,Hege Bekkvik,0,23,25,27,33,35,38,27,38,65,0,Hitra VK,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 50 81kg,Randi Schei,0,25,27,29,40,43,45,29,45,74,0,Hitra VK,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,90,95,-100,110,115,-120,95,115,210,0,Hitra VK,Veteran Menn over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 55 102kg,Dag Rønnevik,0,70,75,-78,95,103,-105,75,103,178,0,Tysvær VK,Veteran Menn over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 50 96kg,Lars-Thomas Grønlien,0,-78,78,-82,-95,95,-102,78,95,173,0,Oslo AK,Veteran Menn over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 50 67kg,Ståle Eriksen,0,-75,75,77,85,88,90,77,90,167,0,Alta AK,Veteran Menn over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 50 102kg,Cornelius Wiedswang,0,56,60,63,70,75,77,63,77,140,0,Oslo AK,Veteran Menn over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 50 89kg,Odd Gunnar Røyseth,0,95,100,103,115,120,125,103,125,228,0,Tambarskjelvar IL,Veteran Menn over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 50 89kg,Roar Aune,0,38,41,44,48,51,54,44,54,98,0,Hitra VK,Veteran Menn over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 50 102kg,John Kåre Monsen,0,75,-80,80,85,90,-95,80,90,170,0,Stavanger AK,Veteran Menn over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 50 89kg,Endre Dolata Gundersen,0,-75,75,80,95,100,-105,80,100,180,0,Bryggen AK,Veteran Menn over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 55 81kg,Atle Rønning Kauppinen,0,78,82,-84,102,110,-115,82,110,192,0,Grenland AK,Veteran Menn over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 45 71kg,Hege E. Grønland,0,30,33,35,45,48,52,35,52,87,0,Elverum AK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 40 64kg,Camilla Pedersen,0,-48,48,51,63,67,-70,51,67,118,0,Christiania AK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 40 64kg,Nhu Tran,0,-48,48,51,-68,68,70,51,70,121,0,Stavanger AK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 40 71kg,Bente Torill Solemsmo,0,25,30,33,40,45,50,33,50,83,0,Elverum AK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 35 59kg,Nicole Aßmann,0,43,46,48,57,60,63,48,63,111,0,Oslo AK,Veteran Kvinner over 35,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 40 76kg,Merete Ree,0,-45,45,50,60,65,-70,50,65,115,0,Tysvær VK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 35 55kg,Mia S. Mobæk,0,30,32,34,45,49,51,34,51,85,0,Elverum AK,Veteran Kvinner over 35,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 45 87kg,Monika Zakrzewska,0,41,44,-47,61,-65,65,44,65,109,0,Tysvær VK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,female - Veteran Kvinner over 35 55kg,Kine Krøs,0,53,56,59,70,75,77,59,77,136,0,Spydeberg Atletene,Veteran Kvinner over 35,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 45 96kg,Gard Hauge,0,85,90,95,110,115,-120,95,115,210,0,Bryggen AK,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 45 102kg,Børge Aadland,0,100,105,109,140,150,-155,109,150,259,0,AK Bjørgvin,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,68,71,74,88,91,94,74,94,168,0,Hitra VK,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 45 109kg,Sigurd Vedøy,0,60,65,70,83,87,-91,70,87,157,0,Bryggen AK,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 45 89kg,Ronny Matnisdal,0,120,123,125,132,-140,0,125,132,257,0,Vigrestad IK,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 40 73kg,Jakob Ciljan Skjelbred,0,60,65,-70,80,-85,-85,65,80,145,0,Leangen AK,Veteran Menn over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 35 89kg,Patricio Yanez,0,78,81,85,108,111,-115,85,111,196,0,AK Bjørgvin,Veteran Menn over 35,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 35 102kg,Kim Helge Boltfjord Vold,0,100,-105,105,125,-131,131,105,131,236,0,Vigrestad IK,Veteran Menn over 35,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 35 109kg,Jon Peter Ueland,0,105,110,-115,137,-145,-145,110,137,247,0,Vigrestad IK,Veteran Menn over 35,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2023-09-30,male - Veteran Menn over 45 81kg,Robert Grønland,0,70,77,-80,90,100,-110,77,100,177,0,Elverum AK,Veteran Menn over 45,Vigrestadhallen

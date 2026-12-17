@@ -1,0 +1,23 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+ORV,2025-07-04,male férfi 60 kg,Fekécs Noel,58.5,-76.0,78.0,81.0,111.0,116.0,122.0,81.0,122.0,203.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+ORV,2025-07-04,male férfi 79 kg,Országh Botond,72.6,90.0,93.0,95.0,105.0,109.0,113.0,95.0,113.0,208.0,17,Kecskeméti Testedző Egyesület,Ifjúsági
+ORV,2025-07-04,male férfi 88 kg,Gulyás Milán Attila,87.1,120.0,-124.0,124.0,153.0,157.0,-161.0,124.0,157.0,281.0,16,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+ORV,2025-07-04,male férfi 60 kg,Molnár Botond,59.6,85.0,90.0,93.0,105.0,110.0,-115.0,93.0,110.0,203.0,18,Soroksári Súlyemelő és Szabadidősport Egyesület,Junior
+ORV,2025-07-04,male férfi 79 kg,Bunász Gábor,71.4,110.0,115.0,118.0,135.0,-140.0,-143.0,118.0,135.0,253.0,18,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Junior
+ORV,2025-07-04,male férfi 88 kg,Stavarsz Ádám,80.9,111.0,116.0,120.0,133.0,140.0,145.0,120.0,145.0,265.0,20,Tatabányai Sport Club,Junior
+ORV,2025-07-04,male férfi 94 kg,Tamtom Péter Marcell,92.6,120.0,124.0,-127.0,156.0,-161.0,-162.0,124.0,156.0,280.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+ORV,2025-07-04,male férfi + 110 kg,Mánomics Gergő,123.0,126.0,131.0,134.0,158.0,165.0,-171.0,134.0,165.0,299.0,20,Vállalkozók Sportegyesülete Kisbér,Junior
+ORV,2025-07-04,male férfi 79 kg,Újvári Lajos,78.3,127.0,132.0,-136.0,150.0,156.0,160.0,132.0,160.0,292.0,21,Testvériség-Újpalota SE,Felnőtt
+ORV,2025-07-04,male férfi 94 kg,Fekécs Szilárd,88.9,132.0,-136.0,136.0,164.0,-168.0,168.0,136.0,168.0,304.0,21,Tatabányai Sport Club,Felnőtt
+ORV,2025-07-04,male férfi 110 kg,Lucz Levente,106.4,133.0,138.0,-141.0,163.0,168.0,171.0,138.0,171.0,309.0,23,Tatabányai Sport Club,Felnőtt
+ORV,2025-07-04,male férfi 110 kg,Antal Botond,94.4,-110.0,-111.0,-112.0,130.0,140.0,-150.0,0.0,140.0,0.0,21,Pécsi Súlyemelő Egyesület,Felnőtt
+ORV,2025-07-04,female női 40 kg,Lóránt Jázmin Regina,38.0,42.0,44.0,46.0,53.0,56.0,58.0,46.0,58.0,104.0,13,BKV Előre Sport Club Közhasznú Szervezet,Serdülő
+ORV,2025-07-04,female női 63 kg,Török Fanni,61.6,56.0,-58.0,58.0,69.0,72.0,-75.0,58.0,72.0,130.0,15,Fehérvár Rugby Club Sportegyesület,Serdülő
+ORV,2025-07-04,female női 58 kg,Garamvölgyi Kasszandra Mira,55.8,63.0,67.0,70.0,80.0,85.0,88.0,70.0,88.0,158.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+ORV,2025-07-04,female női 69 kg,Karasszon Luca,66.8,64.0,68.0,71.0,82.0,86.0,-88.0,71.0,86.0,157.0,16,Gázláng Súlyemelő Egyesület,Ifjúsági
+ORV,2025-07-04,female női 53 kg,Ari Éva Olívia,48.6,-55.0,55.0,57.0,69.0,71.0,-72.0,57.0,71.0,128.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+ORV,2025-07-04,female női 58 kg,Kecskés Karina,55.7,70.0,73.0,-75.0,90.0,94.0,97.0,73.0,97.0,170.0,20,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+ORV,2025-07-04,female női 63 kg,Füzesi Anna,62.0,70.0,73.0,75.0,88.0,91.0,93.0,75.0,93.0,168.0,20,Nyíregyházi Vasutas Sport Club,Junior
+ORV,2025-07-04,female női 77 kg,Fábián Léna,76.0,70.0,73.0,75.0,90.0,94.0,98.0,75.0,98.0,173.0,19,Szerencs Város Sportegyesülete,Junior
+ORV,2025-07-04,female női 53 kg,Árva Cintia Andrea,50.1,70.0,-73.0,73.0,93.0,97.0,-99.0,73.0,97.0,170.0,23,Kecskeméti Testedző Egyesület,Felnőtt
+ORV,2025-07-04,female női 69 kg,Kapitány Luca Anna,68.9,80.0,84.0,88.0,-100.0,100.0,103.0,88.0,103.0,191.0,21,Szegedi Lelkesedés SK,Felnőtt

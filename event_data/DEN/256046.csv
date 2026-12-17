@@ -1,0 +1,71 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM senior 2018,2018-03-10,male -56kg,Thomas Joon,54.4,60.0,65.0,-70.0,82.0,-86.0,-88.0,65.0,82.0,147.0,27,Århus Atlet Klub
+DM senior 2018,2018-03-10,male -69kg,Mathias Strøm,69.0,105.0,110.0,-113.0,125.0,130.0,-135.0,110.0,130.0,240.0,27,IK 99
+DM senior 2018,2018-03-10,male -69kg,Mathias Bødker Kjølsen,67.9,84.0,87.0,-91.0,110.0,-115.0,118.0,87.0,118.0,205.0,27,Løfteriet Vægtløftning
+DM senior 2018,2018-03-10,male -69kg,Esben Helmø-Larsen,65.9,78.0,82.0,85.0,100.0,105.0,107.0,85.0,107.0,192.0,14,Bagsværd VK
+DM senior 2018,2018-03-10,male -69kg,Michel Pham,65.7,80.0,85.0,-92.0,95.0,101.0,106.0,85.0,106.0,191.0,27,Århus Crossfit Vægtløftning
+DM senior 2018,2018-03-10,male -69kg,Arne Skou Pedersen,68.9,-80.0,80.0,-84.0,107.0,-114.0,-114.0,80.0,107.0,187.0,20,Forum
+DM senior 2018,2018-03-10,male -77kg,Tim Kring,76.24,135.0,140.0,143.0,165.0,-170.0,-170.0,143.0,165.0,308.0,27,IK 99
+DM senior 2018,2018-03-10,male -77kg,Sebastian Robert Skærlund,76.8,111.0,116.0,-121.0,135.0,142.0,-150.0,116.0,142.0,258.0,22,AK Atlas
+DM senior 2018,2018-03-10,male -77kg,Magnus Roed Ostermann,76.9,102.0,107.0,110.0,-130.0,130.0,140.0,110.0,140.0,250.0,19,IK 99
+DM senior 2018,2018-03-10,male -77kg,Frederik Jakobsen,75.8,95.0,101.0,-108.0,-133.0,136.0,141.0,101.0,141.0,242.0,32,Århus Atlet Klub
+DM senior 2018,2018-03-10,male -77kg,Mads Held,76.62,100.0,105.0,110.0,120.0,125.0,-131.0,110.0,125.0,235.0,24,VK Kono
+DM senior 2018,2018-03-10,male -77kg,Sune Svane Nielsen,75.58,78.0,82.0,-85.0,104.0,-107.0,108.0,82.0,108.0,190.0,25,AK Gotha
+DM senior 2018,2018-03-10,male -85kg,Omed Alam,77.2,126.0,-131.0,131.0,158.0,163.0,-169.0,131.0,163.0,294.0,18,Ålholm IF
+DM senior 2018,2018-03-10,male -85kg,Tobias Spedtsberg,84.32,129.0,-132.0,-132.0,155.0,-161.0,-166.0,129.0,155.0,284.0,26,IK 99
+DM senior 2018,2018-03-10,male -85kg,Anders Holm Meiltoft,84.08,117.0,-121.0,-121.0,145.0,149.0,-155.0,117.0,149.0,266.0,25,Århus Atlet Klub
+DM senior 2018,2018-03-10,male -85kg,Kris Suckow-Breum,84.98,-115.0,120.0,-122.0,138.0,143.0,-150.0,120.0,143.0,263.0,23,AK Atlas
+DM senior 2018,2018-03-10,male -85kg,Jonathan Manfeld Groves,84.82,115.0,-119.0,-119.0,130.0,-135.0,-138.0,115.0,130.0,245.0,24,IK 99
+DM senior 2018,2018-03-10,male -85kg,Thomas Bay Pedersen,84.04,100.0,104.0,108.0,123.0,128.0,132.0,108.0,132.0,240.0,30,Holstebro styrkesport
+DM senior 2018,2018-03-10,male -85kg,Rudi Persson,84.08,87.0,91.0,94.0,110.0,115.0,-120.0,94.0,115.0,209.0,26,Bagsværd VK
+DM senior 2018,2018-03-10,male -94           kg,Simon Kastbjerg Darville,93.76,125.0,-130.0,-135.0,156.0,161.0,166.0,125.0,166.0,291.0,24,Bagsværd VK
+DM senior 2018,2018-03-10,male -94           kg,Jacob Alexander Panayotis Diakovasilis,92.48,120.0,125.0,-130.0,155.0,160.0,165.0,125.0,165.0,290.0,21,Århus Atlet Klub
+DM senior 2018,2018-03-10,male -94           kg,Ole Lykke Thomsen,91.32,-120.0,120.0,125.0,146.0,152.0,155.0,125.0,155.0,280.0,20,Bagsværd VK
+DM senior 2018,2018-03-10,male -94           kg,Mathias Constantin Lindhardt,93.86,125.0,129.0,-135.0,145.0,150.0,-156.0,129.0,150.0,279.0,23,AK Atlas
+DM senior 2018,2018-03-10,male -94           kg,Kristian Hans Behrenthz Frederiksen,93.78,106.0,-111.0,-113.0,135.0,139.0,-142.0,106.0,139.0,245.0,25,AK Jyden
+DM senior 2018,2018-03-10,male -94           kg,Gustav Jørgensen,92.34,97.0,100.0,103.0,114.0,118.0,123.0,103.0,123.0,226.0,20,Bagsværd VK
+DM senior 2018,2018-03-10,male -105          kg,Mikkel Andersen,103.32,143.0,-148.0,-148.0,170.0,175.0,180.0,143.0,180.0,323.0,29,AK Viking
+DM senior 2018,2018-03-10,male -105          kg,Bahador Maleki,103.72,144.0,-150.0,-150.0,171.0,176.0,-181.0,144.0,176.0,320.0,27,Ålholm IF
+DM senior 2018,2018-03-10,male -105          kg,Thomas Holdersen,94.04,-113.0,114.0,117.0,136.0,140.0,-145.0,117.0,140.0,257.0,23,Århus Atlet Klub
+DM senior 2018,2018-03-10,male -105          kg,Søren Larsen,96.94,105.0,111.0,-115.0,145.0,-150.0,-151.0,111.0,145.0,256.0,30,Sportshøjskolen
+DM senior 2018,2018-03-10,male -105          kg,Stefan Hovaldt,103.64,111.0,115.0,-118.0,135.0,139.0,-143.0,115.0,139.0,254.0,26,AK Jyden
+DM senior 2018,2018-03-10,male -105          kg,Natthawut Buasai Mikkelsen,94.7,95.0,100.0,105.0,110.0,115.0,120.0,105.0,120.0,225.0,17,Bagsværd VK
+DM senior 2018,2018-03-10,male +105kg,Phillip Heiberg,172.92,135.0,145.0,-150.0,165.0,175.0,-180.0,145.0,175.0,320.0,21,Ålholm IF
+DM senior 2018,2018-03-10,male +105kg,Elias Meskouk Mathiesen,150.22,115.0,122.0,130.0,-145.0,145.0,-160.0,130.0,145.0,275.0,28,Bagsværd VK
+DM senior 2018,2018-03-10,male +105kg,Mick Thimes Kristiansen,115.1,110.0,-116.0,-117.0,150.0,-161.0,-161.0,110.0,150.0,260.0,27,Sportshøjskolen
+DM senior 2018,2018-03-10,male +105kg,Michael Buth Rasmussen,122.82,110.0,115.0,-117.0,140.0,-145.0,-146.0,115.0,140.0,255.0,36,AK Atlas
+DM senior 2018,2018-03-10,male +105kg,Martin Aksel Jensen,122.4,90.0,95.0,-100.0,122.0,126.0,-130.0,95.0,126.0,221.0,32,Århus Atlet Klub
+DM senior 2018,2018-03-10,female -48kg,Luna Ohm Lydestad,47.12,40.0,42.0,44.0,48.0,50.0,53.0,44.0,53.0,97.0,13,IK 99
+DM senior 2018,2018-03-10,female -48kg,Sara Dietz Pedersen,46.24,40.0,43.0,-45.0,45.0,48.0,-52.0,43.0,48.0,91.0,29,Holstebro styrkesport
+DM senior 2018,2018-03-10,female -53           kg,Katrine Bruhn,52.98,68.0,-72.0,72.0,85.0,90.0,-94.0,72.0,90.0,162.0,26,AK Atlas
+DM senior 2018,2018-03-10,female -53           kg,Katia Thanild,52.54,50.0,53.0,-57.0,-77.0,77.0,82.0,53.0,82.0,135.0,25,IK 99
+DM senior 2018,2018-03-10,female -53           kg,Maja Fjeldsøe Tønnesen,52.66,52.0,-55.0,55.0,62.0,65.0,-70.0,55.0,65.0,120.0,26,Århus Atlet Klub
+DM senior 2018,2018-03-10,female -53           kg,Serap Tamer,51.7,50.0,53.0,-55.0,61.0,-64.0,65.0,53.0,65.0,118.0,27,AK Atlas
+DM senior 2018,2018-03-10,female -58           kg,Amalie Løvind,57.1,72.0,-75.0,79.0,93.0,-97.0,100.0,79.0,100.0,179.0,23,Ålholm IF
+DM senior 2018,2018-03-10,female -58           kg,Sandra Høgfeldt Jensen,57.0,69.0,72.0,-75.0,82.0,84.0,-87.0,72.0,84.0,156.0,24,AK Atlas
+DM senior 2018,2018-03-10,female -58           kg,Mille Celina Søgaard,57.68,63.0,66.0,68.0,-83.0,-83.0,83.0,68.0,83.0,151.0,23,IK 99
+DM senior 2018,2018-03-10,female -58           kg,Camilla Hove Sørensen,57.24,-55.0,55.0,60.0,-74.0,-77.0,77.0,60.0,77.0,137.0,21,AK Atlas
+DM senior 2018,2018-03-10,female -58           kg,Maibritt Black,57.52,54.0,57.0,60.0,72.0,75.0,-78.0,60.0,75.0,135.0,28,IK 99
+DM senior 2018,2018-03-10,female -58           kg,Charlotte Balle,57.08,54.0,-57.0,57.0,73.0,77.0,-79.0,57.0,77.0,134.0,25,AK Jyden
+DM senior 2018,2018-03-10,female -58           kg,Siff Wibling,53.78,55.0,57.0,-59.0,-65.0,67.0,-69.0,57.0,67.0,124.0,14,AK Viking
+DM senior 2018,2018-03-10,female -63           kg,Amanda Novakowska Poulsen,61.02,74.0,77.0,-80.0,90.0,-100.0,-0.0,77.0,90.0,167.0,25,AK Atlas
+DM senior 2018,2018-03-10,female -63           kg,Freja Obel Rosendahl,62.94,73.0,-76.0,76.0,80.0,83.0,-86.0,76.0,83.0,159.0,18,AK Viking
+DM senior 2018,2018-03-10,female -63           kg,Sofie Amalie Møller Laugesen,61.82,-61.0,61.0,64.0,69.0,72.0,-74.0,64.0,72.0,136.0,25,AK Jyden
+DM senior 2018,2018-03-10,female -63           kg,Elisa Kofod Mogensen,61.38,49.0,52.0,-55.0,70.0,-73.0,74.0,52.0,74.0,126.0,32,Århus Atlet Klub
+DM senior 2018,2018-03-10,female -63           kg,Ebba Karen Gardarsdottir,61.44,52.0,-55.0,-57.0,73.0,-76.0,-78.0,52.0,73.0,125.0,29,IK 99
+DM senior 2018,2018-03-10,female -69           kg,Mette Fasmila Pedersen,68.96,79.0,-82.0,83.0,92.0,94.0,-0.0,83.0,94.0,177.0,24,Bagsværd VK
+DM senior 2018,2018-03-10,female -69           kg,Julie Hougård Nielsen,66.72,78.0,82.0,-84.0,-92.0,93.0,-97.0,82.0,93.0,175.0,26,Løfteriet Vægtløftning
+DM senior 2018,2018-03-10,female -69           kg,Amanda Manfeld Groves,66.06,-72.0,72.0,75.0,83.0,87.0,90.0,75.0,90.0,165.0,26,Bagsværd VK
+DM senior 2018,2018-03-10,female -69           kg,Emilie Birk Thode,65.74,60.0,65.0,68.0,82.0,-86.0,88.0,68.0,88.0,156.0,21,AK Viking
+DM senior 2018,2018-03-10,female -69           kg,Jessie Sarah Larsen,66.24,62.0,64.0,-66.0,80.0,-83.0,-83.0,64.0,80.0,144.0,19,Ålholm IF
+DM senior 2018,2018-03-10,female -69           kg,Anna Barta,67.7,60.0,-63.0,-63.0,80.0,-84.0,-84.0,60.0,80.0,140.0,21,Århus Atlet Klub
+DM senior 2018,2018-03-10,female -69           kg,Gudrun Holm Jacobsen,69.0,55.0,58.0,60.0,75.0,-78.0,78.0,60.0,78.0,138.0,25,AK Viking
+DM senior 2018,2018-03-10,female -75           kg,Sofie Dehli,71.54,72.0,76.0,-80.0,92.0,96.0,100.0,76.0,100.0,176.0,22,Århus Crossfit Vægtløftning
+DM senior 2018,2018-03-10,female -75           kg,Nanna Lønstrup Vigild,71.0,-68.0,-68.0,68.0,-84.0,84.0,87.0,68.0,87.0,155.0,23,AK Atlas
+DM senior 2018,2018-03-10,female -75           kg,Sofie Jensen,72.56,-53.0,53.0,56.0,63.0,66.0,-69.0,56.0,66.0,122.0,26,Bagsværd VK
+DM senior 2018,2018-03-10,female -75           kg,Lærke Sofie Glamann,73.16,-62.0,-62.0,-62.0,-73.0,73.0,-80.0,0.0,73.0,0.0,28,AK Jyden
+DM senior 2018,2018-03-10,female -90kg,Mathilde Aagaard,87.86,68.0,-72.0,72.0,84.0,-88.0,88.0,72.0,88.0,160.0,20,AK Atlas
+DM senior 2018,2018-03-10,female -90kg,Anne Holm Jensen,87.66,68.0,-71.0,-71.0,83.0,-86.0,-87.0,68.0,83.0,151.0,25,AK Jyden
+DM senior 2018,2018-03-10,female +90kg,Louise Vennekilde,92.5,71.0,74.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,32,AK Atlas
+DM senior 2018,2018-03-10,female +90kg,Jannie Holm Nielsen,90.92,68.0,71.0,73.0,-87.0,87.0,-90.0,73.0,87.0,160.0,30,AK Jyden
+DM senior 2018,2018-03-10,female +90kg,Anette Maria Christensen,91.6,67.0,70.0,-73.0,-86.0,86.0,-90.0,70.0,86.0,156.0,33,Bagsværd VK

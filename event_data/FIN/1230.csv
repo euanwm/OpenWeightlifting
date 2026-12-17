@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Vaasan Kiiston piirikunnalliset kilpailut,2019-03-01,male 73,Broman Jörgen,69.5,60.0,0,0,77.0,0,0,60.0,77.0,137.0,67,VaKi,pk
+Vaasan Kiiston piirikunnalliset kilpailut,2019-03-01,male 81,Keränen Heimo,75.8,47.0,0,0,57.0,0,0,47.0,57.0,104.0,73,VaKi,pk
+Vaasan Kiiston piirikunnalliset kilpailut,2019-03-01,male 89,Seppälä Ville,87.3,95.0,0,0,120.0,0,0,95.0,120.0,215.0,21,KPK,pk
+Vaasan Kiiston piirikunnalliset kilpailut,2019-03-01,male 109,Siljamäki Mikko,108.8,90.0,0,0,115.0,0,0,90.0,115.0,205.0,46,VaKi,pk

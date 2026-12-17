@@ -1,0 +1,47 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 45kg,Kim Andre Carlsen,0,22.5,0,0,27.5,0,0,22.5,27.5,50.0,0,AK Bjørgvin,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 45kg,Hans Magnus Larsen,0,25.0,0,0,37.5,0,0,25.0,37.5,62.5,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 50kg,Ole Martin Larsen,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 50kg,Sven Otto Omland,0,37.5,0,0,50.0,0,0,37.5,50.0,87.5,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 56kg,Christer Andersen,0,40.0,0,0,52.5,0,0,40.0,52.5,92.5,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 62kg,Sindre Rørstadbotnen,0,32.5,0,0,47.5,0,0,32.5,47.5,80.0,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 69kg,Andreas Bjordal,0,50.0,0,0,62.5,0,0,50.0,62.5,112.5,0,Haugesund VK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 69kg,Jørn Petter Rasmussen,0,55.0,0,0,72.5,0,0,55.0,72.5,127.5,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 69kg,Runar Stikholmen,0,77.5,0,0,97.5,0,0,77.5,97.5,175.0,0,AK Bjørgvin,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 69kg,Jarleif Amdal,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Junior Menn 69kg,Edvin L. Jæger-Hansen,0,90.0,0,0,110.0,0,0,90.0,110.0,200.0,0,Haugesund VK,Junior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Junior Menn 69kg,Yngve Apneseth,0,82.5,0,0,95.0,0,0,82.5,95.0,177.5,0,Tambarskjelvar IL,Junior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Junior Menn 77kg,Tor Eirik Rasmussen,0,67.5,0,0,82.5,0,0,67.5,82.5,150.0,0,Stavanger VK,Junior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Junior Menn 77kg,Daniel Fonnes,0,105.0,0,0,127.5,0,0,105.0,127.5,232.5,0,AK Bjørgvin,Junior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Junior Menn 85kg,Ole Andre Teigen,0,85.0,0,0,102.5,0,0,85.0,102.5,187.5,0,Tambarskjelvar IL,Junior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Junior Menn 85kg,Sturle Hordnes,0,110.0,0,0,122.5,0,0,110.0,122.5,232.5,0,AK Bjørgvin,Junior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Junior Menn 85kg,Ketil B. Lunde,0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,AK Bjørgvin,Junior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Junior Menn +105kg,Andreas Haugen,0,95.0,0,0,125.0,0,0,95.0,125.0,220.0,0,Haugesund VK,Junior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Veteran Menn M1 +105kg,Dag Rønnevik,0,112.5,0,0,140.0,0,0,112.5,140.0,252.5,0,Haugesund VK,Veteran Menn M1,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Veteran Menn M2 77kg,Gunnar Reiakvam,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Tambarskjelvar IL,Veteran Menn M2,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Veteran Menn M2 85kg,Ingolf Viken,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Dale IL,Veteran Menn M2,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Veteran Menn M3 85kg,Vidar Sæland,0,90.0,0,0,122.5,0,0,90.0,122.5,212.5,0,Vigrestad IK,Veteran Menn M3,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,female - Ungdom Kvinner 53kg,Camilla Carlsen,0,50.0,0,0,60.0,0,0,50.0,60.0,110.0,0,AK Bjørgvin,Ungdom Kvinner,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,female - Ungdom Kvinner 63kg,Ragnhild Sørensen,0,47.5,0,0,60.0,0,0,47.5,60.0,107.5,0,AK Bjørgvin,Ungdom Kvinner,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,female - Ungdom Kvinner 63kg,Anja-Evelin Jordalen,0,60.0,0,0,77.5,0,0,60.0,77.5,137.5,0,AK Bjørgvin,Ungdom Kvinner,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,female - Ungdom Kvinner +69kg,Lillian Løkvik,0,40.0,0,0,47.5,0,0,40.0,47.5,87.5,0,AK Bjørgvin,Ungdom Kvinner,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,female - Junior Kvinner 58kg,Veronica Sørensen,0,62.5,0,0,77.5,0,0,62.5,77.5,140.0,0,AK Bjørgvin,Junior Kvinner,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,female - Junior Kvinner 69kg,Cecilie Sørensen,0,37.5,0,0,55.0,0,0,37.5,55.0,92.5,0,AK Bjørgvin,Junior Kvinner,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 77kg,Runar Farsund,0,27.5,0,0,35.0,0,0,27.5,35.0,62.5,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 77kg,Daniel Shanks,0,55.0,0,0,62.5,0,0,55.0,62.5,117.5,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 77kg,Roy Kenneth Salte,0,87.5,0,0,105.0,0,0,87.5,105.0,192.5,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 77kg,Kim Eirik Jonassen,0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 85kg,Vegar Farsund,0,85.0,0,0,107.5,0,0,85.0,107.5,192.5,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 85kg,Jon Peter Ueland,0,65.0,0,0,75.0,0,0,65.0,75.0,140.0,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 85kg,Svein Ove Fuglestad,0,70.0,0,0,82.5,0,0,70.0,82.5,152.5,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn 85kg,Per Gunnar Teigen,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn +85kg,Gustav Hovland,0,75.0,0,0,95.0,0,0,75.0,95.0,170.0,0,Dale IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn +85kg,Espen Rørstadbotnen,0,0,0,0,92.5,0,0,0.0,92.5,0.0,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Ungdom Menn +85kg,Kim Helge Moe,0,102.5,0,0,120.0,0,0,102.5,120.0,222.5,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Senior Menn 77kg,Ronny Matnisdal,0,115.0,0,0,142.5,0,0,115.0,142.5,257.5,0,Vigrestad IK,Senior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Senior Menn 77kg,Steinar Kvame,0,115.0,0,0,137.5,0,0,115.0,137.5,252.5,0,Tambarskjelvar IL,Senior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Senior Menn 85kg,Ørjan Østhus,0,142.5,0,0,165.0,0,0,142.5,165.0,307.5,0,Haugesund VK,Senior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Senior Menn 94kg,Odd Gunnar Røyseth,0,115.0,0,0,145.0,0,0,115.0,145.0,260.0,0,Tambarskjelvar IL,Senior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Senior Menn 105kg,Per Hordnes,0,125.0,0,0,160.0,0,0,125.0,160.0,285.0,0,AK Bjørgvin,Senior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Senior Menn 105kg,Børge Aadland,0,117.5,0,0,160.0,0,0,117.5,160.0,277.5,0,Tysvær VK,Senior Menn,Bergen
+AK Bjørgvin Vestlandsmesterskapet,2004-01-17,male - Senior Menn +105kg,Per Olav Dagsland,0,137.5,0,0,160.0,0,0,137.5,160.0,297.5,0,Haugesund VK,Senior Menn,Bergen

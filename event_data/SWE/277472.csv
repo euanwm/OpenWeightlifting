@@ -1,0 +1,66 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JSM 2026 Göteborg,2026-12-05,male -60kg,Arvid REINHOLD,58.06,57.0,-60.0,60.0,66.0,-70.0,70.0,60.0,70.0,130.0,13,Norrköpings AK
+JSM 2026 Göteborg,2026-12-05,male -60kg,Felix TOREGE,50.97,35.0,38.0,41.0,45.0,50.0,53.0,41.0,53.0,94.0,15,Örebro KK
+JSM 2026 Göteborg,2026-12-05,male -65kg,Tobias BROMAN,60.25,-68.0,68.0,74.0,-88.0,89.0,93.0,74.0,93.0,167.0,20,Sundbybergs TK
+JSM 2026 Göteborg,2026-12-05,male -65kg,Viggo TANNERSTEDT,64.22,70.0,-74.0,-75.0,90.0,94.0,-98.0,70.0,94.0,164.0,17,Kalmar AK
+JSM 2026 Göteborg,2026-12-05,male -65kg,Knut CALAIS,63.26,35.0,38.0,41.0,45.0,48.0,51.0,41.0,51.0,92.0,13,Örebro KK
+JSM 2026 Göteborg,2026-12-05,male -70kg,Albin VALRYGG,69.19,65.0,69.0,-72.0,88.0,92.0,97.0,69.0,97.0,166.0,18,Norrköpings AK
+JSM 2026 Göteborg,2026-12-05,male -70kg,Ebbe EDMUNDSSON,67.8,68.0,72.0,-75.0,82.0,86.0,88.0,72.0,88.0,160.0,14,Olofströms FK
+JSM 2026 Göteborg,2026-12-05,male -75kg,Samuel STENMARKER,73.34,-97.0,100.0,104.0,116.0,121.0,-126.0,104.0,121.0,225.0,17,Landskrona AK
+JSM 2026 Göteborg,2026-12-05,male -75kg,Milton KARLSSON,74.98,88.0,92.0,-96.0,108.0,113.0,-117.0,92.0,113.0,205.0,16,Borlänge AK
+JSM 2026 Göteborg,2026-12-05,male -75kg,Kevin MEESAI,72.48,80.0,84.0,88.0,102.0,106.0,109.0,88.0,109.0,197.0,15,Örebro City´s TK
+JSM 2026 Göteborg,2026-12-05,male -75kg,Boris BRÄNNBERG,72.93,82.0,87.0,-90.0,-100.0,-105.0,105.0,87.0,105.0,192.0,19,Luleå AK
+JSM 2026 Göteborg,2026-12-05,male -75kg,Leo SWANSON,73.64,80.0,85.0,-89.0,106.0,-113.0,-113.0,85.0,106.0,191.0,17,Vagnhallen AK
+JSM 2026 Göteborg,2026-12-05,male -75kg,Valdemar HEDERSTEDT,74.97,52.0,55.0,58.0,63.0,67.0,71.0,58.0,71.0,129.0,15,Atletakademin TK
+JSM 2026 Göteborg,2026-12-05,male -85kg,Vilgot LUTZ,75.41,-106.0,106.0,110.0,130.0,136.0,-140.0,110.0,136.0,246.0,20,Spårvägens TLK
+JSM 2026 Göteborg,2026-12-05,male -85kg,Axel MILLROTH,80.05,107.0,-111.0,-111.0,134.0,-140.0,-140.0,107.0,134.0,241.0,17,Upsala TK
+JSM 2026 Göteborg,2026-12-05,male -85kg,Ensio RAMQUIST,81.4,-92.0,93.0,96.0,115.0,119.0,123.0,96.0,123.0,219.0,15,Sörby BoIS
+JSM 2026 Göteborg,2026-12-05,male -85kg,Roman OLYNETS,77.05,92.0,96.0,100.0,113.0,118.0,-122.0,100.0,118.0,218.0,16,Spårvägens TLK
+JSM 2026 Göteborg,2026-12-05,male -85kg,Tor PERSSON,80.55,75.0,79.0,82.0,-107.0,107.0,111.0,82.0,111.0,193.0,17,HAK Greppet
+JSM 2026 Göteborg,2026-12-05,male -85kg,Evald SCHYGGE,77.95,76.0,82.0,-86.0,94.0,98.0,-102.0,82.0,98.0,180.0,14,Jönköpings AK
+JSM 2026 Göteborg,2026-12-05,male -85kg,Viktor KIRKEGAARD SVALENBERG,82.75,71.0,-76.0,80.0,86.0,91.0,-95.0,80.0,91.0,171.0,18,Landskrona AK
+JSM 2026 Göteborg,2026-12-05,male -85kg,Gustav LEIJONBORG,78.8,70.0,74.0,77.0,85.0,90.0,-93.0,77.0,90.0,167.0,17,Örebro KK
+JSM 2026 Göteborg,2026-12-05,male -95kg,Romeo VERGARA,91.65,112.0,117.0,121.0,146.0,153.0,-157.0,121.0,153.0,274.0,20,Falköpings AIK
+JSM 2026 Göteborg,2026-12-05,male -95kg,Simon LANG,89.32,111.0,117.0,122.0,141.0,-148.0,-148.0,122.0,141.0,263.0,19,HAK Greppet
+JSM 2026 Göteborg,2026-12-05,male -95kg,Alexander VAHLQUIST,89.05,70.0,73.0,75.0,90.0,94.0,-97.0,75.0,94.0,169.0,17,Sundbybergs TK
+JSM 2026 Göteborg,2026-12-05,male -95kg,Miles VAHLQUIST,93.81,42.0,45.0,48.0,50.0,53.0,56.0,48.0,56.0,104.0,15,Sundbybergs TK
+JSM 2026 Göteborg,2026-12-05,male -110kg,Malte SANDBERG,95.87,107.0,112.0,115.0,133.0,140.0,142.0,115.0,142.0,257.0,19,HAK Greppet
+JSM 2026 Göteborg,2026-12-05,male -110kg,Mahdi MUSAVI,99.31,-107.0,-107.0,107.0,135.0,141.0,-151.0,107.0,141.0,248.0,18,Jönköpings AK
+JSM 2026 Göteborg,2026-12-05,male -110kg,Arda ADMIS,97.15,101.0,108.0,-113.0,125.0,131.0,-140.0,108.0,131.0,239.0,19,Borlänge AK
+JSM 2026 Göteborg,2026-12-05,male -110kg,Matti KUHA,104.46,-95.0,100.0,-108.0,120.0,127.0,130.0,100.0,130.0,230.0,19,Vikmanshyttans AK
+JSM 2026 Göteborg,2026-12-05,male -110kg,Whilhelm KARLSSON,102.3,40.0,-45.0,-45.0,53.0,57.0,60.0,40.0,60.0,100.0,18,Örebro KK
+JSM 2026 Göteborg,2026-12-05,male +110kg,Ludwig HÖIJER,115.05,110.0,-114.0,-114.0,141.0,146.0,151.0,110.0,151.0,261.0,20,Sundbybergs TK
+JSM 2026 Göteborg,2026-12-05,male +110kg,Hugo SJÖDEN,117.65,102.0,107.0,115.0,-140.0,140.0,145.0,115.0,145.0,260.0,17,Borlänge AK
+JSM 2026 Göteborg,2026-12-05,female -49kg,Klara ADRIANSSON,43.94,30.0,32.0,35.0,40.0,43.0,45.0,35.0,45.0,80.0,12,Kalmar AK
+JSM 2026 Göteborg,2026-12-05,female -49kg,Hanna BJUR LEVANDER,40.33,25.0,30.0,-32.0,38.0,41.0,44.0,30.0,44.0,74.0,12,Norrköpings AK
+JSM 2026 Göteborg,2026-12-05,female -53kg,Azjargal JARGALSAIKHAN,51.64,61.0,63.0,65.0,75.0,-78.0,78.0,65.0,78.0,143.0,18,Sundbybergs TK
+JSM 2026 Göteborg,2026-12-05,female -53kg,Nomi LUNDIN,50.58,33.0,35.0,-37.0,-40.0,42.0,44.0,35.0,44.0,79.0,14,Växjö AK
+JSM 2026 Göteborg,2026-12-05,female -57kg,Wilma ARVIDSSON,54.1,60.0,62.0,65.0,80.0,83.0,85.0,65.0,85.0,150.0,15,Sörby BoIS
+JSM 2026 Göteborg,2026-12-05,female -57kg,Tuva MALTESKOG,53.77,55.0,57.0,60.0,66.0,70.0,74.0,60.0,74.0,134.0,15,Norrköpings AK
+JSM 2026 Göteborg,2026-12-05,female -57kg,Adelina KNÖÖS,55.45,53.0,55.0,57.0,62.0,65.0,68.0,57.0,68.0,125.0,17,Lugnet och Kristinegymnasiets IF
+JSM 2026 Göteborg,2026-12-05,female -57kg,Millicent JOHANNESSON WINTERQVIST,55.5,40.0,42.0,-45.0,50.0,-53.0,-53.0,42.0,50.0,92.0,20,Vagnhallen AK
+JSM 2026 Göteborg,2026-12-05,female -61kg,Ida HULTIN,59.15,-65.0,65.0,67.0,85.0,-87.0,-87.0,67.0,85.0,152.0,19,Kramforsalliansen
+JSM 2026 Göteborg,2026-12-05,female -61kg,Esmeralda KNÖÖS,60.22,61.0,63.0,65.0,74.0,77.0,-80.0,65.0,77.0,142.0,19,Lugnet och Kristinegymnasiets IF
+JSM 2026 Göteborg,2026-12-05,female -61kg,Olivia NILSSON BERGMANN,57.9,52.0,55.0,-56.0,-63.0,63.0,66.0,55.0,66.0,121.0,13,Mariestads AIF
+JSM 2026 Göteborg,2026-12-05,female -61kg,Molly DEWRANG,60.33,50.0,-53.0,-53.0,55.0,58.0,-60.0,50.0,58.0,108.0,18,Vagnhallen AK
+JSM 2026 Göteborg,2026-12-05,female -61kg,Agnes YJORD,59.81,43.0,-46.0,46.0,53.0,-56.0,-57.0,46.0,53.0,99.0,17,Landskrona AK
+JSM 2026 Göteborg,2026-12-05,female -61kg,Benji SVALENBERG,60.3,35.0,-40.0,-40.0,43.0,46.0,-50.0,35.0,46.0,81.0,16,Landskrona AK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Ester BURÉN,65.2,70.0,74.0,-78.0,86.0,90.0,93.0,74.0,93.0,167.0,18,Norrköpings AK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Selma DELVIN,63.97,53.0,57.0,60.0,75.0,79.0,-82.0,60.0,79.0,139.0,16,Norrköpings AK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Elisa DONNERHAG,67.9,57.0,-60.0,-61.0,66.0,69.0,-71.0,57.0,69.0,126.0,19,Landskrona AK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Ella ÖSTMAN,63.87,54.0,-58.0,-58.0,65.0,-68.0,-68.0,54.0,65.0,119.0,18,Borlänge AK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Majken RUTKVIST,66.45,49.0,51.0,-52.0,64.0,-66.0,-66.0,51.0,64.0,115.0,17,Lugnet och Kristinegymnasiets IF
+JSM 2026 Göteborg,2026-12-05,female -69kg,Wilma JONASSON,67.65,43.0,47.0,51.0,55.0,58.0,-60.0,51.0,58.0,109.0,16,Örebro KK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Meja DEWRANG,66.09,45.0,48.0,51.0,56.0,-59.0,-60.0,51.0,56.0,107.0,20,Vagnhallen AK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Molly Pettersson,66.78,40.0,43.0,-47.0,54.0,57.0,-60.0,43.0,57.0,100.0,17,Örebro KK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Rut CARLSON NYMAN,62.5,35.0,-38.0,38.0,43.0,47.0,-52.0,38.0,47.0,85.0,15,Örebro KK
+JSM 2026 Göteborg,2026-12-05,female -69kg,Emily JOHNSTON LÖNNBERG,68.21,-44.0,-45.0,-45.0,54.0,-56.0,56.0,0.0,56.0,0.0,17,Lugnet och Kristinegymnasiets IF
+JSM 2026 Göteborg,2026-12-05,female -77kg,Linnea EKSTRÖM,75.85,72.0,75.0,78.0,96.0,-101.0,-102.0,78.0,96.0,174.0,18,Örebro City´s TK
+JSM 2026 Göteborg,2026-12-05,female -77kg,Julia SPARELIUS,69.14,64.0,68.0,71.0,84.0,87.0,90.0,71.0,90.0,161.0,16,Norrköpings AK
+JSM 2026 Göteborg,2026-12-05,female -77kg,Tilly WERNSTRÖM,75.8,57.0,61.0,-64.0,73.0,-77.0,78.0,61.0,78.0,139.0,17,Visby AK
+JSM 2026 Göteborg,2026-12-05,female -77kg,Evelina NORDSTRÖM,70.08,50.0,54.0,57.0,70.0,73.0,-77.0,57.0,73.0,130.0,20,Stockholms AK
+JSM 2026 Göteborg,2026-12-05,female -86kg,Fanny KÖHLER,81.02,81.0,84.0,87.0,99.0,102.0,-105.0,87.0,102.0,189.0,20,Falköpings AIK
+JSM 2026 Göteborg,2026-12-05,female -86kg,Saga BREDMAR,84.57,-65.0,65.0,-70.0,78.0,82.0,85.0,65.0,85.0,150.0,19,Kalmar AK
+JSM 2026 Göteborg,2026-12-05,female -86kg,Wilma SPEGEL,77.33,42.0,45.0,-48.0,56.0,-59.0,59.0,45.0,59.0,104.0,17,HAK Greppet
+JSM 2026 Göteborg,2026-12-05,female -86kg,Astrid KARLSSON,79.14,38.0,40.0,-43.0,55.0,58.0,-60.0,40.0,58.0,98.0,18,Kalmar AK
+JSM 2026 Göteborg,2026-12-05,female +86kg,Elsa EICHHOLZER,88.56,71.0,76.0,-81.0,104.0,108.0,-112.0,76.0,108.0,184.0,17,HAK Greppet

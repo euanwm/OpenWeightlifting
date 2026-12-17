@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM hold 2023,2023-06-24,male,Tim Kring,76.5,135.0,138.0,-140.0,-164.0,164.0,-168.0,138.0,164.0,302.0,32,Alfa Omega
+DM hold 2023,2023-06-24,male,Jacob Alexander Panayotis Diakovasilis,101.6,140.0,145.0,-149.0,173.0,-179.0,179.0,145.0,179.0,324.0,26,Århus Atlet Klub
+DM hold 2023,2023-06-24,male,Omed Alam,82.4,125.0,130.0,133.0,150.0,157.0,-164.0,133.0,157.0,290.0,24,IK 99
+DM hold 2023,2023-06-24,male,Simon Kastbjerg Darville,98.9,130.0,135.0,140.0,150.0,160.0,165.0,140.0,165.0,305.0,29,Bagsværd VK
+DM hold 2023,2023-06-24,male,Anders Holm Meiltoft,88.8,118.0,123.0,126.0,150.0,155.0,160.0,126.0,160.0,286.0,31,Århus Atlet Klub
+DM hold 2023,2023-06-24,male,Tobias Spedtsberg,103.6,125.0,130.0,135.0,-165.0,165.0,-175.0,135.0,165.0,300.0,31,IK 99
+DM hold 2023,2023-06-24,male,Alexander Underwood,95.6,125.0,129.0,-131.0,152.0,156.0,-160.0,129.0,156.0,285.0,31,Alfa Omega
+DM hold 2023,2023-06-24,male,Janus Møller,87.4,108.0,112.0,116.0,145.0,150.0,155.0,116.0,155.0,271.0,31,Århus Atlet Klub
+DM hold 2023,2023-06-24,male,Andreas Panayotis,92.1,120.0,124.0,-127.0,145.0,-150.0,150.0,124.0,150.0,274.0,23,Århus Atlet Klub
+DM hold 2023,2023-06-24,male,Martin Minkwitz,120.6,130.0,-135.0,-140.0,160.0,-165.0,165.0,130.0,165.0,295.0,30,IK 99
+DM hold 2023,2023-06-24,male,Louis Strøier,87.5,113.0,-117.0,-117.0,143.0,-146.0,146.0,113.0,146.0,259.0,28,Alfa Omega
+DM hold 2023,2023-06-24,male,William Hichmann Madsen,81.0,108.0,112.0,115.0,132.0,-136.0,-136.0,115.0,132.0,247.0,15,IK 99
+DM hold 2023,2023-06-24,male,Sebastian Agersø,91.1,115.0,123.0,-128.0,137.0,-142.0,-145.0,123.0,137.0,260.0,25,Bagsværd VK
+DM hold 2023,2023-06-24,male,Gustav Jørgensen,94.5,110.0,-116.0,118.0,135.0,141.0,-146.0,118.0,141.0,259.0,25,Bagsværd VK
+DM hold 2023,2023-06-24,male,Natthawut Buasai Mikkelsen,105.7,-120.0,-120.0,120.0,145.0,150.0,-155.0,120.0,150.0,270.0,23,Bagsværd VK
+DM hold 2023,2023-06-24,male,Lasse Yassine Bräuner,83.1,110.0,-114.0,-115.0,130.0,-135.0,-0.0,110.0,130.0,240.0,28,AK Atlas
+DM hold 2023,2023-06-24,male,Niels Áki Mørk,64.8,88.0,91.0,94.0,105.0,111.0,-116.0,94.0,111.0,205.0,20,AK Atlas
+DM hold 2023,2023-06-24,male,Jonas Kehler,102.7,-116.0,116.0,-123.0,141.0,-146.0,146.0,116.0,146.0,262.0,29,Alfa Omega
+DM hold 2023,2023-06-24,male,Pól Hendrikur Andreasen,68.4,90.0,-93.0,93.0,110.0,-115.0,116.0,93.0,116.0,209.0,28,AK Atlas
+DM hold 2023,2023-06-24,male,Jacob Hansen,101.8,108.0,114.0,-118.0,135.0,141.0,-148.0,114.0,141.0,255.0,27,Sportshøjskolen
+DM hold 2023,2023-06-24,male,Mick Thimes Kristiansen,104.6,110.0,-115.0,-115.0,-140.0,140.0,-150.0,110.0,140.0,250.0,32,Sportshøjskolen
+DM hold 2023,2023-06-24,male,Marcus Bang,89.4,100.0,-105.0,-110.0,120.0,125.0,130.0,100.0,130.0,230.0,22,AK Atlas
+DM hold 2023,2023-06-24,male,Simon Hansen,98.5,90.0,100.0,108.0,125.0,132.0,-140.0,108.0,132.0,240.0,25,Sportshøjskolen
+DM hold 2023,2023-06-24,male,Rasmus Brøgger,80.1,85.0,92.0,-100.0,110.0,120.0,-0.0,92.0,120.0,212.0,21,Sportshøjskolen
+DM hold 2023,2023-06-24,female,Line Ravn Gude,70.5,-90.0,90.0,-95.0,115.0,120.0,-125.0,90.0,120.0,210.0,25,Århus Atlet Klub
+DM hold 2023,2023-06-24,female,Amalie Løvind,59.3,78.0,81.0,-84.0,100.0,105.0,-110.0,81.0,105.0,186.0,29,Ålholm IF
+DM hold 2023,2023-06-24,female,Katrine Bruhn,57.2,-77.0,77.0,80.0,95.0,97.0,-100.0,80.0,97.0,177.0,31,AK Atlas
+DM hold 2023,2023-06-24,female,Helena Isabell Zoffmann Rønnebæk,64.7,80.0,84.0,87.0,103.0,-108.0,-108.0,87.0,103.0,190.0,26,IK 99
+DM hold 2023,2023-06-24,female,Laura Vest Tolstrup,72.5,83.0,86.0,-89.0,110.0,-115.0,-115.0,86.0,110.0,196.0,25,Århus Atlet Klub
+DM hold 2023,2023-06-24,female,Sandra Høgfeldt Jensen,55.6,-72.0,72.0,75.0,85.0,87.0,89.0,75.0,89.0,164.0,29,AK Atlas
+DM hold 2023,2023-06-24,female,Veronika Storm,84.4,88.0,92.0,-95.0,107.0,111.0,114.0,92.0,114.0,206.0,24,AK Atlas
+DM hold 2023,2023-06-24,female,Josephine Rehl,62.7,70.0,-73.0,74.0,95.0,-99.0,100.0,74.0,100.0,174.0,21,AK Atlas
+DM hold 2023,2023-06-24,female,Diana Brogaard,54.1,65.0,-68.0,-68.0,85.0,88.0,-91.0,65.0,88.0,153.0,28,Århus Atlet Klub
+DM hold 2023,2023-06-24,female,Maiken Buch Christensen,71.8,81.0,-85.0,-85.0,90.0,95.0,-100.0,81.0,95.0,176.0,24,IK 99
+DM hold 2023,2023-06-24,female,Emilia Wodzka,62.7,77.0,-80.0,-80.0,85.0,-89.0,-89.0,77.0,85.0,162.0,28,Bagsværd VK
+DM hold 2023,2023-06-24,female,Maja Feil,75.2,76.0,79.0,82.0,92.0,96.0,-99.0,82.0,96.0,178.0,22,IK 99
+DM hold 2023,2023-06-24,female,Sofie Amalie Møller Laugesen,63.5,72.0,75.0,-77.0,84.0,87.0,-90.0,75.0,87.0,162.0,30,Århus Atlet Klub
+DM hold 2023,2023-06-24,female,Sandra Sørensen,66.6,75.0,-78.0,-78.0,91.0,-94.0,-94.0,75.0,91.0,166.0,22,AK Jyden
+DM hold 2023,2023-06-24,female,Mette Fasmila Pedersen,76.1,-78.0,78.0,81.0,95.0,-99.0,-100.0,81.0,95.0,176.0,30,IK 99
+DM hold 2023,2023-06-24,female,Arey Rakel Guðnadóttir,64.9,-71.0,71.0,-74.0,89.0,-92.0,-92.0,71.0,89.0,160.0,21,AK Jyden
+DM hold 2023,2023-06-24,female,Ida Caroline Mørck,54.6,59.0,62.0,65.0,78.0,-82.0,-84.0,65.0,78.0,143.0,16,Bagsværd VK
+DM hold 2023,2023-06-24,female,Line Burmølle Knudsen,58.9,65.0,-68.0,-68.0,82.0,85.0,-87.0,65.0,85.0,150.0,26,AK Jyden
+DM hold 2023,2023-06-24,female,Jessie Sarah Larsen,63.1,63.0,-66.0,-66.0,80.0,85.0,-89.0,63.0,85.0,148.0,24,Ålholm IF
+DM hold 2023,2023-06-24,female,Celine Lythje,67.9,-64.0,64.0,67.0,-82.0,82.0,-85.0,67.0,82.0,149.0,17,AK Jyden
+DM hold 2023,2023-06-24,female,Maya Bjørnvik,57.2,55.0,58.0,-60.0,68.0,-71.0,-71.0,58.0,68.0,126.0,20,Bagsværd VK
+DM hold 2023,2023-06-24,female,Ida Lodal,67.6,60.0,62.0,64.0,75.0,-80.0,-80.0,64.0,75.0,139.0,18,Ålholm IF
+DM hold 2023,2023-06-24,female,Simone von Linstow,55.1,55.0,58.0,-61.0,60.0,63.0,-66.0,58.0,63.0,121.0,29,Ålholm IF
+DM hold 2023,2023-06-24,female,Sørine Blinkenberg Rossing,75.4,-59.0,60.0,-65.0,-70.0,70.0,-75.0,60.0,70.0,130.0,26,Bagsværd VK

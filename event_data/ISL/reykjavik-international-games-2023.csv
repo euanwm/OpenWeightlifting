@@ -1,0 +1,21 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Reykjavik International Games,2023-01-29,female 59 kg,Heidi Kunelius,56.65,66.0,-69.0,-69.0,80.0,-83.0,-83.0,66.0,80.0,146.0,23,FIN,U23
+Reykjavik International Games,2023-01-29,female 59 kg,Asta Egilstoft Nielsen,58.7,-48.0,48.0,51.0,62.0,67.0,70.0,51.0,70.0,121.0,20,FRO,U20
+Reykjavik International Games,2023-01-29,female 71 kg,Úlfhildur Arna Unnarsdóttir,65.55,75.0,-80.0,82.0,98.0,101.0,103.0,82.0,103.0,185.0,18,ICE,U20
+Reykjavik International Games,2023-01-29,female 71 kg,Julia Jordanger Loen,65.6,80.0,-83.0,-83.0,99.0,102.0,-106.0,80.0,102.0,182.0,21,NOR,U23
+Reykjavik International Games,2023-01-29,female 71 kg,Maibrit Reynheim Petersen,70.35,76.0,79.0,82.0,96.0,99.0,-102.0,82.0,99.0,181.0,27,FRO,S
+Reykjavik International Games,2023-01-29,female 71 kg,Emilia Tiainen,69.2,76.0,-80.0,-80.0,98.0,101.0,-103.0,76.0,101.0,177.0,23,FIN,U23
+Reykjavik International Games,2023-01-29,female 71 kg,Melina Barhagh,67.0,64.0,-67.0,68.0,-89.0,89.0,93.0,68.0,93.0,161.0,28,DEN,S
+Reykjavik International Games,2023-01-29,female 76 kg,Melissa Schanche,72.7,80.0,83.0,-86.0,100.0,-104.0,-104.0,83.0,100.0,183.0,34,NOR,S
+Reykjavik International Games,2023-01-29,female 76 kg,Birta Líf Þórarinsdóttir,75.3,77.0,81.0,-83.0,98.0,-102.0,-102.0,81.0,98.0,179.0,21,ICE,U23
+Reykjavik International Games,2023-01-29,female 76 kg,Mette Pedersen,75.5,78.0,80.0,-83.0,90.0,94.0,97.0,80.0,97.0,177.0,30,DEN,S
+Reykjavik International Games,2023-01-29,male 67 kg,Niels Áki Mörk,64.5,88.0,-93.0,-93.0,105.0,110.0,-115.0,88.0,110.0,198.0,21,FRO,U23
+Reykjavik International Games,2023-01-29,male 81 kg,Daniel Ronnes,75.2,-113.0,113.0,116.0,145.0,-155.0,-156.0,116.0,145.0,261.0,32,NOR,S
+Reykjavik International Games,2023-01-29,male 81 kg,Lassi Kemppainen,79.7,90.0,93.0,-96.0,115.0,-119.0,120.0,93.0,120.0,213.0,23,FIN,U23
+Reykjavik International Games,2023-01-29,male 81 kg,Pól Andreasen,73.4,-87.0,87.0,92.0,110.0,115.0,-120.0,92.0,115.0,207.0,29,FRO,S
+Reykjavik International Games,2023-01-29,male 89 kg,Brynjar Logi Halldórsson,86.15,125.0,130.0,135.0,150.0,-161.0,-161.0,135.0,150.0,285.0,21,ICE,U23
+Reykjavik International Games,2023-01-29,male 89 kg,Thomas Strøier,88.65,125.0,-130.0,130.0,135.0,141.0,153.0,130.0,153.0,283.0,23,DEN,U23
+Reykjavik International Games,2023-01-29,male 89 kg,Louis Strøier,87.65,112.0,-116.0,-116.0,140.0,145.0,-150.0,112.0,145.0,257.0,23,DEN,U23
+Reykjavik International Games,2023-01-29,male 96 kg,Alex Daði Reynisson,92.9,115.0,-120.0,-120.0,148.0,155.0,-160.0,115.0,155.0,270.0,25,ICE,S
+Reykjavik International Games,2023-01-29,male 102 kg,Jesse Nykänen,99.8,137.0,141.0,-145.0,-168.0,168.0,174.0,141.0,174.0,315.0,27,FIN,S
+Reykjavik International Games,2023-01-29,male 109+ kg,Kim Eirik Tollefsen,114.75,145.0,-150.0,-155.0,-186.0,-186.0,186.0,145.0,186.0,331.0,34,NOR,S

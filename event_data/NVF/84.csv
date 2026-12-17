@@ -1,13 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn,Aaron Jensen Fauske,73,60,63,65,73,76,79,65,79,144
-Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn,Andreas Kvamsås Savland,73,48,50,52,53,55,-57,52,55,107
-Tambarskjelvar IL Seriestevne,2023-02-16,male - Veteran Menn over 65,Arne Larsen,89,51,55,60,70,75,0,60,75,135
-Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn,Erik Orasmäe,61,51,53,55,63,-66,-66,55,63,118
-Tambarskjelvar IL Seriestevne,2023-02-16,male - Veteran Menn over 40,Geir Grønnevik,96,-85,85,0,111,0,0,85,111,196
-Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn,Jonathan Gustavsen,89,63,65,-67,75,78,80,65,80,145
-Tambarskjelvar IL Seriestevne,2023-02-16,female - Ungdom Kvinner,Live Thune Vaulen,40,10,12,13,13,15,16,13,16,29
-Tambarskjelvar IL Seriestevne,2023-02-16,female - Ungdom Kvinner,Mariell Endestad Hellevang,71,57,-60,-60,67,70,73,57,73,130
-Tambarskjelvar IL Seriestevne,2023-02-16,female - Ungdom Kvinner,Nathalie Taigla Endestad,45,13,15,17,16,19,20,17,20,37
-Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn,Olai Aamot,73,58,61,-63,77,80,83,61,83,144
-Tambarskjelvar IL Seriestevne,2023-02-16,female - Ungdom Kvinner,Tina Sægrov,40,10,12,13,-13,15,16,13,16,29
-Tambarskjelvar IL Seriestevne,2023-02-16,female - Junior Kvinner,Trine Endestad Hellevang,76,65,68,-70,77,81,83,68,83,151
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn 73kg,Aaron Jensen Fauske,0,60,63,65,73,76,79,65,79,144,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn 73kg,Andreas Kvamsås Savland,0,48,50,52,53,55,-57,52,55,107,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,male - Veteran Menn over 65 89kg,Arne Larsen,0,51,55,60,70,75,0,60,75,135,0,Tambarskjelvar IL,Veteran Menn over 65,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn 61kg,Erik Orasmäe,0,51,53,55,63,-66,-66,55,63,118,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,male - Veteran Menn over 40 96kg,Geir Grønnevik,0,-85,85,0,111,0,0,85,111,196,0,Tambarskjelvar IL,Veteran Menn over 40,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn 89kg,Jonathan Gustavsen,0,63,65,-67,75,78,80,65,80,145,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,female - Ungdom Kvinner 40kg,Live Thune Vaulen,0,10,12,13,13,15,16,13,16,29,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,female - Ungdom Kvinner 71kg,Mariell Endestad Hellevang,0,57,-60,-60,67,70,73,57,73,130,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,female - Ungdom Kvinner 45kg,Nathalie Taigla Endestad,0,13,15,17,16,19,20,17,20,37,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,male - Ungdom Menn 73kg,Olai Aamot,0,58,61,-63,77,80,83,61,83,144,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,female - Ungdom Kvinner 40kg,Tina Sægrov,0,10,12,13,-13,15,16,13,16,29,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2023-02-16,female - Junior Kvinner 76kg,Trine Endestad Hellevang,0,65,68,-70,77,81,83,68,83,151,0,Tambarskjelvar IL,Junior Kvinner,Naustdal

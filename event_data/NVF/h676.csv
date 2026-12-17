@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 94kg,Ken Berge,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Larvik AK,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 94kg,Paul Richard Gjølme,0,75.0,0,0,95.0,0,0,75.0,95.0,170.0,0,Trondheim AK,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Junior Menn 94kg,Espen Espenes,0,92.5,0,0,120.0,0,0,92.5,120.0,212.5,0,T&IL National,Junior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M3 94kg,Tom Farsund,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Førde IL,Veteran Menn M3,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M4 94kg,Arne Grostad,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Nidelv IL,Veteran Menn M4,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M2 94kg,Trond Kvilhaug,0,95.0,0,0,125.0,0,0,95.0,125.0,220.0,0,Nidelv IL,Veteran Menn M2,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M3 94kg,Per Berger Olsen,0,95.0,0,0,125.0,0,0,95.0,125.0,220.0,0,T&IL National,Veteran Menn M3,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M6 94kg,Roald Bjerkholt,0,65.0,0,0,82.5,0,0,65.0,82.5,147.5,0,Larvik AK,Veteran Menn M6,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M5 105kg,Eskil Lian,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Trondheim AK,Veteran Menn M5,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M3 105kg,Oddmund Frafjord,0,95.0,0,0,122.5,0,0,95.0,122.5,217.5,0,Stavanger VK,Veteran Menn M3,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M1 105kg,Kjell Roger Engvik,0,95.0,0,0,110.0,0,0,95.0,110.0,205.0,0,Nidelv IL,Veteran Menn M1,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Junior Menn 105kg,Vegard Sletvold,0,87.5,0,0,110.0,0,0,87.5,110.0,197.5,0,Nidelv IL,Junior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M5 +105kg,Jan Nystrøm,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Trondheim AK,Veteran Menn M5,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,female - Ungdom Kvinner 48kg,Camilla Carlsen,0,42.5,0,0,50.0,0,0,42.5,50.0,92.5,0,AK Bjørgvin,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,female - Ungdom Kvinner 53kg,Anja-Evelin Jordalen,0,50.0,0,0,60.0,0,0,50.0,60.0,110.0,0,AK Bjørgvin,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,female - Junior Kvinner 53kg,Tine Rasmussen,0,45.0,0,0,55.0,0,0,45.0,55.0,100.0,0,T&IL National,Junior Kvinner,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,female - Junior Kvinner 58kg,Veronica Sørensen,0,62.5,0,0,75.0,0,0,62.5,75.0,137.5,0,AK Bjørgvin,Junior Kvinner,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,female - Senior Kvinner 63kg,Anita Kristoffersen,0,45.0,0,0,55.0,0,0,45.0,55.0,100.0,0,Stavanger VK,Senior Kvinner,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,female - Junior Kvinner 63kg,Lene Rasmussen,0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,0,T&IL National,Junior Kvinner,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,female - Senior Kvinner 63kg,Ruth Kasirye,0,57.5,0,0,67.5,0,0,57.5,67.5,125.0,0,Trondheim AK,Senior Kvinner,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,female - Ungdom Kvinner +69kg,Margrethe Schønhardt,0,40.0,0,0,52.5,0,0,40.0,52.5,92.5,0,AK Bjørgvin,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 94kg,Børge Aadland,0,120.0,0,0,167.5,0,0,120.0,167.5,287.5,0,Tysvær VK,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 94kg,Lars Vegard Jahnsen,0,127.5,0,0,160.0,0,0,127.5,160.0,287.5,0,Tønsberg-Kam.,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M4 94kg,Johan Thonerud,0,100.0,0,0,125.0,0,0,100.0,125.0,225.0,0,T&IL National,Veteran Menn M4,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 94kg,Richard Foyn Markeng,0,135.0,0,0,167.5,0,0,135.0,167.5,302.5,0,Tønsberg-Kam.,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M1 94kg,Tryggve Duun,0,110.0,0,0,132.5,0,0,110.0,132.5,242.5,0,Trondheim AK,Veteran Menn M1,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M1 94kg,Alexander Bahmanyar,0,120.0,0,0,150.0,0,0,120.0,150.0,270.0,0,T&IL National,Veteran Menn M1,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Junior Menn 94kg,Olav Johansen,0,115.0,0,0,130.0,0,0,115.0,130.0,245.0,0,Gjøvik AK,Junior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 94kg,Jarle Hammersvik,0,135.0,0,0,167.5,0,0,135.0,167.5,302.5,0,Haugesund VK,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M1 94kg,Ole Jakob Aas,0,110.0,0,0,137.5,0,0,110.0,137.5,247.5,0,T&IL National,Veteran Menn M1,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 105kg,Enrico Vassdal,0,135.0,0,0,165.0,0,0,135.0,165.0,300.0,0,Tønsberg-Kam.,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 105kg,Geir Grønnevik,0,142.5,0,0,180.0,0,0,142.5,180.0,322.5,0,Tambarskjelvar IL,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 105kg,Geir Johansen,0,127.5,0,0,165.0,0,0,127.5,165.0,292.5,0,T&IL National,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M1 +105kg,Terje Bjerke,0,125.0,0,0,150.0,0,0,125.0,150.0,275.0,0,T&IL National,Veteran Menn M1,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn 105kg,Erling Westgård,0,130.0,0,0,165.0,0,0,130.0,165.0,295.0,0,Nidelv IL,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn +105kg,Per Olav Dagsland,0,130.0,0,0,170.0,0,0,130.0,170.0,300.0,0,Haugesund VK,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Senior Menn +105kg,Stian Grimseth,0,175.0,0,0,200.0,0,0,175.0,200.0,375.0,0,Tambarskjelvar IL,Senior Menn,Vigrestad
+Vigrestad IK NM Senior / Veteran,2003-03-15,male - Veteran Menn M1 +105kg,Dag Rønnevik,0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,Haugesund VK,Veteran Menn M1,Vigrestad

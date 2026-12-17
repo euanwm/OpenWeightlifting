@@ -1,0 +1,44 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 2024 Stockholm II,2024-04-14,male -61kg,Casey CLAASEN,60.03,65.0,71.0,-76.0,90.0,96.0,103.0,71.0,103.0,174.0,34,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,male -67kg,Jesper ERIKSSON,65.77,83.0,86.0,88.0,107.0,-111.0,-111.0,88.0,107.0,195.0,34,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,male -73kg,Viktor ZETTERBERG,71.49,70.0,73.0,76.0,-95.0,95.0,100.0,76.0,100.0,176.0,33,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,male -73kg,Mats ROUPÉ,71.75,62.0,66.0,69.0,82.0,86.0,-90.0,69.0,86.0,155.0,49,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,male -81kg,Olof SVENSSON,73.65,-85.0,85.0,92.0,108.0,113.0,118.0,92.0,118.0,210.0,39,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,male -81kg,Gustav LARSSON,75.01,-45.0,45.0,47.0,70.0,75.0,76.0,47.0,76.0,123.0,28,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,male -81kg,August JÖNSSON,77.93,40.0,45.0,-51.0,60.0,-65.0,65.0,45.0,65.0,110.0,27,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,male -89kg,Albert KLEIN,83.69,105.0,110.0,115.0,135.0,140.0,0.0,115.0,140.0,255.0,26,Become an Athlete SS
+Serie 2 2024 Stockholm II,2024-04-14,male -89kg,Anders ERIKSSON,87.61,67.0,72.0,75.0,101.0,109.0,115.0,75.0,115.0,190.0,39,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,male -89kg,Daniel ENGMAN,85.25,74.0,-79.0,-81.0,94.0,97.0,101.0,74.0,101.0,175.0,41,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,male -89kg,Tuomas PYHÄJÄRVI,83.03,70.0,-74.0,75.0,-90.0,92.0,-96.0,75.0,92.0,167.0,49,Väsby AK
+Serie 2 2024 Stockholm II,2024-04-14,male -89kg,Per FORSLUND,83.35,38.0,41.0,43.0,48.0,54.0,-57.0,43.0,54.0,97.0,81,Väsby AK
+Serie 2 2024 Stockholm II,2024-04-14,male -96kg,Simon JUSTESEN,95.35,95.0,102.0,107.0,120.0,125.0,-130.0,107.0,125.0,232.0,33,Lagrets Lyftare AK
+Serie 2 2024 Stockholm II,2024-04-14,male -96kg,Samir UPPUGUNDURI,91.75,85.0,-90.0,-90.0,100.0,105.0,112.0,85.0,112.0,197.0,31,Become an Athlete SS
+Serie 2 2024 Stockholm II,2024-04-14,male -109kg,Gustaf AHNE,102.01,63.0,-68.0,-68.0,75.0,81.0,90.0,63.0,90.0,153.0,33,Become an Athlete SS
+Serie 2 2024 Stockholm II,2024-04-14,male +109kg,Björn MORÉN,111.4,-50.0,50.0,-55.0,-65.0,65.0,0.0,50.0,65.0,115.0,41,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -55kg,Nicole HARTWIG,53.27,-58.0,60.0,62.0,68.0,-70.0,70.0,62.0,70.0,132.0,30,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,female -59kg,Malin JAKOBSSON,57.07,47.0,-50.0,52.0,55.0,58.0,60.0,52.0,60.0,112.0,38,Lagrets Lyftare AK
+Serie 2 2024 Stockholm II,2024-04-14,female -59kg,Elin JUNSJÖ BJÄRKSTEDT,56.89,46.0,-48.0,50.0,55.0,57.0,-59.0,50.0,57.0,107.0,47,Lagrets Lyftare AK
+Serie 2 2024 Stockholm II,2024-04-14,female -64kg,Kitty THAI,62.17,60.0,-65.0,-65.0,78.0,82.0,-85.0,60.0,82.0,142.0,25,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -64kg,Helena NELSON,60.71,55.0,-57.0,57.0,70.0,-74.0,75.0,57.0,75.0,132.0,32,Become an Athlete SS
+Serie 2 2024 Stockholm II,2024-04-14,female -64kg,Angelika PÄRLHAMN,61.1,-53.0,-55.0,55.0,62.0,-65.0,65.0,55.0,65.0,120.0,29,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,female -64kg,Ankita KANJILAL,59.11,40.0,-45.0,45.0,55.0,-60.0,60.0,45.0,60.0,105.0,29,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -64kg,Nora WESTBERG,61.15,35.0,38.0,40.0,-50.0,50.0,54.0,40.0,54.0,94.0,29,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Elvira SÖDERBÄCK,70.81,70.0,-75.0,-75.0,-80.0,82.0,-86.0,70.0,82.0,152.0,30,Become an Athlete SS
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Lise PEDERSEN,69.25,58.0,-60.0,62.0,77.0,-80.0,82.0,62.0,82.0,144.0,44,Lagrets Lyftare AK
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Sara LUNDBERG,65.35,60.0,63.0,-67.0,75.0,-78.0,78.0,63.0,78.0,141.0,37,Lagrets Lyftare AK
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Justina LUNDBERG,65.83,58.0,60.0,-62.0,70.0,73.0,-75.0,60.0,73.0,133.0,31,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Mikaela URBOM,65.65,52.0,55.0,58.0,63.0,66.0,70.0,58.0,70.0,128.0,31,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Sumeia ASSENAI,69.55,50.0,53.0,-55.0,63.0,66.0,70.0,53.0,70.0,123.0,35,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Sara ELFSTRAND,67.15,50.0,53.0,56.0,63.0,-67.0,-69.0,56.0,63.0,119.0,33,Lagrets Lyftare AK
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Moa ERIKSSON TRANKELL,67.01,38.0,41.0,43.0,69.0,-72.0,73.0,43.0,73.0,116.0,27,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Elizaveta SIGOVA,65.89,30.0,33.0,36.0,40.0,45.0,50.0,36.0,50.0,86.0,36,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,female -71kg,Greta MONTÉN,69.13,28.0,30.0,-34.0,44.0,50.0,-53.0,30.0,50.0,80.0,29,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -76kg,Fanny SCHRIWER,74.81,50.0,53.0,-55.0,69.0,72.0,74.0,53.0,74.0,127.0,33,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,female -76kg,Sofia ERIKSSON,74.85,-50.0,50.0,-55.0,-70.0,70.0,-75.0,50.0,70.0,120.0,24,Become an Athlete SS
+Serie 2 2024 Stockholm II,2024-04-14,female -76kg,Emelie BÄCK,72.41,50.0,-55.0,-55.0,55.0,60.0,-63.0,50.0,60.0,110.0,27,Become an Athlete SS
+Serie 2 2024 Stockholm II,2024-04-14,female -76kg,Anna HEDLUND,73.87,35.0,37.0,39.0,50.0,53.0,55.0,39.0,55.0,94.0,38,Lagrets Lyftare AK
+Serie 2 2024 Stockholm II,2024-04-14,female -76kg,Anna LINDESTEN,73.33,30.0,35.0,38.0,44.0,49.0,-53.0,38.0,49.0,87.0,34,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -81kg,Fanny THOMSEN,78.91,43.0,45.0,48.0,55.0,58.0,-61.0,48.0,58.0,106.0,39,Rosenlunds AF
+Serie 2 2024 Stockholm II,2024-04-14,female -87kg,Lisa JOHANSSON,85.89,33.0,36.0,39.0,46.0,50.0,55.0,39.0,55.0,94.0,52,Lagrets Lyftare AK
+Serie 2 2024 Stockholm II,2024-04-14,female -87kg,Maria NYHOLM,82.43,28.0,31.0,-35.0,35.0,39.0,43.0,31.0,43.0,74.0,36,Hägerstens TK
+Serie 2 2024 Stockholm II,2024-04-14,female +87kg,Emma ENGDAHL,144.29,30.0,33.0,-35.0,40.0,-43.0,-43.0,33.0,40.0,73.0,34,Väsby AK

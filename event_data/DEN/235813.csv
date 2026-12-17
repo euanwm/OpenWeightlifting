@@ -1,0 +1,53 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Senior 2012,2012-02-25,male -56kg,Daniel Kristensen,49.0,50.0,60.0,66.0,72.0,-76.0,-76.0,66.0,72.0,138.0,14,Forum
+DM Senior 2012,2012-02-25,male -56kg,Mark Schmidt,44.4,41.0,44.0,-45.0,53.0,56.0,59.0,44.0,59.0,103.0,13,Forum
+DM Senior 2012,2012-02-25,male -62kg,Jacob Heiner Søndergaard,57.8,75.0,-80.0,-80.0,95.0,100.0,-105.0,75.0,100.0,175.0,27,VK Kono
+DM Senior 2012,2012-02-25,male -62kg,Rasmus Nissen,60.9,-65.0,65.0,-72.0,85.0,90.0,-92.0,65.0,90.0,155.0,22,AK Jyden
+DM Senior 2012,2012-02-25,male -69kg,David Havmand,67.2,75.0,80.0,82.0,101.0,106.0,-109.0,82.0,106.0,188.0,28,AK Gotha
+DM Senior 2012,2012-02-25,male -69kg,Rasmus Nørgaard Christiansen,68.8,73.0,78.0,81.0,103.0,-108.0,-110.0,81.0,103.0,184.0,36,Ålholm IF
+DM Senior 2012,2012-02-25,male -69kg,David Jensen,67.1,-77.0,77.0,-81.0,95.0,100.0,-105.0,77.0,100.0,177.0,16,AK Viking
+DM Senior 2012,2012-02-25,male -69kg,Christian Madsen,68.0,70.0,74.0,-78.0,95.0,100.0,-105.0,74.0,100.0,174.0,18,VK Kono
+DM Senior 2012,2012-02-25,male -69kg,Oliver Nissen,68.9,63.0,-67.0,67.0,81.0,85.0,-87.0,67.0,85.0,152.0,15,Ålholm IF
+DM Senior 2012,2012-02-25,male -69kg,Nicklas Jørgensen,67.7,75.0,-78.0,-78.0,-110.0,-110.0,-110.0,75.0,0.0,0.0,22,AK Jyden
+DM Senior 2012,2012-02-25,male -77kg,Tim Kring,75.8,116.0,121.0,125.0,140.0,143.0,-0.0,125.0,143.0,268.0,21,IK 99
+DM Senior 2012,2012-02-25,male -77kg,Mads Held,77.0,112.0,116.0,119.0,131.0,138.0,142.0,119.0,142.0,261.0,18,VK Kono
+DM Senior 2012,2012-02-25,male -77kg,Kris Suckow-Breum,73.4,90.0,95.0,100.0,116.0,121.0,125.0,100.0,125.0,225.0,16,AK Atlas
+DM Senior 2012,2012-02-25,male -77kg,Jeppe Hansen,75.2,83.0,90.0,92.0,112.0,120.0,123.0,92.0,123.0,215.0,24,Svendborg Atlet Club
+DM Senior 2012,2012-02-25,male -77kg,Jimmie Petersen,73.2,85.0,90.0,93.0,105.0,110.0,115.0,93.0,115.0,208.0,16,AK Viking
+DM Senior 2012,2012-02-25,male -85kg,Pietro Annuzzi,82.5,110.0,115.0,120.0,130.0,140.0,145.0,120.0,145.0,265.0,17,IK 99
+DM Senior 2012,2012-02-25,male -85kg,Joen Funder,84.8,110.0,115.0,-120.0,136.0,141.0,-146.0,115.0,141.0,256.0,24,Ålholm IF
+DM Senior 2012,2012-02-25,male -85kg,Kasper Egebo,83.2,-95.0,95.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,26,Sportshøjskolen
+DM Senior 2012,2012-02-25,male -85kg,Simon Strøyer,84.8,85.0,89.0,-94.0,110.0,115.0,120.0,89.0,120.0,209.0,24,IK 99
+DM Senior 2012,2012-02-25,male -85kg,Brian Møller Larsen,80.4,85.0,90.0,95.0,105.0,110.0,-113.0,95.0,110.0,205.0,24,Svendborg Styrke og Kettlebell
+DM Senior 2012,2012-02-25,male -85kg,Mads Thøgersø,82.0,90.0,-95.0,-95.0,110.0,-116.0,-121.0,90.0,110.0,200.0,27,Ringsted IF
+DM Senior 2012,2012-02-25,male -94           kg,Maciej Makinia,93.7,145.0,150.0,-153.0,170.0,175.0,-180.0,150.0,175.0,325.0,35,AK Atlas
+DM Senior 2012,2012-02-25,male -94           kg,Søren Wahlgren,93.7,-100.0,-100.0,100.0,130.0,135.0,140.0,100.0,140.0,240.0,33,VK Kono
+DM Senior 2012,2012-02-25,male -94           kg,Anders Lerche,91.6,95.0,99.0,104.0,115.0,118.0,123.0,104.0,123.0,227.0,23,Copenhagen BarBell Club
+DM Senior 2012,2012-02-25,male -94           kg,Anders Galaly,93.0,83.0,-87.0,-87.0,120.0,124.0,-130.0,83.0,124.0,207.0,24,AK Jyden
+DM Senior 2012,2012-02-25,male -94           kg,Thomas Andersen,88.8,85.0,90.0,-95.0,110.0,116.0,-120.0,90.0,116.0,206.0,25,Svendborg Atlet Club
+DM Senior 2012,2012-02-25,male -105          kg,Mikkel Andersen,100.5,135.0,140.0,-145.0,166.0,170.0,175.0,140.0,175.0,315.0,23,AK Viking
+DM Senior 2012,2012-02-25,male -105          kg,Jeppe Nørgaard,102.1,131.0,-136.0,-136.0,160.0,-170.0,-171.0,131.0,160.0,291.0,23,Sportshøjskolen
+DM Senior 2012,2012-02-25,male +105kg,Paw Møller,120.9,112.0,118.0,-125.0,140.0,146.0,152.0,118.0,152.0,270.0,21,Bagsværd VK
+DM Senior 2012,2012-02-25,male +105kg,Hans Bagge,105.4,-110.0,110.0,-115.0,140.0,146.0,152.0,110.0,152.0,262.0,18,Ålholm IF
+DM Senior 2012,2012-02-25,male +105kg,Jan Nissen,105.1,111.0,120.0,-0.0,120.0,130.0,140.0,120.0,140.0,260.0,38,Ålholm IF
+DM Senior 2012,2012-02-25,female -53           kg,Christina Trier Ejstrup,52.6,67.0,70.0,72.0,-80.0,80.0,84.0,72.0,84.0,156.0,26,IK 99
+DM Senior 2012,2012-02-25,female -53           kg,Marga Jørgensen,50.1,40.0,43.0,45.0,52.0,55.0,-57.0,45.0,55.0,100.0,56,Ringsted IF
+DM Senior 2012,2012-02-25,female -58           kg,Sara Ellegaard,55.4,47.0,-50.0,50.0,54.0,57.0,60.0,50.0,60.0,110.0,19,VK Kono
+DM Senior 2012,2012-02-25,female -58           kg,Line Jacobsen,55.6,42.0,45.0,47.0,55.0,59.0,-64.0,47.0,59.0,106.0,19,AK Jyden
+DM Senior 2012,2012-02-25,female -58           kg,Jessie Sarah Larsen,53.6,43.0,-46.0,-46.0,54.0,58.0,-61.0,43.0,58.0,101.0,13,Ålholm IF
+DM Senior 2012,2012-02-25,female -58           kg,Anine Jensen,56.7,32.0,35.0,-37.0,45.0,48.0,51.0,35.0,51.0,86.0,30,Ringsted IF
+DM Senior 2012,2012-02-25,female -63           kg,Mette Brynjolf Jepsen,61.9,57.0,59.0,61.0,69.0,73.0,76.0,61.0,76.0,137.0,41,Bagsværd VK
+DM Senior 2012,2012-02-25,female -63           kg,Mathilde Aagaard,61.9,48.0,52.0,55.0,60.0,-65.0,68.0,55.0,68.0,123.0,14,Bokseklubben Limfjord
+DM Senior 2012,2012-02-25,female -63           kg,Ine Andersson,61.5,48.0,-50.0,52.0,65.0,-70.0,-70.0,52.0,65.0,117.0,22,Sportshøjskolen
+DM Senior 2012,2012-02-25,female -69           kg,Sarah Hammelstrup,63.2,65.0,68.0,-70.0,77.0,-80.0,80.0,68.0,80.0,148.0,21,AK Atlas
+DM Senior 2012,2012-02-25,female -69           kg,Karina Hauge,66.9,62.0,66.0,-70.0,75.0,80.0,-83.0,66.0,80.0,146.0,23,IK 99
+DM Senior 2012,2012-02-25,female -69           kg,Maya Schrøder,65.2,35.0,40.0,43.0,54.0,57.0,-60.0,43.0,57.0,100.0,40,Ringsted IF
+DM Senior 2012,2012-02-25,female -69           kg,Minelle B. Jensen,65.9,37.0,40.0,42.0,55.0,-60.0,-60.0,42.0,55.0,97.0,32,Sportshøjskolen
+DM Senior 2012,2012-02-25,female -75           kg,Mette Louise Nielsen,72.0,-57.0,57.0,61.0,70.0,-75.0,-75.0,61.0,70.0,131.0,19,HG Vægtløftning/Styrkeløft
+DM Senior 2012,2012-02-25,female -75           kg,Pernille Sølund Wahlgren,73.3,48.0,51.0,54.0,70.0,75.0,-80.0,54.0,75.0,129.0,21,VK Kono
+DM Senior 2012,2012-02-25,female -75           kg,Julie Almsten,72.9,45.0,48.0,50.0,63.0,-68.0,68.0,50.0,68.0,118.0,24,VK Kono
+DM Senior 2012,2012-02-25,female +75kg,Catharina Grann,94.4,60.0,66.0,-68.0,75.0,-80.0,80.0,66.0,80.0,146.0,24,AK Atlas
+DM Senior 2012,2012-02-25,female +75kg,Sarah Troelsen Krarup,76.2,62.0,65.0,67.0,70.0,-75.0,-75.0,67.0,70.0,137.0,32,IK 99
+DM Senior 2012,2012-02-25,female +75kg,Lise Mogensen,79.7,55.0,-60.0,60.0,65.0,-70.0,-70.0,60.0,65.0,125.0,29,IK 99
+DM Senior 2012,2012-02-25,female +75kg,Kathrine Moestrup Kristensen,83.0,48.0,-51.0,52.0,67.0,-71.0,-75.0,52.0,67.0,119.0,24,Sportshøjskolen
+DM Senior 2012,2012-02-25,female +75kg,Pouline Gringer,76.7,33.0,35.0,-38.0,47.0,50.0,52.0,35.0,52.0,87.0,40,Ringsted IF

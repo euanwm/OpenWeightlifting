@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Leangen AK Seriestevne,2023-01-14,male - Veteran Menn over 35,Harald Hanslien,96,-105,-105,-105,125,-130,0,0.0,125,0.0
-Leangen AK Seriestevne,2023-01-14,female - Senior Kvinner,Live Wahl Gellein,76,65,67,-68,85,-87,87,67,87,154
-Leangen AK Seriestevne,2023-01-14,female - Junior Kvinner,Maiken Augdal,71,58,-60,-60,65,-67,67,58,67,125
-Leangen AK Seriestevne,2023-01-14,female - Senior Kvinner,Maria Johnsen Tilset,64,-60,-60,-60,75,-77,-78,0.0,75,0.0
-Leangen AK Seriestevne,2023-01-14,male - Senior Menn,Marius Lie Winger,102,80,85,90,100,107,115,90,115,205
-Leangen AK Seriestevne,2023-01-14,male - Senior Menn,Vegard Vikane,81,98,101,-105,115,-118,-118,101,115,216
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Leangen AK Seriestevne,2023-01-14,male - Veteran Menn over 35 96kg,Harald Hanslien,0,-105,-105,-105,125,-130,0,0.0,125,0.0,0,Leangen AK,Veteran Menn over 35,Crossfit Maxpuls
+Leangen AK Seriestevne,2023-01-14,female - Senior Kvinner 76kg,Live Wahl Gellein,0,65,67,-68,85,-87,87,67,87,154,0,Leangen AK,Senior Kvinner,Crossfit Maxpuls
+Leangen AK Seriestevne,2023-01-14,female - Junior Kvinner 71kg,Maiken Augdal,0,58,-60,-60,65,-67,67,58,67,125,0,Leangen AK,Junior Kvinner,Crossfit Maxpuls
+Leangen AK Seriestevne,2023-01-14,female - Senior Kvinner 64kg,Maria Johnsen Tilset,0,-60,-60,-60,75,-77,-78,0.0,75,0.0,0,Leangen AK,Senior Kvinner,Crossfit Maxpuls
+Leangen AK Seriestevne,2023-01-14,male - Senior Menn 102kg,Marius Lie Winger,0,80,85,90,100,107,115,90,115,205,0,Leangen AK,Senior Menn,Crossfit Maxpuls
+Leangen AK Seriestevne,2023-01-14,male - Senior Menn 81kg,Vegard Vikane,0,98,101,-105,115,-118,-118,101,115,216,0,Leangen AK,Senior Menn,Crossfit Maxpuls

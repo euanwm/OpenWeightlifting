@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 Vinslöv 2025,2025-01-25,male -55kg,August ÅSTRÖM,44.2,33.0,37.0,39.0,40.0,43.0,45.0,39.0,45.0,84.0,12,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -55kg,Charlie DAHLMAN,33.5,18.0,-21.0,21.0,25.0,27.0,29.0,21.0,29.0,50.0,12,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -61kg,Fabian PERSSON,55.1,18.0,20.0,22.0,24.0,25.0,-27.0,22.0,25.0,47.0,10,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -67kg,Ensio RAMQUIST,63.6,57.0,60.0,62.0,67.0,71.0,75.0,62.0,75.0,137.0,13,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -67kg,Adam PERSSON,64.8,40.0,45.0,48.0,55.0,60.0,-65.0,48.0,60.0,108.0,14,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -73kg,Ronald SANDERBERG,71.8,-55.0,57.0,60.0,70.0,75.0,-77.0,60.0,75.0,135.0,74,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -81kg,Henrik ARVIDSSON,79.7,90.0,95.0,100.0,110.0,116.0,-121.0,100.0,116.0,216.0,38,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -81kg,Jari TORIKKA,75.8,60.0,65.0,68.0,82.0,85.0,-0.0,68.0,85.0,153.0,64,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -81kg,Björn FALKLAND,78.6,75.0,80.0,-85.0,0.0,0.0,0.0,80.0,0.0,0.0,54,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -89kg,Benny PERSSON,88.3,93.0,98.0,101.0,120.0,128.0,133.0,101.0,133.0,234.0,48,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -89kg,Theo VERKEST,85.0,91.0,96.0,100.0,120.0,-126.0,-126.0,100.0,120.0,220.0,32,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -89kg,Arwid REGNÉR,83.3,33.0,37.0,-41.0,43.0,47.0,51.0,37.0,51.0,88.0,12,Malmö LK
+Serie 1 Vinslöv 2025,2025-01-25,male -89kg,Rewing ALDABAG,84.9,-60.0,-63.0,-65.0,83.0,92.0,-100.0,0.0,92.0,0.0,25,Malmö LK
+Serie 1 Vinslöv 2025,2025-01-25,male -96kg,Oliver PERSSON,94.1,118.0,125.0,-130.0,138.0,145.0,-150.0,125.0,145.0,270.0,17,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male -102kg,Mikael URKOM,96.5,70.0,75.0,82.0,90.0,95.0,101.0,82.0,101.0,183.0,37,Malmö LK
+Serie 1 Vinslöv 2025,2025-01-25,male -109kg,Rickard PERSSON,102.1,90.0,-95.0,96.0,110.0,115.0,118.0,96.0,118.0,214.0,53,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,male +109kg,Viktor BLIDNERT,112.9,50.0,60.0,70.0,80.0,90.0,100.0,70.0,100.0,170.0,39,Malmö LK
+Serie 1 Vinslöv 2025,2025-01-25,male +109kg,Carl-gunnar NILSSON,113.0,40.0,-45.0,-45.0,50.0,0.0,0.0,40.0,50.0,90.0,74,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -45kg,Malva DELKERTZ,39.4,30.0,32.0,-35.0,39.0,42.0,45.0,32.0,45.0,77.0,12,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -45kg,Vera DAHLMAN,32.5,13.0,15.0,17.0,14.0,15.0,17.0,17.0,17.0,34.0,9,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -49  kg,Elise ÅSTRÖM,46.1,-21.0,21.0,-23.0,30.0,32.0,34.0,21.0,34.0,55.0,9,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -55kg,Hanna SKÄRSTRAND,53.2,55.0,58.0,60.0,75.0,78.0,-81.0,60.0,78.0,138.0,39,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -55kg,Wilma ARVIDSSON,51.5,55.0,-59.0,-59.0,65.0,68.0,-72.0,55.0,68.0,123.0,13,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -55kg,Emma REGNÉR,53.0,35.0,37.0,-39.0,49.0,53.0,-55.0,37.0,53.0,90.0,47,Malmö LK
+Serie 1 Vinslöv 2025,2025-01-25,female -55kg,Nellie PERSSON,54.1,23.0,25.0,27.0,33.0,-35.0,-35.0,27.0,33.0,60.0,13,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -59kg,Anna TORSELD,58.4,63.0,-65.0,-65.0,78.0,-81.0,81.0,63.0,81.0,144.0,34,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -59kg,Greta ANDERSSON,57.1,43.0,47.0,-50.0,-52.0,54.0,-58.0,47.0,54.0,101.0,15,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -59kg,Miranda MALMBERG,56.0,40.0,42.0,45.0,48.0,-51.0,52.0,45.0,52.0,97.0,17,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -71kg,Johanna HANSSON,66.4,60.0,64.0,-67.0,80.0,84.0,-85.0,64.0,84.0,148.0,34,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -71kg,Margareta HAMMER,64.1,-57.0,57.0,-60.0,75.0,78.0,81.0,57.0,81.0,138.0,37,Sörby BoIS
+Serie 1 Vinslöv 2025,2025-01-25,female -76kg,Fransisca KERZSCHER SCHWENKE,75.7,-56.0,56.0,60.0,68.0,73.0,75.0,60.0,75.0,135.0,52,Malmö LK
+Serie 1 Vinslöv 2025,2025-01-25,female -76kg,Siri FOGELBERG,73.4,43.0,47.0,51.0,55.0,60.0,65.0,51.0,65.0,116.0,16,Sörby BoIS

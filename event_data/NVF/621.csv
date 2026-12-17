@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2024-03-27,female - Senior Kvinner,Herborg Nærland Skjerpe,71,52,-54,-54,71,73,-75,52,73,125
-Vigrestad IK Seriestevne,2024-03-27,male - Ungdom Menn,Kristian Ege,81,-80,-80,-80,90,-95,-95,0.0,90,0.0
-Vigrestad IK Seriestevne,2024-03-27,female - Ungdom Kvinner,Nora Kristine Haugland,59,35,-38,38,40,44,0,38,44,82
-Vigrestad IK Seriestevne,2024-03-27,male - Ungdom Menn,Sondre K. Friestad,81,-64,64,-66,75,77,79,64,79,143
-Vigrestad IK Seriestevne,2024-03-27,male - Senior Menn,Tord Gravdal,999,-114,-116,118,142,146,-150,118,146,264
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2024-03-27,female - Senior Kvinner 71kg,Herborg Nærland Skjerpe,0,52,-54,-54,71,73,-75,52,73,125,0,Vigrestad IK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-03-27,female - Ungdom Kvinner 59kg,Nora Kristine Haugland,0,35,-38,38,40,44,0,38,44,82,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-03-27,male - Senior Menn +109kg,Tord Gravdal,0,-114,-116,118,142,146,-150,118,146,264,0,Vigrestad IK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-03-27,male - Ungdom Menn 81kg,Kristian Ege,0,-80,-80,-80,90,-95,-95,0.0,90,0.0,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-03-27,male - Ungdom Menn 81kg,Sondre K. Friestad,0,-64,64,-66,75,77,79,64,79,143,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

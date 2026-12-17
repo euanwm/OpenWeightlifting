@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 94,Yannick Sautebin,91.2,115,120,-125,133,-136,0,120,133,253
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 79,Dylan Sautebin,74.75,93,97,102,120,125,-128,102,125,227
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 71,Grigory Baker,70.3,82,86,-89,103,-108,108,86,108,194
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 110,Emanuel Castelletto,101.25,96,100,104,115,120,125,104,125,229
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 65,Jonathan Court,61.65,71,73,-76,86,90,-94,73,90,163
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 88,Victor Viccaro,79.15,74,79,-83,102,107,-117,79,107,186
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 110,Laurent Hayez,101.35,80,85,-90,108,113,-117,85,113,198
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 88,Michael Stöckli,86.3,75,82,-86,100,-102,-102,82,100,182
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 79,Marco Pegas,77.4,75,-79,-80,90,92,-96,75,92,167
-2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 88,Damien Wirz,87.9,65,68,-71,88,91,96,68,96,164
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 94,Yannick Sautebin,91.2,115,120,-125,133,-136,0,120,133,253,38,HC TRAMELAN,1
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 79,Dylan Sautebin,74.75,93,97,102,120,125,-128,102,125,227,19,HC TRAMELAN,2
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 71,Grigory Baker,70.3,82,86,-89,103,-108,108,86,108,194,23,BARBELL CLUB BIENNE SEELAND,3
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 110,Emanuel Castelletto,101.25,96,100,104,115,120,125,104,125,229,36,BARBELL CLUB BIENNE SEELAND,4
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 65,Jonathan Court,61.65,71,73,-76,86,90,-94,73,90,163,34,B.O.G. BARBELL CLUB LANDERON,5
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 88,Victor Viccaro,79.15,74,79,-83,102,107,-117,79,107,186,30,BARBELL CLUB BIENNE SEELAND,6
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 110,Laurent Hayez,101.35,80,85,-90,108,113,-117,85,113,198,32,BARBELL CLUB BIENNE SEELAND,7
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 88,Michael Stöckli,86.3,75,82,-86,100,-102,-102,82,100,182,39,B.O.G. BARBELL CLUB LANDERON,8
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 79,Marco Pegas,77.4,75,-79,-80,90,92,-96,75,92,167,41,BARBELL CLUB BIENNE SEELAND,9
+2025/26 - R - Z2 - 3 - L1M,2026-03-28,male - M 88,Damien Wirz,87.9,65,68,-71,88,91,96,68,96,164,42,BARBELL CLUB BIENNE SEELAND,10

@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Helsingin kuukausikisat,2019-01-03,female 45,Nguyen Julia,45.0,26.0,0,0,28.0,0,0,26.0,28.0,54.0,15,Herakles,jv
+Helsingin kuukausikisat,2019-01-03,female 59,Leivo Marianna,57.5,60.0,0,0,72.0,0,0,60.0,72.0,132.0,24,Herakles,pk
+Helsingin kuukausikisat,2019-01-03,female 71,Bäckström Jannike,65.9,54.0,0,0,72.0,0,0,54.0,72.0,126.0,16,Herakles,pk
+Helsingin kuukausikisat,2019-01-03,female 71,Nordberg Katarina,70.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,32,Herakles,jv
+Helsingin kuukausikisat,2019-01-03,female 81,Ahola Ulla,79.0,55.0,0,0,75.0,0,0,55.0,75.0,130.0,35,HeTa,pk
+Helsingin kuukausikisat,2019-01-03,male 55,Mustonen Timo,35.3,27.0,0,0,32.0,0,0,27.0,32.0,59.0,12,Herakles,pk
+Helsingin kuukausikisat,2019-01-03,male 61,Kääriäinen Jesse,61.0,53.0,0,0,76.0,0,0,53.0,76.0,129.0,16,Herakles,pk
+Helsingin kuukausikisat,2019-01-03,male 61,Nguyen Son,58.8,30.0,0,0,40.0,0,0,30.0,40.0,70.0,14,Herakles,jv
+Helsingin kuukausikisat,2019-01-03,male 89,Tikkinen Marko,87.2,68.0,0,0,90.0,0,0,68.0,90.0,158.0,45,Herakles,pk
+Helsingin kuukausikisat,2019-01-03,male 96,Lohi Jouni,95.9,78.0,0,0,103.0,0,0,78.0,103.0,181.0,51,RoRe,pk
+Helsingin kuukausikisat,2019-01-03,male 102,Halttunen Oskari,98.5,90.0,0,0,110.0,0,0,90.0,110.0,200.0,39,Herakles,pk
+Helsingin kuukausikisat,2019-01-03,male 102,Vuorivirta Juha,101.7,57.0,0,0,73.0,0,0,57.0,73.0,130.0,66,Herakles,pk
+Helsingin kuukausikisat,2019-01-03,male 109,Seppälä Jani,108.2,68.0,0,0,82.0,0,0,68.0,82.0,150.0,43,PorPa,pk
+Helsingin kuukausikisat,2019-01-03,male 109,Kasanen Heikki,104.9,61.0,0,0,80.0,0,0,61.0,80.0,141.0,64,Bodonos,pk
+Helsingin kuukausikisat,2019-01-03,male 109+,Karjalainen Markku,110.2,60.0,0,0,80.0,0,0,60.0,80.0,140.0,55,Herakles,pk

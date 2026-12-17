@@ -1,0 +1,86 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM masters 2024,2024-03-02,male 35-39år  -67kg,Jesper Nordentoft Jespersen,65.7,-77.0,77.0,-80.0,-95.0,95.0,-98.0,77.0,95.0,172.0,36,AK Jyden
+DM masters 2024,2024-03-02,male 35-39år  -81kg,Kristian Walther,79.9,85.0,-90.0,95.0,95.0,105.0,-110.0,95.0,105.0,200.0,35,IK 99
+DM masters 2024,2024-03-02,male 35-39år  -89kg,Frederik Jakobsen,84.3,-102.0,102.0,-107.0,120.0,130.0,-140.0,102.0,130.0,232.0,38,Århus Atlet Klub
+DM masters 2024,2024-03-02,male 35-39år  -89kg,Lennert Schultz,86.2,73.0,-80.0,80.0,102.0,110.0,115.0,80.0,115.0,195.0,37,Alfa Omega
+DM masters 2024,2024-03-02,male 35-39år  -96kg,Mikkel Rosenløv Bondo,95.8,-84.0,-86.0,86.0,-117.0,-122.0,-0.0,86.0,0.0,0.0,38,Bagsværd VK
+DM masters 2024,2024-03-02,male 40-44år  -67kg,Silviu Calin,65.5,-70.0,70.0,-0.0,80.0,-100.0,-0.0,70.0,80.0,150.0,39,Alfa Omega
+DM masters 2024,2024-03-02,male 40-44år  -73kg,Ilya Radko,72.9,67.0,71.0,75.0,81.0,86.0,-88.0,75.0,86.0,161.0,43,Bagsværd VK
+DM masters 2024,2024-03-02,male 40-44år  -89kg,Alex Engell Thomsen,88.7,100.0,105.0,110.0,125.0,131.0,-135.0,110.0,131.0,241.0,40,HG Vægtløftning/Styrkeløft
+DM masters 2024,2024-03-02,male 40-44år  -89kg,Kristian Stokholm,87.9,85.0,90.0,93.0,105.0,110.0,-114.0,93.0,110.0,203.0,42,Ålholm IF
+DM masters 2024,2024-03-02,male 40-44år  -89kg,Lars Ottesen,86.3,-87.0,87.0,-91.0,112.0,117.0,-0.0,87.0,117.0,204.0,40,Alfa Omega
+DM masters 2024,2024-03-02,male 40-44år  -89kg,Martin Enemark,87.6,-82.0,-82.0,82.0,103.0,110.0,115.0,82.0,115.0,197.0,39,VK Kono
+DM masters 2024,2024-03-02,male 40-44år  -89kg,Christian Gjermstad,88.4,70.0,75.0,-80.0,86.0,-91.0,91.0,75.0,91.0,166.0,41,AK Viking
+DM masters 2024,2024-03-02,male 40-44år  -89kg,René Schultz Madsen,89.0,70.0,-75.0,75.0,90.0,-102.0,-0.0,75.0,90.0,165.0,41,VK Kono
+DM masters 2024,2024-03-02,male 40-44år  -89kg,Mads Engstrøm,88.3,67.0,-70.0,-70.0,75.0,-80.0,82.0,67.0,82.0,149.0,39,Århus Atlet Klub
+DM masters 2024,2024-03-02,male 40-44år  -96kg,Morten Salling Gudnitz,94.1,95.0,100.0,-107.0,-115.0,115.0,123.0,100.0,123.0,223.0,41,Ålholm IF
+DM masters 2024,2024-03-02,male 40-44år  -96kg,Stefan Daugaard Poulsen,92.7,55.0,58.0,-61.0,-75.0,75.0,-81.0,58.0,75.0,133.0,43,Århus Atlet Klub
+DM masters 2024,2024-03-02,male 40-44år  -109kg,Jacob Midtgaard,106.3,91.0,-96.0,-96.0,115.0,123.0,-130.0,91.0,123.0,214.0,39,VL365
+DM masters 2024,2024-03-02,male 45-49år  -73kg,Jonathan Bubalo,71.5,75.0,78.0,-82.0,97.0,-102.0,-102.0,78.0,97.0,175.0,47,IK 99
+DM masters 2024,2024-03-02,male 45-49år  -73kg,Jakob Frandsen,72.6,63.0,67.0,70.0,75.0,80.0,-86.0,70.0,80.0,150.0,47,Alfa Omega
+DM masters 2024,2024-03-02,male 45-49år  -81kg,Daniel Dokkedal,79.7,85.0,-90.0,90.0,-105.0,105.0,-110.0,90.0,105.0,195.0,48,Onshore WL Club
+DM masters 2024,2024-03-02,male 45-49år  -81kg,Søren Nissen,74.5,70.0,76.0,80.0,92.0,98.0,101.0,80.0,101.0,181.0,48,Alfa Omega
+DM masters 2024,2024-03-02,male 45-49år  -81kg,Morten Enevoldsen,79.7,64.0,68.0,-72.0,82.0,86.0,90.0,68.0,90.0,158.0,47,Bagsværd VK
+DM masters 2024,2024-03-02,male 45-49år  -96kg,Brian Nielsen,92.3,-70.0,70.0,73.0,-80.0,-80.0,80.0,73.0,80.0,153.0,44,AK Jyden
+DM masters 2024,2024-03-02,male 45-49år  -96kg,Thomas Øregaard,94.8,63.0,67.0,71.0,-76.0,-78.0,-78.0,71.0,0.0,0.0,48,Århus Atlet Klub
+DM masters 2024,2024-03-02,male 45-49år  -109kg,Lars Damgaard Knudsen,106.7,50.0,-55.0,55.0,65.0,71.0,-76.0,55.0,71.0,126.0,48,HG Vægtløftning/Styrkeløft
+DM masters 2024,2024-03-02,male 45-49år  +109kg,Jacob Jensen,119.5,95.0,-101.0,101.0,125.0,135.0,-142.0,101.0,135.0,236.0,45,VK 49
+DM masters 2024,2024-03-02,male 50-54år  -89kg,Ronni Bærentsen,86.7,91.0,95.0,97.0,115.0,120.0,125.0,97.0,125.0,222.0,49,AK Jyden
+DM masters 2024,2024-03-02,male 50-54år  -89kg,Jan Flaaris,84.8,45.0,-50.0,50.0,58.0,61.0,65.0,50.0,65.0,115.0,51,Alfa Omega
+DM masters 2024,2024-03-02,male 50-54år  -96kg,Henrik Schmidt-Lund,93.6,81.0,85.0,-89.0,105.0,-110.0,-111.0,85.0,105.0,190.0,50,Alfa Omega
+DM masters 2024,2024-03-02,male 50-54år  -96kg,Anders Richardt Møller Madsen,93.0,-62.0,66.0,68.0,92.0,100.0,-105.0,68.0,100.0,168.0,51,Alfa Omega
+DM masters 2024,2024-03-02,male 50-54år  -102kg,Alex Nielsen,96.7,73.0,-77.0,77.0,90.0,-95.0,97.0,77.0,97.0,174.0,53,Ålholm IF
+DM masters 2024,2024-03-02,male 50-54år  -102kg,Steffen Aarøe,99.7,66.0,-69.0,-69.0,86.0,-89.0,89.0,66.0,89.0,155.0,50,AK Jyden
+DM masters 2024,2024-03-02,male 55-59år  -67kg,Jan Toft,65.9,55.0,60.0,63.0,65.0,70.0,-73.0,63.0,70.0,133.0,54,Bagsværd VK
+DM masters 2024,2024-03-02,male 55-59år  -73kg,Lars Dreymann,72.1,54.0,56.0,58.0,-71.0,71.0,-74.0,58.0,71.0,129.0,55,AK Heros
+DM masters 2024,2024-03-02,male 55-59år  -89kg,Kent Rømer,87.3,73.0,78.0,82.0,85.0,95.0,-101.0,82.0,95.0,177.0,55,Ålholm IF
+DM masters 2024,2024-03-02,male 55-59år  -96kg,Claus Kappel,92.5,70.0,-74.0,-74.0,85.0,88.0,91.0,70.0,91.0,161.0,57,VK 49
+DM masters 2024,2024-03-02,male 55-59år  -96kg,Lars Kjærulf,91.9,65.0,-69.0,-70.0,-84.0,85.0,-94.0,65.0,85.0,150.0,56,Alfa Omega
+DM masters 2024,2024-03-02,male 60-64år  -73kg,Hans Henrik Jensen,70.7,37.0,41.0,-46.0,45.0,-51.0,51.0,41.0,51.0,92.0,63,AK Gotha
+DM masters 2024,2024-03-02,male 60-64år  -81kg,Hans Jørgensen,77.6,62.0,65.0,67.0,80.0,85.0,-89.0,67.0,85.0,152.0,63,Ålholm IF
+DM masters 2024,2024-03-02,male 60-64år  -81kg,Klaus Lambæk,79.6,58.0,-60.0,60.0,-68.0,68.0,72.0,60.0,72.0,132.0,62,Gladsaxe Crossfit
+DM masters 2024,2024-03-02,male 60-64år  -81kg,Michael Vinther,76.7,52.0,56.0,-60.0,67.0,-75.0,-75.0,56.0,67.0,123.0,64,AK Viking
+DM masters 2024,2024-03-02,male 60-64år  -81kg,Peter Ursus,80.2,-63.0,63.0,65.0,-80.0,-80.0,-80.0,65.0,0.0,0.0,62,AK Heros
+DM masters 2024,2024-03-02,male 60-64år  -96kg,Thomas Sandager,96.0,70.0,75.0,80.0,95.0,102.0,-105.0,80.0,102.0,182.0,61,HG Vægtløftning/Styrkeløft
+DM masters 2024,2024-03-02,male 60-64år  +109kg,Tom O. Jensen,109.5,70.0,-75.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,64,VK 49
+DM masters 2024,2024-03-02,male 70-74år  -81kg,Keld Petersen,79.3,35.0,40.0,42.0,45.0,50.0,-52.0,42.0,50.0,92.0,69,AK Teutonia
+DM masters 2024,2024-03-02,male 70-74år  -81kg,Michael Bræmer,80.9,-32.0,32.0,34.0,44.0,47.0,50.0,34.0,50.0,84.0,69,Alfa Omega
+DM masters 2024,2024-03-02,male 70-74år  -89kg,Niels Yde,88.6,-43.0,43.0,-47.0,40.0,45.0,-50.0,43.0,45.0,88.0,72,Alfa Omega
+DM masters 2024,2024-03-02,male 70-74år  -96kg,Jan Borgholt,90.8,-40.0,-45.0,45.0,-50.0,50.0,-55.0,45.0,50.0,95.0,71,Bagsværd VK
+DM masters 2024,2024-03-02,male 70-74år  -109kg,Jørgen Carstensen,104.0,32.0,34.0,-36.0,43.0,-46.0,-46.0,34.0,43.0,77.0,72,Alfa Omega
+DM masters 2024,2024-03-02,male 75-79år  -81kg,Erik Lennett,74.5,43.0,46.0,50.0,60.0,65.0,-70.0,50.0,65.0,115.0,74,Ringsted IF
+DM masters 2024,2024-03-02,male 80-84år  -89kg,Erling Johansen,81.4,50.0,55.0,-58.0,66.0,70.0,-73.0,55.0,70.0,125.0,79,HG Vægtløftning/Styrkeløft
+DM masters 2024,2024-03-02,male 85-89år  -89kg,Preben Bejlegård Petersen,82.8,30.0,33.0,35.0,38.0,43.0,45.0,35.0,45.0,80.0,84,Ringsted IF
+DM masters 2024,2024-03-02,female 35-39år  -55kg,Hadia Soria,53.0,50.0,54.0,-57.0,-62.0,62.0,67.0,54.0,67.0,121.0,39,Bagsværd VK
+DM masters 2024,2024-03-02,female 35-39år  -59kg,Kamilla Müller,58.6,44.0,47.0,-50.0,55.0,58.0,61.0,47.0,61.0,108.0,34,Alfa Omega
+DM masters 2024,2024-03-02,female 35-39år  -64kg,Lenny Crisostomo Thusholt,61.8,-52.0,52.0,-54.0,67.0,70.0,-72.0,52.0,70.0,122.0,35,VK Kono
+DM masters 2024,2024-03-02,female 35-39år  -64kg,Janany Jeyasingam,63.0,49.0,-53.0,-53.0,68.0,70.0,-73.0,49.0,70.0,119.0,37,AK Dan
+DM masters 2024,2024-03-02,female 35-39år  -71kg,Signe-Marie Bay Jensen,68.7,-55.0,-55.0,55.0,64.0,-68.0,70.0,55.0,70.0,125.0,38,Alfa Omega
+DM masters 2024,2024-03-02,female 35-39år  -71kg,Ida Maagaard,68.0,52.0,55.0,58.0,58.0,60.0,-62.0,58.0,60.0,118.0,39,Onshore WL Club
+DM masters 2024,2024-03-02,female 35-39år  -81kg,Thuy My Vu,81.0,-58.0,58.0,-61.0,70.0,-75.0,-77.0,58.0,70.0,128.0,35,VL365
+DM masters 2024,2024-03-02,female 40-44år  -55kg,Tina Himmelstrup Jensen,55.0,53.0,-56.0,56.0,70.0,73.0,75.0,56.0,75.0,131.0,40,Alfa Omega
+DM masters 2024,2024-03-02,female 40-44år  -59kg,Eline Thorn,58.7,53.0,56.0,-58.0,65.0,68.0,70.0,56.0,70.0,126.0,39,IK 99
+DM masters 2024,2024-03-02,female 40-44år  -64kg,Nina Babore Skyhøj,63.6,60.0,64.0,67.0,73.0,-76.0,76.0,67.0,76.0,143.0,39,Alfa Omega
+DM masters 2024,2024-03-02,female 40-44år  -64kg,Jenny Thers Rée,60.0,38.0,40.0,42.0,48.0,-50.0,50.0,42.0,50.0,92.0,43,Alfa Omega
+DM masters 2024,2024-03-02,female 40-44år  -71kg,Line Marie Daugaard Poulsen,66.7,34.0,37.0,-40.0,44.0,47.0,50.0,37.0,50.0,87.0,42,Århus Atlet Klub
+DM masters 2024,2024-03-02,female 40-44år  -76kg,Vinnie Davida Søndergaard,73.9,38.0,41.0,44.0,49.0,-53.0,56.0,44.0,56.0,100.0,43,Bagsværd VK
+DM masters 2024,2024-03-02,female 40-44år  -87kg,Louisa Simonsen,84.0,69.0,72.0,-74.0,88.0,91.0,-94.0,72.0,91.0,163.0,42,AK Jyden
+DM masters 2024,2024-03-02,female 40-44år  +87kg,Gitte Büchmann-Møller,87.4,55.0,58.0,61.0,-70.0,72.0,76.0,61.0,76.0,137.0,43,AK Heros
+DM masters 2024,2024-03-02,female 45-49år  -59kg,Kristina Hauge Smith Hansen,58.6,52.0,55.0,58.0,68.0,-71.0,-73.0,58.0,68.0,126.0,45,Alfa Omega
+DM masters 2024,2024-03-02,female 45-49år  -64kg,Sun Nicolaisen,61.2,50.0,-52.0,53.0,68.0,-71.0,-72.0,53.0,68.0,121.0,45,AK Thor
+DM masters 2024,2024-03-02,female 45-49år  -76kg,Sarah Møller,72.0,37.0,-40.0,-42.0,47.0,50.0,53.0,37.0,53.0,90.0,48,Alfa Omega
+DM masters 2024,2024-03-02,female 50-54år  -55kg,Rikke Jakobsen,50.6,49.0,51.0,51.0,59.0,62.0,63.0,51.0,63.0,114.0,49,Ålholm IF
+DM masters 2024,2024-03-02,female 50-54år  -59kg,Joana Ramos,56.0,26.0,28.0,30.0,35.0,38.0,-40.0,30.0,38.0,68.0,53,Alfa Omega
+DM masters 2024,2024-03-02,female 50-54år  -64kg,Line Bornemann,63.2,35.0,37.0,-40.0,45.0,48.0,-50.0,37.0,48.0,85.0,49,Alfa Omega
+DM masters 2024,2024-03-02,female 50-54år  -76kg,Ann Frank Andresen,75.5,41.0,44.0,-46.0,55.0,59.0,-61.0,44.0,59.0,103.0,50,Alfa Omega
+DM masters 2024,2024-03-02,female 50-54år  -87kg,Anne Weinreich,86.2,32.0,34.0,-36.0,44.0,-46.0,47.0,34.0,47.0,81.0,52,Bagsværd VK
+DM masters 2024,2024-03-02,female 50-54år  +87kg,Vivian Olesen,89.0,35.0,38.0,-41.0,40.0,44.0,-47.0,38.0,44.0,82.0,51,AK Gotha
+DM masters 2024,2024-03-02,female 55-59år  -59kg,Henriette Gilhøj,58.2,21.0,23.0,25.0,33.0,35.0,37.0,25.0,37.0,62.0,58,Bagsværd VK
+DM masters 2024,2024-03-02,female 55-59år  -64kg,Rikke Therese larsen,63.1,35.0,-37.0,38.0,47.0,49.0,51.0,38.0,51.0,89.0,54,AK Atlas
+DM masters 2024,2024-03-02,female 55-59år  -64kg,Lis Glasdam Jensen,64.0,35.0,-38.0,-40.0,46.0,50.0,-53.0,35.0,50.0,85.0,56,Alfa Omega
+DM masters 2024,2024-03-02,female 55-59år  -81kg,Henriette Davidsen,80.3,40.0,-42.0,42.0,45.0,48.0,51.0,42.0,51.0,93.0,56,Gladsaxe Crossfit
+DM masters 2024,2024-03-02,female 60-64år  -64kg,Amanda Obel Rosendahl,62.1,36.0,38.0,-40.0,50.0,52.0,54.0,38.0,54.0,92.0,61,AK Viking
+DM masters 2024,2024-03-02,female 60-64år  -81kg,Alice Darville,78.4,26.0,28.0,31.0,37.0,40.0,-44.0,31.0,40.0,71.0,60,Bagsværd VK
+DM masters 2024,2024-03-02,female 70-74år  -64kg,Kirsten Krebs Hansen,60.3,16.0,18.0,-19.0,19.0,22.0,-24.0,18.0,22.0,40.0,71,Alfa Omega
+DM masters 2024,2024-03-02,female 70-74år  -71kg,Kirsten Skyhøj,65.5,17.0,19.0,20.0,20.0,22.0,24.0,20.0,24.0,44.0,73,Alfa Omega
+DM masters 2024,2024-03-02,female 75-79år  -71kg,Anita Lorenz Lützhøft,65.3,12.0,14.0,15.0,14.0,17.0,-19.0,15.0,17.0,32.0,76,AK Viking

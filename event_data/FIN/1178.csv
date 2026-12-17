@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,female 45,Mikkola Veera,28.7,12.0,0,0,14.0,0,0,12.0,14.0,26.0,10,KuKi,jv
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,female 55,Mustonen Elli,54.2,53.0,0,0,75.0,0,0,53.0,75.0,128.0,33,JoPuPo,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,female 55,Kettunen Essi,53.75,50.0,0,0,70.0,0,0,50.0,70.0,120.0,24,JoPuPo,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,female 64,Kaskes Katariina,60.6,67.0,0,0,83.0,0,0,67.0,83.0,150.0,25,JoPuPo,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,female 81,Pietarinen Sanni,81.0,60.0,0,0,78.0,0,0,60.0,78.0,138.0,18,JoPuPo,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,female 81,Mikkonen Heli,76.9,43.0,0,0,62.0,0,0,43.0,62.0,105.0,32,KajKu,jv
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,female 87,Savolainen Saija,83.65,60.0,0,0,83.0,0,0,60.0,83.0,143.0,29,JoPuPo,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 61,Korpelainen Urpo,61.0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,64,JoPuPo,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 73,Lappalainen Toni,73.0,91.0,0,0,115.0,0,0,91.0,115.0,206.0,45,OP,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 81,Vallo Pekka,81.0,110.0,0,0,135.0,0,0,110.0,135.0,245.0,36,KajKu,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 81,Mikkola Tuomas,79.0,62.0,0,0,70.0,0,0,62.0,70.0,132.0,39,KuKi,jv
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 89,Pyykönen Raino,87.9,73.0,0,0,107.0,0,0,73.0,107.0,180.0,63,KajKu,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 89,Nissinen Aleksi,88.6,0.0,0,0,110.0,0,0,0.0,110.0,0.0,22,KajKu,jv
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 102,Mustonen Aatu,100.9,107.0,0,0,133.0,0,0,107.0,133.0,240.0,31,JoPuPo,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 102,Kähkönen Marko,100.4,95.0,0,0,110.0,0,0,95.0,110.0,205.0,44,KajKu,ks
+Kuhmon Kivan 40-vuotisjuhlakilpailut,2018-12-26,male 109+,Tesler Taneli,112.0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,28,KuKi,jv

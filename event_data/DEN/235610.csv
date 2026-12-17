@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM ungdom,2004-04-03,male,Lars Bojsen,81.0,102.5,0.0,0.0,120.0,0.0,0.0,102.5,120.0,222.5,16,VK 49
+DM ungdom,2004-04-03,male,Mark Lessel Nielsen,62.0,85.0,0.0,0.0,97.5,0.0,0.0,85.0,97.5,182.5,16,IK 99
+DM ungdom,2004-04-03,male,Christian Jensen,75.0,90.0,0.0,0.0,107.5,0.0,0.0,90.0,107.5,197.5,16,AK Jyden
+DM ungdom,2004-04-03,male,Mikkel Andersen,70.0,85.0,0.0,0.0,95.0,0.0,0.0,85.0,95.0,180.0,15,AK Viking
+DM ungdom,2004-04-03,male,Markus P Hansen,88.0,87.5,0.0,0.0,107.5,0.0,0.0,87.5,107.5,195.0,15,Bagsværd VK
+DM ungdom,2004-04-03,male,Kennie Dahlmann,52.0,62.5,0.0,0.0,77.5,0.0,0.0,62.5,77.5,140.0,15,Ringsted IF
+DM ungdom,2004-04-03,male,Nicolai Jørgensen,57.0,62.5,0.0,0.0,87.5,0.0,0.0,62.5,87.5,150.0,16,AK Atlas
+DM ungdom,2004-04-03,male,Jakob Ege Sørensen,75.0,72.5,0.0,0.0,87.5,0.0,0.0,72.5,87.5,160.0,15,Ålholm IF
+DM ungdom,2004-04-03,male,Kevin Simonsen,88.0,80.0,0.0,0.0,90.0,0.0,0.0,80.0,90.0,170.0,16,AK Viking
+DM ungdom,2004-04-03,male,Casper Rønhof,102.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,14,AK Viking
+DM ungdom,2004-04-03,male,Henrik Pedersen,96.0,80.0,0.0,0.0,90.0,0.0,0.0,80.0,90.0,170.0,16,VK 49
+DM ungdom,2004-04-03,male,Michael Andersen,67.0,62.5,0.0,0.0,75.0,0.0,0.0,62.5,75.0,137.5,16,AK Viking
+DM ungdom,2004-04-03,male,Mike Lund Olesen,58.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,16,VK 49
+DM ungdom,2004-04-03,male,Joen Funder,54.0,42.5,0.0,0.0,67.5,0.0,0.0,42.5,67.5,110.0,16,Ålholm IF
+DM ungdom,2004-04-03,male,Paw Møller,81.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,13,Lillerød Vægtløfter Klub
+DM ungdom,2004-04-03,male,Lasse Lessel Larsen,47.0,37.5,0.0,0.0,55.0,0.0,0.0,37.5,55.0,92.5,14,IK 99
+DM ungdom,2004-04-03,male,Kenneth Ullehus,59.0,45.0,0.0,0.0,62.5,0.0,0.0,45.0,62.5,107.5,14,AK Atlas
+DM ungdom,2004-04-03,male,Daniel Metzler,66.0,52.5,0.0,0.0,60.0,0.0,0.0,52.5,60.0,112.5,14,AK Viking
+DM ungdom,2004-04-03,male,Thomas Veste Aagaard,122.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,17,VK Kono
+DM ungdom,2004-04-03,male,Thomas Christensen,62.0,47.5,0.0,0.0,55.0,0.0,0.0,47.5,55.0,102.5,16,Bagsværd VK
+DM ungdom,2004-04-03,male,Karsten Bastberg,54.0,37.5,0.0,0.0,55.0,0.0,0.0,37.5,55.0,92.5,14,AK Viking
+DM ungdom,2004-04-03,male,Simon Hansen,53.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,15,Ålholm IF
+DM ungdom,2004-04-03,male,Thomas Jensen,77.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,16,AK Jyden
+DM ungdom,2004-04-03,male,Stefan Lykke,47.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,13,Lillerød Vægtløfter Klub
+DM ungdom,2004-04-03,male,Mark Lund Olesen,38.0,25.0,0.0,0.0,40.0,0.0,0.0,25.0,40.0,65.0,12,VK 49
+DM ungdom,2004-04-03,male,Jonas Glad,49.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,13,AK Viking
+DM ungdom,2004-04-03,male,Carsten Nyborg,81.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,14,AK Jyden
+DM ungdom,2004-04-03,male,Rasmus Cramer,68.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,13,Ålholm IF
+DM ungdom,2004-04-03,male,Nicolai Christiansen,72.0,35.0,0.0,0.0,57.4,0.0,0.0,35.0,57.4,92.4,14,Ålholm IF
+DM ungdom,2004-04-03,male,Jacob Hermann Olesen,77.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,15,Ålholm IF
+DM ungdom,2004-04-03,male,Patrick Suckow Breum,30.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,11,AK Atlas
+DM ungdom,2004-04-03,male,Michael Nyborg,76.0,42.5,0.0,0.0,50.0,0.0,0.0,42.5,50.0,92.5,12,AK Jyden
+DM ungdom,2004-04-03,male,Ramin Alam,92.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,13,Ålholm IF
+DM ungdom,2004-04-03,male,Nicolai Helsinghoff,56.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,13,VK 49
+DM ungdom,2004-04-03,male,Michael Sørensen,50.0,12.5,0.0,0.0,30.0,0.0,0.0,12.5,30.0,42.5,12,VK 49

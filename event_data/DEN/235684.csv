@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Ålholm Cup,2007-09-08,male -35kg,Tobiaz Feldt,32.9,16.0,18.0,-19.0,19.0,21.0,23.0,18.0,23.0,41.0,12,Trelleborgs ABK
+Ålholm Cup,2007-09-08,male -35kg,Phillipp-Tom Wende,32.3,10.0,13.0,-15.0,15.0,18.0,20.0,13.0,20.0,33.0,9,Herrnburger Athletenverein 77
+Ålholm Cup,2007-09-08,male -35kg,Thomas Søtorp Pedersen,34.3,-10.0,10.0,12.0,15.0,19.0,-20.0,12.0,19.0,31.0,11,Ringsted IF
+Ålholm Cup,2007-09-08,male -40kg,Oliver Nissen,39.1,20.0,25.0,30.0,30.0,35.0,-40.0,30.0,35.0,65.0,11,Ålholm IF
+Ålholm Cup,2007-09-08,male -40kg,Islam Al-Ramahi,39.5,23.0,25.0,27.0,32.0,35.0,-38.0,27.0,35.0,62.0,13,AK Viking
+Ålholm Cup,2007-09-08,male -40kg,Jacob Nielsen,36.7,6.0,8.0,-9.0,10.0,12.0,13.0,8.0,13.0,21.0,10,AK Atlas
+Ålholm Cup,2007-09-08,male -45kg,Kevin Grandt,44.0,25.0,27.0,31.0,32.0,-35.0,35.0,31.0,35.0,66.0,14,Ålholm IF
+Ålholm Cup,2007-09-08,male -45kg,Benjamin Peter Westbjerg,41.6,16.0,18.0,-19.0,22.0,24.0,26.0,18.0,26.0,44.0,12,Ålholm IF
+Ålholm Cup,2007-09-08,male -45kg,August Nielsen,45.0,-12.0,12.0,14.0,18.0,20.0,-22.0,14.0,20.0,34.0,9,Ålholm IF
+Ålholm Cup,2007-09-08,male -50kg,Mark Haugegaard Nielsen,45.6,17.0,21.0,-24.0,22.0,26.0,-30.0,21.0,26.0,47.0,12,Ålholm IF
+Ålholm Cup,2007-09-08,male -56           kg,Henrik Guldager Nielsen,55.8,-44.0,44.0,-46.0,65.0,68.0,69.0,44.0,69.0,113.0,14,Ringsted IF
+Ålholm Cup,2007-09-08,male -56           kg,Pietro Annuzzi,52.6,45.0,47.0,49.0,58.0,60.0,63.0,49.0,63.0,112.0,13,AK Atlas
+Ålholm Cup,2007-09-08,male -56           kg,Kasper Hansen,52.5,45.0,48.0,50.0,52.0,55.0,-58.0,50.0,55.0,105.0,12,AK Viking
+Ålholm Cup,2007-09-08,male -56           kg,Magnus Heegaard,54.5,35.0,37.0,41.0,47.0,50.0,52.0,41.0,52.0,93.0,13,Ålholm IF
+Ålholm Cup,2007-09-08,male -56           kg,Kasper Mikkelsen,53.7,24.0,26.0,28.0,30.0,32.0,35.0,28.0,35.0,63.0,13,AK Atlas
+Ålholm Cup,2007-09-08,male -56           kg,Simon Nielsen,50.9,-23.0,23.0,-24.0,28.0,30.0,33.0,23.0,33.0,56.0,13,AK Atlas
+Ålholm Cup,2007-09-08,male -56           kg,Gustav Pulz Jensen,50.4,22.0,24.0,26.0,30.0,-35.0,-35.0,26.0,30.0,56.0,12,Ringsted IF
+Ålholm Cup,2007-09-08,male -56           kg,Rudi Christensen,52.8,10.0,12.0,15.0,15.0,18.0,21.0,15.0,21.0,36.0,8,Ålholm IF
+Ålholm Cup,2007-09-08,male -62           kg,Anik Ghose,59.4,43.0,45.0,-50.0,52.0,55.0,58.0,45.0,58.0,103.0,12,AK Viking
+Ålholm Cup,2007-09-08,male -62           kg,Max Classen,60.2,-37.0,37.0,40.0,47.0,51.0,54.0,40.0,54.0,94.0,14,Herrnburger Athletenverein 77
+Ålholm Cup,2007-09-08,male -62           kg,Lasse M. Schaldemose,60.4,38.0,-42.0,-42.0,50.0,55.0,-57.0,38.0,55.0,93.0,14,Bagsværd VK
+Ålholm Cup,2007-09-08,male -62           kg,Andreas Dyberg,59.5,37.0,-40.0,40.0,49.0,-53.0,53.0,40.0,53.0,93.0,12,Trelleborgs ABK
+Ålholm Cup,2007-09-08,male -62           kg,Mikkel Mouritsen,60.7,35.0,38.0,-40.0,40.0,45.0,48.0,38.0,48.0,86.0,14,Ålholm IF
+Ålholm Cup,2007-09-08,male -62           kg,Lasse Bracker,59.5,32.0,35.0,-37.0,45.0,48.0,50.0,35.0,50.0,85.0,13,Herrnburger Athletenverein 77
+Ålholm Cup,2007-09-08,male -62           kg,Martin Brøns,59.3,-27.0,27.0,30.0,30.0,35.0,-40.0,30.0,35.0,65.0,15,AK Atlas
+Ålholm Cup,2007-09-08,male -62           kg,Mark Pedersen,58.9,19.0,21.0,23.0,25.0,-28.0,28.0,23.0,28.0,51.0,13,Ålholm IF
+Ålholm Cup,2007-09-08,male -69           kg,Oskar Svensson,67.8,78.0,83.0,86.0,105.0,110.0,-114.0,86.0,110.0,196.0,15,Trelleborgs ABK
+Ålholm Cup,2007-09-08,male -69           kg,Stefan Lykke,66.0,58.0,-63.0,63.0,80.0,85.0,-90.0,63.0,85.0,148.0,17,Bagsværd VK
+Ålholm Cup,2007-09-08,male -69           kg,Mads Held,65.9,50.0,-55.0,55.0,65.0,70.0,73.0,55.0,73.0,128.0,14,VK Kono
+Ålholm Cup,2007-09-08,male -69           kg,Lasse Elster Skovgaard,62.6,30.0,33.0,35.0,38.0,41.0,43.0,35.0,43.0,78.0,11,Ålholm IF
+Ålholm Cup,2007-09-08,male -69           kg,Phillip Thämlitz,66.8,-23.0,23.0,-25.0,35.0,38.0,-42.0,23.0,38.0,61.0,15,Herrnburger Athletenverein 77
+Ålholm Cup,2007-09-08,male -77           kg,Emil Svensson,74.4,75.0,81.0,86.0,100.0,107.0,112.0,86.0,112.0,198.0,16,Trelleborgs ABK
+Ålholm Cup,2007-09-08,male -77           kg,Felix Koop,75.7,63.0,67.0,70.0,80.0,85.0,87.0,70.0,87.0,157.0,15,Herrnburger Athletenverein 77
+Ålholm Cup,2007-09-08,male -77           kg,Fynn Eric Matzke,72.7,60.0,64.0,-66.0,78.0,83.0,86.0,64.0,86.0,150.0,15,Herrnburger Athletenverein 77
+Ålholm Cup,2007-09-08,male -77           kg,Frederik Nielsen,72.3,45.0,-50.0,50.0,57.0,61.0,63.0,50.0,63.0,113.0,15,Ålholm IF
+Ålholm Cup,2007-09-08,male -77           kg,Lars Refsgaard,72.4,34.0,-36.0,36.0,40.0,43.0,-47.0,36.0,43.0,79.0,14,AK Atlas
+Ålholm Cup,2007-09-08,male -77           kg,Peter Lerche,76.2,32.0,35.0,-40.0,38.0,40.0,43.0,35.0,43.0,78.0,12,AK Atlas
+Ålholm Cup,2007-09-08,male -77           kg,Anders Nielsen,76.4,20.0,27.0,-30.0,37.0,39.0,-43.0,27.0,39.0,66.0,14,Ålholm IF
+Ålholm Cup,2007-09-08,male -85           kg,Michael Jetter,83.6,65.0,-69.0,69.0,85.0,90.0,-92.0,69.0,90.0,159.0,16,Herrnburger Athletenverein 77
+Ålholm Cup,2007-09-08,male -85           kg,Mikkel Thomsen,82.5,58.0,-62.0,62.0,75.0,80.0,85.0,62.0,85.0,147.0,17,AK Dan
+Ålholm Cup,2007-09-08,male -85           kg,Klavs Bastberg,83.7,38.0,41.0,45.0,52.0,55.0,60.0,45.0,60.0,105.0,14,AK Viking
+Ålholm Cup,2007-09-08,male -85           kg,Mark Christensen,81.7,17.0,20.0,22.0,25.0,30.0,-35.0,22.0,30.0,52.0,14,Ålholm IF
+Ålholm Cup,2007-09-08,male -94kg,Hans Bagge,86.3,84.0,90.0,-94.0,107.0,112.0,-116.0,90.0,112.0,202.0,13,Ålholm IF
+Ålholm Cup,2007-09-08,male -94kg,Alexander Pettersson,86.7,50.0,54.0,57.0,65.0,70.0,73.0,57.0,73.0,130.0,17,Trelleborgs ABK
+Ålholm Cup,2007-09-08,male +105kg,Sascha Bantow,114.8,85.0,90.0,-93.0,120.0,-130.0,-130.0,90.0,120.0,210.0,18,Herrnburger Athletenverein 77
+Ålholm Cup,2007-09-08,male +105kg,Nicklas Andersen,114.0,60.0,65.0,-70.0,90.0,-95.0,95.0,65.0,95.0,160.0,14,Ringsted IF
+Ålholm Cup,2007-09-08,male +105kg,Jens Petersen,126.3,45.0,-50.0,-50.0,0.0,-0.0,-0.0,45.0,0.0,0.0,14,Bagsværd VK
+Ålholm Cup,2007-09-08,female -35kg,Helena Wende,29.5,8.0,10.0,12.0,10.0,13.0,-15.0,12.0,13.0,25.0,8,Herrnburger Athletenverein 77

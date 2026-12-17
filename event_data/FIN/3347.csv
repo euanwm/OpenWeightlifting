@@ -1,0 +1,13 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset Vihti (NuVo),2026-08-29,female 57,Hämäläinen Julia,55.55,45.0,0,0,60.0,0,0,45.0,60.0,105.0,15,TAK,ks
+Kansalliset Vihti (NuVo),2026-08-29,female 61,Uurtamo Nina,60.25,41.0,0,0,57.0,0,0,41.0,57.0,98.0,56,8000Urh,ks
+Kansalliset Vihti (NuVo),2026-08-29,female 77,Seppälä Silja,75.25,46.0,0,0,65.0,0,0,46.0,65.0,111.0,17,TAK,ks
+Kansalliset Vihti (NuVo),2026-08-29,female 77,Vesalainen Anne-Maria,75.25,30.0,0,0,39.0,0,0,30.0,39.0,69.0,62,NuVo,ks
+Kansalliset Vihti (NuVo),2026-08-29,female 86,Blommendahl Tuuli,80.45,26.0,0,0,34.0,0,0,26.0,34.0,60.0,64,8000Urh,ks
+Kansalliset Vihti (NuVo),2026-08-29,female 86+,Hagren Janette,103.15,65.0,0,0,86.0,0,0,65.0,86.0,151.0,24,TAK,ks
+Kansalliset Vihti (NuVo),2026-08-29,female 86+,Kokkonen Kirsi,88.95,33.0,0,0,43.0,0,0,33.0,43.0,76.0,54,8000Urh,ks
+Kansalliset Vihti (NuVo),2026-08-29,male 65,Huuskonen Jari,64.45,61.0,0,0,74.0,0,0,61.0,74.0,135.0,60,Herakles,ks
+Kansalliset Vihti (NuVo),2026-08-29,male 70,Helin Harri,66.45,50.0,0,0,70.0,0,0,50.0,70.0,120.0,62,NuVo,ks
+Kansalliset Vihti (NuVo),2026-08-29,male 75,Sippoin Tapio,73.85,28.0,0,0,29.0,0,0,28.0,29.0,57.0,58,Herakles,ks
+Kansalliset Vihti (NuVo),2026-08-29,male 85,Savolainen Jussi,83.55,90.0,0,0,120.0,0,0,90.0,120.0,210.0,42,ÄH,ks
+Kansalliset Vihti (NuVo),2026-08-29,male 95,Hurskainen Tuomas,93.95,60.0,0,0,75.0,0,0,60.0,75.0,135.0,49,NuVo,ks

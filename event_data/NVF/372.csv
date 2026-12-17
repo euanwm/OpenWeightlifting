@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne 5-kamp,2023-09-06,male - Ungdom Menn,Anders Lysø Slettvold,61,37,-41,41,55,60,-62,41,60,101
-Hitra VK Seriestevne 5-kamp,2023-09-06,female - Senior Kvinner,Line Svebak Berg,76,23,26,-28,33,36,38,26,38,64
-Hitra VK Seriestevne 5-kamp,2023-09-06,female - Ungdom Kvinner,Mathea Kvaale,55,27,30,-32,37,-42,42,30,42,72
-Hitra VK Seriestevne 5-kamp,2023-09-06,male - Junior Menn,Rasmus Heggvik Aune,81,95,98,100,115,0,0,100,115,215
-Hitra VK Seriestevne 5-kamp,2023-09-06,male - Senior Menn,Remy Heggvik Aune,89,113,115,117,150,153,-156,117,153,270
-Hitra VK Seriestevne 5-kamp,2023-09-06,male - Ungdom Menn,Rene Djupå,73,66,-68,68,80,-84,0,68,80,148
-Hitra VK Seriestevne 5-kamp,2023-09-06,male - Ungdom Menn,Roland Siska,55,38,-43,-43,53,57,-60,38,57,95
-Hitra VK Seriestevne 5-kamp,2023-09-06,female - Ungdom Kvinner,Sigrid Johanne Røvik,64,29,-31,31,39,42,45,31,45,76
-Hitra VK Seriestevne 5-kamp,2023-09-06,male - Ungdom Menn,Tomack Sand,67,66,-68,-68,80,85,88,66,88,154
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne 5-kamp,2023-09-06,male - Ungdom Menn 61kg,Anders Lysø Slettvold,0,37,-41,41,55,60,-62,41,60,101,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne 5-kamp,2023-09-06,female - Senior Kvinner 76kg,Line Svebak Berg,0,23,26,-28,33,36,38,26,38,64,0,Hitra VK,Senior Kvinner,Sandstad
+Hitra VK Seriestevne 5-kamp,2023-09-06,female - Ungdom Kvinner 55kg,Mathea Kvaale,0,27,30,-32,37,-42,42,30,42,72,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne 5-kamp,2023-09-06,male - Senior Menn 89kg,Remy Heggvik Aune,0,113,115,117,150,153,-156,117,153,270,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne 5-kamp,2023-09-06,male - Ungdom Menn 73kg,Rene Djupå,0,66,-68,68,80,-84,0,68,80,148,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne 5-kamp,2023-09-06,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,29,-31,31,39,42,45,31,45,76,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne 5-kamp,2023-09-06,male - Ungdom Menn 67kg,Tomack Sand,0,66,-68,-68,80,85,88,66,88,154,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne 5-kamp,2023-09-06,male - Junior Menn 81kg,Rasmus Heggvik Aune,0,95,98,100,115,0,0,100,115,215,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Seriestevne 5-kamp,2023-09-06,male - Ungdom Menn 55kg,Roland Siska,0,38,-43,-43,53,57,-60,38,57,95,0,Hitra VK,Ungdom Menn,Sandstad

@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2024 Vinslöv,2024-08-31,male -55kg,August ÅSTRÖM,44.7,30.0,33.0,35.0,38.0,41.0,44.0,35.0,44.0,79.0,11,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -55kg,Charlie DAHLMAN,33.1,18.0,20.0,22.0,24.0,26.0,28.0,22.0,28.0,50.0,11,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -61kg,Ensio RAMQUIST,57.6,49.0,52.0,54.0,60.0,63.0,65.0,54.0,65.0,119.0,12,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -61kg,Enzo PEDERSEN,56.2,49.0,51.0,53.0,59.0,-62.0,62.0,53.0,62.0,115.0,15,C4 KS
+Serie 3 2024 Vinslöv,2024-08-31,male -61kg,Tor ANDERSSON,60.2,42.0,45.0,47.0,50.0,54.0,-57.0,47.0,54.0,101.0,12,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -67kg,Adam PERSSON,62.7,40.0,43.0,46.0,48.0,51.0,53.0,46.0,53.0,99.0,13,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -73kg,Ronald SANDERBERG,72.1,55.0,60.0,-63.0,70.0,75.0,-77.0,60.0,75.0,135.0,73,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -81kg,Max ADERSJÖ,77.8,75.0,-80.0,80.0,105.0,-110.0,110.0,80.0,110.0,190.0,22,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -81kg,Arwid REGNÉR,75.8,33.0,36.0,-38.0,44.0,47.0,50.0,36.0,50.0,86.0,12,Malmö LK
+Serie 3 2024 Vinslöv,2024-08-31,male -89kg,Benny PERSSON,88.2,88.0,93.0,-98.0,110.0,115.0,121.0,93.0,121.0,214.0,47,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -96kg,Oliver PERSSON,89.4,115.0,120.0,-125.0,132.0,-140.0,141.0,120.0,141.0,261.0,17,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -96kg,Linus PERSSON,95.1,95.0,-100.0,100.0,120.0,135.0,145.0,100.0,145.0,245.0,19,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -102kg,Mikael URKOM,96.1,80.0,-85.0,-85.0,100.0,-105.0,-105.0,80.0,100.0,180.0,36,Malmö LK
+Serie 3 2024 Vinslöv,2024-08-31,male -109kg,Rickard PERSSON,103.6,85.0,-90.0,90.0,110.0,115.0,-120.0,90.0,115.0,205.0,53,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male -109kg,Rasmus JÖRGENSEN,107.3,65.0,70.0,75.0,105.0,110.0,-115.0,75.0,110.0,185.0,37,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male +109kg,Eddie FOGELBERG,115.0,95.0,100.0,105.0,125.0,135.0,140.0,105.0,140.0,245.0,18,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,male +109kg,Alexander MDIVANI,120.2,92.0,96.0,-100.0,122.0,126.0,-130.0,96.0,126.0,222.0,23,Malmö LK
+Serie 3 2024 Vinslöv,2024-08-31,female -45kg,Malva DELKERTZ,37.5,26.0,-28.0,29.0,36.0,38.0,-40.0,29.0,38.0,67.0,11,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -45kg,Elise ÅSTRÖM,43.7,16.0,18.0,20.0,25.0,27.0,30.0,20.0,30.0,50.0,9,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -45kg,Vera DAHLMAN,32.0,14.0,15.0,16.0,16.0,-17.0,18.0,16.0,18.0,34.0,9,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -45kg,Viola ROSENBÄCK,36.9,12.0,13.0,14.0,14.0,15.0,16.0,14.0,16.0,30.0,8,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -49  kg,Wilma ARVIDSSON,47.6,50.0,53.0,55.0,62.0,66.0,68.0,55.0,68.0,123.0,12,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -55kg,Hanna SKÄRSTRAND,54.2,54.0,-57.0,57.0,70.0,75.0,80.0,57.0,80.0,137.0,39,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -55kg,Sandra LUNDBERG,54.3,53.0,55.0,-57.0,70.0,-73.0,73.0,55.0,73.0,128.0,39,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -55kg,Detelina MARINOVA,53.4,40.0,44.0,-49.0,50.0,55.0,-60.0,44.0,55.0,99.0,23,Malmö LK
+Serie 3 2024 Vinslöv,2024-08-31,female -55kg,Lovisa HAMMER,51.8,20.0,23.0,-26.0,30.0,33.0,35.0,23.0,35.0,58.0,13,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -59kg,Miranda MALMBERG,56.8,41.0,43.0,-45.0,48.0,51.0,53.0,43.0,53.0,96.0,16,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -59kg,Greta ANDERSSON,56.7,33.0,-36.0,36.0,40.0,44.0,48.0,36.0,48.0,84.0,15,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -64kg,Margareta HAMMER,63.7,55.0,57.0,60.0,75.0,-78.0,78.0,60.0,78.0,138.0,37,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -71kg,Johanna HANSSON,66.9,55.0,57.0,60.0,75.0,80.0,84.0,60.0,84.0,144.0,33,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -71kg,Sofie ERIKSSON,68.1,53.0,57.0,-60.0,65.0,-68.0,69.0,57.0,69.0,126.0,20,Sörby BoIS
+Serie 3 2024 Vinslöv,2024-08-31,female -76kg,Fransisca KERZSCHER SCHWENKE,75.1,53.0,-55.0,55.0,62.0,68.0,-72.0,55.0,68.0,123.0,51,Malmö LK
+Serie 3 2024 Vinslöv,2024-08-31,female -81kg,Helene SVENSSON,76.1,60.0,-63.0,63.0,75.0,-80.0,-80.0,63.0,75.0,138.0,31,Sörby BoIS

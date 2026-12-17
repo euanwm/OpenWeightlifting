@@ -1,0 +1,44 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Ungdom Kvinner 58kg,Iselin Mehl Brekkhus,0,28.0,0,0,33.0,0,0,28.0,33.0,61.0,0,Vigrestad IK,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Ungdom Kvinner 75kg,Oda Marie Myklebust,0,43.0,0,0,61.0,0,0,43.0,61.0,104.0,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Ungdom Kvinner 53kg,Tiril Boge,0,60.0,0,0,66.0,0,0,60.0,66.0,126.0,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Ungdom Kvinner 69kg,Solveig Helene Smistad,0,64.0,0,0,81.0,0,0,64.0,81.0,145.0,0,Stavanger VK,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Junior Kvinner 90kg,Tiril Andrea Skeie Sætran,0,52.0,0,0,68.0,0,0,52.0,68.0,120.0,0,Haugesund VK,Junior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Junior Kvinner 48kg,Selina Fredsvik Hillestad,0,33.0,0,0,40.0,0,0,33.0,40.0,73.0,0,Haugesund VK,Junior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 63kg,Malin Alise Forberg,0,47.0,0,0,63.0,0,0,47.0,63.0,110.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 69kg,Ingeborg Bern Egeland,0,51.0,0,0,65.0,0,0,51.0,65.0,116.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 77kg,John Kenneth Olderbø,0,95.0,0,0,117.0,0,0,95.0,117.0,212.0,0,Stavanger VK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Junior Menn 85kg,Sigurd Kristoffer Notøy,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,AK Bjørgvin,Junior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Junior Menn 85kg,Alexander Apeland,0,65.0,0,0,95.0,0,0,65.0,95.0,160.0,0,Haugesund VK,Junior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Junior Menn 85kg,Izak Süssmann,0,102.0,0,0,123.0,0,0,102.0,123.0,225.0,0,Stavanger VK,Junior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 94kg,Edvin Eimstad Riisem,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Hillevåg AK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 85kg,Fabian Fosse,0,118.0,0,0,141.0,0,0,118.0,141.0,259.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 94kg,Jone Stornes,0,85.0,0,0,108.0,0,0,85.0,108.0,193.0,0,Vigrestad IK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 53kg,Sarah Hovden Øvsthus,0,77.0,0,0,95.0,0,0,77.0,95.0,172.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Junior Kvinner 69kg,Emma Hald,0,78.0,0,0,97.0,0,0,78.0,97.0,175.0,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 63kg,Tonje Boge,0,56.0,0,0,70.0,0,0,56.0,70.0,126.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 69kg,Lise Myklebust,0,53.0,0,0,75.0,0,0,53.0,75.0,128.0,0,Vigrestad IK,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 69kg,Iselin Hatlenes,0,70.0,0,0,81.0,0,0,70.0,81.0,151.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 75kg,Marianne Hasfjord,0,74.0,0,0,93.0,0,0,74.0,93.0,167.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 75kg,Ragnhild Sørensen,0,66.0,0,0,84.0,0,0,66.0,84.0,150.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Ungdom Menn 69kg,Aron Süssmann,0,80.0,0,0,90.0,0,0,80.0,90.0,170.0,0,Stavanger VK,Ungdom Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Ungdom Menn 77kg,Torgeir A. H. Bentsen,0,83.0,0,0,102.0,0,0,83.0,102.0,185.0,0,Stavanger VK,Ungdom Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Ungdom Menn 62kg,Marcus Bratli,0,90.0,0,0,110.0,0,0,90.0,110.0,200.0,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Junior Menn 77kg,Eskil Andersen,0,121.0,0,0,150.0,0,0,121.0,150.0,271.0,0,Stavanger VK,Junior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Ungdom Menn +94kg,Kristen Brosvik,0,93.0,0,0,120.0,0,0,93.0,120.0,213.0,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Junior Menn 69kg,Andreas Klinkenberg,0,75.0,0,0,93.0,0,0,75.0,93.0,168.0,0,Hillevåg AK,Junior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 69kg,Tommy Lervik,0,70.0,0,0,85.0,0,0,70.0,85.0,155.0,0,Haugesund VK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 94kg,Laurits Hamre,0,105.0,0,0,137.0,0,0,105.0,137.0,242.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 85kg,Håkon Lorentzen,0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 94kg,Kjetil Andre Storesund,0,75.0,0,0,90.0,0,0,75.0,90.0,165.0,0,Haugesund VK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 105kg,Kim Helge Moe,0,111.0,0,0,136.0,0,0,111.0,136.0,247.0,0,Vigrestad IK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn +105kg,Tord Gravdal,0,110.0,0,0,150.0,0,0,110.0,150.0,260.0,0,Vigrestad IK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn +105kg,Jon Peter Ueland,0,121.0,0,0,153.0,0,0,121.0,153.0,274.0,0,Vigrestad IK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Veteran Kvinner K1 69kg,Larisa Izumrudova,0,57.0,0,0,69.0,0,0,57.0,69.0,126.0,0,Vigrestad IK,Veteran Kvinner K1,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,female - Senior Kvinner 90kg,Venke Bergum,0,80.0,0,0,96.0,0,0,80.0,96.0,176.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Veteran Menn M2 85kg,Fredrik Enger,0,70.0,0,0,85.0,0,0,70.0,85.0,155.0,0,AK Bjørgvin,Veteran Menn M2,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 94kg,Lars Espedal,0,106.0,0,0,117.0,0,0,106.0,117.0,223.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Senior Menn 94kg,Gabriel Carvajal,0,97.0,0,0,127.0,0,0,97.0,127.0,224.0,0,Hitra VK,Senior Menn,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Veteran Menn M1 94kg,Øystein Sæten Hoff,0,84.0,0,0,110.0,0,0,84.0,110.0,194.0,0,AK Bjørgvin,Veteran Menn M1,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Veteran Menn M6 94kg,Vidar Sæland,0,82.0,0,0,111.0,0,0,82.0,111.0,193.0,0,Vigrestad IK,Veteran Menn M6,Bergenshallen
+AK Bjørgvin RM 5 kamp Sør-Vest NC2,2017-06-10,male - Veteran Menn M2 +105kg,Børge Aadland,0,115.0,0,0,168.0,0,0,115.0,168.0,283.0,0,AK Bjørgvin,Veteran Menn M2,Bergenshallen

@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,female 59,Harell Emmi,57.2,50.0,0,0,55.0,0,0,50.0,55.0,105.0,14,PuKa,pk
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,female 59,Mikkola Niina,59.0,30.0,0,0,44.0,0,0,30.0,44.0,74.0,38,PuKa,jv
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,female 64,Vuori Minna,60.2,40.0,0,0,53.0,0,0,40.0,53.0,93.0,45,PuKa,jv
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,female 71,Pohjaranta Jaana,65.3,65.0,0,0,74.0,0,0,65.0,74.0,139.0,25,PuKa,pk
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,female 87+,Aaltonen Susanna,91.3,63.0,0,0,80.0,0,0,63.0,80.0,143.0,22,PuKa,pk
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,male 55,Järvenpää Antti,35.0,36.0,0,0,43.0,0,0,36.0,43.0,79.0,11,PuKa,pk
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,male 81,Hautaniemi Rauli,77.5,63.0,0,0,80.0,0,0,63.0,80.0,143.0,41,PuKa,pk
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,male 81,Salminen Kai,74.5,42.0,0,0,48.0,0,0,42.0,48.0,90.0,0,PuKa,jv
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,male 109,Ojanen Jari,102.3,53.0,0,0,70.0,0,0,53.0,70.0,123.0,0,PuKa,jv
+Puntti-Karhujen pk-/jv-kilpailut,2019-11-30,male 109+,Janhunen Teemu,130.0,65.0,0,0,100.0,0,0,65.0,100.0,165.0,27,PuKa,pk

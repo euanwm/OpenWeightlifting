@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 33 kg,Xudoyqulova Ziyoda,0.0,28.0,32.0,34.0,35.0,40.0,-42.0,34.0,40.0,74.0,0,Kashkadarya,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 33 kg,Qadamboyeva Feruza,0.0,20.0,-22.0,-22.0,26.0,-30.0,-30.0,20.0,26.0,46.0,0,Khorezm,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 33 kg,Aralova Aziza,0.0,15.0,-16.0,-16.0,16.0,18.0,20.0,15.0,20.0,35.0,0,Surkhandarya,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 36 kg,Sharipova Amina,0.0,25.0,27.0,30.0,30.0,35.0,0.0,30.0,35.0,65.0,0,Khorezm,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 36 kg,Olimova Ruhshona,0.0,17.0,19.0,-21.0,25.0,-27.0,-27.0,19.0,25.0,44.0,0,Bukhara,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 40 kg,Botirova Jasmina,0.0,32.0,34.0,-36.0,38.0,-42.0,-42.0,34.0,38.0,72.0,0,Kashkadarya,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 49 kg,Ismailova Fazilat,0.0,50.0,54.0,-57.0,60.0,65.0,-67.0,54.0,65.0,119.0,0,Khorezm,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 49 kg,Fayzullayeva Dilnoza,0.0,35.0,38.0,-40.0,40.0,43.0,-45.0,38.0,43.0,81.0,0,Kashkadarya,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 49 kg,Hoshimova Sevinch,0.0,25.0,-28.0,30.0,30.0,35.0,-40.0,30.0,35.0,65.0,0,Fergana,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 59 kg,Rustamova Mashxura,0.0,-65.0,65.0,-67.0,81.0,85.0,87.0,65.0,87.0,152.0,0,Khorezm,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 59 kg,Dadamirzayeva Gulshoda,0.0,-60.0,60.0,65.0,77.0,-82.0,-85.0,65.0,77.0,142.0,0,Andijan,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 64 kg,Fayzullayeva Madina,0.0,58.0,63.0,-66.0,65.0,75.0,80.0,63.0,80.0,143.0,0,Surkhandarya,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,female 64 kg,Jumaboyeva Nilufar,0.0,20.0,25.0,28.0,30.0,35.0,38.0,28.0,38.0,66.0,0,Karakalpakstan,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 36 kg,Davletov Munisbek,0.0,42.0,45.0,47.0,56.0,59.0,62.0,47.0,62.0,109.0,0,Khorezm,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 36 kg,Sodiqjanov Omadbek,0.0,-45.0,45.0,-47.0,55.0,57.0,60.0,45.0,60.0,105.0,0,Namangan,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 36 kg,Ermatov Hayotbek,0.0,43.0,45.0,47.0,53.0,55.0,-58.0,47.0,55.0,102.0,0,Namangan,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 36 kg,Karimov Otabek,0.0,40.0,42.0,-44.0,50.0,53.0,-55.0,42.0,53.0,95.0,0,Tashkent City,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 36 kg,Yoqubov Boburmirzo,0.0,40.0,43.0,-45.0,50.0,-55.0,55.0,43.0,55.0,98.0,0,Jizzakh,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 40 kg,Ro'ziyev Jonibek,0.0,46.0,-51.0,51.0,58.0,61.0,-64.0,51.0,61.0,112.0,0,Surkhandarya,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 40 kg,Yusupov Aslbek,0.0,40.0,44.0,47.0,50.0,55.0,-58.0,47.0,55.0,102.0,0,Andijan,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 40 kg,Xujanazarov Sanjar,0.0,40.0,43.0,-45.0,48.0,52.0,-54.0,43.0,52.0,95.0,0,Kashkadarya,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 40 kg,Turdaliyev Muxammadshokir,0.0,40.0,43.0,-45.0,45.0,-50.0,0.0,43.0,45.0,88.0,0,University,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 44 kg,Xoshimov Mirkamal,0.0,59.0,63.0,66.0,76.0,81.0,-86.0,66.0,81.0,147.0,0,Tashkent Region,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 44 kg,Xaydarov Xikmatillo,0.0,53.0,-56.0,-57.0,63.0,-66.0,66.0,53.0,66.0,119.0,0,Samarkand,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 44 kg,Osmonov Alisher,0.0,47.0,50.0,-52.0,60.0,64.0,-66.0,50.0,64.0,114.0,0,University,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 49 kg,Ro'zmetov Diyorbek,0.0,72.0,76.0,-79.0,90.0,-99.0,-99.0,76.0,90.0,166.0,0,Khorezm,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 49 kg,Abdushukurov Xayitboy,0.0,60.0,63.0,-65.0,70.0,0.0,0.0,63.0,70.0,133.0,0,Tashkent Region,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 49 kg,Mirsobirov Miraziz,0.0,40.0,45.0,-47.0,45.0,50.0,55.0,45.0,55.0,100.0,0,Namangan,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 49 kg,To'lqinov To'lanboy,0.0,43.0,-47.0,-47.0,50.0,53.0,-57.0,43.0,53.0,96.0,0,Fergana,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 55 kg,Rustamov Aynazar,0.0,50.0,54.0,56.0,62.0,-65.0,65.0,56.0,65.0,121.0,0,Karakalpakstan,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 73 kg,Kenesbayev Begis,0.0,85.0,-91.0,91.0,105.0,-113.0,113.0,91.0,113.0,204.0,0,Karakalpakstan,Kichik o'smirlar
+2005 yilda tug'ilgan va undan kichik o'smirlar o'rtasida O'zbekiston chempionati,2019-10-04,male 81 kg,Salimjonov Qudrat,0.0,95.0,105.0,112.0,125.0,135.0,-145.0,112.0,135.0,247.0,0,Andijan,Kichik o'smirlar

@@ -1,10 +1,62 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn,Emil Røvik,61,40,44,-47,50,54,56,44,56,100
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 40,Jakob Ciljan Skjelbred,81,77,81,84,96,102,-107,84,102,186
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 50,Jonny Block,89,80,85,-87,95,100,-105,85,100,185
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 55,Jøran Herfjord,109,98,-103,-103,115,120,-123,98,120,218
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 80,Leif Hepsø,109,50,55,58,70,75,-78,58,75,133
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn,Lennart Hafsmo Vitsø,67,47,51,-53,59,63,65,51,65,116
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 35,Magnus German Hove,89,-100,-100,100,118,125,-135,100,125,225
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 40,Magnus Mikalsen,96,65,72,77,85,90,96,77,96,173
-Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 80,Reidar Vårvik,96,30,35,40,40,45,50,40,50,90
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 80 109kg,Leif Hepsø,0,50,55,58,70,75,-78,58,75,133,0,Namsos VK,Veteran Menn over 80,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 40 96kg,Magnus Mikalsen,0,65,72,77,85,90,96,77,96,173,0,Trondheim AK,Veteran Menn over 40,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 35 89kg,Magnus German Hove,0,-100,-100,100,118,125,-135,100,125,225,0,Trondheim AK,Veteran Menn over 35,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 50 89kg,Jonny Block,0,80,85,-87,95,100,-105,85,100,185,0,Nidelv IL,Veteran Menn over 50,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,98,-103,-103,115,120,-123,98,120,218,0,Hitra VK,Veteran Menn over 55,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 67kg,Lennart Hafsmo Vitsø,0,47,51,-53,59,63,65,51,65,116,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 80 96kg,Reidar Vårvik,0,30,35,40,40,45,50,40,50,90,0,Trondheim AK,Veteran Menn over 80,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 40 81kg,Jakob Ciljan Skjelbred,0,77,81,84,96,102,-107,84,102,186,0,Leangen AK,Veteran Menn over 40,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 61kg,Emil Røvik,0,40,44,-47,50,54,56,44,56,100,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 35 81kg,Renate Skagseth,0,36,38,40,50,55,-60,40,55,95,0,Tromsø AK,Veteran Kvinner over 35,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 40 87kg,Vibeke Aune,0,38,41,-44,60,65,-70,41,65,106,0,Tromsø AK,Veteran Kvinner over 40,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 35 71kg,Susann Skagseth,0,32,35,-38,42,45,-48,35,45,80,0,Tromsø AK,Veteran Kvinner over 35,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 45 87kg,Renate Overholdt,0,38,-40,40,50,53,55,40,55,95,0,Trondheim AK,Veteran Kvinner over 45,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 40 76kg,Hannah Ming Siu Vickers,0,40,-42,42,52,54,56,42,56,98,0,Tromsø AK,Veteran Kvinner over 40,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 50 71kg,Trude Nordengen-Røli,0,40,-42,-42,50,-55,55,40,55,95,0,Namsos VK,Veteran Kvinner over 50,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 45 81kg,Birgit Ryningen,0,40,45,-50,60,-65,65,45,65,110,0,Leangen AK,Veteran Kvinner over 45,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 87kg,Hedda Øverli,0,74,77,-80,94,97,-100,77,97,174,0,Tromsø AK,Junior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 40kg,Natali Siska,0,19,22,23,29,32,-33,23,32,55,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 71kg,Sigrid Johanne Røvik,0,45,-48,-48,54,56,58,45,58,103,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 45kg,Solveig Olsen,0,29,-32,-32,34,36,37,29,37,66,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 55kg,Vilma Kornelie Hetle,0,46,49,51,57,60,63,51,63,114,0,Trondheim AK,Ungdom Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 45kg,Anine Sofie Fritz Almås,0,18,20,21,26,28,30,21,30,51,0,Nidelv IL,Ungdom Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 40kg,Nora Marie Nordgård,0,13,16,18,17,20,22,18,22,40,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 55kg,Roland Siska,0,52,56,-58,68,72,-75,56,72,128,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 67kg,Anders Lysø Sletvold,0,52,55,57,67,70,73,57,73,130,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 49kg,Ole Ryningen Levoll,0,10,12,15,15,17,-20,15,17,32,0,Leangen AK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 61kg,Alexander Stormoen Bruun,0,-45,45,48,57,-59,59,48,59,107,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 67kg,Martin Christoffer Nordgård,0,45,49,-52,58,62,65,49,65,114,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 55kg,Naser Mohammed,0,21,24,27,30,-34,37,27,37,64,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 49kg,Steffen Svebak Mastad,0,17,20,22,24,-27,28,22,28,50,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 61kg,Kevin Moe-Akselsen,0,16,18,20,24,26,28,20,28,48,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 55kg,Casper Moe-Akselsen,0,-15,-15,-15,20,22,-24,0.0,22,0.0,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Junior Menn 73kg,Rasmus Heggvik Aune,0,90,93,95,115,-120,120,95,120,215,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 81kg,Sondre Elias Fredriksen,0,70,74,78,90,94,96,78,96,174,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Junior Menn 89kg,Teo Martinus Mork-Tøvik,0,113,117,121,-143,143,-150,121,143,264,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 81kg,Sindre Lysø Sletvold,0,32,36,40,43,-46,-46,40,43,83,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Junior Menn 73kg,Tomack Sand,0,86,-89,90,115,-120,-120,90,115,205,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Junior Menn 81kg,Rene A. Rand Djupå,0,84,87,-90,-100,100,-106,87,100,187,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 81kg,Yosef Hassan,0,40,-44,44,50,55,-57,44,55,99,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 59kg,Ronja Lenvik,0,74,-77,77,91,-94,-94,77,91,168,0,Hitra VK,Senior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 81kg,Vilde Elisabeth Davidsen,0,-66,66,70,87,90,92,70,92,162,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 71kg,Oda Nordhagen Vang,0,-63,63,-65,83,86,89,63,89,152,0,Trondheim AK,Senior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 87kg,Elise Lindberg,0,32,-34,34,45,48,51,34,51,85,0,Tromsø AK,Senior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 76kg,Pernille Kristoffersen,0,65,68,-70,86,-90,-90,68,86,154,0,Leangen AK,Senior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 71kg,Cecilie Tomassen,0,65,-70,-70,85,88,91,65,91,156,0,Leangen AK,Senior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 81kg,Julie Grini Holthe,0,75,80,-85,90,-95,-95,80,90,170,0,Leangen AK,Senior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 81kg,Maria Norvik,0,55,60,63,65,70,75,63,75,138,0,Leangen AK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 71kg,Ylva Jacobine Taug,0,60,65,68,85,90,-95,68,90,158,0,Aasgård FVK,Senior Kvinner,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 89kg,Remy Heggvik Aune,0,106,-109,-109,137,142,145,106,145,251,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 61kg,Kim Alexander Kvernø,0,88,-91,91,108,112,-116,91,112,203,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 89kg,Vegard Vikane,0,105,108,-112,120,125,130,108,130,238,0,Leangen AK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 81kg,Andreas Fernando Engebretsen,0,90,-95,95,135,-140,-140,95,135,230,0,Trondheim AK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 89kg,Ted Johansen,0,113,116,120,135,-140,140,120,140,260,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 89kg,Torbjørn Øverås,0,100,103,105,120,-125,-130,105,120,225,0,Trondheim AK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 96kg,Ragnar Dreier,0,-113,113,-117,125,130,-132,113,130,243,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 102kg,Hohint Yousif Wat,0,125,130,-135,165,-168,-168,130,165,295,0,Leangen AK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 81kg,Elijah Nhat Hoang,0,87,93,95,105,110,-117,95,110,205,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 81kg,Marius Haranes,0,97,-100,-102,124,-129,-133,97,124,221,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 81kg,Bengt William Bokn,0,65,70,-75,90,95,100,70,100,170,0,Trondheim AK,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 102kg,William Hjelde Stormoen,0,103,106,108,132,137,-140,108,137,245,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Landsdelsmesterskap,2025-01-19,male - Senior Menn 102kg,Sigurd Haug Korsvoll,0,100,105,0,140,0,0,105,140,245,0,Trondheim AK,Senior Menn,Tempebanen

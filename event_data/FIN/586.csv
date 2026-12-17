@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Raution jv-kilpailut,2016-05-30,male 56,Koski Sami,43.0,30.0,0,0,38.0,0,0,30.0,38.0,68.0,14,RK,jv
+Raution jv-kilpailut,2016-05-30,male 62,Parkkonen Pietu,57.2,21.0,0,0,31.0,0,0,21.0,31.0,52.0,14,RK,jv
+Raution jv-kilpailut,2016-05-30,male 77,Simonen Antti,76.2,80.0,0,0,95.0,0,0,80.0,95.0,175.0,35,RK,jv
+Raution jv-kilpailut,2016-05-30,male 94,Mäntylä Juha,92.5,77.0,0,0,95.0,0,0,77.0,95.0,172.0,50,RK,jv

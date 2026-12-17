@@ -1,4 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Nasjonalt stevne,2025-12-09,female - Veteran Kvinner over 40,Hannah Ming Siu Vickers,77,34,37,-40,50,53,-56,37,53,90
-Tromsø AK Nasjonalt stevne,2025-12-09,female - Veteran Kvinner over 40,Ragnhild Størseth Hakkebo,999,30,33,35,53,56,59,35,59,94
-Tromsø AK Nasjonalt stevne,2025-12-09,female - Veteran Kvinner over 45,Ingvild Bratterud,999,50,53,57,65,68,70,57,70,127
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Nasjonalt stevne,2025-12-09,female - Veteran Kvinner over 40 77kg,Hannah Ming Siu Vickers,0,34,37,-40,50,53,-56,37,53,90,0,Tromsø AK,Veteran Kvinner over 40,"Alfheim, Tromsø"
+Tromsø AK Nasjonalt stevne,2025-12-09,female - Veteran Kvinner over 40 +86kg,Ragnhild Størseth Hakkebo,0,30,33,35,53,56,59,35,59,94,0,Tromsø AK,Veteran Kvinner over 40,"Alfheim, Tromsø"
+Tromsø AK Nasjonalt stevne,2025-12-09,female - Veteran Kvinner over 45 +86kg,Ingvild Bratterud,0,50,53,57,65,68,70,57,70,127,0,Tromsø AK,Veteran Kvinner over 45,"Alfheim, Tromsø"
+Tromsø AK Nasjonalt stevne,2025-12-09,male - Veteran Menn over 55 65kg,Ståle Werner Eriksen,0,63,67,-70,-80,82,-85,67,82,149,0,Alta AK,Veteran Menn over 55,"Alfheim, Tromsø"
+Tromsø AK Nasjonalt stevne,2025-12-09,male - Senior Menn 94kg,Thomas Bye Nilsen,0,-78,78,-81,-101,101,105,78,105,183,0,Tromsø AK,Senior Menn,"Alfheim, Tromsø"
+Tromsø AK Nasjonalt stevne,2025-12-09,male - Senior Menn 79kg,Mael Manuel Bueno,0,80,84,-90,100,105,-107,84,105,189,0,Tromsø AK,Senior Menn,"Alfheim, Tromsø"
+Tromsø AK Nasjonalt stevne,2025-12-09,male - Senior Menn 110kg,Henrik Hasfjord,0,65,70,74,77,81,85,74,85,159,0,Tromsø AK,Senior Menn,"Alfheim, Tromsø"

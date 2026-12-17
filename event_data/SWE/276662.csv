@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2022 Stockholm,2022-09-04,male -55kg,Oliver VELLNER KRAFT,43.25,17.0,20.0,22.0,20.0,23.0,-26.0,22.0,23.0,45.0,10,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,male -96kg,Victor SUNDH,89.45,120.0,126.0,130.0,143.0,-150.0,-159.0,130.0,143.0,273.0,19,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,male -96kg,Adam MOHAMMADI,93.4,96.0,100.0,104.0,116.0,122.0,-126.0,104.0,122.0,226.0,42,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,male -96kg,Niklas ZETTERVALL,91.85,62.0,72.0,78.0,102.0,-106.0,108.0,78.0,108.0,186.0,35,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,male -96kg,Jonas LINDGREN,92.4,75.0,-80.0,-80.0,90.0,95.0,98.0,75.0,98.0,173.0,46,Nordic AK
+Serie 3 2022 Stockholm,2022-09-04,male -96kg,Niklas LINDEFELDT,91.2,50.0,55.0,58.0,70.0,75.0,-80.0,58.0,75.0,133.0,54,Nordic AK
+Serie 3 2022 Stockholm,2022-09-04,female -49  kg,Caroline LAGERBORG,46.35,45.0,-48.0,48.0,60.0,63.0,-64.0,48.0,63.0,111.0,36,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,female -55kg,Jenny RUNDGREN,50.85,-40.0,40.0,-43.0,57.0,-60.0,-60.0,40.0,57.0,97.0,45,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,female -71kg,Elsa ÖRNEBLAD,64.1,-60.0,60.0,64.0,70.0,75.0,77.0,64.0,77.0,141.0,17,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,female -71kg,Cecilia ENGVALL,68.7,40.0,42.0,44.0,58.0,60.0,62.0,44.0,62.0,106.0,57,Nordic AK
+Serie 3 2022 Stockholm,2022-09-04,female -76kg,Sofia BRAMSTEDT,73.2,50.0,53.0,57.0,60.0,65.0,70.0,57.0,70.0,127.0,31,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,female -76kg,Elsa LUNDIN,73.85,40.0,43.0,-46.0,55.0,60.0,-63.0,43.0,60.0,103.0,14,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,female -81kg,Leah HELLER,77.6,64.0,-67.0,68.0,80.0,83.0,85.0,68.0,85.0,153.0,14,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,female -87kg,Pia ALIFE,86.35,55.0,59.0,62.0,75.0,-79.0,82.0,62.0,82.0,144.0,35,Spårvägens TLK
+Serie 3 2022 Stockholm,2022-09-04,female +87kg,Justyna KALETKA,102.35,-41.0,41.0,44.0,53.0,56.0,60.0,44.0,60.0,104.0,33,Nordic AK

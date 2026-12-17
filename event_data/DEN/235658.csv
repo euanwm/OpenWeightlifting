@@ -1,0 +1,55 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Hans Jørgensen,78.6,-112.0,112.0,117.0,142.0,148.0,-152.0,117.0,148.0,265.0,45,Ålholm IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Peter Banke,91.2,105.0,112.0,-115.0,146.0,158.0,170.0,112.0,170.0,282.0,36,VK 49
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Ilkka Heikuksela,83.3,110.0,-113.0,113.0,-130.0,130.0,135.0,113.0,135.0,248.0,40,Andre
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Stefan Jakobsson,95.8,110.0,115.0,-118.0,135.0,142.0,145.0,115.0,145.0,260.0,57,Andre
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Ermin Javor,60.7,84.0,-89.0,91.0,103.0,107.0,-110.0,91.0,107.0,198.0,45,Norrköping AK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Mika Kostiainen,93.8,110.0,115.0,118.0,130.0,-135.0,-135.0,118.0,130.0,248.0,36,Andre
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Roland Giessing,108.9,113.0,118.0,-121.0,130.0,-136.0,137.0,118.0,137.0,255.0,39,AK Viking
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Jyrki Aurinen,84.1,-105.0,105.0,-110.0,-125.0,-125.0,125.0,105.0,125.0,230.0,40,Andre
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Rene Petersen,95.5,105.0,-112.0,-112.0,125.0,132.0,138.0,105.0,138.0,243.0,39,Ålholm IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Gunnar Zetterberg,70.8,89.0,-92.0,-92.0,115.0,120.0,-123.0,89.0,120.0,209.0,43,Andre
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Preben Krebs,95.2,95.0,100.0,105.0,120.0,127.0,130.0,105.0,130.0,235.0,54,AK Jyden
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Olov Hedman,92.7,95.0,-100.0,100.0,125.0,130.0,132.0,100.0,132.0,232.0,50,Borlänge AK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Peter K. Nielsen,96.2,90.0,100.0,105.0,120.0,126.0,130.0,105.0,130.0,235.0,45,Roskilde AK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Jan Jørgensen,91.6,80.0,85.0,90.0,110.0,117.0,125.0,90.0,125.0,215.0,45,VK Kono
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Nils Sandberg,83.8,-87.0,-90.0,90.0,115.0,-120.0,-120.0,90.0,115.0,205.0,53,Gävle KK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Bo Johansson,109.7,95.0,-101.0,-101.0,125.0,131.0,-135.0,95.0,131.0,226.0,42,Borlänge AK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Michael Knudsen,96.6,100.0,105.0,-110.0,110.0,-120.0,-0.0,105.0,110.0,215.0,38,IK 99
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Tapio Heino,74.7,-82.0,82.0,-87.0,-105.0,105.0,-110.0,82.0,105.0,187.0,55,Vilke
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Erling Johansen,80.0,80.0,85.0,-88.0,103.0,106.0,109.0,85.0,109.0,194.0,61,Bagsværd VK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Kim Jensen,91.1,90.0,95.0,-100.0,105.0,-110.0,-110.0,95.0,105.0,200.0,41,Ålholm IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Inge Fälth,87.2,80.0,83.0,-86.0,100.0,105.0,110.0,83.0,110.0,193.0,57,Jönköping AK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Ronald Sanderberg,68.8,72.0,-77.0,78.0,92.0,-95.0,-95.0,78.0,92.0,170.0,54,Sörby BOIS
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Leif Söderlind,100.0,86.0,92.0,-95.0,107.0,112.0,-115.0,92.0,112.0,204.0,44,Jönköping AK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Christian Bærensen,101.5,90.0,-96.0,-96.0,110.0,-113.0,115.0,90.0,115.0,205.0,57,AK Viking
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Peter Vintersborg,88.7,80.0,85.0,88.0,-100.0,103.0,106.0,88.0,106.0,194.0,64,HG Vægtløftning/Styrkeløft
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Carl-Gunnar Nilsson,84.4,-80.0,80.0,84.0,100.0,103.0,105.0,84.0,105.0,189.0,55,Sörby BOIS
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Steen Krogh Noisen,85.7,-82.0,82.0,86.0,100.0,-104.0,104.0,86.0,104.0,190.0,50,AK Jyden
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Bjørn Nielsen,110.7,87.0,91.0,94.0,102.0,108.0,112.0,94.0,112.0,206.0,46,Roskilde AK
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Bo Dokkedal,68.8,67.0,71.0,-73.0,83.0,87.0,90.0,71.0,90.0,161.0,56,VK 49
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Poul Erik Hansen,101.7,80.0,-84.0,84.0,100.0,-106.0,106.0,84.0,106.0,190.0,43,VK Kono
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Lars Bromose,88.8,75.0,-80.0,-80.0,100.0,-105.0,-105.0,75.0,100.0,175.0,46,Ålholm IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Preben Bejlegård Petersen,89.5,70.0,-75.0,-75.0,90.0,95.0,97.0,70.0,97.0,167.0,65,AK Gotha
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Ole Carstensen,85.0,-67.0,67.0,-71.0,87.0,92.0,95.0,67.0,95.0,162.0,62,VK Esbern Snare
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Preben Jensen,83.8,68.0,-72.0,72.0,80.0,85.0,88.0,72.0,88.0,160.0,48,VK 49
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Rene Hansen,92.0,71.0,72.0,73.0,81.0,83.0,-84.0,73.0,83.0,156.0,61,AK Viking
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Arne Norrback,61.2,50.0,54.0,-55.0,65.0,70.0,-72.0,54.0,70.0,124.0,67,Sandvik
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Gert Wagner Hansen,100.0,60.0,67.0,-72.0,80.0,86.0,91.0,67.0,91.0,158.0,47,AK Viking
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Finn Christensen,92.0,60.0,-65.0,65.0,80.0,85.0,87.0,65.0,87.0,152.0,68,AK Jyden
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Heinz Reimer,81.9,55.0,-60.0,-60.0,80.0,85.0,-90.0,55.0,85.0,140.0,59,AK Viking
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Edmund Christiansen,76.9,-55.0,55.0,60.0,75.0,-80.0,-80.0,60.0,75.0,135.0,58,VK Kono
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Rolf Sjölin,80.3,50.0,55.0,57.0,70.0,75.0,78.0,57.0,78.0,135.0,67,Sörby BOIS
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Maref Hassan Saleh,77.8,50.0,52.0,-59.0,75.0,80.0,-85.0,52.0,80.0,132.0,58,Ringsted IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Roald Bjerkholt,91.1,55.0,60.0,-65.0,70.0,-75.0,75.0,60.0,75.0,135.0,65,Larvik Atletklubb
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Bo Ahlin,128.1,57.0,63.0,66.0,66.0,74.0,-78.0,66.0,74.0,140.0,65,Eleiko Sport
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Roy Kerol,68.3,45.0,50.0,52.0,55.0,-60.0,-60.0,52.0,55.0,107.0,75,AK Jyden
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Flemming Sarup,80.5,43.0,46.0,-49.0,55.0,-60.0,-60.0,46.0,55.0,101.0,71,AK Dan
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Kurt Elfving,82.4,40.0,43.0,46.0,50.0,53.0,-56.0,46.0,53.0,99.0,71,Ringsted IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Tormod Jensen,70.1,35.0,-40.0,-40.0,40.0,43.0,-48.0,35.0,43.0,78.0,78,Larvik Atletklubb
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Timo Sirkka,70.3,50.0,-54.0,-54.0,-70.0,-70.0,-70.0,50.0,0.0,0.0,44,AK Heros
+Danske og Nordiske Veteranmesterskaber,2005-11-19,male,Johnny Larsen,84.0,-85.0,-85.0,-85.0,0.0,-0.0,-0.0,0.0,0.0,0.0,40,Ringsted IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,female,Mette Brynjolf Jepsen,61.7,55.0,59.0,63.0,75.0,80.0,-83.0,63.0,80.0,143.0,35,IK 99
+Danske og Nordiske Veteranmesterskaber,2005-11-19,female,Marga Jørgensen,51.3,44.0,-49.0,49.0,60.0,-64.0,-64.0,49.0,60.0,109.0,50,Ringsted IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,female,Lene Dorit Larsen,66.8,35.0,38.0,-40.0,48.0,50.0,53.0,38.0,53.0,91.0,50,Ringsted IF
+Danske og Nordiske Veteranmesterskaber,2005-11-19,female,Dorthe Salin Lauridsen,109.5,43.0,-46.0,46.0,55.0,60.0,-63.0,46.0,60.0,106.0,35,IK 99

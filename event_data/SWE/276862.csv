@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 4 2023 Borlänge,2023-09-30,male -55kg,Leonel KNÖÖS,30.7,14.0,15.0,16.0,-20.0,20.0,22.0,16.0,22.0,38.0,11,Lugnet och Kristinegymnasiets IF
+Serie 4 2023 Borlänge,2023-09-30,male -67kg,Milton KARLSSON,63.5,50.0,53.0,56.0,-60.0,61.0,64.0,56.0,64.0,120.0,12,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,male -73kg,Jonathan PERSSON,68.45,85.0,90.0,94.0,115.0,120.0,127.0,94.0,127.0,221.0,26,Falu AK
+Serie 4 2023 Borlänge,2023-09-30,male -73kg,Alwin SCHUSTER,68.45,54.0,-57.0,57.0,70.0,75.0,-77.0,57.0,75.0,132.0,16,Allmänna SK
+Serie 4 2023 Borlänge,2023-09-30,male -73kg,Linus HAGSTRÖM,69.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,30,Falu AK
+Serie 4 2023 Borlänge,2023-09-30,male -81kg,Noah VIKLUND,79.15,92.0,100.0,-105.0,112.0,117.0,120.0,100.0,120.0,220.0,20,Falu AK
+Serie 4 2023 Borlänge,2023-09-30,male -81kg,Viktor SÖDERBERG,75.75,67.0,70.0,-73.0,90.0,96.0,100.0,70.0,100.0,170.0,14,Lugnet och Kristinegymnasiets IF
+Serie 4 2023 Borlänge,2023-09-30,male -89kg,Simon JOHANSSON,86.3,100.0,105.0,110.0,130.0,137.0,-143.0,110.0,137.0,247.0,32,Falu AK
+Serie 4 2023 Borlänge,2023-09-30,male -96kg,Anton WIBERG,95.05,112.0,117.0,122.0,140.0,145.0,151.0,122.0,151.0,273.0,27,Falu AK
+Serie 4 2023 Borlänge,2023-09-30,male -96kg,Umut ADMIS,94.7,104.0,109.0,-115.0,130.0,137.0,143.0,109.0,143.0,252.0,24,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,male -96kg,Arda ADMIS,90.35,65.0,69.0,73.0,78.0,84.0,91.0,73.0,91.0,164.0,16,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,male -102kg,Christopher VILAGI,96.65,135.0,140.0,-145.0,162.0,-170.0,172.0,140.0,172.0,312.0,28,Falu AK
+Serie 4 2023 Borlänge,2023-09-30,male -109kg,Klas EKBERG,102.05,110.0,116.0,122.0,140.0,150.0,-155.0,122.0,150.0,272.0,27,Falu AK
+Serie 4 2023 Borlänge,2023-09-30,male -109kg,Matti KUHA,102.25,68.0,73.0,77.0,78.0,83.0,-86.0,77.0,83.0,160.0,15,Vikmanshyttans AK
+Serie 4 2023 Borlänge,2023-09-30,male +109kg,Jonathan BERGKVIST,125.55,140.0,-148.0,-148.0,185.0,-195.0,-195.0,140.0,185.0,325.0,23,Allmänna SK
+Serie 4 2023 Borlänge,2023-09-30,female -45kg,Lina DOTZSKY,42.85,33.0,36.0,39.0,38.0,41.0,44.0,39.0,44.0,83.0,13,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,female -55kg,Emely PERSSON,53.95,52.0,55.0,57.0,64.0,68.0,-70.0,57.0,68.0,125.0,17,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,female -55kg,Johanna DAHLSTEDT,53.95,40.0,44.0,47.0,60.0,63.0,-65.0,47.0,63.0,110.0,32,Nora TK
+Serie 4 2023 Borlänge,2023-09-30,female -55kg,Esmeralda KNÖÖS,54.3,44.0,-46.0,-46.0,54.0,56.0,57.0,44.0,57.0,101.0,16,Lugnet och Kristinegymnasiets IF
+Serie 4 2023 Borlänge,2023-09-30,female -55kg,Sandra SKÖLD,53.3,43.0,-46.0,-46.0,46.0,50.0,54.0,43.0,54.0,97.0,19,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,female -59kg,Matilda GRAHN,57.6,62.0,-65.0,-65.0,75.0,80.0,-84.0,62.0,80.0,142.0,23,Allmänna SK
+Serie 4 2023 Borlänge,2023-09-30,female -59kg,Tindra PERSSON,57.5,50.0,53.0,56.0,54.0,58.0,61.0,56.0,61.0,117.0,14,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,female -64kg,Julia PETTERSSON,62.9,66.0,69.0,73.0,85.0,89.0,94.0,73.0,94.0,167.0,25,Falu AK
+Serie 4 2023 Borlänge,2023-09-30,female -64kg,Elina ISELSJÖ,63.15,65.0,68.0,-71.0,85.0,89.0,-92.0,68.0,89.0,157.0,29,Allmänna SK
+Serie 4 2023 Borlänge,2023-09-30,female -64kg,Elin LÖFVING,62.0,56.0,60.0,-62.0,-72.0,72.0,75.0,60.0,75.0,135.0,26,Allmänna SK
+Serie 4 2023 Borlänge,2023-09-30,female -71kg,Lovisa LARSSON,68.75,57.0,60.0,63.0,70.0,75.0,78.0,63.0,78.0,141.0,19,Vikmanshyttans AK
+Serie 4 2023 Borlänge,2023-09-30,female -71kg,Michelle NYBERG,66.0,56.0,60.0,64.0,66.0,70.0,-73.0,64.0,70.0,134.0,32,AK Nilas
+Serie 4 2023 Borlänge,2023-09-30,female -71kg,Felicia GRÖNING,68.1,43.0,45.0,-48.0,49.0,53.0,-56.0,45.0,53.0,98.0,12,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,female -81kg,Ida LARSSON,78.9,70.0,74.0,-78.0,82.0,85.0,0.0,74.0,85.0,159.0,32,Allmänna SK
+Serie 4 2023 Borlänge,2023-09-30,female -81kg,Minna HELOAHO,78.55,58.0,62.0,66.0,75.0,80.0,84.0,66.0,84.0,150.0,18,Borlänge AK
+Serie 4 2023 Borlänge,2023-09-30,female -87kg,Anna STRID,81.15,42.0,45.0,-47.0,48.0,50.0,-52.0,45.0,50.0,95.0,13,Allmänna SK
+Serie 4 2023 Borlänge,2023-09-30,female +87kg,Felicia UDD,99.2,25.0,28.0,30.0,30.0,33.0,36.0,30.0,36.0,66.0,15,Borlänge AK

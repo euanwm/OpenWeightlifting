@@ -1,9 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2023-05-31,male - Ungdom Menn,Marlon Gulbrandsen,49,13,15,17,17,20,22,17,22,39
-Trondheim AK Seriestevne,2023-05-31,male - Ungdom Menn,Hauk Gulbrandsen,55,18,21,25,25,28,30,25,30,55
-Trondheim AK Seriestevne,2023-05-31,male - Ungdom Menn,Markus Ansnes,67,20,25,-27,30,32,34,25,34,59
-Trondheim AK Seriestevne,2023-05-31,male - Senior Menn,Torbjørn Øverås,89,90,95,100,115,120,125,100,125,225
-Trondheim AK Seriestevne,2023-05-31,male - Veteran Menn over 35,Magnus Mikalsen,109,60,65,70,75,80,85,70,85,155
-Trondheim AK Seriestevne,2023-05-31,male - Veteran Menn over 75,Jan Olav Nystrøm,109,50,52,-54,72,74,0,52,74,126
-Trondheim AK Seriestevne,2023-05-31,female - Senior Kvinner,Aurora Høyem Grove,59,35,38,41,45,48,52,41,52,93
-Trondheim AK Seriestevne,2023-05-31,female - Senior Kvinner,Ane Hofstad,76,45,49,-51,53,57,-61,49,57,106
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2023-05-31,male - Ungdom Menn 67kg,Markus Ansnes,0,20,25,-27,30,32,34,25,34,59,0,Trondheim AK,Ungdom Menn,Trondheim AK
+Trondheim AK Seriestevne,2023-05-31,male - Senior Menn 89kg,Torbjørn Øverås,0,90,95,100,115,120,125,100,125,225,0,Trondheim AK,Senior Menn,Trondheim AK
+Trondheim AK Seriestevne,2023-05-31,male - Veteran Menn over 35 109kg,Magnus Mikalsen,0,60,65,70,75,80,85,70,85,155,0,Trondheim AK,Veteran Menn over 35,Trondheim AK
+Trondheim AK Seriestevne,2023-05-31,male - Veteran Menn over 75 109kg,Jan Olav Nystrøm,0,50,52,-54,72,74,0,52,74,126,0,Trondheim AK,Veteran Menn over 75,Trondheim AK
+Trondheim AK Seriestevne,2023-05-31,female - Senior Kvinner 59kg,Aurora Høyem Grove,0,35,38,41,45,48,52,41,52,93,0,Trondheim AK,Senior Kvinner,Trondheim AK
+Trondheim AK Seriestevne,2023-05-31,female - Senior Kvinner 76kg,Ane Hofstad,0,45,49,-51,53,57,-61,49,57,106,0,Trondheim AK,Senior Kvinner,Trondheim AK
+Trondheim AK Seriestevne,2023-05-31,male - Ungdom Menn 49kg,Marlon Gulbrandsen,0,13,15,17,17,20,22,17,22,39,0,Trondheim AK,Ungdom Menn,Trondheim AK
+Trondheim AK Seriestevne,2023-05-31,male - Ungdom Menn 55kg,Hauk Gulbrandsen,0,18,21,25,25,28,30,25,30,55,0,Trondheim AK,Ungdom Menn,Trondheim AK

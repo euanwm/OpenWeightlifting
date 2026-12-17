@@ -1,0 +1,13 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (KelVi),2021-03-20,female 59,Kahilainen Mari,58.9,56.0,0,0,68.0,0,0,56.0,68.0,124.0,22,KelVi,pk
+Piirikunnallinen kilpailu (KelVi),2021-03-20,female 64,Keski-Oja Laura,60.8,47.0,0,0,60.0,0,0,47.0,60.0,107.0,21,KelVi,pk
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 73,Welling Jarkko,70.8,64.0,0,0,76.0,0,0,64.0,76.0,140.0,50,KelVi,pk
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 73,Koivunen Timo,72.2,60.0,0,0,74.0,0,0,60.0,74.0,134.0,74,KelVi,pk
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 81,Riekkinen Janne,80.4,95.0,0,0,113.0,0,0,95.0,113.0,208.0,34,KelVi,pk
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 81,Tarkiainen Kari,79.4,56.0,0,0,78.0,0,0,56.0,78.0,134.0,70,PieVo,pk
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 89,Ollila Patrik,88.4,75.0,0,0,100.0,0,0,75.0,100.0,175.0,32,KelVi,jv
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 89,Hyyppä Ari-Pekka,83.5,75.0,0,0,85.0,0,0,75.0,85.0,160.0,61,KelVi,pk
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 89,Saastamoinen Jari,87.5,60.0,0,0,75.0,0,0,60.0,75.0,135.0,63,KelVi,jv
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 102,Onkamo Antti,100.8,72.0,0,0,92.0,0,0,72.0,92.0,164.0,43,KelVi,pk
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 102,Rasi Jussi,100.0,70.0,0,0,93.0,0,0,70.0,93.0,163.0,43,KelVi,jv
+Piirikunnallinen kilpailu (KelVi),2021-03-20,male 109+,Ahlroos Rolle,123.9,47.0,0,0,77.0,0,0,47.0,77.0,124.0,62,KelVi,pk

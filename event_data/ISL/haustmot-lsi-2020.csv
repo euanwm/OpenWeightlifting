@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Haustmót LSÍ,2020-09-26,female 59 kg,Heiða Mist Kristjánsdóttir,58.65,-42.0,-42.0,42.0,50.0,-55.0,-55.0,42.0,50.0,92.0,23,LFK,U23
+Haustmót LSÍ,2020-09-26,female 64 kg,Amalía Ósk Sigurðardóttir,63.55,73.0,77.0,80.0,-93.0,95.0,101.0,80.0,101.0,181.0,23,LFM,U23
+Haustmót LSÍ,2020-09-26,female 64 kg,Íris Rut Jónsdóttir,63.4,65.0,-70.0,70.0,-90.0,90.0,94.0,70.0,94.0,164.0,29,MAS,S
+Haustmót LSÍ,2020-09-26,female 64 kg,Svandís Viðja Víðisdóttir,63.95,60.0,65.0,67.0,70.0,76.0,80.0,67.0,80.0,147.0,22,UFS,U23
+Haustmót LSÍ,2020-09-26,female 64 kg,Katharina Jóhannsdóttir,64.0,45.0,47.0,50.0,55.0,65.0,-70.0,50.0,65.0,115.0,19,UFS,U20
+Haustmót LSÍ,2020-09-26,female 71 kg,Hrund Scheving,69.4,65.0,70.0,-75.0,86.0,-91.0,92.0,70.0,92.0,162.0,42,LFK,M40
+Haustmót LSÍ,2020-09-26,female 71 kg,Viktoría Rós Guðmundsdóttir,70.65,62.0,66.0,70.0,82.0,86.0,91.0,70.0,91.0,161.0,29,UFS,S
+Haustmót LSÍ,2020-09-26,female 71 kg,Kristín Dóra Sigurðardóttir,69.3,68.0,71.0,73.0,80.0,85.0,87.0,73.0,87.0,160.0,19,LFM,U20
+Haustmót LSÍ,2020-09-26,female 71 kg,Auður Arna Eyþórsdóttir,71.0,45.0,51.0,-55.0,68.0,72.0,-76.0,51.0,72.0,123.0,22,LFG,U23
+Haustmót LSÍ,2020-09-26,female 71 kg,Sólveig Þórðardóttir,68.25,-50.0,52.0,55.0,60.0,63.0,-66.0,55.0,63.0,118.0,16,LFK,U17
+Haustmót LSÍ,2020-09-26,female 76 kg,Birta Líf Þórarinsdóttir,72.35,70.0,78.0,-81.0,90.0,-95.0,-95.0,78.0,90.0,168.0,18,LFR,U20
+Haustmót LSÍ,2020-09-26,female 81 kg,Friðný Jónsdóttir,80.1,71.0,-74.0,-75.0,85.0,89.0,-92.0,71.0,89.0,160.0,23,HEN,U23
+Haustmót LSÍ,2020-09-26,female 81 kg,Katrín Ragna Jóhannsdóttir,76.3,45.0,50.0,55.0,55.0,57.0,-62.0,55.0,57.0,112.0,25,UFS,S
+Haustmót LSÍ,2020-09-26,female 87 kg,Indíana Lind Gylfadóttir,86.95,68.0,-72.0,-73.0,78.0,81.0,84.0,68.0,84.0,152.0,20,LFG,U20
+Haustmót LSÍ,2020-09-26,female 87 kg,Anna Guðrún Halldórsdóttir,82.3,42.0,46.0,50.0,60.0,65.0,68.0,50.0,68.0,118.0,51,HEN,M50
+Haustmót LSÍ,2020-09-26,female 87 kg,Unnur Sjöfn Jónasdóttir,84.6,37.0,42.0,-46.0,52.0,58.0,65.0,42.0,65.0,107.0,16,LFG,U17
+Haustmót LSÍ,2020-09-26,male 67 kg,Hlynur Smári Magnússon,66.15,65.0,70.0,73.0,90.0,-95.0,-95.0,73.0,90.0,163.0,16,LFR,U17
+Haustmót LSÍ,2020-09-26,male 67 kg,Aron Örn Gunnarsson,65.9,-60.0,-60.0,-60.0,60.0,-70.0,-70.0,0.0,60.0,0.0,19,LFR,U20
+Haustmót LSÍ,2020-09-26,male 73 kg,Bjarki Breiðfjörð,71.35,-80.0,85.0,-90.0,90.0,95.0,-101.0,85.0,95.0,180.0,17,UFS,U17
+Haustmót LSÍ,2020-09-26,male 81 kg,Birkir Örn Jónsson,80.25,110.0,115.0,-119.0,140.0,146.0,-151.0,115.0,146.0,261.0,25,LFG,S
+Haustmót LSÍ,2020-09-26,male 81 kg,Brynjar Logi Halldórsson,76.65,95.0,-100.0,103.0,120.0,-125.0,-130.0,103.0,120.0,223.0,18,LFR,U20
+Haustmót LSÍ,2020-09-26,male 81 kg,Guðjón Valgeir Guðmundsson,77.75,75.0,78.0,-81.0,100.0,103.0,106.0,78.0,106.0,184.0,28,LFK,S
+Haustmót LSÍ,2020-09-26,male 81 kg,Guðmundur Bjarni Brynjólfsson,76.25,70.0,-75.0,-80.0,90.0,-95.0,100.0,70.0,100.0,170.0,17,UFS,U17
+Haustmót LSÍ,2020-09-26,male 81 kg,Davíð Ingimar Þórmundsson,80.8,65.0,70.0,-76.0,-85.0,-85.0,0.0,70.0,0.0,0.0,16,UFS,U17
+Haustmót LSÍ,2020-09-26,male 81 kg,Birgir Hilmarsson,74.55,83.0,87.0,91.0,-95.0,-100.0,-100.0,91.0,0.0,0.0,17,LFR,U17
+Haustmót LSÍ,2020-09-26,male 89 kg,Jóel Kristjánsson,86.25,-90.0,93.0,-100.0,110.0,-117.0,-120.0,93.0,110.0,203.0,18,LFR,U20
+Haustmót LSÍ,2020-09-26,male 89 kg,Suthaphat Saengchueapo,84.55,80.0,-90.0,-93.0,110.0,-120.0,-121.0,80.0,110.0,190.0,26,LFK,S
+Haustmót LSÍ,2020-09-26,male 96 kg,Símon Gestur Ragnarsson,91.4,115.0,-121.0,121.0,-130.0,130.0,-140.0,121.0,130.0,251.0,19,UFS,U20
+Haustmót LSÍ,2020-09-26,male 96 kg,Arnór Daði Jónsson,94.85,80.0,85.0,90.0,110.0,120.0,-130.0,90.0,120.0,210.0,22,UFS,U23
+Haustmót LSÍ,2020-09-26,male 96 kg,Marel Bent Björgvinsson,95.45,65.0,70.0,-77.0,85.0,95.0,-102.0,70.0,95.0,165.0,25,UFS,S
+Haustmót LSÍ,2020-09-26,male 109 kg,Örn Davíðsson,107.55,115.0,120.0,-125.0,140.0,-150.0,152.0,120.0,152.0,272.0,30,UFS,S

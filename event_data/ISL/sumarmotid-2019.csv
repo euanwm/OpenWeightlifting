@@ -1,0 +1,25 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Sumarmótið,2019-05-19,female 59 kg,Ásrún Arna Kristmundsdóttir,56.35,50.0,-55.0,55.0,72.0,-75.0,75.0,55.0,75.0,130.0,17,LFK,U17
+Sumarmótið,2019-05-19,female 59 kg,Úlfhildur Arna Unnarsdóttir,57.4,50.0,-55.0,56.0,65.0,67.0,-70.0,56.0,67.0,123.0,14,LFR,U15
+Sumarmótið,2019-05-19,female 59 kg,Kristrún Sveinsdóttir,57.15,50.0,53.0,-55.0,-58.0,60.0,-63.0,53.0,60.0,113.0,19,LFK,U20
+Sumarmótið,2019-05-19,female 64 kg,Birna Aradóttir,60.75,-76.0,78.0,-82.0,85.0,90.0,-94.0,78.0,90.0,168.0,20,LFR,U20
+Sumarmótið,2019-05-19,female 64 kg,Amalía Ósk Sigurðardóttir,62.7,-65.0,65.0,70.0,87.0,91.0,-95.0,70.0,91.0,161.0,22,LFM,U23
+Sumarmótið,2019-05-19,female 64 kg,Hilda Steinunn Egilsdóttir,61.05,40.0,45.0,50.0,50.0,-55.0,56.0,50.0,56.0,106.0,20,LFG,U20
+Sumarmótið,2019-05-19,female 64 kg,Lilja Ósk Guðmundsdóttir,59.6,43.0,45.0,49.0,55.0,-60.0,-63.0,49.0,55.0,104.0,18,LFR,U20
+Sumarmótið,2019-05-19,female 71 kg,Birta Líf Þórarinsdóttir,69.65,73.0,76.0,-80.0,90.0,94.0,-96.0,76.0,94.0,170.0,17,LFR,U17
+Sumarmótið,2019-05-19,female 71 kg,Margrét Þórhildur Jóhannsdóttir,64.45,65.0,68.0,71.0,80.0,-83.0,85.0,71.0,85.0,156.0,22,LFK,U23
+Sumarmótið,2019-05-19,female 71 kg,Kristín Dóra Sigurðardóttir,69.25,54.0,57.0,-60.0,65.0,70.0,72.0,57.0,72.0,129.0,18,LFM,U20
+Sumarmótið,2019-05-19,female 71 kg,Nanna Ómarsdóttir,64.15,50.0,53.0,-57.0,64.0,67.0,-70.0,53.0,67.0,120.0,19,LFR,U20
+Sumarmótið,2019-05-19,female 71 kg,Sólveig Þórðardóttir,68.2,42.0,45.0,47.0,53.0,59.0,61.0,47.0,61.0,108.0,15,LFK,U15
+Sumarmótið,2019-05-19,male 73 kg,Árni Rúnar Baldursson,72.7,112.0,-115.0,117.0,-132.0,132.0,137.0,117.0,137.0,254.0,24,STJ,S
+Sumarmótið,2019-05-19,male 73 kg,Snorri Stefnisson,68.9,87.0,92.0,-95.0,112.0,-120.0,-120.0,92.0,112.0,204.0,20,LFR,U20
+Sumarmótið,2019-05-19,male 73 kg,Gabríel Arnarsson,69.2,65.0,70.0,75.0,75.0,80.0,-85.0,75.0,80.0,155.0,19,LFA,U20
+Sumarmótið,2019-05-19,male 81 kg,Jón Kaldalóns Björnsson,79.2,107.0,113.0,-116.0,132.0,-140.0,140.0,113.0,140.0,253.0,20,LFR,U20
+Sumarmótið,2019-05-19,male 81 kg,Brynjar Ari Magnússon,78.95,94.0,-100.0,-100.0,112.0,115.0,119.0,94.0,119.0,213.0,15,LFH,U15
+Sumarmótið,2019-05-19,male 81 kg,Róbert Þór Guðmarsson,74.55,92.0,-96.0,-96.0,118.0,-123.0,-123.0,92.0,118.0,210.0,18,LFH,U20
+Sumarmótið,2019-05-19,male 89 kg,Daníel Róbertsson,83.9,120.0,126.0,130.0,147.0,-153.0,153.0,130.0,153.0,283.0,28,LFK,S
+Sumarmótið,2019-05-19,male 89 kg,Birkir Örn Jónsson,83.9,110.0,-115.0,117.0,140.0,-147.0,147.0,117.0,147.0,264.0,24,LFG,S
+Sumarmótið,2019-05-19,male 89 kg,Arnar Kári Erlendsson,85.65,65.0,70.0,75.0,80.0,85.0,90.0,75.0,90.0,165.0,17,LFK,U17
+Sumarmótið,2019-05-19,male 96 kg,Alexander Kristmannsson,94.5,100.0,108.0,-115.0,130.0,-137.0,-140.0,108.0,130.0,238.0,28,LFK,S
+Sumarmótið,2019-05-19,male 96 kg,Gerald Brimir Einarsson,91.2,90.0,94.0,-100.0,120.0,-126.0,128.0,94.0,128.0,222.0,21,LFG,U23
+Sumarmótið,2019-05-19,male 109 kg,Ingólfur Þór Ævarsson,107.0,128.0,131.0,135.0,-165.0,170.0,171.0,135.0,171.0,306.0,28,STJ,S

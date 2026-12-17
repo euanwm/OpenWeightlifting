@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2026-08-08,male - Veteran Menn over 70,Johan Thonerud,95,47,0,0,55,60,0,47,60,107
-Spydeberg Atletene Seriestevne,2026-08-08,male - Veteran Menn over 35,Erlend Kraggerud,110,-85,87,0,100,107,0,87,107,194
-Spydeberg Atletene Seriestevne,2026-08-08,female - Veteran Kvinner over 35,Maren Matsson,999,55,58,-60,65,70,-75,58,70,128
-Spydeberg Atletene Seriestevne,2026-08-08,female - Ungdom Kvinner,Vipawdee Meemhodjob,999,43,-47,-47,55,59,-61,43,59,102
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2026-08-08,male - Veteran Menn over 70 95kg,Johan Thonerud,0,47,0,0,55,60,0,47,60,107,0,Spydeberg Atletene,Veteran Menn over 70,Gym Thonerud
+Spydeberg Atletene Seriestevne,2026-08-08,male - Veteran Menn over 35 110kg,Erlend Kraggerud,0,-85,87,0,100,107,0,87,107,194,0,Spydeberg Atletene,Veteran Menn over 35,Gym Thonerud
+Spydeberg Atletene Seriestevne,2026-08-08,female - Veteran Kvinner over 35 +86kg,Maren Matsson,0,55,58,-60,65,70,-75,58,70,128,0,Spydeberg Atletene,Veteran Kvinner over 35,Gym Thonerud
+Spydeberg Atletene Seriestevne,2026-08-08,female - Ungdom Kvinner +77kg,Vipawdee Meemhodjob,0,43,-47,-47,55,59,-61,43,59,102,0,Spydeberg Atletene,Ungdom Kvinner,Gym Thonerud

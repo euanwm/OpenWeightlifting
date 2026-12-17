@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM 5-Kamp 1999,1999-06-05,male -56kg,Svend Pedersen,54.7,62.5,62.5,62.5,80.0,80.0,-80.0,62.5,80.0,142.5,15,Ålholm IF
+DM 5-Kamp 1999,1999-06-05,male -56kg,Alexey Boubnov,49.7,50.0,50.0,50.0,57.5,57.5,-57.5,50.0,57.5,107.5,14,IK 99
+DM 5-Kamp 1999,1999-06-05,male -56kg,Stefan Down,50.3,42.5,42.5,42.5,52.5,52.5,-52.5,42.5,52.5,95.0,14,AK Jyden
+DM 5-Kamp 1999,1999-06-05,male -56kg,Jacob Larsen,50.0,30.0,30.0,30.0,45.0,45.0,-45.0,30.0,45.0,75.0,12,Ringsted IF
+DM 5-Kamp 1999,1999-06-05,male -56kg,Lars Bojsen,38.2,32.5,32.5,32.5,42.5,42.5,-42.5,32.5,42.5,75.0,11,VK 49
+DM 5-Kamp 1999,1999-06-05,male -56kg,Rasmus Rothman Larsen,42.0,30.0,30.0,30.0,40.0,40.0,-40.0,30.0,40.0,70.0,13,KLOKKERHOLM IF
+DM 5-Kamp 1999,1999-06-05,male -56kg,Kasper Jensen,47.6,30.0,30.0,30.0,40.0,40.0,-40.0,30.0,40.0,70.0,13,Århus Atlet Klub
+DM 5-Kamp 1999,1999-06-05,male -56kg,Kristoffer Storm Olsen,36.0,30.0,30.0,30.0,37.5,37.5,-37.5,30.0,37.5,67.5,11,AK Atlas
+DM 5-Kamp 1999,1999-06-05,male -56kg,Dan Schwartz,50.0,25.0,25.0,25.0,40.0,40.0,-40.0,25.0,40.0,65.0,13,Ringsted IF
+DM 5-Kamp 1999,1999-06-05,male -56kg,Kenneth Mogensen,40.7,25.0,25.0,25.0,37.5,37.5,-37.5,25.0,37.5,62.5,12,KLOKKERHOLM IF
+DM 5-Kamp 1999,1999-06-05,male -56kg,Ulrik Norup,34.6,20.0,20.0,20.0,25.0,25.0,-25.0,20.0,25.0,45.0,11,Ålholm IF
+DM 5-Kamp 1999,1999-06-05,male -56kg,Poul Maronde,42.3,17.5,17.5,17.5,22.5,22.5,-22.5,17.5,22.5,40.0,9,VK 49
+DM 5-Kamp 1999,1999-06-05,male -56kg,Michael Simonsen,39.7,15.0,15.0,15.0,25.0,25.0,-25.0,15.0,25.0,40.0,11,Ringsted IF
+DM 5-Kamp 1999,1999-06-05,male -56kg,Morten Boni Jensen,51.6,27.5,27.5,27.5,0.0,0.0,0.0,27.5,0.0,0.0,14,KLOKKERHOLM IF
+DM 5-Kamp 1999,1999-06-05,male -62kg,Kasper Andreasen,56.4,55.0,55.0,55.0,70.0,70.0,-70.0,55.0,70.0,125.0,16,AK Jyden
+DM 5-Kamp 1999,1999-06-05,male -62kg,Naveed Akhtar,61.9,47.5,47.5,47.5,60.0,60.0,-60.0,47.5,60.0,107.5,15,AK Gotha
+DM 5-Kamp 1999,1999-06-05,male -62kg,Søren Jacobsen,60.2,35.0,35.0,35.0,45.0,45.0,-45.0,35.0,45.0,80.0,14,VK 49
+DM 5-Kamp 1999,1999-06-05,male -62kg,Nick Hartmann,60.0,35.0,35.0,35.0,45.0,45.0,-45.0,35.0,45.0,80.0,12,Århus Atlet Klub
+DM 5-Kamp 1999,1999-06-05,male -62kg,Henrik Ferrari,59.8,35.0,35.0,35.0,45.0,45.0,-45.0,35.0,45.0,80.0,14,VK 49
+DM 5-Kamp 1999,1999-06-05,male -62kg,Frederik Jankvist,56.6,25.0,25.0,25.0,30.0,30.0,-30.0,25.0,30.0,55.0,12,Ålholm IF
+DM 5-Kamp 1999,1999-06-05,male -62kg,Peter Jensen,60.5,50.0,50.0,50.0,0.0,0.0,-0.0,50.0,0.0,0.0,15,AK Jyden
+DM 5-Kamp 1999,1999-06-05,male -69kg,Kristian Kofod,69.0,85.0,85.0,85.0,100.0,100.0,-100.0,85.0,100.0,185.0,15,Bagsværd VK
+DM 5-Kamp 1999,1999-06-05,male -69kg,Stefan Borup,66.5,80.0,80.0,80.0,95.0,95.0,-95.0,80.0,95.0,175.0,18,AK Jyden
+DM 5-Kamp 1999,1999-06-05,male -69kg,Jesper Bojsen,62.6,75.0,75.0,75.0,90.0,90.0,-90.0,75.0,90.0,165.0,15,VK 49
+DM 5-Kamp 1999,1999-06-05,male -69kg,Lars Damgaard,63.5,65.0,65.0,65.0,80.0,80.0,-80.0,65.0,80.0,145.0,15,AK Atlas
+DM 5-Kamp 1999,1999-06-05,male -69kg,Asger L. Christoffersen,63.6,45.0,45.0,45.0,55.0,55.0,-55.0,45.0,55.0,100.0,14,Ringsted IF
+DM 5-Kamp 1999,1999-06-05,male -77kg,Lasse Møller,75.0,72.5,72.5,72.5,95.0,95.0,-95.0,72.5,95.0,167.5,17,Ålholm IF
+DM 5-Kamp 1999,1999-06-05,male -77kg,Henrik West Georgsen,73.4,42.5,42.5,42.5,57.5,57.5,-57.5,42.5,57.5,100.0,13,KLOKKERHOLM IF
+DM 5-Kamp 1999,1999-06-05,female -48kg,Melaeie Blank,47.0,20.0,20.0,20.0,22.5,22.5,-22.5,20.0,22.5,42.5,10,VK 49
+DM 5-Kamp 1999,1999-06-05,female -75           kg,Lisa Mortensen,71.6,30.0,30.0,30.0,40.0,40.0,40.0,30.0,40.0,70.0,17,AK Jyden

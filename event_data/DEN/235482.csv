@@ -1,0 +1,30 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+ÅLHOLM CUP,2001-09-15,male,Svend Pedersen,60.0,75.0,0.0,0.0,87.5,0.0,0.0,75.0,87.5,162.5,17,Ålholm IF
+ÅLHOLM CUP,2001-09-15,male,Asger L. Christoffersen,80.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,16,Ringsted IF
+ÅLHOLM CUP,2001-09-15,male,Henrik Jensen,59.0,67.5,0.0,0.0,80.0,0.0,0.0,67.5,80.0,147.5,17,Ålholm IF
+ÅLHOLM CUP,2001-09-15,male,Magnus Rasmussen,73.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,17,HG Vægtløftning/Styrkeløft
+ÅLHOLM CUP,2001-09-15,male,Theis Larsen,73.0,65.0,0.0,0.0,95.0,0.0,0.0,65.0,95.0,160.0,15,Ringsted IF
+ÅLHOLM CUP,2001-09-15,male,Casper Andersen,147.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,16,AK Atlas
+ÅLHOLM CUP,2001-09-15,male,Jacob Larsen,62.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,14,Ringsted IF
+ÅLHOLM CUP,2001-09-15,male,Jakob Ege Sørensen,60.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,12,Ålholm IF
+ÅLHOLM CUP,2001-09-15,male,Joen Funder,37.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,13,Ålholm IF
+ÅLHOLM CUP,2001-09-15,male,Stefan Petersen,31.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,9,HG Vægtløftning/Styrkeløft
+ÅLHOLM CUP,2001-09-15,male,Nicolai Grue Nymark,45.0,30.0,0.0,0.0,45.0,0.0,0.0,30.0,45.0,75.0,13,AK Jyden
+ÅLHOLM CUP,2001-09-15,male,Kennie Dahlmann,38.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,12,Ringsted IF
+ÅLHOLM CUP,2001-09-15,male,Michael Andersen,58.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,14,AK Viking
+ÅLHOLM CUP,2001-09-15,male,Patrick Kruse,68.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,13,Ringsted IF
+ÅLHOLM CUP,2001-09-15,male,Mikkel Andersen,53.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,12,AK Viking
+ÅLHOLM CUP,2001-09-15,male,Kevin Simonsen,67.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,13,AK Viking
+ÅLHOLM CUP,2001-09-15,male,Stefan Lykke,36.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,11,Lillerød Vægtløfter Klub
+ÅLHOLM CUP,2001-09-15,male,Lasse Lessel Larsen,36.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,11,IK 99
+ÅLHOLM CUP,2001-09-15,male,Matthias Down,40.0,22.5,0.0,0.0,32.5,0.0,0.0,22.5,32.5,55.0,12,AK Jyden
+ÅLHOLM CUP,2001-09-15,male,Tobias Petersen,37.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,11,Ålholm IF
+ÅLHOLM CUP,2001-09-15,male,Mark Lessel Nielsen,44.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,13,IK 99
+ÅLHOLM CUP,2001-09-15,male,Simon Hansen,41.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,12,Ålholm IF
+ÅLHOLM CUP,2001-09-15,male,Rasmus Cramer,53.0,22.5,0.0,0.0,32.5,0.0,0.0,22.5,32.5,55.0,10,Ålholm IF
+ÅLHOLM CUP,2001-09-15,male,Lass Esbensen,60.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,12,AK Jyden
+ÅLHOLM CUP,2001-09-15,male,Nicolai Jørgensen,38.0,17.5,0.0,0.0,22.5,0.0,0.0,17.5,22.5,40.0,13,AK Atlas
+ÅLHOLM CUP,2001-09-15,male,Desire Assi,36.0,17.5,0.0,0.0,20.0,0.0,0.0,17.5,20.0,37.5,13,AK Viking
+ÅLHOLM CUP,2001-09-15,male,Patrik Andreasen,71.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,12,AK Viking
+ÅLHOLM CUP,2001-09-15,male,Ruben Haastrup,44.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,11,IK 99
+ÅLHOLM CUP,2001-09-15,male,Daniel Haastrup,68.0,22.5,0.0,0.0,25.0,0.0,0.0,22.5,25.0,47.5,12,IK 99

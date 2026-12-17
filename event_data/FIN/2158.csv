@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (Herakles),2023-01-12,female 71,Majamaa Karoliina,70.9,53.0,0,0,64.0,0,0,53.0,64.0,117.0,52,PorPa,pk
+Piirikunnallinen kilpailu (Herakles),2023-01-12,male 81,Sippoin Tapio,74.0,40.0,0,0,52.0,0,0,40.0,52.0,92.0,55,Herakles,jv
+Piirikunnallinen kilpailu (Herakles),2023-01-12,male 102,Vuorivirta Juha,101.8,46.0,0,0,55.0,0,0,46.0,55.0,101.0,70,Herakles,pk
+Piirikunnallinen kilpailu (Herakles),2023-01-12,male 109+,Kasanen Heikki,112.5,55.0,0,0,70.0,0,0,55.0,70.0,125.0,68,Bodonos,pk

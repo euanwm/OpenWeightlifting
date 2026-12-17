@@ -1,0 +1,48 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 Stockholm 2026,2026-01-31,male -71kg,Emanuel PIERONG,70.2,82.0,85.0,-88.0,106.0,110.0,-113.0,85.0,110.0,195.0,41,Sigtuna AK
+Serie 1 Stockholm 2026,2026-01-31,male -79kg,Vilgot LUTZ,76.05,-100.0,102.0,109.0,125.0,132.0,136.0,109.0,136.0,245.0,20,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,male -79kg,Jesper ERIKSSON,71.1,89.0,94.0,-97.0,109.0,116.0,-120.0,94.0,116.0,210.0,36,Hägerstens TK
+Serie 1 Stockholm 2026,2026-01-31,male -79kg,Oliver VELLNER KRAFT,77.3,65.0,70.0,-72.0,75.0,80.0,85.0,70.0,85.0,155.0,14,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,male -88kg,Albert KLEIN,85.8,123.0,125.0,127.0,148.0,150.0,-152.0,127.0,150.0,277.0,28,Become an Athlete SS
+Serie 1 Stockholm 2026,2026-01-31,male -88kg,Emil JOHANSSON,80.45,-110.0,112.0,-117.0,140.0,146.0,-150.0,112.0,146.0,258.0,30,Become an Athlete SS
+Serie 1 Stockholm 2026,2026-01-31,male -88kg,Ruben STÅLNACKE,84.4,93.0,100.0,-103.0,122.0,127.0,133.0,100.0,133.0,233.0,20,Hägerstens TK
+Serie 1 Stockholm 2026,2026-01-31,male -88kg,Christoffer ÅKERSTRÖM,81.15,90.0,101.0,105.0,115.0,120.0,-125.0,105.0,120.0,225.0,27,Rosenlunds AF
+Serie 1 Stockholm 2026,2026-01-31,male -88kg,Sipan LENNEVALD-CALLI,86.55,78.0,82.0,87.0,106.0,112.0,-118.0,87.0,112.0,199.0,45,Rosenlunds AF
+Serie 1 Stockholm 2026,2026-01-31,male -88kg,Elias BERGSTRÖM PERSSON,82.05,80.0,82.0,84.0,100.0,105.0,108.0,84.0,108.0,192.0,26,Nordic AK
+Serie 1 Stockholm 2026,2026-01-31,male -88kg,Daniel ENGMAN,85.7,65.0,70.0,-75.0,80.0,83.0,87.0,70.0,87.0,157.0,43,Hägerstens TK
+Serie 1 Stockholm 2026,2026-01-31,male -88kg,August JÖNSSON,79.25,58.0,-61.0,63.0,80.0,85.0,90.0,63.0,90.0,153.0,29,Rosenlunds AF
+Serie 1 Stockholm 2026,2026-01-31,male -94kg,Niklas ZETTERVALL,91.95,82.0,88.0,92.0,110.0,115.0,-120.0,92.0,115.0,207.0,38,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,male -94kg,Jordi RIERA AYALA,91.5,77.0,82.0,-86.0,105.0,112.0,-118.0,82.0,112.0,194.0,33,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,male -94kg,Mats WILEEN HULTMAN,89.6,68.0,71.0,-74.0,-90.0,91.0,93.0,71.0,93.0,164.0,62,Nordic AK
+Serie 1 Stockholm 2026,2026-01-31,male -94kg,Jonas LINDGREN,89.5,70.0,74.0,-78.0,-83.0,83.0,-85.0,74.0,83.0,157.0,49,Nordic AK
+Serie 1 Stockholm 2026,2026-01-31,male -94kg,Karl ASP,88.5,-60.0,-62.0,62.0,80.0,83.0,86.0,62.0,86.0,148.0,54,Rosenlunds AF
+Serie 1 Stockholm 2026,2026-01-31,male -110kg,Edvin RAMIC,103.25,100.0,107.0,114.0,125.0,130.0,-135.0,114.0,130.0,244.0,22,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,male -110kg,Daniel NYMAN,94.2,-75.0,75.0,78.0,95.0,100.0,-105.0,78.0,100.0,178.0,31,Hägerstens TK
+Serie 1 Stockholm 2026,2026-01-31,female -48kg,Caroline LAGERBORG,45.95,48.0,-50.0,50.0,62.0,-65.0,65.0,50.0,65.0,115.0,40,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,female -53kg,Izabella JENNEHOLM,52.7,58.0,60.0,-62.0,-70.0,70.0,-72.0,60.0,70.0,130.0,34,Nordic AK
+Serie 1 Stockholm 2026,2026-01-31,female -53kg,Elaine WANG,49.9,-49.0,49.0,-50.0,60.0,62.0,-64.0,49.0,62.0,111.0,29,Become an Athlete SS
+Serie 1 Stockholm 2026,2026-01-31,female -53kg,Anna-lena WEJDERMAN,52.95,43.0,45.0,-49.0,51.0,55.0,60.0,45.0,60.0,105.0,43,Become an Athlete SS
+Serie 1 Stockholm 2026,2026-01-31,female -58kg,Emma SKÖLD,56.55,-58.0,58.0,60.0,75.0,78.0,80.0,60.0,80.0,140.0,31,Nordic AK
+Serie 1 Stockholm 2026,2026-01-31,female -58kg,Jenny RUNDGREN,55.45,48.0,-51.0,51.0,63.0,-66.0,-67.0,51.0,63.0,114.0,49,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,female -58kg,Elin JUNSJÖ BJÄRKSTEDT,56.1,46.0,48.0,-51.0,55.0,58.0,-61.0,48.0,58.0,106.0,48,Lagrets Lyftare AK
+Serie 1 Stockholm 2026,2026-01-31,female -63kg,Kitty THAI,62.2,-67.0,68.0,-71.0,87.0,91.0,94.0,68.0,94.0,162.0,27,Rosenlunds AF
+Serie 1 Stockholm 2026,2026-01-31,female -63kg,Katharine VASQUEZ GOMEZ,61.5,53.0,56.0,-59.0,66.0,70.0,-74.0,56.0,70.0,126.0,39,Sigtuna AK
+Serie 1 Stockholm 2026,2026-01-31,female -63kg,Malin JAKOBSSON,58.4,-47.0,50.0,-52.0,60.0,-63.0,-63.0,50.0,60.0,110.0,39,Lagrets Lyftare AK
+Serie 1 Stockholm 2026,2026-01-31,female -63kg,Freja JONSSON,60.45,35.0,37.0,40.0,40.0,43.0,45.0,40.0,45.0,85.0,14,Nordic AK
+Serie 1 Stockholm 2026,2026-01-31,female -69kg,Lise PEDERSEN,68.8,55.0,60.0,65.0,75.0,80.0,85.0,65.0,85.0,150.0,46,Lagrets Lyftare AK
+Serie 1 Stockholm 2026,2026-01-31,female -69kg,Iro CHRISTAKOPOULOU,63.2,50.0,-53.0,53.0,-70.0,70.0,-76.0,53.0,70.0,123.0,31,Rosenlunds AF
+Serie 1 Stockholm 2026,2026-01-31,female -69kg,Ellinor NILSSON,64.4,45.0,50.0,53.0,62.0,65.0,68.0,53.0,68.0,121.0,35,Become an Athlete SS
+Serie 1 Stockholm 2026,2026-01-31,female -69kg,Sara ELFSTRAND,67.25,50.0,53.0,-57.0,-65.0,67.0,-70.0,53.0,67.0,120.0,35,Lagrets Lyftare AK
+Serie 1 Stockholm 2026,2026-01-31,female -69kg,Lisa JOHANSSON,68.85,36.0,38.0,-41.0,45.0,48.0,52.0,38.0,52.0,90.0,54,Lagrets Lyftare AK
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Mikaela PERSSON SILFVERBRAND,76.15,70.0,75.0,-80.0,94.0,101.0,104.0,75.0,104.0,179.0,34,Lagrets Lyftare AK
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Kristin SÖDERBERG,72.9,68.0,71.0,74.0,93.0,96.0,-103.0,74.0,96.0,170.0,33,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Tuva LINDQVIST,73.15,57.0,61.0,64.0,78.0,82.0,85.0,64.0,85.0,149.0,23,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Ronica MARKÉ,70.8,56.0,59.0,61.0,70.0,75.0,77.0,61.0,77.0,138.0,29,Nordic AK
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Fanny SCHRIWER,69.8,50.0,53.0,-55.0,70.0,73.0,75.0,53.0,75.0,128.0,35,Hägerstens TK
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Karin LIND,72.3,-45.0,46.0,-50.0,58.0,61.0,-64.0,46.0,61.0,107.0,27,Hägerstens TK
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Anna HEDLUND,72.55,38.0,41.0,43.0,50.0,55.0,59.0,43.0,59.0,102.0,39,Lagrets Lyftare AK
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Helena SÄLLSTRÖM,76.05,45.0,-47.0,-47.0,52.0,-54.0,-55.0,45.0,52.0,97.0,38,Rosenlunds AF
+Serie 1 Stockholm 2026,2026-01-31,female -77kg,Sumeia ASSENAI,70.65,-52.0,-52.0,52.0,-65.0,-65.0,-66.0,52.0,0.0,0.0,36,Rosenlunds AF
+Serie 1 Stockholm 2026,2026-01-31,female -86kg,Pia ALIFE,78.55,68.0,73.0,75.0,80.0,84.0,86.0,75.0,86.0,161.0,38,Spårvägens TLK
+Serie 1 Stockholm 2026,2026-01-31,female +86kg,Lisa NYQVIST,94.0,50.0,53.0,-55.0,60.0,-63.0,63.0,53.0,63.0,116.0,40,Become an Athlete SS
+Serie 1 Stockholm 2026,2026-01-31,female +86kg,Amanda GUSTAVSSON,89.35,35.0,37.0,-40.0,47.0,49.0,52.0,37.0,52.0,89.0,39,Lagrets Lyftare AK

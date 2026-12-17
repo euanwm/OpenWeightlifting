@@ -1,8 +1,8 @@
-event,date,gender,lifter,body_weight_(kg),snatch_lift_1,snatch_lift_2,snatch_lift_3,c&j_lift_1,c&j_lift_2,c&j_lift_3,best_snatch,best_c&j,total
-Grizzly’s #2,2017-11-04,female - F48,Ramona Faamausili-Fala,41.10,22,25,-27,25,-30,30,25,30,55
-Grizzly’s #2,2017-11-04,female - F63,Rebecca Bol,61.00,56,-60,60,75,78,80,60,80,140
-Grizzly’s #2,2017-11-04,female - F69,Simone Le Dilly,64.70,-35,35,-37,45,48,-51,35,48,83
-Grizzly’s #2,2017-11-04,female - F75,Jessica Lai,69.70,86,-89,90,100,105,-110,90,105,195
-Grizzly’s #2,2017-11-04,female - F90+,Ella Tomuli-Ah-Kuoi,99.50,60,-65,0,75,80,-82,60,80,140
-Grizzly’s #2,2017-11-04,male - M56,Tavian Porter,41.50,15,19,-22,20,25,-30,19,25,44
-Grizzly’s #2,2017-11-04,male - M69,Ben Shadbolt,64.70,45,47,50,50,-54,55,50,55,105
+event,date,gender,lifter,body_weight_(kg),snatch_lift_1,snatch_lift_2,snatch_lift_3,c&j_lift_1,c&j_lift_2,c&j_lift_3,best_snatch,best_c&j,total,age_on_day,state,club
+Grizzly’s #2,2017-11-04,female - F48,Ramona Faamausili-Fala,41.10,22,25,-27,25,-30,30,25,30,55,8,WA,1morep
+Grizzly’s #2,2017-11-04,female - F63,Rebecca Bol,61.00,56,-60,60,75,78,80,60,80,140,26,WA,Grizzly's
+Grizzly’s #2,2017-11-04,female - F69,Simone Le Dilly,64.70,-35,35,-37,45,48,-51,35,48,83,30,QLD,MWC
+Grizzly’s #2,2017-11-04,female - F75,Jessica Lai,69.70,86,-89,90,100,105,-110,90,105,195,28,WA,REVBBC
+Grizzly’s #2,2017-11-04,female - F90+,Ella Tomuli-Ah-Kuoi,99.50,60,-65,0,75,80,-82,60,80,140,16,WA,Grizzly's
+Grizzly’s #2,2017-11-04,male - M56,Tavian Porter,41.50,15,19,-22,20,25,-30,19,25,44,10,WA,Grizzly's
+Grizzly’s #2,2017-11-04,male - M69,Ben Shadbolt,64.70,45,47,50,50,-54,55,50,55,105,16,WA,Grizzly's

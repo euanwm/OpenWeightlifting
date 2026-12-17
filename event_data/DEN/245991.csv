@@ -1,0 +1,57 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B-DM 2017,2017-02-04,male -69kg,Casper Bro Nilsen,62.8,40.0,43.0,-47.0,60.0,-63.0,-63.0,43.0,60.0,103.0,15,Forum
+B-DM 2017,2017-02-04,male -77kg,Sebastian Robert Skærlund,76.1,100.0,105.0,-110.0,130.0,-135.0,-135.0,105.0,130.0,235.0,21,AK Jyden
+B-DM 2017,2017-02-04,male -77kg,Hans-Christian Rosendahl,76.1,75.0,80.0,85.0,100.0,110.0,-115.0,85.0,110.0,195.0,20,CrossFit Copenhagen
+B-DM 2017,2017-02-04,male -77kg,Viggo Bach Hillard,75.9,-71.0,71.0,-76.0,85.0,89.0,-93.0,71.0,89.0,160.0,19,Århus Crossfit Vægtløftning
+B-DM 2017,2017-02-04,male -77kg,Daniel Aagaard Rasmussen,75.5,62.0,65.0,69.0,80.0,84.0,-90.0,69.0,84.0,153.0,30,Århus Atlet Klub
+B-DM 2017,2017-02-04,male -77kg,Anders Ussinger,75.9,58.0,63.0,-67.0,75.0,81.0,-84.0,63.0,81.0,144.0,36,AK Gotha
+B-DM 2017,2017-02-04,male -85kg,Alexander Toulaev,78.6,95.0,100.0,105.0,120.0,125.0,-130.0,105.0,125.0,230.0,31,Sportshøjskolen
+B-DM 2017,2017-02-04,male -85kg,Christopher Holm Larsen,80.4,88.0,92.0,96.0,108.0,1112.0,116.0,96.0,1112.0,1208.0,23,Århus Atlet Klub
+B-DM 2017,2017-02-04,male -85kg,Lasse Skovgård Olsen,83.3,93.0,-98.0,-101.0,-111.0,112.0,-119.0,93.0,112.0,205.0,24,Sportshøjskolen
+B-DM 2017,2017-02-04,male -85kg,Jacob Dyrlund Vinsand,84.2,76.0,80.0,85.0,100.0,105.0,110.0,85.0,110.0,195.0,23,Ålholm IF
+B-DM 2017,2017-02-04,male -85kg,Lars-Peter Rosendahl,83.8,80.0,-90.0,90.0,100.0,-110.0,-111.0,90.0,100.0,190.0,20,CrossFit Copenhagen
+B-DM 2017,2017-02-04,male -85kg,Markus Frandsen,83.1,80.0,82.0,-85.0,100.0,105.0,-110.0,82.0,105.0,187.0,21,Sportshøjskolen
+B-DM 2017,2017-02-04,male -85kg,Mads Tarp,83.0,82.0,-86.0,-90.0,100.0,105.0,-110.0,82.0,105.0,187.0,32,Ålholm IF
+B-DM 2017,2017-02-04,male -85kg,Kenneth Hansen,83.0,75.0,-80.0,83.0,90.0,-100.0,100.0,83.0,100.0,183.0,32,VK Ares
+B-DM 2017,2017-02-04,male -85kg,Kasper Elstrøm,83.9,-90.0,90.0,-95.0,0.0,-0.0,-0.0,90.0,0.0,0.0,25,Århus Atlet Klub
+B-DM 2017,2017-02-04,male -94           kg,Kim Frostholm,90.5,100.0,105.0,-107.0,127.0,133.0,136.0,105.0,136.0,241.0,29,Roskilde AK
+B-DM 2017,2017-02-04,male -94           kg,Kristian Hans Behrenthz Frederiksen,92.7,-101.0,101.0,105.0,130.0,134.0,-137.0,105.0,134.0,239.0,24,AK Jyden
+B-DM 2017,2017-02-04,male -94           kg,Jesper Karoliussen,91.5,95.0,100.0,-105.0,130.0,135.0,-139.0,100.0,135.0,235.0,32,Weightlifting by the Mill
+B-DM 2017,2017-02-04,male -94           kg,Nikolaj Halkjær Lindbjerg,93.8,95.0,101.0,-105.0,118.0,122.0,125.0,101.0,125.0,226.0,26,Sportshøjskolen
+B-DM 2017,2017-02-04,male -94           kg,Simon Mogensen,89.6,85.0,90.0,-95.0,105.0,110.0,115.0,90.0,115.0,205.0,25,AK Thor
+B-DM 2017,2017-02-04,male -94           kg,Kasper Skovmann,92.4,-83.0,83.0,86.0,110.0,115.0,-120.0,86.0,115.0,201.0,27,IK 99
+B-DM 2017,2017-02-04,male -94           kg,Casper Malmros Jensen,87.5,60.0,-65.0,65.0,70.0,80.0,-90.0,65.0,80.0,145.0,25,VK Ares
+B-DM 2017,2017-02-04,male -105          kg,Henrik Breddam,98.9,95.0,99.0,103.0,115.0,122.0,127.0,103.0,127.0,230.0,26,Napoleon Complex Barbell Club
+B-DM 2017,2017-02-04,male -105          kg,Andreas Melton Axelsen,98.3,73.0,78.0,83.0,-112.0,112.0,118.0,83.0,118.0,201.0,24,AK Atlas
+B-DM 2017,2017-02-04,male -105          kg,Asger Nymann Nielsen,100.9,-87.0,-88.0,91.0,104.0,-108.0,109.0,91.0,109.0,200.0,30,AK Gotha
+B-DM 2017,2017-02-04,male -105          kg,Thomas Frisk,96.7,-80.0,81.0,86.0,105.0,110.0,-116.0,86.0,110.0,196.0,25,AK Jyden
+B-DM 2017,2017-02-04,male -105          kg,Jacob Haurum,98.4,75.0,81.0,-85.0,95.0,-100.0,100.0,81.0,100.0,181.0,29,VK Esbern Snare
+B-DM 2017,2017-02-04,male -105          kg,Lasse Jakobsen,101.1,70.0,-74.0,-75.0,97.0,102.0,106.0,70.0,106.0,176.0,27,Århus Atlet Klub
+B-DM 2017,2017-02-04,male +105kg,Lasse Bæk Krag,106.3,90.0,96.0,100.0,115.0,120.0,126.0,100.0,126.0,226.0,27,Århus Atlet Klub
+B-DM 2017,2017-02-04,male +105kg,Martin Aksel Jensen,114.1,80.0,87.0,-90.0,-105.0,105.0,113.0,87.0,113.0,200.0,31,Århus Atlet Klub
+B-DM 2017,2017-02-04,male +105kg,Mathias Kleinsøe,122.9,82.0,87.0,-93.0,-110.0,110.0,-113.0,87.0,110.0,197.0,21,Århus Atlet Klub
+B-DM 2017,2017-02-04,male +105kg,Anders Ravn,106.1,52.0,56.0,-60.0,77.0,-82.0,-85.0,56.0,77.0,133.0,24,Forum
+B-DM 2017,2017-02-04,female -53kg,Rikke Jakobsen,52.0,50.0,53.0,-56.0,59.0,62.0,-65.0,53.0,62.0,115.0,42,Ålholm IF
+B-DM 2017,2017-02-04,female -53kg,Maja Fjeldsøe Tønnesen,52.9,45.0,50.0,-54.0,57.0,60.0,62.0,50.0,62.0,112.0,25,Århus Atlet Klub
+B-DM 2017,2017-02-04,female -63kg,Ebba Karen Gardarsdottir,61.1,42.0,46.0,-50.0,65.0,68.0,71.0,46.0,71.0,117.0,27,IK 99
+B-DM 2017,2017-02-04,female -63kg,Charlotte L. Rasmussen,60.4,-40.0,40.0,-43.0,-55.0,55.0,-58.0,40.0,55.0,95.0,24,AK Atlas
+B-DM 2017,2017-02-04,female -69kg,Nanna Lønstrup Vigild,66.6,60.0,63.0,66.0,-80.0,80.0,-85.0,66.0,80.0,146.0,22,AK Atlas
+B-DM 2017,2017-02-04,female -69kg,Sofie Amalie Møller Laugesen,64.5,60.0,-63.0,-63.0,-65.0,65.0,-70.0,60.0,65.0,125.0,24,AK Jyden
+B-DM 2017,2017-02-04,female -69kg,Janany Jeyasingam,66.1,45.0,47.0,-50.0,65.0,69.0,-72.0,47.0,69.0,116.0,30,AK Gotha
+B-DM 2017,2017-02-04,female -69kg,Mette Majgaard Pedersen,67.7,50.0,-53.0,-54.0,-65.0,65.0,-68.0,50.0,65.0,115.0,21,Sportshøjskolen
+B-DM 2017,2017-02-04,female -69kg,Frida Thestrup,66.7,55.0,-58.0,60.0,-77.0,-79.0,-82.0,60.0,0.0,0.0,25,Weightlifting by the Mill
+B-DM 2017,2017-02-04,female -69kg,Laura Vest Tolstrup,67.4,-61.0,-63.0,-63.0,77.0,80.0,-83.0,0.0,80.0,0.0,19,Århus Atlet Klub
+B-DM 2017,2017-02-04,female -75kg,jenny Poulsen,74.1,55.0,59.0,-63.0,75.0,-79.0,79.0,59.0,79.0,138.0,25,AK Atlas
+B-DM 2017,2017-02-04,female -75kg,Lærke Sofie Glamann,73.0,-58.0,58.0,61.0,70.0,74.0,76.0,61.0,76.0,137.0,27,AK Jyden
+B-DM 2017,2017-02-04,female -75kg,Regitze Madsen,72.6,52.0,55.0,57.0,72.0,75.0,76.0,57.0,76.0,133.0,22,AK Jyden
+B-DM 2017,2017-02-04,female -75kg,Thuy My Vu,72.2,50.0,55.0,-58.0,65.0,70.0,-73.0,55.0,70.0,125.0,28,Århus Atlet Klub
+B-DM 2017,2017-02-04,female -75kg,Signe Løgstrup Nordahl Jensen,71.1,45.0,50.0,54.0,53.0,58.0,62.0,54.0,62.0,116.0,26,Århus Atlet Klub
+B-DM 2017,2017-02-04,female -75kg,Maddalena Tovazzi,73.6,-48.0,48.0,-50.0,60.0,63.0,-65.0,48.0,63.0,111.0,28,AK Atlas
+B-DM 2017,2017-02-04,female -90kg,Anne Holm Jensen,88.0,65.0,-70.0,-70.0,75.0,-79.0,79.0,65.0,79.0,144.0,24,AK Jyden
+B-DM 2017,2017-02-04,female -90kg,Cæcilie Vestergaard,75.8,48.0,51.0,53.0,60.0,63.0,65.0,53.0,65.0,118.0,27,AK Jyden
+B-DM 2017,2017-02-04,female -90kg,Maria Sparrevath,89.2,43.0,46.0,-49.0,62.0,66.0,-70.0,46.0,66.0,112.0,36,Århus Atlet Klub
+B-DM 2017,2017-02-04,female -90kg,Sofie Bunten,83.8,39.0,-44.0,45.0,52.0,-56.0,58.0,45.0,58.0,103.0,17,Weightlifting by the Mill
+B-DM 2017,2017-02-04,female -90kg,Camilla Jensen,82.9,26.0,29.0,32.0,35.0,39.0,-43.0,32.0,39.0,71.0,29,Århus Crossfit Vægtløftning
+B-DM 2017,2017-02-04,male udenfor konkurrence,Daniel Pablo Martinus Høybye,84.2,97.0,105.0,-110.0,125.0,131.0,-0.0,105.0,131.0,236.0,22,Ålholm IF
+B-DM 2017,2017-02-04,male udenfor konkurrence,Oliver Olesen,93.9,110.0,120.0,125.0,-165.0,165.0,170.0,125.0,170.0,295.0,26,VK Herkules
+B-DM 2017,2017-02-04,male udenfor konkurrence,Michael Buth Rasmussen,120.7,100.0,105.0,-110.0,80.0,130.0,134.0,105.0,134.0,239.0,35,AK Atlas

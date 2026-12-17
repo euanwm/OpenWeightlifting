@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+TAK:n punttikoulun kilpailut,2017-04-25,female 48,Vaara Ellinoora,46.4,19.0,0,0,22.0,0,0,19.0,22.0,41.0,15,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,female 48,Vaara Matilda,44.5,13.0,0,0,19.0,0,0,13.0,19.0,32.0,12,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,female 58,Nurhonen Ada,57.0,44.0,0,0,56.0,0,0,44.0,56.0,100.0,14,TAK,pk
+TAK:n punttikoulun kilpailut,2017-04-25,female 58,Pham Duyen,54.6,24.0,0,0,30.0,0,0,24.0,30.0,54.0,16,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Orava Akseli,53.0,48.0,0,0,61.0,0,0,48.0,61.0,109.0,15,TAK,pk
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Koivisto Joonas,37.0,37.0,0,0,45.0,0,0,37.0,45.0,82.0,13,TAK,pk
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Nurhonen Eemeli,43.1,35.0,0,0,47.0,0,0,35.0,47.0,82.0,13,TAK,pk
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Vertti Daniel,51.2,28.0,0,0,42.0,0,0,28.0,42.0,70.0,14,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Pohjalainen Aku,50.4,27.0,0,0,33.0,0,0,27.0,33.0,60.0,15,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Vainio Anton,56.0,28.0,0,0,31.0,0,0,28.0,31.0,59.0,16,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Hirvonen Ville,48.0,22.0,0,0,26.0,0,0,22.0,26.0,48.0,15,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Hirvonen Eemeli,49.0,18.0,0,0,25.0,0,0,18.0,25.0,43.0,12,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Oivanen Rasmus,46.4,19.0,0,0,22.0,0,0,19.0,22.0,41.0,13,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 56,Rusi Roope,39.3,17.0,0,0,22.0,0,0,17.0,22.0,39.0,11,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 62,Berrebbah Casper,57.1,21.0,0,0,23.0,0,0,21.0,23.0,44.0,13,TAK,jv
+TAK:n punttikoulun kilpailut,2017-04-25,male 69,Veijalainen Jesse,67.7,24.0,0,0,27.0,0,0,24.0,27.0,51.0,13,TAK,jv

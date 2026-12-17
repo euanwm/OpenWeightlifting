@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Jäsentenväliset kilpailut,2013-10-01,female 48,Nauha Helmi,47.5,20.0,0,0,24.0,0,0,20.0,24.0,44.0,10,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,female 48,Kolppanen Sini,42.5,5.0,0,0,5.0,0,0,5.0,5.0,10.0,6,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 56,Nauha Joonas,54.7,22.0,0,0,30.0,0,0,22.0,30.0,52.0,12,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 56,Salmela Joel,49.4,20.0,0,0,24.0,0,0,20.0,24.0,44.0,12,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 56,Jäppinen Arttu,44.6,17.0,0,0,20.0,0,0,17.0,20.0,37.0,13,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 56,Priuska Petri,40.2,12.0,0,0,21.0,0,0,12.0,21.0,33.0,13,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 56,Kolppanen Jesse,54.2,12.0,0,0,16.0,0,0,12.0,16.0,28.0,11,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 56,Szathmary Kiraly Matias,55.9,12.0,0,0,14.0,0,0,12.0,14.0,26.0,11,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 62,Laurila Joonas,61.0,40.0,0,0,47.0,0,0,40.0,47.0,87.0,13,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 62,Szathmary Kiraly Zsolt,57.1,12.0,0,0,16.0,0,0,12.0,16.0,28.0,14,KJ,jv
+Jäsentenväliset kilpailut,2013-10-01,male 85,Karjalainen Samu,80.6,74.0,0,0,83.0,0,0,74.0,83.0,157.0,17,KJ,jv

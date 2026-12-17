@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+VM SENIOR,1999-11-23,male,Armenak Takhmazian,69.0,140.0,0.0,0.0,170.0,0.0,0.0,140.0,170.0,310.0,27,AK Jyden
+VM SENIOR,1999-11-23,female,Mette Brynjolf Jepsen,63.0,72.5,0.0,0.0,80.0,0.0,0.0,72.5,80.0,152.5,29,IK 99
+VM SENIOR,1999-11-23,female,Rikke Moosdorf,62.0,60.0,0.0,0.0,77.5,0.0,0.0,60.0,77.5,137.5,35,AK Jyden

@@ -1,0 +1,40 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Ungdom 2012,2012-04-28,male,Kris Suckow-Breum,73.5,91.0,96.0,98.0,110.0,120.0,-0.0,98.0,120.0,218.0,17,AK Atlas
+DM Ungdom 2012,2012-04-28,male,Jimmie Petersen,75.4,91.0,95.0,-97.0,115.0,118.0,-120.0,95.0,118.0,213.0,16,AK Viking
+DM Ungdom 2012,2012-04-28,male,Omed Alam,47.6,63.0,66.0,68.0,72.0,75.0,78.0,68.0,78.0,146.0,12,Ålholm IF
+DM Ungdom 2012,2012-04-28,male,David Jensen,66.6,74.0,78.0,-81.0,94.0,99.0,-103.0,78.0,99.0,177.0,16,AK Viking
+DM Ungdom 2012,2012-04-28,male,Joachim Blix,68.1,60.0,-63.0,64.0,76.0,79.0,80.0,64.0,80.0,144.0,16,AK Viking
+DM Ungdom 2012,2012-04-28,male,Oliver Nissen,68.8,64.0,67.0,-71.0,77.0,-79.0,-80.0,67.0,77.0,144.0,16,Ålholm IF
+DM Ungdom 2012,2012-04-28,male,Kasper Bredahl,61.4,-53.0,53.0,58.0,65.0,72.0,75.0,58.0,75.0,133.0,15,VK 49
+DM Ungdom 2012,2012-04-28,male,Christian Pedersen,48.6,41.0,44.0,-46.0,54.0,57.0,-59.0,44.0,57.0,101.0,15,AK Viking
+DM Ungdom 2012,2012-04-28,male,Christian Bredahl,85.7,58.0,61.0,63.0,76.0,80.0,-82.0,63.0,80.0,143.0,16,AK Gotha
+DM Ungdom 2012,2012-04-28,male,Kresten Torp Jacobsen,62.3,48.0,53.0,-56.0,58.0,63.0,66.0,53.0,66.0,119.0,15,Bagsværd VK
+DM Ungdom 2012,2012-04-28,male,Marc Elsted,70.0,50.0,-55.0,-55.0,-68.0,68.0,73.0,50.0,73.0,123.0,16,VK 49
+DM Ungdom 2012,2012-04-28,male,Oliver Hendriksen,60.7,42.0,46.0,50.0,53.0,58.0,60.0,50.0,60.0,110.0,14,AK Atlas
+DM Ungdom 2012,2012-04-28,male,Thomas Hansen,52.3,38.0,41.0,-44.0,50.0,55.0,-57.0,41.0,55.0,96.0,16,VK Kono
+DM Ungdom 2012,2012-04-28,male,Casper Dokkedal,42.3,-31.0,31.0,-35.0,40.0,45.0,47.0,31.0,47.0,78.0,13,VK 49
+DM Ungdom 2012,2012-04-28,male,Mikkel Hallund Christensen,52.1,37.0,-41.0,41.0,50.0,-55.0,-55.0,41.0,50.0,91.0,11,AK Jyden
+DM Ungdom 2012,2012-04-28,male,Samuel Gyldenris,41.8,30.0,33.0,35.0,38.0,40.0,-42.0,35.0,40.0,75.0,11,AK Atlas
+DM Ungdom 2012,2012-04-28,male,Morten Mattias Mikkelsen,54.0,35.0,-39.0,39.0,46.0,50.0,53.0,39.0,53.0,92.0,12,AK Atlas
+DM Ungdom 2012,2012-04-28,male,Tobias Hyttel,31.0,17.0,19.0,-20.0,26.0,28.0,29.0,19.0,29.0,48.0,10,Ålholm IF
+DM Ungdom 2012,2012-04-28,male,Arrash Karimi,59.1,33.0,35.0,37.0,46.0,48.0,-50.0,37.0,48.0,85.0,13,Ålholm IF
+DM Ungdom 2012,2012-04-28,male,Alexander Brejnholt Jensen,62.0,-35.0,35.0,40.0,42.0,45.0,-48.0,40.0,45.0,85.0,15,AK Atlas
+DM Ungdom 2012,2012-04-28,male,Kevin Nielsen,67.6,37.0,41.0,43.0,-45.0,45.0,-52.0,43.0,45.0,88.0,12,AK Jyden
+DM Ungdom 2012,2012-04-28,male,Magnus Pedersen,56.3,29.0,-33.0,33.0,37.0,41.0,-43.0,33.0,41.0,74.0,12,AK Jyden
+DM Ungdom 2012,2012-04-28,male,Thor Jensen,76.0,-32.0,32.0,36.0,45.0,50.0,52.0,36.0,52.0,88.0,12,AK Jyden
+DM Ungdom 2012,2012-04-28,male,David Holm Petersen,38.6,15.0,17.0,-19.0,20.0,22.0,-23.0,17.0,22.0,39.0,11,AK Atlas
+DM Ungdom 2012,2012-04-28,male,Daniel Kristensen,51.1,60.0,65.0,-67.0,0.0,-0.0,-0.0,65.0,0.0,0.0,14,Forum
+DM Ungdom 2012,2012-04-28,female,Mathilde Aagaard,62.4,53.0,57.0,58.0,63.0,-68.0,68.0,58.0,68.0,126.0,15,Bokseklubben Limfjord
+DM Ungdom 2012,2012-04-28,female,Jessie Sarah Larsen,55.3,47.0,-50.0,-0.0,57.0,61.0,63.0,47.0,63.0,110.0,13,Ålholm IF
+DM Ungdom 2012,2012-04-28,female,Freja Obel Rosendahl,39.4,32.0,34.0,36.0,37.0,40.0,42.0,36.0,42.0,78.0,12,AK Viking
+DM Ungdom 2012,2012-04-28,female,Frederikke Jønsson,51.6,35.0,38.0,40.0,47.0,50.0,53.0,40.0,53.0,93.0,15,Ringsted IF
+DM Ungdom 2012,2012-04-28,female,Victoria Obel Rosendahl,50.8,36.0,-39.0,39.0,47.0,-51.0,51.0,39.0,51.0,90.0,15,AK Viking
+DM Ungdom 2012,2012-04-28,female,Maria Pihl,62.4,44.0,47.0,-50.0,51.0,55.0,-58.0,47.0,55.0,102.0,15,Ringsted IF
+DM Ungdom 2012,2012-04-28,female,Asta Hendriksen,36.9,23.0,26.0,28.0,29.0,32.0,35.0,28.0,35.0,63.0,11,AK Atlas
+DM Ungdom 2012,2012-04-28,female,Sasha Suckow-Breum,37.9,23.0,26.0,28.0,31.0,33.0,36.0,28.0,36.0,64.0,11,AK Atlas
+DM Ungdom 2012,2012-04-28,female,Josefine Jakobsen,38.7,20.0,24.0,-28.0,32.0,-36.0,36.0,24.0,36.0,60.0,10,Ålholm IF
+DM Ungdom 2012,2012-04-28,female,Anja Engel,47.3,23.0,26.0,-30.0,35.0,39.0,42.0,26.0,42.0,68.0,16,VK Kono
+DM Ungdom 2012,2012-04-28,female,Sofie Garsdal,57.6,28.0,30.0,33.0,38.0,42.0,-44.0,33.0,42.0,75.0,16,AK Gotha
+DM Ungdom 2012,2012-04-28,female,Katja Petersen,38.9,19.0,21.0,-23.0,21.0,24.0,26.0,21.0,26.0,47.0,12,AK Viking
+DM Ungdom 2012,2012-04-28,female,Katja Hahowitz Pedersen,33.1,14.0,15.0,16.0,22.0,23.0,24.0,16.0,24.0,40.0,11,Ålholm IF
+DM Ungdom 2012,2012-04-28,female,Tina Hansen,67.9,23.0,26.0,29.0,31.0,34.0,-37.0,29.0,34.0,63.0,13,AK Atlas

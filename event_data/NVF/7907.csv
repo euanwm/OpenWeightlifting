@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Nasjonalt stevne,2025-12-28,female - Senior Kvinner,Eva Kristin Erikson,86,67,70,-72,80,85,-87,70,85,155
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Nasjonalt stevne,2025-12-28,female - Senior Kvinner 86kg,Eva Kristin Erikson,0,67,70,-72,80,85,-87,70,85,155,0,Spydeberg Atletene,Senior Kvinner,Gym Thonerud

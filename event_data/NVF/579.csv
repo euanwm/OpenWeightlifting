@@ -1,12 +1,20 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn,Emil Røvik,55,27,30,-32,29,32,-34,30,32,62
-Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn,Henrik Eskerod,67,26,29,-31,29,-33,34,29,34,63
-Hitra VK Seriestevne,2024-02-14,male - Veteran Menn over 35,Kenneth Nordgård,89,35,40,-43,44,47,50,40,50,90
-Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn,Martin Christoffer Nordgård,67,28,31,-34,32,35,38,31,38,69
-Hitra VK Seriestevne,2024-02-14,male - Veteran Menn over 45,Martin Hatle,81,57,-61,62,67,72,75,62,75,137
-Hitra VK Seriestevne,2024-02-14,female - Ungdom Kvinner,Mathea Dyvik Kvaale,55,30,32,-34,40,43,46,32,46,78
-Hitra VK Seriestevne,2024-02-14,female - Ungdom Kvinner,Natali Siska,45,14,17,-18,19,21,23,17,23,40
-Hitra VK Seriestevne,2024-02-14,male - Veteran Menn over 50,Roar Aune,89,42,44,46,54,58,-62,46,58,104
-Hitra VK Seriestevne,2024-02-14,female - Ungdom Kvinner,Sigrid Johanne Røvik,64,30,32,34,43,45,47,34,47,81
-Hitra VK Seriestevne,2024-02-14,female - Ungdom Kvinner,Solveig Olsen,45,18,20,22,24,26,28,22,28,50
-Hitra VK Seriestevne,2024-02-14,male - Veteran Menn over 50,Steinar Wedø,89,50,55,60,60,65,-70,60,65,125
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn 67kg,Henrik Eskerod,0,26,29,-31,29,-33,34,29,34,63,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Veteran Menn over 35 89kg,Kenneth Nordgård,0,35,40,-43,44,47,50,40,50,90,0,Hitra VK,Veteran Menn over 35,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn 67kg,Martin Christoffer Nordgård,0,28,31,-34,32,35,38,31,38,69,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,female - Ungdom Kvinner 55kg,Mathea Dyvik Kvaale,0,30,32,-34,40,43,46,32,46,78,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2024-02-14,female - Ungdom Kvinner 45kg,Natali Siska,0,14,17,-18,19,21,23,17,23,40,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Veteran Menn over 50 89kg,Roar Aune,0,42,44,46,54,58,-62,46,58,104,0,Hitra VK,Veteran Menn over 50,Sandstad
+Hitra VK Seriestevne,2024-02-14,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,30,32,34,43,45,47,34,47,81,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2024-02-14,female - Ungdom Kvinner 45kg,Solveig Olsen,0,18,20,22,24,26,28,22,28,50,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Veteran Menn over 50 89kg,Steinar Wedø,0,50,55,60,60,65,-70,60,65,125,0,Hitra VK,Veteran Menn over 50,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Veteran Menn over 45 81kg,Martin Hatle,0,57,-61,62,67,72,75,62,75,137,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn 55kg,Emil Røvik,0,27,30,-32,29,32,-34,30,32,62,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn 67kg,Tomack Sand,0,-78,78,81,-100,100,-106,81,100,181,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Senior Menn 61kg,Kim Kvernø,0,81,85,87,101,105,108,87,108,195,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Senior Menn 89kg,Remy Heggvik Aune,0,110,113,-115,142,146,150,113,150,263,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Senior Menn 102kg,Mikal Akseth,0,113,118,-122,147,155,-160,118,155,273,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn 81kg,Rene A. Rand Djupå,0,71,73,75,88,91,93,75,93,168,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Senior Menn 81kg,Marius Haranes,0,94,98,-101,109,113,116,98,116,214,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Senior Menn 81kg,Runar Klungervik,0,98,-102,102,120,125,-130,102,125,227,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2024-02-14,male - Ungdom Menn 55kg,Roland Siska,0,48,51,-54,65,68,-70,51,68,119,0,Hitra VK,Ungdom Menn,Sandstad

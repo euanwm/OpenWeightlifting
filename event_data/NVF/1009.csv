@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Lenja AK Nasjonalt stevne,2024-10-05,female - Ungdom Kvinner,Arwen Olea D. Ravneng,64,24,26,-27,32,35,37,26,37,63
-Lenja AK Nasjonalt stevne,2024-10-05,male - Ungdom Menn,Darian D. Amundsen,49,17,19,20,26,29,31,20,31,51
-Lenja AK Nasjonalt stevne,2024-10-05,female - Ungdom Kvinner,Luna Wangberg Møgster,55,20,23,24,28,30,32,24,32,56
-Lenja AK Nasjonalt stevne,2024-10-05,male - Veteran Menn over 35,Thomas Galåen,81,57,-62,66,65,-69,70,66,70,136
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Lenja AK Nasjonalt stevne,2024-10-05,female - Ungdom Kvinner 64kg,Arwen Olea D. Ravneng,0,24,26,-27,32,35,37,26,37,63,0,T&IL National,Ungdom Kvinner,Gressvik
+Lenja AK Nasjonalt stevne,2024-10-05,female - Ungdom Kvinner 55kg,Luna Wangberg Møgster,0,20,23,24,28,30,32,24,32,56,0,T&IL National,Ungdom Kvinner,Gressvik
+Lenja AK Nasjonalt stevne,2024-10-05,male - Veteran Menn over 35 81kg,Thomas Galåen,0,57,-62,66,65,-69,70,66,70,136,0,Lenja AK,Veteran Menn over 35,Gressvik
+Lenja AK Nasjonalt stevne,2024-10-05,male - Ungdom Menn 49kg,Darian D. Amundsen,0,17,19,20,26,29,31,20,31,51,0,T&IL National,Ungdom Menn,Gressvik

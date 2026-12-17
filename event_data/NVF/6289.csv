@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2025-09-19,male - Veteran Menn over 80,Per Stene,88,6,8,0,8,9,0,8,9,17
-Tønsberg-Kam. Seriestevne,2025-09-19,male - Senior Menn,Even Herlin Walaker,71,80,85,90,90,-95,-95,90,90,180
-Tønsberg-Kam. Seriestevne,2025-09-19,male - Veteran Menn over 85,Per Marstad,110,18,0,0,22,23,0,18,23,41
-Tønsberg-Kam. Seriestevne,2025-09-19,male - Senior Menn,Filip Ekrem,79,55,60,-65,85,-87,87,60,87,147
-Tønsberg-Kam. Seriestevne,2025-09-19,female - Senior Kvinner,Oda Wiig,69,65,67,68,85,87,88,68,88,156
-Tønsberg-Kam. Seriestevne,2025-09-19,female - Veteran Kvinner over 40,Ruth Kasirye,77,60,65,0,80,85,0,65,85,150
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2025-09-19,male - Veteran Menn over 80 88kg,Per Stene,0,6,8,0,8,9,0,8,9,17,0,Tønsberg-Kam.,Veteran Menn over 80,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-09-19,male - Senior Menn 71kg,Even Herlin Walaker,0,80,85,90,90,-95,-95,90,90,180,0,Tønsberg-Kam.,Senior Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-09-19,male - Veteran Menn over 85 110kg,Per Marstad,0,18,0,0,22,23,0,18,23,41,0,Tønsberg-Kam.,Veteran Menn over 85,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-09-19,male - Senior Menn 79kg,Filip Ekrem,0,55,60,-65,85,-87,87,60,87,147,0,Tønsberg-Kam.,Senior Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-09-19,female - Senior Kvinner 69kg,Oda Wiig,0,65,67,68,85,87,88,68,88,156,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-09-19,female - Veteran Kvinner over 40 77kg,Ruth Kasirye,0,60,65,0,80,85,0,65,85,150,0,Tønsberg-Kam.,Veteran Kvinner over 40,Tønsberg

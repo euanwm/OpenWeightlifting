@@ -1,12 +1,12 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tysvær VK Seriestevne,2023-08-30,male - Junior Menn,Alexander Eide,109,107,112,117,130,-137,-137,117,130,247
-Tysvær VK Seriestevne,2023-08-30,female - Senior Kvinner,Anette Vårvik Eide,997,50,55,58,65,70,-75,58,70,128
-Tysvær VK Seriestevne,2023-08-30,female - Ungdom Kvinner,Eline Svendsen,71,-50,-50,50,58,-60,-60,50,58,108
-Tysvær VK Seriestevne,2023-08-30,female - Veteran Kvinner over 45,Monika Zakrzewska,87,40,43,-46,63,66,-69,43,66,109
-Tysvær VK Seriestevne,2023-08-30,male - Senior Menn,Jan Egil Austerheim,999,90,100,-105,-125,130,-140,100,130,230
-Tysvær VK Seriestevne,2023-08-30,male - Ungdom Menn,Jonathan Ree,67,50,-55,-55,65,68,72,50,72,122
-Tysvær VK Seriestevne,2023-08-30,male - Ungdom Menn,Ove Berge Christiansen,998,51,55,-58,62,66,70,55,70,125
-Tysvær VK Seriestevne,2023-08-30,male - Junior Menn,Reinert Travieso Olsen,102,85,90,93,110,-115,115,93,115,208
-Tysvær VK Seriestevne,2023-08-30,female - Junior Kvinner,Rina Tysse,64,37,40,-44,45,48,-52,40,48,88
-Tysvær VK Seriestevne,2023-08-30,male - Ungdom Menn,Sean Elliot Paudel,73,70,-76,-76,85,-92,-92,70,85,155
-Tysvær VK Seriestevne,2023-08-30,male - Ungdom Menn,William Kyvik,73,58,62,-65,70,75,-80,62,75,137
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Seriestevne,2023-08-30,male - Junior Menn 109kg,Alexander Eide,0,107,112,117,130,-137,-137,117,130,247,0,Haugesund VK,Junior Menn,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,female - Senior Kvinner +87kg,Anette Vårvik Eide,0,50,55,58,65,70,-75,58,70,128,0,Tysvær VK,Senior Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,female - Ungdom Kvinner 71kg,Eline Svendsen,0,-50,-50,50,58,-60,-60,50,58,108,0,Tysvær VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,female - Veteran Kvinner over 45 87kg,Monika Zakrzewska,0,40,43,-46,63,66,-69,43,66,109,0,Tysvær VK,Veteran Kvinner over 45,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,male - Senior Menn +109kg,Jan Egil Austerheim,0,90,100,-105,-125,130,-140,100,130,230,0,Tysvær VK,Senior Menn,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,male - Ungdom Menn 67kg,Jonathan Ree,0,50,-55,-55,65,68,72,50,72,122,0,Tysvær VK,Ungdom Menn,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,male - Ungdom Menn +102kg,Ove Berge Christiansen,0,51,55,-58,62,66,70,55,70,125,0,Tysvær VK,Ungdom Menn,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,male - Junior Menn 102kg,Reinert Travieso Olsen,0,85,90,93,110,-115,115,93,115,208,0,Haugesund VK,Junior Menn,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,female - Junior Kvinner 64kg,Rina Tysse,0,37,40,-44,45,48,-52,40,48,88,0,Tysvær VK,Junior Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,male - Ungdom Menn 73kg,Sean Elliot Paudel,0,70,-76,-76,85,-92,-92,70,85,155,0,Tysvær VK,Ungdom Menn,Tysværtunet
+Tysvær VK Seriestevne,2023-08-30,male - Ungdom Menn 73kg,William Kyvik,0,58,62,-65,70,75,-80,62,75,137,0,Tysvær VK,Ungdom Menn,Tysværtunet

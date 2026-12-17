@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KVF VETERANER,2002-03-09,male,Arne Daugaard Nielsen,85.0,95.0,0.0,0.0,117.5,0.0,0.0,95.0,117.5,212.5,38,AK Thor
+KVF VETERANER,2002-03-09,male,Benny Østerbye,86.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,43,AK Thor
+KVF VETERANER,2002-03-09,male,Michael Juul Jensen,95.0,85.0,0.0,0.0,117.5,0.0,0.0,85.0,117.5,202.5,41,AK Thor
+KVF VETERANER,2002-03-09,male,Flemming Sandstrøm,88.0,90.0,0.0,0.0,105.0,0.0,0.0,90.0,105.0,195.0,37,AK Thor
+KVF VETERANER,2002-03-09,male,Flemming Krebs,84.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,57,AK Thor
+KVF VETERANER,2002-03-09,male,Steen Sonne,86.0,80.0,0.0,0.0,107.5,0.0,0.0,80.0,107.5,187.5,38,AK Gotha
+KVF VETERANER,2002-03-09,male,Per Christensen,88.0,80.0,0.0,0.0,102.5,0.0,0.0,80.0,102.5,182.5,40,AK Thor
+KVF VETERANER,2002-03-09,male,Jørn Herløv Jensen,61.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,54,AK Dan
+KVF VETERANER,2002-03-09,male,Tommy Andreasen,97.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,40,AK Viking
+KVF VETERANER,2002-03-09,male,Erling Langtved,135.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,47,AK Viking
+KVF VETERANER,2002-03-09,male,Henning Hegnsborg,118.0,75.0,0.0,0.0,107.5,0.0,0.0,75.0,107.5,182.5,55,AK Viking
+KVF VETERANER,2002-03-09,male,Allan Thurø Hansen,92.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,42,VK Ares
+KVF VETERANER,2002-03-09,male,Benny Jensen,79.0,55.0,0.0,0.0,80.0,0.0,0.0,55.0,80.0,135.0,44,AK Viking
+KVF VETERANER,2002-03-09,male,Flemming Sarup,80.0,50.0,0.0,0.0,62.5,0.0,0.0,50.0,62.5,112.5,67,AK Dan
+KVF VETERANER,2002-03-09,male,Kurt Corfitsen,90.0,45.0,0.0,0.0,70.0,0.0,0.0,45.0,70.0,115.0,71,AK Gotha

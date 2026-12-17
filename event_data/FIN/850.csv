@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+MR-CUP,2017-09-21,female 48,Harell Emmi,46.82,31.0,0,0,41.0,0,0,31.0,41.0,72.0,12,PuKa,jv
+MR-CUP,2017-09-21,female 48,Harell Ella,36.95,20.0,0,0,31.0,0,0,20.0,31.0,51.0,10,PuKa,jv
+MR-CUP,2017-09-21,female 53,Iivonen Ella,50.43,38.0,0,0,45.0,0,0,38.0,45.0,83.0,13,PuKa,ks
+MR-CUP,2017-09-21,female 58,Lehtonen Elina,56.91,42.0,0,0,58.0,0,0,42.0,58.0,100.0,16,TAK,ks
+MR-CUP,2017-09-21,female 58,Kauppi Monica,57.41,48.0,0,0,0.0,0,0,48.0,0.0,0.0,17,TAK,ks
+MR-CUP,2017-09-21,female 69,Mäkelä Emilia,65.52,46.0,0,0,62.0,0,0,46.0,62.0,108.0,32,PuKa,jv
+MR-CUP,2017-09-21,male 56,Mikkola Eemeli,43.92,42.0,0,0,50.0,0,0,42.0,50.0,92.0,14,PuKa,ks
+MR-CUP,2017-09-21,male 56,Ojala Veikko,39.33,36.0,0,0,42.0,0,0,36.0,42.0,78.0,11,PuKa,ks
+MR-CUP,2017-09-21,male 56,Hautaniemi Eetu,39.88,27.0,0,0,38.0,0,0,27.0,38.0,65.0,12,PuKa,ks
+MR-CUP,2017-09-21,male 56,Viitasaari Joona,34.33,27.0,0,0,35.0,0,0,27.0,35.0,62.0,13,PuKa,jv
+MR-CUP,2017-09-21,male 62,Niemelä Timi,56.52,50.0,0,0,65.0,0,0,50.0,65.0,115.0,14,PuKa,ks
+MR-CUP,2017-09-21,male 77,Malkavaara Heikki,72.95,47.0,0,0,65.0,0,0,47.0,65.0,112.0,72,PuKa,ks
+MR-CUP,2017-09-21,male 85,Koivisto Eero,83.6,97.0,0,0,115.0,0,0,97.0,115.0,212.0,24,PuKa,ks
+MR-CUP,2017-09-21,male 94,Hietanen Otto,89.42,110.0,0,0,125.0,0,0,110.0,125.0,235.0,40,PuKa,jv
+MR-CUP,2017-09-21,male 94,Parviainen Heikki,89.96,77.0,0,0,106.0,0,0,77.0,106.0,183.0,44,TAK,jv
+MR-CUP,2017-09-21,male 105+,Janhunen Teemu,123.2,120.0,0,0,155.0,0,0,120.0,155.0,275.0,25,PuKa,ks

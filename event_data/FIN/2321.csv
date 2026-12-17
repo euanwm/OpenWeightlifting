@@ -1,0 +1,8 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnalliset kilpailut (VaKi),2023-06-07,female 81,Olli Venla,79.3,50.0,0,0,70.0,0,0,50.0,70.0,120.0,24,VaKi,jv
+Piirikunnalliset kilpailut (VaKi),2023-06-07,male 61,Armilo Lasse,58.7,40.0,0,0,55.0,0,0,40.0,55.0,95.0,68,VaKi,pk
+Piirikunnalliset kilpailut (VaKi),2023-06-07,male 73,Säilä Petteri,72.4,57.0,0,0,90.0,0,0,57.0,90.0,147.0,29,VaKi,pk
+Piirikunnalliset kilpailut (VaKi),2023-06-07,male 89,Kyrönperä Jorma,83.8,83.0,0,0,100.0,0,0,83.0,100.0,183.0,61,VaKi,pk
+Piirikunnalliset kilpailut (VaKi),2023-06-07,male 89,Rönnholm Isak,83.2,95.0,0,0,0.0,0,0,95.0,0.0,0.0,24,VaKi,jv
+Piirikunnalliset kilpailut (VaKi),2023-06-07,male 96,Vesala Antti,90.1,70.0,0,0,95.0,0,0,70.0,95.0,165.0,33,VaKi,jv
+Piirikunnalliset kilpailut (VaKi),2023-06-07,male 109,Mäenpää Niko,108.9,70.0,0,0,95.0,0,0,70.0,95.0,165.0,25,VaKi,jv

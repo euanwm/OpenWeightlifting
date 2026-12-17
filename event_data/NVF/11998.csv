@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 55,Robert Finnanger,85,55,-58,58,75,78,-80,58,78,136
-Namsos VK Seriestevne,2026-09-17,male - Senior Menn,Kristian Silderen Hammer,110,70,75,80,90,95,100,80,100,180
-Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 75,Sverre Winnberg,95,45,50,52,65,69,-71,52,69,121
-Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 45,Olav Roger Laugen,85,45,50,52,54,58,60,52,60,112
-Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 80,Leif Hepsø,110,50,-52,-52,0,0,0,50,0.0,0.0
-Namsos VK Seriestevne,2026-09-17,male - Senior Menn,Pål Frøyen Vereide,110,55,60,-65,70,80,83,60,83,143
-Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 40,Eivind Johansen,85,42,45,47,55,60,62,47,62,109
-Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 55,Per Olav Meosli,95,70,-75,0,80,-85,0,70,80,150
-Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 55,Bjørn Tore Wiik,85,-75,75,-82,0,0,0,75,0.0,0.0
-Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 35,Lars Espen Grubbmo,85,58,63,65,75,80,-85,65,80,145
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 55 85kg,Robert Finnanger,0,55,-58,58,75,78,-80,58,78,136,0,Namsos VK,Veteran Menn over 55,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Senior Menn 110kg,Kristian Silderen Hammer,0,70,75,80,90,95,100,80,100,180,0,Namsos VK,Senior Menn,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 75 95kg,Sverre Winnberg,0,45,50,52,65,69,-71,52,69,121,0,Namsos VK,Veteran Menn over 75,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 45 85kg,Olav Roger Laugen,0,45,50,52,54,58,60,52,60,112,0,Namsos VK,Veteran Menn over 45,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 80 110kg,Leif Hepsø,0,50,-52,-52,0,0,0,50,0.0,0.0,0,Namsos VK,Veteran Menn over 80,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Senior Menn 110kg,Pål Frøyen Vereide,0,55,60,-65,70,80,83,60,83,143,0,Namsos VK,Senior Menn,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 40 85kg,Eivind Johansen,0,42,45,47,55,60,62,47,62,109,0,Namsos VK,Veteran Menn over 40,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 55 95kg,Per Olav Meosli,0,70,-75,0,80,-85,0,70,80,150,0,Namsos VK,Veteran Menn over 55,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 55 85kg,Bjørn Tore Wiik,0,-75,75,-82,0,0,0,75,0.0,0.0,0,Namsos VK,Veteran Menn over 55,Namsoshallen
+Namsos VK Seriestevne,2026-09-17,male - Veteran Menn over 35 85kg,Lars Espen Grubbmo,0,58,63,65,75,80,-85,65,80,145,0,Namsos VK,Veteran Menn over 35,Namsoshallen

@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 50,Bjørn Tore Wiik,89,-85,-85,-85,95,100,-104,0.0,100,0.0
-Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 80,Leif Hepsø,109,50,55,57,70,75,-77,57,75,132
-Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 45,Sturla Tømmerås,96,40,45,50,50,55,60,50,60,110
-Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 75,Sverre Winnberg,96,40,45,47,50,55,60,47,60,107
-Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 75,William Wågan,81,25,30,33,35,40,-42,33,40,73
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 50 89kg,Bjørn Tore Wiik,0,-85,-85,-85,95,100,-104,0.0,100,0.0,0,Namsos VK,Veteran Menn over 50,Namsoshallen
+Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 80 109kg,Leif Hepsø,0,50,55,57,70,75,-77,57,75,132,0,Namsos VK,Veteran Menn over 80,Namsoshallen
+Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 45 96kg,Sturla Tømmerås,0,40,45,50,50,55,60,50,60,110,0,Namsos VK,Veteran Menn over 45,Namsoshallen
+Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 75 96kg,Sverre Winnberg,0,40,45,47,50,55,60,47,60,107,0,Namsos VK,Veteran Menn over 75,Namsoshallen
+Namsos VK Seriestevne,2024-06-20,male - Veteran Menn over 75 81kg,William Wågan,0,25,30,33,35,40,-42,33,40,73,0,Namsos VK,Veteran Menn over 75,Namsoshallen

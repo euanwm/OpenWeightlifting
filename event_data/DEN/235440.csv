@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+PROMOTION CUP,2000-09-23,male,Henrik Nobel,102.0,132.5,0.0,0.0,167.5,0.0,0.0,132.5,167.5,300.0,26,AK Gotha
+PROMOTION CUP,2000-09-23,male,Jan Severinsen,92.0,110.0,0.0,0.0,125.0,0.0,0.0,110.0,125.0,235.0,21,AK Jyden
+PROMOTION CUP,2000-09-23,male,Kristian Kofod,80.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,17,Bagsværd VK
+PROMOTION CUP,2000-09-23,male,Danny Petersen,86.0,95.0,0.0,0.0,122.5,0.0,0.0,95.0,122.5,217.5,20,AK Atlas
+PROMOTION CUP,2000-09-23,male,Jesper Bojsen,75.0,90.0,0.0,0.0,112.5,0.0,0.0,90.0,112.5,202.5,16,VK 49
+PROMOTION CUP,2000-09-23,male,Hans Henriksen,76.0,85.0,0.0,0.0,107.5,0.0,0.0,85.0,107.5,192.5,17,AK Gotha
+PROMOTION CUP,2000-09-23,male,Anders Knudsen,70.0,70.0,0.0,0.0,92.5,0.0,0.0,70.0,92.5,162.5,17,VK 49
+PROMOTION CUP,2000-09-23,male,Kasper R. Andersen,72.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,16,AK Dan
+PROMOTION CUP,2000-09-23,male,Simon Petersen,53.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,13,AK Atlas
+PROMOTION CUP,2000-09-23,female,Anja Bærentsen,64.0,60.0,0.0,0.0,72.5,0.0,0.0,60.0,72.5,132.5,21,AK Jyden
+PROMOTION CUP,2000-09-23,female,Marga Jørgensen,54.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,45,Ringsted IF

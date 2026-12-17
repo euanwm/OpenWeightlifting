@@ -1,0 +1,70 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM UJSV Stockholm,2019-05-25,male -55kg,Melker LUNDIN,48.0,46.0,48.0,-50.0,60.0,62.0,64.0,48.0,64.0,112.0,13,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,male -55kg,David RANGER,53.2,-50.0,50.0,-53.0,0.0,-0.0,-0.0,50.0,0.0,0.0,29,Fit4Life TK
+DM UJSV Stockholm,2019-05-25,male -61kg,Kalle LINDHOLM,60.2,60.0,63.0,-65.0,73.0,77.0,80.0,63.0,80.0,143.0,19,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,male -67kg,Marcus NILSSON,66.3,90.0,95.0,-98.0,120.0,-125.0,-125.0,95.0,120.0,215.0,27,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -67kg,Nils STANG,66.8,50.0,54.0,-58.0,63.0,67.0,70.0,54.0,70.0,124.0,16,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -73kg,Fabian CABRÉ,73.0,95.0,100.0,102.0,120.0,126.0,129.0,102.0,129.0,231.0,18,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,male -73kg,Sam BURMAN,73.0,100.0,105.0,-110.0,115.0,120.0,125.0,105.0,125.0,230.0,25,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -73kg,Sebastian WESTERLUND,71.6,90.0,-95.0,-95.0,111.0,-117.0,-117.0,90.0,111.0,201.0,20,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,male -73kg,Peter WAHLGREN,71.7,65.0,-68.0,-71.0,-84.0,85.0,-88.0,65.0,85.0,150.0,63,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -73kg,Anders HÖRNDAHL,72.4,61.0,64.0,66.0,-76.0,-80.0,80.0,66.0,80.0,146.0,46,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -73kg,Jonas KREPP,69.5,47.0,51.0,-54.0,65.0,68.0,72.0,51.0,72.0,123.0,15,Nordic AK
+DM UJSV Stockholm,2019-05-25,male -81kg,Anton ASTRÉN,80.7,93.0,-97.0,-98.0,125.0,-128.0,-128.0,93.0,125.0,218.0,24,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -81kg,Simon PETERSSON,79.8,84.0,87.0,90.0,105.0,110.0,114.0,90.0,114.0,204.0,26,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -81kg,Thomas NORLANDER,79.2,60.0,64.0,-67.0,82.0,-87.0,87.0,64.0,87.0,151.0,64,Sundbybergs TK
+DM UJSV Stockholm,2019-05-25,male -81kg,Hans MAGNUSSON,80.4,38.0,41.0,-43.0,58.0,-61.0,-61.0,41.0,58.0,99.0,74,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,male -81kg,Jorma KORTELAINEN,79.8,69.0,-72.0,72.0,-94.0,-94.0,-94.0,72.0,0.0,0.0,58,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,male -89kg,Niklas ZETTERVALL,87.6,83.0,87.0,90.0,102.0,107.0,110.0,90.0,110.0,200.0,31,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,male -89kg,Daniel ENGMAN,85.9,70.0,75.0,78.0,100.0,-104.0,105.0,78.0,105.0,183.0,36,Södra TK
+DM UJSV Stockholm,2019-05-25,male -89kg,Andreas SCHNEIDER WIRÉN,86.9,82.0,85.0,-88.0,94.0,97.0,-102.0,85.0,97.0,182.0,42,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -89kg,Alex JOHANSSON,81.8,73.0,77.0,80.0,90.0,-95.0,96.0,80.0,96.0,176.0,18,Sundbybergs TK
+DM UJSV Stockholm,2019-05-25,male -89kg,Mats WILEEN HULTMAN,87.4,70.0,-73.0,-73.0,95.0,-98.0,-100.0,70.0,95.0,165.0,55,Nordic AK
+DM UJSV Stockholm,2019-05-25,male -89kg,Fredrik MALMQVIST,87.7,-67.0,67.0,-74.0,85.0,-92.0,96.0,67.0,96.0,163.0,40,Södra TK
+DM UJSV Stockholm,2019-05-25,male -89kg,Erik STRÖMBERG,83.4,64.0,67.0,-71.0,87.0,-92.0,-93.0,67.0,87.0,154.0,28,Sundbybergs TK
+DM UJSV Stockholm,2019-05-25,male -89kg,Stefan BERGLUND,84.8,54.0,-57.0,57.0,64.0,-69.0,-71.0,57.0,64.0,121.0,53,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,male -96kg,Noah PEREIRA,92.8,-105.0,-105.0,105.0,125.0,-130.0,130.0,105.0,130.0,235.0,22,Stockholms AK
+DM UJSV Stockholm,2019-05-25,male -96kg,Henrik DAGMALM,95.9,77.0,82.0,-85.0,98.0,-102.0,-104.0,82.0,98.0,180.0,45,Nordic AK
+DM UJSV Stockholm,2019-05-25,male -96kg,Jonas LINDGREN,89.5,68.0,74.0,-79.0,90.0,96.0,-101.0,74.0,96.0,170.0,43,Nordic AK
+DM UJSV Stockholm,2019-05-25,male -96kg,Theodore LÖÖV VON HAGE,95.9,-103.0,103.0,-108.0,-125.0,-125.0,-125.0,103.0,0.0,0.0,16,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,male -102kg,Alfons KARLSSON,97.0,125.0,132.0,-136.0,155.0,-160.0,-0.0,132.0,155.0,287.0,21,Sundbybergs TK
+DM UJSV Stockholm,2019-05-25,male -102kg,Patrik JÖNSSON,98.4,102.0,106.0,108.0,117.0,121.0,125.0,108.0,125.0,233.0,38,Sundbybergs TK
+DM UJSV Stockholm,2019-05-25,male -102kg,Peter NORGREN,98.8,46.0,50.0,52.0,56.0,61.0,-65.0,52.0,61.0,113.0,68,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,male -109kg,Orri TÓMASSON,104.6,91.0,95.0,98.0,112.0,117.0,122.0,98.0,122.0,220.0,36,Sundbybergs TK
+DM UJSV Stockholm,2019-05-25,male +109kg,Emir KURTI,114.6,120.0,-131.0,-131.0,160.0,170.0,-0.0,120.0,170.0,290.0,24,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,male +109kg,Tomas KARLSSON,131.4,-110.0,112.0,-116.0,135.0,-142.0,-0.0,112.0,135.0,247.0,46,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,male +109kg,Jan HINRICHSEN,140.1,62.0,-67.0,-70.0,95.0,-100.0,-0.0,62.0,95.0,157.0,65,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,female -49  kg,Anna HILLINGE,48.8,52.0,55.0,-57.0,56.0,59.0,62.0,55.0,62.0,117.0,24,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -49  kg,Caroline LAGERBORG,46.2,43.0,45.0,-47.0,57.0,59.0,-62.0,45.0,59.0,104.0,33,Fit4Life TK
+DM UJSV Stockholm,2019-05-25,female -49  kg,Wilda QUIST,48.9,37.0,-39.0,-39.0,50.0,52.0,-54.0,37.0,52.0,89.0,13,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,female -55kg,Cecilia LANDGREN,54.5,-68.0,68.0,-72.0,89.0,-93.0,-93.0,68.0,89.0,157.0,31,Stockholms AK
+DM UJSV Stockholm,2019-05-25,female -55kg,Mikaela KELLNER,54.4,52.0,55.0,-57.0,72.0,75.0,77.0,55.0,77.0,132.0,41,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -55kg,Sophia HUZELIUS,54.9,52.0,55.0,-58.0,68.0,-72.0,74.0,55.0,74.0,129.0,27,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -55kg,Malin FAHLANDER,53.9,52.0,-54.0,55.0,58.0,-60.0,60.0,55.0,60.0,115.0,30,Become an Athlete SS
+DM UJSV Stockholm,2019-05-25,female -55kg,Elsa ÖRNEBLAD,53.8,30.0,33.0,35.0,39.0,42.0,45.0,35.0,45.0,80.0,13,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,female -59kg,Emma WINELL,58.4,60.0,63.0,-65.0,77.0,80.0,-82.0,63.0,80.0,143.0,23,Become an Athlete SS
+DM UJSV Stockholm,2019-05-25,female -59kg,Lina BACKLUND,58.8,60.0,-63.0,-63.0,72.0,77.0,-80.0,60.0,77.0,137.0,16,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -59kg,Erika BJÖRNSDOTTER,57.4,52.0,-55.0,-56.0,65.0,68.0,-70.0,52.0,68.0,120.0,39,Fit4Life TK
+DM UJSV Stockholm,2019-05-25,female -59kg,Kristine GUSTAFSSON,58.2,45.0,59.0,52.0,56.0,60.0,63.0,59.0,63.0,122.0,30,IK Birka
+DM UJSV Stockholm,2019-05-25,female -59kg,Elin JUNSJÖ BJÄRKSTEDT,55.3,45.0,47.0,-49.0,-58.0,58.0,60.0,47.0,60.0,107.0,42,IK Birka
+DM UJSV Stockholm,2019-05-25,female -59kg,Olivia FALK,56.9,-52.0,53.0,-57.0,-72.0,-72.0,-72.0,53.0,0.0,0.0,41,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,female -64kg,Jenny ADOLFSSON,59.7,80.0,-83.0,-84.0,95.0,-100.0,-0.0,80.0,95.0,175.0,37,Stockholms AK
+DM UJSV Stockholm,2019-05-25,female -64kg,Marica MERKEL JOHANSSON,63.2,72.0,-75.0,-75.0,86.0,-89.0,89.0,72.0,89.0,161.0,28,Stockholms AK
+DM UJSV Stockholm,2019-05-25,female -64kg,Jenny ENGLUND GRASS,61.5,-70.0,70.0,-73.0,82.0,85.0,-88.0,70.0,85.0,155.0,27,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -64kg,Maria LILJEQVIST,62.3,52.0,55.0,58.0,71.0,74.0,77.0,58.0,77.0,135.0,41,IK Birka
+DM UJSV Stockholm,2019-05-25,female -64kg,Rebecca ÖBERG,62.2,55.0,58.0,60.0,63.0,66.0,69.0,60.0,69.0,129.0,22,Fit4Life TK
+DM UJSV Stockholm,2019-05-25,female -64kg,Nilla WERMERSSON,62.2,35.0,39.0,42.0,48.0,52.0,55.0,42.0,55.0,97.0,15,Stockholms AK
+DM UJSV Stockholm,2019-05-25,female -64kg,Elin PAULSSON,62.4,35.0,-39.0,-43.0,48.0,52.0,-56.0,35.0,52.0,87.0,16,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,female -64kg,Linda ÖQVIST,62.3,26.0,28.0,-30.0,38.0,40.0,42.0,28.0,42.0,70.0,17,IK Birka
+DM UJSV Stockholm,2019-05-25,female -71kg,Maria AXNÉR,70.0,45.0,48.0,50.0,-60.0,60.0,65.0,50.0,65.0,115.0,41,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -71kg,Carola HANSEN,70.1,45.0,47.0,49.0,60.0,63.0,-65.0,49.0,63.0,112.0,55,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -71kg,Nasaa ZVGZEE,65.6,45.0,-50.0,50.0,57.0,62.0,-66.0,50.0,62.0,112.0,38,Vallentuna TK
+DM UJSV Stockholm,2019-05-25,female -71kg,Leah HELLER,69.4,35.0,38.0,42.0,45.0,48.0,50.0,42.0,50.0,92.0,11,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,female -71kg,My BJERREGAARD,70.7,-67.0,-70.0,-70.0,80.0,-85.0,-85.0,0.0,80.0,0.0,24,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -76kg,Sarah HÅKANSSON,74.3,54.0,-57.0,57.0,63.0,66.0,-68.0,57.0,66.0,123.0,29,Fit4Life TK
+DM UJSV Stockholm,2019-05-25,female -76kg,Nike KELBEL,73.5,45.0,48.0,50.0,-55.0,55.0,-58.0,50.0,55.0,105.0,20,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,female -81kg,Fanny STENKVIST,79.5,50.0,53.0,55.0,75.0,79.0,82.0,55.0,82.0,137.0,21,Nordic AK
+DM UJSV Stockholm,2019-05-25,female -81kg,Moa METZNER,80.0,34.0,37.0,40.0,38.0,42.0,46.0,40.0,46.0,86.0,13,Spårvägens TLK
+DM UJSV Stockholm,2019-05-25,female -87kg,Paula JUNHOV RINDBERG,83.5,-88.0,-88.0,-88.0,105.0,-109.0,-109.0,0.0,105.0,0.0,31,Stockholms AK
+DM UJSV Stockholm,2019-05-25,female +87kg,Ulrika EKSTRÖM,91.3,62.0,-65.0,-65.0,72.0,76.0,-80.0,62.0,76.0,138.0,37,Nordic AK
+DM UJSV Stockholm,2019-05-25,female +87kg,Maria SKOGLUND,94.8,34.0,36.0,38.0,-54.0,54.0,-56.0,38.0,54.0,92.0,48,Stockholms AK

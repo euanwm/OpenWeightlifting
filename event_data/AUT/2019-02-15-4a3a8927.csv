@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+MM,2019-02-15,male -89,Najemnik Christoph,83.0,98.0,0,0,100.0,0,0,98.0,100.0,198.0,22,SVS OMV Schwechat,NÖ,yes
+MM,2019-02-15,male -81,Najemnik Matthias,74.0,83.0,0,0,100.0,0,0,83.0,100.0,183.0,47,SVS OMV Schwechat,NÖ,yes
+MM,2019-02-15,male -109,Lackner Hubert,103.2,80.0,0,0,100.0,0,0,80.0,100.0,180.0,58,SVS OMV Schwechat,NÖ,yes
+MM,2019-02-15,male -89,Schrall Tobias,88.5,61.0,0,0,77.0,0,0,61.0,77.0,138.0,16,SVS OMV Schwechat,NÖ,yes
+MM,2019-02-15,female -64,Wodak Nina,63.9,38.0,0,0,48.0,0,0,38.0,48.0,86.0,16,SVS OMV Schwechat,NÖ,yes
+MM,2019-02-15,male +109,Unger Hannes,109.2,106.0,0,0,125.0,0,0,106.0,125.0,231.0,33,ASKÖ AK Traiskirchen,NÖ,yes
+MM,2019-02-15,male -89,Nowak Heinz,85.2,60.0,0,0,75.0,0,0,60.0,75.0,135.0,48,ASKÖ AK Traiskirchen,NÖ,yes
+MM,2019-02-15,male -96,Suchard Mario,93.0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,48,ASKÖ AK Traiskirchen,NÖ,yes
+MM,2019-02-15,female -64,"Pretterklieber Bettina, Dr.",61.9,35.0,0,0,50.0,0,0,35.0,50.0,85.0,41,ASKÖ AK Traiskirchen,NÖ,yes
+MM,2019-02-15,female -59,Tanzer Magdalena,55.9,43.0,0,0,60.0,0,0,43.0,60.0,103.0,40,ASKÖ AK Traiskirchen,NÖ,yes

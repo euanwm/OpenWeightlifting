@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Øst masters 2026,2026-10-10,male 40-44år  -85kg,Lennert Schultz,83.45,80.0,-84.0,-86.0,106.0,111.0,-120.0,80.0,111.0,191.0,40,Alfa Omega
+Øst masters 2026,2026-10-10,male 40-44år  -95kg,Anders Randløv,91.35,90.0,95.0,100.0,115.0,120.0,125.0,100.0,125.0,225.0,42,HG Vægtløftning/Styrkeløft
+Øst masters 2026,2026-10-10,male 40-44år  -110kg,Morten Salling Gudnitz,101.45,103.0,110.0,-115.0,120.0,130.0,-0.0,110.0,130.0,240.0,44,AK Dan
+Øst masters 2026,2026-10-10,male 45-49år  -75kg,David Mumm Brodersen,73.35,45.0,50.0,-52.0,60.0,65.0,70.0,50.0,70.0,120.0,47,HG Vægtløftning/Styrkeløft
+Øst masters 2026,2026-10-10,male 50-54år  -85kg,Janick Navne,82.55,70.0,74.0,78.0,90.0,100.0,-109.0,78.0,100.0,178.0,52,AK Thor
+Øst masters 2026,2026-10-10,male 50-54år  -95kg,Morten Enevoldsen,86.05,65.0,70.0,-75.0,88.0,92.0,-100.0,70.0,92.0,162.0,49,Bagsværd VK
+Øst masters 2026,2026-10-10,male 55-59år  -85kg,Kent Rømer,82.45,66.0,-71.0,71.0,80.0,87.0,-94.0,71.0,87.0,158.0,58,Ålholm IF
+Øst masters 2026,2026-10-10,male 55-59år  -85kg,Jesper Ottosen,83.05,55.0,58.0,62.0,75.0,-78.0,78.0,62.0,78.0,140.0,55,Ålholm IF
+Øst masters 2026,2026-10-10,male 55-59år  -95kg,Frederik Christian Krebs,85.75,57.0,60.0,-62.0,-72.0,75.0,77.0,60.0,77.0,137.0,56,Bagsværd VK
+Øst masters 2026,2026-10-10,male 55-59år  -95kg,Hans Sanderson,91.35,55.0,60.0,65.0,0.0,-0.0,-0.0,65.0,0.0,0.0,58,Bagsværd VK
+Øst masters 2026,2026-10-10,male 55-59år  -110kg,Alex Nielsen,99.65,71.0,75.0,80.0,90.0,95.0,-100.0,80.0,95.0,175.0,56,Ålholm IF
+Øst masters 2026,2026-10-10,male 60-64år  -95kg,Thomas Sandager,94.25,70.0,75.0,-0.0,90.0,97.0,-0.0,75.0,97.0,172.0,63,HG Vægtløftning/Styrkeløft
+Øst masters 2026,2026-10-10,male 65-69år  -75kg,Klaus Lambæk,73.95,56.0,58.0,60.0,70.0,74.0,-76.0,60.0,74.0,134.0,64,Gladsaxe Crossfit
+Øst masters 2026,2026-10-10,male 75-79år  -75kg,Erik Lennett,74.65,37.0,40.0,43.0,48.0,52.0,55.0,43.0,55.0,98.0,76,Ringsted IF
+Øst masters 2026,2026-10-10,male 75-79år  -85kg,Niels Yde,79.95,25.0,30.0,33.0,30.0,34.0,-38.0,33.0,34.0,67.0,74,Alfa Omega
+Øst masters 2026,2026-10-10,male 80-84år  -85kg,Erling Johansen,81.55,45.0,-50.0,-50.0,-60.0,60.0,62.0,45.0,62.0,107.0,81,HG Vægtløftning/Styrkeløft
+Øst masters 2026,2026-10-10,female 35-39år  -57kg,Dana Aonofriesei,54.45,35.0,38.0,-42.0,45.0,48.0,51.0,38.0,51.0,89.0,38,AK Thor
+Øst masters 2026,2026-10-10,female 35-39år  -69kg,Katrine Folmann Finne,61.35,-51.0,51.0,54.0,66.0,69.0,-71.0,54.0,69.0,123.0,36,AK Dan
+Øst masters 2026,2026-10-10,female 35-39år  -77kg,Maria Dalgas,70.75,48.0,52.0,-56.0,68.0,70.0,73.0,52.0,73.0,125.0,36,AK Thor
+Øst masters 2026,2026-10-10,female 35-39år  +86kg,Maria Egelund Kristensen,108.95,58.0,61.0,64.0,66.0,69.0,71.0,64.0,71.0,135.0,34,IK 99
+Øst masters 2026,2026-10-10,female 40-44år  -49kg,Daniela Peña Neira,48.05,31.0,-34.0,-34.0,40.0,-43.0,44.0,31.0,44.0,75.0,40,Alfa Omega
+Øst masters 2026,2026-10-10,female 40-44år  -53kg,Hadia Soria,52.55,53.0,56.0,-58.0,-68.0,68.0,71.0,56.0,71.0,127.0,41,Bagsværd VK
+Øst masters 2026,2026-10-10,female 40-44år  -57kg,Eline Thorn,55.35,51.0,53.0,-55.0,69.0,-72.0,-72.0,53.0,69.0,122.0,42,Alfa Omega
+Øst masters 2026,2026-10-10,female 40-44år  -69kg,Laila Dahl,61.85,38.0,41.0,44.0,58.0,62.0,66.0,44.0,66.0,110.0,40,AK Dan
+Øst masters 2026,2026-10-10,female 40-44år  -69kg,Lise Morgils,67.95,45.0,47.0,50.0,57.0,60.0,63.0,50.0,63.0,113.0,40,Gladsaxe Crossfit
+Øst masters 2026,2026-10-10,female 50-54år  -77kg,Lone Tonsgaard,75.75,36.0,38.0,40.0,50.0,54.0,-58.0,40.0,54.0,94.0,53,Gladsaxe Crossfit
+Øst masters 2026,2026-10-10,female 50-54år  -77kg,Sarah Møller,71.85,35.0,38.0,41.0,51.0,54.0,-58.0,41.0,54.0,95.0,51,Alfa Omega
+Øst masters 2026,2026-10-10,female 50-54år  -86kg,Jeanett Maigaard Brun Christiensen,80.65,35.0,40.0,-45.0,45.0,50.0,55.0,40.0,55.0,95.0,51,HG Vægtløftning/Styrkeløft
+Øst masters 2026,2026-10-10,female 55-59år  -69kg,Lis Glasdam Jensen,64.15,39.0,40.0,-41.0,45.0,50.0,53.0,40.0,53.0,93.0,58,Alfa Omega
+Øst masters 2026,2026-10-10,female 60-64år  -69kg,Amanda Obel Rosendahl,64.55,39.0,42.0,44.0,51.0,-54.0,54.0,44.0,54.0,98.0,64,AK Viking
+Øst masters 2026,2026-10-10,female 70-74år  -53kg,Marga Jørgensen,51.15,22.0,245.0,26.0,30.0,33.0,35.0,245.0,35.0,280.0,71,Ringsted IF
+Øst masters 2026,2026-10-10,female 70-74år  -61kg,Kirsten Krebs Hansen,59.45,18.0,19.0,20.0,21.0,22.0,23.0,20.0,23.0,43.0,73,Alfa Omega
+Øst masters 2026,2026-10-10,female 70-74år  -69kg,Lene Dorit Larsen,68.25,21.0,22.0,23.0,26.0,28.0,-30.0,23.0,28.0,51.0,71,Ringsted IF

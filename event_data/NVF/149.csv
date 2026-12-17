@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2023-03-22,male - Ungdom Menn,Daniel Mikalsen Jørstad,61,25,-27,-27,-35,35,-37,25,35,60
-Hitra VK Seriestevne,2023-03-22,male - Veteran Menn over 45,Kenneth Kaald Jørgensen,96,52,55,57,72,76,80,57,80,137
-Hitra VK Seriestevne,2023-03-22,male - Senior Menn,Marius Haranes,81,-90,-90,-90,110,114,-117,0.0,114,0.0
-Hitra VK Seriestevne,2023-03-22,female - Ungdom Kvinner,Mathea Kvaale,55,24,26,-28,30,34,-36,26,34,60
-Hitra VK Seriestevne,2023-03-22,male - Senior Menn,Mikal Akseth,999,120,-125,-125,140,150,-160,120,150,270
-Hitra VK Seriestevne,2023-03-22,male - Senior Menn,Remy Heggvik Aune,89,108,-111,111,140,145,-150,111,145,256
-Hitra VK Seriestevne,2023-03-22,male - Ungdom Menn,Rene Djupå,73,66,68,70,78,81,84,70,84,154
-Hitra VK Seriestevne,2023-03-22,male - Ungdom Menn,Roland Siska,49,30,-33,35,45,49,53,35,53,88
-Hitra VK Seriestevne,2023-03-22,female - Ungdom Kvinner,Sigrid Johanne Røvik,59,17,19,21,20,23,25,21,25,46
-Hitra VK Seriestevne,2023-03-22,male - Ungdom Menn,Tomack Sand,67,65,68,70,85,90,-95,70,90,160
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2023-03-22,male - Ungdom Menn 61kg,Daniel Mikalsen Jørstad,0,25,-27,-27,-35,35,-37,25,35,60,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2023-03-22,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,52,55,57,72,76,80,57,80,137,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Seriestevne,2023-03-22,female - Ungdom Kvinner 55kg,Mathea Kvaale,0,24,26,-28,30,34,-36,26,34,60,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2023-03-22,male - Senior Menn +109kg,Mikal Akseth,0,120,-125,-125,140,150,-160,120,150,270,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2023-03-22,male - Senior Menn 89kg,Remy Heggvik Aune,0,108,-111,111,140,145,-150,111,145,256,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2023-03-22,male - Ungdom Menn 73kg,Rene Djupå,0,66,68,70,78,81,84,70,84,154,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2023-03-22,female - Ungdom Kvinner 59kg,Sigrid Johanne Røvik,0,17,19,21,20,23,25,21,25,46,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2023-03-22,male - Ungdom Menn 67kg,Tomack Sand,0,65,68,70,85,90,-95,70,90,160,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2023-03-22,male - Senior Menn 81kg,Marius Haranes,0,-90,-90,-90,110,114,-117,0.0,114,0.0,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2023-03-22,male - Ungdom Menn 49kg,Roland Siska,0,30,-33,35,45,49,53,35,53,88,0,Hitra VK,Ungdom Menn,Sandstad

@@ -1,12 +1,43 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 35,Erlend Nordrum,94,60,65,70,80,90,95,70,95,165
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 35,John Anders Terland,999,-100,-100,100,120,127,-132,100,127,227
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 40,Andreas Nordmo Skauen,94,64,70,75,84,90,95,75,95,170
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 45,Robert Grønland,79,74,77,-80,100,105,-110,77,105,182
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 45,Bjørn Henning Rundberget,110,65,70,-76,85,91,96,70,96,166
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 45,Kenneth Rusek,999,40,44,48,60,70,75,48,75,123
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 50,Roy Arne Bysveen,71,50,54,57,70,75,76,57,76,133
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 50,Cornelius Wiedswang,110,50,55,58,55,60,65,58,65,123
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 55,Lars-Thomas Grønlien,94,70,-73,75,85,90,95,75,95,170
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 65,Pål Andersen,110,45,50,-52,55,60,63,50,63,113
-T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 70,Johan Thonerud,110,48,50,-52,63,66,68,50,68,118
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 35 94kg,Erlend Nordrum,0,60,65,70,80,90,95,70,95,165,0,T&IL National,Veteran Menn over 35,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 35 +110kg,John Anders Terland,0,-100,-100,100,120,127,-132,100,127,227,0,T&IL National,Veteran Menn over 35,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 40 94kg,Andreas Nordmo Skauen,0,64,70,75,84,90,95,75,95,170,0,Oslo AK,Veteran Menn over 40,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 45 79kg,Robert Grønland,0,74,77,-80,100,105,-110,77,105,182,0,Elverum AK,Veteran Menn over 45,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 45 110kg,Bjørn Henning Rundberget,0,65,70,-76,85,91,96,70,96,166,0,Elverum AK,Veteran Menn over 45,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 45 +110kg,Kenneth Rusek,0,40,44,48,60,70,75,48,75,123,0,Christiania AK,Veteran Menn over 45,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 50 71kg,Roy Arne Bysveen,0,50,54,57,70,75,76,57,76,133,0,T&IL National,Veteran Menn over 50,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 50 110kg,Cornelius Wiedswang,0,50,55,58,55,60,65,58,65,123,0,Oslo AK,Veteran Menn over 50,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 55 94kg,Lars-Thomas Grønlien,0,70,-73,75,85,90,95,75,95,170,0,Oslo AK,Veteran Menn over 55,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 65 110kg,Pål Andersen,0,45,50,-52,55,60,63,50,63,113,0,Oslo AK,Veteran Menn over 65,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Veteran Menn over 70 110kg,Johan Thonerud,0,48,50,-52,63,66,68,50,68,118,0,Spydeberg Atletene,Veteran Menn over 70,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 44kg,Frida Dingsør Syversen,0,16,17,18,21,22,23,18,23,41,0,T&IL National,Ungdom Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 44kg,Emma Hundstuen,0,20,-21,21,22,23,24,21,24,45,0,T&IL National,Ungdom Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 69kg,Mille Østli Dekke,0,43,-46,-46,58,61,-63,43,61,104,0,Spydeberg Atletene,Ungdom Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 77kg,Vipawdee Meemhodjob,0,32,35,37,-42,42,-47,37,42,79,0,Spydeberg Atletene,Ungdom Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 77kg,Arwen Olea Dagsland Ravneng,0,34,36,-38,46,-49,-49,36,46,82,0,T&IL National,Ungdom Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Junior Kvinner 63kg,Melissa Magnes,0,46,49,51,60,65,-67,51,65,116,0,Spydeberg Atletene,Junior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 35 63kg,Anette Tømmerholen,0,47,-50,51,66,70,73,51,73,124,0,Spydeberg Atletene,Veteran Kvinner over 35,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 35 +86kg,Anne Marie Dagsland Ravneng,0,23,-25,25,30,32,35,25,35,60,0,T&IL National,Veteran Kvinner over 35,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 45 +86kg,Annett Thøgersen,0,42,44,46,57,60,62,46,62,108,0,Christiania AK,Veteran Kvinner over 45,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 50 86kg,Else-Karin Aas,0,30,32,33,40,42,43,33,43,76,0,T&IL National,Veteran Kvinner over 50,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 60 77kg,Lene Einarsen,0,22,24,-26,31,33,35,24,35,59,0,Christiania AK,Veteran Kvinner over 60,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Ungdom Menn 56kg,Darian Aas,0,25,27,29,33,36,-39,29,36,65,0,T&IL National,Ungdom Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Ungdom Menn 60kg,Marius Lunde Karagiannis,0,60,64,-67,72,76,-80,64,76,140,0,T&IL National,Ungdom Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Ungdom Menn 71kg,Jørgen Bysveen,0,86,90,-93,109,114,-118,90,114,204,0,T&IL National,Ungdom Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Ungdom Menn 79kg,Julian Cao,0,59,63,65,76,80,84,65,84,149,0,T&IL National,Ungdom Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Senior Menn 88kg,Knut Bjering Strand,0,75,80,93,100,-110,-110,93,100,193,0,T&IL National,Senior Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Senior Menn 88kg,Emil André Sætran,0,73,77,80,90,94,-100,80,94,174,0,Christiania AK,Senior Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Senior Menn 88kg,Jonas Grønstad,0,103,-107,-111,120,128,-135,103,128,231,0,Spydeberg Atletene,Senior Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Senior Menn 88kg,Markus Gulliksen,0,95,100,-108,125,135,-140,100,135,235,0,Spydeberg Atletene,Senior Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Senior Menn 94kg,Jakob Bergander,0,95,100,-105,120,126,-130,100,126,226,0,Spydeberg Atletene,Senior Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,male - Senior Menn +110kg,Steinar A. Aas,0,83,88,92,115,120,125,92,125,217,0,T&IL National,Senior Menn,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner 63kg,Sara Broe Østvold,0,58,61,63,70,74,78,63,78,141,0,Spydeberg Atletene,Senior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner 63kg,Andrine Teigland,0,54,56,-58,65,-68,-68,56,65,121,0,Oslo AK,Senior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 35 69kg,Karoline Merli,0,63,-65,65,72,76,-80,65,76,141,0,Oslo AK,Veteran Kvinner over 35,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner 69kg,Sandra Daniella Aas,0,38,-41,-41,50,53,56,38,56,94,0,T&IL National,Senior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner 69kg,Frida Baade,0,64,66,-67,83,-85,-86,66,83,149,0,Oslo AK,Senior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner 69kg,Katherine Wang,0,68,71,-73,-88,-88,-90,71,0.0,0.0,0,Christiania AK,Senior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner 69kg,Ina-Kristin Aasvang,0,65,-68,-68,86,90,-92,65,90,155,0,Spydeberg Atletene,Senior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner 77kg,Lisbet Mølmann Lervik,0,67,70,73,78,84,86,73,86,159,0,Oslo AK,Senior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner 86kg,Eva Kristin Erikson,0,66,-70,-70,83,-87,-90,66,83,149,0,Spydeberg Atletene,Senior Kvinner,Grålumhallen
+T&IL National Regionsmesterskap,2025-10-18,female - Senior Kvinner +86kg,Maren Matsson,0,60,63,-66,75,0,0,63,75,138,0,Spydeberg Atletene,Senior Kvinner,Grålumhallen

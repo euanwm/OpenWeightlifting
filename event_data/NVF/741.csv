@@ -1,3 +1,3 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2024-08-23,male - Senior Menn,Marius Haranes,81,92,96,100,115,120,-125,100,120,220
-Hitra VK Seriestevne,2024-08-23,male - Senior Menn,Remy Heggvik Aune,89,-112,112,-115,-155,-160,0,112,0.0,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2024-08-23,male - Senior Menn 89kg,Remy Heggvik Aune,0,-112,112,-115,-155,-160,0,112,0.0,0.0,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2024-08-23,male - Senior Menn 81kg,Marius Haranes,0,92,96,100,115,120,-125,100,120,220,0,Hitra VK,Senior Menn,Sandstad

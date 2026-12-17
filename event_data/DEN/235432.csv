@@ -1,0 +1,7 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+INT.5-KAMP 2000,2000-07-08,male -62kg,Svend Pedersen,58.0,80.0,0.0,0.0,90.0,0.0,0.0,80.0,90.0,170.0,16,Ålholm IF
+INT.5-KAMP 2000,2000-07-08,male -69kg,Alex Engell Thomsen,66.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,17,HG Vægtløftning/Styrkeløft
+INT.5-KAMP 2000,2000-07-08,male -69kg,Anders Knudsen,66.0,70.0,0.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,17,VK 49
+INT.5-KAMP 2000,2000-07-08,male -77kg,Kristian Kofod,76.0,97.5,0.0,0.0,120.0,0.0,0.0,97.5,120.0,217.5,17,Bagsværd VK
+INT.5-KAMP 2000,2000-07-08,male -77kg,Jesper Bojsen,71.0,87.5,0.0,0.0,110.0,0.0,0.0,87.5,110.0,197.5,16,VK 49
+INT.5-KAMP 2000,2000-07-08,male -85kg,Lasse Møller,78.0,92.5,0.0,0.0,110.0,0.0,0.0,92.5,110.0,202.5,18,Ålholm IF

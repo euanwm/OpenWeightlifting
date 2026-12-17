@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-GE - autre - Bucarest (rou) - Championnats d'Europe U20,2023-07-27,U20 Women 55,PRIGENT MADEC Théoline,55.0,-66.0,66.0,70.0,86.0,-91.0,-91.0,70.0,86.0,156.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,nation,region,level
+GE - autre - Bucarest (rou) - Championnats d'Europe U20,2023-07-27,U20 Women 55,PRIGENT MADEC Théoline,55.0,-66.0,66.0,70.0,86.0,-91.0,-91.0,70.0,86.0,156.0,18,ASPTT STRASBOURG,FR,GRAND EST,NAT

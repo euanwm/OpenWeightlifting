@@ -1,17 +1,17 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Tania Miguel Trabajo,58.75,48,52,57,60,-65,65,57,65,122
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Mary RUFFET,70.85,50,55,58,70,74,-76,58,74,132
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Raquel Dominguez,52.55,44,46,48,55,59,-62,48,59,107
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Silvia Lujan Bernal Iglesias,56.75,-45,48,-51,60,-63,63,48,63,111
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Sandra CARRERA,71.15,50,54,-57,64,67,70,54,70,124
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Joelle RADFORD,80.05,54,57,-60,67,71,74,57,74,131
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Noémie De Schoulepnikoff,54.35,42,47,-51,48,54,57,47,57,104
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Bruchez Josie,61.75,41,46,-52,54,60,-63,46,60,106
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Maud BOREL,90.95,48,51,-53,70,74,-77,51,74,125
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Marie Schoone,80.95,42,47,-50,65,69,72,47,72,119
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Eulalie Schwendenmann,83.05,40,44,-46,55,-60,62,44,62,106
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Larissa Strasser,71.75,41,45,-48,52,-56,-59,45,52,97
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Widad LAHBICHI,74.95,38,-41,41,48,51,-52,41,51,92
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Clara RITTINER,50.75,25,27,-30,35,38,41,27,41,68
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Olivia Bonasia,57.55,21,23,25,29,-32,33,25,33,58
-2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Tania Pedro Manuel,64.85,48,52,-55,-60,-62,-65,52,0.0,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Tania Miguel Trabajo,58.75,48,52,57,60,-65,65,57,65,122,32,CLHM LAUSANNE,1
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Mary RUFFET,70.85,50,55,58,70,74,-76,58,74,132,44,PTL WEIGHTLIFTING GENEVE,2
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Raquel Dominguez,52.55,44,46,48,55,59,-62,48,59,107,31,PTL WEIGHTLIFTING GENEVE,3
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Silvia Lujan Bernal Iglesias,56.75,-45,48,-51,60,-63,63,48,63,111,34,CLHM LAUSANNE,4
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Sandra CARRERA,71.15,50,54,-57,64,67,70,54,70,124,39,PTL WEIGHTLIFTING GENEVE,5
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Joelle RADFORD,80.05,54,57,-60,67,71,74,57,74,131,50,PTL WEIGHTLIFTING GENEVE,6
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Noémie De Schoulepnikoff,54.35,42,47,-51,48,54,57,47,57,104,35,ASSOCIATION NEUCHATEL FORCE,7
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Bruchez Josie,61.75,41,46,-52,54,60,-63,46,60,106,26,WEIGHTLIFTING CLUB 1700,8
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Maud BOREL,90.95,48,51,-53,70,74,-77,51,74,125,43,PTL WEIGHTLIFTING GENEVE,9
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Marie Schoone,80.95,42,47,-50,65,69,72,47,72,119,22,WEIGHTLIFTING CLUB 1700,10
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Eulalie Schwendenmann,83.05,40,44,-46,55,-60,62,44,62,106,19,CLHM LAUSANNE,11
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Larissa Strasser,71.75,41,45,-48,52,-56,-59,45,52,97,32,WEIGHTLIFTING CLUB 1700,12
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Widad LAHBICHI,74.95,38,-41,41,48,51,-52,41,51,92,28,CLHM LAUSANNE,13
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Clara RITTINER,50.75,25,27,-30,35,38,41,27,41,68,28,CLUB HALTEROPHILE LA CHAUX-DE-FONDS,14
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Olivia Bonasia,57.55,21,23,25,29,-32,33,25,33,58,23,PTL WEIGHTLIFTING GENEVE,15
+2025/26 - R - Z1 - 1 - L2F,2025-11-08,female F,Tania Pedro Manuel,64.85,48,52,-55,-60,-62,-65,52,0.0,0.0,27,CLHM LAUSANNE,16

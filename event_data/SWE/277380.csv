@@ -1,0 +1,46 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Västra Götalands DM Falköping 2026,2026-04-25,male -60kg,Hugo GRONLID,42.35,-28.0,28.0,30.0,38.0,41.0,-43.0,30.0,41.0,71.0,12,Mariestads AIF
+Västra Götalands DM Falköping 2026,2026-04-25,male -60kg,Harry LANS,47.95,20.0,23.0,-25.0,25.0,27.0,29.0,23.0,29.0,52.0,12,TLK Lidköping
+Västra Götalands DM Falköping 2026,2026-04-25,male -60kg,Bosse LANS,38.25,14.0,16.0,17.0,17.0,19.0,22.0,17.0,22.0,39.0,9,TLK Lidköping
+Västra Götalands DM Falköping 2026,2026-04-25,male -79kg,Leo SWANSON,72.05,72.0,76.0,80.0,96.0,103.0,110.0,80.0,110.0,190.0,16,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -79kg,Carl LUDVIG LARSSON,74.95,70.0,-75.0,75.0,90.0,95.0,100.0,75.0,100.0,175.0,23,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -79kg,Eric JOHANSSON,74.85,54.0,60.0,-65.0,78.0,83.0,85.0,60.0,85.0,145.0,16,TLK Lidköping
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Ivar STENBERG,85.65,115.0,120.0,125.0,145.0,150.0,155.0,125.0,155.0,280.0,32,Skara AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Richie LEONG,83.65,115.0,118.0,121.0,135.0,140.0,145.0,121.0,145.0,266.0,23,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Noah HJORTH,83.75,108.0,112.0,117.0,138.0,143.0,-150.0,117.0,143.0,260.0,25,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Simon WERJEFELT THROPP,79.15,105.0,110.0,115.0,135.0,-140.0,-140.0,115.0,135.0,250.0,38,Skara AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Arvid ÖWRIN,82.55,80.0,-87.0,87.0,-105.0,105.0,113.0,87.0,113.0,200.0,21,Atletakademin TK
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Carl SJÖGREN,86.25,81.0,85.0,91.0,100.0,106.0,-115.0,91.0,106.0,197.0,16,TLK Lidköping
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Erik CRISTADORO,82.75,80.0,86.0,91.0,98.0,105.0,-111.0,91.0,105.0,196.0,18,Falköpings AIK
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Oskar JILDERBO,85.75,80.0,85.0,-90.0,103.0,107.0,111.0,85.0,111.0,196.0,22,Skara AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -88kg,Kenth ROMERO,81.45,77.0,-81.0,81.0,-96.0,96.0,-101.0,81.0,96.0,177.0,17,Falköpings AIK
+Västra Götalands DM Falköping 2026,2026-04-25,male -94kg,Andy CHRIS BASUKO,93.25,120.0,125.0,-128.0,145.0,153.0,157.0,125.0,157.0,282.0,20,Falköpings AIK
+Västra Götalands DM Falköping 2026,2026-04-25,male -94kg,Andreas ERIKSSON,88.55,100.0,105.0,110.0,125.0,130.0,135.0,110.0,135.0,245.0,33,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -94kg,Ludwig ERIKSSON,92.95,90.0,-95.0,-95.0,120.0,125.0,130.0,90.0,130.0,220.0,26,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -110kg,Ludvig BRORSSON,97.55,84.0,-90.0,90.0,110.0,115.0,120.0,90.0,120.0,210.0,26,Falköpings AIK
+Västra Götalands DM Falköping 2026,2026-04-25,male -110kg,Stefan CLAESSON,101.95,80.0,-85.0,85.0,110.0,115.0,120.0,85.0,120.0,205.0,44,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,male -110kg,Erik EKLUND,103.75,115.0,-120.0,-120.0,0.0,0.0,0.0,115.0,0.0,0.0,33,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -48kg,Nasrin MOSAWI,47.05,50.0,55.0,-56.0,60.0,65.0,-68.0,55.0,65.0,120.0,36,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -53kg,Alice BROMFALK SÖRQVIST,50.45,23.0,25.0,26.0,30.0,34.0,-35.0,26.0,34.0,60.0,12,Mariestads AIF
+Västra Götalands DM Falköping 2026,2026-04-25,female -58kg,Olivia NILSSON BERGMANN,56.05,-47.0,47.0,-50.0,55.0,60.0,61.0,47.0,61.0,108.0,12,Mariestads AIF
+Västra Götalands DM Falköping 2026,2026-04-25,female -58kg,Millicent JOHANNESSON WINTERQVIST,54.15,40.0,43.0,-45.0,50.0,-53.0,53.0,43.0,53.0,96.0,19,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -58kg,Liw ROSLUND,57.05,27.0,30.0,31.0,37.0,-40.0,40.0,31.0,40.0,71.0,11,Mariestads AIF
+Västra Götalands DM Falköping 2026,2026-04-25,female -63kg,Shindy LEONG,60.95,55.0,60.0,-63.0,70.0,-75.0,75.0,60.0,75.0,135.0,26,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -63kg,Sigrid ROSLUND,61.65,-28.0,28.0,31.0,42.0,45.0,47.0,31.0,47.0,78.0,11,Mariestads AIF
+Västra Götalands DM Falköping 2026,2026-04-25,female -69kg,Emma FORSBERG,67.45,72.0,76.0,-80.0,92.0,95.0,-98.0,76.0,95.0,171.0,25,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -69kg,Charlotte JERNBOM,66.55,70.0,73.0,-76.0,88.0,-92.0,93.0,73.0,93.0,166.0,40,Skara AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -69kg,Paulina HERMANSSON,65.85,70.0,74.0,-76.0,85.0,91.0,-92.0,74.0,91.0,165.0,30,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -69kg,Klara WESTBERG,67.85,55.0,60.0,65.0,75.0,80.0,85.0,65.0,85.0,150.0,24,Skara AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -69kg,Tove LINDGREN,66.55,53.0,57.0,61.0,70.0,75.0,-79.0,61.0,75.0,136.0,23,Atletakademin TK
+Västra Götalands DM Falköping 2026,2026-04-25,female -69kg,Lovisa INGVARSSON,63.15,50.0,55.0,58.0,60.0,65.0,68.0,58.0,68.0,126.0,15,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -69kg,Molly DEWRANG,63.25,48.0,52.0,55.0,58.0,62.0,-65.0,55.0,62.0,117.0,17,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -69kg,Meja DEWRANG,67.25,44.0,47.0,-50.0,55.0,58.0,61.0,47.0,61.0,108.0,20,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -77kg,Erika GREEN,69.45,73.0,76.0,79.0,97.0,102.0,106.0,79.0,106.0,185.0,32,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -77kg,Ellinor LINDH,74.85,75.0,80.0,-84.0,98.0,102.0,104.0,80.0,104.0,184.0,28,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -77kg,Anna BUCHWALD,74.45,74.0,79.0,83.0,94.0,98.0,-102.0,83.0,98.0,181.0,27,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -77kg,Alexandra VATANT,71.65,57.0,-60.0,-60.0,76.0,78.0,80.0,57.0,80.0,137.0,38,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -77kg,Denise HOSSEIN POUR,73.45,50.0,53.0,57.0,70.0,75.0,-82.0,57.0,75.0,132.0,29,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,female -86kg,Fanny KÖHLER,77.95,81.0,84.0,87.0,101.0,104.0,107.0,87.0,107.0,194.0,20,Falköpings AIK
+Västra Götalands DM Falköping 2026,2026-04-25,female -86kg,Emina GOPO CLAESSON,77.75,-63.0,63.0,-66.0,86.0,89.0,92.0,63.0,92.0,155.0,46,Vagnhallen AK
+Västra Götalands DM Falköping 2026,2026-04-25,female +86kg,Ellen ERIKSSON,92.95,75.0,80.0,83.0,95.0,100.0,103.0,83.0,103.0,186.0,23,Mossebergs AK
+Västra Götalands DM Falköping 2026,2026-04-25,female +86kg,Alexandra HALDORSEN,108.95,59.0,-62.0,-63.0,80.0,84.0,-88.0,59.0,84.0,143.0,36,Vagnhallen AK

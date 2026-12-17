@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-NDIE - Chpt Départemental - Caen - Seine Maritime,2026-05-09,SEN Women 58,HOUARD Ilana,55.55,44.0,47.0,-50.0,55.0,-0.0,-0.0,47.0,55.0,102.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,nation,region,level
+NDIE - Chpt Départemental - Caen - Seine Maritime,2026-05-09,SEN Women 58,HOUARD Ilana,55.55,44.0,47.0,-50.0,55.0,-0.0,-0.0,47.0,55.0,102.0,29,BARBELL LIFTERS CLUB,FR,NORMANDIE,NAT

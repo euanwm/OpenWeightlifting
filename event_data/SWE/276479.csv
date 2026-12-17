@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2021 Borlänge,2021-09-11,male -55kg,Carl LODIN,54.58,85.0,-90.0,-90.0,90.0,100.0,-101.0,85.0,100.0,185.0,25,Fyshuset klubb Gefle
+Serie 3 2021 Borlänge,2021-09-11,male -67kg,Jonathan PERSSON,66.66,90.0,-95.0,-95.0,120.0,-125.0,-125.0,90.0,120.0,210.0,24,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,male -67kg,Josef ROSSÄNG,64.66,45.0,50.0,53.0,50.0,57.0,60.0,53.0,60.0,113.0,16,Lugnet och Kristinegymnasiets IF
+Serie 3 2021 Borlänge,2021-09-11,male -73kg,Fredrik SALMI,70.2,82.0,87.0,91.0,109.0,115.0,120.0,91.0,120.0,211.0,27,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,male -81kg,Noah VIKLUND,75.76,80.0,83.0,86.0,93.0,96.0,-100.0,86.0,96.0,182.0,18,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,male -89kg,Olof MARKSTEDT,85.26,85.0,90.0,100.0,100.0,-110.0,-120.0,100.0,100.0,200.0,29,Upsala TK
+Serie 3 2021 Borlänge,2021-09-11,male -89kg,Jesper ANDERSSON,87.24,83.0,87.0,90.0,95.0,102.0,107.0,90.0,107.0,197.0,25,Upsala TK
+Serie 3 2021 Borlänge,2021-09-11,male -96kg,Christopher VILAGI,95.96,-130.0,130.0,140.0,-155.0,155.0,162.0,140.0,162.0,302.0,26,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,male -96kg,Alexander ANTFOLK,93.0,115.0,120.0,123.0,-135.0,135.0,-140.0,123.0,135.0,258.0,22,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,male -96kg,Alexander LINDBLAD,91.46,90.0,-95.0,95.0,100.0,-110.0,-110.0,95.0,100.0,195.0,25,Upsala TK
+Serie 3 2021 Borlänge,2021-09-11,male -96kg,Jack GERGE-HAMMARBERG,89.96,80.0,-84.0,-84.0,100.0,-110.0,110.0,80.0,110.0,190.0,24,Upsala TK
+Serie 3 2021 Borlänge,2021-09-11,male -102kg,Klas EKBERG,97.64,135.0,141.0,-145.0,-165.0,165.0,175.0,141.0,175.0,316.0,25,Fyshuset klubb Gefle
+Serie 3 2021 Borlänge,2021-09-11,male -102kg,Kristoffer NILSSON,101.9,-120.0,120.0,-130.0,140.0,150.0,-151.0,120.0,150.0,270.0,28,Fyshuset klubb Gefle
+Serie 3 2021 Borlänge,2021-09-11,male -102kg,Anton WIBERG,100.24,110.0,115.0,120.0,140.0,145.0,150.0,120.0,150.0,270.0,25,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,male +109kg,Stefan ÅGREN,110.28,152.0,156.0,-158.0,188.0,-204.0,-204.0,156.0,188.0,344.0,32,Fyshuset klubb Gefle
+Serie 3 2021 Borlänge,2021-09-11,female -55kg,Anna YANG,51.54,50.0,-54.0,-55.0,70.0,74.0,-78.0,50.0,74.0,124.0,25,Fyshuset klubb Gefle
+Serie 3 2021 Borlänge,2021-09-11,female -59kg,Nellie VIKSTRÖM,57.88,57.0,60.0,63.0,77.0,80.0,83.0,63.0,83.0,146.0,14,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,female -59kg,Jasmine GRACIA,58.08,55.0,-58.0,60.0,75.0,80.0,-84.0,60.0,80.0,140.0,23,Fyshuset klubb Gefle
+Serie 3 2021 Borlänge,2021-09-11,female -59kg,Julia HÖGNELID,56.54,54.0,57.0,-60.0,74.0,77.0,-80.0,57.0,77.0,134.0,29,Fyshuset klubb Gefle
+Serie 3 2021 Borlänge,2021-09-11,female -59kg,Stina BERGREN,58.04,36.0,38.0,40.0,45.0,48.0,50.0,40.0,50.0,90.0,16,Lugnet och Kristinegymnasiets IF
+Serie 3 2021 Borlänge,2021-09-11,female -64kg,Jennifer ANDERSSON,62.48,-63.0,63.0,68.0,75.0,80.0,-85.0,68.0,80.0,148.0,19,AK Nilas
+Serie 3 2021 Borlänge,2021-09-11,female -71kg,Wilma ANTFOLK,70.24,-78.0,78.0,-81.0,95.0,100.0,102.0,78.0,102.0,180.0,20,AK Nilas
+Serie 3 2021 Borlänge,2021-09-11,female -71kg,Julia PETTERSSON,64.08,67.0,71.0,74.0,85.0,89.0,92.0,74.0,92.0,166.0,23,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,female -71kg,Åsa MÅRTENSSON,70.44,65.0,70.0,-74.0,85.0,92.0,96.0,70.0,96.0,166.0,36,AK Nilas
+Serie 3 2021 Borlänge,2021-09-11,female -71kg,Anna KOLSTAD,65.06,30.0,33.0,-35.0,37.0,40.0,42.0,33.0,42.0,75.0,16,Lugnet och Kristinegymnasiets IF
+Serie 3 2021 Borlänge,2021-09-11,female -76kg,Ida RÖNN,75.42,85.0,-90.0,91.0,110.0,118.0,-124.0,91.0,118.0,209.0,24,Fyshuset klubb Gefle
+Serie 3 2021 Borlänge,2021-09-11,female -76kg,Saga BERG,72.24,45.0,-50.0,50.0,65.0,70.0,73.0,50.0,73.0,123.0,17,AK Nilas
+Serie 3 2021 Borlänge,2021-09-11,female -81kg,Hillevi CARLSSON,78.22,70.0,75.0,78.0,95.0,-100.0,-100.0,78.0,95.0,173.0,19,AK Nilas
+Serie 3 2021 Borlänge,2021-09-11,female -81kg,Esther SQUIRE,76.72,54.0,57.0,61.0,60.0,63.0,-65.0,61.0,63.0,124.0,20,Upsala TK
+Serie 3 2021 Borlänge,2021-09-11,female -87kg,Tyra HOLST,82.46,68.0,71.0,-74.0,82.0,86.0,-90.0,71.0,86.0,157.0,20,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,female -87kg,Katarina BOMAN,85.78,56.0,60.0,63.0,75.0,78.0,-80.0,63.0,78.0,141.0,47,Upsala TK
+Serie 3 2021 Borlänge,2021-09-11,female +87kg,Stina HALVARSSON,101.26,58.0,61.0,-64.0,78.0,81.0,84.0,61.0,84.0,145.0,30,Falu AK
+Serie 3 2021 Borlänge,2021-09-11,female +87kg,Antonia INTZES,94.62,55.0,58.0,62.0,75.0,80.0,-83.0,62.0,80.0,142.0,25,Upsala TK

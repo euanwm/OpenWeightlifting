@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2024-02-22,female - Ungdom Kvinner,Julie Rahbeck Eriksen,59,-38,39,-41,42,45,48,39,48,87
-Larvik AK Seriestevne,2024-02-22,male - Ungdom Menn,Mikkel Lynum Refsdal,55,28,-30,30,36,38,40,30,40,70
-Larvik AK Seriestevne,2024-02-22,female - Senior Kvinner,Nora Skuggedal,71,83,-85,-87,-103,103,0,83,103,186
-Larvik AK Seriestevne,2024-02-22,female - Senior Kvinner,Rebekka Tao Jacobsen,59,72,-75,75,95,98,-101,75,98,173
-Larvik AK Seriestevne,2024-02-22,male - Junior Menn,Ulrik Lie-Haugen,96,92,96,-100,115,120,125,96,125,221
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2024-02-22,female - Ungdom Kvinner 59kg,Julie Rahbeck Eriksen,0,-38,39,-41,42,45,48,39,48,87,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK Seriestevne,2024-02-22,female - Senior Kvinner 71kg,Nora Skuggedal,0,83,-85,-87,-103,103,0,83,103,186,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2024-02-22,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,72,-75,75,95,98,-101,75,98,173,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2024-02-22,male - Junior Menn 96kg,Ulrik Lie-Haugen,0,92,96,-100,115,120,125,96,125,221,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Seriestevne,2024-02-22,male - Ungdom Menn 55kg,Mikkel Lynum Refsdal,0,28,-30,30,36,38,40,30,40,70,0,Larvik AK,Ungdom Menn,Stavernhallen

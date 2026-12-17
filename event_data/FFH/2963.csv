@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,U20 Men 73,BENNEGENT Loïc,67.1,66.0,70.0,-73.0,84.0,88.0,92.0,70.0,92.0,162.0
-AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,U20 Men 73,EYDELON-MONTAL Yoan,68.3,60.0,63.0,65.0,80.0,-84.0,84.0,65.0,84.0,149.0
-AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 61,BUCHWALTER Morgan,59.2,68.0,72.0,75.0,88.0,92.0,-95.0,75.0,92.0,167.0
-AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 73,VIGANO Nicola,70.9,65.0,-70.0,70.0,85.0,90.0,92.0,70.0,92.0,162.0
-AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 73,ROUBIN Simeon,70.8,70.0,73.0,76.0,80.0,85.0,-90.0,76.0,85.0,161.0
-AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 81,MOREAU Loïck,78.5,88.0,93.0,-98.0,105.0,112.0,-118.0,93.0,112.0,205.0
-AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 96,COUTE Brice,94.0,70.0,75.0,80.0,-110.0,110.0,117.0,80.0,117.0,197.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,nation,region,level
+AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,U20 Men 73,BENNEGENT Loïc,67.1,66.0,70.0,-73.0,84.0,88.0,92.0,70.0,92.0,162.0,18,OSQ  ST QUENTIN FALLAVIER,FR,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,U20 Men 73,EYDELON-MONTAL Yoan,68.3,60.0,63.0,65.0,80.0,-84.0,84.0,65.0,84.0,149.0,18,ATHLETIC CLUB SAINT MARCELLIN,FR,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 61,BUCHWALTER Morgan,59.2,68.0,72.0,75.0,88.0,92.0,-95.0,75.0,92.0,167.0,32,OSQ  ST QUENTIN FALLAVIER,FR,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 73,VIGANO Nicola,70.9,65.0,-70.0,70.0,85.0,90.0,92.0,70.0,92.0,162.0,37,BARBELL UNION,IT,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 73,ROUBIN Simeon,70.8,70.0,73.0,76.0,80.0,85.0,-90.0,76.0,85.0,161.0,23,ATHLETIC CLUB SAINT MARCELLIN,FR,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 81,MOREAU Loïck,78.5,88.0,93.0,-98.0,105.0,112.0,-118.0,93.0,112.0,205.0,26,BARBELL UNION,FR,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - St Marcellin - U20 & SEN,2022-03-05,SEN Men 96,COUTE Brice,94.0,70.0,75.0,80.0,-110.0,110.0,117.0,80.0,117.0,197.0,43,ATHLETIC CLUB SAINT MARCELLIN,FR,AUVERGNE-RHONE-ALPES,NAT

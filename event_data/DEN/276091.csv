@@ -1,0 +1,68 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B DM 2019,2019-02-02,male -55kg,Micklas Grandorf Hansen,53.1,-57.0,57.0,60.0,70.0,-74.0,75.0,60.0,75.0,135.0,13,IK 99
+B DM 2019,2019-02-02,male -67kg,Jesper Nordentoft Jespersen,65.9,65.0,68.0,-72.0,90.0,-95.0,-95.0,68.0,90.0,158.0,31,Aalborg VLF
+B DM 2019,2019-02-02,male -67kg,Christoffer Kappel,67.0,60.0,65.0,70.0,78.0,82.0,86.0,70.0,86.0,156.0,19,VK 49
+B DM 2019,2019-02-02,male -73kg,Christian Ho Sølgaard,71.7,81.0,-86.0,88.0,107.0,111.0,-116.0,88.0,111.0,199.0,32,Aalborg VLF
+B DM 2019,2019-02-02,male -73kg,Rasmus Qvist,72.5,60.0,65.0,70.0,80.0,-85.0,-86.0,70.0,80.0,150.0,28,Bagsværd VK
+B DM 2019,2019-02-02,male -81kg,Rasmus Knudsen,79.0,85.0,90.0,93.0,106.0,111.0,116.0,93.0,116.0,209.0,21,AK Heros
+B DM 2019,2019-02-02,male -81kg,Martin Bjerrum,79.3,80.0,84.0,-87.0,110.0,117.0,-120.0,84.0,117.0,201.0,25,AK Jyden
+B DM 2019,2019-02-02,male -81kg,Daniel Aagaard Rasmussen,78.5,85.0,90.0,-93.0,100.0,105.0,110.0,90.0,110.0,200.0,32,Århus Atlet Klub
+B DM 2019,2019-02-02,male -81kg,Mads Ragnar,77.5,75.0,80.0,-85.0,97.0,102.0,106.0,80.0,106.0,186.0,28,AK Atlas
+B DM 2019,2019-02-02,male -81kg,Baldur Freyr Finsson,79.9,67.0,-72.0,75.0,95.0,100.0,105.0,75.0,105.0,180.0,15,Bagsværd VK
+B DM 2019,2019-02-02,male -81kg,Lars Søndertoft Nielsen,76.1,28.0,31.0,36.0,-38.0,38.0,-42.0,36.0,38.0,74.0,28,Århus Atlet Klub
+B DM 2019,2019-02-02,male -89kg,Svante Tobias Plenborg,85.0,95.0,103.0,-105.0,116.0,120.0,-122.0,103.0,120.0,223.0,30,Svendborg Atlet Club
+B DM 2019,2019-02-02,male -89kg,Thomas Strøier,84.5,93.0,97.0,101.0,105.0,109.0,114.0,101.0,114.0,215.0,22,IK 99
+B DM 2019,2019-02-02,male -89kg,Kasper Elstrøm,87.1,96.0,-100.0,-100.0,-117.0,117.0,-121.0,96.0,117.0,213.0,27,Århus Atlet Klub
+B DM 2019,2019-02-02,male -89kg,Andreas Lindhardt Mogensen,86.9,85.0,90.0,95.0,115.0,-120.0,-120.0,95.0,115.0,210.0,20,Sportshøjskolen
+B DM 2019,2019-02-02,male -89kg,Kim Kaldahl,86.0,87.0,91.0,-96.0,110.0,-115.0,115.0,91.0,115.0,206.0,35,CF North Vægtløftning
+B DM 2019,2019-02-02,male -89kg,Emil Cramer,85.8,83.0,-87.0,87.0,100.0,106.0,-110.0,87.0,106.0,193.0,26,AK Jyden
+B DM 2019,2019-02-02,male -89kg,Nikolaj Madsen,86.2,75.0,80.0,86.0,95.0,101.0,-107.0,86.0,101.0,187.0,27,VK 49
+B DM 2019,2019-02-02,male -89kg,Fredrik Bindner,88.2,50.0,-55.0,-55.0,70.0,75.0,80.0,50.0,80.0,130.0,33,CF North Vægtløftning
+B DM 2019,2019-02-02,male -96kg,Mathias Feraran Agersø,94.7,110.0,-116.0,116.0,130.0,136.0,-142.0,116.0,136.0,252.0,23,Århus Atlet Klub
+B DM 2019,2019-02-02,male -96kg,Johannes Birk Poulsen,94.5,100.0,110.0,-116.0,130.0,-142.0,-143.0,110.0,130.0,240.0,20,VK Heden
+B DM 2019,2019-02-02,male -96kg,Kasper Gaj Nielsen,94.2,88.0,93.0,-97.0,110.0,-116.0,116.0,93.0,116.0,209.0,23,Århus Atlet Klub
+B DM 2019,2019-02-02,male -96kg,Simon Zepernick,91.4,90.0,-94.0,-95.0,106.0,110.0,-114.0,90.0,110.0,200.0,26,AK Jyden
+B DM 2019,2019-02-02,male -96kg,Christoffer Westphall Bekke,94.5,62.0,67.0,-71.0,83.0,-87.0,87.0,67.0,87.0,154.0,23,AK Gotha
+B DM 2019,2019-02-02,male -102kg,Jacob Hansen,97.4,75.0,-85.0,85.0,125.0,130.0,135.0,85.0,135.0,220.0,23,Sportshøjskolen
+B DM 2019,2019-02-02,male +109kg,Martin Aksel Jensen,125.7,95.0,101.0,-104.0,118.0,125.0,-130.0,101.0,125.0,226.0,33,Århus Atlet Klub
+B DM 2019,2019-02-02,male +109kg,Mathias Kleinsøe,125.8,95.0,-100.0,-100.0,110.0,-114.0,-0.0,95.0,110.0,205.0,23,Århus Atlet Klub
+B DM 2019,2019-02-02,female -45kg,Sara Dietz Pedersen,44.3,40.0,-43.0,-45.0,45.0,48.0,-50.0,40.0,48.0,88.0,30,AK Jyden
+B DM 2019,2019-02-02,female -45kg,Leyla Muratov,33.6,21.0,23.0,25.0,28.0,30.0,32.0,25.0,32.0,57.0,10,Ålholm IF
+B DM 2019,2019-02-02,female -45kg,Tilde Hansen,32.85,20.0,22.0,-24.0,30.0,32.0,-34.0,22.0,32.0,54.0,11,IK 99
+B DM 2019,2019-02-02,female -49  kg,Merethe Jin Kruge,48.05,35.0,38.0,-40.0,45.0,-48.0,49.0,38.0,49.0,87.0,32,CF North Vægtløftning
+B DM 2019,2019-02-02,female -55kg,Simone von Linstow,54.3,49.0,-51.0,-52.0,61.0,-64.0,64.0,49.0,64.0,113.0,24,Ålholm IF
+B DM 2019,2019-02-02,female -55kg,Linn Abildtrup,53.4,-45.0,45.0,49.0,61.0,-64.0,-64.0,49.0,61.0,110.0,42,CF North Vægtløftning
+B DM 2019,2019-02-02,female -55kg,Luna Ohm Lydestad,49.15,45.0,47.0,-49.0,58.0,61.0,-63.0,47.0,61.0,108.0,14,IK 99
+B DM 2019,2019-02-02,female -55kg,Sine Thordal,54.8,44.0,-46.0,46.0,-60.0,61.0,-64.0,46.0,61.0,107.0,28,Aalborg VLF
+B DM 2019,2019-02-02,female -55kg,Anna Høj Nielsen,54.55,41.0,46.0,48.0,54.0,58.0,-62.0,48.0,58.0,106.0,23,WL 8600
+B DM 2019,2019-02-02,female -55kg,Diana Brogaard,52.4,-39.0,39.0,41.0,-51.0,-52.0,52.0,41.0,52.0,93.0,23,Århus Atlet Klub
+B DM 2019,2019-02-02,female -59kg,Natascha Toft Simonsen,57.6,50.0,53.0,55.0,62.0,65.0,69.0,55.0,69.0,124.0,25,Bagsværd VK
+B DM 2019,2019-02-02,female -59kg,Line Burmølle Knudsen,57.6,49.0,-52.0,-53.0,62.0,65.0,69.0,49.0,69.0,118.0,22,AK Jyden
+B DM 2019,2019-02-02,female -59kg,Lenny Crisostomo Thusholt,58.65,50.0,52.0,54.0,59.0,61.0,63.0,54.0,63.0,117.0,30,VK Kono
+B DM 2019,2019-02-02,female -59kg,Birgitte Bundgaard,56.1,45.0,48.0,-0.0,55.0,58.0,-0.0,48.0,58.0,106.0,52,Ålholm IF
+B DM 2019,2019-02-02,female -59kg,Viben Haubech,55.4,30.0,33.0,36.0,45.0,-50.0,50.0,36.0,50.0,86.0,26,IK 99
+B DM 2019,2019-02-02,female -59kg,Simone Alexandra Jørholt,57.85,31.0,33.0,-36.0,45.0,49.0,-52.0,33.0,49.0,82.0,28,Bagsværd VK
+B DM 2019,2019-02-02,female -64kg,Cæcilie Vestergaard,64.0,55.0,57.0,59.0,65.0,68.0,70.0,59.0,70.0,129.0,29,AK Jyden
+B DM 2019,2019-02-02,female -64kg,Emilia Wodzka,63.25,52.0,-55.0,55.0,60.0,65.0,-70.0,55.0,65.0,120.0,24,Bagsværd VK
+B DM 2019,2019-02-02,female -64kg,Janany Jeyasingam,63.4,47.0,-50.0,50.0,68.0,-70.0,-70.0,50.0,68.0,118.0,32,AK Gotha
+B DM 2019,2019-02-02,female -64kg,Kathrine Bech-Petersen,63.85,42.0,-45.0,45.0,55.0,59.0,62.0,45.0,62.0,107.0,22,Århus Styrke og Vægtløfter klub
+B DM 2019,2019-02-02,female -64kg,Helene Pihl Badsberg,63.1,47.0,-50.0,-50.0,55.0,-58.0,-58.0,47.0,55.0,102.0,29,Sportshøjskolen
+B DM 2019,2019-02-02,female -64kg,Lærke Busk Christensen,62.1,40.0,42.0,44.0,55.0,-57.0,57.0,44.0,57.0,101.0,22,AK Heros
+B DM 2019,2019-02-02,female -71kg,Thuy My Vu,70.85,60.0,-64.0,64.0,75.0,78.0,81.0,64.0,81.0,145.0,30,Århus Atlet Klub
+B DM 2019,2019-02-02,female -71kg,Maiken Buch Christensen,69.7,58.0,61.0,-64.0,70.0,74.0,-77.0,61.0,74.0,135.0,20,IK 99
+B DM 2019,2019-02-02,female -71kg,Lotte Schødt Jeppesen,70.75,58.0,-62.0,-63.0,64.0,69.0,-72.0,58.0,69.0,127.0,26,Århus Atlet Klub
+B DM 2019,2019-02-02,female -71kg,Emilie Vieth Kongsgaard,65.5,-48.0,48.0,-51.0,-66.0,-68.0,68.0,48.0,68.0,116.0,22,AK Gotha
+B DM 2019,2019-02-02,female -71kg,Christine Marie Brenfelt,69.4,45.0,-48.0,48.0,63.0,65.0,-69.0,48.0,65.0,113.0,28,IK 99
+B DM 2019,2019-02-02,female -71kg,Sif Maj Bukhave,69.9,40.0,-42.0,42.0,50.0,55.0,60.0,42.0,60.0,102.0,26,IK 99
+B DM 2019,2019-02-02,female -71kg,Laura Muratov,71.0,38.0,41.0,44.0,48.0,52.0,-56.0,44.0,52.0,96.0,40,Ålholm IF
+B DM 2019,2019-02-02,female -71kg,Helle Munch Ribjerg,67.1,35.0,38.0,-41.0,45.0,48.0,51.0,38.0,51.0,89.0,27,IK 99
+B DM 2019,2019-02-02,female -76kg,Julie Runing Jørgensen,75.2,55.0,58.0,61.0,70.0,75.0,78.0,61.0,78.0,139.0,29,AK Atlas
+B DM 2019,2019-02-02,female -76kg,Signe Løgstrup Nordahl Jensen,72.95,58.0,61.0,-63.0,63.0,-67.0,68.0,61.0,68.0,129.0,28,Århus Atlet Klub
+B DM 2019,2019-02-02,female -76kg,Amanda Drisgaard Hansen,76.0,33.0,36.0,38.0,40.0,-43.0,-45.0,38.0,40.0,78.0,30,IK 99
+B DM 2019,2019-02-02,female -76kg,Nicoline Madsen,73.85,-55.0,55.0,59.0,-68.0,-68.0,-68.0,59.0,0.0,0.0,20,AK Atlas
+B DM 2019,2019-02-02,female -81kg,Emma Sofie V Karlsen,80.4,70.0,74.0,-77.0,84.0,88.0,92.0,74.0,92.0,166.0,21,AK Atlas
+B DM 2019,2019-02-02,female -81kg,Malene Bjørnholdt Knudsen,79.2,57.0,60.0,-64.0,72.0,75.0,-79.0,60.0,75.0,135.0,25,VL 8500
+B DM 2019,2019-02-02,female -81kg,Sabine Kjær Strand,77.8,39.0,42.0,-45.0,52.0,55.0,58.0,42.0,58.0,100.0,22,Århus Atlet Klub
+B DM 2019,2019-02-02,female -81kg,Thea Bruhn Mattesen,77.75,30.0,33.0,-36.0,38.0,41.0,-45.0,33.0,41.0,74.0,23,AK Atlas
+B DM 2019,2019-02-02,female +87kg,Sarah Stilling Lahn,106.9,46.0,50.0,-53.0,53.0,57.0,-61.0,50.0,57.0,107.0,17,Århus Styrke og Vægtløfter klub
+B DM 2019,2019-02-02,female +87kg,Maiken Bruhn Mattesen,122.3,-41.0,42.0,45.0,50.0,55.0,-60.0,45.0,55.0,100.0,23,AK Atlas

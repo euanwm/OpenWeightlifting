@@ -1,0 +1,46 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship,2014-05-31,female 53 kg,Christina Trier Ejstrup,52.29,64.0,-67.0,-67.0,76.0,-78.0,80.0,64.0,80.0,144.0,29,DEN,S
+Nordic Championship,2014-05-31,female 53 kg,Lena Berntsson,52.78,64.0,-67.0,67.0,74.0,77.0,-81.0,67.0,77.0,144.0,36,SWE,M35
+Nordic Championship,2014-05-31,female 53 kg,Sarah Hovden Övsthus,50.52,61.0,64.0,-66.0,74.0,76.0,-78.0,64.0,76.0,140.0,20,NOR,U20
+Nordic Championship,2014-05-31,female 58 kg,Anna Hulda Ólafsdóttir,57.18,70.0,73.0,76.0,86.0,90.0,-94.0,76.0,90.0,166.0,29,ICE,S
+Nordic Championship,2014-05-31,female 58 kg,Pauliina Utoslahti,56.56,-67.0,67.0,70.0,82.0,85.0,-87.0,70.0,85.0,155.0,25,FIN,S
+Nordic Championship,2014-05-31,female 58 kg,Sandra Instefjord Trædal,56.15,61.0,-64.0,-64.0,-78.0,-78.0,78.0,61.0,78.0,139.0,22,NOR,U23
+Nordic Championship,2014-05-31,female 58 kg,Camilla Carlsen,55.03,53.0,56.0,59.0,68.0,-71.0,71.0,59.0,71.0,130.0,26,NOR,S
+Nordic Championship,2014-05-31,female 63 kg,Angelica Roos,59.33,80.0,-83.0,84.0,98.0,102.0,105.0,84.0,105.0,189.0,25,SWE,S
+Nordic Championship,2014-05-31,female 63 kg,Anna Tokola,62.99,77.0,81.0,84.0,97.0,102.0,105.0,84.0,105.0,189.0,27,FIN,S
+Nordic Championship,2014-05-31,female 63 kg,Björk Óðinsdóttir,61.49,70.0,-75.0,-75.0,95.0,100.0,102.0,70.0,102.0,172.0,26,ICE,S
+Nordic Championship,2014-05-31,female 63 kg,Þuríður Erla Helgadóttir,61.25,-68.0,70.0,73.0,90.0,-93.0,-93.0,73.0,90.0,163.0,23,ICE,U23
+Nordic Championship,2014-05-31,female 63 kg,Marianne Hasfjord,61.22,50.0,53.0,56.0,77.0,80.0,83.0,56.0,83.0,139.0,29,NOR,S
+Nordic Championship,2014-05-31,female 63 kg,Marit Årdalsbakke,62.97,75.0,-78.0,-78.0,-90.0,-90.0,-90.0,75.0,0.0,0.0,22,NOR,U23
+Nordic Championship,2014-05-31,female 69 kg,Carita Angelica Thoren,68.46,85.0,90.0,-95.0,105.0,-110.0,-115.0,90.0,105.0,195.0,23,SWE,U23
+Nordic Championship,2014-05-31,female 69 kg,Katrín Tanja Davíðsdóttir,67.37,74.0,78.0,81.0,-88.0,-88.0,88.0,81.0,88.0,169.0,21,ICE,U23
+Nordic Championship,2014-05-31,female 69 kg,Ragnheiður Sara Sigmundsdóttir,68.72,70.0,74.0,-77.0,90.0,94.0,-96.0,74.0,94.0,168.0,22,ICE,U23
+Nordic Championship,2014-05-31,female 69 kg,Therese Linn Dagsland,68.99,66.0,69.0,-71.0,78.0,-82.0,-82.0,69.0,78.0,147.0,19,NOR,U20
+Nordic Championship,2014-05-31,female 75 kg,Annika Berntsson,69.11,75.0,78.0,80.0,90.0,95.0,-100.0,80.0,95.0,175.0,38,SWE,M35
+Nordic Championship,2014-05-31,female 75 kg,Ingvild Brynjulfsen,71.3,67.0,70.0,-74.0,86.0,-89.0,-90.0,70.0,86.0,156.0,30,NOR,S
+Nordic Championship,2014-05-31,female 75 kg,Roa Carolina,72.89,60.0,65.0,67.0,80.0,84.0,-87.0,67.0,84.0,151.0,27,NOR,S
+Nordic Championship,2014-05-31,female 75+ kg,Beatrice Llano,86.45,65.0,-70.0,-70.0,82.0,87.0,-90.0,65.0,87.0,152.0,17,NOR,U17
+Nordic Championship,2014-05-31,male 69 kg,Jantsen Øverås,67.74,107.0,112.0,115.0,132.0,-136.0,-141.0,115.0,132.0,247.0,20,NOR,U20
+Nordic Championship,2014-05-31,male 69 kg,Matias Mukkala,68.45,-106.0,106.0,-111.0,126.0,132.0,135.0,106.0,135.0,241.0,22,FIN,U23
+Nordic Championship,2014-05-31,male 69 kg,Anton Himersson,68.54,100.0,105.0,108.0,125.0,130.0,-132.0,108.0,130.0,238.0,22,SWE,U23
+Nordic Championship,2014-05-31,male 77 kg,Tim Kring,74.69,127.0,-131.0,-131.0,152.0,157.0,0.0,127.0,157.0,284.0,24,DEN,S
+Nordic Championship,2014-05-31,male 77 kg,Ronny Matnisdal,76.48,-130.0,-130.0,130.0,140.0,145.0,-148.0,130.0,145.0,275.0,36,NOR,M35
+Nordic Championship,2014-05-31,male 77 kg,Juho Seipäjärvi,74.75,102.0,107.0,111.0,137.0,143.0,149.0,111.0,149.0,260.0,23,FIN,U23
+Nordic Championship,2014-05-31,male 77 kg,Erik Johnsson,76.35,114.0,118.0,120.0,134.0,138.0,140.0,120.0,140.0,260.0,23,SWE,U23
+Nordic Championship,2014-05-31,male 77 kg,Miika Tokola,76.85,-105.0,105.0,-110.0,126.0,132.0,-137.0,105.0,132.0,237.0,24,FIN,S
+Nordic Championship,2014-05-31,male 85 kg,Milko Tokola,84.4,135.0,-140.0,140.0,164.0,168.0,175.0,140.0,175.0,315.0,22,FIN,U23
+Nordic Championship,2014-05-31,male 85 kg,Jarleif Amdal,84.85,130.0,134.0,-137.0,-163.0,163.0,-169.0,134.0,163.0,297.0,26,NOR,S
+Nordic Championship,2014-05-31,male 85 kg,Martin Rothwall,84.85,-121.0,121.0,123.0,145.0,-150.0,-150.0,123.0,145.0,268.0,33,SWE,S
+Nordic Championship,2014-05-31,male 85 kg,Chris Geji Gregersen,82.58,113.0,-117.0,120.0,135.0,140.0,145.0,120.0,145.0,265.0,23,DEN,U23
+Nordic Championship,2014-05-31,male 85 kg,Björgvin Karl Guðmundsson,83.8,111.0,116.0,-121.0,136.0,-141.0,141.0,116.0,141.0,257.0,22,ICE,U23
+Nordic Championship,2014-05-31,male 85 kg,Simon Darville,84.75,-125.0,125.0,130.0,-154.0,-155.0,-155.0,130.0,0.0,0.0,21,DEN,U23
+Nordic Championship,2014-05-31,male 94 kg,Sebastian Farmen,93.85,128.0,133.0,-137.0,167.0,-171.0,173.0,133.0,173.0,306.0,22,NOR,U23
+Nordic Championship,2014-05-31,male 94 kg,Sindre Rørstadbotnen,93.95,129.0,-134.0,-134.0,170.0,-174.0,-178.0,129.0,170.0,299.0,22,NOR,U23
+Nordic Championship,2014-05-31,male 94 kg,Tore Gjøringbø,92.68,-115.0,115.0,119.0,150.0,-155.0,-155.0,119.0,150.0,269.0,19,DEN,U20
+Nordic Championship,2014-05-31,male 94 kg,Max Hildebrandt,93.0,112.0,116.0,-119.0,-137.0,137.0,-140.0,116.0,137.0,253.0,25,DEN,S
+Nordic Championship,2014-05-31,male 94 kg,Morten Hannesbo,91.06,108.0,112.0,-115.0,-135.0,-135.0,-135.0,112.0,0.0,0.0,26,DEN,S
+Nordic Championship,2014-05-31,male 105 kg,Mikkel Andersen,103.24,138.0,-143.0,143.0,163.0,166.0,169.0,143.0,169.0,312.0,26,DEN,S
+Nordic Championship,2014-05-31,male 105 kg,Stefan Agren,104.65,131.0,-136.0,136.0,165.0,-169.0,169.0,136.0,169.0,305.0,26,SWE,S
+Nordic Championship,2014-05-31,male 105 kg,Kristian Helleren,100.9,-130.0,130.0,135.0,160.0,165.0,168.0,135.0,168.0,303.0,21,NOR,U23
+Nordic Championship,2014-05-31,male 105 kg,Håvard Grostad,94.6,133.0,-136.0,-136.0,163.0,-168.0,-170.0,133.0,163.0,296.0,26,NOR,S
+Nordic Championship,2014-05-31,male 105+ kg,Kim Eirik Tollefsen,112.65,148.0,-153.0,153.0,185.0,-195.0,-195.0,153.0,185.0,338.0,25,NOR,S

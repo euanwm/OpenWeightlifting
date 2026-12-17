@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2023-09-23,female - Junior Kvinner,Linn Christina Larssen,81,70,73,-75,89,-92,92,73,92,165
-Larvik AK Seriestevne,2023-09-23,male - Junior Menn,Ulrik Lie-Haugen,89,-92,92,-97,110,-115,-115,92,110,202
-Larvik AK Seriestevne,2023-09-23,male - Ungdom Menn,William A. Christiansen,102,95,100,-104,110,115,120,100,120,220
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2023-09-23,female - Junior Kvinner 81kg,Linn Christina Larssen,0,70,73,-75,89,-92,92,73,92,165,0,Larvik AK,Junior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2023-09-23,male - Junior Menn 89kg,Ulrik Lie-Haugen,0,-92,92,-97,110,-115,-115,92,110,202,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Seriestevne,2023-09-23,male - Ungdom Menn 102kg,William A. Christiansen,0,95,100,-104,110,115,120,100,120,220,0,Larvik AK,Ungdom Menn,Stavernhallen

@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM 5-Kamp 1998,1998-06-06,male -56kg,Svend Pedersen,55.2,65.0,65.0,65.0,77.5,77.5,-77.5,65.0,77.5,142.5,14,Ålholm IF
+DM 5-Kamp 1998,1998-06-06,male -56kg,Alex Engell Thomsen,55.0,57.5,57.5,57.5,77.5,77.5,-77.5,57.5,77.5,135.0,15,AK Atlas
+DM 5-Kamp 1998,1998-06-06,male -56kg,Lars Bojsen,34.7,27.5,27.5,27.5,37.5,37.5,-37.5,27.5,37.5,65.0,10,VK 49
+DM 5-Kamp 1998,1998-06-06,male -56kg,Jacob Gregersen,40.7,25.0,25.0,25.0,35.0,35.0,-35.0,25.0,35.0,60.0,13,AK Frem
+DM 5-Kamp 1998,1998-06-06,male -56kg,Nick Hartmann,52.3,25.0,25.0,25.0,35.0,35.0,-35.0,25.0,35.0,60.0,11,Århus Atlet Klub
+DM 5-Kamp 1998,1998-06-06,male -56kg,Kristoffer Storm Olsen,32.9,25.0,25.0,25.0,32.5,32.5,-32.5,25.0,32.5,57.5,10,AK Atlas
+DM 5-Kamp 1998,1998-06-06,male -56kg,Stefan Down,44.6,25.0,25.0,25.0,32.5,32.5,-32.5,25.0,32.5,57.5,13,AK Jyden
+DM 5-Kamp 1998,1998-06-06,male -56kg,Kasper Jensen,43.1,25.0,25.0,25.0,30.0,30.0,-30.0,25.0,30.0,55.0,12,Århus Atlet Klub
+DM 5-Kamp 1998,1998-06-06,male -56kg,Nick Olesen,51.2,25.0,25.0,25.0,30.0,30.0,-30.0,25.0,30.0,55.0,10,AK Odin
+DM 5-Kamp 1998,1998-06-06,male -56kg,Rasmus Rothman Larsen,37.1,22.5,22.5,22.5,27.5,27.5,-27.5,22.5,27.5,50.0,12,KLOKKERHOLM IF
+DM 5-Kamp 1998,1998-06-06,male -56kg,Jacob Larsen,43.9,20.0,20.0,20.0,30.0,30.0,-30.0,20.0,30.0,50.0,11,Ringsted IF
+DM 5-Kamp 1998,1998-06-06,male -56kg,Jakob Ege Sørensen,41.0,20.0,20.0,20.0,30.0,30.0,-30.0,20.0,30.0,50.0,9,Ålholm IF
+DM 5-Kamp 1998,1998-06-06,male -56kg,Søren Jacobsen,49.0,20.0,20.0,20.0,30.0,30.0,-30.0,20.0,30.0,50.0,13,VK 49
+DM 5-Kamp 1998,1998-06-06,male -56kg,Kenneth Mogensen,33.7,20.0,20.0,20.0,25.0,25.0,-25.0,20.0,25.0,45.0,11,KLOKKERHOLM IF
+DM 5-Kamp 1998,1998-06-06,male -56kg,Ulrik Norup,31.4,17.5,17.5,17.5,22.5,22.5,-22.5,17.5,22.5,40.0,10,Ålholm IF
+DM 5-Kamp 1998,1998-06-06,male -56kg,Dan Schwartz,42.7,15.0,15.0,15.0,25.0,25.0,-25.0,15.0,25.0,40.0,12,Ringsted IF
+DM 5-Kamp 1998,1998-06-06,male -56kg,Mark Sindalsen,43.0,15.0,15.0,15.0,22.5,22.5,-22.5,15.0,22.5,37.5,11,KLOKKERHOLM IF
+DM 5-Kamp 1998,1998-06-06,male -56kg,Poul Maronde,36.4,15.0,15.0,15.0,20.0,20.0,-20.0,15.0,20.0,35.0,8,VK 49
+DM 5-Kamp 1998,1998-06-06,male -56kg,Michael Simonsen,36.0,15.0,15.0,15.0,20.0,20.0,-20.0,15.0,20.0,35.0,10,Ringsted IF
+DM 5-Kamp 1998,1998-06-06,male -62kg,Lars Damgaard,61.6,57.5,57.5,57.5,67.5,67.5,-67.5,57.5,67.5,125.0,14,AK Atlas
+DM 5-Kamp 1998,1998-06-06,male -62kg,Jesper Bojsen,56.1,52.5,52.5,52.5,70.0,70.0,-70.0,52.5,70.0,122.5,14,VK 49
+DM 5-Kamp 1998,1998-06-06,male -62kg,Kasper Andreasen,56.2,55.0,55.0,55.0,67.5,67.5,-67.5,55.0,67.5,122.5,15,AK Jyden
+DM 5-Kamp 1998,1998-06-06,male -62kg,Anders Knudsen,58.6,47.5,47.5,47.5,60.0,60.0,-60.0,47.5,60.0,107.5,15,VK 49
+DM 5-Kamp 1998,1998-06-06,male -62kg,Martin Iversen,61.8,45.0,45.0,45.0,57.5,57.5,-57.5,45.0,57.5,102.5,14,Ringsted IF
+DM 5-Kamp 1998,1998-06-06,male -62kg,Asger L. Christoffersen,59.6,35.0,35.0,35.0,42.5,42.5,-42.5,35.0,42.5,77.5,13,Ringsted IF
+DM 5-Kamp 1998,1998-06-06,male -69kg,Alex Petersen,65.0,60.0,60.0,60.0,77.5,77.5,-77.5,60.0,77.5,137.5,15,AK Atlas
+DM 5-Kamp 1998,1998-06-06,male -69kg,Asbjørn Sander Ettrup,64.8,60.0,60.0,60.0,70.0,70.0,-70.0,60.0,70.0,130.0,14,AK Jyden
+DM 5-Kamp 1998,1998-06-06,male -69kg,Jacob Pihl,65.1,47.5,47.5,47.5,60.0,60.0,-60.0,47.5,60.0,107.5,15,Ålholm IF
+DM 5-Kamp 1998,1998-06-06,male -69kg,Jesper Granau,66.5,35.0,35.0,35.0,50.0,50.0,-50.0,35.0,50.0,85.0,12,AK Frem
+DM 5-Kamp 1998,1998-06-06,male -69kg,Henrik West Georgsen,63.1,32.5,32.5,32.5,45.0,45.0,-45.0,32.5,45.0,77.5,12,KLOKKERHOLM IF
+DM 5-Kamp 1998,1998-06-06,male -77kg,Mads Henriksen,74.4,90.0,90.0,90.0,105.0,105.0,-105.0,90.0,105.0,195.0,16,AK Jyden
+DM 5-Kamp 1998,1998-06-06,male -77kg,Lasse Møller,69.9,72.5,72.5,72.5,90.0,90.0,-90.0,72.5,90.0,162.5,16,Ålholm IF
+DM 5-Kamp 1998,1998-06-06,male -77kg,Thomas Nielsen,73.2,37.5,37.5,37.5,60.0,60.0,-60.0,37.5,60.0,97.5,14,AK Frem

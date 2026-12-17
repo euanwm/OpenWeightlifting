@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2023-10-12,male - Ungdom Menn,John Martin Torres Eriksen,67,20,22,24,24,-27,27,24,27,51
-T&IL National Seriestevne,2023-10-12,female - Ungdom Kvinner,Luna Wangberg Møgster,49,12,14,15,15,18,-20,15,18,33
-T&IL National Seriestevne,2023-10-12,male - Ungdom Menn,Ulrik Thorsen,67,20,22,24,24,27,-29,24,27,51
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2023-10-12,male - Ungdom Menn 67kg,John Martin Torres Eriksen,0,20,22,24,24,-27,27,24,27,51,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Seriestevne,2023-10-12,female - Ungdom Kvinner 49kg,Luna Wangberg Møgster,0,12,14,15,15,18,-20,15,18,33,0,T&IL National,Ungdom Kvinner,Sarpsborg
+T&IL National Seriestevne,2023-10-12,male - Ungdom Menn 67kg,Ulrik Thorsen,0,20,22,24,24,27,-29,24,27,51,0,T&IL National,Ungdom Menn,Sarpsborg

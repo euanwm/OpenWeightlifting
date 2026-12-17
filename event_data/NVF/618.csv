@@ -1,13 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn,Aaron Jensen Fauske,81,73,-77,77,92,-96,-96,77,92,169
-Tambarskjelvar IL Seriestevne,2024-03-21,male - Junior Menn,Aksel Lykkebø Svorstøl,81,87,-92,92,111,116,-120,92,116,208
-Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn,Andreas Kvamsås Savland,81,70,-75,-75,80,-85,-90,70,80,150
-Tambarskjelvar IL Seriestevne,2024-03-21,female - Ungdom Kvinner,Emine Tefre Grønnevik,49,0,0,0,0,0,0,0.0,0.0,0.0
-Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn,Erik Orasmäe,67,72,75,77,82,87,90,77,90,167
-Tambarskjelvar IL Seriestevne,2024-03-21,female - Ungdom Kvinner,Hedda Stubhaug Bruflot,64,28,-30,-30,37,-39,39,28,39,67
-Tambarskjelvar IL Seriestevne,2024-03-21,male - Junior Menn,Jakub Karol Kudyba,96,87,92,-95,107,112,-116,92,112,204
-Tambarskjelvar IL Seriestevne,2024-03-21,male - Junior Menn,Jonathan H. Gustavsen,89,-73,-73,73,85,-90,-95,73,85,158
-Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn,Lyder Slagstad Aamot,81,55,58,-60,65,-70,70,58,70,128
-Tambarskjelvar IL Seriestevne,2024-03-21,female - Ungdom Kvinner,Nathalie Taigla Endestad,55,30,33,36,39,42,-45,36,42,78
-Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn,Olai Slagstad Aamot,81,-78,78,-81,-102,-102,102,78,102,180
-Tambarskjelvar IL Seriestevne,2024-03-21,female - Ungdom Kvinner,Tina Sægrov,45,18,20,22,23,25,-27,22,25,47
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Seriestevne,2024-03-21,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn 67kg,Erik Orasmäe,0,72,75,77,82,87,90,77,90,167,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,female - Ungdom Kvinner 64kg,Hedda Stubhaug Bruflot,0,28,-30,-30,37,-39,39,28,39,67,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,male - Junior Menn 96kg,Jakub Karol Kudyba,0,87,92,-95,107,112,-116,92,112,204,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,male - Junior Menn 89kg,Jonathan H. Gustavsen,0,-73,-73,73,85,-90,-95,73,85,158,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,female - Ungdom Kvinner 55kg,Nathalie Taigla Endestad,0,30,33,36,39,42,-45,36,42,78,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,female - Ungdom Kvinner 45kg,Tina Sægrov,0,18,20,22,23,25,-27,22,25,47,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn 81kg,Aaron Jensen Fauske,0,73,-77,77,92,-96,-96,77,92,169,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,male - Junior Menn 81kg,Aksel Lykkebø Svorstøl,0,87,-92,92,111,116,-120,92,116,208,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn 81kg,Andreas Kvamsås Savland,0,70,-75,-75,80,-85,-90,70,80,150,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn 81kg,Lyder Slagstad Aamot,0,55,58,-60,65,-70,70,58,70,128,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2024-03-21,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,-78,78,-81,-102,-102,102,78,102,180,0,Tambarskjelvar IL,Ungdom Menn,Naustdal

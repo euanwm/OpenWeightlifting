@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2019 Örebro,2019-02-02,male,Vincent EVERS,89.0,117.0,-122.0,125.0,150.0,-160.0,160.0,125.0,160.0,285.0,24,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Linus HAGSTRÖM,70.9,92.0,97.0,102.0,127.0,132.0,134.0,102.0,134.0,236.0,26,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Olle HELLGREN,93.5,115.0,117.0,-120.0,145.0,148.0,-150.0,117.0,148.0,265.0,23,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Albin ERIKSSON,86.8,107.0,110.0,113.0,137.0,142.0,-0.0,113.0,142.0,255.0,22,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Martin HOLM,94.1,110.0,115.0,120.0,-140.0,-140.0,140.0,120.0,140.0,260.0,29,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,male,Joel LAGERBERG,82.4,85.0,90.0,95.0,120.0,130.0,-135.0,95.0,130.0,225.0,30,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,male,Jesper BENGTSSON,74.1,85.0,90.0,-95.0,105.0,112.0,120.0,90.0,120.0,210.0,24,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Theodor HAARLEM,126.9,100.0,105.0,-110.0,122.0,127.0,132.0,105.0,132.0,237.0,42,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Erik NILSSON,164.0,93.0,101.0,-107.0,123.0,129.0,141.0,101.0,141.0,242.0,41,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Christian SKOGLUND,108.2,85.0,93.0,-100.0,100.0,110.0,120.0,93.0,120.0,213.0,28,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,male,David KARLSSON,105.3,85.0,-90.0,90.0,110.0,115.0,-120.0,90.0,115.0,205.0,30,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Fredrik LARSSON,74.3,72.0,-75.0,75.0,95.0,100.0,-103.0,75.0,100.0,175.0,25,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,male,Nicklas MÅRTENSSON,131.0,92.0,96.0,-100.0,115.0,120.0,-125.0,96.0,120.0,216.0,37,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,male,Carl-emil PERSSON,91.3,75.0,80.0,85.0,95.0,100.0,105.0,85.0,105.0,190.0,23,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,male,Marcus DRWIEGA,76.8,-60.0,60.0,63.0,75.0,80.0,-85.0,63.0,80.0,143.0,26,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,male,Patrik IVARSSON,105.3,60.0,65.0,-70.0,80.0,85.0,90.0,65.0,90.0,155.0,24,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,male,Christian ANDERSSON,78.4,-60.0,60.0,-65.0,75.0,-80.0,-80.0,60.0,75.0,135.0,24,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,male,Ludwig ERIKSSON,136.0,110.0,115.0,-120.0,-145.0,-145.0,-0.0,115.0,0.0,0.0,19,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,female,Anna FOMINA,68.2,77.0,81.0,90.0,100.0,105.0,-110.0,90.0,105.0,195.0,20,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,female,Cornelia HERLIN SAMIE,63.9,70.0,73.0,76.0,88.0,92.0,-96.0,76.0,92.0,168.0,23,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,female,Kristin MEHLE,55.7,63.0,66.0,-68.0,78.0,81.0,-83.0,66.0,81.0,147.0,29,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,female,Bianca BAROSS,72.7,65.0,68.0,73.0,77.0,-82.0,82.0,73.0,82.0,155.0,26,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,female,Amanda SCHERDIN,76.6,62.0,65.0,68.0,80.0,-83.0,83.0,68.0,83.0,151.0,26,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,female,Linnea WIIK,58.1,50.0,55.0,58.0,65.0,-70.0,-70.0,58.0,65.0,123.0,25,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,female,Erika KÄLLMÉN,62.6,50.0,53.0,55.0,63.0,65.0,68.0,55.0,68.0,123.0,18,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,female,Wilma EKBLAD,71.8,49.0,52.0,-55.0,63.0,-68.0,68.0,52.0,68.0,120.0,20,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,female,Anna KARLSSON,76.0,50.0,-53.0,-55.0,60.0,65.0,67.0,50.0,67.0,117.0,27,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,female,Cecilia ERIKSSON,73.3,40.0,43.0,-45.0,50.0,55.0,-60.0,43.0,55.0,98.0,54,Karlstads AK
+Serie 1 2019 Örebro,2019-02-02,female,Amanda LJUNGGREN,41.5,19.0,21.0,23.0,25.0,27.0,29.0,23.0,29.0,52.0,9,Örebro KK
+Serie 1 2019 Örebro,2019-02-02,female,Sanna CALLH,62.3,25.0,28.0,-31.0,37.0,-40.0,-45.0,28.0,37.0,65.0,29,Karlstads AK

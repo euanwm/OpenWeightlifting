@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Raution jv-kilpailut,2015-08-31,male 77,Torvi Sami,69.1,100.0,0,0,120.0,0,0,100.0,120.0,220.0,28,RK,jv
+Raution jv-kilpailut,2015-08-31,male 85,Torvi Pekka,82.7,63.0,0,0,0.0,0,0,63.0,0.0,0.0,59,RK,jv
+Raution jv-kilpailut,2015-08-31,male 94,Rättyä Keijo,89.4,95.0,0,0,120.0,0,0,95.0,120.0,215.0,47,RK,jv
+Raution jv-kilpailut,2015-08-31,male 105+,Heikkilä Sakari,105.6,75.0,0,0,111.0,0,0,75.0,111.0,186.0,58,RK,jv

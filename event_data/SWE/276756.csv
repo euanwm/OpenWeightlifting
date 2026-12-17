@@ -1,0 +1,26 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2023 Eskilstuna,2023-02-04,male -81kg,Elias ÅDIN,75.7,65.0,68.0,70.0,85.0,90.0,94.0,70.0,94.0,164.0,42,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,male -89kg,Carl CARLSSON,84.6,90.0,94.0,98.0,118.0,122.0,-126.0,98.0,122.0,220.0,26,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,male -89kg,Olle JERNBERG LINDEGREN,85.4,93.0,-97.0,97.0,112.0,117.0,121.0,97.0,121.0,218.0,18,Mariestads AIF
+Serie 1 2023 Eskilstuna,2023-02-04,male -89kg,Adam STERNHAG,82.75,70.0,74.0,78.0,85.0,90.0,94.0,78.0,94.0,172.0,24,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,male -96kg,Karl LIND,91.15,105.0,108.0,112.0,135.0,138.0,-140.0,112.0,138.0,250.0,25,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,male -96kg,Andreas JOHANSSON,95.85,85.0,-89.0,90.0,110.0,114.0,118.0,90.0,118.0,208.0,41,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,male -102kg,Ludwig ERIKSSON,101.55,100.0,105.0,-107.0,125.0,130.0,135.0,105.0,135.0,240.0,23,Karlstads AK
+Serie 1 2023 Eskilstuna,2023-02-04,male -102kg,Carl-emil PERSSON,101.7,80.0,85.0,-90.0,100.0,105.0,-110.0,85.0,105.0,190.0,27,Karlstads AK
+Serie 1 2023 Eskilstuna,2023-02-04,male -109kg,Hugo OTTOSSON,102.35,-138.0,-140.0,140.0,-180.0,-180.0,180.0,140.0,180.0,320.0,21,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,male +109kg,Jonathan BERGKVIST,122.55,140.0,-145.0,147.0,175.0,185.0,-192.0,147.0,185.0,332.0,22,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,male +109kg,Anton ERIKSSON,113.5,120.0,125.0,-130.0,140.0,147.0,-155.0,125.0,147.0,272.0,28,Karlstads AK
+Serie 1 2023 Eskilstuna,2023-02-04,male +109kg,Gustav RYDBERG,122.05,102.0,106.0,110.0,128.0,-133.0,-135.0,110.0,128.0,238.0,24,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,female -55kg,Frida PERSSON,54.5,56.0,-59.0,61.0,70.0,73.0,-75.0,61.0,73.0,134.0,33,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,female -55kg,Elin MANNFELDT,54.95,52.0,55.0,-57.0,-66.0,66.0,-68.0,55.0,66.0,121.0,27,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,female -59kg,Matilda GRAHN,56.2,60.0,-63.0,63.0,75.0,80.0,83.0,63.0,83.0,146.0,22,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,female -59kg,Tindra WESSMAN,56.55,47.0,49.0,-51.0,63.0,65.0,67.0,49.0,67.0,116.0,20,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,female -64kg,Tilde WESSMAN,62.15,53.0,57.0,-61.0,65.0,70.0,73.0,57.0,73.0,130.0,20,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,female -64kg,Elin LÖFVING,63.0,53.0,56.0,-59.0,67.0,68.0,-72.0,56.0,68.0,124.0,25,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,female -71kg,Emelie AHLIN,67.6,70.0,74.0,-78.0,91.0,95.0,100.0,74.0,100.0,174.0,25,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,female -71kg,Hanna AABAKKEN,68.1,68.0,70.0,-75.0,87.0,90.0,94.0,70.0,94.0,164.0,24,Örebro City´s TK
+Serie 1 2023 Eskilstuna,2023-02-04,female -76kg,Ida LARSSON,74.45,71.0,75.0,-0.0,80.0,85.0,-0.0,75.0,85.0,160.0,31,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,female -76kg,Amanda NORSTRÖM,74.25,-54.0,54.0,57.0,70.0,75.0,-79.0,57.0,75.0,132.0,28,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,female -81kg,Anna STRID,78.8,35.0,37.0,39.0,42.0,44.0,46.0,39.0,46.0,85.0,13,Allmänna SK
+Serie 1 2023 Eskilstuna,2023-02-04,female +87kg,Ellen ERIKSSON,98.75,64.0,68.0,72.0,85.0,90.0,93.0,72.0,93.0,165.0,20,Karlstads AK
+Serie 1 2023 Eskilstuna,2023-02-04,female +87kg,Veronica NIKEUS,111.65,50.0,53.0,58.0,73.0,78.0,-81.0,58.0,78.0,136.0,26,Örebro City´s TK

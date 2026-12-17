@@ -1,0 +1,41 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Junior 2005,2005-03-12,male,Lars Bojsen,92.1,115.0,120.0,125.5,135.0,140.0,-145.0,125.5,140.0,265.5,17,VK 49
+DM Junior 2005,2005-03-12,male,Mark Lessel Nielsen,64.4,80.0,85.0,-90.5,102.5,110.0,-117.5,85.0,110.0,195.0,17,IK 99
+DM Junior 2005,2005-03-12,male,Christian Jensen,76.2,-90.0,90.0,95.0,107.5,112.5,-117.5,95.0,112.5,207.5,17,AK Jyden
+DM Junior 2005,2005-03-12,male,Jacob Heiner Søndergaard,53.3,65.0,70.0,72.5,85.0,-90.0,90.0,72.5,90.0,162.5,20,VK Kono
+DM Junior 2005,2005-03-12,male,Mikkel Andersen,81.0,90.0,-95.0,95.0,112.5,117.5,-120.0,95.0,117.5,212.5,16,AK Viking
+DM Junior 2005,2005-03-12,male,Erik Lau Kelner,84.3,-82.5,82.5,87.5,117.5,127.5,-0.0,87.5,127.5,215.0,18,Ålholm IF
+DM Junior 2005,2005-03-12,male,Markus P Hansen,95.4,95.0,-100.0,-100.0,117.5,122.5,-127.5,95.0,122.5,217.5,16,Bagsværd VK
+DM Junior 2005,2005-03-12,male,Kennie Dahlmann,56.8,65.0,70.0,-72.5,85.0,87.5,90.0,70.0,90.0,160.0,16,Ringsted IF
+DM Junior 2005,2005-03-12,male,Nicolai Jørgensen,59.9,65.0,70.0,-72.5,-87.5,90.0,92.5,70.0,92.5,162.5,17,AK Atlas
+DM Junior 2005,2005-03-12,male,Joen Funder,58.3,-67.5,67.5,-72.5,87.5,-90.0,-92.5,67.5,87.5,155.0,17,Ålholm IF
+DM Junior 2005,2005-03-12,male,Michael Andersen,72.5,65.0,70.0,72.5,90.0,95.0,100.0,72.5,100.0,172.5,17,AK Viking
+DM Junior 2005,2005-03-12,male,Jonas Hoen,77.0,70.0,75.0,-80.0,92.5,97.5,-100.0,75.0,97.5,172.5,17,Bagsværd VK
+DM Junior 2005,2005-03-12,male,Mike Lund Olesen,57.0,57.5,62.5,-67.5,72.5,77.5,-80.0,62.5,77.5,140.0,17,VK 49
+DM Junior 2005,2005-03-12,male,Jakob Ege Sørensen,75.5,70.0,-75.0,-75.0,90.0,97.5,-102.5,70.0,97.5,167.5,16,Ålholm IF
+DM Junior 2005,2005-03-12,male,Lasse Lessel Larsen,54.3,-52.5,52.5,55.0,70.0,72.5,77.5,55.0,77.5,132.5,15,IK 99
+DM Junior 2005,2005-03-12,male,Thomas Christensen,65.9,60.0,65.0,67.5,77.5,82.5,-85.0,67.5,82.5,150.0,17,Bagsværd VK
+DM Junior 2005,2005-03-12,male,Jerry Andersen,59.9,57.5,62.5,-65.0,75.0,77.5,-80.0,62.5,77.5,140.0,17,AK Viking
+DM Junior 2005,2005-03-12,male,Thomas Jensen,78.0,65.0,70.0,72.5,80.0,85.0,-87.5,72.5,85.0,157.5,17,AK Jyden
+DM Junior 2005,2005-03-12,male,Paw Møller,85.9,75.0,80.0,-85.0,-85.0,85.0,-90.0,80.0,85.0,165.0,14,Lillerød Vægtløfter Klub
+DM Junior 2005,2005-03-12,male,Thomas Veste Aagaard,108.9,-77.5,77.5,-82.5,85.0,92.5,97.5,77.5,97.5,175.0,18,VK Kono
+DM Junior 2005,2005-03-12,male,Simon Hansen,55.9,50.0,-52.5,52.5,-67.5,67.5,-70.0,52.5,67.5,120.0,16,Ålholm IF
+DM Junior 2005,2005-03-12,male,Mark Lund Olesen,40.2,-32.5,32.5,37.5,45.0,47.5,50.0,37.5,50.0,87.5,13,VK 49
+DM Junior 2005,2005-03-12,male,Nikolai Hansen,68.2,55.0,60.0,-62.5,67.5,-72.5,72.5,60.0,72.5,132.5,14,AK Viking
+DM Junior 2005,2005-03-12,male,Matthias Down,56.8,45.0,50.0,-52.5,60.0,65.0,-67.5,50.0,65.0,115.0,16,AK Jyden
+DM Junior 2005,2005-03-12,male,Karsten Bastberg,65.6,47.5,52.5,55.0,65.0,-70.0,70.0,55.0,70.0,125.0,15,AK Viking
+DM Junior 2005,2005-03-12,male,Rasmus Cramer,69.0,52.5,-57.5,57.5,67.5,70.0,-72.5,57.5,70.0,127.5,14,Ålholm IF
+DM Junior 2005,2005-03-12,male,Ramin Alam,96.8,60.0,65.0,-67.5,75.0,80.0,-82.5,65.0,80.0,145.0,14,Ålholm IF
+DM Junior 2005,2005-03-12,male,Dennis Pedersen,47.1,35.0,40.0,42.5,50.0,-55.0,-55.0,42.5,50.0,92.5,14,AK Viking
+DM Junior 2005,2005-03-12,male,Nicolai Christiansen,70.8,45.0,-50.0,50.0,65.0,70.0,72.5,50.0,72.5,122.5,15,Ålholm IF
+DM Junior 2005,2005-03-12,male,Carsten Nyborg,91.7,55.0,60.0,65.0,67.5,72.5,-77.5,65.0,72.5,137.5,15,AK Jyden
+DM Junior 2005,2005-03-12,male,Robert Troelsen,73.8,50.0,55.0,-60.0,65.0,-70.0,-70.0,55.0,65.0,120.0,19,AK Viking
+DM Junior 2005,2005-03-12,male,Martin Mikkelsen,82.8,42.5,47.5,-52.5,62.5,67.5,70.0,47.5,70.0,117.5,19,AK Jyden
+DM Junior 2005,2005-03-12,male,Michael Nyborg,78.0,45.0,50.0,52.5,57.5,-62.5,-62.5,52.5,57.5,110.0,13,AK Jyden
+DM Junior 2005,2005-03-12,male,Stefan Lykke,54.9,35.0,-40.0,-40.0,45.0,47.5,52.5,35.0,52.5,87.5,14,Lillerød Vægtløfter Klub
+DM Junior 2005,2005-03-12,male,Nicolai Helsinghoff,64.0,32.5,37.5,40.0,50.0,55.0,57.5,40.0,57.5,97.5,14,VK 49
+DM Junior 2005,2005-03-12,male,Nike Kristensen,65.3,37.5,40.0,42.5,50.0,-52.5,-55.0,42.5,50.0,92.5,15,AK Viking
+DM Junior 2005,2005-03-12,male,Mads Bo Andersen,68.6,35.0,37.5,42.5,47.5,52.5,-57.5,42.5,52.5,95.0,13,Ålholm IF
+DM Junior 2005,2005-03-12,male,Tore Dalskov Gudmundsson,96.0,-45.0,45.0,-50.0,62.5,-67.5,-67.5,45.0,62.5,107.5,17,AK Viking
+DM Junior 2005,2005-03-12,male,Patrick Suckow Breum,34.6,15.0,17.5,20.0,25.0,27.5,30.0,20.0,30.0,50.0,12,AK Atlas
+DM Junior 2005,2005-03-12,female,Christina Trier Ejstrup,52.6,45.0,-50.0,-50.0,57.5,-62.5,62.5,45.0,62.5,107.5,19,Bagsværd VK

@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+PROMOTION CUP,2003-06-29,male,Henrik Nobel,107.0,142.5,0.0,0.0,172.5,0.0,0.0,142.5,172.5,315.0,29,AK Gotha
+PROMOTION CUP,2003-06-29,male,Jesper Bojsen,89.0,115.0,0.0,0.0,140.0,0.0,0.0,115.0,140.0,255.0,19,VK 49
+PROMOTION CUP,2003-06-29,male,Lars Bojsen,75.0,97.5,0.0,0.0,110.0,0.0,0.0,97.5,110.0,207.5,15,VK 49
+PROMOTION CUP,2003-06-29,female,Anja Bærentsen,62.0,50.0,0.0,0.0,75.0,0.0,0.0,50.0,75.0,125.0,24,AK Jyden

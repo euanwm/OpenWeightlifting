@@ -1,0 +1,42 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM 5-Kamp 2000,2000-06-03,male -56kg,Svend Pedersen,55.7,72.5,72.5,72.5,82.5,82.5,-82.5,72.5,82.5,155.0,16,Ålholm IF
+DM 5-Kamp 2000,2000-06-03,male -56kg,Jakob Ege Sørensen,51.3,35.0,35.0,35.0,47.5,47.5,-47.5,35.0,47.5,82.5,11,Ålholm IF
+DM 5-Kamp 2000,2000-06-03,male -56kg,Lars Bojsen,45.8,35.0,35.0,35.0,47.5,47.5,-47.5,35.0,47.5,82.5,12,VK 49
+DM 5-Kamp 2000,2000-06-03,male -56kg,Kristoffer Storm Olsen,39.9,35.0,35.0,35.0,45.0,45.0,-45.0,35.0,45.0,80.0,12,AK Atlas
+DM 5-Kamp 2000,2000-06-03,male -56kg,Simon Petersen,48.6,27.5,27.5,27.5,32.5,32.5,-32.5,27.5,32.5,60.0,13,VK Aastrup
+DM 5-Kamp 2000,2000-06-03,male -56kg,Jon Pedersen,50.0,25.0,25.0,25.0,32.5,32.5,-32.5,25.0,32.5,57.5,11,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -56kg,Michael Simonsen,45.9,22.5,22.5,22.5,30.0,30.0,-30.0,22.5,30.0,52.5,12,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -56kg,Jerry Andersen,37.2,22.5,22.5,22.5,27.5,27.5,-27.5,22.5,27.5,50.0,12,AK Viking
+DM 5-Kamp 2000,2000-06-03,male -56kg,Sebastian Jensen,39.2,20.0,20.0,20.0,27.5,27.5,-27.5,20.0,27.5,47.5,10,AK Viking
+DM 5-Kamp 2000,2000-06-03,male -56kg,Kennie Dahlmann,32.5,20.0,20.0,20.0,25.0,25.0,-25.0,20.0,25.0,45.0,11,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -56kg,Christian Jacobsen,41.3,15.0,15.0,15.0,20.0,20.0,-20.0,15.0,20.0,35.0,10,VK 49
+DM 5-Kamp 2000,2000-06-03,male -56kg,Stefan Lykke,32.1,15.0,15.0,15.0,20.0,20.0,-20.0,15.0,20.0,35.0,10,Bagsværd VK
+DM 5-Kamp 2000,2000-06-03,male -56kg,Dennis Pedersen,26.8,12.5,12.5,12.5,22.5,22.5,-22.5,12.5,22.5,35.0,10,AK Viking
+DM 5-Kamp 2000,2000-06-03,male -56kg,Mads Simonsen,30.9,12.5,12.5,12.5,20.0,20.0,-20.0,12.5,20.0,32.5,10,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -56kg,Bjarne Nielsen,50.4,15.0,15.0,15.0,17.5,17.5,-17.5,15.0,17.5,32.5,12,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -62kg,Alexey Boubnov,60.5,65.0,65.0,65.0,75.0,75.0,-75.0,65.0,75.0,140.0,15,IK 99
+DM 5-Kamp 2000,2000-06-03,male -62kg,Lasse Andersen,56.8,55.0,55.0,55.0,70.0,70.0,-70.0,55.0,70.0,125.0,16,AK Viking
+DM 5-Kamp 2000,2000-06-03,male -62kg,Rasmus Krarup,57.1,42.5,42.5,42.5,67.5,67.5,-67.5,42.5,67.5,110.0,17,VK Esbern Snare
+DM 5-Kamp 2000,2000-06-03,male -62kg,Jacob Larsen,56.1,45.0,45.0,45.0,55.0,55.0,-55.0,45.0,55.0,100.0,13,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -62kg,Søren Mortensen,56.2,22.5,22.5,22.5,32.5,32.5,-32.5,22.5,32.5,55.0,14,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -69kg,Alex Engell Thomsen,66.3,82.5,82.5,82.5,100.0,100.0,-100.0,82.5,100.0,182.5,17,AK Atlas
+DM 5-Kamp 2000,2000-06-03,male -69kg,Anders Knudsen,65.5,65.0,65.0,65.0,87.5,87.5,-87.5,65.0,87.5,152.5,17,VK 49
+DM 5-Kamp 2000,2000-06-03,male -69kg,Lars Damgaard,68.7,70.0,70.0,70.0,80.0,80.0,-80.0,70.0,80.0,150.0,16,AK Atlas
+DM 5-Kamp 2000,2000-06-03,male -69kg,Asger L. Christoffersen,65.1,57.5,57.5,57.5,70.0,70.0,-70.0,57.5,70.0,127.5,15,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -69kg,Theis Larsen,63.3,50.0,50.0,50.0,72.5,72.5,-72.5,50.0,72.5,122.5,13,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -69kg,Frederik Jankvist,63.1,40.0,40.0,40.0,50.0,50.0,-50.0,40.0,50.0,90.0,13,Ålholm IF
+DM 5-Kamp 2000,2000-06-03,male -69kg,Jonas Petersen,64.7,37.5,37.5,37.5,50.0,50.0,-50.0,37.5,50.0,87.5,1,Ålholm IF
+DM 5-Kamp 2000,2000-06-03,male -69kg,Kenneth Hansen,67.5,25.0,25.0,25.0,32.5,32.5,-32.5,25.0,32.5,57.5,13,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -69kg,Niklas Høg Olsen,63.9,17.5,17.5,17.5,25.0,25.0,-25.0,17.5,25.0,42.5,11,Ålholm IF
+DM 5-Kamp 2000,2000-06-03,male -69kg,Frank Madsen,68.5,0.0,0.0,0.0,0.0,0.0,-0.0,0.0,0.0,0.0,15,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -69kg,Daniel Hansen,63.1,0.0,0.0,0.0,0.0,0.0,-0.0,0.0,0.0,0.0,16,AK Viking
+DM 5-Kamp 2000,2000-06-03,male -77kg,Kristian Kofod,74.8,95.0,95.0,95.0,117.5,117.5,-117.5,95.0,117.5,212.5,16,Bagsværd VK
+DM 5-Kamp 2000,2000-06-03,male -77kg,Jesper Bojsen,70.4,82.5,82.5,82.5,107.5,107.5,-107.5,82.5,107.5,190.0,16,VK 49
+DM 5-Kamp 2000,2000-06-03,male -77kg,Hans Henriksen,74.2,80.0,80.0,80.0,100.0,100.0,-100.0,80.0,100.0,180.0,16,AK Gotha
+DM 5-Kamp 2000,2000-06-03,male -77kg,Martin Iversen,72.7,72.5,72.5,72.5,87.5,87.5,-87.5,72.5,87.5,160.0,16,Ringsted IF
+DM 5-Kamp 2000,2000-06-03,male -77kg,Martin Olsson,69.1,50.0,50.0,50.0,65.0,65.0,-65.0,50.0,65.0,115.0,15,VK 49
+DM 5-Kamp 2000,2000-06-03,male -77kg,Søren Jacobsen,69.5,37.5,37.5,37.5,52.5,52.5,-52.5,37.5,52.5,90.0,15,VK 49
+DM 5-Kamp 2000,2000-06-03,male -85kg,Lasse Møller,77.2,92.5,92.5,92.5,112.5,112.5,-112.5,92.5,112.5,205.0,18,Ålholm IF
+DM 5-Kamp 2000,2000-06-03,male -85kg,Jesper Granau,82.6,65.0,65.0,65.0,82.5,82.5,-82.5,65.0,82.5,147.5,14,AK Frem
+DM 5-Kamp 2000,2000-06-03,male -85kg,Rasmus Hvidt Knudsen,84.5,27.5,27.5,27.5,45.0,45.0,-45.0,27.5,45.0,72.5,14,VK Esbern Snare
+DM 5-Kamp 2000,2000-06-03,male +105kg,Casper Andersen,136.7,75.0,75.0,75.0,80.0,80.0,-80.0,75.0,80.0,155.0,14,AK Atlas

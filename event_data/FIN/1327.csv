@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Tampereen Sisun pk-/jv-kilpailut,2019-06-14,female 49,Jaatinen Eveliina,49.0,25.0,0,0,40.0,0,0,25.0,40.0,65.0,12,TaSi,jv
+Tampereen Sisun pk-/jv-kilpailut,2019-06-14,female 59,Pälä Piia,55.5,45.0,0,0,55.0,0,0,45.0,55.0,100.0,36,TaSi,pk
+Tampereen Sisun pk-/jv-kilpailut,2019-06-14,male 55,Huhtamäki Veeti,54.2,38.0,0,0,51.0,0,0,38.0,51.0,89.0,14,TaSi,pk

@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,female -71,Bartl Natascha,69.8,65.0,0,0,75.0,0,0,65.0,75.0,140.0,29,AK Nord Wien,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,male -73,Müller Simon,70.0,80.0,0,0,98.0,0,0,80.0,98.0,178.0,26,AK Nord Wien,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,male -89,Manalo John-Carlo,83.1,102.0,0,0,123.0,0,0,102.0,123.0,225.0,28,AK Nord Wien,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,male -109,Fessl Patrick,106.4,95.0,0,0,120.0,0,0,95.0,120.0,215.0,36,AK Nord Wien,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,female -81,"Mels Caroline, Dr.",78.1,50.0,0,0,65.0,0,0,50.0,65.0,115.0,33,AK Nord Wien,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,male -73,Reichel Andreas,71.2,70.0,0,0,96.0,0,0,70.0,96.0,166.0,31,FAK Goliath,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,male -89,Krause Julian,82.7,77.0,0,0,90.0,0,0,77.0,90.0,167.0,26,FAK Goliath,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,male -81,Latschenberger Philipp,78.7,90.0,0,0,115.0,0,0,90.0,115.0,205.0,44,FAK Goliath,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,male -102,Gök Cemil,99.0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,23,FAK Goliath,W,yes
+MM AK Nord Wien vs. 1.FAK Goliath,2023-03-18,male -96,"Geiger Florian, MSc",91.2,95.0,0,0,125.0,0,0,95.0,125.0,220.0,35,FAK Goliath,W,yes

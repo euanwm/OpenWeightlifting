@@ -1,0 +1,24 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KM VETERAN,1998-03-14,male,Kim E. Petersen,90.0,120.0,0.0,0.0,130.0,0.0,0.0,120.0,130.0,250.0,37,AK Viking
+KM VETERAN,1998-03-14,male,Christian Bærensen,107.0,120.0,0.0,0.0,135.0,0.0,0.0,120.0,135.0,255.0,49,AK Viking
+KM VETERAN,1998-03-14,male,Finn B. Nielsen,77.0,82.5,0.0,0.0,102.5,0.0,0.0,82.5,102.5,185.0,37,AK Dan
+KM VETERAN,1998-03-14,male,Flemming Krebs,82.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,53,AK Thor
+KM VETERAN,1998-03-14,male,Per Christensen,90.0,80.0,0.0,0.0,112.5,0.0,0.0,80.0,112.5,192.5,36,AK Thor
+KM VETERAN,1998-03-14,male,Jørgen Pedersen,83.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,35,IK 99
+KM VETERAN,1998-03-14,male,Carsten Poder,59.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,45,AK Viking
+KM VETERAN,1998-03-14,male,Svend Hansen,80.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,54,AK Gotha
+KM VETERAN,1998-03-14,male,Ole Carstensen,82.0,77.5,0.0,0.0,102.5,0.0,0.0,77.5,102.5,180.0,54,VK Esbern Snare
+KM VETERAN,1998-03-14,male,Henning Hegnsborg,119.0,85.0,0.0,0.0,120.0,0.0,0.0,85.0,120.0,205.0,51,AK Viking
+KM VETERAN,1998-03-14,male,Ralph Smidt,80.0,77.5,0.0,0.0,95.0,0.0,0.0,77.5,95.0,172.5,40,VK Ares
+KM VETERAN,1998-03-14,male,Tommy Andreasen,91.0,75.0,0.0,0.0,105.0,0.0,0.0,75.0,105.0,180.0,36,AK Viking
+KM VETERAN,1998-03-14,male,Henrik Jensen,90.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,37,AK Gotha
+KM VETERAN,1998-03-14,male,Erling Langtved,125.0,90.0,0.0,0.0,102.5,0.0,0.0,90.0,102.5,192.5,43,AK Viking
+KM VETERAN,1998-03-14,male,Bjarne Pedersen,76.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,45,IK 99
+KM VETERAN,1998-03-14,male,Rene Hansen,92.0,77.5,0.0,0.0,90.0,0.0,0.0,77.5,90.0,167.5,53,AK Viking
+KM VETERAN,1998-03-14,male,Kaj Helmer Madsen,78.0,72.5,0.0,0.0,77.5,0.0,0.0,72.5,77.5,150.0,54,IK 99
+KM VETERAN,1998-03-14,male,Jørn Herløv Jensen,62.0,60.0,0.0,0.0,67.5,0.0,0.0,60.0,67.5,127.5,50,AK Dan
+KM VETERAN,1998-03-14,male,Per Lindstrøm,72.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,57,IK 99
+KM VETERAN,1998-03-14,male,Allan Thurø Hansen,97.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,38,VK Ares
+KM VETERAN,1998-03-14,male,Flemming Sarup,79.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,63,AK Dan
+KM VETERAN,1998-03-14,male,Kurt Corfitsen,86.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,67,AK Gotha
+KM VETERAN,1998-03-14,male,Michael Juul Jensen,89.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,37,AK Thor

@@ -1,0 +1,48 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Senior øst 2023,2023-11-05,male -55kg,Georg Krogsbøll,51.9,25.0,27.0,30.0,-32.0,32.0,-34.0,30.0,32.0,62.0,13,Alfa Omega
+Senior øst 2023,2023-11-05,male -67kg,Luka Tiago Jensen,62.6,80.0,84.0,87.0,95.0,98.0,101.0,87.0,101.0,188.0,18,Alfa Omega
+Senior øst 2023,2023-11-05,male -73kg,Hyo Cortzen,72.1,90.0,95.0,-102.0,110.0,115.0,122.0,95.0,122.0,217.0,32,Siam
+Senior øst 2023,2023-11-05,male -81kg,Tim Kring,77.2,135.0,-140.0,-140.0,155.0,-161.0,-0.0,135.0,155.0,290.0,33,Alfa Omega
+Senior øst 2023,2023-11-05,male -81kg,Marcus Traber,80.0,100.0,-110.0,-110.0,130.0,140.0,-145.0,100.0,140.0,240.0,22,VK Esbern Snare
+Senior øst 2023,2023-11-05,male -81kg,Thomas Skov Schmitto,75.0,82.0,86.0,-88.0,105.0,110.0,-114.0,86.0,110.0,196.0,23,Bagsværd VK
+Senior øst 2023,2023-11-05,male -89kg,Louis Strøier,85.9,-114.0,117.0,120.0,144.0,-147.0,-151.0,120.0,144.0,264.0,29,Alfa Omega
+Senior øst 2023,2023-11-05,male -89kg,Christoffer Vind Allsø,82.8,93.0,98.0,-101.0,121.0,126.0,-130.0,98.0,126.0,224.0,30,Bagsværd VK
+Senior øst 2023,2023-11-05,male -89kg,Johannes Lyby,87.2,98.0,-103.0,-103.0,118.0,-123.0,123.0,98.0,123.0,221.0,31,AK Viking
+Senior øst 2023,2023-11-05,male -89kg,Waqas Farooqui,85.5,93.0,-97.0,-100.0,121.0,126.0,-130.0,93.0,126.0,219.0,33,Bagsværd VK
+Senior øst 2023,2023-11-05,male -89kg,Emil Grønvald Horstmann,86.7,78.0,82.0,85.0,97.0,-102.0,-105.0,85.0,97.0,182.0,24,Andre
+Senior øst 2023,2023-11-05,male -89kg,Jonas Amundsen,87.5,76.0,-79.0,79.0,95.0,100.0,-105.0,79.0,100.0,179.0,32,Alfa Omega
+Senior øst 2023,2023-11-05,male -96kg,Mathias Kjeldsen,91.8,104.0,109.0,-114.0,130.0,135.0,138.0,109.0,138.0,247.0,30,Bagsværd VK
+Senior øst 2023,2023-11-05,male -96kg,Eskild Johannessen,93.8,90.0,95.0,100.0,115.0,120.0,125.0,100.0,125.0,225.0,21,IK 99
+Senior øst 2023,2023-11-05,male -96kg,Toke Prause,94.8,93.0,97.0,-102.0,105.0,112.0,118.0,97.0,118.0,215.0,21,Alfa Omega
+Senior øst 2023,2023-11-05,male -96kg,Dylan Nicholas Emil Thomas,90.6,80.0,84.0,87.0,95.0,100.0,-105.0,87.0,100.0,187.0,25,AK Gotha
+Senior øst 2023,2023-11-05,male -96kg,Daniel Hovelsøe,96.0,68.0,-73.0,75.0,100.0,105.0,-110.0,75.0,105.0,180.0,35,AK Thor
+Senior øst 2023,2023-11-05,male -102kg,Gustav Jørgensen,98.2,95.0,100.0,105.0,121.0,127.0,132.0,105.0,132.0,237.0,26,Bagsværd VK
+Senior øst 2023,2023-11-05,male -102kg,Lars Aktor,99.0,93.0,-0.0,-0.0,45.0,-0.0,-0.0,93.0,45.0,138.0,32,Alfa Omega
+Senior øst 2023,2023-11-05,male -109kg,Lucas Olesen,103.6,104.0,108.0,112.0,120.0,-127.0,-128.0,112.0,120.0,232.0,23,AK Gotha
+Senior øst 2023,2023-11-05,male -109kg,Kasper Skovmann,103.3,88.0,92.0,-95.0,120.0,-125.0,126.0,92.0,126.0,218.0,33,AK Thor
+Senior øst 2023,2023-11-05,male -109kg,Frederik Dilling Hansen,104.0,68.0,73.0,77.0,98.0,-105.0,109.0,77.0,109.0,186.0,28,Alfa Omega
+Senior øst 2023,2023-11-05,male +109kg,Asger Søderberg,117.3,103.0,108.0,-113.0,129.0,135.0,140.0,108.0,140.0,248.0,25,Bagsværd VK
+Senior øst 2023,2023-11-05,male +109kg,Nikolai Brinch Tritter,148.1,95.0,100.0,-105.0,118.0,123.0,-0.0,100.0,123.0,223.0,18,AK Gotha
+Senior øst 2023,2023-11-05,female -55kg,Hadia Soria,51.7,47.0,50.0,53.0,60.0,63.0,66.0,53.0,66.0,119.0,38,Bagsværd VK
+Senior øst 2023,2023-11-05,female -59kg,Samia Danris,57.7,55.0,-58.0,-58.0,60.0,63.0,-66.0,55.0,63.0,118.0,21,AK Viking
+Senior øst 2023,2023-11-05,female -59kg,Kamilla Müller,59.0,38.0,40.0,42.0,48.0,51.0,54.0,42.0,54.0,96.0,34,Alfa Omega
+Senior øst 2023,2023-11-05,female -64kg,Helena Isabell Zoffmann Rønnebæk,63.0,75.0,80.0,-83.0,95.0,-100.0,-100.0,80.0,95.0,175.0,27,IK 99
+Senior øst 2023,2023-11-05,female -64kg,Amalie Breiner Havmand,63.9,66.0,69.0,-71.0,85.0,88.0,-91.0,69.0,88.0,157.0,28,IK 99
+Senior øst 2023,2023-11-05,female -64kg,Pernille Birch,63.8,-66.0,66.0,68.0,82.0,-85.0,-85.0,68.0,82.0,150.0,30,AK Thor
+Senior øst 2023,2023-11-05,female -64kg,Mie Lyborg,64.0,62.0,64.0,66.0,73.0,-76.0,-76.0,66.0,73.0,139.0,31,Alfa Omega
+Senior øst 2023,2023-11-05,female -64kg,Tulle Weisbjerg,62.5,56.0,59.0,-62.0,75.0,78.0,-81.0,59.0,78.0,137.0,48,IK 99
+Senior øst 2023,2023-11-05,female -71kg,Sabrina Raahauge,69.0,76.0,79.0,-82.0,96.0,98.0,103.0,79.0,103.0,182.0,32,IK 99
+Senior øst 2023,2023-11-05,female -71kg,Julie Kissow,69.6,72.0,75.0,78.0,-96.0,96.0,102.0,78.0,102.0,180.0,29,Alfa Omega
+Senior øst 2023,2023-11-05,female -71kg,Freja Obel Rosendahl,65.8,75.0,78.0,-80.0,84.0,-87.0,-87.0,78.0,84.0,162.0,24,AK Viking
+Senior øst 2023,2023-11-05,female -71kg,Sofie Seiersen,69.5,64.0,-68.0,68.0,81.0,84.0,87.0,68.0,87.0,155.0,27,Alfa Omega
+Senior øst 2023,2023-11-05,female -71kg,Elisa Lif Ingvarsdóttir,69.2,53.0,56.0,-60.0,74.0,77.0,80.0,56.0,80.0,136.0,29,AK Thor
+Senior øst 2023,2023-11-05,female -71kg,Caroline Rinfeldt,67.2,50.0,54.0,-57.0,75.0,-78.0,79.0,54.0,79.0,133.0,27,IK 99
+Senior øst 2023,2023-11-05,female -71kg,Kathrine Marie Pedersen,70.2,48.0,-50.0,-50.0,60.0,62.0,-64.0,48.0,62.0,110.0,20,AK Viking
+Senior øst 2023,2023-11-05,female -71kg,Emilia Wodzka,64.5,-80.0,-81.0,-83.0,83.0,87.0,-91.0,0.0,87.0,0.0,29,Bagsværd VK
+Senior øst 2023,2023-11-05,female -76kg,Caroline Gernsøe,76.0,73.0,77.0,-80.0,85.0,91.0,97.0,77.0,97.0,174.0,24,Bagsværd VK
+Senior øst 2023,2023-11-05,female -76kg,Mette Fasmila Pedersen,75.7,78.0,-82.0,-83.0,95.0,-98.0,-98.0,78.0,95.0,173.0,30,IK 99
+Senior øst 2023,2023-11-05,female -76kg,Katrine Green Nahnsen,73.7,46.0,-50.0,-51.0,60.0,63.0,66.0,46.0,66.0,112.0,26,AK Thor
+Senior øst 2023,2023-11-05,female -81kg,Frederikke Mollerup,76.5,80.0,83.0,-87.0,95.0,100.0,-104.0,83.0,100.0,183.0,28,IK 99
+Senior øst 2023,2023-11-05,female -81kg,Astrid Tind Petersen,78.2,77.0,80.0,82.0,90.0,95.0,100.0,82.0,100.0,182.0,28,IK 99
+Senior øst 2023,2023-11-05,female -81kg,Sørine Blinkenberg Rossing,77.1,-60.0,60.0,-66.0,70.0,75.0,79.0,60.0,79.0,139.0,26,Bagsværd VK
+Senior øst 2023,2023-11-05,female -87kg,Glória Grófová,84.6,-78.0,-80.0,80.0,95.0,98.0,-0.0,80.0,98.0,178.0,22,IK 99

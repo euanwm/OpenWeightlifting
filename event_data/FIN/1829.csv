@@ -1,0 +1,18 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (KPK),2021-11-13,female 45,Vierikko Kati,39.5,12.0,0,0,15.0,0,0,12.0,15.0,27.0,12,KPK,jv
+Piirikunnallinen kilpailu (KPK),2021-11-13,female 49,Kuoppakangas Iines,47.7,14.0,0,0,15.0,0,0,14.0,15.0,29.0,14,KPK,jv
+Piirikunnallinen kilpailu (KPK),2021-11-13,female 55,Vierikko Jenni,49.8,13.0,0,0,15.0,0,0,13.0,15.0,28.0,14,KPK,jv
+Piirikunnallinen kilpailu (KPK),2021-11-13,female 64,Keskinen Anastasia,61.1,28.0,0,0,40.0,0,0,28.0,40.0,68.0,15,KPK,jv
+Piirikunnallinen kilpailu (KPK),2021-11-13,female 87,Lehto Tuuliina,81.6,61.0,0,0,74.0,0,0,61.0,74.0,135.0,20,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,female 87,Orava Tiina-Mari,85.8,42.0,0,0,61.0,0,0,42.0,61.0,103.0,41,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,female 87,Piirto Elisa,82.2,35.0,0,0,46.0,0,0,35.0,46.0,81.0,40,KPK,jv
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 55,Lindholm Charger,37.95,33.0,0,0,39.0,0,0,33.0,39.0,72.0,11,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 55,Teivaala Pekka,44.7,28.0,0,0,35.0,0,0,28.0,35.0,63.0,13,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 67,Teivaala Petteri,66.65,40.0,0,0,50.0,0,0,40.0,50.0,90.0,14,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 73,Samppala Hannu,72.5,62.0,0,0,80.0,0,0,62.0,80.0,142.0,61,KaKa,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 81,Lindholm Chasimir,74.15,50.0,0,0,69.0,0,0,50.0,69.0,119.0,16,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 89,Aspbäck Ari,86.45,66.0,0,0,92.0,0,0,66.0,92.0,158.0,44,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 89,Purola Taisto,83.65,39.0,0,0,57.0,0,0,39.0,57.0,96.0,77,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 96,Piirto Martti,90.75,66.0,0,0,76.0,0,0,66.0,76.0,142.0,53,KPK,pk
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 102,Mutanen Mikko,96.7,55.0,0,0,70.0,0,0,55.0,70.0,125.0,38,KPK,jv
+Piirikunnallinen kilpailu (KPK),2021-11-13,male 109+,Krekola Matti,115.45,55.0,0,0,75.0,0,0,55.0,75.0,130.0,73,KaKa,pk

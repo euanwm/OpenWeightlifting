@@ -1,7 +1,26 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Christiania AK Regionsmesterskap,2023-06-10,female - Junior Kvinner,Amelia Mjølstad Khriss,59,-55,55,-58,68,71,73,55,73,128
-Christiania AK Regionsmesterskap,2023-06-10,female - Junior Kvinner,Hanna Maroofi,59,71,74,77,87,-90,91,77,91,168
-Christiania AK Regionsmesterskap,2023-06-10,female - Ungdom Kvinner,Julie Dingstad,55,40,44,46,53,57,60,46,60,106
-Christiania AK Regionsmesterskap,2023-06-10,female - Junior Kvinner,Louisa Hjelmås,81,65,70,-78,80,85,-90,70,85,155
-Christiania AK Regionsmesterskap,2023-06-10,female - Ungdom Kvinner,Maria Lie,996,-50,50,54,60,64,-67,54,64,118
-Christiania AK Regionsmesterskap,2023-06-10,female - Ungdom Kvinner,Mille Dekke,81,36,-39,40,47,50,53,40,53,93
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Christiania AK Regionsmesterskap,2023-06-10,female - Junior Kvinner 59kg,Amelia Mjølstad Khriss,0,-55,55,-58,68,71,73,55,73,128,0,Christiania AK,Junior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Junior Kvinner 59kg,Hanna Maroofi,0,71,74,77,87,-90,91,77,91,168,0,Christiania AK,Junior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 55kg,Julie Dingstad,0,40,44,46,53,57,60,46,60,106,0,Spydeberg Atletene,Ungdom Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Junior Kvinner 81kg,Louisa Hjelmås,0,65,70,-78,80,85,-90,70,85,155,0,Gjøvik AK,Junior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Ungdom Kvinner +81kg,Maria Lie,0,-50,50,54,60,64,-67,54,64,118,0,Spydeberg Atletene,Ungdom Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 81kg,Mille Dekke,0,36,-39,40,47,50,53,40,53,93,0,Spydeberg Atletene,Ungdom Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Ungdom Menn 61kg,Emil Viktor Sveum,0,70,75,80,90,95,-100,80,95,175,0,Gjøvik AK,Ungdom Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Ungdom Menn 61kg,Jørgen Bysveen,0,40,42,44,53,57,60,44,60,104,0,T&IL National,Ungdom Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Ungdom Menn 67kg,Noah Svanholm,0,63,68,-72,75,77,80,68,80,148,0,Gjøvik AK,Ungdom Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Senior Menn 109kg,Jørgen Kjellevand,0,130,135,140,160,167,172,140,172,312,0,Spydeberg Atletene,Senior Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Senior Menn 89kg,Lars Frederik Gylseth,0,110,116,-122,140,148,-155,116,148,264,0,Elverum AK,Senior Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Senior Menn 96kg,Sven Erik Engen,0,95,-101,-101,126,132,-135,95,132,227,0,T&IL National,Senior Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Senior Menn 81kg,Håkon E. Bekkevold,0,108,113,117,145,152,158,117,158,275,0,Elverum AK,Senior Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Veteran Menn over 45 81kg,Robert Grønland,0,-77,77,80,105,-110,115,80,115,195,0,Elverum AK,Veteran Menn over 45,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Ungdom Menn 49kg,Cornelis Belsby,0,18,20,22,23,26,-28,22,26,48,0,T&IL National,Ungdom Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,male - Ungdom Menn 55kg,Marius Karagiannis,0,33,36,38,42,46,50,38,50,88,0,T&IL National,Ungdom Menn,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Veteran Kvinner over 40 64kg,Camilla Pedersen,0,48,50,-52,63,-65,-65,50,63,113,0,Christiania AK,Veteran Kvinner over 40,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Senior Kvinner 71kg,Sara Broe Østvold,0,64,-67,67,79,83,-86,67,83,150,0,Spydeberg Atletene,Senior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Senior Kvinner 64kg,Celine Mariell Båtnes,0,70,73,-75,93,97,-101,73,97,170,0,Spydeberg Atletene,Senior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Senior Kvinner 64kg,Evelina Galaibo,0,55,58,-61,73,76,-79,58,76,134,0,Christiania AK,Senior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Senior Kvinner 71kg,Ina-Kristin Aasvang,0,61,64,-67,83,87,-91,64,87,151,0,Christiania AK,Senior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Senior Kvinner 71kg,Karoline Merli,0,60,63,65,72,76,-80,65,76,141,0,Oslo AK,Senior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Senior Kvinner 76kg,Tinna Henriette Ringsaker,0,-82,82,-85,105,109,-112,82,109,191,0,Spydeberg Atletene,Senior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Senior Kvinner 81kg,Victoria Wille Waage,0,60,63,65,82,85,-88,65,85,150,0,Oslo AK,Senior Kvinner,Idrettens Hus Nordbyen
+Christiania AK Regionsmesterskap,2023-06-10,female - Veteran Kvinner over 50 76kg,Liv Kvaale Caspersen,0,38,-40,-40,48,52,-55,38,52,90,0,Christiania AK,Veteran Kvinner over 50,Idrettens Hus Nordbyen

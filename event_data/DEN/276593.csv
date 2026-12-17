@@ -1,0 +1,90 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM masters 2022,2022-03-05,male 35-39år  -67kg,Silviu Calin,64.4,60.0,-64.0,64.0,73.0,76.0,79.0,64.0,79.0,143.0,37,Alfa Omega
+DM masters 2022,2022-03-05,male 35-39år  -81kg,Frederik Jakobsen,79.9,90.0,95.0,100.0,-120.0,120.0,130.0,100.0,130.0,230.0,36,Århus Atlet Klub
+DM masters 2022,2022-03-05,male 35-39år  -81kg,Daniel Aagaard Rasmussen,79.4,88.0,-93.0,-95.0,105.0,111.0,-115.0,88.0,111.0,199.0,35,Århus Atlet Klub
+DM masters 2022,2022-03-05,male 35-39år  -81kg,Daniel Babore Alejandro,80.3,85.0,-89.0,-91.0,-93.0,93.0,97.0,85.0,97.0,182.0,36,Alfa Omega
+DM masters 2022,2022-03-05,male 35-39år  -89kg,Alex Engell Thomsen,88.1,95.0,101.0,105.0,125.0,130.0,133.0,105.0,133.0,238.0,38,HG Vægtløftning/Styrkeløft
+DM masters 2022,2022-03-05,male 35-39år  -89kg,Lennert Schultz,87.5,-73.0,-73.0,73.0,93.0,99.0,102.0,73.0,102.0,175.0,35,Alfa Omega
+DM masters 2022,2022-03-05,male 35-39år  -89kg,Joen Funder,86.4,100.0,102.0,106.0,-123.0,-124.0,-0.0,106.0,0.0,0.0,34,Ålholm IF
+DM masters 2022,2022-03-05,male 35-39år  -96kg,Lars Bojsen,95.9,-90.0,90.0,94.0,105.0,111.0,-0.0,94.0,111.0,205.0,34,VK 49
+DM masters 2022,2022-03-05,male 35-39år  -96kg,Mikkel Rosenløv Bondo,94.3,78.0,83.0,86.0,104.0,-108.0,108.0,86.0,108.0,194.0,36,Bagsværd VK
+DM masters 2022,2022-03-05,male 35-39år  -109kg,Jacob Midtgaard,103.2,90.0,94.0,-98.0,117.0,124.0,-128.0,94.0,124.0,218.0,37,VK Heden
+DM masters 2022,2022-03-05,male 35-39år  +109kg,Martin Aksel Jensen,134.6,88.0,-94.0,-94.0,102.0,108.0,-112.0,88.0,108.0,196.0,36,Århus Atlet Klub
+DM masters 2022,2022-03-05,male 40-44år  -96kg,Thomas Korsgård Lund,91.0,95.0,100.0,105.0,120.0,130.0,140.0,105.0,140.0,245.0,41,IK 99
+DM masters 2022,2022-03-05,male 40-44år  -96kg,Morten Salling Gudnitz,94.4,103.0,106.0,-109.0,-125.0,130.0,-135.0,106.0,130.0,236.0,39,Ålholm IF
+DM masters 2022,2022-03-05,male 40-44år  -96kg,Kristian Stokholm,92.6,80.0,86.0,-92.0,100.0,106.0,111.0,86.0,111.0,197.0,40,Ålholm IF
+DM masters 2022,2022-03-05,male 40-44år  -96kg,Kim Henriksen,92.9,-57.0,57.0,-62.0,78.0,-83.0,83.0,57.0,83.0,140.0,43,Alfa Omega
+DM masters 2022,2022-03-05,male 40-44år  -96kg,Stefan Daugaard Poulsen,94.3,48.0,52.0,-56.0,68.0,-72.0,73.0,52.0,73.0,125.0,41,Århus Atlet Klub
+DM masters 2022,2022-03-05,male 40-44år  -109kg,Mikkel Agerup,103.8,70.0,75.0,80.0,92.0,97.0,-101.0,80.0,97.0,177.0,41,Gladsaxe Crossfit
+DM masters 2022,2022-03-05,male 40-44år  +109kg,Michael Buth Rasmussen,129.5,110.0,-115.0,-116.0,135.0,141.0,-145.0,110.0,141.0,251.0,40,AK Atlas
+DM masters 2022,2022-03-05,male 45-49år  -73kg,Søren Nissen,72.8,77.0,81.0,-85.0,100.0,105.0,110.0,81.0,110.0,191.0,46,Alfa Omega
+DM masters 2022,2022-03-05,male 45-49år  -81kg,Daniel Dokkedal,80.4,85.0,90.0,93.0,105.0,110.0,-0.0,93.0,110.0,203.0,46,Onshore WL Club
+DM masters 2022,2022-03-05,male 45-49år  -81kg,Sofus Hansen,79.4,78.0,82.0,86.0,91.0,96.0,100.0,86.0,100.0,186.0,46,Alfa Omega
+DM masters 2022,2022-03-05,male 45-49år  -81kg,Morten Enevoldsen,79.1,62.0,67.0,72.0,80.0,85.0,90.0,72.0,90.0,162.0,45,Bagsværd VK
+DM masters 2022,2022-03-05,male 45-49år  -89kg,Henrik Schmidt-Lund,87.2,79.0,82.0,-86.0,99.0,-102.0,-102.0,82.0,99.0,181.0,48,Alfa Omega
+DM masters 2022,2022-03-05,male 45-49år  -96kg,Ioan Lazar,92.7,-85.0,85.0,90.0,105.0,110.0,115.0,90.0,115.0,205.0,46,AK Gotha
+DM masters 2022,2022-03-05,male 45-49år  -96kg,Tomas Holm Pilsborg,92.1,79.0,83.0,-89.0,107.0,111.0,-117.0,83.0,111.0,194.0,48,Alfa Omega
+DM masters 2022,2022-03-05,male 45-49år  -102kg,Morten Trolle Ahrenkiel,98.8,110.0,115.0,120.0,135.0,141.0,-146.0,120.0,141.0,261.0,44,AK Gotha
+DM masters 2022,2022-03-05,male 45-49år  -109kg,Per Stokholm Nielsen,102.4,84.0,-88.0,88.0,105.0,110.0,-115.0,88.0,110.0,198.0,46,AK Thor
+DM masters 2022,2022-03-05,male 45-49år  -109kg,Luis Peluffo,107.9,85.0,90.0,-95.0,100.0,-102.0,-0.0,90.0,100.0,190.0,49,Gladsaxe Crossfit
+DM masters 2022,2022-03-05,male 45-49år  -109kg,Thomas Herskind-Carlsen,103.6,73.0,77.0,81.0,93.0,97.0,-101.0,81.0,97.0,178.0,44,Ålholm IF
+DM masters 2022,2022-03-05,male 50-54år  -73kg,Robert Gylling,69.2,60.0,65.0,-70.0,90.0,95.0,-100.0,65.0,95.0,160.0,49,Alfa Omega
+DM masters 2022,2022-03-05,male 50-54år  -73kg,Esben Madsen,72.5,63.0,66.0,-70.0,-85.0,85.0,-87.0,66.0,85.0,151.0,53,AK Dan
+DM masters 2022,2022-03-05,male 50-54år  -73kg,Ulrich Thomsen,70.9,51.0,54.0,-58.0,65.0,69.0,72.0,54.0,72.0,126.0,50,Alfa Omega
+DM masters 2022,2022-03-05,male 50-54år  -81kg,Kent Rømer,80.8,75.0,-80.0,-80.0,85.0,90.0,-101.0,75.0,90.0,165.0,53,Ålholm IF
+DM masters 2022,2022-03-05,male 50-54år  -89kg,Torben Kibøl,88.6,64.0,67.0,70.0,84.0,88.0,91.0,70.0,91.0,161.0,49,Alfa Omega
+DM masters 2022,2022-03-05,male 50-54år  -89kg,Hans Sanderson,85.3,54.0,-57.0,62.0,75.0,80.0,-85.0,62.0,80.0,142.0,53,Bagsværd VK
+DM masters 2022,2022-03-05,male 50-54år  -96kg,Alex Nielsen,93.5,76.0,78.0,80.0,94.0,98.0,-102.0,80.0,98.0,178.0,51,Ålholm IF
+DM masters 2022,2022-03-05,male 50-54år  -96kg,Peter Banke,89.9,45.0,50.0,55.0,45.0,50.0,55.0,55.0,55.0,110.0,52,VK 49
+DM masters 2022,2022-03-05,male 55-59år  -96kg,Lars Kjærulf,90.7,52.0,55.0,-58.0,60.0,68.0,-75.0,55.0,68.0,123.0,54,Alfa Omega
+DM masters 2022,2022-03-05,male 55-59år  +109kg,Niels Juel Arge,122.3,71.0,76.0,82.0,102.0,107.0,112.0,82.0,112.0,194.0,56,AK Atlas
+DM masters 2022,2022-03-05,male 60-64år  -73kg,Hans Henrik Jensen,70.4,35.0,40.0,-46.0,45.0,-56.0,-56.0,40.0,45.0,85.0,61,AK Gotha
+DM masters 2022,2022-03-05,male 60-64år  -81kg,Henrik Høst,79.4,-60.0,60.0,-63.0,65.0,70.0,-73.0,60.0,70.0,130.0,61,Ålholm IF
+DM masters 2022,2022-03-05,male 60-64år  -89kg,Peter Ursus,87.7,60.0,-65.0,-65.0,80.0,-85.0,-85.0,60.0,80.0,140.0,60,AK Heros
+DM masters 2022,2022-03-05,male 60-64år  -89kg,Klaus Lambæk,83.6,44.0,47.0,50.0,54.0,58.0,62.0,50.0,62.0,112.0,60,Gladsaxe Crossfit
+DM masters 2022,2022-03-05,male 65-69år  -81kg,Michael Bræmer,79.3,22.0,25.0,27.0,25.0,27.0,30.0,27.0,30.0,57.0,67,Alfa Omega
+DM masters 2022,2022-03-05,male 65-69år  -96kg,Dennis Wind,91.4,30.0,34.0,38.0,35.0,-40.0,44.0,38.0,44.0,82.0,68,Alfa Omega
+DM masters 2022,2022-03-05,male 70-74år  -81kg,Erik Lennett,75.9,45.0,50.0,53.0,65.0,68.0,71.0,53.0,71.0,124.0,72,Ringsted IF
+DM masters 2022,2022-03-05,male 70-74år  -81kg,Anders Krarup,79.5,23.0,-25.0,25.0,25.0,-27.0,29.0,25.0,29.0,54.0,72,Alfa Omega
+DM masters 2022,2022-03-05,male 70-74år  -96kg,Niels Yde,90.4,30.0,34.0,-38.0,35.0,40.0,41.0,34.0,41.0,75.0,70,Alfa Omega
+DM masters 2022,2022-03-05,male 75-79år  -81kg,Erling Johansen,79.5,50.0,55.0,-61.0,-70.0,70.0,-75.0,55.0,70.0,125.0,77,HG Vægtløftning/Styrkeløft
+DM masters 2022,2022-03-05,male 75-79år  -96kg,Rene Hansen,91.6,48.0,49.0,50.0,51.0,52.0,53.0,50.0,53.0,103.0,77,AK Viking
+DM masters 2022,2022-03-05,female 35-39år  -55kg,Tina Himmelstrup Jensen,54.8,52.0,-55.0,55.0,68.0,70.0,-0.0,55.0,70.0,125.0,38,Alfa Omega
+DM masters 2022,2022-03-05,female 35-39år  -55kg,Hadia Soria,53.5,35.0,-40.0,-42.0,42.0,46.0,-53.0,35.0,46.0,81.0,37,Bagsværd VK
+DM masters 2022,2022-03-05,female 35-39år  -59kg,Chiara Stevanato,58.7,49.0,52.0,-55.0,60.0,66.0,72.0,52.0,72.0,124.0,34,Alfa Omega
+DM masters 2022,2022-03-05,female 35-39år  -59kg,Pia Melin Mortensen,57.6,-54.0,54.0,57.0,-63.0,65.0,-68.0,57.0,65.0,122.0,34,Ålholm IF
+DM masters 2022,2022-03-05,female 35-39år  -64kg,Elisa Kofod Mogensen,60.7,55.0,58.0,60.0,75.0,78.0,-80.0,60.0,78.0,138.0,36,VK Heden
+DM masters 2022,2022-03-05,female 35-39år  -64kg,Janany Jeyasingam,61.7,-47.0,47.0,53.0,-70.0,70.0,-74.0,53.0,70.0,123.0,35,AK Dan
+DM masters 2022,2022-03-05,female 35-39år  -71kg,Nina Babore Skyhøj,70.3,74.0,-78.0,80.0,92.0,96.0,-100.0,80.0,96.0,176.0,37,Alfa Omega
+DM masters 2022,2022-03-05,female 35-39år  -71kg,Louise Merwald Poulsen,66.5,50.0,53.0,56.0,61.0,65.0,69.0,56.0,69.0,125.0,37,Alfa Omega
+DM masters 2022,2022-03-05,female 35-39år  -71kg,Sylwia Katana,68.7,49.0,53.0,56.0,-61.0,61.0,-66.0,56.0,61.0,117.0,35,Onshore WL Club
+DM masters 2022,2022-03-05,female 35-39år  -71kg,Ida Maagaard,66.7,42.0,45.0,-50.0,60.0,-65.0,65.0,45.0,65.0,110.0,37,Onshore WL Club
+DM masters 2022,2022-03-05,female 35-39år  +87kg,Jannie Holm Nielsen,95.8,67.0,71.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,34,Dannebrog lifters
+DM masters 2022,2022-03-05,female 35-39år  +87kg,Anette Maria Christensen,93.3,60.0,63.0,66.0,80.0,84.0,86.0,66.0,86.0,152.0,37,Bagsværd VK
+DM masters 2022,2022-03-05,female 35-39år  +87kg,Helle Toftelund,102.5,45.0,50.0,56.0,70.0,76.0,-81.0,56.0,76.0,132.0,38,Dannebrog lifters
+DM masters 2022,2022-03-05,female 40-44år  -59kg,Kristina Hauge Smith Hansen,58.7,60.0,62.0,-64.0,70.0,73.0,-75.0,62.0,73.0,135.0,43,Alfa Omega
+DM masters 2022,2022-03-05,female 40-44år  -59kg,Jenny Thers Rée,56.7,42.0,-44.0,-44.0,50.0,53.0,-56.0,42.0,53.0,95.0,41,Alfa Omega
+DM masters 2022,2022-03-05,female 40-44år  -71kg,Charlotte Lykke Nielsen,67.0,47.0,-50.0,50.0,55.0,59.0,61.0,50.0,61.0,111.0,40,Alfa Omega
+DM masters 2022,2022-03-05,female 40-44år  -71kg,Line Marie Daugaard Poulsen,65.9,-35.0,-35.0,35.0,45.0,48.0,51.0,35.0,51.0,86.0,40,Århus Atlet Klub
+DM masters 2022,2022-03-05,female 40-44år  -81kg,Tine Rindholm,80.1,64.0,67.0,71.0,84.0,87.0,-90.0,71.0,87.0,158.0,43,Alfa Omega
+DM masters 2022,2022-03-05,female 40-44år  -87kg,Rikke Michaela Greve,87.0,38.0,40.0,-44.0,48.0,51.0,55.0,40.0,55.0,95.0,41,Alfa Omega
+DM masters 2022,2022-03-05,female 45-49år  -55kg,Rikke Jakobsen,51.1,-48.0,48.0,51.0,52.0,56.0,59.0,51.0,59.0,110.0,47,Ålholm IF
+DM masters 2022,2022-03-05,female 45-49år  -64kg,Tulle Weisbjerg,62.0,51.0,54.0,57.0,67.0,70.0,72.0,57.0,72.0,129.0,47,IK 99
+DM masters 2022,2022-03-05,female 45-49år  -64kg,Line Bornemann,63.0,-37.0,37.0,-39.0,50.0,52.0,-55.0,37.0,52.0,89.0,47,Alfa Omega
+DM masters 2022,2022-03-05,female 45-49år  -71kg,Karina Fuhr,69.6,62.0,65.0,-67.0,-70.0,70.0,73.0,65.0,73.0,138.0,46,AK Jyden
+DM masters 2022,2022-03-05,female 45-49år  -76kg,Ann Frank Andresen,72.8,39.0,42.0,-45.0,55.0,-58.0,-60.0,42.0,55.0,97.0,48,Alfa Omega
+DM masters 2022,2022-03-05,female 45-49år  -76kg,Sarah Møller,73.0,33.0,35.0,37.0,44.0,-47.0,-47.0,37.0,44.0,81.0,46,Alfa Omega
+DM masters 2022,2022-03-05,female 45-49år  +87kg,Lisbeth Mikkelsen,139.2,30.0,35.0,-39.0,43.0,48.0,54.0,35.0,54.0,89.0,49,Alfa Omega
+DM masters 2022,2022-03-05,female 50-54år  -59kg,Mette Brynjolf Jepsen,58.7,54.0,-57.0,57.0,64.0,67.0,-70.0,57.0,67.0,124.0,51,Gladsaxe Crossfit
+DM masters 2022,2022-03-05,female 50-54år  -64kg,Rikke Therese larsen,61.7,35.0,38.0,40.0,48.0,51.0,54.0,40.0,54.0,94.0,52,AK Atlas
+DM masters 2022,2022-03-05,female 50-54år  -64kg,Joana Ramos,60.4,28.0,-30.0,-30.0,32.0,34.0,36.0,28.0,36.0,64.0,51,Alfa Omega
+DM masters 2022,2022-03-05,female 50-54år  -71kg,Lis Glasdam Jensen,67.9,31.0,34.0,36.0,40.0,43.0,46.0,36.0,46.0,82.0,54,Alfa Omega
+DM masters 2022,2022-03-05,female 50-54år  -76kg,Maya Schrøder,71.5,46.0,50.0,52.0,56.0,60.0,64.0,52.0,64.0,116.0,51,Ringsted IF
+DM masters 2022,2022-03-05,female 50-54år  -87kg,Kira Gall Henriksen,83.3,36.0,-38.0,38.0,48.0,51.0,-54.0,38.0,51.0,89.0,51,AK Viking
+DM masters 2022,2022-03-05,female 55-59år  -55kg,Jeanett Nyegaard,50.4,23.0,25.0,27.0,32.0,35.0,-40.0,27.0,35.0,62.0,57,Alfa Omega
+DM masters 2022,2022-03-05,female 55-59år  -87kg,Alice Darville,81.1,25.0,28.0,-31.0,34.0,38.0,-41.0,28.0,38.0,66.0,58,Bagsværd VK
+DM masters 2022,2022-03-05,female 60-64år  -64kg,Amanda Obel Rosendahl,61.8,35.0,-37.0,-38.0,47.0,-49.0,49.0,35.0,49.0,84.0,59,AK Viking
+DM masters 2022,2022-03-05,female 65-69år  -55kg,Marga Jørgensen,53.9,30.0,33.0,35.0,35.0,40.0,42.0,35.0,42.0,77.0,66,Ringsted IF
+DM masters 2022,2022-03-05,female 65-69år  -71kg,Lene Dorit Larsen,64.2,25.0,26.0,27.0,35.0,36.0,37.0,27.0,37.0,64.0,67,Ringsted IF
+DM masters 2022,2022-03-05,female 65-69år  -71kg,Kirsten Krebs Hansen,66.9,15.0,-17.0,-17.0,17.0,19.0,21.0,15.0,21.0,36.0,69,Alfa Omega
+DM masters 2022,2022-03-05,female 70-74år  -71kg,Kirsten Skyhøj,64.4,15.0,17.0,19.0,17.0,19.0,21.0,19.0,21.0,40.0,71,Alfa Omega

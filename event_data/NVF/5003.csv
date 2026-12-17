@@ -1,4 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2025-06-07,male - Senior Menn,Matthew Jimmy Chiu,71,62,64,68,-87,89,-91,68,89,157
-Tromsø AK Seriestevne,2025-06-07,male - Senior Menn,Thomas Nilsen,110,60,64,68,87,89,93,68,93,161
-Tromsø AK Seriestevne,2025-06-07,male - Senior Menn,Mael Manuel Bueno,79,70,73,76,-93,94,97,76,97,173
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2025-06-07,male - Senior Menn 71kg,Matthew Jimmy Chiu,0,62,64,68,-87,89,-91,68,89,157,0,Tromsø AK,Senior Menn,"Alfheim, Tromsø"
+Tromsø AK Seriestevne,2025-06-07,male - Senior Menn 110kg,Thomas Nilsen,0,60,64,68,87,89,93,68,93,161,0,Tromsø AK,Senior Menn,"Alfheim, Tromsø"
+Tromsø AK Seriestevne,2025-06-07,male - Senior Menn 79kg,Mael Manuel Bueno,0,70,73,76,-93,94,97,76,97,173,0,Tromsø AK,Senior Menn,"Alfheim, Tromsø"
+Tromsø AK Seriestevne,2025-06-07,female - Veteran Kvinner over 40 77kg,Hannah Ming Siu Vickers,0,37,39,-41,51,-54,-55,39,51,90,0,Tromsø AK,Veteran Kvinner over 40,"Alfheim, Tromsø"
+Tromsø AK Seriestevne,2025-06-07,female - Senior Kvinner 69kg,Ragnhild Apneseth Kongsvik,0,24,26,29,35,39,41,29,41,70,0,Tromsø AK,Senior Kvinner,"Alfheim, Tromsø"

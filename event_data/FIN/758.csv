@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Oulun Pyrinnön piirikunnalliset,2017-04-15,female 63,Lahdenperä Pia,62.3,53.0,0,0,70.0,0,0,53.0,70.0,123.0,25,OP,jv
+Oulun Pyrinnön piirikunnalliset,2017-04-15,female 69,Harju Mirva,67.7,66.0,0,0,83.0,0,0,66.0,83.0,149.0,25,OP,pk
+Oulun Pyrinnön piirikunnalliset,2017-04-15,female 69,Hänninen Katri,66.0,41.0,0,0,54.0,0,0,41.0,54.0,95.0,19,OP,pk
+Oulun Pyrinnön piirikunnalliset,2017-04-15,female 69,Lehtonen Noora,67.1,37.0,0,0,55.0,0,0,37.0,55.0,92.0,17,OP,pk
+Oulun Pyrinnön piirikunnalliset,2017-04-15,female 75,Pitkänen Ida,71.1,47.0,0,0,63.0,0,0,47.0,63.0,110.0,17,OP,pk
+Oulun Pyrinnön piirikunnalliset,2017-04-15,female 75,Pesonen Fanny,73.7,32.0,0,0,50.0,0,0,32.0,50.0,82.0,17,OP,pk
+Oulun Pyrinnön piirikunnalliset,2017-04-15,male 69,Ala-Rämi Joona,68.4,60.0,0,0,85.0,0,0,60.0,85.0,145.0,19,OP,jv
+Oulun Pyrinnön piirikunnalliset,2017-04-15,male 77,Törmikoski Lasse,69.7,62.0,0,0,74.0,0,0,62.0,74.0,136.0,68,OP,pk
+Oulun Pyrinnön piirikunnalliset,2017-04-15,male 105,Pesu Martti,97.0,83.0,0,0,90.0,0,0,83.0,90.0,173.0,59,OP,pk

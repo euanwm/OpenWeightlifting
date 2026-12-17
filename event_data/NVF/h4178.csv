@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K3 49kg,Tone-Lill Reitan,0,39.0,0,0,46.0,0,0,39.0,46.0,85.0,0,Trondheim AK,Veteran Kvinner K3,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K3 55kg,Janne Naomi Rørvik,0,53.0,0,0,71.0,0,0,53.0,71.0,124.0,0,Kvadraturen IK,Veteran Kvinner K3,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K3 87kg,Monika Zakrzewska,0,40.0,0,0,50.0,0,0,40.0,50.0,90.0,0,Tysvær VK,Veteran Kvinner K3,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K3 87kg,Margit Skjervheim,0,48.0,0,0,59.0,0,0,48.0,59.0,107.0,0,AK Bjørgvin,Veteran Kvinner K3,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K2 76kg,Larisa Izumrudova,0,53.0,0,0,71.0,0,0,53.0,71.0,124.0,0,Vigrestad IK,Veteran Kvinner K2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K2 76kg,Trine Munkvold Lindset,0,53.0,0,0,69.0,0,0,53.0,69.0,122.0,0,AK Bjørgvin,Veteran Kvinner K2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K2 87kg,Ingeborg Endresen,0,64.0,0,0,81.0,0,0,64.0,81.0,145.0,0,AK Bjørgvin,Veteran Kvinner K2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K2 71kg,Siren Loy,0,52.0,0,0,69.0,0,0,52.0,69.0,121.0,0,AK Bjørgvin,Veteran Kvinner K2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K2 71kg,Julie Dahle,0,52.0,0,0,66.0,0,0,52.0,66.0,118.0,0,Spydeberg Atletene,Veteran Kvinner K2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K2 64kg,Siri Stalonowski,0,32.0,0,0,46.0,0,0,32.0,46.0,78.0,0,T&IL National,Veteran Kvinner K2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K4 64kg,Line Søfteland,0,43.0,0,0,58.0,0,0,43.0,58.0,101.0,0,AK Bjørgvin,Veteran Kvinner K4,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K1 59kg,Anne Knarvik,0,50.0,0,0,75.0,0,0,50.0,75.0,125.0,0,AK Bjørgvin,Veteran Kvinner K1,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K1 71kg,Aurora Foss,0,34.0,0,0,46.0,0,0,34.0,46.0,80.0,0,Spydeberg Atletene,Veteran Kvinner K1,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K1 59kg,Tinna Marina Jonsdottir,0,50.0,0,0,75.0,0,0,50.0,75.0,125.0,0,Tysvær VK,Veteran Kvinner K1,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,female - Veteran Kvinner K1 76kg,Marianne Hasfjord,0,77.0,0,0,101.0,0,0,77.0,101.0,178.0,0,AK Bjørgvin,Veteran Kvinner K1,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M10 96kg,Roald Bjerkholt,0,43.0,0,0,53.0,0,0,43.0,53.0,96.0,0,Larvik AK,Veteran Menn M10,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M9 81kg,Kåre Sagmyr,0,46.0,0,0,58.0,0,0,46.0,58.0,104.0,0,Nidelv IL,Veteran Menn M9,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M7 81kg,Egon Vee-Haugen,0,74.0,0,0,86.0,0,0,74.0,86.0,160.0,0,Grenland Atletklubb,Veteran Menn M7,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M7 96kg,Johan Thonerud,0,73.0,0,0,92.0,0,0,73.0,92.0,165.0,0,Spydeberg Atletene,Veteran Menn M7,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M6 109kg,Rune Johansen,0,70.0,0,0,100.0,0,0,70.0,100.0,170.0,0,Lenja AK,Veteran Menn M6,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M1 73kg,Mauricio Kjeldner,0,86.0,0,0,114.0,0,0,86.0,114.0,200.0,0,Spydeberg Atletene,Veteran Menn M1,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M1 96kg,Kenneth Friberg,0,83.0,0,0,103.0,0,0,83.0,103.0,186.0,0,Oslo AK,Veteran Menn M1,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M6 81kg,Tormod Andersen,0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,0,Lenja AK,Veteran Menn M6,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M6 96kg,Lars Hage,0,65.0,0,0,90.0,0,0,65.0,90.0,155.0,0,Grenland Atletklubb,Veteran Menn M6,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M6 102kg,Geir Hestmann,0,91.0,0,0,109.0,0,0,91.0,109.0,200.0,0,Oslo AK,Veteran Menn M6,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M6 102kg,Pål Andersen,0,55.0,0,0,65.0,0,0,55.0,65.0,120.0,0,Oslo AK,Veteran Menn M6,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M5 96kg,Dag A Klinkenberg,0,76.0,0,0,96.0,0,0,76.0,96.0,172.0,0,Hafrsfjord VK,Veteran Menn M5,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M5 89kg,Bjørnar Olsen,0,90.0,0,0,105.0,0,0,90.0,105.0,195.0,0,Grenland Atletklubb,Veteran Menn M5,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M5 109kg,Alexander Bahmanyar,0,97.0,0,0,135.0,0,0,97.0,135.0,232.0,0,Spydeberg Atletene,Veteran Menn M5,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M5 +109kg,Freddy Svendsen,0,56.0,0,0,75.0,0,0,56.0,75.0,131.0,0,Lenja AK,Veteran Menn M5,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M4 89kg,Lars-Thomas Grønlien,0,80.0,0,0,104.0,0,0,80.0,104.0,184.0,0,Oslo AK,Veteran Menn M4,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M4 102kg,Dag Rønnevik,0,81.0,0,0,0,0,0,81.0,0.0,0.0,0,Tysvær VK,Veteran Menn M4,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M4 +109kg,Runar Saxegård,0,57.0,0,0,81.0,0,0,57.0,81.0,138.0,0,Lenja AK,Veteran Menn M4,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M5 81kg,Atle Rønning Kauppinen,0,87.0,0,0,120.0,0,0,87.0,120.0,207.0,0,Grenland Atletklubb,Veteran Menn M5,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M3 73kg,Per Arne Marstad,0,80.0,0,0,90.0,0,0,80.0,90.0,170.0,0,Tønsberg-Kam.,Veteran Menn M3,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M3 89kg,Leiv Jørund Myhre,0,65.0,0,0,93.0,0,0,65.0,93.0,158.0,0,Tønsberg-Kam.,Veteran Menn M3,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M3 109kg,Cornelius Wiedswang,0,68.0,0,0,75.0,0,0,68.0,75.0,143.0,0,Oslo AK,Veteran Menn M3,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M2 81kg,Fredrik Enger,0,83.0,0,0,105.0,0,0,83.0,105.0,188.0,0,AK Bjørgvin,Veteran Menn M2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M2 89kg,Robert Grønland,0,74.0,0,0,105.0,0,0,74.0,105.0,179.0,0,Elverum AK,Veteran Menn M2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M2 89kg,Arne Westerheim,0,60.0,0,0,0,0,0,60.0,0.0,0.0,0,Oslo AK,Veteran Menn M2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M2 109kg,Børge Aadland,0,101.0,0,0,139.0,0,0,101.0,139.0,240.0,0,AK Bjørgvin,Veteran Menn M2,TK-hallen
+Tønsberg-Kam. NM veteran,2020-08-29,male - Veteran Menn M3 102kg,Jon Boye,0,108.0,0,0,131.0,0,0,108.0,131.0,239.0,0,Kvadraturen IK,Veteran Menn M3,TK-hallen

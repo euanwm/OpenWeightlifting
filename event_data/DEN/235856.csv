@@ -1,0 +1,86 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM 5-kamp 2013,2013-06-08,male,Troels Bjerre,98.8,-115.0,115.0,125.0,125.0,130.0,135.0,125.0,135.0,260.0,28,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,male,Omed Alam,59.1,82.0,86.0,-89.0,95.0,-100.0,100.0,86.0,100.0,186.0,14,Ålholm IF
+DM 5-kamp 2013,2013-06-08,male,Dennis Pedersen,79.7,93.0,97.0,-100.0,118.0,123.0,125.0,97.0,125.0,222.0,18,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,David Jensen,71.5,80.0,85.0,90.0,103.0,107.0,112.0,90.0,112.0,202.0,17,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Daniel Kristensen,54.2,74.0,-76.0,-76.0,90.0,-92.0,-92.0,74.0,90.0,164.0,15,Forum
+DM 5-kamp 2013,2013-06-08,male,Daniel Kapijimpanga,82.3,-95.0,-100.0,100.0,105.0,112.0,-117.0,100.0,112.0,212.0,28,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,male,Christian Madsen,75.5,81.0,-86.0,-86.0,105.0,108.0,111.0,81.0,111.0,192.0,19,VK Kono
+DM 5-kamp 2013,2013-06-08,male,Kyle Raymond,90.6,85.0,-90.0,90.0,114.0,119.0,-123.0,90.0,119.0,209.0,31,IK 99
+DM 5-kamp 2013,2013-06-08,male,Niclas Tønsberg Holm Hansen,83.2,80.0,86.0,92.0,106.0,-111.0,-115.0,92.0,106.0,198.0,24,Verners Vægtløftning
+DM 5-kamp 2013,2013-06-08,male,Glen Poulsen,73.6,65.0,70.0,-75.0,106.0,111.0,115.0,70.0,115.0,185.0,24,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,Esben Madsen,76.8,78.0,83.0,-86.0,100.0,-105.0,105.0,83.0,105.0,188.0,45,AK Dan
+DM 5-kamp 2013,2013-06-08,male,Joakim Ro-Poulsen,87.5,85.0,-90.0,-90.0,110.0,-115.0,115.0,85.0,115.0,200.0,24,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,male,Mathias Fosbo,87.6,84.0,87.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,20,IK 99
+DM 5-kamp 2013,2013-06-08,male,Tobias Jensen,79.4,70.0,75.0,80.0,100.0,105.0,107.0,80.0,107.0,187.0,23,AK Dan
+DM 5-kamp 2013,2013-06-08,male,Andreas Høiberg Rasmussen,78.3,70.0,75.0,82.0,95.0,-100.0,-100.0,82.0,95.0,177.0,25,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,male,Kasper Bredahl,74.3,72.0,76.0,80.0,80.0,87.0,92.0,80.0,92.0,172.0,16,VK 49
+DM 5-kamp 2013,2013-06-08,male,Mathias Nancke Nilsson,94.9,80.0,85.0,87.0,103.0,-106.0,-106.0,87.0,103.0,190.0,19,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Rune Eisig,78.8,65.0,70.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,17,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Oliver Bach Larsen,66.0,60.0,65.0,68.0,75.0,80.0,85.0,68.0,85.0,153.0,17,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,Klaus Halbakken,90.6,70.0,81.0,-85.0,100.0,-106.0,-106.0,81.0,100.0,181.0,32,AK Gotha
+DM 5-kamp 2013,2013-06-08,male,Mark Schmidt,53.5,54.0,57.0,-60.0,67.0,70.0,72.0,57.0,72.0,129.0,14,Forum
+DM 5-kamp 2013,2013-06-08,male,Kevin Nielsen,65.6,-60.0,61.0,-65.0,75.0,81.0,82.0,61.0,82.0,143.0,13,AK Jyden
+DM 5-kamp 2013,2013-06-08,male,Christian Alexander Hartig,76.3,-60.0,63.0,70.0,80.0,83.0,85.0,70.0,85.0,155.0,24,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,male,Isah Gyldenris,67.3,55.0,60.0,64.0,71.0,76.0,80.0,64.0,80.0,144.0,15,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,Morten Østfeldt,79.8,65.0,-70.0,-70.0,85.0,90.0,-93.0,65.0,90.0,155.0,38,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,Mikkel Hallund Christensen,61.5,54.0,57.0,58.0,70.0,74.0,-76.0,58.0,74.0,132.0,12,AK Jyden
+DM 5-kamp 2013,2013-06-08,male,Casper Dokkedal,54.4,-45.0,47.0,53.0,60.0,65.0,-70.0,53.0,65.0,118.0,14,VK 49
+DM 5-kamp 2013,2013-06-08,male,Stefan Eskam,85.3,58.0,60.0,63.0,88.0,91.0,-95.0,63.0,91.0,154.0,36,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Mads Hørsholt,78.3,53.0,57.0,60.0,72.0,76.0,80.0,60.0,80.0,140.0,16,Ålholm IF
+DM 5-kamp 2013,2013-06-08,male,Lukas Rasmussen,83.3,55.0,62.0,67.0,70.0,77.0,-85.0,67.0,77.0,144.0,15,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,Lewis Metcalfe,85.4,60.0,-65.0,-65.0,80.0,-90.0,-0.0,60.0,80.0,140.0,22,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,Bjarke Nielsen,82.5,-61.0,61.0,-64.0,-72.0,72.0,76.0,61.0,76.0,137.0,37,AK Gotha
+DM 5-kamp 2013,2013-06-08,male,Silas Danris,31.6,24.0,26.0,28.0,35.0,-38.0,-38.0,28.0,35.0,63.0,12,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Lars Johansen,102.6,-65.0,68.0,-75.0,80.0,-85.0,-0.0,68.0,80.0,148.0,36,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Samuel Gyldenris,53.2,40.0,43.0,45.0,45.0,50.0,54.0,45.0,54.0,99.0,13,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,William Pedersen,44.5,32.0,-34.0,34.0,48.0,51.0,-54.0,34.0,51.0,85.0,12,Forum
+DM 5-kamp 2013,2013-06-08,male,Viktor Jankovic,58.2,42.0,45.0,-47.0,52.0,56.0,59.0,45.0,59.0,104.0,14,Ålholm IF
+DM 5-kamp 2013,2013-06-08,male,Thomas Meineche,106.1,60.0,65.0,-70.0,75.0,-80.0,-80.0,65.0,75.0,140.0,25,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,Dion Wibling,61.9,45.0,48.0,-50.0,55.0,-58.0,58.0,48.0,58.0,106.0,15,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Jalal A el Awkawi,48.7,35.0,38.0,40.0,40.0,44.0,48.0,40.0,48.0,88.0,16,AK Atlas
+DM 5-kamp 2013,2013-06-08,male,Michael Brorly Hansen,98.6,50.0,55.0,-58.0,70.0,75.0,-80.0,55.0,75.0,130.0,41,Verners Vægtløftning
+DM 5-kamp 2013,2013-06-08,male,Anders Warberg Johansen,48.0,27.0,29.0,30.0,37.0,39.0,41.0,30.0,41.0,71.0,12,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Thor Jensen,84.2,40.0,43.0,-45.0,56.0,58.0,-61.0,43.0,58.0,101.0,13,AK Jyden
+DM 5-kamp 2013,2013-06-08,male,Hamza Hassan,40.9,-22.0,22.0,24.0,33.0,35.0,-37.0,24.0,35.0,59.0,12,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Birkir Andrason,24.5,10.0,11.0,12.0,12.0,14.0,16.0,12.0,16.0,28.0,9,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Christian Denoux,39.2,18.0,20.0,-22.0,-24.0,24.0,27.0,20.0,27.0,47.0,10,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Kaj Mikkel V. Jørgensen,46.0,20.0,24.0,-26.0,27.0,29.0,-31.0,24.0,29.0,53.0,12,Forum
+DM 5-kamp 2013,2013-06-08,male,Max Hansen,31.7,13.0,-15.0,15.0,15.0,-17.0,17.0,15.0,17.0,32.0,9,AK Viking
+DM 5-kamp 2013,2013-06-08,male,Kris Suckow-Breum,73.6,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,18,AK Atlas
+DM 5-kamp 2013,2013-06-08,female,Christina Trier Ejstrup,52.2,64.0,66.0,-68.0,75.0,78.0,80.0,66.0,80.0,146.0,28,AK Viking
+DM 5-kamp 2013,2013-06-08,female,Sarah Hammelstrup,62.5,-68.0,68.0,-70.0,80.0,-84.0,87.0,68.0,87.0,155.0,22,AK Atlas
+DM 5-kamp 2013,2013-06-08,female,Karina Hauge,68.7,70.0,74.0,-78.0,85.0,-90.0,-90.0,74.0,85.0,159.0,24,IK 99
+DM 5-kamp 2013,2013-06-08,female,Mette Brynjolf Jepsen,61.5,60.0,-64.0,64.0,74.0,78.0,80.0,64.0,80.0,144.0,43,Bagsværd VK
+DM 5-kamp 2013,2013-06-08,female,Sarah Troelsen Krarup,74.2,70.0,-72.0,-72.0,82.0,-86.0,86.0,70.0,86.0,156.0,34,IK 99
+DM 5-kamp 2013,2013-06-08,female,Pernille Sølund Wahlgren,69.2,65.0,-68.0,-68.0,83.0,-88.0,-88.0,65.0,83.0,148.0,23,VK Kono
+DM 5-kamp 2013,2013-06-08,female,Line Jacobsen,57.9,55.0,-58.0,-59.0,73.0,-76.0,-76.0,55.0,73.0,128.0,20,AK Jyden
+DM 5-kamp 2013,2013-06-08,female,Sara Ellegaard,58.0,55.0,-58.0,58.0,70.0,-74.0,-75.0,58.0,70.0,128.0,20,AK Jyden
+DM 5-kamp 2013,2013-06-08,female,Jessie Sarah Larsen,57.5,52.0,55.0,-57.0,69.0,-72.0,72.0,55.0,72.0,127.0,14,Ålholm IF
+DM 5-kamp 2013,2013-06-08,female,Ditte Elisabeth Jacobsen,66.5,54.0,58.0,60.0,65.0,70.0,73.0,60.0,73.0,133.0,26,IK 99
+DM 5-kamp 2013,2013-06-08,female,Victoria Obel Rosendahl,52.5,53.0,-56.0,-56.0,58.0,-61.0,61.0,53.0,61.0,114.0,16,AK Viking
+DM 5-kamp 2013,2013-06-08,female,Lea Hofby,57.6,43.0,47.0,50.0,60.0,64.0,67.0,50.0,67.0,117.0,24,IK 99
+DM 5-kamp 2013,2013-06-08,female,Sandra Høgfeldt Jensen,52.9,43.0,47.0,-49.0,55.0,60.0,-62.0,47.0,60.0,107.0,19,Løfteriet Vægtløftning
+DM 5-kamp 2013,2013-06-08,female,Kristina Larsen,53.8,35.0,40.0,45.0,52.0,57.0,62.0,45.0,62.0,107.0,25,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,female,Kathrine Hachenberger Rasmussen,63.0,45.0,48.0,-55.0,65.0,70.0,-73.0,48.0,70.0,118.0,25,Århus Crossfit Vægtløftning
+DM 5-kamp 2013,2013-06-08,female,Freja Obel Rosendahl,46.9,40.0,42.0,-44.0,-48.0,48.0,52.0,42.0,52.0,94.0,13,AK Viking
+DM 5-kamp 2013,2013-06-08,female,Mette Fasmila Pedersen,70.2,53.0,-57.0,-58.0,62.0,64.0,-67.0,53.0,64.0,117.0,20,AK Viking
+DM 5-kamp 2013,2013-06-08,female,Tina Himmelstrup Jensen,55.4,40.0,-43.0,43.0,53.0,57.0,-61.0,43.0,57.0,100.0,30,Copenhagen BarBell Club
+DM 5-kamp 2013,2013-06-08,female,Maya Schrøder,65.8,45.0,48.0,-51.0,54.0,58.0,61.0,48.0,61.0,109.0,42,Verners Vægtløftning
+DM 5-kamp 2013,2013-06-08,female,Sasha Suckow-Breum,44.0,32.0,34.0,36.0,39.0,41.0,-42.0,36.0,41.0,77.0,12,AK Atlas
+DM 5-kamp 2013,2013-06-08,female,Monika Calov,53.2,34.0,37.0,40.0,45.0,48.0,-51.0,40.0,48.0,88.0,23,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,female,Christine Rosa Pedersen,67.9,35.0,38.0,40.0,55.0,-60.0,60.0,40.0,60.0,100.0,18,AK Atlas
+DM 5-kamp 2013,2013-06-08,female,Elisabeth Rosa Pedersen,70.6,40.0,43.0,45.0,50.0,54.0,-57.0,45.0,54.0,99.0,23,AK Atlas
+DM 5-kamp 2013,2013-06-08,female,Lisa Jørgensen,63.7,35.0,-40.0,-42.0,55.0,58.0,-62.0,35.0,58.0,93.0,40,AK Gotha
+DM 5-kamp 2013,2013-06-08,female,Olivia Fjord Sloth,73.0,34.0,37.0,40.0,55.0,58.0,-62.0,40.0,58.0,98.0,21,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,female,Nanna Filippa Habekost Berny,51.3,29.0,33.0,-35.0,-40.0,40.0,44.0,33.0,44.0,77.0,13,Forum
+DM 5-kamp 2013,2013-06-08,female,Maria Schmidt,39.6,21.0,24.0,26.0,32.0,35.0,-37.0,26.0,35.0,61.0,12,Forum
+DM 5-kamp 2013,2013-06-08,female,Siff Wibling,37.2,21.0,23.0,25.0,28.0,-31.0,31.0,25.0,31.0,56.0,10,AK Viking
+DM 5-kamp 2013,2013-06-08,female,Samia Danris,32.2,18.0,19.0,20.0,23.0,25.0,27.0,20.0,27.0,47.0,11,AK Viking
+DM 5-kamp 2013,2013-06-08,female,Pouline Gringer,73.7,37.0,40.0,-43.0,48.0,-53.0,-53.0,40.0,48.0,88.0,41,Verners Vægtløftning
+DM 5-kamp 2013,2013-06-08,female,Anette Maria Christensen,82.3,35.0,38.0,41.0,-50.0,50.0,-51.0,41.0,50.0,91.0,28,CrossFit Copenhagen
+DM 5-kamp 2013,2013-06-08,female,Lene Dorit Larsen,62.7,31.0,33.0,34.0,40.0,43.0,45.0,34.0,45.0,79.0,58,Ringsted IF
+DM 5-kamp 2013,2013-06-08,female,Nanna Nørregaard Bokelmann,39.5,17.0,19.0,21.0,22.0,24.0,26.0,21.0,26.0,47.0,9,AK Viking
+DM 5-kamp 2013,2013-06-08,female,Nathasja Elise Johnsen,39.8,-18.0,18.0,-21.0,25.0,-28.0,28.0,18.0,28.0,46.0,9,Forum
+DM 5-kamp 2013,2013-06-08,female,Tina Hansen,78.0,25.0,28.0,30.0,33.0,36.0,39.0,30.0,39.0,69.0,14,AK Atlas
+DM 5-kamp 2013,2013-06-08,female,Sabrina Pedersen,62.5,18.0,21.0,24.0,-26.0,28.0,32.0,24.0,32.0,56.0,16,AK Atlas

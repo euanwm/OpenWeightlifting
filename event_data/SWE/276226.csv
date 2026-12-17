@@ -1,0 +1,86 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Svealandsmästerskapen,2018-11-17,male -55kg,Isac BACKMAN,44.3,42.0,45.0,47.0,53.0,56.0,58.0,47.0,58.0,105.0,16,Borlänge AK
+Svealandsmästerskapen,2018-11-17,male -55kg,Melker LUNDIN,45.7,42.0,45.0,-47.0,53.0,56.0,58.0,45.0,58.0,103.0,13,Spårvägens TLK
+Svealandsmästerskapen,2018-11-17,male -61kg,Jesse SHI,60.1,77.0,82.0,87.0,-95.0,95.0,-105.0,87.0,95.0,182.0,24,Sundbybergs TK
+Svealandsmästerskapen,2018-11-17,male -61kg,Liam MAGNUSSON,59.1,70.0,73.0,75.0,87.0,90.0,-93.0,75.0,90.0,165.0,17,Borlänge AK
+Svealandsmästerskapen,2018-11-17,male -61kg,Axel BJÖRK,59.2,-50.0,-51.0,53.0,68.0,71.0,75.0,53.0,75.0,128.0,14,Falu AK
+Svealandsmästerskapen,2018-11-17,male -73kg,David ENGLUND GRASS,71.9,90.0,94.0,96.0,114.0,120.0,124.0,96.0,124.0,220.0,37,Nordic AK
+Svealandsmästerskapen,2018-11-17,male -73kg,Fredrik NORLANDER,71.0,81.0,85.0,88.0,108.0,111.0,112.0,88.0,112.0,200.0,25,AK Nilas
+Svealandsmästerskapen,2018-11-17,male -73kg,Ludvig ERICSON,70.9,70.0,75.0,80.0,95.0,-100.0,-100.0,80.0,95.0,175.0,22,Vallentuna TK
+Svealandsmästerskapen,2018-11-17,male -81kg,Joel LAGERBERG,80.7,85.0,90.0,96.0,-125.0,125.0,132.0,96.0,132.0,228.0,30,Karlstads AK
+Svealandsmästerskapen,2018-11-17,male -81kg,Felix HENRIKSSON,78.9,90.0,95.0,100.0,115.0,121.0,126.0,100.0,126.0,226.0,22,Mossebergs AK
+Svealandsmästerskapen,2018-11-17,male -81kg,Kevin ERIKSSON,81.0,80.0,90.0,-100.0,120.0,125.0,132.0,90.0,132.0,222.0,22,Borlänge AK
+Svealandsmästerskapen,2018-11-17,male -81kg,Isak BERG,76.9,88.0,91.0,94.0,105.0,108.0,111.0,94.0,111.0,205.0,27,Stockholms AK
+Svealandsmästerskapen,2018-11-17,male -81kg,Simon PETERSSON,79.1,84.0,-87.0,87.0,105.0,110.0,114.0,87.0,114.0,201.0,26,Stockholms AK
+Svealandsmästerskapen,2018-11-17,male -81kg,Ayob HUSEIN,78.7,77.0,82.0,-85.0,-95.0,-95.0,100.0,82.0,100.0,182.0,17,Allmänna SK
+Svealandsmästerskapen,2018-11-17,male -81kg,Henrik KYLLÖNEN,79.3,45.0,80.0,-86.0,85.0,90.0,-95.0,80.0,90.0,170.0,21,Borlänge AK
+Svealandsmästerskapen,2018-11-17,male -89kg,Christofer ERIKSSON,88.9,115.0,120.0,130.0,-140.0,140.0,145.0,130.0,145.0,275.0,26,Örebro City´s TK
+Svealandsmästerskapen,2018-11-17,male -89kg,Vincent EVERS,85.4,110.0,114.0,118.0,143.0,148.0,-158.0,118.0,148.0,266.0,24,Örebro KK
+Svealandsmästerskapen,2018-11-17,male -89kg,Niclas SKARNES,87.6,110.0,115.0,118.0,130.0,138.0,-142.0,118.0,138.0,256.0,30,Nordic AK
+Svealandsmästerskapen,2018-11-17,male -89kg,Albin ERIKSSON,87.2,107.0,110.0,-112.0,137.0,-145.0,-145.0,110.0,137.0,247.0,22,Örebro KK
+Svealandsmästerskapen,2018-11-17,male -89kg,Fredrik HINDORF,86.6,-95.0,95.0,101.0,125.0,131.0,135.0,101.0,135.0,236.0,29,Örebro KK
+Svealandsmästerskapen,2018-11-17,male -89kg,Samir RAHBI,82.6,100.0,105.0,-110.0,120.0,125.0,-130.0,105.0,125.0,230.0,19,Vallentuna TK
+Svealandsmästerskapen,2018-11-17,male -89kg,Linus NILSSON,85.3,90.0,95.0,-100.0,105.0,-111.0,111.0,95.0,111.0,206.0,22,Örebro City´s TK
+Svealandsmästerskapen,2018-11-17,male -89kg,David FORCADO,87.8,70.0,75.0,-80.0,90.0,95.0,-100.0,75.0,95.0,170.0,17,Allmänna SK
+Svealandsmästerskapen,2018-11-17,male -89kg,Jorma KORTELAINEN,81.9,68.0,-72.0,-75.0,90.0,95.0,-98.0,68.0,95.0,163.0,58,Vallentuna TK
+Svealandsmästerskapen,2018-11-17,male -89kg,Matts STOOR,88.4,-60.0,60.0,-65.0,70.0,75.0,-0.0,60.0,75.0,135.0,53,Borlänge AK
+Svealandsmästerskapen,2018-11-17,male -96kg,Christopher VILAGI,93.9,120.0,126.0,131.0,145.0,152.0,157.0,131.0,157.0,288.0,23,Falu AK
+Svealandsmästerskapen,2018-11-17,male -96kg,Jan-philip PÅLSSON,93.6,121.0,-126.0,-126.0,146.0,154.0,-168.0,121.0,154.0,275.0,25,Väsby AK
+Svealandsmästerskapen,2018-11-17,male -96kg,Anton WIBERG,94.8,111.0,115.0,117.0,140.0,148.0,152.0,117.0,152.0,269.0,22,Falu AK
+Svealandsmästerskapen,2018-11-17,male -96kg,Simon JOHANSSON,90.6,110.0,116.0,120.0,145.0,-151.0,-152.0,120.0,145.0,265.0,27,Falu AK
+Svealandsmästerskapen,2018-11-17,male -96kg,Olle HELLGREN,92.9,110.0,115.0,-118.0,143.0,-150.0,-150.0,115.0,143.0,258.0,23,Örebro KK
+Svealandsmästerskapen,2018-11-17,male -96kg,Alexander ANTFOLK,89.8,108.0,112.0,115.0,125.0,130.0,133.0,115.0,133.0,248.0,19,AK Nilas
+Svealandsmästerskapen,2018-11-17,male -96kg,Markus SVEDBERG,91.8,82.0,-87.0,87.0,113.0,-118.0,118.0,87.0,118.0,205.0,30,Falu AK
+Svealandsmästerskapen,2018-11-17,male -96kg,Carl-emil PERSSON,89.7,70.0,75.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,23,Karlstads AK
+Svealandsmästerskapen,2018-11-17,male -96kg,Fredrik HERMANSSON,94.0,-63.0,63.0,66.0,75.0,80.0,82.0,66.0,82.0,148.0,18,AK Nilas
+Svealandsmästerskapen,2018-11-17,male -102kg,Lars STÅLBERG,101.2,117.0,122.0,126.0,-150.0,150.0,-160.0,126.0,150.0,276.0,26,Upsala TK
+Svealandsmästerskapen,2018-11-17,male -102kg,Jonathan BERGKVIST,100.4,-120.0,120.0,125.0,145.0,150.0,-155.0,125.0,150.0,275.0,18,Allmänna SK
+Svealandsmästerskapen,2018-11-17,male -102kg,Elias HEJDENBERG,101.8,105.0,110.0,-115.0,132.0,137.0,142.0,110.0,142.0,252.0,23,Sundbybergs TK
+Svealandsmästerskapen,2018-11-17,male -102kg,Emil FORSMAN,101.3,95.0,-100.0,100.0,115.0,-120.0,120.0,100.0,120.0,220.0,27,Falu AK
+Svealandsmästerskapen,2018-11-17,male -109kg,Eric SJÖDÉN,106.3,125.0,-130.0,131.0,165.0,170.0,-180.0,131.0,170.0,301.0,26,Upsala TK
+Svealandsmästerskapen,2018-11-17,male +109kg,Erik NILSSON,162.6,90.0,100.0,-110.0,120.0,-130.0,130.0,100.0,130.0,230.0,41,Örebro KK
+Svealandsmästerskapen,2018-11-17,female -45kg,Emely PERSSON,41.3,25.0,27.0,-30.0,33.0,37.0,-40.0,27.0,37.0,64.0,12,Mora AK
+Svealandsmästerskapen,2018-11-17,female -45kg,Nellie HÖGBOM,42.3,-24.0,24.0,26.0,28.0,31.0,-33.0,26.0,31.0,57.0,10,Falu AK
+Svealandsmästerskapen,2018-11-17,female -49  kg,Surya SUNDQVIST,47.8,-66.0,66.0,70.0,80.0,-86.0,-86.0,70.0,80.0,150.0,24,Karlstads AK
+Svealandsmästerskapen,2018-11-17,female -49  kg,Emilia HÄGG,47.7,28.0,31.0,-33.0,32.0,-34.0,36.0,31.0,36.0,67.0,13,Borlänge AK
+Svealandsmästerskapen,2018-11-17,female -55kg,Sofia ENOCSSON-RITO,54.6,-70.0,71.0,-74.0,85.0,90.0,-94.0,71.0,90.0,161.0,33,Allmänna SK
+Svealandsmästerskapen,2018-11-17,female -55kg,Linda THAM,54.5,63.0,66.0,69.0,75.0,79.0,81.0,69.0,81.0,150.0,33,Mockfjärds AK
+Svealandsmästerskapen,2018-11-17,female -55kg,Kristin MEHLE,54.6,-65.0,65.0,68.0,77.0,80.0,-83.0,68.0,80.0,148.0,29,Örebro KK
+Svealandsmästerskapen,2018-11-17,female -55kg,Dio RATSAMI,53.2,50.0,-52.0,-52.0,62.0,64.0,66.0,50.0,66.0,116.0,19,AK Nilas
+Svealandsmästerskapen,2018-11-17,female -55kg,Astrid DRUGA,50.9,45.0,-48.0,-48.0,62.0,66.0,-69.0,45.0,66.0,111.0,16,Allmänna SK
+Svealandsmästerskapen,2018-11-17,female -55kg,Fannie HEDENSJÖ,53.6,42.0,46.0,-50.0,55.0,57.0,60.0,46.0,60.0,106.0,32,Mockfjärds AK
+Svealandsmästerskapen,2018-11-17,female -55kg,Caroline JUNGLERT,51.7,43.0,45.0,-47.0,55.0,58.0,-60.0,45.0,58.0,103.0,17,Borlänge AK
+Svealandsmästerskapen,2018-11-17,female -59kg,Cecilia LANDGREN,55.1,69.0,72.0,74.0,90.0,93.0,96.0,74.0,96.0,170.0,31,Stockholms AK
+Svealandsmästerskapen,2018-11-17,female -59kg,Jennifer ORRGÅRDE,58.0,47.0,-50.0,-50.0,55.0,58.0,-61.0,47.0,58.0,105.0,18,Borlänge AK
+Svealandsmästerskapen,2018-11-17,female -59kg,Ebba LINDGREN,55.9,35.0,-38.0,-38.0,50.0,-53.0,-53.0,35.0,50.0,85.0,14,Borlänge AK
+Svealandsmästerskapen,2018-11-17,female -64kg,Julia PETTERSSON,63.2,69.0,-72.0,-73.0,87.0,91.0,-93.0,69.0,91.0,160.0,20,Falu AK
+Svealandsmästerskapen,2018-11-17,female -64kg,Karin NYLÉN,62.8,65.0,68.0,-71.0,77.0,-82.0,82.0,68.0,82.0,150.0,45,Vallentuna TK
+Svealandsmästerskapen,2018-11-17,female -64kg,Gada JAMEEL,61.7,56.0,59.0,-62.0,69.0,72.0,75.0,59.0,75.0,134.0,25,Örebro KK
+Svealandsmästerskapen,2018-11-17,female -64kg,Tuva DEVAD,62.6,50.0,53.0,56.0,60.0,65.0,-70.0,56.0,65.0,121.0,14,Allmänna SK
+Svealandsmästerskapen,2018-11-17,female -64kg,Nora BASIL,61.9,47.0,50.0,53.0,58.0,61.0,65.0,53.0,65.0,118.0,14,Allmänna SK
+Svealandsmästerskapen,2018-11-17,female -64kg,Ronja RIMSLER,62.4,-51.0,51.0,-54.0,-63.0,63.0,65.0,51.0,65.0,116.0,24,Borlänge AK
+Svealandsmästerskapen,2018-11-17,female -71kg,Louise WICKSTRÖM,68.4,74.0,78.0,-81.0,96.0,101.0,-105.0,78.0,101.0,179.0,28,Falu AK
+Svealandsmästerskapen,2018-11-17,female -71kg,Åsa MÅRTENSSON,69.5,-70.0,70.0,74.0,88.0,-92.0,93.0,74.0,93.0,167.0,33,Västerås AK
+Svealandsmästerskapen,2018-11-17,female -71kg,Wilma ANTFOLK,64.2,68.0,71.0,-73.0,85.0,89.0,91.0,71.0,91.0,162.0,18,AK Nilas
+Svealandsmästerskapen,2018-11-17,female -71kg,Julia JAKOBSSON,64.8,68.0,71.0,-73.0,85.0,-89.0,-89.0,71.0,85.0,156.0,18,AK Nilas
+Svealandsmästerskapen,2018-11-17,female -71kg,Jenny ENGLUND GRASS,64.5,70.0,-73.0,-73.0,75.0,78.0,80.0,70.0,80.0,150.0,26,Nordic AK
+Svealandsmästerskapen,2018-11-17,female -71kg,Therese LINDELL,64.9,63.0,67.0,-70.0,76.0,79.0,82.0,67.0,82.0,149.0,28,Vallentuna TK
+Svealandsmästerskapen,2018-11-17,female -71kg,My BJERREGAARD,71.0,65.0,-68.0,-68.0,75.0,78.0,-80.0,65.0,78.0,143.0,24,Nordic AK
+Svealandsmästerskapen,2018-11-17,female -71kg,Amanda GUSTAVSSON,68.7,54.0,-57.0,-57.0,65.0,-68.0,68.0,54.0,68.0,122.0,25,Stockholms AK
+Svealandsmästerskapen,2018-11-17,female -71kg,Minna HELOAHO,69.6,-45.0,-47.0,-48.0,55.0,58.0,60.0,0.0,60.0,0.0,13,Borlänge AK
+Svealandsmästerskapen,2018-11-17,female -76kg,Ida LARSSON,73.9,80.0,83.0,86.0,90.0,95.0,100.0,86.0,100.0,186.0,27,Allmänna SK
+Svealandsmästerskapen,2018-11-17,female -76kg,Sofie ANILIADIS,73.8,73.0,76.0,-77.0,84.0,-89.0,89.0,76.0,89.0,165.0,26,Falu AK
+Svealandsmästerskapen,2018-11-17,female -76kg,Bianca BAROSS,73.1,65.0,68.0,72.0,79.0,82.0,85.0,72.0,85.0,157.0,26,Örebro KK
+Svealandsmästerskapen,2018-11-17,female -76kg,Lina MATÉRNE,75.5,64.0,66.0,68.0,80.0,83.0,-88.0,68.0,83.0,151.0,22,Örebro KK
+Svealandsmästerskapen,2018-11-17,female -76kg,Lovisa GEHLIN,71.9,65.0,67.0,-69.0,80.0,82.0,-84.0,67.0,82.0,149.0,24,Borlänge AK
+Svealandsmästerskapen,2018-11-17,female -76kg,Amanda SCHERDIN,74.9,63.0,65.0,-67.0,80.0,83.0,-85.0,65.0,83.0,148.0,26,Örebro KK
+Svealandsmästerskapen,2018-11-17,female -76kg,Gabriella PRÖCKL,71.3,58.0,-61.0,-62.0,-68.0,-68.0,68.0,58.0,68.0,126.0,28,Sundbybergs TK
+Svealandsmästerskapen,2018-11-17,female -76kg,Sara STOOR,71.4,43.0,46.0,49.0,63.0,66.0,-69.0,49.0,66.0,115.0,22,Falu AK
+Svealandsmästerskapen,2018-11-17,female -76kg,Thea BERG,71.5,44.0,47.0,50.0,56.0,-60.0,-60.0,50.0,56.0,106.0,16,Allmänna SK
+Svealandsmästerskapen,2018-11-17,female -76kg,Petra ERIKSSON,75.1,66.0,-70.0,70.0,-83.0,-83.0,-84.0,70.0,0.0,0.0,23,Falu AK
+Svealandsmästerskapen,2018-11-17,female -81kg,Emelie SUESOM-SVENSSON,77.3,60.0,65.0,-70.0,75.0,80.0,-85.0,65.0,80.0,145.0,23,Falu AK
+Svealandsmästerskapen,2018-11-17,female -81kg,Lovisa BENNETOFT,79.5,-55.0,55.0,-58.0,75.0,-78.0,-80.0,55.0,75.0,130.0,29,Karlstads AK
+Svealandsmästerskapen,2018-11-17,female -81kg,Linnea HUUSKO,79.8,45.0,49.0,52.0,60.0,64.0,68.0,52.0,68.0,120.0,21,Vallentuna TK
+Svealandsmästerskapen,2018-11-17,female -87kg,Katarina BOMAN,85.2,63.0,67.0,-70.0,83.0,87.0,-90.0,67.0,87.0,154.0,44,Upsala TK
+Svealandsmästerskapen,2018-11-17,female +87kg,Paula JUNHOV RINDBERG,87.3,90.0,-94.0,-94.0,110.0,-114.0,-114.0,90.0,110.0,200.0,30,Stockholms AK
+Svealandsmästerskapen,2018-11-17,female +87kg,Stina HALVARSSON,94.0,-58.0,58.0,61.0,75.0,78.0,-82.0,61.0,78.0,139.0,28,Falu AK

@@ -1,0 +1,83 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Matilda Jauhojärvi,56.87,70.0,-73.0,73.0,86.0,-89.0,-89.0,73.0,86.0,159.0,19,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Iiris Savolainen,57.3,70.0,-73.0,-73.0,-83.0,-84.0,84.0,70.0,84.0,154.0,19,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Freyja Björt Svavarsdóttir,56.36,60.0,62.0,64.0,80.0,83.0,85.0,64.0,85.0,149.0,20,ICE,U20
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Herborg Eyðnudóttir Justinussen,57.12,57.0,60.0,-63.0,69.0,72.0,75.0,60.0,75.0,135.0,20,FRO,U20
+Norðurlandamót U20 og U17,2025-11-30,female 63 kg,Inka Tiainen,61.95,83.0,-86.0,88.0,-108.0,108.0,-116.0,88.0,108.0,196.0,20,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 63 kg,Ida Mörck,62.19,76.0,-80.0,-80.0,90.0,0.0,0.0,76.0,90.0,166.0,19,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 63 kg,Maikki Laine,61.72,64.0,67.0,70.0,76.0,-80.0,-81.0,70.0,76.0,146.0,18,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Kaisa Rautio,67.5,81.0,83.0,85.0,104.0,108.0,-110.0,85.0,108.0,193.0,18,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Gerta Jurgenson,67.28,82.0,-85.0,-87.0,-96.0,-96.0,97.0,82.0,97.0,179.0,19,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Mathilde Viernefeldt Toft,66.86,74.0,77.0,-80.0,88.0,92.0,-94.0,77.0,92.0,169.0,18,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Emily Lykke,65.6,-73.0,73.0,-75.0,90.0,94.0,-97.0,73.0,94.0,167.0,18,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Emilía Nótt Davíðsdóttir,66.74,68.0,-71.0,71.0,90.0,-94.0,94.0,71.0,94.0,165.0,19,ICE,U20
+Norðurlandamót U20 og U17,2025-11-30,female 77 kg,Janette Ylisoini,74.72,105.0,110.0,-115.0,125.0,131.0,-136.0,110.0,131.0,241.0,19,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 77 kg,Karla Nygaard Nielsen,75.86,80.0,85.0,-90.0,101.0,105.0,108.0,85.0,108.0,193.0,20,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 77 kg,Freja Stenbakken,71.65,77.0,80.0,83.0,93.0,97.0,101.0,83.0,101.0,184.0,18,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 77 kg,Trine Hellevang,74.42,-70.0,70.0,75.0,89.0,-93.0,-93.0,75.0,89.0,164.0,20,NOR,U20
+Norðurlandamót U20 og U17,2025-11-30,female 77 kg,Miina Valtonen,69.34,-66.0,66.0,70.0,87.0,91.0,-93.0,70.0,91.0,161.0,18,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 77 kg,Olivia Värnehult,74.98,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,19,SWE,U20
+Norðurlandamót U20 og U17,2025-11-30,female 86 kg,Hedda Överli,84.28,80.0,-82.0,83.0,103.0,107.0,112.0,83.0,112.0,195.0,19,NOR,U20
+Norðurlandamót U20 og U17,2025-11-30,female 86 kg,Fanny Köhler,82.36,82.0,85.0,88.0,99.0,103.0,106.0,88.0,106.0,194.0,19,SWE,U20
+Norðurlandamót U20 og U17,2025-11-30,female 86 kg,Ida Melin Sjö,81.64,76.0,79.0,81.0,-95.0,95.0,101.0,81.0,101.0,182.0,20,SWE,U20
+Norðurlandamót U20 og U17,2025-11-30,female 86 kg,Vibe Sendell Bögedal,77.39,75.0,79.0,-82.0,-90.0,90.0,94.0,79.0,94.0,173.0,20,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 65 kg,Thomas Vinther Nielsen,61.59,94.0,98.0,-101.0,118.0,124.0,-126.0,98.0,124.0,222.0,20,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 65 kg,Ville Suomalainen,60.01,65.0,70.0,-75.0,85.0,91.0,-97.0,70.0,91.0,161.0,18,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 71 kg,Luka Tiago Jensen,65.45,97.0,101.0,-105.0,110.0,-115.0,-115.0,101.0,110.0,211.0,20,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 79 kg,Veikko Ojala,77.91,110.0,-114.0,-115.0,141.0,0.0,0.0,110.0,141.0,251.0,19,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 79 kg,Vilgot Lutz,76.65,107.0,111.0,115.0,135.0,-141.0,-141.0,115.0,135.0,250.0,19,SWE,U20
+Norðurlandamót U20 og U17,2025-11-30,male 88 kg,William Hichmann Madsen,85.87,125.0,-130.0,-133.0,145.0,151.0,-160.0,125.0,151.0,276.0,18,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 88 kg,Rökkvi Guðnason,87.4,110.0,115.0,-118.0,143.0,148.0,-151.0,115.0,148.0,263.0,20,ICE,U20
+Norðurlandamót U20 og U17,2025-11-30,male 88 kg,Miro Manderbacka,87.38,-112.0,113.0,-116.0,-146.0,-147.0,147.0,113.0,147.0,260.0,20,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 88 kg,Romeo Vergara,87.88,112.0,-116.0,116.0,143.0,-148.0,-148.0,116.0,143.0,259.0,19,SWE,U20
+Norðurlandamót U20 og U17,2025-11-30,male 88 kg,Adam Anton Dinsen-Andersen,83.45,95.0,100.0,-105.0,115.0,122.0,126.0,100.0,126.0,226.0,19,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 94 kg,Jóhannes Björn Schwerin,88.76,120.0,124.0,128.0,145.0,149.0,155.0,128.0,155.0,283.0,20,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 94 kg,Simon Lang,90.35,112.0,116.0,120.0,140.0,145.0,-150.0,120.0,145.0,265.0,19,SWE,U20
+Norðurlandamót U20 og U17,2025-11-30,male 94 kg,Tindur Eliasen,90.82,110.0,115.0,120.0,132.0,-141.0,-146.0,120.0,132.0,252.0,20,ICE,U20
+Norðurlandamót U20 og U17,2025-11-30,male 94 kg,Julius Viio,89.0,98.0,-101.0,-103.0,130.0,-135.0,-140.0,98.0,130.0,228.0,18,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 94 kg,Mikkel Marryat Johansen,93.63,95.0,100.0,-103.0,120.0,125.0,-130.0,100.0,125.0,225.0,20,DEN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 110 kg,Þórbergur Ernir Hlynsson,108.5,137.0,141.0,-145.0,165.0,-173.0,178.0,141.0,178.0,319.0,20,ICE,U20
+Norðurlandamót U20 og U17,2025-11-30,male 110 kg,Eliel Jännes,99.98,130.0,134.0,137.0,163.0,168.0,173.0,137.0,173.0,310.0,18,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 110 kg,Mohammad Musavi,104.78,-118.0,-119.0,119.0,147.0,151.0,-157.0,119.0,151.0,270.0,20,SWE,U20
+Norðurlandamót U20 og U17,2025-11-30,male 110 kg,Oliver Persson,103.49,120.0,125.0,-130.0,138.0,144.0,-148.0,125.0,144.0,269.0,18,SWE,U20
+Norðurlandamót U20 og U17,2025-11-30,male 110 kg,Touko Huhtimäki,107.26,102.0,106.0,110.0,128.0,133.0,-136.0,110.0,133.0,243.0,18,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,male 110+ kg,Miro Silanne,110.55,-95.0,95.0,-100.0,120.0,126.0,-132.0,95.0,126.0,221.0,20,FIN,U20
+Norðurlandamót U20 og U17,2025-11-30,female 44 kg,Ruska Hirttiö,42.73,47.0,-49.0,49.0,58.0,61.0,-63.0,49.0,61.0,110.0,15,FIN,U15
+Norðurlandamót U20 og U17,2025-11-30,female 48 kg,Ida-Marie Ekknud Björnstrup,44.2,47.0,49.0,51.0,-58.0,58.0,-64.0,51.0,58.0,109.0,14,DEN,U15
+Norðurlandamót U20 og U17,2025-11-30,female 53 kg,Wilma Arvidsson,50.86,59.0,61.0,-63.0,77.0,80.0,82.0,61.0,82.0,143.0,14,SWE,U15
+Norðurlandamót U20 og U17,2025-11-30,female 53 kg,Azjargal Jargalsaikhan,51.98,50.0,53.0,55.0,69.0,-71.0,72.0,55.0,72.0,127.0,17,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,female 53 kg,Alberte Saugmann Schmidt,50.84,51.0,54.0,-57.0,70.0,72.0,-74.0,54.0,72.0,126.0,15,DEN,U15
+Norðurlandamót U20 og U17,2025-11-30,female 53 kg,Birna Ólafsdóttir,49.39,-45.0,-45.0,45.0,50.0,-55.0,-55.0,45.0,50.0,95.0,17,ICE,U17
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Pinja Eskelinen,54.58,67.0,70.0,72.0,87.0,-90.0,-90.0,72.0,87.0,159.0,16,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Oona Puljujärvi,56.65,61.0,63.0,-66.0,80.0,83.0,-86.0,63.0,83.0,146.0,16,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Vilma Kornelie Hetle,55.25,54.0,-57.0,57.0,-69.0,69.0,72.0,57.0,72.0,129.0,17,NOR,U17
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Emilie Hovland,55.88,53.0,-56.0,-56.0,71.0,74.0,-77.0,53.0,74.0,127.0,13,NOR,U15
+Norðurlandamót U20 og U17,2025-11-30,female 58 kg,Smilla Dines Nörgaard,53.67,54.0,-56.0,-56.0,64.0,-67.0,-67.0,54.0,64.0,118.0,13,DEN,U15
+Norðurlandamót U20 og U17,2025-11-30,female 63 kg,Freya Koskela,60.89,75.0,79.0,82.0,95.0,99.0,101.0,82.0,101.0,183.0,17,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,female 63 kg,Liisa Niva,62.98,70.0,-73.0,-74.0,85.0,89.0,0.0,70.0,89.0,159.0,17,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 63 kg,Sandra Viktoria Amundsen,60.73,68.0,-71.0,-71.0,-82.0,82.0,85.0,68.0,85.0,153.0,15,NOR,U15
+Norðurlandamót U20 og U17,2025-11-30,female 63 kg,Veera Lindgren,58.69,60.0,62.0,64.0,78.0,81.0,-83.0,64.0,81.0,145.0,17,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 63 kg,Lea Berge Jensen,60.68,60.0,-63.0,-64.0,74.0,-78.0,-80.0,60.0,74.0,134.0,16,NOR,U17
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Leyla Muratov,63.77,74.0,77.0,80.0,87.0,-92.0,-95.0,80.0,87.0,167.0,17,DEN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Ester Buren,63.78,73.0,-77.0,-78.0,85.0,88.0,-92.0,73.0,88.0,161.0,17,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Amanda Ljunggren,66.58,68.0,71.0,-74.0,86.0,89.0,-91.0,71.0,89.0,160.0,16,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Rauha Rajanmäki,66.72,62.0,65.0,67.0,-87.0,88.0,-94.0,67.0,88.0,155.0,17,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Rikke Christiani,67.09,68.0,-70.0,-70.0,-81.0,82.0,-85.0,68.0,82.0,150.0,16,DEN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Steindís Elín Magnúsdóttir,68.22,60.0,64.0,-67.0,75.0,80.0,84.0,64.0,84.0,148.0,17,ICE,U17
+Norðurlandamót U20 og U17,2025-11-30,female 69 kg,Eline Höien,65.61,60.0,63.0,-65.0,78.0,-80.0,-81.0,63.0,78.0,141.0,17,NOR,U17
+Norðurlandamót U20 og U17,2025-11-30,female 77 kg,Minni Hormavirta,76.03,92.0,96.0,100.0,119.0,-125.0,125.0,100.0,125.0,225.0,17,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 77 kg,Linnea Ekström,73.44,72.0,75.0,-77.0,94.0,97.0,-100.0,75.0,97.0,172.0,17,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,female 77+ kg,Elsa Eichholzer,82.49,69.0,72.0,-75.0,93.0,98.0,-101.0,72.0,98.0,170.0,17,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,female 77+ kg,Fiina Hietanen,77.73,70.0,-74.0,-74.0,-89.0,89.0,-96.0,70.0,89.0,159.0,16,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,female 77+ kg,Hólmfríður Bjartmarsdóttir,77.23,55.0,60.0,63.0,70.0,75.0,-80.0,63.0,75.0,138.0,16,ICE,U17
+Norðurlandamót U20 og U17,2025-11-30,male 65 kg,Torbjörn Russell,60.74,89.0,92.0,-94.0,-116.0,116.0,120.0,92.0,120.0,212.0,15,FIN,U15
+Norðurlandamót U20 og U17,2025-11-30,male 71 kg,Niilo Leino,69.34,85.0,89.0,-93.0,116.0,120.0,-123.0,89.0,120.0,209.0,16,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,male 71 kg,Jörgen Bysveen,68.4,87.0,-90.0,-90.0,108.0,112.0,116.0,87.0,116.0,203.0,15,NOR,U15
+Norðurlandamót U20 og U17,2025-11-30,male 71 kg,Axel Millroth,69.14,-86.0,86.0,-90.0,110.0,114.0,-118.0,86.0,114.0,200.0,16,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,male 71 kg,Samuel Stenmark,69.13,82.0,86.0,-90.0,100.0,105.0,-110.0,86.0,105.0,191.0,16,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,male 79 kg,Kristen Sorvari,77.96,-85.0,85.0,90.0,115.0,121.0,-130.0,90.0,121.0,211.0,17,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,male 79 kg,Viktor Söderberg,75.36,78.0,83.0,88.0,103.0,108.0,112.0,88.0,112.0,200.0,17,SWE,U17
+Norðurlandamót U20 og U17,2025-11-30,male 88 kg,Peetu Akujärvi,82.2,97.0,-102.0,105.0,118.0,125.0,130.0,105.0,130.0,235.0,16,FIN,U17
+Norðurlandamót U20 og U17,2025-11-30,male 88 kg,Kristófer Logi Hauksson,80.87,92.0,-96.0,-96.0,113.0,116.0,-120.0,92.0,116.0,208.0,17,ICE,U17
+Norðurlandamót U20 og U17,2025-11-30,male 88 kg,Guðjón Gauti Vignisson,87.56,90.0,-95.0,-95.0,-110.0,112.0,-117.0,90.0,112.0,202.0,16,ICE,U17
+Norðurlandamót U20 og U17,2025-11-30,male 94 kg,Nikolai Aadland,92.8,110.0,115.0,118.0,140.0,146.0,-153.0,118.0,146.0,264.0,17,NOR,U17

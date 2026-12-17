@@ -1,13 +1,21 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner,Andreea Cioaca,76,61,64,-68,78,83,-86,64,83,147
-Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner,Caroline Røsbø,71,64,-67,-67,83,85,-87,64,85,149
-Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner,Helene Francis,59,45,48,50,58,62,65,50,65,115
-Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner,Hilde Meinert Odland,71,55,58,60,75,-80,-80,60,75,135
-Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner,Ida Johannessen,71,-45,-46,47,64,67,70,47,70,117
-Bryggen AK Seriestevne,2024-03-10,female - Veteran Kvinner over 40,Ingeborg Endresen,87,65,-69,-70,78,81,-84,65,81,146
-Bryggen AK Seriestevne,2024-03-10,female - Junior Kvinner,Laila Therese K. Bjørnarheim,76,73,-77,80,95,99,-103,80,99,179
-Bryggen AK Seriestevne,2024-03-10,female - Veteran Kvinner over 45,Lena Hordnes,59,50,53,-60,60,65,70,53,70,123
-Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner,Lilly Småland,81,64,66,-68,-83,83,86,66,86,152
-Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner,Maren Grøndahl,81,66,-69,-70,82,86,-90,66,86,152
-Bryggen AK Seriestevne,2024-03-10,female - Veteran Kvinner over 40,Marianne Erdal Holm,71,50,55,58,70,-75,75,58,75,133
-Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner,Sofie Solli Løseth,64,57,60,-64,75,80,-83,60,80,140
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner 76kg,Andreea Cioaca,0,61,64,-68,78,83,-86,64,83,147,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner 71kg,Caroline Røsbø,0,64,-67,-67,83,85,-87,64,85,149,0,AK Bjørgvin,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner 59kg,Helene Francis,0,45,48,50,58,62,65,50,65,115,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner 71kg,Hilde Meinert Odland,0,55,58,60,75,-80,-80,60,75,135,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner 71kg,Ida Johannessen,0,-45,-46,47,64,67,70,47,70,117,0,AK Bjørgvin,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,65,-69,-70,78,81,-84,65,81,146,0,AK Bjørgvin,Veteran Kvinner over 40,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Junior Kvinner 76kg,Laila Therese K. Bjørnarheim,0,73,-77,80,95,99,-103,80,99,179,0,Breimsbygda IL,Junior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Veteran Kvinner over 45 59kg,Lena Hordnes,0,50,53,-60,60,65,70,53,70,123,0,AK Bjørgvin,Veteran Kvinner over 45,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner 81kg,Lilly Småland,0,64,66,-68,-83,83,86,66,86,152,0,AK Bjørgvin,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner 81kg,Maren Grøndahl,0,66,-69,-70,82,86,-90,66,86,152,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Veteran Kvinner over 40 71kg,Marianne Erdal Holm,0,50,55,58,70,-75,75,58,75,133,0,AK Bjørgvin,Veteran Kvinner over 40,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,female - Senior Kvinner 64kg,Sofie Solli Løseth,0,57,60,-64,75,80,-83,60,80,140,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,male - Senior Menn 89kg,Adrian Henneli,0,118,123,-128,-145,-150,-150,123,0.0,0.0,0,AK Bjørgvin,Senior Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,male - Senior Menn 96kg,Bent André Midtbø,0,95,100,105,133,140,146,105,146,251,0,Breimsbygda IL,Senior Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,male - Senior Menn 89kg,Christopher Helland,0,65,-75,-75,85,92,-95,65,92,157,0,Bryggen AK,Senior Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,male - Veteran Menn over 50 96kg,Endre Dolata Gundersen,0,70,75,-80,90,95,100,75,100,175,0,Bryggen AK,Veteran Menn over 50,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,male - Senior Menn 89kg,Jørgen Ljøkjel,0,100,105,-110,135,140,-145,105,140,245,0,Bryggen AK,Senior Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,male - Ungdom Menn 73kg,Lukas Haukefær,0,48,51,54,65,68,-70,54,68,122,0,AK Bjørgvin,Ungdom Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,male - Veteran Menn over 45 102kg,Sigurd Vedøy,0,74,-78,-78,90,95,-100,74,95,169,0,Bryggen AK,Veteran Menn over 45,Crossfit Bryggen
+Bryggen AK Seriestevne,2024-03-10,male - Senior Menn 81kg,Bendik Vagstad,0,70,75,-77,90,95,-100,75,95,170,0,Bryggen AK,Senior Menn,Crossfit Bryggen

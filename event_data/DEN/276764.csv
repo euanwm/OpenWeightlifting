@@ -1,0 +1,92 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Masters 2023,2023-03-04,male 35-39år  -67kg,Silviu Calin,66.5,67.0,70.0,73.0,83.0,87.0,90.0,73.0,90.0,163.0,38,Alfa Omega
+DM Masters 2023,2023-03-04,male 35-39år  -73kg,Christian Ho Sølgaard,71.5,83.0,87.0,90.0,110.0,115.0,120.0,90.0,120.0,210.0,36,Aalborg VLF
+DM Masters 2023,2023-03-04,male 35-39år  -73kg,Kristian Wilkenloh,72.4,65.0,68.0,-72.0,82.0,-86.0,87.0,68.0,87.0,155.0,36,Alfa Omega
+DM Masters 2023,2023-03-04,male 35-39år  -81kg,Frederik Jakobsen,80.5,97.0,102.0,107.0,122.0,129.0,133.0,107.0,133.0,240.0,37,Århus Atlet Klub
+DM Masters 2023,2023-03-04,male 35-39år  -81kg,Daniel Aagaard Rasmussen,80.2,87.0,92.0,95.0,105.0,108.0,-112.0,95.0,108.0,203.0,36,Århus Atlet Klub
+DM Masters 2023,2023-03-04,male 35-39år  -89kg,Lennert Schultz,87.9,74.0,78.0,-83.0,94.0,100.0,106.0,78.0,106.0,184.0,36,Alfa Omega
+DM Masters 2023,2023-03-04,male 35-39år  -89kg,Daniel Babore Alejandro,85.1,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,37,Alfa Omega
+DM Masters 2023,2023-03-04,male 35-39år  -96kg,Joen Funder,94.7,95.0,100.0,106.0,110.0,126.0,-0.0,106.0,126.0,232.0,35,Ålholm IF
+DM Masters 2023,2023-03-04,male 35-39år  -96kg,Mikkel Rosenløv Bondo,95.8,85.0,-89.0,-89.0,110.0,-115.0,-118.0,85.0,110.0,195.0,37,Bagsværd VK
+DM Masters 2023,2023-03-04,male 35-39år  -102kg,Jacob Midtgaard,101.2,90.0,-95.0,-95.0,-117.0,117.0,-124.0,90.0,117.0,207.0,38,VL365
+DM Masters 2023,2023-03-04,male 35-39år  -109kg,Nicolaj Bogh Bøgelund,105.6,97.0,-101.0,-102.0,125.0,-130.0,-132.0,97.0,125.0,222.0,34,VK Kono
+DM Masters 2023,2023-03-04,male 35-39år  +109kg,Dimitriy Melnikov,122.0,97.0,102.0,-107.0,112.0,117.0,125.0,102.0,125.0,227.0,38,AK Atlas
+DM Masters 2023,2023-03-04,male 40-44år  -81kg,Ilya Radko,73.4,60.0,63.0,-66.0,75.0,80.0,-85.0,63.0,80.0,143.0,42,Bagsværd VK
+DM Masters 2023,2023-03-04,male 40-44år  -89kg,Lars Ottesen,86.6,82.0,-86.0,86.0,105.0,109.0,115.0,86.0,115.0,201.0,39,Alfa Omega
+DM Masters 2023,2023-03-04,male 40-44år  -89kg,Christian Gjermstad,87.7,77.0,81.0,-85.0,92.0,96.0,-100.0,81.0,96.0,177.0,40,AK Viking
+DM Masters 2023,2023-03-04,male 40-44år  -89kg,Stefan Daugaard Poulsen,88.5,-54.0,54.0,-57.0,76.0,78.0,-81.0,54.0,78.0,132.0,42,Århus Atlet Klub
+DM Masters 2023,2023-03-04,male 40-44år  -96kg,Alex Engell Thomsen,91.7,100.0,107.0,111.0,130.0,135.0,-140.0,111.0,135.0,246.0,39,HG Vægtløftning/Styrkeløft
+DM Masters 2023,2023-03-04,male 40-44år  -96kg,Morten Salling Gudnitz,95.3,95.0,-100.0,102.0,115.0,-125.0,-132.0,102.0,115.0,217.0,40,Ålholm IF
+DM Masters 2023,2023-03-04,male 40-44år  -96kg,Kristian Stokholm,93.3,-83.0,83.0,88.0,100.0,-106.0,106.0,88.0,106.0,194.0,41,Ålholm IF
+DM Masters 2023,2023-03-04,male 40-44år  -109kg,Mikkel Agerup,107.0,75.0,-80.0,81.0,95.0,-98.0,98.0,81.0,98.0,179.0,42,Gladsaxe Crossfit
+DM Masters 2023,2023-03-04,male 40-44år  +109kg,Michael Buth Rasmussen,120.8,100.0,105.0,-108.0,125.0,130.0,-135.0,105.0,130.0,235.0,41,AK Atlas
+DM Masters 2023,2023-03-04,male 45-49år  -73kg,Søren Nissen,72.6,80.0,83.0,86.0,105.0,109.0,-113.0,86.0,109.0,195.0,47,Alfa Omega
+DM Masters 2023,2023-03-04,male 45-49år  -73kg,Jakob Frandsen,72.7,-60.0,-60.0,60.0,66.0,71.0,76.0,60.0,76.0,136.0,46,Alfa Omega
+DM Masters 2023,2023-03-04,male 45-49år  -81kg,Sofus Hansen,79.7,75.0,80.0,87.0,95.0,-101.0,-104.0,87.0,95.0,182.0,47,Alfa Omega
+DM Masters 2023,2023-03-04,male 45-49år  -81kg,Morten Enevoldsen,79.7,62.0,66.0,70.0,82.0,86.0,-90.0,70.0,86.0,156.0,46,Bagsværd VK
+DM Masters 2023,2023-03-04,male 45-49år  -81kg,Danny Juul Christophersen,75.2,47.0,50.0,53.0,58.0,62.0,64.0,53.0,64.0,117.0,49,AK Viking
+DM Masters 2023,2023-03-04,male 45-49år  -96kg,Kim Henriksen,91.8,59.0,62.0,66.0,78.0,84.0,90.0,66.0,90.0,156.0,44,Alfa Omega
+DM Masters 2023,2023-03-04,male 45-49år  -102kg,Jannick Navne,101.1,70.0,-74.0,-76.0,103.0,-106.0,107.0,70.0,107.0,177.0,49,Gladsaxe Crossfit
+DM Masters 2023,2023-03-04,male 45-49år  -102kg,Thomas Herskind-Carlsen,101.9,72.0,-76.0,76.0,90.0,95.0,-100.0,76.0,95.0,171.0,45,Ålholm IF
+DM Masters 2023,2023-03-04,male 45-49år  -102kg,Thomas Prehn,99.9,60.0,65.0,70.0,80.0,85.0,90.0,70.0,90.0,160.0,48,Alfa Omega
+DM Masters 2023,2023-03-04,male 45-49år  -109kg,Lars Damgaard Knudsen,104.0,45.0,50.0,55.0,55.0,63.0,-70.0,55.0,63.0,118.0,47,HG Vægtløftning/Styrkeløft
+DM Masters 2023,2023-03-04,male 45-49år  +109kg,Jacob Jensen,119.0,95.0,-100.0,100.0,125.0,135.0,141.0,100.0,141.0,241.0,44,VK 49
+DM Masters 2023,2023-03-04,male 50-54år  -67kg,Jan Toft,66.4,55.0,60.0,62.0,65.0,72.0,-75.0,62.0,72.0,134.0,53,Bagsværd VK
+DM Masters 2023,2023-03-04,male 50-54år  -73kg,Robert Gylling,69.4,65.0,-68.0,68.0,90.0,-95.0,-100.0,68.0,90.0,158.0,50,Alfa Omega
+DM Masters 2023,2023-03-04,male 50-54år  -89kg,Peter Banke,85.5,75.0,-85.0,85.0,95.0,101.0,-107.0,85.0,101.0,186.0,53,VK 49
+DM Masters 2023,2023-03-04,male 50-54år  -96kg,Tomas Holm Pilsborg,90.0,80.0,-85.0,-86.0,107.0,110.0,-115.0,80.0,110.0,190.0,49,Alfa Omega
+DM Masters 2023,2023-03-04,male 50-54år  -96kg,Henrik Schmidt-Lund,91.2,80.0,83.0,-86.0,100.0,105.0,-108.0,83.0,105.0,188.0,49,Alfa Omega
+DM Masters 2023,2023-03-04,male 50-54år  -96kg,Alex Nielsen,95.8,83.0,76.0,-79.0,93.0,-96.0,-96.0,83.0,93.0,176.0,52,Ålholm IF
+DM Masters 2023,2023-03-04,male 50-54år  -96kg,Anders Richardt Møller Madsen,92.4,62.0,67.0,72.0,85.0,92.0,-98.0,72.0,92.0,164.0,50,Alfa Omega
+DM Masters 2023,2023-03-04,male 55-59år  -73kg,Henrik Lerche,72.3,68.0,-72.0,72.0,96.0,98.0,-100.0,72.0,98.0,170.0,54,Svendborg Atlet Club
+DM Masters 2023,2023-03-04,male 55-59år  -73kg,Lars Dreymann,71.4,51.0,54.0,56.0,70.0,-74.0,-75.0,56.0,70.0,126.0,54,AK Heros
+DM Masters 2023,2023-03-04,male 55-59år  -89kg,Kent Rømer,86.5,71.0,76.0,81.0,87.0,93.0,100.0,81.0,100.0,181.0,54,Ålholm IF
+DM Masters 2023,2023-03-04,male 55-59år  -89kg,Hans Sanderson,87.4,60.0,-65.0,-66.0,80.0,85.0,-90.0,60.0,85.0,145.0,54,Bagsværd VK
+DM Masters 2023,2023-03-04,male 55-59år  -96kg,Claus Kappel,89.3,65.0,69.0,-71.0,-80.0,81.0,86.0,69.0,86.0,155.0,56,VK 49
+DM Masters 2023,2023-03-04,male 55-59år  -96kg,Lars Kjærulf,91.6,66.0,69.0,-71.0,83.0,87.0,-90.0,69.0,87.0,156.0,55,Alfa Omega
+DM Masters 2023,2023-03-04,male 60-64år  -73kg,Hans Henrik Jensen,70.9,35.0,41.0,-46.0,45.0,51.0,-56.0,41.0,51.0,92.0,62,AK Gotha
+DM Masters 2023,2023-03-04,male 60-64år  -81kg,Hans Jørgensen,76.4,61.0,-64.0,-64.0,80.0,88.0,-0.0,61.0,88.0,149.0,62,Ålholm IF
+DM Masters 2023,2023-03-04,male 60-64år  -81kg,Peter Ursus,80.8,63.0,-66.0,66.0,-77.0,82.0,-85.0,66.0,82.0,148.0,61,AK Heros
+DM Masters 2023,2023-03-04,male 60-64år  -81kg,Michael Vinther,76.9,50.0,-54.0,54.0,60.0,65.0,70.0,54.0,70.0,124.0,63,AK Viking
+DM Masters 2023,2023-03-04,male 60-64år  -81kg,Klaus Lambæk,78.7,54.0,57.0,-60.0,66.0,70.0,-75.0,57.0,70.0,127.0,61,Gladsaxe Crossfit
+DM Masters 2023,2023-03-04,male 60-64år  -96kg,Thomas Sandager,96.0,70.0,76.0,-80.0,91.0,100.0,-0.0,76.0,100.0,176.0,60,HG Vægtløftning/Styrkeløft
+DM Masters 2023,2023-03-04,male 60-64år  -109kg,Tom O. Jensen,105.9,70.0,-80.0,-80.0,80.0,90.0,-95.0,70.0,90.0,160.0,63,VK 49
+DM Masters 2023,2023-03-04,male 65-69år  -81kg,Keld Petersen,79.7,35.0,40.0,-45.0,45.0,50.0,-55.0,40.0,50.0,90.0,68,AK Teutonia
+DM Masters 2023,2023-03-04,male 65-69år  -81kg,Michael Bræmer,79.9,30.0,33.0,-35.0,40.0,43.0,45.0,33.0,45.0,78.0,68,Alfa Omega
+DM Masters 2023,2023-03-04,male 70-74år  -81kg,Erik Lennett,75.8,43.0,46.0,50.0,60.0,65.0,68.0,50.0,68.0,118.0,73,Ringsted IF
+DM Masters 2023,2023-03-04,male 70-74år  -89kg,Dennis Wind,88.2,33.0,-35.0,37.0,40.0,43.0,46.0,37.0,46.0,83.0,69,Alfa Omega
+DM Masters 2023,2023-03-04,male 70-74år  -96kg,Jan Borgholt,93.0,47.0,-52.0,-52.0,55.0,60.0,-63.0,47.0,60.0,107.0,70,Bagsværd VK
+DM Masters 2023,2023-03-04,male 70-74år  -96kg,Niels Yde,90.6,34.0,38.0,42.0,40.0,44.0,-50.0,42.0,44.0,86.0,71,Alfa Omega
+DM Masters 2023,2023-03-04,male 70-74år  -109kg,Jørgen Carstensen,103.5,30.0,32.0,-34.0,38.0,41.0,-44.0,32.0,41.0,73.0,71,Alfa Omega
+DM Masters 2023,2023-03-04,male 75-79år  -81kg,Erling Johansen,80.0,50.0,55.0,-58.0,60.0,66.0,71.0,55.0,71.0,126.0,78,HG Vægtløftning/Styrkeløft
+DM Masters 2023,2023-03-04,male 75-79år  -96kg,Rene Hansen,93.4,46.0,48.0,49.0,44.0,-48.0,48.0,49.0,48.0,97.0,78,AK Viking
+DM Masters 2023,2023-03-04,male 80-84år  -89kg,Preben Bejlegård Petersen,84.5,35.0,38.0,41.0,48.0,51.0,53.0,41.0,53.0,94.0,83,Ringsted IF
+DM Masters 2023,2023-03-04,male 80-84år  -96kg,Ole Carstensen,91.9,30.0,-35.0,-35.0,40.0,45.0,-48.0,30.0,45.0,75.0,79,VK Esbern Snare
+DM Masters 2023,2023-03-04,female 35-39år  -59kg,Pia Melin Mortensen,57.7,38.0,41.0,-45.0,48.0,51.0,55.0,41.0,55.0,96.0,35,Ålholm IF
+DM Masters 2023,2023-03-04,female 35-39år  -64kg,Chiara Stevanato,60.8,50.0,-53.0,53.0,65.0,70.0,-72.0,53.0,70.0,123.0,35,Alfa Omega
+DM Masters 2023,2023-03-04,female 35-39år  -71kg,Nina Babore Skyhøj,69.4,-68.0,68.0,77.0,90.0,94.0,-97.0,77.0,94.0,171.0,38,Alfa Omega
+DM Masters 2023,2023-03-04,female 35-39år  -71kg,Signe-Marie Bay Jensen,69.0,45.0,49.0,54.0,62.0,67.0,-72.0,54.0,67.0,121.0,37,Alfa Omega
+DM Masters 2023,2023-03-04,female 40-44år  -55kg,Tina Himmelstrup Jensen,53.2,50.0,52.0,54.0,67.0,-70.0,-70.0,54.0,67.0,121.0,39,Alfa Omega
+DM Masters 2023,2023-03-04,female 40-44år  -64kg,Jenny Thers Rée,59.7,38.0,40.0,-42.0,48.0,-50.0,-50.0,40.0,48.0,88.0,42,Alfa Omega
+DM Masters 2023,2023-03-04,female 40-44år  -71kg,Line Marie Daugaard Poulsen,66.3,37.0,40.0,-42.0,47.0,-50.0,50.0,40.0,50.0,90.0,41,Århus Atlet Klub
+DM Masters 2023,2023-03-04,female 45-49år  -55kg,Rikke Jakobsen,53.9,-52.0,52.0,-54.0,61.0,65.0,-68.0,52.0,65.0,117.0,48,Ålholm IF
+DM Masters 2023,2023-03-04,female 45-49år  -59kg,Kristina Hauge Smith Hansen,57.9,52.0,54.0,56.0,65.0,68.0,-70.0,56.0,68.0,124.0,44,Alfa Omega
+DM Masters 2023,2023-03-04,female 45-49år  -59kg,Kamma Kock,57.8,35.0,38.0,40.0,47.0,50.0,-53.0,40.0,50.0,90.0,47,AK Atlas
+DM Masters 2023,2023-03-04,female 45-49år  -64kg,Tulle Weisbjerg,62.7,53.0,56.0,58.0,71.0,74.0,77.0,58.0,77.0,135.0,48,IK 99
+DM Masters 2023,2023-03-04,female 45-49år  -64kg,Li Ying Wu,63.3,40.0,42.0,-44.0,49.0,52.0,-55.0,42.0,52.0,94.0,44,AK Viking
+DM Masters 2023,2023-03-04,female 45-49år  -71kg,Line Bornemann,67.2,37.0,40.0,42.0,47.0,50.0,-53.0,42.0,50.0,92.0,48,Alfa Omega
+DM Masters 2023,2023-03-04,female 45-49år  -87kg,Tine Rindholm,82.4,66.0,-70.0,72.0,85.0,90.0,92.0,72.0,92.0,164.0,44,Alfa Omega
+DM Masters 2023,2023-03-04,female 50-54år  -59kg,Joana Ramos,58.9,30.0,-32.0,-32.0,35.0,38.0,40.0,30.0,40.0,70.0,52,Alfa Omega
+DM Masters 2023,2023-03-04,female 50-54år  -64kg,Mette Brynjolf Jepsen,62.2,55.0,60.0,63.0,70.0,75.0,78.0,63.0,78.0,141.0,52,Gladsaxe Crossfit
+DM Masters 2023,2023-03-04,female 50-54år  -64kg,Rikke Therese larsen,62.8,42.0,45.0,-47.0,55.0,57.0,60.0,45.0,60.0,105.0,53,AK Atlas
+DM Masters 2023,2023-03-04,female 50-54år  -71kg,Kira Gall Henriksen,69.0,31.0,34.0,37.0,42.0,47.0,51.0,37.0,51.0,88.0,52,Alfa Omega
+DM Masters 2023,2023-03-04,female 50-54år  -76kg,Ann Frank Andresen,74.6,39.0,42.0,-45.0,54.0,57.0,-60.0,42.0,57.0,99.0,49,Alfa Omega
+DM Masters 2023,2023-03-04,female 50-54år  -87kg,Pernille Gudmund,84.1,42.0,45.0,-47.0,61.0,64.0,-67.0,45.0,64.0,109.0,50,Ålholm IF
+DM Masters 2023,2023-03-04,female 50-54år  +87kg,Vivian Olesen,87.1,30.0,33.0,38.0,38.0,42.0,45.0,38.0,45.0,83.0,50,AK Gotha
+DM Masters 2023,2023-03-04,female 55-59år  -55kg,Jeanett Nyegaard,50.1,-25.0,25.0,28.0,31.0,34.0,37.0,28.0,37.0,65.0,58,Alfa Omega
+DM Masters 2023,2023-03-04,female 55-59år  -64kg,Lis Glasdam Jensen,61.7,32.0,35.0,-39.0,40.0,-44.0,46.0,35.0,46.0,81.0,55,Alfa Omega
+DM Masters 2023,2023-03-04,female 55-59år  -87kg,Alice Darville,82.5,28.0,30.0,32.0,37.0,40.0,-43.0,32.0,40.0,72.0,59,Bagsværd VK
+DM Masters 2023,2023-03-04,female 60-64år  -64kg,Amanda Obel Rosendahl,62.9,-35.0,35.0,37.0,50.0,52.0,53.0,37.0,53.0,90.0,60,AK Viking
+DM Masters 2023,2023-03-04,female 65-69år  -55kg,Marga Jørgensen,52.9,25.0,28.0,31.0,31.0,34.0,37.0,31.0,37.0,68.0,67,Ringsted IF
+DM Masters 2023,2023-03-04,female 70-74år  -64kg,Kirsten Krebs Hansen,62.7,16.0,17.0,18.0,-20.0,-20.0,20.0,18.0,20.0,38.0,70,Alfa Omega
+DM Masters 2023,2023-03-04,female 70-74år  -71kg,Kirsten Skyhøj,64.9,20.0,21.0,-22.0,22.0,-24.0,-24.0,21.0,22.0,43.0,72,Alfa Omega

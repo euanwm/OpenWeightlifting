@@ -1,5 +1,69 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tysvær VK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 45,Ingeborg Endresen,81,-66,-66,66,-80,-80,0,66,0.0,0.0
-Tysvær VK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 45,Larisa Izumrudova,76,42,44,47,55,58,61,47,61,108
-Tysvær VK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 55,Line Søfteland,64,-40,-40,-40,55,58,-60,0.0,58,0.0
-Tysvær VK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 60,Margit Skjervheim,76,45,48,-50,56,58,-60,48,58,106
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 45 81kg,Ingeborg Endresen,0,-66,-66,66,-80,-80,0,66,0.0,0.0,0,AK Bjørgvin,Veteran Kvinner over 45,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 45 76kg,Larisa Izumrudova,0,42,44,47,55,58,61,47,61,108,0,Vigrestad IK,Veteran Kvinner over 45,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 55 64kg,Line Søfteland,0,-40,-40,-40,55,58,-60,0.0,58,0.0,0,AK Bjørgvin,Veteran Kvinner over 55,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 60 76kg,Margit Skjervheim,0,45,48,-50,56,58,-60,48,58,106,0,AK Bjørgvin,Veteran Kvinner over 60,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 45 109kg,Børge Aadland,0,98,101,104,124,131,-136,104,131,235,0,AK Bjørgvin,Veteran Menn over 45,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 55 109kg,Dag Rønnevik,0,65,70,75,90,100,105,75,105,180,0,Tysvær VK,Veteran Menn over 55,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 45 89kg,Ronny Matnisdal,0,123,127,130,-142,145,-150,130,145,275,0,Vigrestad IK,Veteran Menn over 45,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 35 89kg,Patricio Yanez,0,-84,84,-87,115,119,122,84,122,206,0,AK Bjørgvin,Veteran Menn over 35,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 45 81kg,Fredrik Enger,0,70,73,75,88,92,95,75,95,170,0,AK Bjørgvin,Veteran Menn over 45,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 50 81kg,Frode Vihovde,0,50,55,-60,70,75,81,55,81,136,0,Haugesund VK,Veteran Menn over 50,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 55kg,Nora Kristine Haugland,0,40,43,-45,51,53,-55,43,53,96,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 59kg,Lea Berge Jensen,0,55,58,-60,72,74,-75,58,74,132,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 55kg,Olea Savland,0,32,-34,-34,37,40,43,32,43,75,0,Tambarskjelvar IL,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 59kg,Lilje Kristine M. Røyseth,0,45,48,50,65,70,-73,50,70,120,0,Tambarskjelvar IL,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 64kg,Klara H. Høyland,0,20,22,24,25,28,30,24,30,54,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 64kg,Sandra Viktoria N. Amundsen,0,66,-69,-71,78,82,-86,66,82,148,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 55kg,Heidi Nævdal,0,48,-51,51,57,60,62,51,62,113,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 45kg,Ingrid Skag Skjefstad,0,32,35,37,42,45,48,37,48,85,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,-44,-44,44,54,-58,58,44,58,102,0,Tambarskjelvar IL,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 40kg,Miriam Mella,0,20,23,25,25,28,-30,25,28,53,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 64kg,Martine Nordal Hetland,0,25,28,31,30,33,-36,31,33,64,0,Tysvær VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 45kg,Oline Mella,0,20,24,-26,-25,25,28,24,28,52,0,AK Bjørgvin,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 45kg,Ingrid Emilie Haugland,0,25,28,31,30,33,-35,31,33,64,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 81kg,Trine Endestad Hellevang,0,64,67,70,80,85,-90,70,85,155,0,Tambarskjelvar IL,Junior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 76kg,Mathilde Loy Enger,0,64,-68,-68,81,85,-90,64,85,149,0,AK Bjørgvin,Junior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 64kg,Rina Tysse,0,46,50,-52,56,-61,-61,50,56,106,0,Tysvær VK,Junior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 71kg,Eline Høien,0,59,62,-64,74,77,-80,62,77,139,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,51,56,59,72,-74,75,59,75,134,0,Vigrestad IK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 76kg,Mariell Endestad Hellevang,0,45,50,53,60,65,75,53,75,128,0,Tambarskjelvar IL,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 64kg,Eline Svendsen,0,42,47,51,56,59,-61,51,59,110,0,Haugesund VK,Junior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner +81kg,Mia Bjerkeli,0,45,50,-56,70,76,-80,50,76,126,0,Haugesund VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 76kg,Kristina Haugsbø Smådal,0,36,38,-40,45,-50,50,38,50,88,0,Tambarskjelvar IL,Ungdom Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 76kg,Tuva Bjerkeli,0,80,83,85,95,100,103,85,103,188,0,Haugesund VK,Junior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,108,113,-115,136,-142,-144,113,136,249,0,AK Bjørgvin,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 67kg,Andreas Kvame,0,55,60,-62,70,-73,75,60,75,135,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 96kg,Matias Meland Birkeland,0,-81,81,86,90,-95,-95,86,90,176,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 89kg,Andreas Kvamsås Savland,0,78,81,83,-88,88,-93,83,88,171,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 81kg,Thor Engelsvoll,0,36,-38,-38,44,-47,47,36,47,83,0,Vigrestad IK,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 81kg,Aaron Jensen Fauske,0,80,83,86,100,-104,104,86,104,190,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 49kg,Thomas Kongsvik Vihovde,0,24,-27,-27,29,32,33,24,33,57,0,Haugesund VK,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,80,84,87,110,-115,115,87,115,202,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 89kg,Oliver Andre Håland Stokkeland,0,57,60,-65,-70,-73,-73,60,0.0,0.0,0,Vigrestad IK,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 81kg,Lyder Slagstad Aamot,0,65,69,-72,82,86,90,69,90,159,0,Tambarskjelvar IL,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 102kg,Noah Gimmestad Støyva,0,50,-55,58,65,70,75,58,75,133,0,Breimsbygda IL,Ungdom Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Junior Menn 73kg,Aksel Lykkebø Svorstøl,0,80,-85,85,100,110,-120,85,110,195,0,Tambarskjelvar IL,Junior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Junior Menn 67kg,Erik Orasmäe,0,77,-80,80,95,-100,-100,80,95,175,0,Tambarskjelvar IL,Junior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Junior Menn 96kg,Jakub Karol Kudyba,0,95,98,-101,120,-125,-125,98,120,218,0,Tambarskjelvar IL,Junior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Junior Menn 81kg,Brede Tengel Lesto,0,75,-79,79,100,105,-108,79,105,184,0,Tambarskjelvar IL,Junior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Junior Menn 81kg,Kristian Ege,0,90,-95,-95,105,110,115,90,115,205,0,Vigrestad IK,Junior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Junior Menn 67kg,Lars Erik Jordanger,0,50,-55,-55,65,-70,70,50,70,120,0,Breimsbygda IL,Junior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-18,male - Junior Menn 89kg,Nima Berntsen Lama,0,110,111,115,130,135,-140,115,135,250,0,Tambarskjelvar IL,Junior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 76kg,Kaia Arnøy Høyheim,0,59,-62,-62,77,-80,-80,59,77,136,0,AK Bjørgvin,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 87kg,Lone Kalland,0,75,-78,-78,95,-100,100,75,100,175,0,Tambarskjelvar IL,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 76kg,Tine Rognaldsen Pedersen,0,70,74,77,90,94,100,77,100,177,0,Tambarskjelvar IL,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 76kg,Julia Jordanger Loen,0,80,84,-88,100,104,106,84,106,190,0,Breimsbygda IL,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 71kg,Caroline Røsbø,0,63,66,69,-84,84,88,69,88,157,0,AK Bjørgvin,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 71kg,Ida Johannessen,0,48,51,54,58,61,64,54,64,118,0,AK Bjørgvin,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 76kg,Lilly Småland,0,63,-66,-66,88,92,-95,63,92,155,0,AK Bjørgvin,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 76kg,Maren Grøndahl,0,-65,65,-69,83,-87,-87,65,83,148,0,AK Bjørgvin,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 71kg,Laila Therese K. Bjørnarheim,0,76,79,-81,96,99,101,79,101,180,0,Breimsbygda IL,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,female - Senior Kvinner 81kg,Hanna Kongsvik Vihovde,0,69,-72,-73,79,0,0,69,79,148,0,Haugesund VK,Senior Kvinner,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,male - Senior Menn 89kg,Adrian Henneli,0,113,118,123,140,-145,148,123,148,271,0,AK Bjørgvin,Senior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,male - Senior Menn +109kg,Hans Gunnar Kvadsheim,0,112,116,119,140,145,150,119,150,269,0,Vigrestad IK,Senior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,male - Senior Menn 96kg,Lars Espedal,0,-104,104,-109,126,-131,-131,104,126,230,0,AK Bjørgvin,Senior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,male - Senior Menn +109kg,Sindre K. Nesheim,0,-128,128,135,160,165,-170,135,165,300,0,AK Bjørgvin,Senior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,male - Senior Menn +109kg,Ragnar G. Holme,0,160,165,170,190,200,210,170,210,380,0,Tambarskjelvar IL,Senior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,male - Senior Menn +109kg,Arnes Hrnjic,0,-110,110,-117,140,-147,147,110,147,257,0,AK Bjørgvin,Senior Menn,Tysværtunet
+Tysvær VK Landsdelsmesterskap,2025-01-19,male - Senior Menn 102kg,Maksym Marek Krueger,0,48,55,-60,55,60,-65,55,60,115,0,Tysvær VK,Senior Menn,Tysværtunet

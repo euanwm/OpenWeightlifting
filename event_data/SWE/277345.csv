@@ -1,0 +1,38 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 Vinslöv 2026,2026-02-28,male -60kg,Adam PERSSON,55.15,48.0,52.0,-55.0,60.0,65.0,-68.0,52.0,65.0,117.0,15,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -60kg,August ÅSTRÖM,53.07,43.0,46.0,-50.0,50.0,55.0,-58.0,46.0,55.0,101.0,13,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -60kg,Sebastian persson,51.55,31.0,33.0,35.0,40.0,43.0,45.0,35.0,45.0,80.0,13,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -60kg,Algot NILSSON,46.71,19.0,21.0,23.0,28.0,31.0,-33.0,23.0,31.0,54.0,13,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -60kg,Charlie DAHLMAN,38.09,-21.0,21.0,23.0,28.0,-30.0,30.0,23.0,30.0,53.0,13,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -65kg,Fabian PERSSON,61.75,28.0,30.0,-32.0,38.0,40.0,-42.0,30.0,40.0,70.0,11,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -71kg,Enzo PEDERSEN,66.7,62.0,64.0,66.0,77.0,81.0,84.0,66.0,84.0,150.0,16,C4 KS
+Serie 2 Vinslöv 2026,2026-02-28,male -71kg,Ronald SANDERBERG,70.85,-55.0,55.0,-60.0,70.0,73.0,75.0,55.0,75.0,130.0,75,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -79kg,Nikita PETROV,71.7,-90.0,92.0,96.0,116.0,121.0,124.0,96.0,124.0,220.0,35,Malmö LK
+Serie 2 Vinslöv 2026,2026-02-28,male -79kg,Ensio RAMQUIST,74.45,75.0,80.0,-85.0,98.0,103.0,-106.0,80.0,103.0,183.0,14,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -79kg,Jari TORIKKA,76.8,68.0,75.0,78.0,85.0,95.0,0.0,78.0,95.0,173.0,66,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -88kg,Linus PERSSON,86.25,100.0,-105.0,105.0,140.0,-145.0,0.0,105.0,140.0,245.0,21,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -88kg,Benny PERSSON,82.65,95.0,-100.0,-100.0,-123.0,123.0,-125.0,95.0,123.0,218.0,49,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -88kg,Theo VERKEST,87.85,85.0,90.0,-93.0,118.0,-123.0,123.0,90.0,123.0,213.0,33,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -88kg,Arwid REGNÉR,84.7,46.0,-49.0,-51.0,60.0,65.0,-70.0,46.0,65.0,111.0,13,Malmö LK
+Serie 2 Vinslöv 2026,2026-02-28,male -94kg,Filip NOVEN,90.7,100.0,105.0,110.0,125.0,130.0,-135.0,110.0,130.0,240.0,36,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,male -94kg,Mikael URKOM,93.45,67.0,76.0,-80.0,77.0,86.0,90.0,76.0,90.0,166.0,38,Malmö LK
+Serie 2 Vinslöv 2026,2026-02-28,male -110kg,Oliver PERSSON,103.65,115.0,-120.0,121.0,135.0,-142.0,-142.0,121.0,135.0,256.0,19,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -44kg,Vera DAHLMAN,35.15,19.0,20.0,-21.0,27.0,28.0,-29.0,20.0,28.0,48.0,10,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -53kg,Wilma ARVIDSSON,52.59,60.0,64.0,66.0,79.0,83.0,85.0,66.0,85.0,151.0,14,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -58kg,Hanna SKÄRSTRAND,53.47,57.0,-60.0,60.0,79.0,83.0,-86.0,60.0,83.0,143.0,40,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -58kg,Miranda MALMBERG,57.83,42.0,46.0,49.0,52.0,56.0,-60.0,49.0,56.0,105.0,18,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -58kg,Emma REGNÉR,54.13,33.0,36.0,-40.0,48.0,51.0,55.0,36.0,55.0,91.0,48,Malmö LK
+Serie 2 Vinslöv 2026,2026-02-28,female -58kg,Elise ÅSTRÖM,53.05,28.0,30.0,-33.0,38.0,40.0,-42.0,30.0,40.0,70.0,11,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -63kg,Jennifer GÅRDENHAG,60.6,60.0,64.0,67.0,86.0,90.0,95.0,67.0,95.0,162.0,38,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -63kg,Julia JOHANNESSON,61.8,37.0,40.0,43.0,49.0,53.0,57.0,43.0,57.0,100.0,28,Malmö LK
+Serie 2 Vinslöv 2026,2026-02-28,female -69kg,Lotten DANEMO,68.45,67.0,71.0,75.0,83.0,86.0,90.0,75.0,90.0,165.0,38,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -69kg,Sandra MÅRTENSSON,65.5,56.0,60.0,63.0,83.0,87.0,90.0,63.0,90.0,153.0,43,C4 KS
+Serie 2 Vinslöv 2026,2026-02-28,female -69kg,Maxime MELKIE,66.4,50.0,53.0,56.0,70.0,74.0,78.0,56.0,78.0,134.0,35,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -69kg,Margareta HAMMER,63.7,-55.0,55.0,-58.0,70.0,-74.0,-74.0,55.0,70.0,125.0,38,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -69kg,Martina JOHANSSON RIGNELL,64.15,40.0,42.0,-43.0,60.0,62.0,-65.0,42.0,62.0,104.0,34,C4 KS
+Serie 2 Vinslöv 2026,2026-02-28,female -77kg,Wenche MALMGREN,73.05,65.0,70.0,-75.0,80.0,85.0,90.0,70.0,90.0,160.0,34,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -77kg,Louise WALL,73.6,65.0,-68.0,68.0,84.0,88.0,-90.0,68.0,88.0,156.0,33,Sörby BoIS
+Serie 2 Vinslöv 2026,2026-02-28,female -77kg,Fransisca KERZSCHER SCHWENKE,72.5,55.0,58.0,60.0,70.0,-74.0,-74.0,60.0,70.0,130.0,53,Malmö LK
+Serie 2 Vinslöv 2026,2026-02-28,female -77kg,Sofie LARSSON,76.55,50.0,-53.0,-55.0,65.0,-70.0,73.0,50.0,73.0,123.0,27,Malmö LK
+Serie 2 Vinslöv 2026,2026-02-28,female -77kg,Hilma SVALANDER,73.55,43.0,47.0,50.0,63.0,-67.0,-70.0,50.0,63.0,113.0,26,Malmö LK
+Serie 2 Vinslöv 2026,2026-02-28,female -77kg,Karin BLUME,75.55,43.0,47.0,-50.0,55.0,59.0,-63.0,47.0,59.0,106.0,47,Malmö LK

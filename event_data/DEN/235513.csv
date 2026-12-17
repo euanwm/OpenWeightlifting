@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JVF VETERAN,2002-04-13,male,Preben Krebs,92.0,100.0,0.0,0.0,132.5,0.0,0.0,100.0,132.5,232.5,51,AK Jyden
+JVF VETERAN,2002-04-13,male,Jens Peter Larsen,100.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,36,AK Heros
+JVF VETERAN,2002-04-13,male,Benny Jensen,102.0,92.5,0.0,0.0,127.5,0.0,0.0,92.5,127.5,220.0,37,AK Jyden
+JVF VETERAN,2002-04-13,male,Tom O. Jensen,102.0,95.0,0.0,0.0,120.0,0.0,0.0,95.0,120.0,215.0,42,VK 49
+JVF VETERAN,2002-04-13,male,Steen Krogh Noisen,79.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,47,AK Jyden
+JVF VETERAN,2002-04-13,male,Marco Torma,106.0,92.5,0.0,0.0,115.0,0.0,0.0,92.5,115.0,207.5,41,VK Herkules
+JVF VETERAN,2002-04-13,male,Bo Dokkedal,72.0,77.5,0.0,0.0,95.0,0.0,0.0,77.5,95.0,172.5,52,VK 49
+JVF VETERAN,2002-04-13,male,Kaj Salling,78.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,59,VK Herkules
+JVF VETERAN,2002-04-13,male,Preben Jensen,77.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,44,VK 49
+JVF VETERAN,2002-04-13,male,Henry Myrvang,94.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,63,VK Herkules
+JVF VETERAN,2002-04-13,male,Tommi Jørgensen,82.0,55.0,0.0,0.0,77.5,0.0,0.0,55.0,77.5,132.5,42,AK Jyden
+JVF VETERAN,2002-04-13,male,Roy Kerol,69.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,71,AK Jyden
+JVF VETERAN,2002-04-13,male,Reo Sindberg Pedersen,72.0,47.5,0.0,0.0,55.0,0.0,0.0,47.5,55.0,102.5,70,VK Herkules
+JVF VETERAN,2002-04-13,male,Claus Mikkelsen,86.0,105.0,0.0,0.0,0.0,0.0,0.0,105.0,0.0,0.0,34,VK Herkules
+JVF VETERAN,2002-04-13,male,Lars Andersen,79.0,80.0,0.0,0.0,0.0,0.0,0.0,80.0,0.0,0.0,24,AK Heros

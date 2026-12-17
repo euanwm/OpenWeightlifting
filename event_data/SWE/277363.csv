@@ -1,0 +1,58 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -60kg,Alexander SALENIUS,49.15,-32.0,-35.0,35.0,35.0,40.0,-45.0,35.0,40.0,75.0,12,TK Södertälje Lyftarna
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -65kg,Casey CLAASEN,60.8,81.0,-86.0,-88.0,102.0,107.0,-112.0,81.0,107.0,188.0,36,Become an Athlete SS
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -65kg,Tobias BROMAN,60.15,64.0,-67.0,67.0,80.0,85.0,88.0,67.0,88.0,155.0,19,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -71kg,Jesper ERIKSSON,70.35,90.0,-95.0,95.0,110.0,-120.0,-120.0,95.0,110.0,205.0,36,Hägerstens TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -71kg,Anders HÖRNDAHL,70.7,-72.0,72.0,-74.0,80.0,-83.0,83.0,72.0,83.0,155.0,52,Stockholms AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -71kg,Peter WAHLGREN,70.45,-50.0,50.0,-53.0,65.0,0.0,0.0,50.0,65.0,115.0,70,Stockholms AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -79kg,Martin SVENSSON,78.35,95.0,98.0,100.0,118.0,122.0,126.0,100.0,126.0,226.0,33,Stockholms AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -79kg,Emin ISMAILOV,78.85,85.0,-90.0,92.0,105.0,110.0,-115.0,92.0,110.0,202.0,42,Väsby AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -79kg,Elshad ISMAILOV,77.25,80.0,90.0,-93.0,100.0,110.0,-115.0,90.0,110.0,200.0,41,Väsby AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -79kg,Hans MAGNUSSON,75.7,33.0,35.0,-38.0,47.0,50.0,53.0,35.0,53.0,88.0,81,Vallentuna TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -88kg,Léon PERSSON,85.4,88.0,92.0,95.0,85.0,0.0,0.0,95.0,85.0,180.0,17,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -88kg,August JÖNSSON,79.7,60.0,63.0,65.0,88.0,92.0,95.0,65.0,95.0,160.0,29,Rosenlunds AF
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -88kg,Fredrik AHLSVED,81.95,55.0,-60.0,64.0,70.0,75.0,80.0,64.0,80.0,144.0,30,Spårvägens TLK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -94kg,Samir UPPUGUNDURI,93.75,100.0,-107.0,-107.0,110.0,116.0,-121.0,100.0,116.0,216.0,33,Become an Athlete SS
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -94kg,Karl ASP,88.55,-60.0,63.0,-68.0,80.0,85.0,-90.0,63.0,85.0,148.0,54,Rosenlunds AF
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -94kg,Alexander VAHLQUIST,89.85,55.0,58.0,61.0,75.0,80.0,85.0,61.0,85.0,146.0,17,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -94kg,Axel BALKE,92.4,55.0,-58.0,-61.0,65.0,-70.0,-72.0,55.0,65.0,120.0,63,TK Södertälje Lyftarna
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -94kg,Miles VAHLQUIST,88.45,45.0,48.0,50.0,53.0,-55.0,56.0,50.0,56.0,106.0,14,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male -110kg,Henrik DAGMALM,98.35,82.0,83.0,86.0,105.0,110.0,-114.0,86.0,110.0,196.0,51,Nordic AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,male +110kg,Johan ISRAELSSON,115.85,85.0,90.0,-95.0,115.0,122.0,126.0,90.0,126.0,216.0,27,Become an Athlete SS
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -48kg,Vera BRICE-NICOLSON,44.35,42.0,-45.0,46.0,51.0,54.0,55.0,46.0,55.0,101.0,37,Rosenlunds AF
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -53kg,Azjargal JARGALSAIKHAN,52.55,55.0,57.0,59.0,69.0,-71.0,71.0,59.0,71.0,130.0,18,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -58kg,Emma SKÖLD,57.35,60.0,63.0,66.0,78.0,82.0,-84.0,66.0,82.0,148.0,31,Nordic AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -58kg,Izabella JENNEHOLM,55.3,55.0,-58.0,-59.0,68.0,72.0,75.0,55.0,75.0,130.0,34,Nordic AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -58kg,Ankita KANJILAL,57.1,-52.0,55.0,58.0,72.0,-82.0,-82.0,58.0,72.0,130.0,31,Become an Athlete SS
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -58kg,Anna-lena WEJDERMAN,56.6,44.0,47.0,50.0,55.0,59.0,62.0,50.0,62.0,112.0,43,Become an Athlete SS
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -58kg,Elin JUNSJÖ BJÄRKSTEDT,56.5,48.0,-50.0,51.0,57.0,59.0,-62.0,51.0,59.0,110.0,48,Lagrets Lyftare AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -58kg,Adelé PERSSON,56.7,35.0,38.0,-41.0,45.0,49.0,52.0,38.0,52.0,90.0,13,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -58kg,Elvina STOLT,55.6,33.0,35.0,-38.0,48.0,50.0,52.0,35.0,52.0,87.0,15,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -58kg,Claricha NAKAWOYA,55.3,32.0,-36.0,-36.0,40.0,-45.0,-46.0,32.0,40.0,72.0,15,TK Södertälje Lyftarna
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -63kg,Kitty THAI,61.1,67.0,70.0,73.0,90.0,94.0,-98.0,73.0,94.0,167.0,27,Rosenlunds AF
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -63kg,Cecilia LANDGREN,59.8,63.0,66.0,69.0,83.0,86.0,90.0,69.0,90.0,159.0,38,Stockholms AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -63kg,Anna IVARSON,62.0,-50.0,51.0,53.0,70.0,73.0,75.0,53.0,75.0,128.0,32,Nordic AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -63kg,Nadezda ERSHOVA,62.15,38.0,40.0,42.0,50.0,53.0,56.0,42.0,56.0,98.0,46,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -63kg,Ulrika EMEGÅRD,61.1,38.0,40.0,43.0,50.0,-52.0,52.0,43.0,52.0,95.0,49,Birka AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -63kg,Malin JAKOBSSON,58.35,50.0,52.0,54.0,0.0,0.0,0.0,54.0,0.0,0.0,40,Lagrets Lyftare AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -69kg,Sara LUNDBERG,65.55,63.0,-66.0,-67.0,80.0,82.0,85.0,63.0,85.0,148.0,39,Lagrets Lyftare AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -69kg,Ronica MARKÉ,68.8,58.0,61.0,-64.0,73.0,77.0,-80.0,61.0,77.0,138.0,29,Nordic AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -69kg,Alexandra ARONSSON,65.35,50.0,52.0,54.0,68.0,-71.0,71.0,54.0,71.0,125.0,49,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -69kg,Sara ELFSTRAND,67.2,52.0,55.0,-58.0,66.0,69.0,-73.0,55.0,69.0,124.0,35,Lagrets Lyftare AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -69kg,Anna MARAND,67.2,43.0,-45.0,-46.0,55.0,57.0,-60.0,43.0,57.0,100.0,46,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -69kg,Lisa JOHANSSON,66.8,35.0,38.0,-41.0,47.0,52.0,-55.0,38.0,52.0,90.0,54,Lagrets Lyftare AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -77kg,Kristin SÖDERBERG,74.2,68.0,72.0,-75.0,95.0,-100.0,-105.0,72.0,95.0,167.0,33,Spårvägens TLK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -77kg,Mathilda PIIRAINEN,73.05,48.0,52.0,56.0,70.0,-75.0,75.0,56.0,75.0,131.0,30,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -77kg,Elin BOSTRÖM,73.45,52.0,-56.0,58.0,65.0,-70.0,70.0,58.0,70.0,128.0,29,Väsby AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -77kg,Klara HÖVIK,71.65,42.0,44.0,46.0,55.0,58.0,-60.0,46.0,58.0,104.0,15,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -77kg,Jenny ATMER,72.6,43.0,44.0,-46.0,56.0,58.0,60.0,44.0,60.0,104.0,48,Nordic AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -77kg,Helena SÄLLSTRÖM,75.65,-45.0,45.0,-47.0,52.0,54.0,55.0,45.0,55.0,100.0,39,Rosenlunds AF
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -77kg,Anna LINDESTEN,71.45,34.0,36.0,-38.0,47.0,49.0,51.0,36.0,51.0,87.0,36,Rosenlunds AF
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -86kg,Anna RITZLER,77.75,74.0,77.0,80.0,88.0,92.0,100.0,80.0,100.0,180.0,24,Sundbybergs TK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -86kg,Pia ALIFE,77.45,73.0,76.0,79.0,87.0,-90.0,91.0,79.0,91.0,170.0,38,Spårvägens TLK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -86kg,Matilda LINDBERG,78.65,65.0,-70.0,-70.0,85.0,-90.0,-90.0,65.0,85.0,150.0,32,Väsby AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female -86kg,Frida VESTLUND,83.4,52.0,54.0,56.0,68.0,71.0,75.0,56.0,75.0,131.0,38,Birka AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female +86kg,Lisa NYQVIST,90.85,55.0,-58.0,58.0,67.0,-70.0,-70.0,58.0,67.0,125.0,40,Become an Athlete SS
+Stockholms TF DM Sundbyberg DM,2026-03-28,female +86kg,Maria OLEBARK,100.45,37.0,-40.0,-40.0,50.0,55.0,60.0,37.0,60.0,97.0,39,Väsby AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female +86kg,Emma ENGDAHL,150.15,33.0,35.0,-37.0,45.0,48.0,-51.0,35.0,48.0,83.0,36,Väsby AK
+Stockholms TF DM Sundbyberg DM,2026-03-28,female +86kg,Sabina SCHILLER,100.8,42.0,45.0,-48.0,-70.0,-70.0,-70.0,45.0,0.0,0.0,44,Väsby AK

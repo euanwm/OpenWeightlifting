@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+MEFOB,2026-05-02,male férfi 65 kg,Rácz Gergő,64.6,-83.0,-83.0,83.0,100.0,108.0,-113.0,83.0,108.0,191.0,23,ZTE Súlyemelő Klub,Felnőtt
+MEFOB,2026-05-02,male férfi 65 kg,Csikós Máté Márton,64.8,55.0,60.0,-65.0,75.0,-80.0,80.0,60.0,80.0,140.0,28,Műegyetemi Atlétikai és Football Club,Felnőtt
+MEFOB,2026-05-02,male férfi 71 kg,Molnár Dénes,67.55,50.0,55.0,-57.0,57.0,62.0,65.0,55.0,65.0,120.0,21,Budafoki Küzdősport Egyesület,Felnőtt
+MEFOB,2026-05-02,male férfi 79 kg,Újvári Lajos,79.0,131.0,-136.0,-138.0,150.0,160.0,-170.0,131.0,160.0,291.0,22,Testvériség-Újpalota SE,Felnőtt
+MEFOB,2026-05-02,male férfi 79 kg,Fenyő Dániel,79.0,96.0,101.0,106.0,120.0,128.0,135.0,106.0,135.0,241.0,23,Tamási Koppány Sportegyesület,Felnőtt
+MEFOB,2026-05-02,male férfi 79 kg,Pungor Péter Mihály,76.1,95.0,100.0,-103.0,120.0,125.0,130.0,100.0,130.0,230.0,23,Körmend Impulzus Sport Egyesület,Felnőtt
+MEFOB,2026-05-02,male férfi 79 kg,Ligeti Levente Bendegúz,79.0,50.0,55.0,60.0,70.0,80.0,85.0,60.0,85.0,145.0,21,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+MEFOB,2026-05-02,male férfi 88 kg,Nagy Noel,82.0,114.0,120.0,125.0,141.0,150.0,-168.0,125.0,150.0,275.0,28,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Felnőtt
+MEFOB,2026-05-02,male férfi 88 kg,Stavarsz Ádám,87.45,120.0,125.0,-0.0,140.0,-0.0,-0.0,125.0,140.0,265.0,21,Tatabányai Sport Club,Felnőtt
+MEFOB,2026-05-02,male férfi 88 kg,Nemes András,85.0,90.0,95.0,100.0,122.0,128.0,130.0,100.0,130.0,230.0,34,Nememberek Erőemelő és Rekreációs Sportegyesület,Felnőtt
+MEFOB,2026-05-02,male férfi 88 kg,Borsos Borisz Boldizsár,82.85,95.0,100.0,-103.0,125.0,-129.0,129.0,100.0,129.0,229.0,20,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Junior
+MEFOB,2026-05-02,male férfi 88 kg,Simon Viktor,81.05,78.0,82.0,86.0,95.0,-98.0,-102.0,86.0,95.0,181.0,22,ZTE Súlyemelő Klub,Felnőtt
+MEFOB,2026-05-02,male férfi 94 kg,Iffy Attila László,88.1,95.0,100.0,105.0,120.0,125.0,130.0,105.0,130.0,235.0,25,Műegyetemi Atlétikai és Football Club,Felnőtt
+MEFOB,2026-05-02,male férfi 94 kg,Békési Barnabás Ákos,92.0,100.0,107.0,-112.0,-120.0,120.0,-135.0,107.0,120.0,227.0,24,Testvériség-Újpalota SE,Felnőtt
+MEFOB,2026-05-02,male férfi 94 kg,Balog Ádám Bence,90.4,80.0,85.0,88.0,111.0,-0.0,-0.0,88.0,111.0,199.0,25,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Felnőtt
+MEFOB,2026-05-02,male férfi 110 kg,Antal Botond,95.2,113.0,118.0,122.0,143.0,148.0,152.0,122.0,152.0,274.0,22,Pécsi Súlyemelő Egyesület,Felnőtt
+MEFOB,2026-05-02,male férfi 110 kg,Prohászka Kristóf,101.4,113.0,118.0,121.0,141.0,147.0,152.0,121.0,152.0,273.0,32,Téglásért Sportegyesület,Felnőtt
+MEFOB,2026-05-02,male férfi 110 kg,Lestyán-Goda János,99.9,60.0,65.0,70.0,75.0,83.0,90.0,70.0,90.0,160.0,20,Európa 2024 Ifjúsági és Kulturális Sportegyesület,Junior
+MEFOB,2026-05-02,male férfi + 110 kg,Kovács Ábel Barnabás,139.0,115.0,120.0,125.0,140.0,145.0,-150.0,125.0,145.0,270.0,21,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Felnőtt
+MEFOB,2026-05-02,male férfi + 110 kg,Molnár Gábor,131.4,-85.0,85.0,90.0,110.0,115.0,118.0,90.0,118.0,208.0,25,Műegyetemi Atlétikai és Football Club,Felnőtt
+MEFOB,2026-05-02,female női 48 kg,Tóth Léna Gréta,35.6,23.0,25.0,27.0,30.0,32.0,-0.0,27.0,32.0,59.0,20,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+MEFOB,2026-05-02,female női 53 kg,Pósa Tamara Alexa,49.7,50.0,-55.0,55.0,65.0,70.0,75.0,55.0,75.0,130.0,23,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Felnőtt
+MEFOB,2026-05-02,female női 58 kg,Kecskés Karina,54.5,60.0,65.0,-68.0,80.0,85.0,-0.0,65.0,85.0,150.0,21,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Felnőtt
+MEFOB,2026-05-02,female női 58 kg,Nagy Korina,54.25,33.0,-38.0,38.0,45.0,51.0,-55.0,38.0,51.0,89.0,19,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Junior
+MEFOB,2026-05-02,female női 63 kg,Bakti Katalin Regina,62.3,55.0,60.0,-63.0,75.0,80.0,83.0,60.0,83.0,143.0,23,Testvériség-Újpalota SE,Felnőtt
+MEFOB,2026-05-02,female női 63 kg,Trasszer Vivien,62.95,47.0,-50.0,-50.0,58.0,61.0,-63.0,47.0,61.0,108.0,22,Pécsi Súlyemelő Egyesület,Felnőtt
+MEFOB,2026-05-02,female női 63 kg,Herold Miíra Gabriella,61.7,-45.0,-45.0,45.0,58.0,-64.0,-64.0,45.0,58.0,103.0,22,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+MEFOB,2026-05-02,female női 69 kg,Molnár Kinga,68.85,55.0,57.0,60.0,75.0,80.0,-82.0,60.0,80.0,140.0,21,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+MEFOB,2026-05-02,female női 69 kg,Buruzs Réka Jázmin,67.6,-55.0,57.0,-60.0,65.0,-68.0,-68.0,57.0,65.0,122.0,23,Győri Atlétikai Club – II. kerület Dózsa,Felnőtt
+MEFOB,2026-05-02,female női 77 kg,Fábián Léna,76.4,73.0,77.0,-80.0,93.0,98.0,-102.0,77.0,98.0,175.0,20,Szerencs Város Sportegyesülete,Junior
+MEFOB,2026-05-02,female női 77 kg,Nyíri Dóra Petra,71.7,-55.0,55.0,57.0,63.0,66.0,-70.0,57.0,66.0,123.0,29,Pécsi Súlyemelő Egyesület,Felnőtt
+MEFOB,2026-05-02,female női 77 kg,Magát Csilla,71.3,45.0,49.0,52.0,62.0,65.0,67.0,52.0,67.0,119.0,24,Testvériség-Újpalota SE,Felnőtt
+MEFOB,2026-05-02,female női 86 kg,Boros Viktória,85.7,-80.0,80.0,84.0,100.0,105.0,110.0,84.0,110.0,194.0,25,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+MEFOB,2026-05-02,female női + 86 kg,Juhász Anna Csilla,87.5,70.0,74.0,77.0,80.0,84.0,87.0,77.0,87.0,164.0,30,Nememberek Erőemelő és Rekreációs Sportegyesület,Felnőtt
+MEFOB,2026-05-02,female női + 86 kg,Gyürüs Barbara,127.75,62.0,66.0,-68.0,80.0,84.0,-0.0,66.0,84.0,150.0,28,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+MEFOB,2026-05-02,female női + 86 kg,Kántor Viktória,89.25,27.0,30.0,-33.0,35.0,40.0,43.0,30.0,43.0,73.0,21,Budafoki Küzdősport Egyesület,Felnőtt

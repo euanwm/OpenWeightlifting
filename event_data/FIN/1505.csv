@@ -1,0 +1,9 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Sarjakilpailu,2020-02-08,female 55,Mukkala Kirsi-Marja,52.5,66.0,0,0,75.0,0,0,66.0,75.0,141.0,21,RoRe,kv
+Sarjakilpailu,2020-02-08,female 59,Leppiaho Ronja,58.1,75.0,0,0,90.0,0,0,75.0,90.0,165.0,20,RoRe,kv
+Sarjakilpailu,2020-02-08,female 59,Tyvitalo Jenni,55.3,54.0,0,0,70.0,0,0,54.0,70.0,124.0,34,RoRe,kv
+Sarjakilpailu,2020-02-08,female 71,Moisanen Heidi,69.8,71.0,0,0,87.0,0,0,71.0,87.0,158.0,25,RoRe,kv
+Sarjakilpailu,2020-02-08,male 89,Vierelä Pasi,85.3,80.0,0,0,113.0,0,0,80.0,113.0,193.0,41,RoRe,kv
+Sarjakilpailu,2020-02-08,male 89,Peltokangas Antti,82.7,0.0,0,0,0.0,0,0,0.0,0.0,0.0,25,RoRe,kv
+Sarjakilpailu,2020-02-08,male 109,Ylisoini Jukka,107.4,100.0,0,0,145.0,0,0,100.0,145.0,245.0,17,RoRe,kv
+Sarjakilpailu,2020-02-08,male 109+,Kuoksa Petteri,120.5,105.0,0,0,140.0,0,0,105.0,140.0,245.0,28,RoRe,kv

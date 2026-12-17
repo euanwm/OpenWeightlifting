@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+TAK:n pk-/jv-kilpailu,2020-03-12,female 55,Rinne Susanna,53.0,28.0,0,0,38.0,0,0,28.0,38.0,66.0,46,TAK,pk
+TAK:n pk-/jv-kilpailu,2020-03-12,female 71,Kangasluoma Wilma,64.8,35.0,0,0,46.0,0,0,35.0,46.0,81.0,22,TAK,pk
+TAK:n pk-/jv-kilpailu,2020-03-12,female 76,Eliander Lotta,76.0,64.0,0,0,83.0,0,0,64.0,83.0,147.0,35,TAK,pk
+TAK:n pk-/jv-kilpailu,2020-03-12,male 55,Suomalainen Ville,33.7,17.0,0,0,21.0,0,0,17.0,21.0,38.0,13,TAK,jv

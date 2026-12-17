@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner,Alexandra Pulcina,64,55,-58,-58,73,76,-79,55,76,131
-AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner,Camilla Bruås-Heum,997,-58,58,62,-72,72,-76,62,72,134
-AK Bjørgvin Seriestevne,2023-02-01,female - Ungdom Kvinner,Eline Mundal Melle,59,45,48,50,54,58,60,50,60,110
-AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner,Emilie Hjønnevåg Markhus,71,50,-55,55,60,65,72,55,72,127
-AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner,Hilde Meinert Odland,71,55,-58,-58,-75,-75,-75,55,0.0,0.0
-AK Bjørgvin Seriestevne,2023-02-01,male - Ungdom Menn,Nikolai K. Aadland,81,85,-89,89,100,105,-108,89,105,194
-AK Bjørgvin Seriestevne,2023-02-01,male - Senior Menn,Simen Vik,81,80,-85,85,102,-106,106,85,106,191
-AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner,Sofie Solli Løseth,64,59,63,-66,70,75,-81,63,75,138
-AK Bjørgvin Seriestevne,2023-02-01,male - Senior Menn,Sindre K. Nesheim,102,95,100,103,127,132,-137,103,132,235
-AK Bjørgvin Seriestevne,2023-02-01,female - Veteran Kvinner over 40,Ingeborg Endresen,87,62,-66,-66,75,-79,-82,62,75,137
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner 64kg,Alexandra Pulcina,0,55,-58,-58,73,76,-79,55,76,131,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner +87kg,Camilla Bruås-Heum,0,-58,58,62,-72,72,-76,62,72,134,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,female - Ungdom Kvinner 59kg,Eline Mundal Melle,0,45,48,50,54,58,60,50,60,110,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner 71kg,Emilie Hjønnevåg Markhus,0,50,-55,55,60,65,72,55,72,127,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner 71kg,Hilde Meinert Odland,0,55,-58,-58,-75,-75,-75,55,0.0,0.0,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,female - Senior Kvinner 64kg,Sofie Solli Løseth,0,59,63,-66,70,75,-81,63,75,138,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,male - Senior Menn 102kg,Sindre K. Nesheim,0,95,100,103,127,132,-137,103,132,235,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,62,-66,-66,75,-79,-82,62,75,137,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,male - Ungdom Menn 81kg,Nikolai K. Aadland,0,85,-89,89,100,105,-108,89,105,194,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-01,male - Senior Menn 81kg,Simen Vik,0,80,-85,85,102,-106,106,85,106,191,0,AK Bjørgvin,Senior Menn,Bergenshallen

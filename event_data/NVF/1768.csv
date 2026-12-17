@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Nasjonalt stevne,2024-12-12,male - Veteran Menn over 60,Bjørnar Olsen,81,87,90,-92,108,112,-116,90,112,202
-Grenland AK Nasjonalt stevne,2024-12-12,female - Senior Kvinner,Fride Olsen Mork,81,63,67,-70,80,84,87,67,87,154
-Grenland AK Nasjonalt stevne,2024-12-12,female - Ungdom Kvinner,Ingvild Holm,59,45,48,-51,56,60,63,48,63,111
-Grenland AK Nasjonalt stevne,2024-12-12,female - Senior Kvinner,Kjersti Skarvang Olsen,71,54,58,60,65,70,73,60,73,133
-Grenland AK Nasjonalt stevne,2024-12-12,male - Veteran Menn over 35,Szymon Aleksander Korzeniowski,102,60,67,72,80,90,-100,72,90,162
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Nasjonalt stevne,2024-12-12,female - Senior Kvinner 81kg,Fride Olsen Mork,0,63,67,-70,80,84,87,67,87,154,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Nasjonalt stevne,2024-12-12,female - Ungdom Kvinner 59kg,Ingvild Holm,0,45,48,-51,56,60,63,48,63,111,0,Grenland AK,Ungdom Kvinner,Porsgrunn
+Grenland AK Nasjonalt stevne,2024-12-12,female - Senior Kvinner 71kg,Kjersti Skarvang Olsen,0,54,58,60,65,70,73,60,73,133,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Nasjonalt stevne,2024-12-12,male - Veteran Menn over 35 102kg,Szymon Aleksander Korzeniowski,0,60,67,72,80,90,-100,72,90,162,0,Grenland AK,Veteran Menn over 35,Porsgrunn
+Grenland AK Nasjonalt stevne,2024-12-12,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,87,90,-92,108,112,-116,90,112,202,0,Grenland AK,Veteran Menn over 60,Porsgrunn

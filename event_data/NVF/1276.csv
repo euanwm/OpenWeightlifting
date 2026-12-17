@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2024-10-31,female - Veteran Kvinner over 50,Else-Karin R. Aas,87,26,28,30,32,36,-38,30,36,66
-T&IL National Seriestevne,2024-10-31,male - Ungdom Menn,John Martin Torres Eriksen,89,40,44,-47,52,56,60,44,60,104
-T&IL National Seriestevne,2024-10-31,male - Ungdom Menn,Julian Cao,73,40,43,45,50,55,58,45,58,103
-T&IL National Seriestevne,2024-10-31,male - Veteran Menn over 50,Roy Arne Bysveen,67,45,50,52,60,65,-70,52,65,117
-T&IL National Seriestevne,2024-10-31,male - Senior Menn,Steinar A. Aas,999,80,87,90,115,120,124,90,124,214
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2024-10-31,female - Veteran Kvinner over 50 87kg,Else-Karin R. Aas,0,26,28,30,32,36,-38,30,36,66,0,T&IL National,Veteran Kvinner over 50,Kulås alarmplass
+T&IL National Seriestevne,2024-10-31,male - Ungdom Menn 89kg,John Martin Torres Eriksen,0,40,44,-47,52,56,60,44,60,104,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Seriestevne,2024-10-31,male - Ungdom Menn 73kg,Julian Cao,0,40,43,45,50,55,58,45,58,103,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Seriestevne,2024-10-31,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,45,50,52,60,65,-70,52,65,117,0,T&IL National,Veteran Menn over 50,Kulås alarmplass
+T&IL National Seriestevne,2024-10-31,male - Senior Menn +109kg,Steinar A. Aas,0,80,87,90,115,120,124,90,124,214,0,T&IL National,Senior Menn,Kulås alarmplass

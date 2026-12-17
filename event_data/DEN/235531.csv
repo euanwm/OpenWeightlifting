@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+ÅLHOLM CUP,2002-09-14,male,Markus P Hansen,94.0,100.0,0.0,0.0,122.5,0.0,0.0,100.0,122.5,222.5,14,Bagsværd VK
+ÅLHOLM CUP,2002-09-14,male,Svend Pedersen,58.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,18,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Henrik Jensen,62.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,18,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Asger L. Christoffersen,82.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,17,Ringsted IF
+ÅLHOLM CUP,2002-09-14,male,Casper Andersen,153.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,17,AK Atlas
+ÅLHOLM CUP,2002-09-14,male,Mark Lessel Nielsen,48.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,14,IK 99
+ÅLHOLM CUP,2002-09-14,male,Nicolai Jørgensen,47.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,14,AK Atlas
+ÅLHOLM CUP,2002-09-14,male,Thomas Christensen,64.0,62.5,0.0,0.0,70.0,0.0,0.0,62.5,70.0,132.5,14,Bagsværd VK
+ÅLHOLM CUP,2002-09-14,male,Jakob Ege Sørensen,67.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,13,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Jacob Larsen,68.0,62.5,0.0,0.0,72.5,0.0,0.0,62.5,72.5,135.0,15,Ringsted IF
+ÅLHOLM CUP,2002-09-14,male,Rasmus Cramer,41.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,11,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Nicolai Grue Nymark,60.0,52.5,0.0,0.0,67.5,0.0,0.0,52.5,67.5,120.0,14,AK Jyden
+ÅLHOLM CUP,2002-09-14,male,Kennie Dahlmann,43.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,13,Ringsted IF
+ÅLHOLM CUP,2002-09-14,male,Erik Lau Kelner,74.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,16,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Karsten Bastberg,58.0,45.0,0.0,0.0,62.5,0.0,0.0,45.0,62.5,107.5,13,AK Viking
+ÅLHOLM CUP,2002-09-14,male,Kevin Simonsen,81.0,57.5,0.0,0.0,72.5,0.0,0.0,57.5,72.5,130.0,14,AK Viking
+ÅLHOLM CUP,2002-09-14,male,Bjørn Peters,59.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,14,AK Jyden
+ÅLHOLM CUP,2002-09-14,male,Casper Rønhof,87.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,13,AK Viking
+ÅLHOLM CUP,2002-09-14,male,Jerry Andersen,50.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,15,AK Viking
+ÅLHOLM CUP,2002-09-14,male,Jon Pedersen,65.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,14,Ringsted IF
+ÅLHOLM CUP,2002-09-14,male,Tobias Petersen,41.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,12,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Lasse Lessel Larsen,40.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,12,IK 99
+ÅLHOLM CUP,2002-09-14,male,Antonio Olivera,63.0,37.5,0.0,0.0,55.0,0.0,0.0,37.5,55.0,92.5,14,IK 99
+ÅLHOLM CUP,2002-09-14,male,Simon Hansen,47.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,13,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Daniel Metzler,61.0,37.5,0.0,0.0,42.5,0.0,0.0,37.5,42.5,80.0,13,AK Viking
+ÅLHOLM CUP,2002-09-14,male,Frederik Bendix Jensen,65.0,37.5,0.0,0.0,45.0,0.0,0.0,37.5,45.0,82.5,14,Bagsværd VK
+ÅLHOLM CUP,2002-09-14,male,Lass Esbensen,72.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,13,AK Jyden
+ÅLHOLM CUP,2002-09-14,male,Stefan Lykke,39.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,12,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Jonas Glad,41.0,25.0,0.0,0.0,30.0,0.0,0.0,25.0,30.0,55.0,11,AK Viking
+ÅLHOLM CUP,2002-09-14,male,Rune Broby Madsen,78.0,37.5,0.0,0.0,45.0,0.0,0.0,37.5,45.0,82.5,14,Bagsværd VK
+ÅLHOLM CUP,2002-09-14,male,Ramin Alam,73.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,11,Ålholm IF
+ÅLHOLM CUP,2002-09-14,male,Michael Nyborg,75.0,22.5,0.0,0.0,27.5,0.0,0.0,22.5,27.5,50.0,10,AK Jyden
+ÅLHOLM CUP,2002-09-14,male,Carsten Nyborg,69.0,20.0,0.0,0.0,22.5,0.0,0.0,20.0,22.5,42.5,12,AK Jyden

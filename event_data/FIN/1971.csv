@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Jäsentenvälinen kilpailu (HWJ),2022-05-10,male 55,Kilpiäinen Joosua,32.5,18.0,0,0,23.0,0,0,18.0,23.0,41.0,11,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2022-05-10,male 61,Puurunen Eemeli,55.7,25.0,0,0,33.0,0,0,25.0,33.0,58.0,12,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2022-05-10,male 73,Näreranta Henrik,71.1,33.0,0,0,45.0,0,0,33.0,45.0,78.0,15,HWJ,jv

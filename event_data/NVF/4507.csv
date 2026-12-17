@@ -1,5 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2025-04-29,male - Ungdom Menn,Troy Aleksander Paulsen,49,17,18,19,19,22,24,19,24,43
-Larvik AK Seriestevne,2025-04-29,male - Ungdom Menn,Leo-Alander Fjelløve,55,22,24,-26,25,29,32,24,32,56
-Larvik AK Seriestevne,2025-04-29,male - Ungdom Menn,Jacob T. Sverdrup,61,47,-50,50,57,60,62,50,62,112
-Larvik AK Seriestevne,2025-04-29,male - Veteran Menn over 45,Kent Raymond Fjelløve,999,43,45,50,60,65,68,50,68,118
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2025-04-29,male - Ungdom Menn 61kg,Jacob T. Sverdrup,0,47,-50,50,57,60,62,50,62,112,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2025-04-29,male - Veteran Menn over 45 +109kg,Kent Raymond Fjelløve,0,43,45,50,60,65,68,50,68,118,0,Larvik AK,Veteran Menn over 45,Stavernhallen
+Larvik AK Seriestevne,2025-04-29,male - Ungdom Menn 49kg,Troy Aleksander Paulsen,0,17,18,19,19,22,24,19,24,43,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2025-04-29,male - Ungdom Menn 55kg,Leo-Alander Fjelløve,0,22,24,-26,25,29,32,24,32,56,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2025-04-30,female - Junior Kvinner 71kg,Linn Christina Larssen,0,48,51,53,65,70,0,53,70,123,0,Larvik AK,Junior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2025-04-30,female - Senior Kvinner 76kg,Karoline Aadne,0,-75,75,78,85,90,93,78,93,171,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2025-04-30,male - Junior Menn 89kg,Ulrik Lie-Haugen,0,85,90,-95,105,110,115,90,115,205,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Seriestevne,2025-04-30,male - Junior Menn 109kg,William A. Christiansen,0,90,95,98,-110,115,120,98,120,218,0,Larvik AK,Junior Menn,Stavernhallen

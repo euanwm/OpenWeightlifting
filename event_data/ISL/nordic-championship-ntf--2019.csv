@@ -1,0 +1,65 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship (NTF),2019-10-12,female 55 kg,Sarah Hovden Övsthus,54.54,79.0,82.0,-84.0,98.0,-101.0,-102.0,82.0,98.0,180.0,25,NOR,S
+Nordic Championship (NTF),2019-10-12,female 55 kg,Sandra Högfel Jensen,54.69,-72.0,72.0,74.0,85.0,90.0,-94.0,74.0,90.0,164.0,25,DEN,S
+Nordic Championship (NTF),2019-10-12,female 55 kg,Tiril Boge,54.41,-65.0,65.0,-69.0,76.0,78.0,81.0,65.0,81.0,146.0,19,NOR,U20
+Nordic Championship (NTF),2019-10-12,female 55 kg,Anna Niemelä,51.93,61.0,64.0,-66.0,72.0,76.0,-78.0,64.0,76.0,140.0,29,FIN,S
+Nordic Championship (NTF),2019-10-12,female 55 kg,Emilia Vihantola,54.82,-70.0,-70.0,-70.0,0.0,0.0,0.0,0.0,0.0,0.0,34,FIN,S
+Nordic Championship (NTF),2019-10-12,female 59 kg,Sol Anette Waaler,58.7,81.0,-84.0,-84.0,103.0,-105.0,-106.0,81.0,103.0,184.0,27,NOR,S
+Nordic Championship (NTF),2019-10-12,female 59 kg,Þuríður Erla Helgadóttir,58.85,76.0,79.0,-82.0,99.0,103.0,-106.0,79.0,103.0,182.0,28,ICE,S
+Nordic Championship (NTF),2019-10-12,female 59 kg,Rebekka Tao Jacobsen,56.22,76.0,78.0,-79.0,99.0,102.0,-104.0,78.0,102.0,180.0,23,NOR,U23
+Nordic Championship (NTF),2019-10-12,female 59 kg,Katrine Bruhn,56.25,-75.0,-76.0,76.0,96.0,100.0,-105.0,76.0,100.0,176.0,28,DEN,S
+Nordic Championship (NTF),2019-10-12,female 59 kg,Donna Berglund,58.81,-68.0,68.0,-71.0,90.0,-94.0,-94.0,68.0,90.0,158.0,22,SWE,U23
+Nordic Championship (NTF),2019-10-12,female 59 kg,Eveliina Laine,58.77,65.0,-69.0,-69.0,-83.0,85.0,-90.0,65.0,85.0,150.0,28,FIN,S
+Nordic Championship (NTF),2019-10-12,female 59 kg,Amalie Lövind,58.51,-77.0,-77.0,-777.0,0.0,0.0,0.0,0.0,0.0,0.0,25,DEN,S
+Nordic Championship (NTF),2019-10-12,female 64 kg,Amanda Poulsen,61.95,81.0,84.0,87.0,99.0,-103.0,103.0,87.0,103.0,190.0,27,DEN,S
+Nordic Championship (NTF),2019-10-12,female 64 kg,Jenny Adolfsson,62.18,79.0,82.0,-85.0,97.0,-101.0,101.0,82.0,101.0,183.0,37,SWE,M35
+Nordic Championship (NTF),2019-10-12,female 64 kg,Maria Grythe,63.59,-77.0,77.0,-82.0,97.0,100.0,103.0,77.0,103.0,180.0,35,NOR,M35
+Nordic Championship (NTF),2019-10-12,female 64 kg,Mille Sögaard,62.24,73.0,76.0,-79.0,-94.0,95.0,-100.0,76.0,95.0,171.0,25,DEN,S
+Nordic Championship (NTF),2019-10-12,female 64 kg,Lena Amalie Richter,63.34,69.0,72.0,75.0,92.0,-97.0,-97.0,75.0,92.0,167.0,24,NOR,S
+Nordic Championship (NTF),2019-10-12,female 64 kg,Amalía Ósk Sigurðardóttir,62.64,68.0,73.0,-76.0,85.0,90.0,93.0,73.0,93.0,166.0,22,ICE,U23
+Nordic Championship (NTF),2019-10-12,female 64 kg,Essi Koskinen,62.34,71.0,-73.0,-73.0,-91.0,91.0,-93.0,71.0,91.0,162.0,30,FIN,S
+Nordic Championship (NTF),2019-10-12,female 64 kg,Tytti Parjanen,63.21,68.0,-71.0,-71.0,-85.0,85.0,-88.0,68.0,85.0,153.0,34,FIN,S
+Nordic Championship (NTF),2019-10-12,female 64 kg,Inga Arna Aradóttir,62.18,-75.0,75.0,-78.0,-85.0,-85.0,-85.0,75.0,0.0,0.0,24,ICE,S
+Nordic Championship (NTF),2019-10-12,female 71 kg,Ida Akerlund,70.66,83.0,86.0,89.0,103.0,-110.0,-111.0,89.0,103.0,192.0,26,SWE,S
+Nordic Championship (NTF),2019-10-12,female 71 kg,Melissa Schanche,70.87,-86.0,86.0,-90.0,-100.0,100.0,103.0,86.0,103.0,189.0,30,NOR,S
+Nordic Championship (NTF),2019-10-12,female 71 kg,Marit Årdalsbakke,64.67,85.0,88.0,-90.0,100.0,-104.0,-104.0,88.0,100.0,188.0,27,NOR,S
+Nordic Championship (NTF),2019-10-12,female 71 kg,Nanna Vigild,68.92,75.0,78.0,81.0,95.0,98.0,-101.0,81.0,98.0,179.0,25,DEN,S
+Nordic Championship (NTF),2019-10-12,female 71 kg,Mette Pedersen,70.9,-80.0,80.0,-84.0,93.0,-97.0,98.0,80.0,98.0,178.0,26,DEN,S
+Nordic Championship (NTF),2019-10-12,female 71 kg,Nelli Nurmi,68.23,75.0,-78.0,78.0,93.0,97.0,-100.0,78.0,97.0,175.0,26,FIN,S
+Nordic Championship (NTF),2019-10-12,female 71 kg,Birta Líf Þórarinsdóttir,70.06,74.0,78.0,-81.0,93.0,-97.0,-98.0,78.0,93.0,171.0,17,ICE,U17
+Nordic Championship (NTF),2019-10-12,female 76 kg,Patricia Strenius,75.63,98.0,103.0,105.0,127.0,133.0,0.0,105.0,133.0,238.0,30,SWE,S
+Nordic Championship (NTF),2019-10-12,female 76 kg,Sofie Dehli,73.14,80.0,84.0,-87.0,100.0,-105.0,105.0,84.0,105.0,189.0,29,DEN,S
+Nordic Championship (NTF),2019-10-12,female 87 kg,Paula Junhov-Rindberg,86.14,92.0,96.0,-98.0,111.0,114.0,116.0,96.0,116.0,212.0,31,SWE,S
+Nordic Championship (NTF),2019-10-12,female 87 kg,Louise Vennekilde,86.8,91.0,95.0,-100.0,113.0,116.0,-118.0,95.0,116.0,211.0,33,DEN,S
+Nordic Championship (NTF),2019-10-12,female 87 kg,Lone Kalland,86.95,87.0,-90.0,-92.0,-105.0,105.0,-109.0,87.0,105.0,192.0,27,NOR,S
+Nordic Championship (NTF),2019-10-12,male 61 kg,Jesse Shi,60.02,85.0,90.0,-93.0,108.0,111.0,115.0,90.0,115.0,205.0,25,SWE,S
+Nordic Championship (NTF),2019-10-12,male 67 kg,Bendik Dalen,65.96,87.0,95.0,-102.0,107.0,117.0,-127.0,95.0,117.0,212.0,21,NOR,U23
+Nordic Championship (NTF),2019-10-12,male 73 kg,Tim Kring,72.81,133.0,137.0,-140.0,163.0,170.0,-173.0,137.0,170.0,307.0,29,DEN,S
+Nordic Championship (NTF),2019-10-12,male 73 kg,Daniel Ronnes,72.52,115.0,-119.0,-121.0,146.0,151.0,156.0,115.0,156.0,271.0,28,NOR,S
+Nordic Championship (NTF),2019-10-12,male 73 kg,Einar Ingi Jónsson,71.56,110.0,-114.0,114.0,-139.0,140.0,145.0,114.0,145.0,259.0,23,ICE,U23
+Nordic Championship (NTF),2019-10-12,male 73 kg,Árni Rúnar Baldursson,72.68,114.0,117.0,-120.0,135.0,-140.0,-140.0,117.0,135.0,252.0,24,ICE,S
+Nordic Championship (NTF),2019-10-12,male 73 kg,Henri Kaikkonen,72.94,110.0,-115.0,-115.0,141.0,-150.0,-150.0,110.0,141.0,251.0,26,FIN,S
+Nordic Championship (NTF),2019-10-12,male 73 kg,Akseli Lintulaakso,72.99,105.0,-110.0,-110.0,-133.0,133.0,-140.0,105.0,133.0,238.0,27,FIN,S
+Nordic Championship (NTF),2019-10-12,male 81 kg,Omed Alam,80.0,130.0,135.0,0.0,155.0,0.0,0.0,135.0,155.0,290.0,20,DEN,U20
+Nordic Championship (NTF),2019-10-12,male 81 kg,Iiro Hartikainen,80.82,115.0,118.0,121.0,135.0,140.0,145.0,121.0,145.0,266.0,41,FIN,M40
+Nordic Championship (NTF),2019-10-12,male 81 kg,Daníel Róbertsson,79.53,115.0,-120.0,-122.0,135.0,140.0,-145.0,115.0,140.0,255.0,28,ICE,S
+Nordic Championship (NTF),2019-10-12,male 81 kg,Reza Benerouz,79.14,-111.0,-111.0,111.0,134.0,140.0,-145.0,111.0,140.0,251.0,25,NOR,S
+Nordic Championship (NTF),2019-10-12,male 89 kg,Jesse Nykänen,88.23,138.0,143.0,-145.0,162.0,171.0,0.0,143.0,171.0,314.0,23,FIN,U23
+Nordic Championship (NTF),2019-10-12,male 89 kg,Mats Olsen,86.63,123.0,126.0,-130.0,160.0,168.0,-176.0,126.0,168.0,294.0,24,NOR,S
+Nordic Championship (NTF),2019-10-12,male 89 kg,Jan-Philip Pålsson,88.97,124.0,127.0,130.0,-153.0,154.0,-160.0,130.0,154.0,284.0,26,SWE,S
+Nordic Championship (NTF),2019-10-12,male 89 kg,Birkir Örn Jónsson,82.16,110.0,115.0,-122.0,140.0,150.0,155.0,115.0,155.0,270.0,24,ICE,S
+Nordic Championship (NTF),2019-10-12,male 96 kg,Eero Retulainen,90.24,140.0,144.0,-147.0,180.0,-189.0,-189.0,144.0,180.0,324.0,27,FIN,S
+Nordic Championship (NTF),2019-10-12,male 96 kg,Christopher Vilagi,91.94,130.0,135.0,140.0,155.0,160.0,165.0,140.0,165.0,305.0,24,SWE,S
+Nordic Championship (NTF),2019-10-12,male 96 kg,Roy Ommedal,91.77,115.0,120.0,124.0,145.0,152.0,159.0,124.0,159.0,283.0,26,NOR,S
+Nordic Championship (NTF),2019-10-12,male 96 kg,Rebin Rezazadeh,94.44,120.0,-123.0,-124.0,0.0,0.0,0.0,120.0,0.0,0.0,24,FIN,S
+Nordic Championship (NTF),2019-10-12,male 102 kg,Simon Darville,99.0,135.0,-140.0,140.0,160.0,170.0,0.0,140.0,170.0,310.0,26,DEN,S
+Nordic Championship (NTF),2019-10-12,male 102 kg,Ole Thomsen,100.72,126.0,132.0,-137.0,160.0,169.0,-179.0,132.0,169.0,301.0,22,DEN,U23
+Nordic Championship (NTF),2019-10-12,male 109 kg,Stefan Agren,109.0,150.0,-155.0,-155.0,185.0,-191.0,196.0,150.0,196.0,346.0,31,SWE,S
+Nordic Championship (NTF),2019-10-12,male 109 kg,Hannes Keskitalo,107.39,145.0,150.0,-154.0,180.0,190.0,195.0,150.0,195.0,345.0,23,FIN,U23
+Nordic Championship (NTF),2019-10-12,male 109 kg,Jorgen Kjellevand,106.15,123.0,129.0,-134.0,155.0,161.0,164.0,129.0,164.0,293.0,27,NOR,S
+Nordic Championship (NTF),2019-10-12,male 109 kg,Bjarmi Hreinsson,106.78,136.0,-140.0,-143.0,156.0,-164.0,-164.0,136.0,156.0,292.0,27,ICE,S
+Nordic Championship (NTF),2019-10-12,male 109 kg,Jani Heikkinen,105.89,138.0,143.0,-146.0,0.0,0.0,0.0,143.0,0.0,0.0,25,FIN,S
+Nordic Championship (NTF),2019-10-12,male 109+ kg,Kim Eirik Tollefsen,121.94,155.0,159.0,163.0,197.0,203.0,-207.0,163.0,203.0,366.0,30,NOR,S
+Nordic Championship (NTF),2019-10-12,male 109+ kg,Hampus Lithén,145.06,150.0,-156.0,-156.0,190.0,-203.0,-204.0,150.0,190.0,340.0,27,SWE,S
+Nordic Championship (NTF),2019-10-12,male 109+ kg,Petri Lindfors,128.22,136.0,141.0,145.0,172.0,-180.0,180.0,145.0,180.0,325.0,26,FIN,S
+Nordic Championship (NTF),2019-10-12,male 109+ kg,Ragnar Holme,118.46,130.0,135.0,-140.0,160.0,165.0,170.0,135.0,170.0,305.0,18,NOR,U20

@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Sportshøjskolens julestævne 2019,2019-12-14,male,Martin Phuc Tran,81.8,100.0,-110.0,110.0,120.0,130.0,-135.0,110.0,130.0,240.0,24,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Andreas Lindhardt Mogensen,89.85,100.0,-104.0,-105.0,120.0,128.0,135.0,100.0,135.0,235.0,21,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Rasmus Horslev,97.6,102.0,106.0,-109.0,125.0,130.0,-133.0,106.0,130.0,236.0,27,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Jacob Hansen,99.05,85.0,90.0,-97.0,120.0,-125.0,-127.0,90.0,120.0,210.0,30,AK Jyden
+Sportshøjskolens julestævne 2019,2019-12-14,male,Kim Lynge Pedersen,116.85,80.0,-90.0,90.0,110.0,120.0,127.0,90.0,127.0,217.0,54,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Jesper Nordentoft Jespersen,66.9,70.0,75.0,-80.0,90.0,-95.0,-100.0,75.0,90.0,165.0,32,Aalborg VLF
+Sportshøjskolens julestævne 2019,2019-12-14,male,Frederik Klein,88.9,80.0,85.0,-91.0,100.0,103.0,106.0,85.0,106.0,191.0,22,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Kristoffer Schøler Kjeldsen,89.05,69.0,-71.0,-73.0,100.0,104.0,109.0,69.0,109.0,178.0,26,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Jakob Kilt,84.05,67.0,70.0,72.0,85.0,-90.0,100.0,72.0,100.0,172.0,19,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Steffen Ernø,93.9,80.0,-85.0,-85.0,-100.0,100.0,-107.0,80.0,100.0,180.0,31,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Daniel Fischer,110.45,75.0,85.0,-100.0,85.0,95.0,-110.0,85.0,95.0,180.0,24,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Mikkel Fårup,80.95,60.0,65.0,-71.0,70.0,77.0,85.0,65.0,85.0,150.0,23,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Søren Kirk,77.8,-58.0,60.0,66.0,65.0,72.0,80.0,66.0,80.0,146.0,23,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Emil Birkmose,100.3,60.0,65.0,70.0,70.0,77.0,85.0,70.0,85.0,155.0,21,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Jonas Bjerre,109.3,55.0,-63.0,67.0,70.0,77.0,85.0,67.0,85.0,152.0,26,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Rasmus Degn,88.25,50.0,62.0,-68.0,68.0,72.0,-0.0,62.0,72.0,134.0,25,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Gustav Madsen,91.9,40.0,-50.0,-50.0,-70.0,-80.0,80.0,40.0,80.0,120.0,18,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Mark Høstrup,92.65,40.0,-50.0,-50.0,50.0,60.0,-65.0,40.0,60.0,100.0,21,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Peter Lauridsen,74.55,-65.0,-72.0,-0.0,85.0,-90.0,-0.0,0.0,85.0,0.0,27,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,male,Lasse Graffe,82.75,40.0,-0.0,-0.0,0.0,-0.0,-0.0,40.0,0.0,0.0,29,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Stefanie Nielsen,55.7,-45.0,45.0,-55.0,60.0,65.0,70.0,45.0,70.0,115.0,27,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Sine Thordal,56.7,40.0,-45.0,47.0,62.0,-65.0,65.0,47.0,65.0,112.0,29,Aalborg VLF
+Sportshøjskolens julestævne 2019,2019-12-14,female,Astrid Sofie Thuesen,75.3,45.0,48.0,51.0,55.0,58.0,60.0,51.0,60.0,111.0,20,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Pernille Lindstrøm,73.5,35.0,-0.0,-0.0,45.0,55.0,60.0,35.0,60.0,95.0,31,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Julie Toft Petersen,85.75,40.0,-0.0,-0.0,50.0,53.0,56.0,40.0,56.0,96.0,20,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Maja Obel Bonnerup,69.85,35.0,-40.0,-40.0,47.0,51.0,-55.0,35.0,51.0,86.0,20,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Emilie Fræmming,80.5,40.0,-45.0,-45.0,45.0,50.0,-55.0,40.0,50.0,90.0,24,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Anna Schjøtt,61.55,25.0,-35.0,-35.0,37.0,40.0,44.0,25.0,44.0,69.0,24,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Rikke Molbo,75.5,25.0,-30.0,30.0,35.0,40.0,42.0,30.0,42.0,72.0,24,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Pia Lagadec,62.6,20.0,25.0,-30.0,30.0,-35.0,-35.0,25.0,30.0,55.0,19,Sportshøjskolen
+Sportshøjskolens julestævne 2019,2019-12-14,female,Nanna Nibe Boldt,80.65,-50.0,-50.0,-50.0,0.0,-0.0,-0.0,0.0,0.0,0.0,20,Sportshøjskolen

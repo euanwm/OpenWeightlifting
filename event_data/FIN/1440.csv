@@ -1,0 +1,28 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Helsingin joulukuun kisat,2019-12-05,female 49,Nguyen Julia,48.24,33.0,0,0,41.0,0,0,33.0,41.0,74.0,15,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,female 55,Kirkanen Anette,53.74,64.0,0,0,85.0,0,0,64.0,85.0,149.0,19,RoRe,ks
+Helsingin joulukuun kisat,2019-12-05,female 55,Haapa-aho Anniina,54.85,47.0,0,0,60.0,0,0,47.0,60.0,107.0,34,TiKa,ks
+Helsingin joulukuun kisat,2019-12-05,female 64,Isopoussu Laura,62.79,75.0,0,0,87.0,0,0,75.0,87.0,162.0,25,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,female 64,Suni Supattra,62.23,71.0,0,0,88.0,0,0,71.0,88.0,159.0,20,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,female 64,Sillman Titta,62.07,60.0,0,0,75.0,0,0,60.0,75.0,135.0,42,Tykki,ks
+Helsingin joulukuun kisat,2019-12-05,female 71,Hagelstam Stefanie,70.04,77.0,0,0,93.0,0,0,77.0,93.0,170.0,30,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,female 71,Kaipainen Isa,67.63,68.0,0,0,86.0,0,0,68.0,86.0,154.0,26,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,female 71,Seppänen Anni,66.12,53.0,0,0,70.0,0,0,53.0,70.0,123.0,19,BBK,ks
+Helsingin joulukuun kisat,2019-12-05,female 76,Linnamaa Aino,71.57,83.0,0,0,105.0,0,0,83.0,105.0,188.0,26,HauSi,ks
+Helsingin joulukuun kisat,2019-12-05,male 67,Nguyen Son,62.8,50.0,0,0,62.0,0,0,50.0,62.0,112.0,14,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,male 73,Carlsson Lars,72.1,72.0,0,0,94.0,0,0,72.0,94.0,166.0,40,8000Urh,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Mears Roy,80.7,100.0,0,0,132.0,0,0,100.0,132.0,232.0,31,LoLif,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Nieminen Jarkko,80.5,103.0,0,0,121.0,0,0,103.0,121.0,224.0,43,NuVo,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Marttila Sampsa,79.5,97.0,0,0,120.0,0,0,97.0,120.0,217.0,41,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Luojus Kari,78.6,75.0,0,0,100.0,0,0,75.0,100.0,175.0,41,HeTa,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Mentunen Tuomo,74.1,80.0,0,0,90.0,0,0,80.0,90.0,170.0,57,LPN,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Laitinen Esa,79.6,61.0,0,0,85.0,0,0,61.0,85.0,146.0,31,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Viitasalo Harri,77.5,65.0,0,0,75.0,0,0,65.0,75.0,140.0,63,RiKi,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Pyykönen Runo,76.9,0.0,0,0,0.0,0,0,0.0,0.0,0.0,30,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,male 81,Kankaala Kalle,80.2,106.0,0,0,0.0,0,0,106.0,0.0,0.0,25,HauSi,ks
+Helsingin joulukuun kisat,2019-12-05,male 89,Salo Pekka,86.1,46.0,0,0,63.0,0,0,46.0,63.0,109.0,78,RiKi,ks
+Helsingin joulukuun kisat,2019-12-05,male 96,Pärtel Ott Eerik,93.9,120.0,0,0,155.0,0,0,120.0,155.0,275.0,27,RoRe,ks
+Helsingin joulukuun kisat,2019-12-05,male 96,Villarreal Daniel,92.0,100.0,0,0,125.0,0,0,100.0,125.0,225.0,38,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,male 102,Rezazadeh Rebin-Kardo,98.2,125.0,0,0,155.0,0,0,125.0,155.0,280.0,24,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,male 102,Murtonen Juho,100.1,110.0,0,0,140.0,0,0,110.0,140.0,250.0,26,Herakles,ks
+Helsingin joulukuun kisat,2019-12-05,male 102,Hyvärinen Antti,97.3,80.0,0,0,120.0,0,0,80.0,120.0,200.0,35,Ryhti,ks

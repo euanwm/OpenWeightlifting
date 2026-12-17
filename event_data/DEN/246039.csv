@@ -1,0 +1,28 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC 2018,2018-01-20,male,Armands Mezinskis,82.3,-131.0,-131.0,131.0,160.0,170.0,-173.0,131.0,170.0,301.0,18,Andre
+CWC 2018,2018-01-20,male,Omed Alam,75.6,120.0,125.0,128.0,148.0,153.0,158.0,128.0,158.0,286.0,18,Ålholm IF
+CWC 2018,2018-01-20,male,Bahador Maleki,104.2,140.0,150.0,-0.0,-168.0,172.0,-0.0,150.0,172.0,322.0,27,Ålholm IF
+CWC 2018,2018-01-20,male,Tobias Spedtsberg,84.8,127.0,131.0,135.0,155.0,160.0,-165.0,135.0,160.0,295.0,26,IK 99
+CWC 2018,2018-01-20,male,Mikkel Andersen,107.2,-132.0,137.0,142.0,160.0,165.0,170.0,142.0,170.0,312.0,29,AK Viking
+CWC 2018,2018-01-20,male,Sebastian Robert Skærlund,76.9,-111.0,111.0,-116.0,143.0,148.0,-152.0,111.0,148.0,259.0,22,AK Atlas
+CWC 2018,2018-01-20,male,Mathias Strøm,69.0,-108.0,108.0,-114.0,125.0,130.0,135.0,108.0,135.0,243.0,27,IK 99
+CWC 2018,2018-01-20,male,Max Männecke,84.7,105.0,110.0,-115.0,135.0,140.0,145.0,110.0,145.0,255.0,23,Brandenburg
+CWC 2018,2018-01-20,male,Jonathan Manfeld Groves,91.1,115.0,-120.0,-120.0,130.0,135.0,-140.0,115.0,135.0,250.0,24,IK 99
+CWC 2018,2018-01-20,male,Gustav Jørgensen,91.9,95.0,100.0,-105.0,111.0,116.0,120.0,100.0,120.0,220.0,20,Bagsværd VK
+CWC 2018,2018-01-20,male,Kasper Skovmann,95.0,88.0,91.0,-93.0,116.0,119.0,-123.0,91.0,119.0,210.0,27,IK 99
+CWC 2018,2018-01-20,male,Simon Hoeg,98.6,88.0,-93.0,93.0,113.0,118.0,-122.0,93.0,118.0,211.0,32,AK Viking
+CWC 2018,2018-01-20,female,Daniela Ivanova,53.3,70.0,73.0,76.0,85.0,90.0,93.0,76.0,93.0,169.0,15,Andre
+CWC 2018,2018-01-20,female,Cecilie Sølvsten Aaes,58.0,67.0,70.0,72.0,88.0,-92.0,93.0,72.0,93.0,165.0,27,Napoleon Complex Barbell Club
+CWC 2018,2018-01-20,female,Julie Hougård Nielsen,67.5,77.0,-81.0,84.0,90.0,94.0,97.0,84.0,97.0,181.0,26,Løfteriet Vægtløftning
+CWC 2018,2018-01-20,female,Sandra Høgfeldt Jensen,57.3,67.0,71.0,-74.0,80.0,-83.0,84.0,71.0,84.0,155.0,23,AK Atlas
+CWC 2018,2018-01-20,female,Mille Celina Søgaard,57.5,60.0,63.0,66.0,81.0,84.0,-86.0,66.0,84.0,150.0,23,IK 99
+CWC 2018,2018-01-20,female,Kiki Andersen,63.1,65.0,69.0,72.0,78.0,82.0,85.0,72.0,85.0,157.0,24,Napoleon Complex Barbell Club
+CWC 2018,2018-01-20,female,Mita Overvliet,75.4,70.0,73.0,-76.0,-90.0,90.0,93.0,73.0,93.0,166.0,39,Andre
+CWC 2018,2018-01-20,female,Emilie Birk Thode,64.5,57.0,62.0,-65.0,78.0,-83.0,83.0,62.0,83.0,145.0,21,AK Viking
+CWC 2018,2018-01-20,female,Katia Thanild,54.6,45.0,-49.0,49.0,75.0,78.0,81.0,49.0,81.0,130.0,25,IK 99
+CWC 2018,2018-01-20,female,Louise Merwald Poulsen,62.3,55.0,58.0,61.0,61.0,65.0,70.0,61.0,70.0,131.0,33,IK 99
+CWC 2018,2018-01-20,female,Margaret Kenzie Zimmer,64.4,56.0,59.0,61.0,66.0,-69.0,70.0,61.0,70.0,131.0,27,Napoleon Complex Barbell Club
+CWC 2018,2018-01-20,female,Gudrun Holm Jacobsen,68.0,-57.0,57.0,-60.0,75.0,-78.0,-78.0,57.0,75.0,132.0,25,AK Viking
+CWC 2018,2018-01-20,female,Linda Tham,53.4,-65.0,-65.0,-65.0,80.0,-84.0,-84.0,0.0,80.0,0.0,32,Andre
+CWC 2018,2018-01-20,female,Amanda Manfeld Groves,64.9,-77.0,77.0,-80.0,0.0,-0.0,-0.0,77.0,0.0,0.0,26,Bagsværd VK
+CWC 2018,2018-01-20,female,Nanna Lønstrup Vigild,70.5,-73.0,-73.0,-74.0,0.0,-0.0,-0.0,0.0,0.0,0.0,23,AK Atlas

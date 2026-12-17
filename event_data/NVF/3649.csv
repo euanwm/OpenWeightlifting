@@ -1,13 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tysvær VK Seriestevne,2025-03-26,female - Ungdom Kvinner,Martine Nordal Hetland,64,26,-29,-29,34,-37,-37,26,34,60
-Tysvær VK Seriestevne,2025-03-26,male - Ungdom Menn,Johan Sønderland,49,17,20,-23,17,22,25,20,25,45
-Tysvær VK Seriestevne,2025-03-26,male - Ungdom Menn,Thomas Kongsvik Vihovde,49,25,28,30,30,35,37,30,37,67
-Tysvær VK Seriestevne,2025-03-26,female - Veteran Kvinner over 50,Monika Zakrzewska,81,38,42,46,55,60,63,46,63,109
-Tysvær VK Seriestevne,2025-03-26,male - Veteran Menn over 45,Vidar Leithe Sandvik,89,45,-50,50,60,-70,-70,50,60,110
-Tysvær VK Seriestevne,2025-03-26,female - Veteran Kvinner over 45,Christine Berge Christiansen,87,35,40,-42,45,50,-55,40,50,90
-Tysvær VK Seriestevne,2025-03-26,female - Veteran Kvinner over 45,Linda Leithe Sandvik,997,33,35,-40,45,-50,-50,35,45,80
-Tysvær VK Seriestevne,2025-03-26,female - Junior Kvinner,Rina Tysse,64,46,50,-52,58,-61,61,50,61,111
-Tysvær VK Seriestevne,2025-03-26,female - Senior Kvinner,Andrine Hveding,64,45,48,53,65,72,-76,53,72,125
-Tysvær VK Seriestevne,2025-03-26,male - Senior Menn,Sindre Rød Torsteinsen,102,80,90,100,115,125,132,100,132,232
-Tysvær VK Seriestevne,2025-03-26,male - Senior Menn,Alexander Eide,109,120,-125,0,135,150,0,120,150,270
-Tysvær VK Seriestevne,2025-03-26,male - Veteran Menn over 45,Ørjan Østhus,96,97,-102,-102,110,117,122,97,122,219
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Seriestevne,2025-03-26,female - Ungdom Kvinner 64kg,Martine Nordal Hetland,0,26,-29,-29,34,-37,-37,26,34,60,0,Tysvær VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,female - Veteran Kvinner over 50 81kg,Monika Zakrzewska,0,38,42,46,55,60,63,46,63,109,0,Tysvær VK,Veteran Kvinner over 50,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,male - Veteran Menn over 45 89kg,Vidar Leithe Sandvik,0,45,-50,50,60,-70,-70,50,60,110,0,Tysvær VK,Veteran Menn over 45,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,female - Veteran Kvinner over 45 87kg,Christine Berge Christiansen,0,35,40,-42,45,50,-55,40,50,90,0,Tysvær VK,Veteran Kvinner over 45,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,female - Veteran Kvinner over 45 +87kg,Linda Leithe Sandvik,0,33,35,-40,45,-50,-50,35,45,80,0,Tysvær VK,Veteran Kvinner over 45,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,female - Junior Kvinner 64kg,Rina Tysse,0,46,50,-52,58,-61,61,50,61,111,0,Tysvær VK,Junior Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,female - Senior Kvinner 64kg,Andrine Hveding,0,45,48,53,65,72,-76,53,72,125,0,Tysvær VK,Senior Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,male - Senior Menn 102kg,Sindre Rød Torsteinsen,0,80,90,100,115,125,132,100,132,232,0,Tysvær VK,Senior Menn,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,male - Senior Menn 109kg,Alexander Eide,0,120,-125,0,135,150,0,120,150,270,0,Haugesund VK,Senior Menn,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,male - Veteran Menn over 45 96kg,Ørjan Østhus,0,97,-102,-102,110,117,122,97,122,219,0,Tysvær VK,Veteran Menn over 45,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,male - Ungdom Menn 49kg,Johan Sønderland,0,17,20,-23,17,22,25,20,25,45,0,Tysvær VK,Ungdom Menn,Tysværtunet
+Tysvær VK Seriestevne,2025-03-26,male - Ungdom Menn 49kg,Thomas Kongsvik Vihovde,0,25,28,30,30,35,37,30,37,67,0,Haugesund VK,Ungdom Menn,Tysværtunet

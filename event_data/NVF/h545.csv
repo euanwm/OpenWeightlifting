@@ -1,0 +1,66 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK NM Ungdom,2002-04-13,female - Ungdom Kvinner 48kg,Camilla Carlsen,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,AK Bjørgvin,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,female - Ungdom Kvinner 58kg,Ragnhild Sørensen,0,35.0,0,0,40.0,0,0,35.0,40.0,75.0,0,AK Bjørgvin,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,female - Ungdom Kvinner 69kg,Cecilie Sørensen,0,30.0,0,0,50.0,0,0,30.0,50.0,80.0,0,AK Bjørgvin,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,female - Ungdom Kvinner +69kg,Janniken Karlsen,0,32.5,0,0,52.5,0,0,32.5,52.5,85.0,0,Hitra VK,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,female - Ungdom Kvinner +69kg,Margrethe Schønhardt,0,30.0,0,0,42.5,0,0,30.0,42.5,72.5,0,AK Bjørgvin,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,female - Ungdom Kvinner +69kg,Victoria Christiansen,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Grenland Atletklubb,Ungdom Kvinner,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 45kg,Tor Arne Faafeng,0,52.5,0,0,67.5,0,0,52.5,67.5,120.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 45kg,Espen Berg,0,27.5,0,0,40.0,0,0,27.5,40.0,67.5,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 45kg,Andreas Reiakvam,0,42.5,0,0,52.5,0,0,42.5,52.5,95.0,0,Tambarskjelvar IL,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 45kg,Erlend Arvesen,0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 50kg,Andreas Bjordal,0,30.0,0,0,45.0,0,0,30.0,45.0,75.0,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 50kg,Jonny Bakke,0,27.5,0,0,37.5,0,0,27.5,37.5,65.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 50kg,Terje Skifjeld,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Grenland Atletklubb,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 50kg,Ole Todnem,0,25.0,0,0,30.0,0,0,25.0,30.0,55.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 50kg,Jørn Petter Rasmussen,0,27.5,0,0,35.0,0,0,27.5,35.0,62.5,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 56kg,Ole Jørgen Grytten,0,30.0,0,0,42.5,0,0,30.0,42.5,72.5,0,Førde IL,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 56kg,Kim Eirik Jonassen,0,32.5,0,0,45.0,0,0,32.5,45.0,77.5,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 56kg,Edvin L. Jæger-Hansen,0,60.0,0,0,70.0,0,0,60.0,70.0,130.0,0,Haugesund VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 56kg,Torstein N. Mellingen,0,37.5,0,0,50.0,0,0,37.5,50.0,87.5,0,AK Bjørgvin,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 56kg,Christian Hafsmo,0,37.5,0,0,52.5,0,0,37.5,52.5,90.0,0,Hitra VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Kenneth Vold,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Vegar Farsund,0,52.5,0,0,65.0,0,0,52.5,65.0,117.5,0,Tambarskjelvar IL,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Johan Jakobsen,0,37.5,0,0,50.0,0,0,37.5,50.0,87.5,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Kristoffer Thonerud,0,0,0,0,82.5,0,0,0.0,82.5,0.0,0,T&IL National,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Trygve E. Dyremyhr,0,62.5,0,0,77.5,0,0,62.5,77.5,140.0,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Thor Jørgen Berg,0,55.0,0,0,65.0,0,0,55.0,65.0,120.0,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Roy Kenneth Salte,0,65.0,0,0,77.5,0,0,65.0,77.5,142.5,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Simen B. Hansen,0,40.0,0,0,52.5,0,0,40.0,52.5,92.5,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Kim Arne B. Weseth,0,50.0,0,0,72.5,0,0,50.0,72.5,122.5,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Jarleif Amdal,0,72.5,0,0,85.0,0,0,72.5,85.0,157.5,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Christer Brøtmet,0,50.0,0,0,62.5,0,0,50.0,62.5,112.5,0,Oslo AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 62kg,Tor Eirik Rasmussen,0,40.0,0,0,50.0,0,0,40.0,50.0,90.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 69kg,Joakim Sofienlund,0,72.5,0,0,90.0,0,0,72.5,90.0,162.5,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 69kg,Erlend Søvik,0,50.0,0,0,72.5,0,0,50.0,72.5,122.5,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 69kg,Daniel Fonnes,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,AK Bjørgvin,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 69kg,Pål Kr. Kletthagen,0,57.5,0,0,80.0,0,0,57.5,80.0,137.5,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 69kg,Martin Eriksen,0,35.0,0,0,50.0,0,0,35.0,50.0,85.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 69kg,Tor Kristoffer Klethagen,0,50.0,0,0,65.0,0,0,50.0,65.0,115.0,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 69kg,Morten G. Amundsen,0,45.0,0,0,65.0,0,0,45.0,65.0,110.0,0,Larvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 69kg,Christer Larsen,0,55.0,0,0,85.0,0,0,55.0,85.0,140.0,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Ben Arve Hopland,0,35.0,0,0,40.0,0,0,35.0,40.0,75.0,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Jardar Jacobsen,0,47.5,0,0,67.5,0,0,47.5,67.5,115.0,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Stian Trettsveen,0,70.0,0,0,92.5,0,0,70.0,92.5,162.5,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Junior Menn 77kg,Espen Bjaaland,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Gjøvik AK,Junior Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Andreas Mistereggen,0,57.5,0,0,85.0,0,0,57.5,85.0,142.5,0,Oslo AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Ole Andre Teigen,0,57.5,0,0,72.5,0,0,57.5,72.5,130.0,0,Tambarskjelvar IL,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Sturle Hordnes,0,95.0,0,0,102.5,0,0,95.0,102.5,197.5,0,AK Bjørgvin,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Trond Engvik,0,67.5,0,0,75.0,0,0,67.5,75.0,142.5,0,Nidelv IL,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Per Andrew Lier,0,70.0,0,0,85.0,0,0,70.0,85.0,155.0,0,Tønsberg-Kam.,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Sigve Frafjord,0,72.5,0,0,85.0,0,0,72.5,85.0,157.5,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Kim Helge Moe,0,75.0,0,0,90.0,0,0,75.0,90.0,165.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 77kg,Svein Arne Follinglo,0,90.0,0,0,110.0,0,0,90.0,110.0,200.0,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 85kg,Tor André Bjørnsen,0,55.0,0,0,75.0,0,0,55.0,75.0,130.0,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 85kg,Jørgen Johnsen,0,70.0,0,0,92.5,0,0,70.0,92.5,162.5,0,Nidelv IL,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 85kg,Svein Ove Fuglestad,0,42.5,0,0,62.5,0,0,42.5,62.5,105.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 85kg,Olav Johansen,0,107.5,0,0,125.0,0,0,107.5,125.0,232.5,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 85kg,Aldrin Hafsmo,0,62.5,0,0,82.5,0,0,62.5,82.5,145.0,0,Hitra VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 85kg,Per Gunnar Teigen,0,65.0,0,0,85.0,0,0,65.0,85.0,150.0,0,Tambarskjelvar IL,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 85kg,Kristoffer Solheimsnes,0,42.5,0,0,67.5,0,0,42.5,67.5,110.0,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn 85kg,Tobias Litherland,0,65.0,0,0,80.0,0,0,65.0,80.0,145.0,0,Tønsberg-Kam.,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn +85kg,Eric Balloux,0,85.0,0,0,100.0,0,0,85.0,100.0,185.0,0,Oslo AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn +85kg,Even Simensen,0,70.0,0,0,82.5,0,0,70.0,82.5,152.5,0,Gjøvik AK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn +85kg,Bernt Inge Berg,0,70.0,0,0,80.0,0,0,70.0,80.0,150.0,0,Tambarskjelvar IL,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn +85kg,Andreas Haugen,0,77.5,0,0,100.0,0,0,77.5,100.0,177.5,0,Haugesund VK,Ungdom Menn,Vigrestad
+Vigrestad IK NM Ungdom,2002-04-13,male - Ungdom Menn +85kg,Espen Grostad,0,75.0,0,0,87.5,0,0,75.0,87.5,162.5,0,Nidelv IL,Ungdom Menn,Vigrestad

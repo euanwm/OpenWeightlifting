@@ -1,7 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Elverum AK Nasjonalt stevne,2025-01-12,male - Ungdom Menn,Elias Rasmussen,49,7,8,11,10,12,14,11,14,25
-Elverum AK Nasjonalt stevne,2025-01-12,female - Ungdom Kvinner,Ine Falkhytten,45,10,12,14,13,16,18,14,18,32
-Elverum AK Nasjonalt stevne,2025-01-12,female - Ungdom Kvinner,Lina Bjørnstad,40,18,20,21,24,26,28,21,28,49
-Elverum AK Nasjonalt stevne,2025-01-12,female - Ungdom Kvinner,Nora Aas,40,7,10,11,10,12,14,11,14,25
-Elverum AK Nasjonalt stevne,2025-01-12,male - Ungdom Menn,Samuel Norum,55,18,20,-22,20,23,25,20,25,45
-Elverum AK Nasjonalt stevne,2025-01-12,female - Ungdom Kvinner,Sara K. Olsen,64,44,47,-49,57,60,-63,47,60,107
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Elverum AK Nasjonalt stevne,2025-01-12,female - Ungdom Kvinner 45kg,Ine Falkhytten,0,10,12,14,13,16,18,14,18,32,0,Elverum AK,Ungdom Kvinner,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,female - Ungdom Kvinner 40kg,Lina Bjørnstad,0,18,20,21,24,26,28,21,28,49,0,Elverum AK,Ungdom Kvinner,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,female - Ungdom Kvinner 40kg,Nora Aas,0,7,10,11,10,12,14,11,14,25,0,Elverum AK,Ungdom Kvinner,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,female - Ungdom Kvinner 64kg,Sara K. Olsen,0,44,47,-49,57,60,-63,47,60,107,0,Elverum AK,Ungdom Kvinner,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,male - Ungdom Menn 49kg,Elias Rasmussen,0,7,8,11,10,12,14,11,14,25,0,Elverum AK,Ungdom Menn,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,male - Ungdom Menn 55kg,Samuel Norum,0,18,20,-22,20,23,25,20,25,45,0,Elverum AK,Ungdom Menn,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,female - Veteran Kvinner over 40 76kg,Bente Torill Solemsmo,0,-27,27,29,47,49,51,29,51,80,0,Elverum AK,Veteran Kvinner over 40,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,male - Veteran Menn over 45 102kg,Bjørn Henning Rundberget,0,60,68,73,90,93,100,73,100,173,0,Elverum AK,Veteran Menn over 45,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,male - Veteran Menn over 35 96kg,Lars Hammeren,0,-80,-83,83,100,-105,105,83,105,188,0,Elverum AK,Veteran Menn over 35,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,female - Veteran Kvinner over 35 87kg,Pernille L. Bjørnstad,0,45,47,50,65,-67,-67,50,65,115,0,Elverum AK,Veteran Kvinner over 35,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,male - Senior Menn 96kg,Sigurd Wasa,0,90,100,113,115,125,130,113,130,243,0,Elverum AK,Senior Menn,CrossFit Elverum
+Elverum AK Nasjonalt stevne,2025-01-12,male - Veteran Menn over 40 81kg,Ivar B. Bjørnstad,0,57,60,-65,70,80,85,60,85,145,0,Elverum AK,Veteran Menn over 40,CrossFit Elverum

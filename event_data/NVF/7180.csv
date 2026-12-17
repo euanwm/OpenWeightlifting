@@ -1,10 +1,43 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Ingrid Skag Skjefstad,44,40,43,46,52,-55,-56,46,52,98
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Ingrid Emilie Haugland,48,28,31,33,30,33,36,33,36,69
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Solveig Olsen,48,32,35,37,46,-49,-49,37,46,83
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Emine Tefre Grønnevik,48,36,39,42,48,52,54,42,54,96
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Heidi Nævdal,58,52,55,58,64,68,70,58,70,128
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Vilma Kornelie Hetle,58,54,57,-60,68,-70,72,57,72,129
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Malin Hansen Hole,58,27,30,-32,35,38,41,30,41,71
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Milla Bøckman,58,30,33,-35,38,42,-47,33,42,75
-Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner,Anna Siqveland,58,20,22,-24,25,27,30,22,30,52
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 44kg,Ingrid Skag Skjefstad,0,40,43,46,52,-55,-56,46,52,98,0,AK Bjørgvin,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 48kg,Ingrid Emilie Haugland,0,28,31,33,30,33,36,33,36,69,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 48kg,Solveig Olsen,0,32,35,37,46,-49,-49,37,46,83,0,Hitra VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 48kg,Emine Tefre Grønnevik,0,36,39,42,48,52,54,42,54,96,0,Tambarskjelvar IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 58kg,Heidi Nævdal,0,52,55,58,64,68,70,58,70,128,0,AK Bjørgvin,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 58kg,Vilma Kornelie Hetle,0,54,57,-60,68,-70,72,57,72,129,0,Trondheim AK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 58kg,Malin Hansen Hole,0,27,30,-32,35,38,41,30,41,71,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 58kg,Milla Bøckman,0,30,33,-35,38,42,-47,33,42,75,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 58kg,Anna Siqveland,0,20,22,-24,25,27,30,22,30,52,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 56kg,Roland Siska,0,57,61,-65,75,-79,-80,61,75,136,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 60kg,Jardar Øvrebø-Feldt,0,40,42,-44,47,51,-54,42,51,93,0,Breimsbygda IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 60kg,Emil Røvik,0,45,-48,-48,60,63,66,45,66,111,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 60kg,Naser Mohammed,0,38,39,42,50,53,55,42,55,97,0,Nidelv IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 65kg,Alexander Stormoen Bruun,0,55,58,60,67,69,-71,60,69,129,0,Nidelv IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 65kg,Anders Lysø Sletvold,0,54,57,59,68,71,75,59,75,134,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 65kg,Jacob T. Sverdrup,0,52,55,-57,60,65,68,55,68,123,0,Larvik AK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 71kg,Jørgen Bysveen,0,86,91,93,110,115,121,93,121,214,0,T&IL National,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 71kg,Lennart Hafsmo Vitsø,0,60,-64,-65,77,80,83,60,83,143,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 71kg,Andreas Kvame,0,67,71,-74,-81,81,-86,71,81,152,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 71kg,Anton Rivera,0,28,32,35,-42,42,48,35,48,83,0,AK Bjørgvin,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 63kg,Sandra Viktoria N. Amundsen,0,65,68,-70,79,82,85,68,85,153,0,AK Bjørgvin,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 63kg,Lea Berge Jensen,0,60,63,65,70,74,-77,65,74,139,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 69kg,Arwen Olea Dagsland Ravneng,0,34,36,-37,46,50,53,36,53,89,0,T&IL National,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 69kg,Mille Østli Dekke,0,43,46,48,57,61,63,48,63,111,0,Spydeberg Atletene,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 69kg,Eline Høien,0,62,64,66,78,80,-83,66,80,146,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 77kg,Sigrid Johanne Røvik,0,53,57,60,63,67,-70,60,67,127,0,Hitra VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 77kg,Vipawdee Meemhodjob,0,33,37,39,-40,40,50,39,50,89,0,Spydeberg Atletene,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,female - Ungdom Kvinner 77kg,Ingeborg Liland,0,58,61,-64,70,-75,-75,61,70,131,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 79kg,John Martin Torres Eriksen,0,51,-54,54,63,67,70,54,70,124,0,T&IL National,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 79kg,Aaron Jensen Fauske,0,85,88,-90,102,106,108,88,108,196,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 79kg,Yosef Hassan,0,50,55,-58,74,78,80,55,80,135,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 79kg,Andreas Kvamsås Savland,0,-87,-87,87,95,-100,-102,87,95,182,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 79kg,Martin Christoffer Nordgård,0,54,57,60,72,76,80,60,80,140,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 79kg,Sindre Lysø Sletvold,0,39,43,45,-57,57,-60,45,57,102,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 79kg,Julian Cao,0,-62,64,67,80,85,88,67,88,155,0,T&IL National,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 88kg,Lyder Slagstad Aamot,0,73,76,78,92,-96,97,78,97,175,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 88kg,Olai Slagstad Aamot,0,90,94,-96,110,117,-126,94,117,211,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 88kg,Thor Engelsvoll,0,43,46,49,55,-58,-60,49,55,104,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn 94kg,Nikolai K. Aadland,0,-112,112,117,140,147,152,117,152,269,0,AK Bjørgvin,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn +94kg,Matias Meland Birkeland,0,-77,77,84,-95,-95,95,84,95,179,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn +94kg,Ove Berge Christiansen,0,62,66,70,85,91,95,70,95,165,0,Tysvær VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2025-11-08,male - Ungdom Menn +94kg,Benjamin Tmava,0,56,60,-63,78,-82,-82,60,78,138,0,T&IL National,Ungdom Menn,Vigrestadhallen

@@ -1,0 +1,42 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM UNGDOM + HOLD,1999-04-10,male,Mads Henriksen,78.0,108.0,0.0,0.0,125.5,0.0,0.0,108.0,125.5,233.5,16,AK Jyden
+DM UNGDOM + HOLD,1999-04-10,male,Søren Henriksen,67.0,80.0,0.0,0.0,112.5,0.0,0.0,80.0,112.5,192.5,15,AK Dan
+DM UNGDOM + HOLD,1999-04-10,male,Asbjørn Sander Ettrup,72.0,82.5,0.0,0.0,102.5,0.0,0.0,82.5,102.5,185.0,15,AK Jyden
+DM UNGDOM + HOLD,1999-04-10,male,Lasse Møller,76.0,80.0,0.0,0.0,107.5,0.0,0.0,80.0,107.5,187.5,16,Ålholm IF
+DM UNGDOM + HOLD,1999-04-10,male,Svend Pedersen,54.0,67.5,0.0,0.0,80.0,0.0,0.0,67.5,80.0,147.5,15,Ålholm IF
+DM UNGDOM + HOLD,1999-04-10,male,Jesper Bojsen,61.0,72.5,0.0,0.0,87.5,0.0,0.0,72.5,87.5,160.0,14,VK 49
+DM UNGDOM + HOLD,1999-04-10,male,Kristian Kofod,67.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,15,Bagsværd VK
+DM UNGDOM + HOLD,1999-04-10,male,Alex Engell Thomsen,61.0,70.0,0.0,0.0,87.5,0.0,0.0,70.0,87.5,157.5,15,HG Vægtløftning/Styrkeløft
+DM UNGDOM + HOLD,1999-04-10,male,Kasper Andreasen,56.0,60.0,0.0,0.0,72.5,0.0,0.0,60.0,72.5,132.5,16,AK Jyden
+DM UNGDOM + HOLD,1999-04-10,male,Martin Iversen,68.0,57.5,0.0,0.0,72.5,0.0,0.0,57.5,72.5,130.0,15,Ringsted IF
+DM UNGDOM + HOLD,1999-04-10,male,Lasse Andersen,51.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,15,AK Viking
+DM UNGDOM + HOLD,1999-04-10,male,Alexey Boubnov,49.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,14,IK 99
+DM UNGDOM + HOLD,1999-04-10,male,Peter Jensen,60.0,47.5,0.0,0.0,67.5,0.0,0.0,47.5,67.5,115.0,15,AK Jyden
+DM UNGDOM + HOLD,1999-04-10,male,Rune Rasmussen,64.0,55.0,0.0,0.0,60.0,0.0,0.0,55.0,60.0,115.0,14,AK Frem
+DM UNGDOM + HOLD,1999-04-10,male,Thomas Toftdal,76.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,15,AK Frem
+DM UNGDOM + HOLD,1999-04-10,male,Thomas Nielsen,84.0,55.0,0.0,0.0,77.5,0.0,0.0,55.0,77.5,132.5,14,AK Frem
+DM UNGDOM + HOLD,1999-04-10,male,Jesper Granau,73.0,52.5,0.0,0.0,70.0,0.0,0.0,52.5,70.0,122.5,12,AK Frem
+DM UNGDOM + HOLD,1999-04-10,male,Stefan Down,49.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,14,AK Jyden
+DM UNGDOM + HOLD,1999-04-10,male,Rasmus Krarup,53.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,16,VK Esbern Snare
+DM UNGDOM + HOLD,1999-04-10,male,Lars Bojsen,38.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,11,VK 49
+DM UNGDOM + HOLD,1999-04-10,male,Kasper R. Andersen,63.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,15,AK Dan
+DM UNGDOM + HOLD,1999-04-10,male,Nicolaj Kristensen,69.0,50.0,0.0,0.0,57.5,0.0,0.0,50.0,57.5,107.5,16,AK Jyden
+DM UNGDOM + HOLD,1999-04-10,male,Naveed Akhtar,60.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,15,AK Gotha
+DM UNGDOM + HOLD,1999-04-10,male,Kristoffer Storm Olsen,36.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,11,AK Atlas
+DM UNGDOM + HOLD,1999-04-10,male,Asger L. Christoffersen,67.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,14,Ringsted IF
+DM UNGDOM + HOLD,1999-04-10,male,Søren Kristiansen,37.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,12,AK Frem
+DM UNGDOM + HOLD,1999-04-10,male,Kenneth Mogensen,40.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,12,KLOKKERHOLM IF
+DM UNGDOM + HOLD,1999-04-10,male,Jacob Larsen,49.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,12,Ringsted IF
+DM UNGDOM + HOLD,1999-04-10,male,Niels Schultz,48.0,32.5,0.0,0.0,40.0,0.0,0.0,32.5,40.0,72.5,15,VK Esbern Snare
+DM UNGDOM + HOLD,1999-04-10,male,Kristian Witthøft,75.0,37.5,0.0,0.0,60.0,0.0,0.0,37.5,60.0,97.5,-11,VK Esbern Snare
+DM UNGDOM + HOLD,1999-04-10,male,Rasmus Rothman Larsen,41.0,27.5,0.0,0.0,32.5,0.0,0.0,27.5,32.5,60.0,13,KLOKKERHOLM IF
+DM UNGDOM + HOLD,1999-04-10,male,Henrik West Georgsen,73.0,37.5,0.0,0.0,55.0,0.0,0.0,37.5,55.0,92.5,13,KLOKKERHOLM IF
+DM UNGDOM + HOLD,1999-04-10,male,Kasper Jensen,47.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,13,AK Odin
+DM UNGDOM + HOLD,1999-04-10,male,Nick Hartmann,57.0,30.0,0.0,0.0,45.0,0.0,0.0,30.0,45.0,75.0,12,AK Odin
+DM UNGDOM + HOLD,1999-04-10,male,Rasmus Samuelsen,77.0,40.0,0.0,0.0,47.5,0.0,0.0,40.0,47.5,87.5,13,AK Frem
+DM UNGDOM + HOLD,1999-04-10,male,Ulrik Norup,34.0,20.0,0.0,0.0,25.0,0.0,0.0,20.0,25.0,45.0,11,Ålholm IF
+DM UNGDOM + HOLD,1999-04-10,male,Søren Jacobsen,56.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,13,VK 49
+DM UNGDOM + HOLD,1999-04-10,male,Dan Schwartz,49.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,13,Ringsted IF
+DM UNGDOM + HOLD,1999-04-10,male,Kasper Wais Nielsen,78.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,12,VK Esbern Snare
+DM UNGDOM + HOLD,1999-04-10,male,Michael Simonsen,39.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,11,Ringsted IF
+DM UNGDOM + HOLD,1999-04-10,male,Mark Hansen,47.0,17.5,0.0,0.0,30.0,0.0,0.0,17.5,30.0,47.5,12,VK Esbern Snare

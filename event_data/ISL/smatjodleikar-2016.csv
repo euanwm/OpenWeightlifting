@@ -1,0 +1,25 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Smáþjóðleikar,2016-03-19,female 48 kg,Anninia Hadjiloizou,47.55,50.0,-53.0,53.0,70.0,-73.0,73.0,53.0,73.0,126.0,29,CYP,S
+Smáþjóðleikar,2016-03-19,female 58 kg,Celia Gabbiani,57.25,60.0,65.0,68.0,78.0,83.0,-86.0,68.0,83.0,151.0,27,MON,S
+Smáþjóðleikar,2016-03-19,female 58 kg,Jacoby Milanka,56.65,45.0,-50.0,-50.0,60.0,-65.0,-65.0,45.0,60.0,105.0,34,LUX,S
+Smáþjóðleikar,2016-03-19,female 63 kg,Pamela Psaila,61.35,58.0,-60.0,60.0,80.0,-83.0,83.0,60.0,83.0,143.0,35,MLT,M35
+Smáþjóðleikar,2016-03-19,female 69 kg,Alexandra Klatsia,63.2,67.0,70.0,73.0,90.0,95.0,-97.0,73.0,95.0,168.0,31,CYP,S
+Smáþjóðleikar,2016-03-19,female 69 kg,Lilja Lind Helgadóttir,67.25,-67.0,68.0,70.0,80.0,85.0,-88.0,70.0,85.0,155.0,20,ICE,U20
+Smáþjóðleikar,2016-03-19,female 69 kg,Yazmin Zammit Stevens,66.55,61.0,63.0,65.0,-75.0,75.0,80.0,65.0,80.0,145.0,23,MLT,U23
+Smáþjóðleikar,2016-03-19,female 75 kg,Freyja Mist Ólafsdóttir,74.5,70.0,-75.0,75.0,85.0,92.0,96.0,75.0,96.0,171.0,20,ICE,U20
+Smáþjóðleikar,2016-03-19,female 75+ kg,Helene Clapier,77.15,48.0,50.0,-52.0,63.0,66.0,68.0,50.0,68.0,118.0,37,MON,M35
+Smáþjóðleikar,2016-03-19,male 69 kg,Dimitris Minasidis,66.1,123.0,128.0,130.0,148.0,152.0,-157.0,130.0,152.0,282.0,27,CYP,S
+Smáþjóðleikar,2016-03-19,male 69 kg,Einar Ingi Jónsson,68.45,102.0,107.0,-110.0,130.0,-136.0,136.0,107.0,136.0,243.0,20,ICE,U20
+Smáþjóðleikar,2016-03-19,male 69 kg,Jean Cenestrier,68.4,85.0,90.0,92.0,105.0,110.0,112.0,92.0,112.0,204.0,50,MON,M50
+Smáþjóðleikar,2016-03-19,male 77 kg,Julien Ramos,76.8,85.0,90.0,-95.0,115.0,120.0,-125.0,90.0,120.0,210.0,27,MON,S
+Smáþjóðleikar,2016-03-19,male 85 kg,Antonis Martasidis,84.4,130.0,140.0,145.0,170.0,182.0,0.0,145.0,182.0,327.0,24,CYP,S
+Smáþjóðleikar,2016-03-19,male 85 kg,Pulis Rodmar,78.05,104.0,108.0,111.0,138.0,142.0,145.0,111.0,145.0,256.0,22,MLT,U23
+Smáþjóðleikar,2016-03-19,male 85 kg,Yanis Braze,84.3,107.0,-112.0,-112.0,135.0,140.0,-145.0,107.0,140.0,247.0,22,LUX,U23
+Smáþjóðleikar,2016-03-19,male 85 kg,Philippe Dos Santos,78.0,98.0,-103.0,-103.0,120.0,125.0,130.0,98.0,130.0,228.0,34,LUX,S
+Smáþjóðleikar,2016-03-19,male 85 kg,Jonathan Van Rymenants,78.35,-100.0,100.0,-105.0,110.0,115.0,120.0,100.0,120.0,220.0,21,LUX,U23
+Smáþjóðleikar,2016-03-19,male 94 kg,Alexandros Amantidis,87.7,120.0,125.0,128.0,153.0,160.0,163.0,128.0,163.0,291.0,29,CYP,S
+Smáþjóðleikar,2016-03-19,male 94 kg,Bjarmi Hreinsson,94.0,125.0,133.0,-136.0,-152.0,152.0,-157.0,133.0,152.0,285.0,24,ICE,S
+Smáþjóðleikar,2016-03-19,male 94 kg,Guðmundur Högni Hilmarsson,87.7,125.0,130.0,-133.0,152.0,-160.0,-160.0,130.0,152.0,282.0,20,ICE,U20
+Smáþjóðleikar,2016-03-19,male 94 kg,Kyle Micallef,85.15,115.0,-121.0,123.0,143.0,148.0,-153.0,123.0,148.0,271.0,29,MLT,S
+Smáþjóðleikar,2016-03-19,male 94 kg,Ryan Agius,85.05,105.0,112.0,116.0,-130.0,130.0,-136.0,116.0,130.0,246.0,26,MLT,S
+Smáþjóðleikar,2016-03-19,male 94 kg,Eric Torzuoli,86.15,-85.0,85.0,-92.0,105.0,-110.0,-112.0,85.0,105.0,190.0,36,MON,M35

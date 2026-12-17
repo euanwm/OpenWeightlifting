@@ -1,0 +1,3 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+"U20 EM 2023, Bucarest",2023-07-29,female -64,Novak Alina,63.55,76.0,0,0,96.0,0,0,76.0,96.0,172.0,20,AKH Vösendorf,NÖ,no
+"U20 EM 2023, Bucarest",2023-07-29,male -73,Klinger Jonas,72.6,115.0,0,0,143.0,0,0,115.0,143.0,258.0,17,SK Vöest,OÖ,no

@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JUB.STÆVNE,1996-08-07,male,Stefan Borup,60.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,15,AK Jyden
+JUB.STÆVNE,1996-08-07,male,Jimmi Peter Henriksen,53.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,12,AK Atlas
+JUB.STÆVNE,1996-08-07,male,Kasper Andreasen,53.0,35.0,0.0,0.0,47.5,0.0,0.0,35.0,47.5,82.5,14,AK Jyden

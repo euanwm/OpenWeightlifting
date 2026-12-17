@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Dennis Thomsen,71.0,100.0,0.0,0.0,115.0,0.0,0.0,100.0,115.0,215.0,25,AK Jyden
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Johnny Larsen,86.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,35,Ringsted IF
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Rasmus Haak,76.0,90.0,0.0,0.0,120.0,0.0,0.0,90.0,120.0,210.0,19,Ringsted IF
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Jesper Bojsen,74.0,90.0,0.0,0.0,112.5,0.0,0.0,90.0,112.5,202.5,16,VK 49
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Jan Jørgensen,90.0,92.5,0.0,0.0,125.0,0.0,0.0,92.5,125.0,217.5,40,AK Atlas
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Hans Henriksen,74.0,80.0,0.0,0.0,110.0,0.0,0.0,80.0,110.0,190.0,17,AK Gotha
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Frank Petersen,69.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,33,AK Atlas
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Alex Engell Thomsen,65.0,75.0,0.0,0.0,97.5,0.0,0.0,75.0,97.5,172.5,17,HG Vægtløftning/Styrkeløft
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Roland Giessing,115.0,107.5,0.0,0.0,115.0,0.0,0.0,107.5,115.0,222.5,34,AK Viking
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Bo Dokkedal,71.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,50,VK 49
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Alexey Boubnov,61.0,67.5,0.0,0.0,77.5,0.0,0.0,67.5,77.5,145.0,15,IK 99
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Anders Knudsen,68.0,65.0,0.0,0.0,87.5,0.0,0.0,65.0,87.5,152.5,17,VK 49
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Anders Mortensen,83.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,24,Ringsted IF
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Thomas Petersen,74.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,22,AK Atlas
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Martin Iversen,72.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,16,Ringsted IF
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Magnus Rasmussen,68.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,16,HG Vægtløftning/Styrkeløft
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Peter Knudsen,75.0,62.5,0.0,0.0,82.5,0.0,0.0,62.5,82.5,145.0,19,VK 49
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Naveed Akhtar,76.0,65.0,0.0,0.0,77.5,0.0,0.0,65.0,77.5,142.5,16,AK Gotha
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Erling Bell Petersen,68.0,62.5,0.0,0.0,70.0,0.0,0.0,62.5,70.0,132.5,59,AK Atlas
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Lasse Andersen,56.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,16,AK Viking
+JUBI CUP+LIGA 1.+2.,2000-08-19,male,Jerry Andersen,38.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,13,AK Viking
+JUBI CUP+LIGA 1.+2.,2000-08-19,female,Anja Bærentsen,63.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,21,AK Jyden
+JUBI CUP+LIGA 1.+2.,2000-08-19,female,Marga Jørgensen,54.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,45,Ringsted IF
+JUBI CUP+LIGA 1.+2.,2000-08-19,female,Trine Tersbøl,80.0,57.5,0.0,0.0,67.5,0.0,0.0,57.5,67.5,125.0,27,IK 99
+JUBI CUP+LIGA 1.+2.,2000-08-19,female,Katja Kokholm,67.0,37.5,0.0,0.0,45.0,0.0,0.0,37.5,45.0,82.5,32,IK 99
+JUBI CUP+LIGA 1.+2.,2000-08-19,female,Berit Hjort Bek,84.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,25,IK 99

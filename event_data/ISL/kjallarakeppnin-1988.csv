@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Kjallarakeppnin,1988-09-24,male 67.5 kg,Þorvaldur B. Rögnvaldsson,67.5,100.0,0.0,0.0,122.5,0.0,0.0,100.0,122.5,222.5,26,KR,S
+Kjallarakeppnin,1988-09-24,male 82.5 kg,Þorsteinn Leifsson,82.5,120.0,0.0,0.0,150.0,0.0,0.0,120.0,150.0,270.0,27,KR,S
+Kjallarakeppnin,1988-09-24,male 90 kg,Guðmundur Sigurðsson,90.0,125.0,0.0,0.0,140.0,0.0,0.0,125.0,140.0,265.0,42,ÍR,M40

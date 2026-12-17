@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kesäuniversiadit,2013-07-16,female 69,Vuohijoki Anni,66.98,77.0,0,0,98.0,0,0,77.0,98.0,175.0,25,TP,kv
+Kesäuniversiadit,2013-07-16,male 77,Johansson Jere,76.62,117.0,0,0,147.0,0,0,117.0,147.0,264.0,26,TP,kv
+Kesäuniversiadit,2013-07-16,male 94,Retulainen Eero,93.81,140.0,0,0,178.0,0,0,140.0,178.0,318.0,21,LoLif,kv

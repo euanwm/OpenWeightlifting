@@ -1,14 +1,14 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2024-04-10,male - Senior Menn,Adrian Henneli,89,105,110,114,130,135,-140,114,135,249
-AK Bjørgvin Seriestevne,2024-04-10,female - Ungdom Kvinner,Astrid Hermansen,40,14,16,17,17,19,21,17,21,38
-AK Bjørgvin Seriestevne,2024-04-10,female - Senior Kvinner,Ida Johannessen,71,47,50,53,67,-70,71,53,71,124
-AK Bjørgvin Seriestevne,2024-04-10,female - Veteran Kvinner over 40,Ingeborg Endresen,87,65,-68,-70,78,80,-84,65,80,145
-AK Bjørgvin Seriestevne,2024-04-10,female - Ungdom Kvinner,Ingrid Skag Skjefstad,40,28,30,31,34,37,39,31,39,70
-AK Bjørgvin Seriestevne,2024-04-10,female - Senior Kvinner,Iselin Hatlenes,71,65,68,-70,80,-84,85,68,85,153
-AK Bjørgvin Seriestevne,2024-04-10,female - Senior Kvinner,Lilly Småland,81,62,65,-67,83,86,89,65,89,154
-AK Bjørgvin Seriestevne,2024-04-10,male - Ungdom Menn,Lukas Haukefær,73,52,55,-57,64,68,-70,55,68,123
-AK Bjørgvin Seriestevne,2024-04-10,female - Veteran Kvinner over 40,Marianne Erdal Holm,71,-55,-58,58,71,75,-80,58,75,133
-AK Bjørgvin Seriestevne,2024-04-10,female - Junior Kvinner,Mathilde Loy Enger,71,56,59,-63,70,73,76,59,76,135
-AK Bjørgvin Seriestevne,2024-04-10,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,59,58,61,64,69,72,75,64,75,139
-AK Bjørgvin Seriestevne,2024-04-10,male - Senior Menn,Sindre K. Nesheim,109,120,-125,-130,155,162,-167,120,162,282
-AK Bjørgvin Seriestevne,2024-04-10,male - Senior Menn,Vetle Andersen,109,105,110,120,120,125,130,120,130,250
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2024-04-10,male - Senior Menn 89kg,Adrian Henneli,0,105,110,114,130,135,-140,114,135,249,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Ungdom Kvinner 40kg,Astrid Hermansen,0,14,16,17,17,19,21,17,21,38,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Senior Kvinner 71kg,Ida Johannessen,0,47,50,53,67,-70,71,53,71,124,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,65,-68,-70,78,80,-84,65,80,145,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,28,30,31,34,37,39,31,39,70,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Senior Kvinner 71kg,Iselin Hatlenes,0,65,68,-70,80,-84,85,68,85,153,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Senior Kvinner 81kg,Lilly Småland,0,62,65,-67,83,86,89,65,89,154,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,male - Ungdom Menn 73kg,Lukas Haukefær,0,52,55,-57,64,68,-70,55,68,123,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Veteran Kvinner over 40 71kg,Marianne Erdal Holm,0,-55,-58,58,71,75,-80,58,75,133,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Junior Kvinner 71kg,Mathilde Loy Enger,0,56,59,-63,70,73,76,59,76,135,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,female - Ungdom Kvinner 59kg,Sandra Viktoria N. Amundsen,0,58,61,64,69,72,75,64,75,139,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,male - Senior Menn 109kg,Sindre K. Nesheim,0,120,-125,-130,155,162,-167,120,162,282,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-04-10,male - Senior Menn 109kg,Vetle Andersen,0,105,110,120,120,125,130,120,130,250,0,AK Bjørgvin,Senior Menn,Bergenshallen

@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2024-02-16,female - Veteran Kvinner over 50,Anu Daviknes,81,28,30,32,40,42,-45,32,42,74
-Tønsberg-Kam. Seriestevne,2024-02-16,male - Junior Menn,Even R. Kaasa,102,63,65,68,87,91,-96,68,91,159
-Tønsberg-Kam. Seriestevne,2024-02-16,female - Senior Kvinner,Heidi Johansen,997,65,68,-70,80,85,-90,68,85,153
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2024-02-16,female - Veteran Kvinner over 50 81kg,Anu Daviknes,0,28,30,32,40,42,-45,32,42,74,0,Tønsberg-Kam.,Veteran Kvinner over 50,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-02-16,male - Junior Menn 102kg,Even R. Kaasa,0,63,65,68,87,91,-96,68,91,159,0,Tønsberg-Kam.,Junior Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-02-16,female - Senior Kvinner +87kg,Heidi Johansen,0,65,68,-70,80,85,-90,68,85,153,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg

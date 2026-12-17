@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2024 Stockholm,2024-01-28,male -61kg,Oliver VELLNER KRAFT,60.6,38.0,-42.0,-42.0,-42.0,42.0,47.0,38.0,47.0,85.0,12,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,male -67kg,Emanuel PIERONG,66.95,86.0,-88.0,-88.0,109.0,115.0,-120.0,86.0,115.0,201.0,39,Sigtuna AK
+Serie 1 2024 Stockholm,2024-01-28,male -67kg,David ENGLUND GRASS,66.8,-83.0,-83.0,83.0,112.0,-114.0,-114.0,83.0,112.0,195.0,42,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,male -67kg,Markus HALDAMMEN,66.75,-85.0,-85.0,-85.0,0.0,0.0,0.0,0.0,0.0,0.0,36,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,male -89kg,Jonas LINDGREN,88.6,73.0,-75.0,75.0,-90.0,90.0,-93.0,75.0,90.0,165.0,47,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,male -96kg,Adam MOHAMMADI,94.35,102.0,107.0,110.0,-127.0,132.0,-133.0,110.0,132.0,242.0,43,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,male -96kg,Niklas ZETTERVALL,94.65,78.0,82.0,-85.0,102.0,110.0,-112.0,82.0,110.0,192.0,36,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,male -96kg,Mats WILEEN HULTMAN,89.75,60.0,-62.0,62.0,79.0,83.0,-85.0,62.0,83.0,145.0,60,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,male -109kg,Edvin PERNÄNG THORMODSEN,103.6,70.0,75.0,-78.0,90.0,100.0,-110.0,75.0,100.0,175.0,18,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,female -49  kg,Caroline LAGERBORG,46.15,47.0,-49.0,49.0,61.0,64.0,-66.0,49.0,64.0,113.0,38,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,female -49  kg,Elaine WANG,48.65,40.0,-43.0,-43.0,-48.0,48.0,-50.0,40.0,48.0,88.0,27,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,female -55kg,Anna YANG,51.7,58.0,61.0,63.0,77.0,80.0,82.0,63.0,82.0,145.0,28,AK Nilas
+Serie 1 2024 Stockholm,2024-01-28,female -55kg,Katharine VASQUEZ GOMEZ,54.15,-50.0,50.0,53.0,60.0,63.0,65.0,53.0,65.0,118.0,37,Sigtuna AK
+Serie 1 2024 Stockholm,2024-01-28,female -55kg,Jenny RUNDGREN,52.9,45.0,48.0,50.0,60.0,-63.0,-64.0,50.0,60.0,110.0,47,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,female -55kg,Izabella JENNEHOLM,54.05,-57.0,-58.0,-58.0,0.0,0.0,0.0,0.0,0.0,0.0,32,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,female -59kg,Jasmine GRACIA,57.9,55.0,58.0,-60.0,-82.0,82.0,85.0,58.0,85.0,143.0,26,AK Nilas
+Serie 1 2024 Stockholm,2024-01-28,female -71kg,Jennifer ANDERSSON,64.5,75.0,79.0,82.0,-96.0,96.0,100.0,82.0,100.0,182.0,22,AK Nilas
+Serie 1 2024 Stockholm,2024-01-28,female -71kg,Rebecca ÖBERG,67.05,51.0,54.0,57.0,62.0,65.0,67.0,57.0,67.0,124.0,27,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,female -71kg,Ronica MARKÉ,69.45,50.0,53.0,-56.0,65.0,68.0,-71.0,53.0,68.0,121.0,27,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,female -71kg,Maria VARGÅRD,66.7,52.0,-55.0,-55.0,60.0,64.0,66.0,52.0,66.0,118.0,34,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,female -71kg,Cecilia ENGVALL,67.85,40.0,43.0,46.0,55.0,58.0,61.0,46.0,61.0,107.0,58,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,female -71kg,Jenny ATMER,69.5,41.0,43.0,-45.0,53.0,56.0,58.0,43.0,58.0,101.0,46,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,female -76kg,Åsa MÅRTENSSON,73.4,73.0,78.0,80.0,93.0,97.0,101.0,80.0,101.0,181.0,38,AK Nilas
+Serie 1 2024 Stockholm,2024-01-28,female -76kg,Mira LIDELL,71.15,65.0,68.0,70.0,80.0,85.0,90.0,70.0,90.0,160.0,29,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,female -76kg,Carola HANSEN,71.65,40.0,42.0,-44.0,55.0,-58.0,58.0,42.0,58.0,100.0,59,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,female -87kg,Hanna KARLSSON,81.1,72.0,74.0,76.0,89.0,93.0,97.0,76.0,97.0,173.0,31,Nordic AK
+Serie 1 2024 Stockholm,2024-01-28,female -87kg,Leah HELLER,86.15,65.0,68.0,-71.0,85.0,88.0,91.0,68.0,91.0,159.0,16,Spårvägens TLK
+Serie 1 2024 Stockholm,2024-01-28,female -87kg,Sarah HÅKANSSON,82.45,54.0,57.0,60.0,65.0,69.0,73.0,60.0,73.0,133.0,34,Spårvägens TLK

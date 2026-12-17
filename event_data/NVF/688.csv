@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-06-29,female - Senior Kvinner,Ina-Kristin Aasvang,71,55,58,60,78,80,82,60,82,142
-Spydeberg Atletene Seriestevne,2024-06-29,male - Senior Menn,Jonas Grønstad,81,95,100,-105,120,0,0,100,120,220
-Spydeberg Atletene Seriestevne,2024-06-29,male - Senior Menn,Jørgen Kjellevand,999,125,130,135,160,168,-175,135,168,303
-Spydeberg Atletene Seriestevne,2024-06-29,female - Veteran Kvinner over 35,Karoline Merli,71,-60,-60,60,73,77,-81,60,77,137
-Spydeberg Atletene Seriestevne,2024-06-29,female - Veteran Kvinner over 40,Linda Espenes,76,68,-70,70,80,83,85,70,85,155
-Spydeberg Atletene Seriestevne,2024-06-29,female - Senior Kvinner,Sara Broe Østvold,64,60,-63,63,75,78,81,63,81,144
-Spydeberg Atletene Seriestevne,2024-06-29,male - Senior Menn,Son Lam Phan,67,55,60,65,83,88,90,65,90,155
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-06-29,female - Senior Kvinner 71kg,Ina-Kristin Aasvang,0,55,58,60,78,80,82,60,82,142,0,Christiania AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-29,male - Senior Menn +109kg,Jørgen Kjellevand,0,125,130,135,160,168,-175,135,168,303,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-29,female - Veteran Kvinner over 35 71kg,Karoline Merli,0,-60,-60,60,73,77,-81,60,77,137,0,Oslo AK,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-29,female - Veteran Kvinner over 40 76kg,Linda Espenes,0,68,-70,70,80,83,85,70,85,155,0,Spydeberg Atletene,Veteran Kvinner over 40,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-29,female - Senior Kvinner 64kg,Sara Broe Østvold,0,60,-63,63,75,78,81,63,81,144,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-29,male - Senior Menn 67kg,Son Lam Phan,0,55,60,65,83,88,90,65,90,155,0,Christiania AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-29,male - Senior Menn 81kg,Jonas Grønstad,0,95,100,-105,120,0,0,100,120,220,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

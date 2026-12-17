@@ -1,0 +1,84 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JSM 2022 Borlänge,2022-12-17,male -55kg,Elias ÖSTLUND,50.6,58.0,62.0,64.0,70.0,74.0,76.0,64.0,76.0,140.0,17,Bergsjö AK
+JSM 2022 Borlänge,2022-12-17,male -61kg,Simon SPARELIUS,60.9,50.0,57.0,-62.0,65.0,71.0,-76.0,57.0,71.0,128.0,15,Norrköpings AK
+JSM 2022 Borlänge,2022-12-17,male -67kg,Vilmer YLISUVANTO,65.75,70.0,-74.0,75.0,80.0,90.0,95.0,75.0,95.0,170.0,16,TLK Lidköping
+JSM 2022 Borlänge,2022-12-17,male -67kg,Viktor KIRKEGAARD SVALENBERG,61.2,-42.0,42.0,46.0,-52.0,52.0,56.0,46.0,56.0,102.0,14,Landskrona AK
+JSM 2022 Borlänge,2022-12-17,male -73kg,Richie LEONG,72.2,95.0,100.0,-105.0,116.0,120.0,-0.0,100.0,120.0,220.0,20,Mossebergs AK
+JSM 2022 Borlänge,2022-12-17,male -73kg,Vilgot LUTZ,69.6,90.0,94.0,97.0,107.0,112.0,-115.0,97.0,112.0,209.0,16,Spårvägens TLK
+JSM 2022 Borlänge,2022-12-17,male -73kg,August QVIST,72.2,85.0,89.0,91.0,110.0,113.0,-119.0,91.0,113.0,204.0,18,Bergsjö AK
+JSM 2022 Borlänge,2022-12-17,male -73kg,Milo ENGZELL,69.2,-85.0,-88.0,88.0,107.0,111.0,-115.0,88.0,111.0,199.0,16,Sandvikens AK
+JSM 2022 Borlänge,2022-12-17,male -73kg,Andy CHRIS BASUKO,72.6,-84.0,85.0,-90.0,107.0,-112.0,112.0,85.0,112.0,197.0,16,Falköpings AIK
+JSM 2022 Borlänge,2022-12-17,male -73kg,Max ADERSJÖ,72.1,75.0,80.0,-84.0,100.0,105.0,108.0,80.0,108.0,188.0,20,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,male -73kg,Hannes G BJÖRKLUND,72.2,70.0,74.0,76.0,85.0,-90.0,90.0,76.0,90.0,166.0,17,Bergsjö AK
+JSM 2022 Borlänge,2022-12-17,male -73kg,Josef ROSSÄNG,68.5,67.0,-70.0,70.0,82.0,-85.0,85.0,70.0,85.0,155.0,17,Lugnet och Kristinegymnasiets IF
+JSM 2022 Borlänge,2022-12-17,male -73kg,Viktor SÖDERBERG,69.7,58.0,60.0,-62.0,73.0,76.0,-78.0,60.0,76.0,136.0,14,Lugnet och Kristinegymnasiets IF
+JSM 2022 Borlänge,2022-12-17,male -73kg,Mahdi MUSAVI,69.6,33.0,37.0,-40.0,40.0,-43.0,-43.0,37.0,40.0,77.0,14,Jönköpings AK
+JSM 2022 Borlänge,2022-12-17,male -81kg,Linus PERSSON,80.5,100.0,105.0,-107.0,128.0,135.0,-146.0,105.0,135.0,240.0,18,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,male -81kg,David STÅL,78.7,90.0,-94.0,94.0,107.0,-110.0,110.0,94.0,110.0,204.0,18,Dönje AK
+JSM 2022 Borlänge,2022-12-17,male -81kg,Simon PERSSON,79.6,85.0,88.0,-90.0,100.0,-103.0,103.0,88.0,103.0,191.0,18,Lugnet och Kristinegymnasiets IF
+JSM 2022 Borlänge,2022-12-17,male -81kg,Ville STYRLIND,80.8,80.0,85.0,-88.0,95.0,100.0,105.0,85.0,105.0,190.0,20,Ronneby AK
+JSM 2022 Borlänge,2022-12-17,male -81kg,Philip SVENSSON,79.7,72.0,76.0,-80.0,90.0,95.0,100.0,76.0,100.0,176.0,19,Jönköpings AK
+JSM 2022 Borlänge,2022-12-17,male -81kg,Alfred GRABAR,74.8,55.0,-60.0,63.0,65.0,71.0,-80.0,63.0,71.0,134.0,15,Jönköpings AK
+JSM 2022 Borlänge,2022-12-17,male -81kg,Tihm WARDAH-LILJEGREN,75.8,38.0,43.0,45.0,48.0,53.0,54.0,45.0,54.0,99.0,14,Jönköpings AK
+JSM 2022 Borlänge,2022-12-17,male -81kg,Oliver PERSSON,76.5,90.0,-95.0,96.0,-106.0,-107.0,-108.0,96.0,0.0,0.0,15,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,male -81kg,Noah VIKLUND,79.4,104.0,108.0,113.0,-127.0,-127.0,-127.0,113.0,0.0,0.0,19,Falu AK
+JSM 2022 Borlänge,2022-12-17,male -89kg,Alvin BROMAN,87.6,123.0,-128.0,-130.0,145.0,150.0,-155.0,123.0,150.0,273.0,19,Landskrona AK
+JSM 2022 Borlänge,2022-12-17,male -89kg,Victor GÖRANSSON MÖLLER,87.2,94.0,-97.0,-97.0,118.0,-122.0,122.0,94.0,122.0,216.0,18,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,male -89kg,Lage VIKLUND,88.3,90.0,95.0,100.0,109.0,115.0,-120.0,100.0,115.0,215.0,19,Spårvägens TLK
+JSM 2022 Borlänge,2022-12-17,male -89kg,Ture FRIBERG,85.4,-91.0,91.0,94.0,110.0,116.0,121.0,94.0,121.0,215.0,17,Dönje AK
+JSM 2022 Borlänge,2022-12-17,male -89kg,Olle JERNBERG LINDEGREN,85.5,-93.0,93.0,-95.0,110.0,-113.0,-0.0,93.0,110.0,203.0,18,Mariestads AIF
+JSM 2022 Borlänge,2022-12-17,male -89kg,Jakob JÄNES,87.1,-80.0,80.0,-84.0,100.0,105.0,-108.0,80.0,105.0,185.0,19,Sundsvalls AK
+JSM 2022 Borlänge,2022-12-17,male -89kg,Harry HADENIUS,84.3,68.0,72.0,75.0,84.0,89.0,-93.0,75.0,89.0,164.0,17,Visby AK
+JSM 2022 Borlänge,2022-12-17,male -96kg,Victor SUNDH,94.5,127.0,-135.0,136.0,155.0,165.0,172.0,136.0,172.0,308.0,19,Spårvägens TLK
+JSM 2022 Borlänge,2022-12-17,male -96kg,Mohammad MUSAVI,91.8,-105.0,-105.0,106.0,123.0,140.0,-145.0,106.0,140.0,246.0,17,Jönköpings AK
+JSM 2022 Borlänge,2022-12-17,male -96kg,Oskar JILDERBO,95.3,75.0,80.0,85.0,100.0,107.0,-110.0,85.0,107.0,192.0,18,Skara AK
+JSM 2022 Borlänge,2022-12-17,male -102kg,Jesper WESTIN,98.8,106.0,111.0,113.0,134.0,139.0,-142.0,113.0,139.0,252.0,20,Enångers AK
+JSM 2022 Borlänge,2022-12-17,male -102kg,Max BONA,98.3,106.0,-110.0,112.0,-135.0,-138.0,138.0,112.0,138.0,250.0,18,Ronneby AK
+JSM 2022 Borlänge,2022-12-17,male -102kg,Adam HELLBOM,98.7,100.0,106.0,110.0,120.0,-130.0,130.0,110.0,130.0,240.0,18,Lugnet och Kristinegymnasiets IF
+JSM 2022 Borlänge,2022-12-17,male -102kg,Niklas LUNDAHL,99.4,95.0,100.0,-106.0,110.0,-121.0,121.0,100.0,121.0,221.0,17,Lugnet och Kristinegymnasiets IF
+JSM 2022 Borlänge,2022-12-17,male -102kg,Matti KUHA,97.6,55.0,60.0,66.0,67.0,75.0,-80.0,66.0,75.0,141.0,15,Vikmanshyttans AK
+JSM 2022 Borlänge,2022-12-17,male -109kg,Felix ENGSTRÖM WALLMAN,104.7,95.0,100.0,104.0,125.0,131.0,137.0,104.0,137.0,241.0,17,Borlänge AK
+JSM 2022 Borlänge,2022-12-17,male -109kg,Elias AXELSSON,105.1,96.0,-101.0,101.0,-117.0,117.0,-125.0,101.0,117.0,218.0,18,Ronneby AK
+JSM 2022 Borlänge,2022-12-17,male +109kg,Eddie FOGELBERG,121.3,95.0,98.0,102.0,125.0,129.0,131.0,102.0,131.0,233.0,16,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,male +109kg,Elvis PERSSON,114.0,88.0,90.0,92.0,116.0,119.0,125.0,92.0,125.0,217.0,16,Olofströms FK
+JSM 2022 Borlänge,2022-12-17,female -45kg,Wilma ARVIDSSON,38.5,30.0,35.0,-39.0,37.0,42.0,44.0,35.0,44.0,79.0,11,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,female -45kg,Lina DOTZSKY,41.95,24.0,26.0,28.0,35.0,-38.0,-38.0,28.0,35.0,63.0,13,Borlänge AK
+JSM 2022 Borlänge,2022-12-17,female -49  kg,Bianca WASBERGER,47.35,26.0,30.0,-32.0,35.0,40.0,-42.0,30.0,40.0,70.0,14,Landskrona AK
+JSM 2022 Borlänge,2022-12-17,female -55kg,Tindra WESSMAN,54.8,47.0,49.0,-54.0,60.0,65.0,-68.0,49.0,65.0,114.0,20,Allmänna SK
+JSM 2022 Borlänge,2022-12-17,female -55kg,Zejna TURKOVIC,52.35,42.0,44.0,48.0,49.0,53.0,-58.0,48.0,53.0,101.0,18,Landskrona AK
+JSM 2022 Borlänge,2022-12-17,female -55kg,Ingrid GARLAND,54.1,37.0,40.0,43.0,48.0,52.0,-54.0,43.0,52.0,95.0,17,Visby AK
+JSM 2022 Borlänge,2022-12-17,female -55kg,Sandra SKÖLD,51.95,40.0,-42.0,-42.0,48.0,50.0,53.0,40.0,53.0,93.0,18,Borlänge AK
+JSM 2022 Borlänge,2022-12-17,female -55kg,Emilia ALEXANDERSSON,52.85,33.0,36.0,38.0,42.0,46.0,50.0,38.0,50.0,88.0,13,Landskrona AK
+JSM 2022 Borlänge,2022-12-17,female -55kg,Julia SPARELIUS,50.0,33.0,36.0,-39.0,-45.0,45.0,51.0,36.0,51.0,87.0,12,Norrköpings AK
+JSM 2022 Borlänge,2022-12-17,female -59kg,Tilde MUHRMAN,57.9,70.0,73.0,-75.0,86.0,90.0,93.0,73.0,93.0,166.0,18,Falu AK
+JSM 2022 Borlänge,2022-12-17,female -59kg,Alva LARSSON,58.35,58.0,61.0,64.0,73.0,78.0,-82.0,64.0,78.0,142.0,20,Mossebergs AK
+JSM 2022 Borlänge,2022-12-17,female -59kg,Millie KARLSSON,57.85,50.0,53.0,-56.0,71.0,-74.0,-74.0,53.0,71.0,124.0,16,Olofströms FK
+JSM 2022 Borlänge,2022-12-17,female -59kg,Stina BERGREN,57.45,50.0,-52.0,-52.0,62.0,64.0,65.0,50.0,65.0,115.0,17,Lugnet och Kristinegymnasiets IF
+JSM 2022 Borlänge,2022-12-17,female -59kg,Gabriella DANNBERG,56.35,-47.0,-51.0,51.0,-57.0,59.0,-62.0,51.0,59.0,110.0,17,Sandvikens AK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Nellie VIKSTRÖM,63.4,70.0,73.0,74.0,89.0,93.0,95.0,74.0,95.0,169.0,15,Falu AK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Josefin ANDERSSON,60.1,-71.0,71.0,73.0,85.0,-88.0,-88.0,73.0,85.0,158.0,18,Falköpings AIK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Elsa ÖRNEBLAD,63.6,63.0,65.0,68.0,80.0,84.0,-88.0,68.0,84.0,152.0,17,Spårvägens TLK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Amanda GOLDMANN,62.4,59.0,-62.0,63.0,77.0,-80.0,-82.0,63.0,77.0,140.0,17,Trosa AIF
+JSM 2022 Borlänge,2022-12-17,female -64kg,Fiona NORDSTRÖM,61.0,58.0,64.0,-66.0,-75.0,75.0,-80.0,64.0,75.0,139.0,19,Landskrona AK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Elina GABRIELLI,61.5,50.0,55.0,58.0,65.0,70.0,73.0,58.0,73.0,131.0,18,Atletakademin TK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Tilde WESSMAN,62.4,-58.0,58.0,60.0,70.0,-73.0,-73.0,60.0,70.0,130.0,20,Allmänna SK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Sofie ERIKSSON,60.1,53.0,56.0,-59.0,66.0,-70.0,-70.0,56.0,66.0,122.0,18,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,female -64kg,Cassandra DANNBERG,60.9,47.0,-51.0,-54.0,60.0,65.0,-69.0,47.0,65.0,112.0,17,Sandvikens AK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Ella ÖSTMAN,60.4,40.0,43.0,45.0,52.0,-55.0,55.0,45.0,55.0,100.0,14,Borlänge AK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Ellen LIBERG,60.6,45.0,-47.0,-47.0,48.0,-52.0,-52.0,45.0,48.0,93.0,19,Norrköpings AK
+JSM 2022 Borlänge,2022-12-17,female -64kg,Farah ALBREJY,64.0,-28.0,28.0,-30.0,38.0,-40.0,-40.0,28.0,38.0,66.0,15,Sandvikens AK
+JSM 2022 Borlänge,2022-12-17,female -71kg,Ida MELIN SJÖ,70.5,67.0,70.0,-73.0,84.0,88.0,91.0,70.0,91.0,161.0,17,Jönköpings AK
+JSM 2022 Borlänge,2022-12-17,female -71kg,Alma FREIJ,66.0,65.0,69.0,-74.0,83.0,87.0,92.0,69.0,92.0,161.0,20,Crossfit Gårda AK
+JSM 2022 Borlänge,2022-12-17,female -71kg,Lovisa LARSSON,69.9,55.0,59.0,-63.0,75.0,-79.0,80.0,59.0,80.0,139.0,18,Vikmanshyttans AK
+JSM 2022 Borlänge,2022-12-17,female -71kg,Thea BENGTSSON,65.9,-46.0,46.0,48.0,54.0,-58.0,-0.0,48.0,54.0,102.0,20,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,female -71kg,Anna KOLSTAD,65.5,33.0,35.0,37.0,50.0,-54.0,54.0,37.0,54.0,91.0,17,Lugnet och Kristinegymnasiets IF
+JSM 2022 Borlänge,2022-12-17,female -76kg,Fanny KÖHLER,74.0,66.0,70.0,-73.0,81.0,85.0,90.0,70.0,90.0,160.0,16,Falköpings AIK
+JSM 2022 Borlänge,2022-12-17,female -76kg,Tea EDMAN IHREGREN,74.6,48.0,50.0,52.0,60.0,-63.0,63.0,52.0,63.0,115.0,19,Jönköpings AK
+JSM 2022 Borlänge,2022-12-17,female -76kg,Elsa LUNDIN,76.0,42.0,-45.0,-45.0,58.0,61.0,64.0,42.0,64.0,106.0,14,Spårvägens TLK
+JSM 2022 Borlänge,2022-12-17,female -81kg,Leah HELLER,78.65,-68.0,69.0,-73.0,83.0,86.0,-89.0,69.0,86.0,155.0,15,Spårvägens TLK
+JSM 2022 Borlänge,2022-12-17,female -81kg,Siri FOGELBERG,79.05,60.0,64.0,-70.0,83.0,-86.0,-87.0,64.0,83.0,147.0,14,Sörby BoIS
+JSM 2022 Borlänge,2022-12-17,female -81kg,Minna HELOAHO,78.25,-63.0,63.0,-66.0,78.0,82.0,-85.0,63.0,82.0,145.0,17,Borlänge AK
+JSM 2022 Borlänge,2022-12-17,female -81kg,Nathalie PERSSON,79.6,38.0,-42.0,-42.0,39.0,43.0,45.0,38.0,45.0,83.0,18,Landskrona AK
+JSM 2022 Borlänge,2022-12-17,female -87kg,Alva BYLUND NYSTRÖM,82.3,53.0,-57.0,-58.0,70.0,75.0,81.0,53.0,81.0,134.0,18,Dönje AK
+JSM 2022 Borlänge,2022-12-17,female +87kg,Ellen ERIKSSON,99.5,69.0,73.0,75.0,87.0,92.0,96.0,75.0,96.0,171.0,20,Karlstads AK
+JSM 2022 Borlänge,2022-12-17,female +87kg,Elina BÖRJESSON,97.25,67.0,71.0,74.0,86.0,90.0,95.0,74.0,95.0,169.0,19,Ronneby AK

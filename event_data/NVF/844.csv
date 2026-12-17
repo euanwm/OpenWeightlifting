@@ -1,4 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2024-09-28,female - Veteran Kvinner over 45,Andrea Wensberg,76,32,35,38,45,48,51,38,51,89
-Stavanger AK Seriestevne,2024-09-28,female - Veteran Kvinner over 50,Anita Kristoffersen,64,32,35,38,44,47,-50,38,47,85
-Stavanger AK Seriestevne,2024-09-28,female - Veteran Kvinner over 50,Jorunn Alvilde Meling,55,20,-22,-22,-25,-26,27,20,27,47
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2024-09-28,female - Veteran Kvinner over 45 76kg,Andrea Wensberg,0,32,35,38,45,48,51,38,51,89,0,Stavanger AK,Veteran Kvinner over 45,Siddishallen
+Stavanger AK Seriestevne,2024-09-28,female - Veteran Kvinner over 50 64kg,Anita Kristoffersen,0,32,35,38,44,47,-50,38,47,85,0,Stavanger AK,Veteran Kvinner over 50,Siddishallen
+Stavanger AK Seriestevne,2024-09-28,female - Veteran Kvinner over 50 55kg,Jorunn Alvilde Meling,0,20,-22,-22,-25,-26,27,20,27,47,0,Stavanger AK,Veteran Kvinner over 50,Siddishallen
+Stavanger AK Seriestevne,2024-09-28,male - Veteran Menn over 55 89kg,Dag A Klinkenberg,0,65,70,73,85,-90,-90,73,85,158,0,Stavanger AK,Veteran Menn over 55,Siddishallen
+Stavanger AK Seriestevne,2024-09-28,male - Veteran Menn over 45 96kg,Juraj Szigeti,0,83,88,90,95,100,105,90,105,195,0,Stavanger AK,Veteran Menn over 45,Siddishallen
+Stavanger AK Seriestevne,2024-09-28,male - Ungdom Menn 81kg,Jakub Ragnar Szigeti,0,-55,55,60,75,-80,-80,60,75,135,0,Stavanger AK,Ungdom Menn,Siddishallen
+Stavanger AK Seriestevne,2024-09-28,male - Veteran Menn over 40 81kg,Mikal Bellesen Nygaard,0,70,-75,75,90,100,0,75,100,175,0,Stavanger AK,Veteran Menn over 40,Siddishallen

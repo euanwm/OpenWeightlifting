@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Puntti-Karhujen pk-/jv-kilpailu,2019-05-15,female 71,Virtanen Tiia,69.4,33.0,0,0,50.0,0,0,33.0,50.0,83.0,41,PuKa,jv
+Puntti-Karhujen pk-/jv-kilpailu,2019-05-15,male 89,Grönman Toni,88.0,115.0,0,0,140.0,0,0,115.0,140.0,255.0,37,PuKa,pk
+Puntti-Karhujen pk-/jv-kilpailu,2019-05-15,male 89,Ojala Jani,88.0,69.0,0,0,60.0,0,0,69.0,60.0,129.0,47,PuKa,pk
+Puntti-Karhujen pk-/jv-kilpailu,2019-05-15,male 102,Mäkelä Petri,97.3,80.0,0,0,105.0,0,0,80.0,105.0,185.0,41,PuKa,jv

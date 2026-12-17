@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship,1986-04-19,male 60 kg,Þorkell Þórisson,60.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,23,ICE,U23
+Nordic Championship,1986-04-19,male 100 kg,Birgir Þór Borgþórsson,100.0,130.0,0.0,0.0,170.0,0.0,0.0,130.0,170.0,300.0,28,ICE,S
+Nordic Championship,1986-04-19,male 100 kg,Guðmundur Sigurðsson,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,40,ICE,M40
+Nordic Championship,1986-04-19,male 110+ kg,Óskar Kárason,110.1,135.0,0.0,0.0,165.0,0.0,0.0,135.0,165.0,300.0,28,ICE,S

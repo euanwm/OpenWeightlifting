@@ -1,0 +1,20 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KM BEGYNDER,1998-04-18,male,Michael Nielsen,102.0,102.5,0.0,0.0,117.5,0.0,0.0,102.5,117.5,220.0,32,AK Viking
+KM BEGYNDER,1998-04-18,male,Laus Hansson,89.0,87.5,0.0,0.0,115.0,0.0,0.0,87.5,115.0,202.5,28,AK Viking
+KM BEGYNDER,1998-04-18,male,Tommy Andreasen,91.0,82.5,0.0,0.0,115.0,0.0,0.0,82.5,115.0,197.5,37,AK Viking
+KM BEGYNDER,1998-04-18,male,Jimi Nielsen,74.0,67.5,0.0,0.0,100.0,0.0,0.0,67.5,100.0,167.5,25,AK Viking
+KM BEGYNDER,1998-04-18,male,Gulsher Khan,66.0,67.5,0.0,0.0,85.0,0.0,0.0,67.5,85.0,152.5,16,AK Gotha
+KM BEGYNDER,1998-04-18,male,Erik Pedersen,79.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,31,IK 99
+KM BEGYNDER,1998-04-18,male,Hans Henriksen,68.0,60.0,0.0,0.0,85.0,0.0,0.0,60.0,85.0,145.0,14,AK Gotha
+KM BEGYNDER,1998-04-18,male,Henrik Jensen,73.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,17,AK Gotha
+KM BEGYNDER,1998-04-18,male,Jesper Taxbøl,83.0,67.5,0.0,0.0,85.0,0.0,0.0,67.5,85.0,152.5,19,AK Viking
+KM BEGYNDER,1998-04-18,male,Kasper Jacobsen,66.0,57.5,0.0,0.0,65.0,0.0,0.0,57.5,65.0,122.5,17,AK Viking
+KM BEGYNDER,1998-04-18,male,Kenneth Hansen,62.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,17,AK Viking
+KM BEGYNDER,1998-04-18,male,Steen Sonne,86.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,35,AK Gotha
+KM BEGYNDER,1998-04-18,male,Allan Lotze,61.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,14,AK Viking
+KM BEGYNDER,1998-04-18,male,Jesper Pedersen,70.0,45.0,0.0,0.0,52.5,0.0,0.0,45.0,52.5,97.5,17,AK Viking
+KM BEGYNDER,1998-04-18,male,Lasse Andersen,46.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,14,AK Viking
+KM BEGYNDER,1998-04-18,male,Per Blindbæk,52.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,13,AK Viking
+KM BEGYNDER,1998-04-18,male,Kasper R. Andersen,60.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,14,AK Dan
+KM BEGYNDER,1998-04-18,male,Mads Larsson,46.0,12.5,0.0,0.0,15.0,0.0,0.0,12.5,15.0,27.5,11,AK Gotha
+KM BEGYNDER,1998-04-18,female,Tanja Pedersen,65.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,17,AK Gotha

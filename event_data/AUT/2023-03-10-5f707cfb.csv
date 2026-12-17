@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+MM SVS vs. TRK,2023-03-10,male -81,Najemnik Matthias,78.4,82.0,0,0,101.0,0,0,82.0,101.0,183.0,51,SVS OMV Schwechat,NÖ,yes
+MM SVS vs. TRK,2023-03-10,male -89,Najemnik Christoph,87.1,105.0,0,0,125.0,0,0,105.0,125.0,230.0,26,SVS OMV Schwechat,NÖ,yes
+MM SVS vs. TRK,2023-03-10,female -59,Cervinka Annika,56.1,44.0,0,0,52.0,0,0,44.0,52.0,96.0,23,SVS OMV Schwechat,NÖ,yes
+MM SVS vs. TRK,2023-03-10,male -73,Kuschev Daniel,71.5,65.0,0,0,80.0,0,0,65.0,80.0,145.0,34,SVS OMV Schwechat,NÖ,yes
+MM SVS vs. TRK,2023-03-10,male +109,Schrall Tobias,115.4,75.0,0,0,100.0,0,0,75.0,100.0,175.0,20,SVS OMV Schwechat,NÖ,yes
+MM SVS vs. TRK,2023-03-10,female -64,"Pretterklieber Bettina, Dr.",63.6,47.0,0,0,61.0,0,0,47.0,61.0,108.0,45,ASKÖ AK Traiskirchen,NÖ,yes
+MM SVS vs. TRK,2023-03-10,female -64,Mendes Dagmar,60.4,36.0,0,0,48.0,0,0,36.0,48.0,84.0,48,ASKÖ AK Traiskirchen,NÖ,yes
+MM SVS vs. TRK,2023-03-10,female -59,"Führinger Karina, MA",56.6,48.0,0,0,64.0,0,0,48.0,64.0,112.0,31,ASKÖ AK Traiskirchen,NÖ,yes
+MM SVS vs. TRK,2023-03-10,male -96,Papes Bernhard,94.9,80.0,0,0,88.0,0,0,80.0,88.0,168.0,39,ASKÖ AK Traiskirchen,NÖ,yes
+MM SVS vs. TRK,2023-03-10,male -96,Orth Pavol,90.7,100.0,0,0,132.0,0,0,100.0,132.0,232.0,34,ASKÖ AK Traiskirchen,NÖ,yes

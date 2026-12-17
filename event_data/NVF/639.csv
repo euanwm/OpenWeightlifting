@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2024-04-11,female - Ungdom Kvinner,Arwen Olea D. Ravneng,64,20,22,24,25,28,30,24,30,54
-T&IL National Seriestevne,2024-04-11,male - Ungdom Menn,Cornelis Belsby,55,23,25,27,33,36,38,27,38,65
-T&IL National Seriestevne,2024-04-11,male - Ungdom Menn,Darian D. Amundsen,49,12,13,14,-17,20,22,14,22,36
-T&IL National Seriestevne,2024-04-11,male - Ungdom Menn,Emil Marberg,55,24,-26,-27,27,30,33,24,33,57
-T&IL National Seriestevne,2024-04-11,male - Veteran Menn over 35,Erlend Nordrum,89,60,-65,65,80,-85,85,65,85,150
-T&IL National Seriestevne,2024-04-11,male - Ungdom Menn,John Martin Torres Eriksen,73,28,30,32,37,40,42,32,42,74
-T&IL National Seriestevne,2024-04-11,male - Ungdom Menn,Jørgen Bysveen,61,53,57,61,70,74,76,61,76,137
-T&IL National Seriestevne,2024-04-11,male - Ungdom Menn,Marius Karagiannis,61,50,53,-55,60,-65,65,53,65,118
-T&IL National Seriestevne,2024-04-11,male - Veteran Menn over 50,Roy Arne Bysveen,67,35,40,45,50,-55,55,45,55,100
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2024-04-11,female - Ungdom Kvinner 64kg,Arwen Olea D. Ravneng,0,20,22,24,25,28,30,24,30,54,0,T&IL National,Ungdom Kvinner,Sarpsborg
+T&IL National Seriestevne,2024-04-11,male - Veteran Menn over 35 89kg,Erlend Nordrum,0,60,-65,65,80,-85,85,65,85,150,0,T&IL National,Veteran Menn over 35,Sarpsborg
+T&IL National Seriestevne,2024-04-11,male - Ungdom Menn 73kg,John Martin Torres Eriksen,0,28,30,32,37,40,42,32,42,74,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Seriestevne,2024-04-11,male - Ungdom Menn 61kg,Jørgen Bysveen,0,53,57,61,70,74,76,61,76,137,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Seriestevne,2024-04-11,male - Ungdom Menn 61kg,Marius Karagiannis,0,50,53,-55,60,-65,65,53,65,118,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Seriestevne,2024-04-11,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,35,40,45,50,-55,55,45,55,100,0,T&IL National,Veteran Menn over 50,Sarpsborg
+T&IL National Seriestevne,2024-04-11,male - Ungdom Menn 55kg,Cornelis Belsby,0,23,25,27,33,36,38,27,38,65,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Seriestevne,2024-04-11,male - Ungdom Menn 49kg,Darian D. Amundsen,0,12,13,14,-17,20,22,14,22,36,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Seriestevne,2024-04-11,male - Ungdom Menn 55kg,Emil Marberg,0,24,-26,-27,27,30,33,24,33,57,0,T&IL National,Ungdom Menn,Sarpsborg

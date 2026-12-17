@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Øst masters 2023,2023-11-04,male 35-39år  -67kg,Silviu Calin,65.9,73.0,77.0,-81.0,91.0,-94.0,-94.0,77.0,91.0,168.0,39,Alfa Omega
+Øst masters 2023,2023-11-04,male 35-39år  -89kg,Lennert Schultz,87.2,75.0,78.0,81.0,106.0,-111.0,-111.0,81.0,106.0,187.0,37,Ringsted IF
+Øst masters 2023,2023-11-04,male 35-39år  -96kg,Mikkel Rosenløv Bondo,95.3,78.0,83.0,-87.0,110.0,115.0,120.0,83.0,120.0,203.0,37,Bagsværd VK
+Øst masters 2023,2023-11-04,male 40-44år  -73kg,Ilya Radko,72.6,69.0,73.0,-75.0,80.0,84.0,-88.0,73.0,84.0,157.0,42,Bagsværd VK
+Øst masters 2023,2023-11-04,male 40-44år  -89kg,Lars Ottesen,85.2,-87.0,87.0,-90.0,107.0,112.0,-116.0,87.0,112.0,199.0,40,Alfa Omega
+Øst masters 2023,2023-11-04,male 40-44år  -96kg,Morten Salling Gudnitz,90.9,90.0,95.0,100.0,110.0,-120.0,120.0,100.0,120.0,220.0,41,Ålholm IF
+Øst masters 2023,2023-11-04,male 45-49år  -81kg,Morten Enevoldsen,79.7,67.0,70.0,-76.0,85.0,90.0,93.0,70.0,93.0,163.0,46,Bagsværd VK
+Øst masters 2023,2023-11-04,male 45-49år  -81kg,Jakob Frandsen,76.2,-59.0,59.0,64.0,75.0,80.0,85.0,64.0,85.0,149.0,47,Alfa Omega
+Øst masters 2023,2023-11-04,male 45-49år  -109kg,Janick Navne,104.9,72.0,-76.0,78.0,104.0,108.0,110.0,78.0,110.0,188.0,49,Gladsaxe Crossfit
+Øst masters 2023,2023-11-04,male 50-54år  -73kg,Ulrich Thomsen,72.3,57.0,-60.0,-60.0,71.0,74.0,-77.0,57.0,74.0,131.0,51,AK Thor
+Øst masters 2023,2023-11-04,male 50-54år  -89kg,Jan Flaaris,82.5,45.0,48.0,-50.0,51.0,55.0,59.0,48.0,59.0,107.0,51,Alfa Omega
+Øst masters 2023,2023-11-04,male 50-54år  -96kg,Henrik Schmidt-Lund,93.0,81.0,84.0,-87.0,102.0,-106.0,107.0,84.0,107.0,191.0,49,Alfa Omega
+Øst masters 2023,2023-11-04,male 50-54år  -96kg,Alex Nielsen,95.1,75.0,78.0,-82.0,90.0,94.0,-100.0,78.0,94.0,172.0,53,Ålholm IF
+Øst masters 2023,2023-11-04,male 50-54år  -96kg,Anders Richardt Møller Madsen,94.1,-69.0,69.0,73.0,92.0,-96.0,100.0,73.0,100.0,173.0,51,Alfa Omega
+Øst masters 2023,2023-11-04,male 55-59år  -81kg,Kent Rømer,80.8,73.0,76.0,81.0,85.0,-95.0,-95.0,81.0,85.0,166.0,55,Ålholm IF
+Øst masters 2023,2023-11-04,male 55-59år  -96kg,Lars Kjærulf,93.7,67.0,-70.0,-70.0,80.0,-85.0,87.0,67.0,87.0,154.0,56,Alfa Omega
+Øst masters 2023,2023-11-04,male 60-64år  -81kg,Klaus Lambæk,79.3,57.0,60.0,-64.0,68.0,72.0,-75.0,60.0,72.0,132.0,61,Gladsaxe Crossfit
+Øst masters 2023,2023-11-04,male 60-64år  -96kg,Thomas Sandager,95.3,70.0,-75.0,75.0,90.0,100.0,103.0,75.0,103.0,178.0,61,HG Vægtløftning/Styrkeløft
+Øst masters 2023,2023-11-04,male 65-69år  -89kg,Michael Bræmer,81.6,31.0,33.0,-35.0,41.0,44.0,47.0,33.0,47.0,80.0,69,Alfa Omega
+Øst masters 2023,2023-11-04,male 70-74år  -81kg,Erik Lennett,74.6,43.0,46.0,50.0,60.0,65.0,70.0,50.0,70.0,120.0,74,Ringsted IF
+Øst masters 2023,2023-11-04,male 70-74år  -96kg,Niels Yde,89.8,37.0,42.0,44.0,44.0,47.0,50.0,44.0,50.0,94.0,71,Alfa Omega
+Øst masters 2023,2023-11-04,male 70-74år  -96kg,Dennis Wind,90.9,34.0,-37.0,37.0,43.0,-46.0,46.0,37.0,46.0,83.0,69,Alfa Omega
+Øst masters 2023,2023-11-04,male 75-79år  -81kg,Erling Johansen,79.9,50.0,-55.0,55.0,65.0,-72.0,-72.0,55.0,65.0,120.0,79,HG Vægtløftning/Styrkeløft
+Øst masters 2023,2023-11-04,male 80-84år  -89kg,Preben Bejlegård Petersen,82.1,34.0,37.0,-40.0,45.0,49.0,-51.0,37.0,49.0,86.0,83,Ringsted IF
+Øst masters 2023,2023-11-04,female 35-39år  -71kg,Nina Babore Skyhøj,69.3,65.0,68.0,71.0,80.0,83.0,86.0,71.0,86.0,157.0,39,Alfa Omega
+Øst masters 2023,2023-11-04,female 35-39år  -71kg,Chiara Stevanato,65.3,60.0,64.0,69.0,78.0,82.0,-86.0,69.0,82.0,151.0,36,Alfa Omega
+Øst masters 2023,2023-11-04,female 40-44år  -64kg,Jenny Thers Rée,60.0,39.0,40.0,-42.0,48.0,-50.0,-50.0,40.0,48.0,88.0,43,Alfa Omega
+Øst masters 2023,2023-11-04,female 40-44år  -76kg,Vinnie Davida Søndergaard,73.1,34.0,37.0,39.0,45.0,-49.0,-50.0,39.0,45.0,84.0,42,Bagsværd VK
+Øst masters 2023,2023-11-04,female 45-49år  -55kg,Rikke Jakobsen,54.4,48.0,-51.0,51.0,58.0,60.0,62.0,51.0,62.0,113.0,49,Ålholm IF
+Øst masters 2023,2023-11-04,female 45-49år  -59kg,Omera Khan,57.1,42.0,45.0,-47.0,55.0,-58.0,-58.0,45.0,55.0,100.0,47,AK Thor
+Øst masters 2023,2023-11-04,female 50-54år  -64kg,Mette Brynjolf Jepsen,62.1,54.0,58.0,61.0,65.0,70.0,75.0,61.0,75.0,136.0,53,Gladsaxe Crossfit
+Øst masters 2023,2023-11-04,female 50-54år  -71kg,Sofia Denoux Newson,70.0,28.0,-31.0,31.0,33.0,35.0,38.0,31.0,38.0,69.0,53,AK Viking
+Øst masters 2023,2023-11-04,female 50-54år  +87kg,Vivian Olesen,88.0,35.0,-38.0,39.0,40.0,43.0,46.0,39.0,46.0,85.0,50,AK Gotha
+Øst masters 2023,2023-11-04,female 55-59år  -64kg,Lis Glasdam Jensen,63.4,33.0,-35.0,35.0,44.0,47.0,49.0,35.0,49.0,84.0,55,Alfa Omega
+Øst masters 2023,2023-11-04,female 60-64år  -64kg,Amanda Obel Rosendahl,61.7,35.0,37.0,38.0,50.0,52.0,53.0,38.0,53.0,91.0,61,AK Viking
+Øst masters 2023,2023-11-04,female 65-69år  -55kg,Marga Jørgensen,55.0,-28.0,30.0,32.0,35.0,38.0,40.0,32.0,40.0,72.0,68,Ringsted IF

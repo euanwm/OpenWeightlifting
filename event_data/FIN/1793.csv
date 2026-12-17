@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (TaSi),2021-09-24,female 45,Uschanoff Kerttu,42.0,19.0,0,0,25.0,0,0,19.0,25.0,44.0,12,TaSi,jv
+Piirikunnallinen kilpailu (TaSi),2021-09-24,male 55,Minkkinen Ukko,51.3,35.0,0,0,45.0,0,0,35.0,45.0,80.0,13,TaSi,pk
+Piirikunnallinen kilpailu (TaSi),2021-09-24,male 61,Röbalkin Miron,60.8,20.0,0,0,32.0,0,0,20.0,32.0,52.0,12,TaSi,jv
+Piirikunnallinen kilpailu (TaSi),2021-09-24,male 73,Jännes Eliel,71.0,70.0,0,0,95.0,0,0,70.0,95.0,165.0,14,TaSi,pk
+Piirikunnallinen kilpailu (TaSi),2021-09-24,male 81,Siren Riku,80.0,105.0,0,0,120.0,0,0,105.0,120.0,225.0,29,TaSi,pk

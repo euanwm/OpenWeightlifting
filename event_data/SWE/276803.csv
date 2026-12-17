@@ -1,0 +1,85 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+USM 2023 Norrköping,2023-05-20,male -49kg,Izack KOSKELA,42.9,30.0,33.0,35.0,41.0,43.0,45.0,35.0,45.0,80.0,12,Olofströms FK
+USM 2023 Norrköping,2023-05-20,male -49kg,Matteus PERSSON,48.3,32.0,35.0,-38.0,43.0,-47.0,-47.0,35.0,43.0,78.0,12,Trelleborgs ABK
+USM 2023 Norrköping,2023-05-20,male -49kg,Adam PERSSON,47.4,28.0,31.0,33.0,33.0,36.0,38.0,33.0,38.0,71.0,12,Sörby BoIS
+USM 2023 Norrköping,2023-05-20,male -49kg,Ted SÖDERBERG,38.0,21.0,-23.0,23.0,24.0,26.0,28.0,23.0,28.0,51.0,9,Bergsjö AK
+USM 2023 Norrköping,2023-05-20,male -55kg,Isac ALMÉR,52.4,35.0,40.0,-45.0,50.0,55.0,58.0,40.0,58.0,98.0,15,Trelleborgs ABK
+USM 2023 Norrköping,2023-05-20,male -55kg,Albin VALRYGG,54.2,39.0,-42.0,42.0,-50.0,51.0,-54.0,42.0,51.0,93.0,14,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,male -55kg,Joel LAAKSO,53.0,37.0,40.0,-42.0,47.0,-51.0,51.0,40.0,51.0,91.0,14,Falköpings AIK
+USM 2023 Norrköping,2023-05-20,male -55kg,Linus SKOG,50.5,27.0,29.0,31.0,-38.0,40.0,-43.0,31.0,40.0,71.0,13,Karlstads AK
+USM 2023 Norrköping,2023-05-20,male -55kg,Elias FRELIN,54.0,26.0,28.0,29.0,30.0,33.0,35.0,29.0,35.0,64.0,13,Bergsjö AK
+USM 2023 Norrköping,2023-05-20,male -61kg,Casper PELINDER,60.1,-73.0,73.0,77.0,85.0,91.0,-95.0,77.0,91.0,168.0,16,Malmö LK
+USM 2023 Norrköping,2023-05-20,male -61kg,Milton KARLSSON,60.3,45.0,48.0,50.0,-55.0,55.0,60.0,50.0,60.0,110.0,12,Borlänge AK
+USM 2023 Norrköping,2023-05-20,male -61kg,Caspian RASMUSSEN,57.6,44.0,46.0,-48.0,-55.0,-56.0,56.0,46.0,56.0,102.0,13,Ronneby AK
+USM 2023 Norrköping,2023-05-20,male -61kg,Elvin LJUNGGREN,58.6,35.0,38.0,-40.0,43.0,46.0,50.0,38.0,50.0,88.0,13,Karlstads AK
+USM 2023 Norrköping,2023-05-20,male -67kg,Milo ENGZELL,66.1,85.0,90.0,-95.0,105.0,-110.0,-110.0,90.0,105.0,195.0,17,Sandvikens AK
+USM 2023 Norrköping,2023-05-20,male -67kg,Simon SPARELIUS,65.8,64.0,68.0,-71.0,75.0,80.0,90.0,68.0,90.0,158.0,15,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,male -67kg,Lukas TYDAL,64.5,-52.0,-52.0,53.0,75.0,79.0,-86.0,53.0,79.0,132.0,16,Falu AK
+USM 2023 Norrköping,2023-05-20,male -67kg,Viktor KIRKEGAARD SVALENBERG,64.9,44.0,48.0,51.0,54.0,58.0,62.0,51.0,62.0,113.0,15,Landskrona AK
+USM 2023 Norrköping,2023-05-20,male -67kg,Milton REHN,62.7,30.0,-32.0,-32.0,40.0,-42.0,42.0,30.0,42.0,72.0,13,Olofströms FK
+USM 2023 Norrköping,2023-05-20,male -67kg,Milan ROSÉN,62.5,26.0,28.0,30.0,-29.0,29.0,-32.0,30.0,29.0,59.0,12,Bergsjö AK
+USM 2023 Norrköping,2023-05-20,male -73kg,Vilgot LUTZ,71.9,-96.0,98.0,-101.0,116.0,-120.0,-121.0,98.0,116.0,214.0,17,Spårvägens TLK
+USM 2023 Norrköping,2023-05-20,male -73kg,Simon LANG,72.4,92.0,-96.0,-96.0,112.0,117.0,-123.0,92.0,117.0,209.0,16,HAK Greppet
+USM 2023 Norrköping,2023-05-20,male -73kg,Malte SANDBERG,72.1,73.0,77.0,80.0,94.0,98.0,101.0,80.0,101.0,181.0,16,HAK Greppet
+USM 2023 Norrköping,2023-05-20,male -73kg,Ossian NYROOS,70.4,74.0,77.0,-79.0,95.0,97.0,100.0,77.0,100.0,177.0,17,Skellefteå TK
+USM 2023 Norrköping,2023-05-20,male -73kg,Sixten ÅBERG,69.6,69.0,73.0,-75.0,82.0,-87.0,87.0,73.0,87.0,160.0,17,Malmö LK
+USM 2023 Norrköping,2023-05-20,male -73kg,Mahdi MUSAVI,70.2,52.0,-59.0,59.0,-65.0,65.0,70.0,59.0,70.0,129.0,14,Jönköpings AK
+USM 2023 Norrköping,2023-05-20,male -73kg,Leon PERSSON,67.5,52.0,-56.0,57.0,63.0,66.0,69.0,57.0,69.0,126.0,14,Sundbybergs TK
+USM 2023 Norrköping,2023-05-20,male -81kg,Andy CHRIS BASUKO,80.4,98.0,102.0,105.0,120.0,-128.0,128.0,105.0,128.0,233.0,17,Falköpings AIK
+USM 2023 Norrköping,2023-05-20,male -81kg,Olof LINDSTRÖM,74.0,85.0,86.0,-105.0,105.0,110.0,-115.0,86.0,110.0,196.0,16,Karlstads AK
+USM 2023 Norrköping,2023-05-20,male -81kg,Viktor SÖDERBERG,74.8,65.0,69.0,-72.0,83.0,87.0,91.0,69.0,91.0,160.0,14,Lugnet och Kristinegymnasiets IF
+USM 2023 Norrköping,2023-05-20,male -81kg,Alfred GRABAR,75.6,-57.0,57.0,60.0,-80.0,80.0,90.0,60.0,90.0,150.0,15,Jönköpings AK
+USM 2023 Norrköping,2023-05-20,male -81kg,Noah HAMMAM,75.5,56.0,60.0,-64.0,60.0,65.0,69.0,60.0,69.0,129.0,15,Kalmar AK
+USM 2023 Norrköping,2023-05-20,male -81kg,Oliver PERSSON,78.1,100.0,105.0,-108.0,-118.0,-121.0,-121.0,105.0,0.0,0.0,16,Sörby BoIS
+USM 2023 Norrköping,2023-05-20,male -89kg,Ludwig HÖIJER,82.7,74.0,-78.0,80.0,90.0,95.0,-100.0,80.0,95.0,175.0,17,Sundbybergs TK
+USM 2023 Norrköping,2023-05-20,male -96kg,Malkhaz LOMTADZE,90.8,-64.0,66.0,-70.0,85.0,90.0,95.0,66.0,95.0,161.0,13,Sundbybergs TK
+USM 2023 Norrköping,2023-05-20,male -96kg,Milton ARVIDSSON,93.9,58.0,63.0,-70.0,78.0,-85.0,85.0,63.0,85.0,148.0,15,Olofströms FK
+USM 2023 Norrköping,2023-05-20,male -96kg,Bastian SELANDER LARSSON,92.7,43.0,45.0,-48.0,57.0,60.0,62.0,45.0,62.0,107.0,12,Olofströms FK
+USM 2023 Norrköping,2023-05-20,male -102kg,Adam PERSSON,97.8,65.0,-71.0,71.0,80.0,84.0,94.0,71.0,94.0,165.0,17,Falu AK
+USM 2023 Norrköping,2023-05-20,male -102kg,Matti KUHA,98.1,65.0,70.0,-75.0,77.0,82.0,-87.0,70.0,82.0,152.0,15,Vikmanshyttans AK
+USM 2023 Norrköping,2023-05-20,male +102kg,Eddie FOGELBERG,117.4,96.0,101.0,106.0,125.0,130.0,135.0,106.0,135.0,241.0,16,Sörby BoIS
+USM 2023 Norrköping,2023-05-20,male +102kg,Elvis PERSSON,116.3,95.0,100.0,105.0,-125.0,-130.0,-130.0,105.0,0.0,0.0,17,Olofströms FK
+USM 2023 Norrköping,2023-05-20,female -40kg,Adelé PERSSON,39.6,22.0,25.0,27.0,34.0,36.0,38.0,27.0,38.0,65.0,10,Sundbybergs TK
+USM 2023 Norrköping,2023-05-20,female -45kg,Wilma ARVIDSSON,40.2,32.0,34.0,37.0,42.0,46.0,48.0,37.0,48.0,85.0,11,Sörby BoIS
+USM 2023 Norrköping,2023-05-20,female -45kg,Lina DOTZSKY,43.1,30.0,33.0,-36.0,39.0,-42.0,-43.0,33.0,39.0,72.0,13,Borlänge AK
+USM 2023 Norrköping,2023-05-20,female -45kg,Lovisa HAMMER,44.3,21.0,24.0,-26.0,30.0,-32.0,-32.0,24.0,30.0,54.0,12,Sörby BoIS
+USM 2023 Norrköping,2023-05-20,female -49       kg,Azjargal JARGALSAIKHAN,48.4,36.0,39.0,41.0,48.0,51.0,53.0,41.0,53.0,94.0,15,Sundbybergs TK
+USM 2023 Norrköping,2023-05-20,female -49       kg,Frida JOHANSSON,48.3,27.0,-30.0,-30.0,45.0,50.0,-52.0,27.0,50.0,77.0,17,Skellefteå TK
+USM 2023 Norrköping,2023-05-20,female -49       kg,Bianca WASBERGER,48.6,29.0,32.0,-35.0,39.0,42.0,-44.0,32.0,42.0,74.0,14,Landskrona AK
+USM 2023 Norrköping,2023-05-20,female -55kg,Ester BURÉN,51.0,48.0,-52.0,-52.0,58.0,61.0,-65.0,48.0,61.0,109.0,15,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -55kg,Julia SPARELIUS,54.1,42.0,46.0,48.0,52.0,-56.0,56.0,48.0,56.0,104.0,13,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -55kg,Felicia WÄRNEHULT,51.8,42.0,45.0,-47.0,-50.0,50.0,54.0,45.0,54.0,99.0,15,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -55kg,Emilia ALEXANDERSSON,54.0,38.0,41.0,43.0,48.0,51.0,53.0,43.0,53.0,96.0,13,Landskrona AK
+USM 2023 Norrköping,2023-05-20,female -55kg,Milou BRINKEBACK,52.3,35.0,39.0,-42.0,40.0,44.0,48.0,39.0,48.0,87.0,13,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -55kg,Isabel DEVGUN JOHANSEN,53.7,30.0,-34.0,34.0,40.0,45.0,-49.0,34.0,45.0,79.0,14,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -55kg,Saga SEHLER,54.0,25.0,-28.0,-31.0,30.0,34.0,-37.0,25.0,34.0,59.0,15,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -59kg,Millie KARLSSON,58.3,55.0,58.0,60.0,74.0,-77.0,-80.0,60.0,74.0,134.0,16,Olofströms FK
+USM 2023 Norrköping,2023-05-20,female -59kg,Agnes EDVINSSON,58.1,52.0,-55.0,-56.0,-70.0,70.0,-72.0,52.0,70.0,122.0,17,Fyshuset klubb Gefle
+USM 2023 Norrköping,2023-05-20,female -59kg,Isel GUSTAFSSON,57.2,50.0,53.0,-56.0,63.0,65.0,-71.0,53.0,65.0,118.0,13,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -59kg,Ida HULTIN,57.7,48.0,51.0,55.0,60.0,-62.0,-62.0,55.0,60.0,115.0,15,Kramforsalliansen
+USM 2023 Norrköping,2023-05-20,female -59kg,Tindra PERSSON,57.9,50.0,53.0,-56.0,54.0,58.0,60.0,53.0,60.0,113.0,14,Borlänge AK
+USM 2023 Norrköping,2023-05-20,female -59kg,Ebba ANDERSSON,58.4,-38.0,-38.0,38.0,46.0,49.0,-52.0,38.0,49.0,87.0,14,Visby AK
+USM 2023 Norrköping,2023-05-20,female -59kg,Della VALLIN,56.1,30.0,34.0,36.0,40.0,45.0,-51.0,36.0,45.0,81.0,13,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -59kg,Tuwa FRENNESSON,56.8,-32.0,32.0,35.0,39.0,42.0,-45.0,35.0,42.0,77.0,15,Kalmar AK
+USM 2023 Norrköping,2023-05-20,female -64kg,Nellie VIKSTRÖM,62.0,65.0,68.0,70.0,86.0,90.0,93.0,70.0,93.0,163.0,16,Falu AK
+USM 2023 Norrköping,2023-05-20,female -64kg,Freya KOSKELA,60.0,65.0,68.0,71.0,84.0,88.0,91.0,71.0,91.0,162.0,14,Olofströms FK
+USM 2023 Norrköping,2023-05-20,female -64kg,Ella ÖSTMAN,61.5,49.0,52.0,55.0,-59.0,61.0,-70.0,55.0,61.0,116.0,15,Borlänge AK
+USM 2023 Norrköping,2023-05-20,female -64kg,Elisa DONNERHAG,60.7,48.0,51.0,-53.0,58.0,61.0,-63.0,51.0,61.0,112.0,15,Landskrona AK
+USM 2023 Norrköping,2023-05-20,female -64kg,Linnea LARSSON,59.7,45.0,48.0,-50.0,55.0,58.0,-60.0,48.0,58.0,106.0,17,Vikmanshyttans AK
+USM 2023 Norrköping,2023-05-20,female -64kg,Irma BERGQUIST,62.2,41.0,44.0,-45.0,55.0,57.0,-60.0,44.0,57.0,101.0,16,Kramforsalliansen
+USM 2023 Norrköping,2023-05-20,female -64kg,Lo ANDERSSON,62.7,38.0,42.0,-44.0,-46.0,48.0,53.0,42.0,53.0,95.0,15,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -64kg,Elin BEJKER,61.5,37.0,39.0,-41.0,-42.0,-42.0,42.0,39.0,42.0,81.0,16,Spårvägens TLK
+USM 2023 Norrköping,2023-05-20,female -64kg,Farah ALBREJY,60.0,35.0,-38.0,-38.0,-48.0,-48.0,-48.0,35.0,0.0,0.0,16,Sandvikens AK
+USM 2023 Norrköping,2023-05-20,female -71kg,Olivia WÄRNEHULT,66.6,62.0,-65.0,66.0,78.0,82.0,86.0,66.0,86.0,152.0,16,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -71kg,Alice MATTSSON,64.4,38.0,43.0,-46.0,47.0,50.0,53.0,43.0,53.0,96.0,15,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -71kg,Astrid SÖDER,65.1,-35.0,38.0,41.0,50.0,53.0,55.0,41.0,55.0,96.0,13,Norrköpings AK
+USM 2023 Norrköping,2023-05-20,female -76kg,Leah HELLER,75.3,68.0,-71.0,-0.0,70.0,71.0,76.0,68.0,76.0,144.0,15,Spårvägens TLK
+USM 2023 Norrköping,2023-05-20,female -76kg,Elsa EICHHOLZER,71.5,-54.0,54.0,58.0,65.0,70.0,75.0,58.0,75.0,133.0,14,HAK Greppet
+USM 2023 Norrköping,2023-05-20,female -76kg,Greta QVIST,76.0,50.0,53.0,-55.0,56.0,-60.0,-63.0,53.0,56.0,109.0,15,Bergsjö AK
+USM 2023 Norrköping,2023-05-20,female -81kg,Fanny KÖHLER,79.9,73.0,77.0,-79.0,83.0,88.0,-0.0,77.0,88.0,165.0,17,Falköpings AIK
+USM 2023 Norrköping,2023-05-20,female -81kg,Siri FOGELBERG,77.9,55.0,60.0,-65.0,68.0,72.0,75.0,60.0,75.0,135.0,15,Sörby BoIS
+USM 2023 Norrköping,2023-05-20,female -81kg,Elsa LUNDIN,77.2,46.0,-48.0,-48.0,65.0,68.0,71.0,46.0,71.0,117.0,14,Spårvägens TLK
+USM 2023 Norrköping,2023-05-20,female -81kg,Tilly WERNSTRÖM,76.3,39.0,42.0,45.0,52.0,56.0,-60.0,45.0,56.0,101.0,14,Visby AK
+USM 2023 Norrköping,2023-05-20,female -81kg,Anna STRID,78.5,-40.0,41.0,-43.0,44.0,-46.0,47.0,41.0,47.0,88.0,13,Allmänna SK
+USM 2023 Norrköping,2023-05-20,female +81kg,Vera ENGLUNDH,87.7,50.0,55.0,-58.0,65.0,70.0,72.0,55.0,72.0,127.0,16,Bergsjö AK
+USM 2023 Norrköping,2023-05-20,female +81kg,Felicia UDD,91.3,22.0,26.0,30.0,33.0,36.0,40.0,30.0,40.0,70.0,15,Borlänge AK

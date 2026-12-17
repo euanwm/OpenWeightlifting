@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,1973-03-16,male 67.5 kg,Skúli Óskarsson,67.5,95.0,0.0,0.0,117.5,0.0,0.0,95.0,117.5,212.5,25,UÍA,S
+Íslandsmeistaramót,1973-03-16,male 90 kg,Guðmundur Sigurðsson,90.0,130.0,0.0,0.0,170.0,0.0,0.0,130.0,170.0,300.0,27,ARM,S
+Íslandsmeistaramót,1973-03-16,male 110 kg,Óskar Sigurpálsson,110.0,135.0,0.0,0.0,180.0,-190.0,0.0,135.0,180.0,315.0,28,ARM,S

@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-09-28,male - Senior Menn,Daryll John-Charles,102,100,110,120,140,-150,-150,120,140,260
-Spydeberg Atletene Seriestevne,2024-09-28,male - Senior Menn,Jonas Grønstad,89,90,95,0,110,120,-125,95,120,215
-Spydeberg Atletene Seriestevne,2024-09-28,male - Senior Menn,Jørgen Kjellevand,999,120,125,130,150,160,165,130,165,295
-Spydeberg Atletene Seriestevne,2024-09-28,female - Junior Kvinner,Linn Kempinger,71,-44,44,47,58,62,64,47,64,111
-Spydeberg Atletene Seriestevne,2024-09-28,female - Ungdom Kvinner,Mille Østli Dekke,81,45,-48,-48,-60,0,0,45,0.0,0.0
-Spydeberg Atletene Seriestevne,2024-09-28,male - Senior Menn,Simen Nerkvern,81,55,65,-75,-100,0,0,65,0.0,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-09-28,male - Senior Menn 102kg,Daryll John-Charles,0,100,110,120,140,-150,-150,120,140,260,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-09-28,male - Senior Menn 89kg,Jonas Grønstad,0,90,95,0,110,120,-125,95,120,215,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-09-28,male - Senior Menn +109kg,Jørgen Kjellevand,0,120,125,130,150,160,165,130,165,295,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-09-28,female - Junior Kvinner 71kg,Linn Kempinger,0,-44,44,47,58,62,64,47,64,111,0,Spydeberg Atletene,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-09-28,female - Ungdom Kvinner 81kg,Mille Østli Dekke,0,45,-48,-48,-60,0,0,45,0.0,0.0,0,Spydeberg Atletene,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-09-28,male - Senior Menn 81kg,Simen Nerkvern,0,55,65,-75,-100,0,0,65,0.0,0.0,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

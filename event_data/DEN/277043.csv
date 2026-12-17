@@ -1,0 +1,65 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg cup 2024,2024-10-05,male -61kg,Thomas Vinther Nielsen,60.4,92.0,94.0,-96.0,108.0,113.0,-115.0,94.0,113.0,207.0,19,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -61kg,Malthe Gehlert Povlsen,60.0,58.0,61.0,63.0,70.0,-74.0,74.0,63.0,74.0,137.0,15,AK Jyden
+Aalborg cup 2024,2024-10-05,male -67kg,Niels Áki Mørk,63.0,88.0,92.0,-95.0,109.0,116.0,-121.0,92.0,116.0,208.0,22,AK Atlas
+Aalborg cup 2024,2024-10-05,male -67kg,Jesper Nordentoft Jespersen,65.8,80.0,83.0,-85.0,96.0,-100.0,-100.0,83.0,96.0,179.0,36,AK Jyden
+Aalborg cup 2024,2024-10-05,male -81kg,Gustav Wang,78.1,122.0,126.0,130.0,153.0,158.0,-161.0,130.0,158.0,288.0,22,AK Jyden
+Aalborg cup 2024,2024-10-05,male -81kg,Marcus Traber,81.0,105.0,110.0,-115.0,130.0,140.0,150.0,110.0,150.0,260.0,23,VK Esbern Snare
+Aalborg cup 2024,2024-10-05,male -89kg,William Hichmann Madsen,87.5,120.0,123.0,127.0,147.0,152.0,-155.0,127.0,152.0,279.0,16,IK 99
+Aalborg cup 2024,2024-10-05,male -89kg,Marcus Bang,88.3,117.0,-121.0,121.0,146.0,150.0,154.0,121.0,154.0,275.0,23,Sportshøjskolen
+Aalborg cup 2024,2024-10-05,male -89kg,Johannes Bjørn Schwerin,87.6,117.0,121.0,125.0,145.0,-150.0,-150.0,125.0,145.0,270.0,19,IK 99
+Aalborg cup 2024,2024-10-05,male -89kg,Valdemar Faurholt,87.6,100.0,104.0,107.0,115.0,-119.0,-119.0,107.0,115.0,222.0,21,Ålholm IF
+Aalborg cup 2024,2024-10-05,male -89kg,Thomas Christian Lund Jensen,87.2,95.0,-100.0,100.0,115.0,-120.0,120.0,100.0,120.0,220.0,24,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -89kg,Jonas Koch Kragelund,85.2,-94.0,95.0,98.0,112.0,-117.0,-117.0,98.0,112.0,210.0,31,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -89kg,Arne Skou Pedersen,85.3,83.0,86.0,90.0,115.0,-120.0,-125.0,90.0,115.0,205.0,27,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -89kg,Emil Grønvald Horstmann,87.3,80.0,-84.0,84.0,100.0,-104.0,-105.0,84.0,100.0,184.0,24,AK Thor
+Aalborg cup 2024,2024-10-05,male -89kg,Kristian Højgaard Bech Hald,82.2,70.0,76.0,-81.0,95.0,100.0,-103.0,76.0,100.0,176.0,21,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -96kg,Marcus Kjærgaard Andersen,94.0,-123.0,123.0,-128.0,150.0,-155.0,157.0,123.0,157.0,280.0,19,IK 99
+Aalborg cup 2024,2024-10-05,male -96kg,Andreas Panayotis,95.4,-115.0,115.0,-120.0,145.0,150.0,-159.0,115.0,150.0,265.0,24,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -96kg,Patrick Fonseca Ryom Gauguin,92.6,100.0,105.0,110.0,130.0,-137.0,137.0,110.0,137.0,247.0,24,VK Kono
+Aalborg cup 2024,2024-10-05,male -96kg,Jonas Koczubal,90.7,102.0,106.0,-111.0,115.0,120.0,124.0,106.0,124.0,230.0,23,Holstebro styrkesport
+Aalborg cup 2024,2024-10-05,male -96kg,Mads Bruntt,91.9,-83.0,-83.0,83.0,105.0,-111.0,-116.0,83.0,105.0,188.0,22,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -102kg,Jon Herskind,102.0,112.0,-117.0,120.0,140.0,145.0,148.0,120.0,148.0,268.0,30,Århus Crossfit Vægtløftning
+Aalborg cup 2024,2024-10-05,male -102kg,Jacob Hansen,101.7,106.0,113.0,-116.0,137.0,141.0,145.0,113.0,145.0,258.0,29,Sportshøjskolen
+Aalborg cup 2024,2024-10-05,male -102kg,Lasse Holk Madsen,98.5,114.0,117.0,-120.0,127.0,-131.0,131.0,117.0,131.0,248.0,23,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -102kg,Andreas Giessing Nielsen,100.9,94.0,-98.0,-100.0,-121.0,-122.0,-122.0,94.0,0.0,0.0,23,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -109kg,Jacob Alexander Panayotis Diakovasilis,103.4,140.0,145.0,150.0,170.0,180.0,185.0,150.0,185.0,335.0,27,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male -109kg,Martin Murmann Voldby,102.5,118.0,123.0,127.0,140.0,-145.0,-145.0,127.0,140.0,267.0,23,Bagsværd VK
+Aalborg cup 2024,2024-10-05,male -109kg,Mick Thimes Kristiansen,105.5,105.0,110.0,115.0,145.0,-153.0,-153.0,115.0,145.0,260.0,34,Sportshøjskolen
+Aalborg cup 2024,2024-10-05,male -109kg,Janick Navne,106.6,80.0,85.0,88.0,102.0,-108.0,-108.0,88.0,102.0,190.0,50,AK Thor
+Aalborg cup 2024,2024-10-05,male +109kg,Bora Batur,110.9,115.0,119.0,-123.0,145.0,151.0,-155.0,119.0,151.0,270.0,25,Ålholm IF
+Aalborg cup 2024,2024-10-05,male +109kg,Anders Laursen Rindom,110.8,109.0,-113.0,114.0,120.0,-125.0,125.0,114.0,125.0,239.0,27,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,male +109kg,Nikolai Brinch Tritter,150.7,-100.0,100.0,-105.0,115.0,120.0,-125.0,100.0,120.0,220.0,19,AK Gotha
+Aalborg cup 2024,2024-10-05,female -49  kg,Alberte Saugmann Schmidt,46.1,45.0,47.0,-50.0,61.0,64.0,66.0,47.0,66.0,113.0,14,AK Viking
+Aalborg cup 2024,2024-10-05,female -55kg,Diana Brogaard,55.0,67.0,-70.0,-70.0,85.0,-88.0,88.0,67.0,88.0,155.0,29,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,female -55kg,Simone von Linstow,55.0,-53.0,-53.0,53.0,62.0,66.0,70.0,53.0,70.0,123.0,30,Ålholm IF
+Aalborg cup 2024,2024-10-05,female -55kg,Hadia Soria,54.4,47.0,52.0,55.0,63.0,67.0,-69.0,55.0,67.0,122.0,39,Bagsværd VK
+Aalborg cup 2024,2024-10-05,female -59kg,Etna Jøker Dohn,58.4,68.0,-71.0,71.0,88.0,91.0,-93.0,71.0,91.0,162.0,23,Sportshøjskolen
+Aalborg cup 2024,2024-10-05,female -59kg,Line Burmølle Knudsen,58.6,67.0,70.0,-72.0,85.0,-90.0,90.0,70.0,90.0,160.0,28,Holstebro styrkesport
+Aalborg cup 2024,2024-10-05,female -59kg,Thorkatala Fridriksdottir,58.6,66.0,69.0,-72.0,82.0,84.0,-86.0,69.0,84.0,153.0,19,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,female -59kg,Serine Pedersen,57.8,60.0,63.0,65.0,80.0,83.0,-85.0,65.0,83.0,148.0,26,Olofströms FK
+Aalborg cup 2024,2024-10-05,female -59kg,Sine Ho Shun Olsen,55.6,56.0,-59.0,60.0,73.0,76.0,-78.0,60.0,76.0,136.0,27,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,female -59kg,Elin Franzen Nilsson,56.1,53.0,-56.0,-56.0,63.0,-66.0,66.0,53.0,66.0,119.0,14,AK Viking
+Aalborg cup 2024,2024-10-05,female -59kg,Emma Thiesen Nielsen,56.4,43.0,46.0,-48.0,60.0,63.0,-65.0,46.0,63.0,109.0,27,Bagsværd VK
+Aalborg cup 2024,2024-10-05,female -64kg,Freja Obel Rosendahl,63.3,73.0,76.0,80.0,85.0,88.0,90.0,80.0,90.0,170.0,25,AK Viking
+Aalborg cup 2024,2024-10-05,female -64kg,Pernille Birch,63.9,65.0,68.0,-71.0,84.0,-87.0,87.0,68.0,87.0,155.0,31,AK Thor
+Aalborg cup 2024,2024-10-05,female -64kg,Signe Ravnholt Gram,61.7,-64.0,-65.0,65.0,-76.0,76.0,79.0,65.0,79.0,144.0,23,Sportshøjskolen
+Aalborg cup 2024,2024-10-05,female -64kg,Agnete Andreassen,63.3,60.0,-63.0,63.0,74.0,77.0,-82.0,63.0,77.0,140.0,23,VK Kono
+Aalborg cup 2024,2024-10-05,female -64kg,Rikke Christiani,62.9,60.0,-62.0,-64.0,-68.0,68.0,-0.0,60.0,68.0,128.0,15,AK Viking
+Aalborg cup 2024,2024-10-05,female -71kg,Emily lykke Nielsen,68.2,75.0,-78.0,-79.0,93.0,96.0,-101.0,75.0,96.0,171.0,17,AK Viking
+Aalborg cup 2024,2024-10-05,female -71kg,Freja Heuckendorff,64.6,69.0,72.0,74.0,90.0,94.0,-98.0,74.0,94.0,168.0,22,Sportshøjskolen
+Aalborg cup 2024,2024-10-05,female -71kg,Celine Lythje,70.4,70.0,73.0,75.0,87.0,-90.0,-91.0,75.0,87.0,162.0,19,AK Jyden
+Aalborg cup 2024,2024-10-05,female -71kg,Ida Lodal,67.3,65.0,68.0,71.0,83.0,-88.0,88.0,71.0,88.0,159.0,19,Ålholm IF
+Aalborg cup 2024,2024-10-05,female -71kg,Nina Stig Vishart,69.4,64.0,67.0,-70.0,88.0,91.0,-94.0,67.0,91.0,158.0,25,VK Kono
+Aalborg cup 2024,2024-10-05,female -71kg,Clara Holm,70.3,50.0,54.0,57.0,65.0,69.0,72.0,57.0,72.0,129.0,24,VK Kono
+Aalborg cup 2024,2024-10-05,female -76kg,Laura Vest Tolstrup,75.1,-86.0,86.0,-92.0,114.0,-119.0,-120.0,86.0,114.0,200.0,27,Århus Atlet Klub
+Aalborg cup 2024,2024-10-05,female -76kg,Vibe Stendell Bøgedal,75.5,60.0,63.0,66.0,72.0,75.0,78.0,66.0,78.0,144.0,19,AK Atlas
+Aalborg cup 2024,2024-10-05,female -76kg,Frederikke Bjerg,74.0,57.0,60.0,63.0,72.0,76.0,78.0,63.0,78.0,141.0,26,AK Atlas
+Aalborg cup 2024,2024-10-05,female -76kg,Astrid Sofie Thuesen,73.5,62.0,65.0,-68.0,68.0,71.0,-75.0,65.0,71.0,136.0,25,Sportshøjskolen
+Aalborg cup 2024,2024-10-05,female -81kg,Johanne Østerlund Jørgensen,81.0,65.0,69.0,-71.0,80.0,85.0,-88.0,69.0,85.0,154.0,27,Ålholm IF
+Aalborg cup 2024,2024-10-05,female -81kg,Sørine Blinkenberg Rossing,79.2,65.0,-68.0,70.0,-86.0,-86.0,-90.0,70.0,0.0,0.0,27,Bagsværd VK
+Aalborg cup 2024,2024-10-05,female -87kg,Louisa Simonsen,85.2,74.0,77.0,79.0,92.0,95.0,98.0,79.0,98.0,177.0,42,AK Jyden
+Aalborg cup 2024,2024-10-05,female -87kg,Frederikke Emilie Bach,84.1,70.0,75.0,-80.0,95.0,100.0,-103.0,75.0,100.0,175.0,27,AK Jyden
+Aalborg cup 2024,2024-10-05,female -87kg,Heidi Johansen,85.2,63.0,-67.0,68.0,83.0,87.0,90.0,68.0,90.0,158.0,33,Tønsberg
+Aalborg cup 2024,2024-10-05,female +87kg,Aurelia Rebekka Pedersen,126.3,80.0,85.0,90.0,97.0,101.0,105.0,90.0,105.0,195.0,20,AK Atlas
+Aalborg cup 2024,2024-10-05,female +87kg,Anna Rusbjerg,89.9,63.0,68.0,-71.0,83.0,-88.0,88.0,68.0,88.0,156.0,25,AK Atlas

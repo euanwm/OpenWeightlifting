@@ -1,0 +1,53 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B DM 2021,2021-08-28,male -55kg,Christian Jensen,54.4,40.0,44.0,47.0,53.0,57.0,-61.0,47.0,57.0,104.0,15,VK 49
+B DM 2021,2021-08-28,male -61kg,Rasmus Luffe,58.8,45.0,50.0,-55.0,62.0,70.0,-75.0,50.0,70.0,120.0,16,Svendborg Atlet Club
+B DM 2021,2021-08-28,male -61kg,Kristian Witthøft,58.7,17.0,19.0,20.0,20.0,25.0,-28.0,20.0,25.0,45.0,11,VK Esbern Snare
+B DM 2021,2021-08-28,male -67kg,Nikolaj Lerche,61.4,70.0,75.0,-80.0,80.0,85.0,95.0,75.0,95.0,170.0,16,Svendborg Atlet Club
+B DM 2021,2021-08-28,male -67kg,Magnus Olesen,63.3,60.0,65.0,66.0,70.0,75.0,80.0,66.0,80.0,146.0,16,Svendborg Atlet Club
+B DM 2021,2021-08-28,male -73kg,Christian Ho Sølgaard,70.2,80.0,85.0,88.0,110.0,115.0,-118.0,88.0,115.0,203.0,35,Aalborg VLF
+B DM 2021,2021-08-28,male -73kg,Matteo Pazienza,70.7,75.0,79.0,82.0,90.0,-94.0,-95.0,82.0,90.0,172.0,34,VK Heden
+B DM 2021,2021-08-28,male -73kg,Johannes Bjørn Schwerin,70.0,-52.0,52.0,55.0,63.0,67.0,70.0,55.0,70.0,125.0,15,IK 99
+B DM 2021,2021-08-28,male -73kg,Rasmus Runager,71.5,32.0,38.0,40.0,45.0,50.0,55.0,40.0,55.0,95.0,15,VK Esbern Snare
+B DM 2021,2021-08-28,male -81kg,Kristian Lek,78.4,75.0,80.0,86.0,105.0,108.0,112.0,86.0,112.0,198.0,33,Dannebrog lifters
+B DM 2021,2021-08-28,male -81kg,Christoffer Vind Allsø,77.9,81.0,-85.0,-86.0,104.0,-110.0,-114.0,81.0,104.0,185.0,28,Bagsværd VK
+B DM 2021,2021-08-28,male -81kg,Jonas Koch Kragelund,78.2,82.0,86.0,-88.0,93.0,97.0,-101.0,86.0,97.0,183.0,28,Århus Atlet Klub
+B DM 2021,2021-08-28,male -81kg,Simon Westermann,76.9,65.0,70.0,75.0,75.0,80.0,87.0,75.0,87.0,162.0,25,VK Kono
+B DM 2021,2021-08-28,male -81kg,Mikkel Marryat Johansen,74.9,58.0,63.0,67.0,72.0,77.0,-80.0,67.0,77.0,144.0,16,Alfa Omega
+B DM 2021,2021-08-28,male -89kg,Louis Strøier,88.0,95.0,-100.0,103.0,125.0,-129.0,130.0,103.0,130.0,233.0,27,Alfa Omega
+B DM 2021,2021-08-28,male -89kg,Mathias Kjeldsen,87.0,100.0,-106.0,106.0,122.0,-129.0,-130.0,106.0,122.0,228.0,28,Bagsværd VK
+B DM 2021,2021-08-28,male -89kg,Waqas Farooqui,83.4,88.0,-92.0,-92.0,100.0,105.0,110.0,88.0,110.0,198.0,31,Bagsværd VK
+B DM 2021,2021-08-28,male -89kg,Stian Jørgensen,86.0,72.0,-80.0,80.0,95.0,101.0,-110.0,80.0,101.0,181.0,26,Ringsted IF
+B DM 2021,2021-08-28,male -89kg,Frederik Birk Poulsen,83.7,75.0,-80.0,84.0,96.0,-101.0,-105.0,84.0,96.0,180.0,22,VK Heden
+B DM 2021,2021-08-28,male -89kg,Anders Søby,88.5,-65.0,70.0,75.0,95.0,101.0,-107.0,75.0,101.0,176.0,30,VK Kono
+B DM 2021,2021-08-28,male -89kg,Ioannis Kanellopoulos,87.6,74.0,78.0,-82.0,85.0,90.0,-95.0,78.0,90.0,168.0,29,Bagsværd VK
+B DM 2021,2021-08-28,male -96kg,Holger Schwartz,93.7,110.0,115.0,-120.0,145.0,-150.0,152.0,115.0,152.0,267.0,27,Århus Crossfit Vægtløftning
+B DM 2021,2021-08-28,male -96kg,Benjamin Bennetzen,92.8,105.0,110.0,-115.0,120.0,125.0,130.0,110.0,130.0,240.0,21,AK Jyden
+B DM 2021,2021-08-28,male -96kg,Gustav Jørgensen,94.7,101.0,106.0,108.0,120.0,125.0,130.0,108.0,130.0,238.0,23,Bagsværd VK
+B DM 2021,2021-08-28,male -96kg,Oliver Valentin Toft,93.5,105.0,-110.0,-113.0,125.0,132.0,-140.0,105.0,132.0,237.0,20,Dannebrog lifters
+B DM 2021,2021-08-28,male -96kg,Mads Skytte Thomasen,90.6,88.0,-93.0,96.0,105.0,113.0,-120.0,96.0,113.0,209.0,27,VK Kono
+B DM 2021,2021-08-28,male -96kg,Ali Besirevic,90.6,70.0,-75.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,20,Svendborg Atlet Club
+B DM 2021,2021-08-28,male -109kg,Anders Laursen Rindom,106.0,75.0,-80.0,-80.0,90.0,95.0,-100.0,75.0,95.0,170.0,24,Århus Atlet Klub
+B DM 2021,2021-08-28,female -55kg,Sarah Oparah,54.9,42.0,46.0,50.0,60.0,65.0,70.0,50.0,70.0,120.0,26,Århus Atlet Klub
+B DM 2021,2021-08-28,female -59kg,Lenny Crisostomo Thusholt,58.7,52.0,-55.0,-57.0,68.0,-71.0,-71.0,52.0,68.0,120.0,33,VK Kono
+B DM 2021,2021-08-28,female -59kg,Malene Hjelm,55.2,28.0,32.0,35.0,40.0,43.0,46.0,35.0,46.0,81.0,27,VK Heden
+B DM 2021,2021-08-28,female -64kg,Jennifer Habib,63.1,66.0,69.0,-72.0,-85.0,85.0,-90.0,69.0,85.0,154.0,25,AK Jyden
+B DM 2021,2021-08-28,female -64kg,Mie Lyborg,61.9,-55.0,55.0,57.0,64.0,67.0,69.0,57.0,69.0,126.0,28,Alfa Omega
+B DM 2021,2021-08-28,female -64kg,Josephine Rehl,61.1,45.0,50.0,55.0,65.0,-70.0,70.0,55.0,70.0,125.0,20,Roskilde AK
+B DM 2021,2021-08-28,female -64kg,Alberte Norlyk,62.5,47.0,51.0,54.0,57.0,61.0,65.0,54.0,65.0,119.0,18,Århus Atlet Klub
+B DM 2021,2021-08-28,female -64kg,Nanna Lüttermann Poulsen,60.3,46.0,49.0,-52.0,61.0,64.0,67.0,49.0,67.0,116.0,27,VK Heden
+B DM 2021,2021-08-28,female -64kg,Julie Forstholm Laursen,62.4,28.0,31.0,-35.0,-35.0,35.0,-40.0,31.0,35.0,66.0,17,Dannebrog lifters
+B DM 2021,2021-08-28,female -71kg,Susanne Khalaf,67.4,50.0,-53.0,-53.0,70.0,-74.0,74.0,50.0,74.0,124.0,23,AK Jyden
+B DM 2021,2021-08-28,female -71kg,Clara Holm,68.2,35.0,37.0,40.0,45.0,48.0,51.0,40.0,51.0,91.0,20,Roskilde AK
+B DM 2021,2021-08-28,female -76kg,Freja Eggert Krog,74.9,65.0,70.0,75.0,-90.0,90.0,-95.0,75.0,90.0,165.0,24,Århus Crossfit Vægtløftning
+B DM 2021,2021-08-28,female -76kg,Christine M. Christensen,74.9,60.0,-63.0,63.0,80.0,87.0,90.0,63.0,90.0,153.0,33,CF North Vægtløftning
+B DM 2021,2021-08-28,female -76kg,Caroline Barslund,73.2,60.0,63.0,65.0,80.0,-84.0,84.0,65.0,84.0,149.0,27,AK Jyden
+B DM 2021,2021-08-28,female -76kg,Caroline Gernsøe,73.1,63.0,67.0,-70.0,75.0,-79.0,-80.0,67.0,75.0,142.0,22,Bagsværd VK
+B DM 2021,2021-08-28,female -76kg,Frederikke Bjerg,73.3,50.0,52.0,55.0,-70.0,70.0,-75.0,55.0,70.0,125.0,22,Roskilde AK
+B DM 2021,2021-08-28,female -76kg,Jasmin Cecilie Waskiw,74.3,44.0,47.0,-51.0,66.0,70.0,75.0,47.0,75.0,122.0,22,VK Heden
+B DM 2021,2021-08-28,female -76kg,Lise Dokkedahl Christensen,74.7,44.0,47.0,-50.0,56.0,60.0,63.0,47.0,63.0,110.0,29,AK Heros
+B DM 2021,2021-08-28,female -81kg,Pernille Naumov Rogert,76.8,45.0,47.0,-50.0,65.0,68.0,72.0,47.0,72.0,119.0,25,VK Kono
+B DM 2021,2021-08-28,female -81kg,Tilde Busk,77.0,52.0,-57.0,-59.0,55.0,58.0,61.0,52.0,61.0,113.0,24,Sportshøjskolen
+B DM 2021,2021-08-28,female -87kg,Simone Foged Mogensen,83.9,60.0,65.0,-70.0,77.0,82.0,90.0,65.0,90.0,155.0,29,AK Heros
+B DM 2021,2021-08-28,female -87kg,Frederikke Emilie Bach,84.0,62.0,66.0,69.0,80.0,-83.0,85.0,69.0,85.0,154.0,24,AK Jyden
+B DM 2021,2021-08-28,female -87kg,Julie Wensien Andersen,85.5,50.0,52.0,54.0,60.0,63.0,-65.0,54.0,63.0,117.0,28,VK Kono
+B DM 2021,2021-08-28,female +87kg,Laura Albrecht Møller Nielsen,96.6,55.0,60.0,63.0,65.0,70.0,75.0,63.0,75.0,138.0,16,Hobro SVF

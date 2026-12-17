@@ -1,0 +1,67 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Ålholm Cup 2008,2008-09-13,male -35kg,Hjalte Petersen,32.0,23.0,25.0,27.0,30.0,33.0,35.0,27.0,35.0,62.0,11,AK Viking
+Ålholm Cup 2008,2008-09-13,male -35kg,Mathias Chor,33.3,23.0,25.0,-27.0,31.0,34.0,-36.0,25.0,34.0,59.0,12,AK Viking
+Ålholm Cup 2008,2008-09-13,male -35kg,Daniel Kristensen,28.4,17.0,19.0,20.0,19.0,22.0,24.0,20.0,24.0,44.0,11,VK 49
+Ålholm Cup 2008,2008-09-13,male -35kg,Phillipp-Tom Wende,33.9,15.0,-17.0,17.0,21.0,23.0,24.0,17.0,24.0,41.0,10,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,male -35kg,Martin Andersen,27.4,14.0,-16.0,16.0,17.0,20.0,21.0,16.0,21.0,37.0,10,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -35kg,Omed Alam,30.7,12.0,14.0,16.0,17.0,19.0,21.0,16.0,21.0,37.0,9,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -35kg,Morten Mattias Mikkelsen,32.2,13.0,15.0,-17.0,17.0,19.0,21.0,15.0,21.0,36.0,8,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -35kg,Mark Schmidt,31.1,-20.0,-20.0,-21.0,27.0,30.0,31.0,0.0,31.0,0.0,9,VK 49
+Ålholm Cup 2008,2008-09-13,male -40kg,Albert Petersen,38.2,25.0,28.0,31.0,33.0,37.0,38.0,31.0,38.0,69.0,11,IK 99
+Ålholm Cup 2008,2008-09-13,male -40kg,Tobiaz Feldt,36.0,27.0,29.0,31.0,32.0,35.0,37.0,31.0,37.0,68.0,13,Trelleborgs ABK
+Ålholm Cup 2008,2008-09-13,male -40kg,Christian Pedersen,37.0,20.0,22.0,-24.0,24.0,27.0,30.0,22.0,30.0,52.0,12,AK Viking
+Ålholm Cup 2008,2008-09-13,male -40kg,Jacob Nielsen,39.7,12.0,14.0,-16.0,18.0,21.0,-23.0,14.0,21.0,35.0,11,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -45kg,Islam Al-Ramahi,43.4,32.0,-35.0,-35.0,42.0,45.0,-47.0,32.0,45.0,77.0,14,AK Viking
+Ålholm Cup 2008,2008-09-13,male -45kg,Anton Bugge Larsen,42.8,23.0,-26.0,26.0,30.0,33.0,-35.0,26.0,33.0,59.0,11,AK Viking
+Ålholm Cup 2008,2008-09-13,male -45kg,Mico Rohrberg,43.5,21.0,24.0,26.0,28.0,-31.0,31.0,26.0,31.0,57.0,11,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -50kg,Jimmie Petersen,49.3,50.0,53.0,-55.0,62.0,65.0,-70.0,53.0,65.0,118.0,12,AK Viking
+Ålholm Cup 2008,2008-09-13,male -50kg,August Nielsen,49.5,23.0,25.0,30.0,34.0,36.0,40.0,30.0,40.0,70.0,10,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -50kg,Emil Colding Sørensen,46.9,15.0,17.0,18.0,22.0,24.0,26.0,18.0,26.0,44.0,12,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -50kg,Tobias Hansen,49.4,14.0,-16.0,16.0,-19.0,19.0,20.0,16.0,20.0,36.0,12,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -56           kg,Henrik Pontoppidan,51.6,15.0,17.0,18.0,20.0,22.0,23.0,18.0,23.0,41.0,12,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -56           kg,Lars Rørbæk,50.2,15.0,-17.0,17.0,19.0,-21.0,-21.0,17.0,19.0,36.0,13,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -62           kg,Henrik Guldager Nielsen,58.7,52.0,57.0,-60.0,84.0,88.0,-90.0,57.0,88.0,145.0,15,Ringsted IF
+Ålholm Cup 2008,2008-09-13,male -62           kg,Kris Suckow-Breum,56.6,55.0,58.0,60.0,71.0,75.0,-78.0,60.0,75.0,135.0,13,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -62           kg,Kasper Hansen,59.6,52.0,-55.0,57.0,62.0,66.0,-70.0,57.0,66.0,123.0,13,AK Viking
+Ålholm Cup 2008,2008-09-13,male -62           kg,Daniel Pablo Martinus Høybye,61.9,-42.0,42.0,-45.0,52.0,55.0,-58.0,42.0,55.0,97.0,13,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -62           kg,Eric Beck,59.6,32.0,35.0,39.0,48.0,54.0,58.0,39.0,58.0,97.0,15,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,male -62           kg,Simon Nielsen,56.7,-34.0,35.0,40.0,44.0,51.0,-55.0,40.0,51.0,91.0,14,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -62           kg,Rudi Christensen,62.0,23.0,25.0,-30.0,28.0,30.0,-34.0,25.0,30.0,55.0,9,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -62           kg,Jannik Engel,60.3,18.0,-20.0,20.0,29.0,32.0,-34.0,20.0,32.0,52.0,12,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,male -62           kg,Daniel Hansen,57.4,20.0,22.0,26.0,25.0,-30.0,-30.0,26.0,25.0,51.0,15,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -69           kg,Pietro Annuzzi,65.0,66.0,69.0,72.0,80.0,84.0,86.0,72.0,86.0,158.0,14,IK 99
+Ålholm Cup 2008,2008-09-13,male -69           kg,Oskar Petersen,67.7,56.0,60.0,63.0,74.0,78.0,82.0,63.0,82.0,145.0,14,IK 99
+Ålholm Cup 2008,2008-09-13,male -69           kg,Andreas Dyberg,66.1,-63.0,-63.0,63.0,75.0,80.0,82.0,63.0,82.0,145.0,13,Trelleborgs ABK
+Ålholm Cup 2008,2008-09-13,male -69           kg,Max Classen,66.2,48.0,52.0,54.0,68.0,-72.0,72.0,54.0,72.0,126.0,15,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,male -69           kg,Kasper Mikkelsen,62.3,49.0,53.0,-55.0,62.0,-66.0,66.0,53.0,66.0,119.0,14,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -69           kg,Mark Møller Herskind,63.1,50.0,52.0,-54.0,-60.0,60.0,-66.0,52.0,60.0,112.0,13,AK Viking
+Ålholm Cup 2008,2008-09-13,male -69           kg,Dennis Pedersen,68.2,30.0,34.0,40.0,40.0,45.0,50.0,40.0,50.0,90.0,14,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -69           kg,Jens Jensen,67.7,27.0,-29.0,30.0,42.0,47.0,-48.0,30.0,47.0,77.0,13,Ringsted IF
+Ålholm Cup 2008,2008-09-13,male -69           kg,Mathias Fosbo,68.4,27.0,31.0,35.0,37.0,41.0,-45.0,35.0,41.0,76.0,15,IK 99
+Ålholm Cup 2008,2008-09-13,male -69           kg,Omar Abouruaba,68.9,28.0,32.0,-36.0,35.0,-39.0,40.0,32.0,40.0,72.0,15,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -69           kg,Jeff Larsen,68.0,20.0,22.0,26.0,22.0,27.0,-30.0,26.0,27.0,53.0,13,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -77           kg,Oskar Svensson,75.3,95.0,100.0,-103.0,125.0,130.0,133.0,100.0,133.0,233.0,16,Trelleborgs ABK
+Ålholm Cup 2008,2008-09-13,male -77           kg,Simon Kastbjerg Darville,71.8,62.0,66.0,70.0,85.0,90.0,95.0,70.0,95.0,165.0,14,Bagsværd VK
+Ålholm Cup 2008,2008-09-13,male -77           kg,Fynn Eric Matzke,73.6,65.0,-70.0,70.0,85.0,90.0,-93.0,70.0,90.0,160.0,16,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,male -77           kg,Mads Held,70.7,60.0,65.0,-70.0,90.0,95.0,-100.0,65.0,95.0,160.0,15,VK Kono
+Ålholm Cup 2008,2008-09-13,male -77           kg,Anik Ghose,72.2,-62.0,62.0,67.0,76.0,80.0,85.0,67.0,85.0,152.0,13,AK Viking
+Ålholm Cup 2008,2008-09-13,male -77           kg,Marcus Kaulfersch,75.5,48.0,51.0,-53.0,69.0,-72.0,73.0,51.0,73.0,124.0,16,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,male -77           kg,Lasse Elster Skovgaard,72.1,35.0,37.0,-41.0,45.0,47.0,50.0,37.0,50.0,87.0,12,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -77           kg,Christian Bredahl,72.7,28.0,32.0,33.0,38.0,42.0,-43.0,33.0,42.0,75.0,12,AK Gotha
+Ålholm Cup 2008,2008-09-13,male -77           kg,Mark Pedersen,70.6,28.0,30.0,32.0,35.0,38.0,-40.0,32.0,38.0,70.0,14,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -85           kg,Emil Svensson,81.4,89.0,94.0,100.0,116.0,-122.0,-122.0,100.0,116.0,216.0,17,Trelleborgs ABK
+Ålholm Cup 2008,2008-09-13,male -85           kg,Michael Jetter,84.6,80.0,85.0,-90.0,105.0,110.0,115.0,85.0,115.0,200.0,17,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,male -85           kg,Lasse M. Schaldemose,77.4,57.0,60.0,-62.0,68.0,72.0,75.0,60.0,75.0,135.0,15,Bagsværd VK
+Ålholm Cup 2008,2008-09-13,male -85           kg,Peter Lerche,83.9,45.0,49.0,52.0,60.0,64.0,-68.0,52.0,64.0,116.0,13,AK Atlas
+Ålholm Cup 2008,2008-09-13,male -94kg,Hans Bagge,91.7,90.0,95.0,100.0,120.0,-126.0,-126.0,100.0,120.0,220.0,14,Ålholm IF
+Ålholm Cup 2008,2008-09-13,male -94kg,Sonny Almroth,92.4,50.0,-55.0,-55.0,-65.0,65.0,70.0,50.0,70.0,120.0,14,Trelleborgs ABK
+Ålholm Cup 2008,2008-09-13,male -94kg,Mark Christensen,91.8,30.0,34.0,-37.0,40.0,-42.0,42.0,34.0,42.0,76.0,15,Ålholm IF
+Ålholm Cup 2008,2008-09-13,female -35kg,Helena Wende,33.1,15.0,18.0,19.0,23.0,-26.0,-26.0,19.0,23.0,42.0,9,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,female -35kg,Jessie Sarah Larsen,32.7,11.0,13.0,14.0,14.0,16.0,18.0,14.0,18.0,32.0,9,Ålholm IF
+Ålholm Cup 2008,2008-09-13,female -35kg,Zanna Feldt,26.9,8.0,10.0,12.0,12.0,-14.0,14.0,12.0,14.0,26.0,10,Trelleborgs ABK
+Ålholm Cup 2008,2008-09-13,female -40kg,Saskia Engel,38.4,-8.0,10.0,-12.0,11.0,13.0,15.0,10.0,15.0,25.0,10,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,female -48           kg,Julia Fors,45.0,16.0,-18.0,-18.0,25.0,27.0,28.0,16.0,28.0,44.0,10,Trelleborgs ABK
+Ålholm Cup 2008,2008-09-13,female -58kg,Laura Hammelstrup,57.5,42.0,45.0,48.0,50.0,53.0,56.0,48.0,56.0,104.0,18,AK Atlas
+Ålholm Cup 2008,2008-09-13,female -63kg,Sarah Hammelstrup,59.6,27.0,29.0,30.0,33.0,36.0,-40.0,30.0,36.0,66.0,18,AK Atlas
+Ålholm Cup 2008,2008-09-13,female -63kg,Svenja Matzke,61.2,38.0,41.0,43.0,-58.0,-58.0,-62.0,43.0,0.0,0.0,21,Herrnburger Athletenverein 77
+Ålholm Cup 2008,2008-09-13,female +75kg,Madeleine Dyberg,80.0,23.0,25.0,-27.0,35.0,37.0,-40.0,25.0,37.0,62.0,17,Trelleborgs ABK

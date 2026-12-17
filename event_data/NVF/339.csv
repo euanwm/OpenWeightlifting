@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2023-06-28,male - Veteran Menn over 45,Kenneth Kaald Jørgensen,96,67,70,73,85,90,-95,73,90,163
-Hitra VK Seriestevne,2023-06-28,female - Ungdom Kvinner,Mathea Kvaale,55,25,27,30,33,37,40,30,40,70
-Hitra VK Seriestevne,2023-06-28,female - Ungdom Kvinner,Sigrid Johanne Røvik,64,26,29,32,36,40,42,32,42,74
-Hitra VK Seriestevne,2023-06-28,male - Ungdom Menn,Tomack Sand,67,70,-73,-74,-95,95,-100,70,95,165
-Hitra VK Seriestevne,2023-06-28,female - Veteran Kvinner over 50,Randi Schei,81,24,27,-30,41,44,46,27,46,73
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2023-06-28,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,67,70,73,85,90,-95,73,90,163,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Seriestevne,2023-06-28,female - Ungdom Kvinner 55kg,Mathea Kvaale,0,25,27,30,33,37,40,30,40,70,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2023-06-28,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,26,29,32,36,40,42,32,42,74,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2023-06-28,male - Ungdom Menn 67kg,Tomack Sand,0,70,-73,-74,-95,95,-100,70,95,165,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2023-06-28,female - Veteran Kvinner over 50 81kg,Randi Schei,0,24,27,-30,41,44,46,27,46,73,0,Hitra VK,Veteran Kvinner over 50,Sandstad

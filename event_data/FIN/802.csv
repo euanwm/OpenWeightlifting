@@ -1,0 +1,9 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+TAK:n pk-/jv-kilpailut,2017-06-10,female 58,Lehtonen Elina,57.1,40.0,0,0,53.0,0,0,40.0,53.0,93.0,16,TAK,pk
+TAK:n pk-/jv-kilpailut,2017-06-10,female 63,Pentikäinen Peppi,62.3,63.0,0,0,80.0,0,0,63.0,80.0,143.0,27,TAK,jv
+TAK:n pk-/jv-kilpailut,2017-06-10,female 63,Aronen Emma,61.8,53.0,0,0,66.0,0,0,53.0,66.0,119.0,26,PuKa,pk
+TAK:n pk-/jv-kilpailut,2017-06-10,female 69,Nurmi Nelli,66.7,72.0,0,0,90.0,0,0,72.0,90.0,162.0,24,TAK,pk
+TAK:n pk-/jv-kilpailut,2017-06-10,female 69,Rautiola Hennevi,67.8,64.0,0,0,78.0,0,0,64.0,78.0,142.0,25,TAK,jv
+TAK:n pk-/jv-kilpailut,2017-06-10,female 69,Maironen Heidi,67.5,55.0,0,0,74.0,0,0,55.0,74.0,129.0,27,TAK,jv
+TAK:n pk-/jv-kilpailut,2017-06-10,female 90,Björk Daniela,75.6,45.0,0,0,66.0,0,0,45.0,66.0,111.0,24,TAK,jv
+TAK:n pk-/jv-kilpailut,2017-06-10,male 85,Suhonen Jan Peter,85.0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,23,TAK,jv

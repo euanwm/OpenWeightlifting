@@ -1,0 +1,35 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Selin Jutta,70.67,87.0,0,0,108.0,0,0,87.0,108.0,195.0,21,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Nurmi Nelli,68.59,78.0,0,0,100.0,0,0,78.0,100.0,178.0,27,TAK,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Hagelstam Stefanie,70.44,79.0,0,0,96.0,0,0,79.0,96.0,175.0,31,Herakles,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Harinen Veera,68.77,78.0,0,0,96.0,0,0,78.0,96.0,174.0,25,Atomi,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Kärkkäinen Katleena,70.46,74.0,0,0,91.0,0,0,74.0,91.0,165.0,28,KelVi,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Kaipainen Isa,69.7,71.0,0,0,90.0,0,0,71.0,90.0,161.0,27,Herakles,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Rinne Tiina,70.42,70.0,0,0,90.0,0,0,70.0,90.0,160.0,30,Herakles,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Moisanen Heidi,68.86,71.0,0,0,89.0,0,0,71.0,89.0,160.0,25,RoRe,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Lehtoviita Maari,70.43,68.0,0,0,91.0,0,0,68.0,91.0,159.0,27,HerStro,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Rahja Emma,67.79,69.0,0,0,88.0,0,0,69.0,88.0,157.0,22,KJ,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 71,Immonen Miia,66.75,72.0,0,0,80.0,0,0,72.0,80.0,152.0,40,OP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 76,Ilmarinen Meri,75.77,90.0,0,0,117.0,0,0,90.0,117.0,207.0,29,LoLif,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 76,Linnamaa Aino,73.67,85.0,0,0,99.0,0,0,85.0,99.0,184.0,27,HauSi,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 76,Kauhanen Hanna,71.74,76.0,0,0,98.0,0,0,76.0,98.0,174.0,30,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 81,Helin Suvi,78.88,77.0,0,0,96.0,0,0,77.0,96.0,173.0,35,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 81,Lumme Terhi,77.32,69.0,0,0,90.0,0,0,69.0,90.0,159.0,35,Bodonos,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 81,Pynnönen Heli,78.49,68.0,0,0,85.0,0,0,68.0,85.0,153.0,23,KelVi,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 87,Hukkinen Nea,86.81,79.0,0,0,101.0,0,0,79.0,101.0,180.0,23,TAK,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,female 87,Rantakare Heidi,85.13,73.0,0,0,104.0,0,0,73.0,104.0,177.0,39,LPN,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 89,Retulainen Eero,88.62,140.0,0,0,187.0,0,0,140.0,187.0,327.0,28,TAK,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 89,Johansson Jere,87.97,124.0,0,0,155.0,0,0,124.0,155.0,279.0,33,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 89,Liikka Pasi,88.22,117.0,0,0,157.0,0,0,117.0,157.0,274.0,22,KuKisa,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 89,Mäkitalo Tuomas,88.47,120.0,0,0,153.0,0,0,120.0,153.0,273.0,33,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 89,Karvinen Iiro,88.02,113.0,0,0,154.0,0,0,113.0,154.0,267.0,31,ViPa,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 96,Suomalainen Tommi,94.24,125.0,0,0,156.0,0,0,125.0,156.0,281.0,26,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 96,Pärtel Ott Eerik,91.36,120.0,0,0,153.0,0,0,120.0,153.0,273.0,28,RoRe,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 102,Ulvas Kimmo,99.93,121.0,0,0,166.0,0,0,121.0,166.0,287.0,40,OAK,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 102,Ylä-Autio Aapo,101.77,122.0,0,0,164.0,0,0,122.0,164.0,286.0,24,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 102,Rezazadeh Rebin-Kardo,97.52,122.0,0,0,161.0,0,0,122.0,161.0,283.0,25,RoRe,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 109,Tuovinen Lauri,108.16,130.0,0,0,165.0,0,0,130.0,165.0,295.0,30,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 109,Lummi Kimmo,107.78,120.0,0,0,150.0,0,0,120.0,150.0,270.0,33,TP,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 109+,Roininen Teemu,139.91,151.0,0,0,190.0,0,0,151.0,190.0,341.0,34,LeKi,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 109+,Lindfors Petri,128.47,146.0,0,0,177.0,0,0,146.0,177.0,323.0,27,KelVi,SM
+Yleisen sarjan SM-kilpailut,2020-02-23,male 109+,Keskitalo Hanno,125.52,125.0,0,0,160.0,0,0,125.0,160.0,285.0,17,OAK,SM

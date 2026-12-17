@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2023-09-14,male - Veteran Menn over 60,Lars Hage,89,-50,0,0,-70,0,0,0.0,0.0,0.0
-Grenland AK Seriestevne,2023-09-14,female - Senior Kvinner,Martina Elise Gregersen,64,50,-55,55,70,75,0,55,75,130
-Grenland AK Seriestevne,2023-09-14,male - Veteran Menn over 60,Bjørnar Olsen,81,88,91,-93,105,-110,-113,91,105,196
-Grenland AK Seriestevne,2023-09-14,male - Senior Menn,Gard Fagerholt Flåto,102,60,-65,-70,-100,100,-110,60,100,160
-Grenland AK Seriestevne,2023-09-14,female - Ungdom Kvinner,Ingvild Holm,59,35,-37,37,45,48,50,37,50,87
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2023-09-14,male - Veteran Menn over 60 89kg,Lars Hage,0,-50,0,0,-70,0,0,0.0,0.0,0.0,0,Grenland AK,Veteran Menn over 60,Porsgrunn
+Grenland AK Seriestevne,2023-09-14,female - Senior Kvinner 64kg,Martina Elise Gregersen,0,50,-55,55,70,75,0,55,75,130,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2023-09-14,male - Senior Menn 102kg,Gard Fagerholt Flåto,0,60,-65,-70,-100,100,-110,60,100,160,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2023-09-14,female - Ungdom Kvinner 59kg,Ingvild Holm,0,35,-37,37,45,48,50,37,50,87,0,Grenland AK,Ungdom Kvinner,Porsgrunn
+Grenland AK Seriestevne,2023-09-14,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,88,91,-93,105,-110,-113,91,105,196,0,Grenland AK,Veteran Menn over 60,Porsgrunn

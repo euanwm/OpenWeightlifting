@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+TUL:n avoimet mestaruuskilpailut,2015-10-31,female 63,Junttila Jenni,63.0,35.0,0,0,57.0,0,0,35.0,57.0,92.0,32,CFP,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,female 69,Siitari Emilia,68.0,40.0,0,0,55.0,0,0,40.0,55.0,95.0,0,CFP,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,female 75,Rissanen Jenna,75.0,60.0,0,0,67.0,0,0,60.0,67.0,127.0,0,CFK,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,female 75+,Pukkinen Johanna,76.0,60.0,0,0,93.0,0,0,60.0,93.0,153.0,26,KPK,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,female 75+,Saukkonen Pirjo,76.0,30.0,0,0,35.0,0,0,30.0,35.0,65.0,47,LepU,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 77,Ryynänen Tuomo,77.0,65.0,0,0,90.0,0,0,65.0,90.0,155.0,61,IisVi,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 85,Linnamurto Saku,85.0,82.0,0,0,103.0,0,0,82.0,103.0,185.0,51,SaJy,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 85,Tarkiainen Kari,85.0,76.0,0,0,86.0,0,0,76.0,86.0,162.0,64,LepU,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 85,Mustonen Veli,85.0,40.0,0,0,40.0,0,0,40.0,40.0,80.0,0,LepU,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 94,Kivimäki Jukka,94.0,100.0,0,0,125.0,0,0,100.0,125.0,225.0,32,ViPa,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 94,Dufva Esa,94.0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,55,MiVo,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 94,Hård Risto,94.0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,55,KelVi,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 105,Matilainen Jarmo,105.0,61.0,0,0,90.0,0,0,61.0,90.0,151.0,55,MiVo,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 105,Nissinen Petteri,105.0,55.0,0,0,76.0,0,0,55.0,76.0,131.0,40,LepU,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 105,Hämäläinen Kalle,105.0,51.0,0,0,76.0,0,0,51.0,76.0,127.0,55,LepU,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 105+,Nissinen Tomi,106.0,108.0,0,0,140.0,0,0,108.0,140.0,248.0,40,KelVi,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 105+,Matilainen Joona,106.0,105.0,0,0,125.0,0,0,105.0,125.0,230.0,25,MiVo,pk
+TUL:n avoimet mestaruuskilpailut,2015-10-31,male 105+,Aimasmäki Janne,106.0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,0,JoU,pk

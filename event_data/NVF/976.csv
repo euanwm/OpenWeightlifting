@@ -1,10 +1,23 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tysvær VK Regionsmesterskap,2024-10-12,male - Junior Menn,Alexander Eide,109,118,123,-127,135,141,145,123,145,268
-Tysvær VK Regionsmesterskap,2024-10-12,male - Senior Menn,Andreas Klinkenberg,89,-97,97,102,129,136,142,102,142,244
-Tysvær VK Regionsmesterskap,2024-10-12,male - Veteran Menn over 55,Dag Rønnevik,102,63,70,75,90,100,-105,75,100,175
-Tysvær VK Regionsmesterskap,2024-10-12,male - Ungdom Menn,Johan Sønderland,49,13,17,19,15,19,22,19,22,41
-Tysvær VK Regionsmesterskap,2024-10-12,male - Senior Menn,Maksym Krueger,999,48,51,-55,52,57,-60,51,57,108
-Tysvær VK Regionsmesterskap,2024-10-12,male - Junior Menn,Stefan Rønnevik,73,105,112,117,-130,130,-143,117,130,247
-Tysvær VK Regionsmesterskap,2024-10-12,male - Ungdom Menn,Thomas Kongsvik Vihovde,49,18,21,23,23,27,29,23,29,52
-Tysvær VK Regionsmesterskap,2024-10-12,male - Ungdom Menn,Thor Engelsvoll,81,33,35,-38,41,43,45,35,45,80
-Tysvær VK Regionsmesterskap,2024-10-12,male - Senior Menn,Tord Gravdal,999,113,-118,-118,140,145,0,113,145,258
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Regionsmesterskap,2024-10-12,male - Junior Menn 109kg,Alexander Eide,0,118,123,-127,135,141,145,123,145,268,0,Haugesund VK,Junior Menn,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,male - Senior Menn 89kg,Andreas Klinkenberg,0,-97,97,102,129,136,142,102,142,244,0,Stavanger AK,Senior Menn,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,male - Veteran Menn over 55 102kg,Dag Rønnevik,0,63,70,75,90,100,-105,75,100,175,0,Tysvær VK,Veteran Menn over 55,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,male - Senior Menn +109kg,Maksym Krueger,0,48,51,-55,52,57,-60,51,57,108,0,Tysvær VK,Senior Menn,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,male - Junior Menn 73kg,Stefan Rønnevik,0,105,112,117,-130,130,-143,117,130,247,0,Tysvær VK,Junior Menn,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,male - Senior Menn +109kg,Tord Gravdal,0,113,-118,-118,140,145,0,113,145,258,0,Vigrestad IK,Senior Menn,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,male - Ungdom Menn 81kg,Thor Engelsvoll,0,33,35,-38,41,43,45,35,45,80,0,Vigrestad IK,Ungdom Menn,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,male - Ungdom Menn 49kg,Johan Sønderland,0,13,17,19,15,19,22,19,22,41,0,Tysvær VK,Ungdom Menn,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,male - Ungdom Menn 49kg,Thomas Kongsvik Vihovde,0,18,21,23,23,27,29,23,29,52,0,Haugesund VK,Ungdom Menn,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Junior Kvinner 81kg,Anita Haugseth,0,-63,63,-66,85,88,91,63,91,154,0,Vigrestad IK,Junior Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Ungdom Kvinner 49kg,Anna Siqveland,0,18,20,22,18,21,-23,22,21,43,0,Vigrestad IK,Ungdom Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Veteran Kvinner over 45 87kg,Christine Berge Christiansen,0,34,38,-42,45,50,52,38,52,90,0,Tysvær VK,Veteran Kvinner over 45,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Ungdom Kvinner 71kg,Eline Høien,0,59,62,65,-74,74,77,65,77,142,0,Vigrestad IK,Ungdom Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Senior Kvinner 81kg,Hanna Kongsvik Vihovde,0,65,-71,-71,75,79,-83,65,79,144,0,Haugesund VK,Senior Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,47,-50,-52,66,-69,70,47,70,117,0,Vigrestad IK,Ungdom Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Ungdom Kvinner 64kg,Kristell Arvesen,0,15,18,19,18,20,22,19,22,41,0,Vigrestad IK,Ungdom Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Veteran Kvinner over 45 76kg,Larisa Izumrudova,0,39,41,43,52,55,57,43,57,100,0,Vigrestad IK,Veteran Kvinner over 45,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Ungdom Kvinner 55kg,Lily Stokka,0,29,32,-36,34,37,40,32,40,72,0,Vigrestad IK,Ungdom Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Ungdom Kvinner 64kg,Martine Nordal Hetland,0,22,25,27,28,-32,-32,27,28,55,0,Tysvær VK,Ungdom Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Junior Kvinner 59kg,Rina Tysse,0,-45,45,-50,50,55,-57,45,55,100,0,Tysvær VK,Junior Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Junior Kvinner 64kg,Siv-Helene Haaland,0,33,0,0,30,0,0,33,30,63,0,Tysvær VK,Junior Kvinner,Tysvætunet
+Tysvær VK Regionsmesterskap,2024-10-12,female - Veteran Kvinner over 35 55kg,Thu Thi Tran,0,25,-28,-28,30,33,35,25,35,60,0,Tysvær VK,Veteran Kvinner over 35,Tysvætunet

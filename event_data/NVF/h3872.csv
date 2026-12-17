@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2019-03-30,male - Ungdom Menn 49kg,Matias Gjersvik,0,16.0,0,0,17.0,0,0,16.0,17.0,33.0,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Ungdom Menn 55kg,Marius Løge,0,11.0,0,0,16.0,0,0,11.0,16.0,27.0,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Ungdom Menn 61kg,Anton Bruntland Gustavson,0,27.0,0,0,36.0,0,0,27.0,36.0,63.0,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Ungdom Menn 67kg,Sondre Friestad,0,15.0,0,0,15.0,0,0,15.0,15.0,30.0,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Ungdom Menn 102kg,Hans Gunnar Kvadsheim,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Veteran Menn M3 109kg,John Kåre Monsen,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Hillevåg AK,Veteran Menn M3,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Veteran Menn M4 96kg,Dag A Klinkenberg,0,80.0,0,0,98.0,0,0,80.0,98.0,178.0,0,Hillevåg AK,Veteran Menn M4,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Veteran Menn M4 102kg,Dag Rønnevik,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Tysvær VK,Veteran Menn M4,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Veteran Menn M6 89kg,Vidar Sæland,0,75.0,0,0,104.0,0,0,75.0,104.0,179.0,0,Vigrestad IK,Veteran Menn M6,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Ungdom Kvinner 40kg,Mathea Matnisdal,0,12.0,0,0,14.0,0,0,12.0,14.0,26.0,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Ungdom Kvinner 49kg,Eline Høien,0,20.0,0,0,26.0,0,0,20.0,26.0,46.0,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Ungdom Kvinner 59kg,Nora Ferkingstad Liknes,0,46.0,0,0,52.0,0,0,46.0,52.0,98.0,0,Tysvær VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Ungdom Kvinner 64kg,Tuva Sandvik Sørdal,0,39.0,0,0,49.0,0,0,39.0,49.0,88.0,0,Tysvær VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Ungdom Kvinner 71kg,Tine Rognaldsen Pedersen,0,51.0,0,0,61.0,0,0,51.0,61.0,112.0,0,Tysvær VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Ungdom Kvinner 71kg,Cia Severinsen,0,48.0,0,0,56.0,0,0,48.0,56.0,104.0,0,Haugesund VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Junior Kvinner 55kg,Hanna Rullestad,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Haugesund VK,Junior Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Junior Kvinner 59kg,Ida Vaka,0,58.0,0,0,68.0,0,0,58.0,68.0,126.0,0,Tysvær VK,Junior Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Senior Kvinner 59kg,Tove Berge,0,16.0,0,0,25.0,0,0,16.0,25.0,41.0,0,Vigrestad IK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Senior Kvinner +87kg,Anette Vårvik,0,65.0,0,0,83.0,0,0,65.0,83.0,148.0,0,Tysvær VK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Veteran Kvinner K1 71kg,Britt Kjersti Haukås Østhus,0,37.0,0,0,48.0,0,0,37.0,48.0,85.0,0,Haugesund VK,Veteran Kvinner K1,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,female - Veteran Kvinner K2 76kg,Larisa Izumrudova,0,51.0,0,0,67.0,0,0,51.0,67.0,118.0,0,Vigrestad IK,Veteran Kvinner K2,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Junior Menn 73kg,Aron Sussmann,0,100.0,0,0,115.0,0,0,100.0,115.0,215.0,0,Stavanger VK,Junior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Senior Menn 73kg,Andreas Klinkenberg,0,90.0,0,0,103.0,0,0,90.0,103.0,193.0,0,Hillevåg AK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Senior Menn 73kg,Tommy Lervik,0,86.0,0,0,100.0,0,0,86.0,100.0,186.0,0,Haugesund VK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Senior Menn 81kg,Jostein Ask,0,87.0,0,0,97.0,0,0,87.0,97.0,184.0,0,Haugesund VK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Senior Menn 89kg,Andreas Viken,0,77.0,0,0,98.0,0,0,77.0,98.0,175.0,0,Stavanger VK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Senior Menn 96kg,Kim Helge Moe,0,113.0,0,0,144.0,0,0,113.0,144.0,257.0,0,Vigrestad IK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Junior Menn 109kg,Jakob Enerstvedt,0,80.0,0,0,106.0,0,0,80.0,106.0,186.0,0,Haugesund VK,Junior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Senior Menn +109kg,Tord Gravdal,0,123.0,0,0,161.0,0,0,123.0,161.0,284.0,0,Vigrestad IK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Veteran Menn M1 96kg,Ørjan Østhus,0,113.0,0,0,144.0,0,0,113.0,144.0,257.0,0,Haugesund VK,Veteran Menn M1,Vigrestadhallen
+Vigrestad IK Seriestevne,2019-03-30,male - Veteran Menn M1 102kg,Ørjan Hagelund,0,116.0,0,0,142.0,0,0,116.0,142.0,258.0,0,Vigrestad IK,Veteran Menn M1,Vigrestadhallen

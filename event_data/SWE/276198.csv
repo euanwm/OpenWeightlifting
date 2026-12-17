@@ -1,0 +1,53 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Bosse Lyftet Borlänge,2019-05-18,male -55kg,Isac BACKMAN,45.6,-52.0,52.0,-55.0,62.0,65.0,67.0,52.0,67.0,119.0,16,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,male -55kg,Milo ENGZELL,42.6,-36.0,36.0,-39.0,48.0,50.0,-52.0,36.0,50.0,86.0,13,Sandvikens AK
+Bosse Lyftet Borlänge,2019-05-18,male -61kg,Liam MAGNUSSON,60.4,80.0,82.0,85.0,97.0,-101.0,-101.0,85.0,97.0,182.0,17,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,male -61kg,Filip ALMGREN,59.9,-61.0,61.0,-65.0,-88.0,88.0,-94.0,61.0,88.0,149.0,34,Fyshuset klubb Gefle
+Bosse Lyftet Borlänge,2019-05-18,male -61kg,Alexander BERGSTRÖM,56.5,52.0,57.0,64.0,70.0,-77.0,77.0,64.0,77.0,141.0,15,Mockfjärds AK
+Bosse Lyftet Borlänge,2019-05-18,male -73kg,Fredrik NORLANDER,70.7,92.0,-96.0,98.0,115.0,-122.0,-122.0,98.0,115.0,213.0,25,AK Nilas
+Bosse Lyftet Borlänge,2019-05-18,male -73kg,August QVIST,72.6,-63.0,-67.0,67.0,83.0,87.0,91.0,67.0,91.0,158.0,14,Bergsjö AK
+Bosse Lyftet Borlänge,2019-05-18,male -73kg,Ture FRIBERG,67.9,39.0,42.0,-45.0,49.0,52.0,55.0,42.0,55.0,97.0,13,Dönje AK
+Bosse Lyftet Borlänge,2019-05-18,male -73kg,Gabriel ABRAHAMSSON,73.0,115.0,-120.0,-120.0,-130.0,-130.0,-0.0,115.0,0.0,0.0,21,Marks TK
+Bosse Lyftet Borlänge,2019-05-18,male -81kg,Olov ANDREN,77.2,103.0,108.0,112.0,125.0,132.0,-138.0,112.0,132.0,244.0,20,Enångers AK
+Bosse Lyftet Borlänge,2019-05-18,male -81kg,Albin EKWALL,78.3,103.0,107.0,-110.0,130.0,-134.0,-134.0,107.0,130.0,237.0,20,Bergsjö AK
+Bosse Lyftet Borlänge,2019-05-18,male -81kg,Joel LAGERBERG,80.5,-98.0,98.0,104.0,130.0,-136.0,-136.0,104.0,130.0,234.0,30,Karlstads AK
+Bosse Lyftet Borlänge,2019-05-18,male -81kg,Henrik KYLLÖNEN,80.3,85.0,-90.0,-92.0,95.0,100.0,-106.0,85.0,100.0,185.0,22,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,male -81kg,Nils LARSSON,79.4,65.0,72.0,77.0,85.0,95.0,100.0,77.0,100.0,177.0,16,Mockfjärds AK
+Bosse Lyftet Borlänge,2019-05-18,male -81kg,Felix ENGSTRÖM WALLMAN,77.7,50.0,53.0,-55.0,-58.0,-60.0,60.0,53.0,60.0,113.0,13,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,male -89kg,Anders BÜLOW,84.0,-100.0,100.0,-105.0,120.0,125.0,-130.0,100.0,125.0,225.0,41,AK Nilas
+Bosse Lyftet Borlänge,2019-05-18,male -89kg,Theodor NILSSON,87.4,80.0,85.0,90.0,105.0,110.0,115.0,90.0,115.0,205.0,19,Växjö AK
+Bosse Lyftet Borlänge,2019-05-18,male -96kg,Christopher VILAGI,93.8,125.0,132.0,137.0,155.0,160.0,-164.0,137.0,160.0,297.0,24,Falu AK
+Bosse Lyftet Borlänge,2019-05-18,male -96kg,Markus SVEDBERG,91.3,80.0,-85.0,85.0,-110.0,110.0,-115.0,85.0,110.0,195.0,30,Falu AK
+Bosse Lyftet Borlänge,2019-05-18,male -96kg,Fredrik HERMANSSON,91.2,-70.0,70.0,-73.0,85.0,-88.0,-88.0,70.0,85.0,155.0,18,AK Nilas
+Bosse Lyftet Borlänge,2019-05-18,male -96kg,Alexander ANTFOLK,92.2,-120.0,-120.0,-120.0,0.0,-0.0,-0.0,0.0,0.0,0.0,20,AK Nilas
+Bosse Lyftet Borlänge,2019-05-18,male -102kg,Lars STÅLBERG,101.2,125.0,130.0,134.0,150.0,160.0,170.0,134.0,170.0,304.0,26,Upsala TK
+Bosse Lyftet Borlänge,2019-05-18,male -102kg,Joachim LÖNNBERG,101.5,96.0,103.0,-108.0,-116.0,116.0,-120.0,103.0,116.0,219.0,50,Dönje AK
+Bosse Lyftet Borlänge,2019-05-18,male -109kg,Emil FORSMAN,108.4,104.0,-111.0,113.0,120.0,-125.0,128.0,113.0,128.0,241.0,28,Falu AK
+Bosse Lyftet Borlänge,2019-05-18,male +109kg,Ola QUIST,121.5,70.0,75.0,-81.0,85.0,92.0,-100.0,75.0,92.0,167.0,50,Bergsjö AK
+Bosse Lyftet Borlänge,2019-05-18,female -45kg,Emely PERSSON,43.0,35.0,-37.0,37.0,43.0,45.0,-47.0,37.0,45.0,82.0,12,Mora AK
+Bosse Lyftet Borlänge,2019-05-18,female -49  kg,Irma GILLJAM,46.4,12.0,14.0,16.0,17.0,-19.0,19.0,16.0,19.0,35.0,10,Mora AK
+Bosse Lyftet Borlänge,2019-05-18,female -55kg,Dio RATSAMI,53.9,59.0,62.0,-64.0,70.0,-73.0,73.0,62.0,73.0,135.0,20,AK Nilas
+Bosse Lyftet Borlänge,2019-05-18,female -55kg,Allis BÜLOW,53.1,38.0,-40.0,40.0,56.0,50.0,-52.0,40.0,56.0,96.0,13,Falu AK
+Bosse Lyftet Borlänge,2019-05-18,female -55kg,Emilia HÄGG,49.7,42.0,-45.0,-45.0,46.0,-50.0,-50.0,42.0,46.0,88.0,13,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,female -59kg,Elina ISELSJÖ,58.0,-62.0,62.0,-64.0,74.0,-78.0,-78.0,62.0,74.0,136.0,25,Allmänna SK
+Bosse Lyftet Borlänge,2019-05-18,female -59kg,Linnea WIIK,58.4,-60.0,60.0,-63.0,70.0,-74.0,74.0,60.0,74.0,134.0,25,Karlstads AK
+Bosse Lyftet Borlänge,2019-05-18,female -59kg,Jennifer ORRGÅRDE,58.6,50.0,53.0,-57.0,63.0,65.0,-67.0,53.0,65.0,118.0,18,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,female -59kg,Ulrika ANDERSSON,57.0,45.0,48.0,-50.0,60.0,64.0,-68.0,48.0,64.0,112.0,48,Bergsjö AK
+Bosse Lyftet Borlänge,2019-05-18,female -59kg,Ebba LINDGREN,55.8,-44.0,46.0,-49.0,54.0,-56.0,56.0,46.0,56.0,102.0,15,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,female -59kg,Rebecka BERNBLAD,58.9,40.0,42.0,-44.0,52.0,54.0,-56.0,42.0,54.0,96.0,17,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,female -59kg,Lovisa LARSSON,56.9,36.0,40.0,-43.0,46.0,50.0,53.0,40.0,53.0,93.0,14,Vikmanshyttans AK
+Bosse Lyftet Borlänge,2019-05-18,female -64kg,Julia PETTERSSON,64.0,70.0,73.0,76.0,90.0,94.0,98.0,76.0,98.0,174.0,20,Falu AK
+Bosse Lyftet Borlänge,2019-05-18,female -64kg,Linnea LÖFSTRAND,62.1,60.0,64.0,-66.0,77.0,81.0,-86.0,64.0,81.0,145.0,29,Falu AK
+Bosse Lyftet Borlänge,2019-05-18,female -64kg,Ellen EVBJER,63.1,55.0,-60.0,-60.0,65.0,71.0,75.0,55.0,75.0,130.0,29,Upsala TK
+Bosse Lyftet Borlänge,2019-05-18,female -64kg,Sandra ANDRIAINEN,60.9,-55.0,55.0,57.0,70.0,-73.0,73.0,57.0,73.0,130.0,27,Sandvikens AK
+Bosse Lyftet Borlänge,2019-05-18,female -64kg,Johanna ANDERSSON,63.5,58.0,-61.0,-63.0,66.0,-71.0,-0.0,58.0,66.0,124.0,18,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,female -71kg,Louise WICKSTRÖM,69.4,75.0,79.0,82.0,101.0,-105.0,-105.0,82.0,101.0,183.0,28,Falu AK
+Bosse Lyftet Borlänge,2019-05-18,female -71kg,Ronja RIMSLER,66.6,60.0,-63.0,63.0,70.0,73.0,75.0,63.0,75.0,138.0,25,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,female -71kg,Michelle NYBERG,70.1,58.0,-60.0,60.0,-65.0,65.0,-70.0,60.0,65.0,125.0,27,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,female -71kg,Alice SJÖDIN,65.5,-50.0,-52.0,52.0,65.0,-70.0,70.0,52.0,70.0,122.0,21,Sandvikens AK
+Bosse Lyftet Borlänge,2019-05-18,female -71kg,Minna HELOAHO,70.9,50.0,53.0,55.0,60.0,-63.0,63.0,55.0,63.0,118.0,14,Borlänge AK
+Bosse Lyftet Borlänge,2019-05-18,female -71kg,Linn LINDSTRÖM,66.9,32.0,-35.0,35.0,42.0,46.0,48.0,35.0,48.0,83.0,15,Vikmanshyttans AK
+Bosse Lyftet Borlänge,2019-05-18,female -71kg,Wilma ANTFOLK,65.9,-72.0,-72.0,-72.0,90.0,94.0,-97.0,0.0,94.0,0.0,18,AK Nilas
+Bosse Lyftet Borlänge,2019-05-18,female -76kg,Sara STOOR,73.4,45.0,48.0,51.0,62.0,65.0,68.0,51.0,68.0,119.0,23,Falu AK
+Bosse Lyftet Borlänge,2019-05-18,female -81kg,Ida LARSSON,76.5,75.0,78.0,81.0,92.0,96.0,100.0,81.0,100.0,181.0,28,Allmänna SK
+Bosse Lyftet Borlänge,2019-05-18,female -87kg,Malin VENNBERG,84.4,60.0,-65.0,-65.0,70.0,75.0,-80.0,60.0,75.0,135.0,38,Borlänge AK

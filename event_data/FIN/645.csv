@@ -1,0 +1,3 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters-MM,2016-10-07,male 85,Kupiainen Marko,84.0,97.0,0,0,125.0,0,0,97.0,125.0,222.0,42,LPN,kv
+Masters-MM,2016-10-07,male 105,Kukkonen Juha,103.8,116.0,0,0,130.0,0,0,116.0,130.0,246.0,40,Bodonos,kv

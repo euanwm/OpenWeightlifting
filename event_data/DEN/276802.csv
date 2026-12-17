@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC senior 2023,2023-05-13,male,Rasmus Knudsen,89.0,124.0,127.0,130.0,152.0,156.0,-165.0,130.0,156.0,286.0,26,AK Heros
+CWC senior 2023,2023-05-13,male,Eoin Kealy,80.2,117.0,-122.0,-122.0,145.0,149.0,-152.0,117.0,149.0,266.0,21,Capital strength
+CWC senior 2023,2023-05-13,male,Andreas Panayotis,94.8,121.0,125.0,-128.0,-151.0,-151.0,158.0,125.0,158.0,283.0,23,Århus Atlet Klub
+CWC senior 2023,2023-05-13,male,Cormac Mac Grory,97.3,117.0,122.0,-127.0,153.0,158.0,162.0,122.0,162.0,284.0,25,Capital strength
+CWC senior 2023,2023-05-13,male,Daragh Gough,86.7,110.0,-115.0,-115.0,-142.0,142.0,147.0,110.0,147.0,257.0,24,Capital strength
+CWC senior 2023,2023-05-13,male,David Marquis,98.1,112.0,117.0,122.0,135.0,140.0,-145.0,122.0,140.0,262.0,31,Capital strength
+CWC senior 2023,2023-05-13,male,Mick Thimes Kristiansen,104.2,114.0,118.0,121.0,146.0,-152.0,-157.0,121.0,146.0,267.0,32,Sportshøjskolen
+CWC senior 2023,2023-05-13,male,Ossy Lawani,93.4,108.0,112.0,116.0,134.0,-138.0,138.0,116.0,138.0,254.0,22,Capital strength
+CWC senior 2023,2023-05-13,male,Benjamin Bennetzen,94.3,105.0,110.0,115.0,130.0,135.0,140.0,115.0,140.0,255.0,22,AK Jyden
+CWC senior 2023,2023-05-13,male,Owen McDonnell,79.3,94.0,97.0,-99.0,-122.0,122.0,-125.0,97.0,122.0,219.0,27,Capital strength
+CWC senior 2023,2023-05-13,male,Alex Gibney,84.3,-95.0,95.0,102.0,120.0,123.0,-126.0,102.0,123.0,225.0,28,CF Santry
+CWC senior 2023,2023-05-13,male,Tomás Broe-Brady,85.5,95.0,-98.0,98.0,115.0,120.0,-124.0,98.0,120.0,218.0,22,Capital strength
+CWC senior 2023,2023-05-13,male,Martin Murmann Voldby,97.3,90.0,100.0,-107.0,100.0,-108.0,110.0,100.0,110.0,210.0,22,Sportshøjskolen
+CWC senior 2023,2023-05-13,female,Anne Sofie Vejsgaard Jensen,86.3,97.0,103.0,107.0,117.0,121.0,124.0,107.0,124.0,231.0,24,Hobro SVF
+CWC senior 2023,2023-05-13,female,Helena Isabell Zoffmann Rønnebæk,63.3,-80.0,83.0,-87.0,100.0,105.0,-110.0,83.0,105.0,188.0,26,IK 99
+CWC senior 2023,2023-05-13,female,Maiken Buch Christensen,73.3,85.0,-89.0,-89.0,104.0,107.0,-111.0,85.0,107.0,192.0,24,IK 99
+CWC senior 2023,2023-05-13,female,Gillian Barry,69.0,78.0,81.0,-83.0,98.0,101.0,-103.0,81.0,101.0,182.0,23,Capital strength
+CWC senior 2023,2023-05-13,female,Sandra Sørensen,66.9,75.0,78.0,80.0,91.0,94.0,96.0,80.0,96.0,176.0,22,AK Jyden
+CWC senior 2023,2023-05-13,female,Mette Fasmila Pedersen,74.7,81.0,-84.0,85.0,98.0,-102.0,-103.0,85.0,98.0,183.0,30,IK 99
+CWC senior 2023,2023-05-13,female,Julie Kissow,68.3,74.0,77.0,80.0,92.0,-96.0,-100.0,80.0,92.0,172.0,28,Alfa Omega
+CWC senior 2023,2023-05-13,female,Maja Feil,74.9,78.0,81.0,-84.0,-95.0,95.0,99.0,81.0,99.0,180.0,22,IK 99
+CWC senior 2023,2023-05-13,female,Glória Grófová,83.8,78.0,82.0,-85.0,-101.0,-101.0,101.0,82.0,101.0,183.0,21,IK 99
+CWC senior 2023,2023-05-13,female,Amalie Breiner Havmand,63.6,68.0,71.0,-73.0,88.0,-91.0,-93.0,71.0,88.0,159.0,28,IK 99
+CWC senior 2023,2023-05-13,female,Mia Mundal,74.6,-72.0,72.0,-75.0,95.0,99.0,-104.0,72.0,99.0,171.0,20,Tønsberg
+CWC senior 2023,2023-05-13,female,Lara McManus,61.0,60.0,62.0,64.0,78.0,82.0,85.0,64.0,85.0,149.0,34,Capital strength
+CWC senior 2023,2023-05-13,female,Kiki Andersen,62.9,68.0,-72.0,-73.0,-82.0,-82.0,83.0,68.0,83.0,151.0,29,IK 99
+CWC senior 2023,2023-05-13,female,Lucy Herweg,64.9,67.0,-70.0,70.0,77.0,80.0,82.0,70.0,82.0,152.0,16,Brandenburg
+CWC senior 2023,2023-05-13,female,Simone Foged Mogensen,81.0,74.0,77.0,-80.0,90.0,-93.0,-94.0,77.0,90.0,167.0,31,AK Heros
+CWC senior 2023,2023-05-13,female,Kirstine Mose Schade,70.7,-67.0,67.0,70.0,-85.0,85.0,-88.0,70.0,85.0,155.0,28,AK Thor
+CWC senior 2023,2023-05-13,female,Agnete Andreassen,59.7,-64.0,64.0,-67.0,-75.0,76.0,-80.0,64.0,76.0,140.0,21,VK Heden
+CWC senior 2023,2023-05-13,female,Mie Lyborg,63.3,64.0,66.0,68.0,-75.0,75.0,-78.0,68.0,75.0,143.0,30,Alfa Omega
+CWC senior 2023,2023-05-13,female,Martha Dwyer,65.3,-63.0,64.0,-70.0,77.0,81.0,-86.0,64.0,81.0,145.0,24,CF Santry
+CWC senior 2023,2023-05-13,female,Isla Hoe,61.4,59.0,61.0,63.0,70.0,73.0,75.0,63.0,75.0,138.0,29,Capital strength
+CWC senior 2023,2023-05-13,female,Tulle Weisbjerg,62.9,-55.0,55.0,58.0,73.0,76.0,-80.0,58.0,76.0,134.0,48,IK 99
+CWC senior 2023,2023-05-13,female,Sine Ho Shun Olsen,54.6,-47.0,47.0,52.0,62.0,65.0,68.0,52.0,68.0,120.0,26,Århus Crossfit Vægtløftning
+CWC senior 2023,2023-05-13,female,Clara Sloth Jørgensen,72.2,53.0,57.0,61.0,70.0,75.0,80.0,61.0,80.0,141.0,22,Sportshøjskolen
+CWC senior 2023,2023-05-13,female,Signe Ravnholt Gram,63.2,54.0,57.0,-60.0,68.0,72.0,-74.0,57.0,72.0,129.0,22,Sportshøjskolen
+CWC senior 2023,2023-05-13,female,Eglé Li-Cin-Chai,61.9,52.0,55.0,58.0,65.0,-69.0,69.0,58.0,69.0,127.0,27,AK Heros
+CWC senior 2023,2023-05-13,female,Astrid Sofie Thuesen,70.3,-58.0,58.0,-61.0,68.0,-72.0,-72.0,58.0,68.0,126.0,24,Sportshøjskolen
+CWC senior 2023,2023-05-13,female,Rebekka Holmbom,74.7,50.0,-53.0,53.0,63.0,-65.0,65.0,53.0,65.0,118.0,32,AK Gotha
+CWC senior 2023,2023-05-13,female,Clara Jarl Emborg,80.1,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,26,IK 99
+CWC senior 2023,2023-05-13,female,Frederikke Emilie Bach,87.1,73.0,76.0,-79.0,-95.0,-95.0,-95.0,76.0,0.0,0.0,26,AK Jyden

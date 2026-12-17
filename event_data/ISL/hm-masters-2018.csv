@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+HM Masters,2018-08-25,female 58 kg,Svanhildur Vigfúsdóttir,57.73,-60.0,60.0,63.0,72.0,76.0,-80.0,63.0,76.0,139.0,41,ICE,M40
+HM Masters,2018-08-25,female 69 kg,Hrund Scheving,66.33,70.0,74.0,78.0,90.0,94.0,-100.0,78.0,94.0,172.0,40,ICE,M40
+HM Masters,2018-08-25,female 75 kg,Erna Héðinsdóttir,74.54,60.0,63.0,-66.0,71.0,77.0,-82.0,63.0,77.0,140.0,42,ICE,M40
+HM Masters,2018-08-25,male 105 kg,Gísli Kristjánsson,104.86,123.0,133.0,-143.0,-140.0,140.0,-145.0,133.0,140.0,273.0,54,ICE,M50

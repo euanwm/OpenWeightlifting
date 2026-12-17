@@ -1,0 +1,14 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+LADIES CUP,2003-10-11,female,Lisbeth Østergaard,57.0,78.0,0.0,0.0,90.0,0.0,0.0,78.0,90.0,168.0,29,AK Jyden
+LADIES CUP,2003-10-11,female,Anja Bærentsen,60.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,24,AK Jyden
+LADIES CUP,2003-10-11,female,Tulle Krøyer,85.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,29,AK Jyden
+LADIES CUP,2003-10-11,female,Marga Jørgensen,51.0,50.0,0.0,0.0,62.5,0.0,0.0,50.0,62.5,112.5,48,Ringsted IF
+LADIES CUP,2003-10-11,female,Tina Hansen,69.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,30,AK Jyden
+LADIES CUP,2003-10-11,female,Tina Beiter,72.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,34,IK 99
+LADIES CUP,2003-10-11,female,Birgitte Bundgaard,62.0,50.0,0.0,0.0,67.5,0.0,0.0,50.0,67.5,117.5,37,VK Ares
+LADIES CUP,2003-10-11,female,Mia Ørvad Jensen,48.0,40.0,0.0,0.0,52.5,0.0,0.0,40.0,52.5,92.5,24,AK Jyden
+LADIES CUP,2003-10-11,female,Lene Dorit Larsen,63.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,48,Ringsted IF
+LADIES CUP,2003-10-11,female,Jeanette Riis Nielsen,79.0,45.0,0.0,0.0,52.5,0.0,0.0,45.0,52.5,97.5,19,AK Jyden
+LADIES CUP,2003-10-11,female,Ramona Wolther,93.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,24,VK Herkules
+LADIES CUP,2003-10-11,female,Dorthe Salin Lauridsen,108.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,33,IK 99
+LADIES CUP,2003-10-11,female,Susan Mahler,86.0,35.0,0.0,0.0,52.5,0.0,0.0,35.0,52.5,87.5,32,IK 99

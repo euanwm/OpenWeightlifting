@@ -1,9 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2024-02-01,female - Veteran Kvinner over 40,Ingeborg Endresen,81,67,70,-72,78,81,-83,70,81,151
-AK Bjørgvin Seriestevne,2024-02-01,female - Ungdom Kvinner,Ingrid Skag Skjefstad,40,26,28,-30,32,35,-36,28,35,63
-AK Bjørgvin Seriestevne,2024-02-01,male - Ungdom Menn,Lukas Haukefær,81,45,49,52,60,-65,-65,52,60,112
-AK Bjørgvin Seriestevne,2024-02-01,female - Veteran Kvinner over 60,Margit Skjervheim,76,45,-48,-48,55,-57,57,45,57,102
-AK Bjørgvin Seriestevne,2024-02-01,female - Junior Kvinner,Mathilde Loy Enger,71,58,60,-63,70,74,78,60,78,138
-AK Bjørgvin Seriestevne,2024-02-01,male - Veteran Menn over 60,Petter N. Sæterdal,102,75,-80,0,95,100,0,75,100,175
-AK Bjørgvin Seriestevne,2024-02-01,female - Veteran Kvinner over 35,Ragnhild Sørensen,71,55,60,64,70,75,-78,64,75,139
-AK Bjørgvin Seriestevne,2024-02-01,female - Senior Kvinner,Sarah Hovden Øvsthus,55,71,74,-76,88,91,94,74,94,168
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2024-02-01,female - Veteran Kvinner over 40 81kg,Ingeborg Endresen,0,67,70,-72,78,81,-83,70,81,151,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2024-02-01,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,26,28,-30,32,35,-36,28,35,63,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-02-01,female - Veteran Kvinner over 60 76kg,Margit Skjervheim,0,45,-48,-48,55,-57,57,45,57,102,0,AK Bjørgvin,Veteran Kvinner over 60,Bergenshallen
+AK Bjørgvin Seriestevne,2024-02-01,female - Junior Kvinner 71kg,Mathilde Loy Enger,0,58,60,-63,70,74,78,60,78,138,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-02-01,male - Veteran Menn over 60 102kg,Petter N. Sæterdal,0,75,-80,0,95,100,0,75,100,175,0,AK Bjørgvin,Veteran Menn over 60,Bergenshallen
+AK Bjørgvin Seriestevne,2024-02-01,female - Veteran Kvinner over 35 71kg,Ragnhild Sørensen,0,55,60,64,70,75,-78,64,75,139,0,AK Bjørgvin,Veteran Kvinner over 35,Bergenshallen
+AK Bjørgvin Seriestevne,2024-02-01,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,71,74,-76,88,91,94,74,94,168,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-02-01,male - Ungdom Menn 81kg,Lukas Haukefær,0,45,49,52,60,-65,-65,52,60,112,0,AK Bjørgvin,Ungdom Menn,Bergenshallen

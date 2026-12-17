@@ -1,0 +1,55 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship (NTF),2016-10-02,female 48 kg,Sonja Haapaniemi,47.53,56.0,59.0,-61.0,73.0,-75.0,-75.0,59.0,73.0,132.0,27,FIN,S
+Nordic Championship (NTF),2016-10-02,female 48 kg,Surya Sundqvist,46.15,-58.0,58.0,60.0,70.0,-73.0,-73.0,60.0,70.0,130.0,22,SWE,U23
+Nordic Championship (NTF),2016-10-02,female 48 kg,Kirsi-Marja Mukkala,47.92,54.0,56.0,-58.0,65.0,68.0,-71.0,56.0,68.0,124.0,17,FIN,U17
+Nordic Championship (NTF),2016-10-02,female 48 kg,Johanna Öhrbom,47.82,51.0,-54.0,-54.0,-72.0,-72.0,-72.0,51.0,0.0,0.0,28,SWE,S
+Nordic Championship (NTF),2016-10-02,female 53 kg,Sarah Hovden Övsthus,52.07,75.0,0.0,0.0,92.0,0.0,0.0,75.0,92.0,167.0,22,NOR,U23
+Nordic Championship (NTF),2016-10-02,female 53 kg,Rebekka Tao Jacobsen,52.85,67.0,69.0,-71.0,89.0,0.0,0.0,69.0,89.0,158.0,20,NOR,U20
+Nordic Championship (NTF),2016-10-02,female 53 kg,Katrine Bruhn,52.95,66.0,69.0,71.0,83.0,0.0,0.0,71.0,83.0,154.0,25,DEN,S
+Nordic Championship (NTF),2016-10-02,female 53 kg,Linda Tham,52.5,57.0,-60.0,60.0,75.0,0.0,0.0,60.0,75.0,135.0,31,SWE,S
+Nordic Championship (NTF),2016-10-02,female 53 kg,Anna Niemelä,52.2,58.0,0.0,0.0,69.0,0.0,0.0,58.0,69.0,127.0,26,FIN,S
+Nordic Championship (NTF),2016-10-02,female 58 kg,Laura Liukkonen,57.02,-70.0,70.0,73.0,90.0,-93.0,93.0,73.0,93.0,166.0,25,FIN,S
+Nordic Championship (NTF),2016-10-02,female 58 kg,Jakobína Jónsdóttir,56.62,70.0,73.0,-75.0,87.0,90.0,-92.0,73.0,90.0,163.0,31,ICE,S
+Nordic Championship (NTF),2016-10-02,female 58 kg,Zekiye Nyland,57.46,69.0,-72.0,-72.0,91.0,0.0,0.0,69.0,91.0,160.0,26,NOR,S
+Nordic Championship (NTF),2016-10-02,female 58 kg,Sol Anette Waaler,55.98,66.0,69.0,-71.0,87.0,-89.0,0.0,69.0,87.0,156.0,24,NOR,S
+Nordic Championship (NTF),2016-10-02,female 58 kg,Cecilie De Claville Christians,57.91,70.0,0.0,0.0,86.0,0.0,0.0,70.0,86.0,156.0,25,DEN,S
+Nordic Championship (NTF),2016-10-02,female 63 kg,Ine Andersson,61.82,79.0,82.0,-85.0,96.0,101.0,-105.0,82.0,101.0,183.0,27,NOR,S
+Nordic Championship (NTF),2016-10-02,female 63 kg,Björk Óðinsdóttir,62.4,75.0,80.0,83.0,95.0,100.0,-106.0,83.0,100.0,183.0,28,ICE,S
+Nordic Championship (NTF),2016-10-02,female 63 kg,Anna Hulda Ólafsdóttir,62.07,-77.0,77.0,82.0,90.0,92.0,95.0,82.0,95.0,177.0,31,ICE,S
+Nordic Championship (NTF),2016-10-02,female 63 kg,Line Holst Larsen,61.81,75.0,78.0,-80.0,91.0,94.0,-96.0,78.0,94.0,172.0,30,DEN,S
+Nordic Championship (NTF),2016-10-02,female 63 kg,Amanda Simonsen,62.67,-76.0,76.0,-79.0,90.0,0.0,0.0,76.0,90.0,166.0,25,DEN,S
+Nordic Championship (NTF),2016-10-02,female 63 kg,Emma Hald,62.71,73.0,0.0,0.0,91.0,0.0,0.0,73.0,91.0,164.0,19,NOR,U20
+Nordic Championship (NTF),2016-10-02,female 69 kg,Patricia Strenius,67.73,85.0,-90.0,-93.0,110.0,115.0,-120.0,85.0,115.0,200.0,27,SWE,S
+Nordic Championship (NTF),2016-10-02,female 69 kg,Aníta Líf Aradóttir,67.49,75.0,-80.0,-80.0,95.0,98.0,100.0,75.0,100.0,175.0,28,ICE,S
+Nordic Championship (NTF),2016-10-02,female 69 kg,Fia Hansen,65.6,68.0,71.0,73.0,-88.0,88.0,91.0,73.0,91.0,164.0,22,DEN,U23
+Nordic Championship (NTF),2016-10-02,female 75 kg,Freyja Mist Ólafsdóttir,74.73,78.0,82.0,-86.0,96.0,-102.0,-102.0,82.0,96.0,178.0,20,ICE,U20
+Nordic Championship (NTF),2016-10-02,female 75 kg,Hanna Kauhanen,72.19,65.0,70.0,74.0,85.0,90.0,95.0,74.0,95.0,169.0,26,FIN,S
+Nordic Championship (NTF),2016-10-02,female 75+ kg,Meri Ilmarinen,76.76,95.0,100.0,-102.0,118.0,-122.0,122.0,100.0,122.0,222.0,25,FIN,S
+Nordic Championship (NTF),2016-10-02,female 75+ kg,Paula Junhov-Rindberg,97.91,84.0,0.0,0.0,105.0,0.0,0.0,84.0,105.0,189.0,28,SWE,S
+Nordic Championship (NTF),2016-10-02,female 75+ kg,Louise Vennekilde,90.23,75.0,0.0,0.0,101.0,0.0,0.0,75.0,101.0,176.0,30,DEN,S
+Nordic Championship (NTF),2016-10-02,male 62 kg,Thomas Eide,61.6,102.0,0.0,0.0,122.0,0.0,0.0,102.0,122.0,224.0,24,NOR,S
+Nordic Championship (NTF),2016-10-02,male 62 kg,Bilal Al-Husseini,57.09,95.0,0.0,0.0,112.0,0.0,0.0,95.0,112.0,207.0,23,SWE,U23
+Nordic Championship (NTF),2016-10-02,male 62 kg,Jack Xu,61.72,90.0,0.0,0.0,112.0,0.0,0.0,90.0,112.0,202.0,26,DEN,S
+Nordic Championship (NTF),2016-10-02,male 69 kg,Tim Kring,67.32,115.0,121.0,0.0,0.0,0.0,147.0,121.0,147.0,268.0,26,DEN,S
+Nordic Championship (NTF),2016-10-02,male 69 kg,Daniel Ronnes,68.74,110.0,-114.0,114.0,0.0,144.0,0.0,114.0,144.0,258.0,25,NOR,S
+Nordic Championship (NTF),2016-10-02,male 69 kg,Einar Ingi Jónsson,68.77,-105.0,105.0,110.0,137.0,143.0,-146.0,110.0,143.0,253.0,20,ICE,U20
+Nordic Championship (NTF),2016-10-02,male 69 kg,Akseli Lintulaakso,68.88,-100.0,100.0,104.0,131.0,0.0,0.0,104.0,131.0,235.0,24,FIN,S
+Nordic Championship (NTF),2016-10-02,male 69 kg,Mathias Ström,69.0,102.0,107.0,-111.0,-125.0,125.0,128.0,107.0,128.0,235.0,26,DEN,S
+Nordic Championship (NTF),2016-10-02,male 77 kg,Jere Johansson,76.98,117.0,121.0,123.0,145.0,150.0,0.0,123.0,150.0,273.0,29,FIN,S
+Nordic Championship (NTF),2016-10-02,male 77 kg,Erik Johnsson,76.57,-120.0,-120.0,120.0,-150.0,150.0,0.0,120.0,150.0,270.0,25,SWE,S
+Nordic Championship (NTF),2016-10-02,male 85 kg,Jarleif Amdal,84.59,133.0,0.0,0.0,162.0,0.0,0.0,133.0,162.0,295.0,28,NOR,S
+Nordic Championship (NTF),2016-10-02,male 85 kg,Thomas Fjeldberg,84.17,120.0,0.0,0.0,146.0,0.0,0.0,120.0,146.0,266.0,26,NOR,S
+Nordic Championship (NTF),2016-10-02,male 94 kg,Eero Retulainen,93.73,141.0,145.0,-148.0,173.0,-180.0,180.0,145.0,180.0,325.0,24,FIN,S
+Nordic Championship (NTF),2016-10-02,male 94 kg,Robert Pirkkiö,93.83,135.0,140.0,-143.0,160.0,-170.0,-176.0,140.0,160.0,300.0,23,FIN,U23
+Nordic Championship (NTF),2016-10-02,male 94 kg,Simon Darville,93.42,130.0,0.0,0.0,162.0,0.0,0.0,130.0,162.0,292.0,23,DEN,U23
+Nordic Championship (NTF),2016-10-02,male 94 kg,Tore Gjøringbø,93.03,127.0,0.0,0.0,158.0,0.0,0.0,127.0,158.0,285.0,21,NOR,U23
+Nordic Championship (NTF),2016-10-02,male 105 kg,Stefan Agren,104.95,145.0,150.0,-155.0,185.0,-201.0,-201.0,150.0,185.0,335.0,28,SWE,S
+Nordic Championship (NTF),2016-10-02,male 105 kg,Sindre Rørstadbotnen,103.96,140.0,-144.0,-144.0,175.0,186.0,-191.0,140.0,186.0,326.0,24,NOR,S
+Nordic Championship (NTF),2016-10-02,male 105 kg,Mikkel Andersen,103.63,143.0,146.0,150.0,175.0,-180.0,-180.0,150.0,175.0,325.0,28,DEN,S
+Nordic Championship (NTF),2016-10-02,male 105 kg,Rikhard Pirkkiö,94.92,140.0,-145.0,-145.0,150.0,155.0,160.0,140.0,160.0,300.0,22,FIN,U23
+Nordic Championship (NTF),2016-10-02,male 105 kg,Ingólfur Þór Ævarsson,103.39,120.0,-127.0,-127.0,155.0,-162.0,162.0,120.0,162.0,282.0,25,ICE,S
+Nordic Championship (NTF),2016-10-02,male 105 kg,Hannes Keskitalo,102.71,120.0,-127.0,-130.0,0.0,0.0,0.0,120.0,0.0,0.0,20,FIN,U20
+Nordic Championship (NTF),2016-10-02,male 105+ kg,Kim Eirik Tollefsen,110.09,150.0,154.0,-156.0,188.0,-195.0,-195.0,154.0,188.0,342.0,27,NOR,S
+Nordic Championship (NTF),2016-10-02,male 105+ kg,Teemu Roininen,136.96,145.0,-148.0,148.0,178.0,184.0,-195.0,148.0,184.0,332.0,30,FIN,S
+Nordic Championship (NTF),2016-10-02,male 105+ kg,Vebjörn Varlid,120.12,142.0,147.0,150.0,175.0,181.0,0.0,150.0,181.0,331.0,26,NOR,S
+Nordic Championship (NTF),2016-10-02,male 105+ kg,Petri Lindfors,113.38,128.0,132.0,135.0,165.0,170.0,175.0,135.0,175.0,310.0,23,FIN,U23

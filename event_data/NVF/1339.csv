@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2024-10-29,female - Senior Kvinner,Camilla Strand,71,27,29,31,31,34,37,31,37,68
-Larvik AK Seriestevne,2024-10-29,female - Senior Kvinner,Eliza Andersen,64,45,47,-50,54,57,-60,47,57,104
-Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn,Jacob T. Sverdrup,61,38,41,44,50,54,56,44,56,100
-Larvik AK Seriestevne,2024-10-29,female - Ungdom Kvinner,Julie Rahbeck Eriksen,64,30,33,35,35,38,40,35,40,75
-Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn,Leonardo Bjerkholt Løvenfalck,89,48,51,53,58,61,65,53,65,118
-Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn,Mikkel Lynum Refsdal,67,-35,35,38,40,45,48,38,48,86
-Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn,Noah Strøm Borg,55,28,31,34,35,38,40,34,40,74
-Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn,Theo Braadland Toivonen,73,28,31,-34,35,38,40,31,40,71
-Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn,Troy Aleksander Paulsen,49,15,16,17,20,21,22,17,22,39
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2024-10-29,female - Senior Kvinner 71kg,Camilla Strand,0,27,29,31,31,34,37,31,37,68,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2024-10-29,female - Senior Kvinner 64kg,Eliza Andersen,0,45,47,-50,54,57,-60,47,57,104,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn 61kg,Jacob T. Sverdrup,0,38,41,44,50,54,56,44,56,100,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2024-10-29,female - Ungdom Kvinner 64kg,Julie Rahbeck Eriksen,0,30,33,35,35,38,40,35,40,75,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn 89kg,Leonardo Bjerkholt Løvenfalck,0,48,51,53,58,61,65,53,65,118,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn 67kg,Mikkel Lynum Refsdal,0,-35,35,38,40,45,48,38,48,86,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn 73kg,Theo Braadland Toivonen,0,28,31,-34,35,38,40,31,40,71,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn 55kg,Noah Strøm Borg,0,28,31,34,35,38,40,34,40,74,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2024-10-29,male - Ungdom Menn 49kg,Troy Aleksander Paulsen,0,15,16,17,20,21,22,17,22,39,0,Larvik AK,Ungdom Menn,Stavernhallen

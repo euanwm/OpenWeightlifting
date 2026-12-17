@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+EM-kilpailut 2016,2016-04-10,female 48,Kukkonen Sini,47.8,65.0,0,0,83.0,0,0,65.0,83.0,148.0,30,PaPu,EM
+EM-kilpailut 2016,2016-04-10,female 53,Utoslahti Pauliina,52.73,72.0,0,0,86.0,0,0,72.0,86.0,158.0,27,TP,EM
+EM-kilpailut 2016,2016-04-10,female 58,Puputti Jenni,57.4,83.0,0,0,96.0,0,0,83.0,96.0,179.0,30,TP,EM
+EM-kilpailut 2016,2016-04-10,female 63,Vuohijoki Anni,62.29,88.0,0,0,106.0,0,0,88.0,106.0,194.0,28,RoRe,EM
+EM-kilpailut 2016,2016-04-10,female 63,Everi Anna,62.24,85.0,0,0,106.0,0,0,85.0,106.0,191.0,29,PuKa,EM
+EM-kilpailut 2016,2016-04-10,female 75,Ilmarinen Meri,74.44,96.0,0,0,117.0,0,0,96.0,117.0,213.0,25,LoLif,EM
+EM-kilpailut 2016,2016-04-10,female 75+,Saarhelo Marianne,75.23,88.0,0,0,110.0,0,0,88.0,110.0,198.0,22,Herakles,EM
+EM-kilpailut 2016,2016-04-10,male 77,Nykänen Jesse,76.57,126.0,0,0,154.0,0,0,126.0,154.0,280.0,20,Atomi,EM
+EM-kilpailut 2016,2016-04-10,male 77,Johansson Jere,76.92,119.0,0,0,148.0,0,0,119.0,148.0,267.0,29,TP,EM
+EM-kilpailut 2016,2016-04-10,male 85,Tokola Milko,84.72,152.0,0,0,183.0,0,0,152.0,183.0,335.0,24,RoRe,EM
+EM-kilpailut 2016,2016-04-10,male 85,Raappana Sami,84.05,127.0,0,0,173.0,0,0,127.0,173.0,300.0,26,RoRe,EM
+EM-kilpailut 2016,2016-04-10,male 94,Retulainen Eero,93.2,148.0,0,0,184.0,0,0,148.0,184.0,332.0,24,TAK,EM
+EM-kilpailut 2016,2016-04-10,male 94,Antti-Roiko Miika,93.64,140.0,0,0,0.0,0,0,140.0,0.0,0.0,28,KJ,EM
+EM-kilpailut 2016,2016-04-10,male 105,Heikkinen Jani,101.56,142.0,0,0,168.0,0,0,142.0,168.0,310.0,22,KJ,EM
+EM-kilpailut 2016,2016-04-10,male 105+,Roininen Teemu,140.15,150.0,0,0,193.0,0,0,150.0,193.0,343.0,30,LeKi,EM

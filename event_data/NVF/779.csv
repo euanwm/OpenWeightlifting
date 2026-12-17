@@ -1,9 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2024-09-28,male - Senior Menn,Bengt William Bokn,81,75,-78,78,95,100,104,78,104,182
-Trondheim AK Seriestevne,2024-09-28,female - Senior Kvinner,Hannah Økland,64,51,-54,-54,63,65,-67,51,65,116
-Trondheim AK Seriestevne,2024-09-28,male - Senior Menn,Lukas Baldauf,96,95,99,-103,115,119,123,99,123,222
-Trondheim AK Seriestevne,2024-09-28,male - Veteran Menn over 40,Magnus Mikalsen,102,65,70,75,80,85,90,75,90,165
-Trondheim AK Seriestevne,2024-09-28,male - Veteran Menn over 45,Martin Hatle,81,55,58,60,65,70,72,60,72,132
-Trondheim AK Seriestevne,2024-09-28,male - Veteran Menn over 75,Reidar Vårvik,96,30,35,40,40,45,50,40,50,90
-Trondheim AK Seriestevne,2024-09-28,male - Senior Menn,Torbjørn Øverås,89,96,99,-103,120,123,-125,99,123,222
-Trondheim AK Seriestevne,2024-09-28,female - Ungdom Kvinner,Vilma Kornelie Hetle,55,45,48,50,57,-59,59,50,59,109
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2024-09-28,female - Senior Kvinner 64kg,Hannah Økland,0,51,-54,-54,63,65,-67,51,65,116,0,Trondheim AK,Senior Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2024-09-28,male - Senior Menn 96kg,Lukas Baldauf,0,95,99,-103,115,119,123,99,123,222,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2024-09-28,male - Veteran Menn over 40 102kg,Magnus Mikalsen,0,65,70,75,80,85,90,75,90,165,0,Trondheim AK,Veteran Menn over 40,Lademoen skole
+Trondheim AK Seriestevne,2024-09-28,male - Veteran Menn over 75 96kg,Reidar Vårvik,0,30,35,40,40,45,50,40,50,90,0,Trondheim AK,Veteran Menn over 75,Lademoen skole
+Trondheim AK Seriestevne,2024-09-28,male - Senior Menn 89kg,Torbjørn Øverås,0,96,99,-103,120,123,-125,99,123,222,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2024-09-28,female - Ungdom Kvinner 55kg,Vilma Kornelie Hetle,0,45,48,50,57,-59,59,50,59,109,0,Trondheim AK,Ungdom Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2024-09-28,male - Senior Menn 81kg,Bengt William Bokn,0,75,-78,78,95,100,104,78,104,182,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2024-09-28,male - Veteran Menn over 45 81kg,Martin Hatle,0,55,58,60,65,70,72,60,72,132,0,Hitra VK,Veteran Menn over 45,Lademoen skole

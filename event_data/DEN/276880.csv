@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Vest senior 2023,2023-11-04,male -67kg,Jesper Nordentoft Jespersen,64.7,75.0,-78.0,78.0,90.0,95.0,-0.0,78.0,95.0,173.0,35,AK Jyden
+Vest senior 2023,2023-11-04,male -67kg,Christian Jensen,63.6,67.0,72.0,-76.0,82.0,-88.0,88.0,72.0,88.0,160.0,17,VK 49
+Vest senior 2023,2023-11-04,male -67kg,William Büchmann-Møller,64.8,25.0,27.0,29.0,30.0,33.0,36.0,29.0,36.0,65.0,12,AK Heros
+Vest senior 2023,2023-11-04,male -81kg,Matias Hauge Böttcher,78.6,85.0,90.0,95.0,105.0,115.0,125.0,95.0,125.0,220.0,25,Århus Atlet Klub
+Vest senior 2023,2023-11-04,male -81kg,Rasmus Hjøllund Davidsen,74.2,65.0,68.0,-70.0,74.0,77.0,-80.0,68.0,77.0,145.0,23,AK Jyden
+Vest senior 2023,2023-11-04,male -89kg,Rasmus Knudsen,88.7,115.0,120.0,125.0,148.0,152.0,-160.0,125.0,152.0,277.0,26,AK Heros
+Vest senior 2023,2023-11-04,male -89kg,Benjamin Bennetzen,88.2,120.0,124.0,126.0,145.0,148.0,-151.0,126.0,148.0,274.0,23,AK Jyden
+Vest senior 2023,2023-11-04,male -89kg,Patrick Fonseca Ryom Gauguin,87.6,84.0,88.0,92.0,115.0,118.0,122.0,92.0,122.0,214.0,23,VK Kono
+Vest senior 2023,2023-11-04,male -89kg,Max-Raban Roland Scheithauer,87.8,85.0,89.0,93.0,105.0,110.0,-117.0,93.0,110.0,203.0,28,Århus Atlet Klub
+Vest senior 2023,2023-11-04,male -89kg,Thomas Christian Lund Jensen,82.8,83.0,-88.0,-90.0,104.0,-110.0,110.0,83.0,110.0,193.0,23,Århus Atlet Klub
+Vest senior 2023,2023-11-04,male -96kg,Simon Thinggaard,90.0,111.0,118.0,-125.0,130.0,-135.0,136.0,118.0,136.0,254.0,26,Århus Crossfit Vægtløftning
+Vest senior 2023,2023-11-04,male -102kg,Jon Herskind,100.9,108.0,114.0,121.0,133.0,139.0,146.0,121.0,146.0,267.0,30,Århus Crossfit Vægtløftning
+Vest senior 2023,2023-11-04,male -102kg,Lucas Plovmand,101.3,100.0,110.0,-115.0,126.0,135.0,-140.0,110.0,135.0,245.0,26,Århus Crossfit Vægtløftning
+Vest senior 2023,2023-11-04,male -102kg,Mads William Rasmussen,102.0,90.0,-94.0,-95.0,125.0,-130.0,-130.0,90.0,125.0,215.0,30,Århus Atlet Klub
+Vest senior 2023,2023-11-04,male -109kg,Oliver Olesen,109.0,90.0,-0.0,-0.0,150.0,160.0,-165.0,90.0,160.0,250.0,33,VK 49
+Vest senior 2023,2023-11-04,male +109kg,Anders Bedsted,109.5,95.0,102.0,-108.0,128.0,-135.0,-141.0,102.0,128.0,230.0,32,Århus Crossfit Vægtløftning
+Vest senior 2023,2023-11-04,female -55kg,Diana Brogaard,54.3,66.0,-68.0,-68.0,87.0,-90.0,-90.0,66.0,87.0,153.0,28,Århus Atlet Klub
+Vest senior 2023,2023-11-04,female -59kg,Line Burmølle Knudsen,58.2,-70.0,-70.0,70.0,90.0,-95.0,-95.0,70.0,90.0,160.0,27,AK Jyden
+Vest senior 2023,2023-11-04,female -59kg,Etna Jøker Dohn,58.5,-60.0,60.0,-63.0,80.0,84.0,87.0,60.0,87.0,147.0,22,Sportshøjskolen
+Vest senior 2023,2023-11-04,female -59kg,Laura Anna Jakobsen,59.0,35.0,-38.0,40.0,53.0,57.0,-60.0,40.0,57.0,97.0,17,Holstebro styrkesport
+Vest senior 2023,2023-11-04,female -64kg,Jeanett Dahl Nielsen,60.0,63.0,66.0,70.0,80.0,85.0,90.0,70.0,90.0,160.0,33,Århus Crossfit Vægtløftning
+Vest senior 2023,2023-11-04,female -64kg,Agnete Andreassen,62.7,-65.0,65.0,-68.0,73.0,-77.0,77.0,65.0,77.0,142.0,22,VK Heden
+Vest senior 2023,2023-11-04,female -64kg,Signe Ravnholt Gram,62.7,55.0,58.0,61.0,70.0,74.0,-77.0,61.0,74.0,135.0,22,Sportshøjskolen
+Vest senior 2023,2023-11-04,female -64kg,Eglé Li-Cin-Chai,62.8,52.0,56.0,59.0,65.0,-70.0,-70.0,59.0,65.0,124.0,28,AK Heros
+Vest senior 2023,2023-11-04,female -64kg,Sandra Damgaard Andersen,64.0,20.0,24.0,-28.0,30.0,34.0,-38.0,24.0,34.0,58.0,34,AK Heros
+Vest senior 2023,2023-11-04,female -71kg,Sandra Sørensen,66.6,80.0,83.0,85.0,95.0,99.0,-101.0,85.0,99.0,184.0,22,AK Jyden
+Vest senior 2023,2023-11-04,female -71kg,Maria Fridriksdottir,68.1,68.0,71.0,-75.0,88.0,-92.0,92.0,71.0,92.0,163.0,23,WL 8600
+Vest senior 2023,2023-11-04,female -71kg,Ida Lynnerup,70.1,54.0,57.0,-60.0,69.0,72.0,76.0,57.0,76.0,133.0,22,Sportshøjskolen
+Vest senior 2023,2023-11-04,female -71kg,Lærke Busk Christensen,68.5,40.0,45.0,50.0,55.0,60.0,65.0,50.0,65.0,115.0,27,AK Heros
+Vest senior 2023,2023-11-04,female -76kg,Marie Ravn Pedersen,72.7,-68.0,71.0,75.0,88.0,94.0,-97.0,75.0,94.0,169.0,23,Århus Crossfit Vægtløftning
+Vest senior 2023,2023-11-04,female -76kg,Karla Nygaard,73.3,62.0,65.0,67.0,81.0,-86.0,88.0,67.0,88.0,155.0,18,Århus Atlet Klub
+Vest senior 2023,2023-11-04,female -76kg,Anne Doile Jensen,74.3,65.0,-68.0,-69.0,83.0,87.0,-91.0,65.0,87.0,152.0,30,VK Heden
+Vest senior 2023,2023-11-04,female -76kg,Signe Svaneklirk Berg,75.4,55.0,61.0,-65.0,69.0,74.0,-78.0,61.0,74.0,135.0,19,VK Kono
+Vest senior 2023,2023-11-04,female -81kg,Simone Foged Mogensen,79.5,-70.0,-70.0,70.0,80.0,-87.0,-88.0,70.0,80.0,150.0,32,AK Heros
+Vest senior 2023,2023-11-04,female -87kg,Gitte Büchmann-Møller,84.4,53.0,56.0,60.0,67.0,70.0,75.0,60.0,75.0,135.0,43,AK Heros

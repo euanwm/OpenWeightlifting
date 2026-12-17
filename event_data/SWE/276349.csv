@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 1 2020 Ronneby,2020-02-08,male,Rickard LÖVDAHL,79.3,62.0,66.0,72.0,80.0,85.0,90.0,72.0,90.0,162.0,42,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,male,Ville STYRLIND,75.0,60.0,65.0,70.0,78.0,83.0,86.0,70.0,86.0,156.0,17,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,male,Per KARLSSON,76.25,55.0,58.0,62.0,70.0,75.0,78.0,62.0,78.0,140.0,20,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,male,Casper ANDERSSON,78.7,45.0,50.0,-55.0,50.0,55.0,60.0,50.0,60.0,110.0,17,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,male,Elvis PERSSON,80.95,43.0,-46.0,46.0,53.0,57.0,60.0,46.0,60.0,106.0,14,Olofströms FK
+serie 1 2020 Ronneby,2020-02-08,male,Noah NILSSON,64.35,30.0,35.0,-40.0,40.0,45.0,-50.0,35.0,45.0,80.0,13,Växjö AK
+serie 1 2020 Ronneby,2020-02-08,male,Caspian RASMUSSEN,34.25,10.0,13.0,-15.0,15.0,17.0,20.0,13.0,20.0,33.0,10,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,female,Liv ORTIZ ANDERSON,62.6,63.0,65.0,70.0,80.0,85.0,90.0,70.0,90.0,160.0,24,Växjö AK
+serie 1 2020 Ronneby,2020-02-08,female,Josefine HASSESSON,78.8,65.0,68.0,-70.0,83.0,86.0,-90.0,68.0,86.0,154.0,30,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,female,Olivia HEDENFALK,59.0,50.0,53.0,-58.0,65.0,70.0,75.0,53.0,75.0,128.0,17,Växjö AK
+serie 1 2020 Ronneby,2020-02-08,female,Maja JÖNSSON,51.5,42.0,45.0,47.0,52.0,56.0,58.0,47.0,58.0,105.0,17,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,female,Matilda MADRUSAN,78.3,57.0,60.0,63.0,67.0,70.0,72.0,63.0,72.0,135.0,18,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,female,Elina BÖRJESSON,73.5,52.0,55.0,58.0,67.0,71.0,-75.0,58.0,71.0,129.0,17,Ronneby AK
+serie 1 2020 Ronneby,2020-02-08,female,Heidi JOHANSEN,75.25,45.0,-48.0,50.0,60.0,65.0,68.0,50.0,68.0,118.0,28,Växjö AK
+serie 1 2020 Ronneby,2020-02-08,female,Freya KOSKELA,46.45,28.0,30.0,32.0,38.0,40.0,42.0,32.0,42.0,74.0,11,Olofströms FK
+serie 1 2020 Ronneby,2020-02-08,female,Saga HEISKANEN,31.55,16.0,17.0,18.0,20.0,-21.0,22.0,18.0,22.0,40.0,11,Olofströms FK
+serie 1 2020 Ronneby,2020-02-08,female,Alicia TÖRGREN,42.0,-16.0,16.0,17.0,21.0,22.0,23.0,17.0,23.0,40.0,11,Olofströms FK
+serie 1 2020 Ronneby,2020-02-08,female,Chanica NORD,57.85,40.0,43.0,-46.0,-60.0,-65.0,-65.0,43.0,0.0,0.0,43,Växjö AK

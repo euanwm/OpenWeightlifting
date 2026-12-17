@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Nasjonalt stevne,2025-10-30,female - Ungdom Kvinner,Heidi Nævdal,63,52,54,55,62,65,67,55,67,122
-AK Bjørgvin Nasjonalt stevne,2025-10-30,female - Senior Kvinner,Laila Therese K. Bjørnarheim,77,-70,72,-74,85,88,91,72,91,163
-AK Bjørgvin Nasjonalt stevne,2025-10-30,female - Veteran Kvinner over 35,Iselin Hatlenes,69,66,68,-70,-81,-81,-81,68,0.0,0.0
-AK Bjørgvin Nasjonalt stevne,2025-10-30,female - Veteran Kvinner over 45,Ingeborg Endresen,86,50,54,-59,65,70,75,54,75,129
-AK Bjørgvin Nasjonalt stevne,2025-10-30,male - Ungdom Menn,Anton Rivera,79,28,31,34,44,47,-50,34,47,81
-AK Bjørgvin Nasjonalt stevne,2025-10-30,male - Veteran Menn over 45,Håkon Øgreid,110,65,70,73,90,95,100,73,100,173
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Nasjonalt stevne,2025-10-30,female - Ungdom Kvinner 63kg,Heidi Nævdal,0,52,54,55,62,65,67,55,67,122,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-10-30,female - Senior Kvinner 77kg,Laila Therese K. Bjørnarheim,0,-70,72,-74,85,88,91,72,91,163,0,Breimsbygda IL,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-10-30,female - Veteran Kvinner over 35 69kg,Iselin Hatlenes,0,66,68,-70,-81,-81,-81,68,0.0,0.0,0,AK Bjørgvin,Veteran Kvinner over 35,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-10-30,female - Veteran Kvinner over 45 86kg,Ingeborg Endresen,0,50,54,-59,65,70,75,54,75,129,0,AK Bjørgvin,Veteran Kvinner over 45,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-10-30,male - Ungdom Menn 79kg,Anton Rivera,0,28,31,34,44,47,-50,34,47,81,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-10-30,male - Veteran Menn over 45 110kg,Håkon Øgreid,0,65,70,73,90,95,100,73,100,173,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen

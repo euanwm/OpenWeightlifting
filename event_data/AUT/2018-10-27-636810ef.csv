@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+challenge 210 Tramelan,2018-10-27,female -75,Steiner Victoria,70.55,77.0,0,0,98.0,0,0,77.0,98.0,175.0,15,KSV Rum,T,no
+challenge 210 Tramelan,2018-10-27,female -63,Lamparter Anna,61.35,56.0,0,0,68.0,0,0,56.0,68.0,124.0,14,KSV Rum,T,no
+challenge 210 Tramelan,2018-10-27,male -56,Barth Florian,53.36,47.0,0,0,55.0,0,0,47.0,55.0,102.0,13,KSV Rum,T,no
+challenge 210 Tramelan,2018-10-27,male -69,Uran Maximilian,68.1,46.0,0,0,60.0,0,0,46.0,60.0,106.0,14,KSV Rum,T,no

@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset kilpailut,2016-06-30,female 48,Ikkanen Susanna,42.42,20.0,0,0,26.0,0,0,20.0,26.0,46.0,19,Herakles,jv
+Kansalliset kilpailut,2016-06-30,female 53,Toivonen Anni,48.67,47.0,0,0,57.0,0,0,47.0,57.0,104.0,15,LoLif,ks
+Kansalliset kilpailut,2016-06-30,female 63,Laitinen Milla,61.63,53.0,0,0,56.0,0,0,53.0,56.0,109.0,15,LoLif,ks
+Kansalliset kilpailut,2016-06-30,female 63,Tiainen Julia,60.35,40.0,0,0,50.0,0,0,40.0,50.0,90.0,16,Herakles,ks
+Kansalliset kilpailut,2016-06-30,female 75,Keränen Julia,74.31,63.0,0,0,75.0,0,0,63.0,75.0,138.0,24,Herakles,ks
+Kansalliset kilpailut,2016-06-30,female 75,Jukarainen Paula,73.83,55.0,0,0,70.0,0,0,55.0,70.0,125.0,27,HerStro,ks
+Kansalliset kilpailut,2016-06-30,female 75+,Ikkanen Susanna,80.83,45.0,0,0,68.0,0,0,45.0,68.0,113.0,19,Herakles,jv
+Kansalliset kilpailut,2016-06-30,male 56,Toivonen Eemeli,49.14,26.0,0,0,31.0,0,0,26.0,31.0,57.0,12,LoLif,ks
+Kansalliset kilpailut,2016-06-30,male 94,Rezazadeh Rebin-Kardo,88.05,98.0,0,0,133.0,0,0,98.0,133.0,231.0,21,Herakles,ks
+Kansalliset kilpailut,2016-06-30,male 105,Kohtamäki Timo,97.95,95.0,0,0,105.0,0,0,95.0,105.0,200.0,54,HPV,ks
+Kansalliset kilpailut,2016-06-30,male 105,Seppä Anton,104.22,0.0,0,0,0.0,0,0,0.0,0.0,0.0,17,LoLif,ks

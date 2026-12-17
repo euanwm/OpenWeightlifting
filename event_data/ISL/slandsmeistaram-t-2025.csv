@@ -1,0 +1,45 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,2025-02-08,female 55 kg,Birna Ólafsdóttir,52.95,48.0,-50.0,-50.0,58.0,60.0,-63.0,48.0,60.0,108.0,17,LFK,U17
+Íslandsmeistaramót,2025-02-08,female 59 kg,Þuríður Erla Helgadóttir,58.95,77.0,80.0,82.0,100.0,103.0,106.0,82.0,106.0,188.0,34,LFK,S
+Íslandsmeistaramót,2025-02-08,female 59 kg,Thelma Mist Oddsdóttir,58.45,70.0,73.0,75.0,85.0,90.0,0.0,75.0,90.0,165.0,23,LFK,U23
+Íslandsmeistaramót,2025-02-08,female 59 kg,Erna Freydís Traustadóttir,58.75,60.0,-64.0,-64.0,78.0,-81.0,-83.0,60.0,78.0,138.0,26,MAS,S
+Íslandsmeistaramót,2025-02-08,female 59 kg,Heiða Máney Einarsdóttir Hafberg,58.2,-35.0,35.0,38.0,45.0,48.0,51.0,38.0,51.0,89.0,17,LFK,U17
+Íslandsmeistaramót,2025-02-08,female 64 kg,Snædís Líf P. Dison,62.95,70.0,73.0,75.0,90.0,93.0,96.0,75.0,96.0,171.0,25,LFR,S
+Íslandsmeistaramót,2025-02-08,female 64 kg,Sigurbjörg Eiríksdóttir,63.25,68.0,-71.0,71.0,86.0,90.0,-93.0,71.0,90.0,161.0,24,MAS,S
+Íslandsmeistaramót,2025-02-08,female 64 kg,Emilía Nótt Davíðsdóttir,63.4,63.0,66.0,68.0,78.0,83.0,86.0,68.0,86.0,154.0,19,LFK,U20
+Íslandsmeistaramót,2025-02-08,female 64 kg,Olga Ýr Georgsdóttir,62.75,65.0,-68.0,-68.0,80.0,-85.0,85.0,65.0,85.0,150.0,31,MAS,S
+Íslandsmeistaramót,2025-02-08,female 64 kg,Dísa Edwards,62.1,58.0,62.0,-66.0,68.0,73.0,76.0,62.0,76.0,138.0,38,MAS,M35
+Íslandsmeistaramót,2025-02-08,female 64 kg,Hekla Hergilsdóttir,59.9,40.0,42.0,44.0,50.0,53.0,55.0,44.0,55.0,99.0,19,LFK,U20
+Íslandsmeistaramót,2025-02-08,female 71 kg,Eygló Fanndal Sturludóttir,70.35,95.0,98.0,101.0,120.0,125.0,128.0,101.0,128.0,229.0,24,LFR,S
+Íslandsmeistaramót,2025-02-08,female 71 kg,Guðný Vala Björgvinsdóttir,70.75,58.0,62.0,-65.0,80.0,83.0,86.0,62.0,86.0,148.0,21,HAM,U23
+Íslandsmeistaramót,2025-02-08,female 71 kg,Sigrún Ágústsdóttir,70.15,58.0,62.0,-65.0,78.0,-80.0,80.0,62.0,80.0,142.0,29,LFK,S
+Íslandsmeistaramót,2025-02-08,female 71 kg,Erla Guðmundsdóttir,68.6,50.0,55.0,-60.0,60.0,68.0,72.0,55.0,72.0,127.0,45,LFK,M45
+Íslandsmeistaramót,2025-02-08,female 71 kg,Margrét Bára Þorkellsdóttir,70.65,45.0,-53.0,53.0,65.0,70.0,72.0,53.0,72.0,125.0,42,LFR,M40
+Íslandsmeistaramót,2025-02-08,female 76 kg,Guðný Björk Stefánsdóttir,71.2,90.0,-94.0,97.0,-118.0,121.0,-124.0,97.0,121.0,218.0,24,LFK,S
+Íslandsmeistaramót,2025-02-08,female 76 kg,Aldís Huld Höskuldsdóttir,71.85,65.0,70.0,73.0,85.0,90.0,-93.0,73.0,90.0,163.0,27,ÍFV,S
+Íslandsmeistaramót,2025-02-08,female 76 kg,Hrund Scheving,74.75,58.0,62.0,65.0,75.0,80.0,85.0,65.0,85.0,150.0,47,LFK,M45
+Íslandsmeistaramót,2025-02-08,female 76 kg,Melkorka Mist Gunnarsdóttir,72.8,57.0,-60.0,-60.0,70.0,73.0,-75.0,57.0,73.0,130.0,30,LFK,S
+Íslandsmeistaramót,2025-02-08,female 81 kg,Indíana Lind Gylfadóttir,80.8,-81.0,81.0,-84.0,102.0,-104.0,-104.0,81.0,102.0,183.0,25,LFK,S
+Íslandsmeistaramót,2025-02-08,female 87 kg,Ásta Sachi Jónasdóttir,86.2,68.0,70.0,72.0,85.0,88.0,90.0,72.0,90.0,162.0,25,LFR,S
+Íslandsmeistaramót,2025-02-08,female 87 kg,Máney Dögg Björvinsdóttir,86.2,57.0,-62.0,-62.0,75.0,-78.0,-78.0,57.0,75.0,132.0,30,MAS,S
+Íslandsmeistaramót,2025-02-08,female 87 kg,Hjördís Ásta Guðmundsdóttir,84.05,-50.0,-50.0,50.0,63.0,66.0,70.0,50.0,70.0,120.0,31,ÍFV,S
+Íslandsmeistaramót,2025-02-08,female 87 kg,Steinunn Sveinsdóttir,82.95,-28.0,-28.0,28.0,34.0,36.0,38.0,28.0,38.0,66.0,62,LFK,M60
+Íslandsmeistaramót,2025-02-08,female 87+ kg,Friðný Jónsdóttir,88.3,92.0,96.0,101.0,115.0,120.0,-125.0,101.0,120.0,221.0,28,STJ,S
+Íslandsmeistaramót,2025-02-08,female 87+ kg,Erla Ágústsdóttir,112.0,93.0,97.0,-102.0,113.0,117.0,-120.0,97.0,117.0,214.0,24,LFK,S
+Íslandsmeistaramót,2025-02-08,female 87+ kg,Unnur Sjöfn Jónasdóttir,100.75,60.0,64.0,67.0,-90.0,-91.0,91.0,67.0,91.0,158.0,21,STJ,U23
+Íslandsmeistaramót,2025-02-08,female 87+ kg,Guðrún Helga Sigurðardóttir,97.6,61.0,65.0,-67.0,81.0,-85.0,85.0,65.0,85.0,150.0,19,ÍFV,U20
+Íslandsmeistaramót,2025-02-08,female 87+ kg,Anna Guðrún Halldórsdóttir,89.4,55.0,57.0,-60.0,75.0,78.0,-80.0,57.0,78.0,135.0,56,HAM,M55
+Íslandsmeistaramót,2025-02-08,female 87+ kg,Hildur Björk Þórðardóttir,112.95,40.0,45.0,48.0,45.0,50.0,-53.0,48.0,50.0,98.0,40,ÍA,M40
+Íslandsmeistaramót,2025-02-08,male 67 kg,Duc Hung Bui,61.15,-77.0,-77.0,-80.0,90.0,-95.0,-95.0,0.0,90.0,0.0,35,LFR,M35
+Íslandsmeistaramót,2025-02-08,male 73 kg,Kristinn Þór Hilmarsson,69.6,65.0,68.0,71.0,83.0,87.0,-90.0,71.0,87.0,158.0,18,LFR,U20
+Íslandsmeistaramót,2025-02-08,male 81 kg,Árni Rúnar Baldursson,77.1,100.0,0.0,0.0,110.0,0.0,0.0,100.0,110.0,210.0,30,ÍA,S
+Íslandsmeistaramót,2025-02-08,male 81 kg,Brynjar Þór Magnússon,79.57,80.0,-85.0,85.0,100.0,-110.0,-110.0,85.0,100.0,185.0,24,LFR,S
+Íslandsmeistaramót,2025-02-08,male 89 kg,Sigurður Darri Rafnsson,85.5,120.0,125.0,-130.0,150.0,-157.0,-157.0,125.0,150.0,275.0,27,LFR,S
+Íslandsmeistaramót,2025-02-08,male 89 kg,Jóhann Valur Jónsson,87.7,105.0,110.0,115.0,125.0,130.0,135.0,115.0,135.0,250.0,23,LFK,U23
+Íslandsmeistaramót,2025-02-08,male 89 kg,Konráð Krummi Sigurðsson,86.8,99.0,103.0,107.0,122.0,126.0,-130.0,107.0,126.0,233.0,22,LFK,U23
+Íslandsmeistaramót,2025-02-08,male 89 kg,Guðjón Gauti Vignisson,88.05,70.0,75.0,-80.0,95.0,100.0,-105.0,75.0,100.0,175.0,16,ÍA,U17
+Íslandsmeistaramót,2025-02-08,male 89 kg,Tindur Eliasen,88.5,114.0,-117.0,-117.0,-127.0,-130.0,-132.0,114.0,0.0,0.0,20,LFR,U20
+Íslandsmeistaramót,2025-02-08,male 89 kg,Haukur Parelius Finnsson,87.55,71.0,-73.0,-73.0,-101.0,-101.0,-101.0,71.0,0.0,0.0,57,LFR,M55
+Íslandsmeistaramót,2025-02-08,male 102 kg,Þórbergur Ernir Hlynsson,102.0,-135.0,135.0,-140.0,165.0,172.0,-175.0,135.0,172.0,307.0,20,LFR,U20
+Íslandsmeistaramót,2025-02-08,male 102 kg,Viktor Ýmir Elíasson,100.35,100.0,-110.0,111.0,140.0,150.0,-155.0,111.0,150.0,261.0,34,ÍA,S
+Íslandsmeistaramót,2025-02-08,male 109 kg,Ástþór Helgi Hjálmarsson,102.45,55.0,-60.0,60.0,85.0,90.0,-100.0,60.0,90.0,150.0,34,ÍA,S

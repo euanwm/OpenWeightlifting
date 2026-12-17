@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2023-04-28,male - Ungdom Menn,Audun A. Wegge,81,38,40,45,-55,55,58,45,58,103
-Tønsberg-Kam. Seriestevne,2023-04-28,male - Ungdom Menn,Even R. Kaasa,89,40,43,45,50,53,56,45,56,101
-Tønsberg-Kam. Seriestevne,2023-04-28,female - Senior Kvinner,Heidi Johansen,87,58,60,-63,75,80,83,60,83,143
-Tønsberg-Kam. Seriestevne,2023-04-28,female - Senior Kvinner,Isabell B. Thorberg,55,43,45,47,55,60,-62,47,60,107
-Tønsberg-Kam. Seriestevne,2023-04-28,male - Veteran Menn over 50,Leiv Jørund Myhre,89,50,55,-60,80,85,-87,55,85,140
-Tønsberg-Kam. Seriestevne,2023-04-28,female - Senior Kvinner,Mia Mundal,76,75,-78,-78,100,0,0,75,100,175
-Tønsberg-Kam. Seriestevne,2023-04-28,male - Ungdom Menn,Oliver Haugan,81,70,75,80,95,100,105,80,105,185
-Tønsberg-Kam. Seriestevne,2023-04-28,female - Veteran Kvinner over 40,Ruth Kasirye,71,55,60,0,75,80,0,60,80,140
-Tønsberg-Kam. Seriestevne,2023-04-28,female - Veteran Kvinner over 35,Vibeke Carlsen,59,28,30,0,30,33,34,30,34,64
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2023-04-28,male - Ungdom Menn 89kg,Even R. Kaasa,0,40,43,45,50,53,56,45,56,101,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-04-28,female - Senior Kvinner 87kg,Heidi Johansen,0,58,60,-63,75,80,83,60,83,143,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-04-28,female - Senior Kvinner 55kg,Isabell B. Thorberg,0,43,45,47,55,60,-62,47,60,107,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-04-28,male - Veteran Menn over 50 89kg,Leiv Jørund Myhre,0,50,55,-60,80,85,-87,55,85,140,0,Tønsberg-Kam.,Veteran Menn over 50,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-04-28,female - Senior Kvinner 76kg,Mia Mundal,0,75,-78,-78,100,0,0,75,100,175,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-04-28,female - Veteran Kvinner over 40 71kg,Ruth Kasirye,0,55,60,0,75,80,0,60,80,140,0,Tønsberg-Kam.,Veteran Kvinner over 40,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-04-28,female - Veteran Kvinner over 35 59kg,Vibeke Carlsen,0,28,30,0,30,33,34,30,34,64,0,Tønsberg-Kam.,Veteran Kvinner over 35,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-04-28,male - Ungdom Menn 81kg,Audun A. Wegge,0,38,40,45,-55,55,58,45,58,103,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-04-28,male - Ungdom Menn 81kg,Oliver Haugan,0,70,75,80,95,100,105,80,105,185,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg

@@ -1,10 +1,23 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn,Anders Lysø Sletvold,61,40,45,48,55,-60,60,48,60,108
-Hitra VK Nasjonalt stevne,2023-12-29,male - Senior Menn,Marius Haranes,81,90,95,-98,110,115,-118,95,115,210
-Hitra VK Nasjonalt stevne,2023-12-29,male - Senior Menn,Mikal Akseth,109,112,-116,116,145,150,-155,116,150,266
-Hitra VK Nasjonalt stevne,2023-12-29,male - Junior Menn,Rasmus Heggvik Aune,81,90,95,-100,101,0,0,95,101,196
-Hitra VK Nasjonalt stevne,2023-12-29,male - Senior Menn,Remy Heggvik Aune,89,112,116,120,140,145,151,120,151,271
-Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn,Rene A. Rand Djupå,73,69,72,-75,86,-90,-90,72,86,158
-Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn,Roland Siska,55,44,47,50,60,-65,-65,50,60,110
-Hitra VK Nasjonalt stevne,2023-12-29,female - Junior Kvinner,Ronja Lenvik,59,71,75,-78,89,92,-95,75,92,167
-Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn,Tomack Sand,67,70,75,-80,95,100,-106,75,100,175
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn 61kg,Anders Lysø Sletvold,0,40,45,48,55,-60,60,48,60,108,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Senior Menn 109kg,Mikal Akseth,0,112,-116,116,145,150,-155,116,150,266,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Senior Menn 89kg,Remy Heggvik Aune,0,112,116,120,140,145,151,120,151,271,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn 73kg,Rene A. Rand Djupå,0,69,72,-75,86,-90,-90,72,86,158,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,female - Junior Kvinner 59kg,Ronja Lenvik,0,71,75,-78,89,92,-95,75,92,167,0,Hitra VK,Junior Kvinner,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn 67kg,Tomack Sand,0,70,75,-80,95,100,-106,75,100,175,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Senior Menn 81kg,Marius Haranes,0,90,95,-98,110,115,-118,95,115,210,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Junior Menn 81kg,Rasmus Heggvik Aune,0,90,95,-100,101,0,0,95,101,196,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn 55kg,Roland Siska,0,44,47,50,60,-65,-65,50,60,110,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,female - Veteran Kvinner over 50 +87kg,Hege Bekkvik,0,27,29,-31,38,41,44,29,44,73,0,Hitra VK,Veteran Kvinner over 50,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn 67kg,Henrik Eskerod,0,25,28,-30,27,30,32,28,32,60,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,85,90,95,105,110,115,95,115,210,0,Hitra VK,Veteran Menn over 55,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,69,-72,-74,0,0,0,69,0.0,0.0,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,female - Veteran Kvinner over 50 76kg,Lindis Heggvik Aune,0,27,29,31,38,41,44,31,44,75,0,Hitra VK,Veteran Kvinner over 50,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,female - Senior Kvinner 76kg,Line Svebak Berg,0,27,-29,-29,35,38,41,27,41,68,0,Hitra VK,Senior Kvinner,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn 61kg,Martin Christoffer Nordgård,0,26,29,32,29,-32,-33,32,29,61,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Veteran Menn over 50 89kg,Roar Aune,0,43,-45,45,53,56,58,45,58,103,0,Hitra VK,Veteran Menn over 50,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,29,31,-34,41,-45,46,31,46,77,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,female - Ungdom Kvinner 45kg,Solveig Olsen,0,17,20,-22,23,-25,25,20,25,45,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Veteran Menn over 45 81kg,Martin Hatle,0,52,56,60,55,60,67,60,67,127,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn 55kg,Emil Røvik,0,24,27,-30,28,31,-33,27,31,58,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Nasjonalt stevne,2023-12-29,male - Ungdom Menn 49kg,Steffen Svebak Mastad,0,14,-17,-17,18,20,-22,14,20,34,0,Hitra VK,Ungdom Menn,Sandstad

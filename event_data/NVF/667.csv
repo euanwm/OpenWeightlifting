@@ -1,8 +1,17 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Klubbmesterskap,2024-05-25,male - Ungdom Menn,Mikkel Lynum Refsdal,55,30,32,-35,40,42,45,32,45,77
-Larvik AK Klubbmesterskap,2024-05-25,female - Senior Kvinner,Rebekka Tao Jacobsen,59,73,76,78,97,102,-104,78,102,180
-Larvik AK Klubbmesterskap,2024-05-25,male - Ungdom Menn,Sjur Almquist Grimstad,49,20,-25,-25,30,35,37,20,37,57
-Larvik AK Klubbmesterskap,2024-05-25,male - Ungdom Menn,Jacob T. Sverdrup,55,39,41,43,45,48,51,43,51,94
-Larvik AK Klubbmesterskap,2024-05-25,male - Ungdom Menn,Leonardo Løvenfalck,89,45,48,51,52,55,58,51,58,109
-Larvik AK Klubbmesterskap,2024-05-25,female - Senior Kvinner,Mia Mundal,76,75,-78,-83,100,105,110,75,110,185
-Larvik AK Klubbmesterskap,2024-05-25,female - Veteran Kvinner over 35,Vibeke Carlsen,55,-54,-55,56,67,70,-72,56,70,126
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Klubbmesterskap,2024-05-25,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,73,76,78,97,102,-104,78,102,180,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Ungdom Menn 89kg,Leonardo Løvenfalck,0,45,48,51,52,55,58,51,58,109,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,female - Senior Kvinner 76kg,Mia Mundal,0,75,-78,-83,100,105,110,75,110,185,0,Tønsberg-Kam.,Senior Kvinner,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,female - Veteran Kvinner over 35 55kg,Vibeke Carlsen,0,-54,-55,56,67,70,-72,56,70,126,0,Tønsberg-Kam.,Veteran Kvinner over 35,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Ungdom Menn 55kg,Jacob T. Sverdrup,0,39,41,43,45,48,51,43,51,94,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Ungdom Menn 55kg,Mikkel Lynum Refsdal,0,30,32,-35,40,42,45,32,45,77,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Ungdom Menn 49kg,Sjur Almquist Grimstad,0,20,-25,-25,30,35,37,20,37,57,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Veteran Menn over 80 102kg,Ole Kolbjørn Bjerkholt,0,45,48,50,60,65,68,50,68,118,0,Larvik AK,Veteran Menn over 80,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Veteran Menn over 80 96kg,Roald Bjerkholt,0,30,35,36,40,43,45,36,45,81,0,Larvik AK,Veteran Menn over 80,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Veteran Menn over 70 102kg,Terje Grimstad,0,60,67,-70,80,91,0,67,91,158,0,Larvik AK,Veteran Menn over 70,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Veteran Menn over 60 89kg,Terje Gulvik,0,75,-80,-80,95,100,-110,75,100,175,0,Larvik AK,Veteran Menn over 60,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Veteran Menn over 40 96kg,Truls H. Grimstad,0,80,90,0,100,110,0,90,110,200,0,Larvik AK,Veteran Menn over 40,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Senior Menn 109kg,Vetle Andersen,0,115,0,0,110,0,0,115,110,225,0,AK Bjørgvin,Senior Menn,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Junior Menn 109kg,William A. Christiansen,0,105,-108,110,130,140,0,110,140,250,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,90,93,-95,105,110,-112,93,110,203,0,Grenland AK,Veteran Menn over 60,Stavernhallen
+Larvik AK Klubbmesterskap,2024-05-25,male - Veteran Menn over 55 81kg,Tom Danielsen,0,75,78,81,92,96,98,81,98,179,0,Larvik AK,Veteran Menn over 55,Stavernhallen

@@ -1,4 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2024-12-07,female - Veteran Kvinner over 40,Hannah Ming Siu Vickers,76,39,41,-44,50,53,55,41,55,96
-Tromsø AK Seriestevne,2024-12-07,female - Senior Kvinner,Linda Johansen,87,-43,45,-48,50,53,56,45,56,101
-Tromsø AK Seriestevne,2024-12-07,female - Veteran Kvinner over 45,Maria Israelsson,87,38,40,-43,43,-45,-45,40,43,83
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2024-12-07,female - Veteran Kvinner over 40 76kg,Hannah Ming Siu Vickers,0,39,41,-44,50,53,55,41,55,96,0,Tromsø AK,Veteran Kvinner over 40,Alfheim
+Tromsø AK Seriestevne,2024-12-07,female - Senior Kvinner 87kg,Linda Johansen,0,-43,45,-48,50,53,56,45,56,101,0,Tromsø AK,Senior Kvinner,Alfheim
+Tromsø AK Seriestevne,2024-12-07,female - Veteran Kvinner over 45 87kg,Maria Israelsson,0,38,40,-43,43,-45,-45,40,43,83,0,Tromsø AK,Veteran Kvinner over 45,Alfheim
+Tromsø AK Seriestevne,2024-12-07,female - Junior Kvinner 81kg,Hedda Øverli,0,77,79,-81,95,98,-100,79,98,177,0,Tromsø AK,Junior Kvinner,Alfheim
+Tromsø AK Seriestevne,2024-12-07,male - Senior Menn 96kg,Thomas Nilsen,0,65,68,-70,93,95,-98,68,95,163,0,Tromsø AK,Senior Menn,Alfheim
+Tromsø AK Seriestevne,2024-12-07,female - Senior Kvinner +87kg,Anette F. Høyland,0,70,73,76,98,-101,-105,76,98,174,0,Kvadraturen IK,Senior Kvinner,Alfheim
+Tromsø AK Seriestevne,2024-12-07,female - Veteran Kvinner over 55 59kg,Eva Bjørkeng,0,44,47,50,55,58,-61,50,58,108,0,Tromsø AK,Veteran Kvinner over 55,Alfheim
+Tromsø AK Seriestevne,2024-12-07,female - Veteran Kvinner over 35 71kg,Susann Skagseth,0,30,33,36,38,40,43,36,43,79,0,Tromsø AK,Veteran Kvinner over 35,Alfheim

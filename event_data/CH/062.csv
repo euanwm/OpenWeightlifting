@@ -1,12 +1,12 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 79,Piotr Medrala,74.05,95,-100,105,115,-120,125,105,125,230
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 88,Karl Friedrich Nölle,82.75,103,107,110,122,126,-132,110,126,236
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 79,Jan Künzler,74.45,93,97,-101,110,114,-117,97,114,211
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 88,Emanuel Graber,86.75,95,99,102,115,119,123,102,123,225
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 94,Dimitri Müller,92.15,-98,100,-105,125,129,-134,100,129,229
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 94,Gabriel Keller,90.15,95,-100,-102,125,130,-136,95,130,225
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 88,David Ochsner,86.15,96,-99,-99,116,120,-124,96,120,216
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 94,Sven Gubler,90.75,94,-97,97,115,120,123,97,123,220
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 110,Patrick Raguth,101.35,95,105,-110,115,125,-130,105,125,230
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 88,Sven Kappel,83.65,90,94,-97,105,-112,114,94,114,208
-2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 94,Sirin Dudler,90.45,85,89,93,105,112,116,93,116,209
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 79,Piotr Medrala,74.05,95,-100,105,115,-120,125,105,125,230,30,GKS ZURICH,1
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 88,Karl Friedrich Nölle,82.75,103,107,110,122,126,-132,110,126,236,23,VIS NOVA,2
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 79,Jan Künzler,74.45,93,97,-101,110,114,-117,97,114,211,23,VZG ZURICH,3
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 88,Emanuel Graber,86.75,95,99,102,115,119,123,102,123,225,23,AS RORSCHACH,4
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 94,Dimitri Müller,92.15,-98,100,-105,125,129,-134,100,129,229,30,VZG ZURICH,5
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 94,Gabriel Keller,90.15,95,-100,-102,125,130,-136,95,130,225,39,VZG ZURICH,6
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 88,David Ochsner,86.15,96,-99,-99,116,120,-124,96,120,216,33,GEWICHT LUZERN,7
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 94,Sven Gubler,90.75,94,-97,97,115,120,123,97,123,220,22,VZG ZURICH,8
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 110,Patrick Raguth,101.35,95,105,-110,115,125,-130,105,125,230,34,VZG ZURICH,9
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 88,Sven Kappel,83.65,90,94,-97,105,-112,114,94,114,208,42,GEWICHT LUZERN,10
+2025/26 - R - Z4 - 2 - L1M,2026-02-08,male - M 94,Sirin Dudler,90.45,85,89,93,105,112,116,93,116,209,24,AS RORSCHACH,11

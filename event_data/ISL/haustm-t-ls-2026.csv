@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 49 kg,Birna Ólafsdóttir,48.8,40.0,44.0,-48.0,50.0,-54.0,-58.0,44.0,50.0,94.0,18,HKL,U20
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 61 kg,Freyja Björt Svavarsdóttir,60.75,64.0,-68.0,68.0,88.0,-93.0,-93.0,68.0,88.0,156.0,21,HKL,U23
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 69 kg,Emilía Nótt Davíðsdóttir,67.75,-73.0,73.0,76.0,95.0,100.0,103.0,76.0,103.0,179.0,20,LFK,U20
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 69 kg,Hildur Marín Bjarnadóttir,65.05,64.0,67.0,-70.0,82.0,86.0,-88.0,67.0,86.0,153.0,25,HKL,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 69 kg,Snædís Líf P. Dison,63.5,68.0,-68.0,71.0,-92.0,-92.0,-94.0,71.0,0.0,0.0,26,LFR,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 77 kg,Guðný Björk Stefánsdóttir,73.9,85.0,90.0,93.0,110.0,-115.0,115.0,93.0,115.0,208.0,25,LFM,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 77 kg,Valdís Brynjarsdóttir,76.2,75.0,-80.0,83.0,87.0,92.0,98.0,83.0,98.0,181.0,22,LFR,U23
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 77 kg,Hallfríður Anna Benediktsdóttir,70.35,76.0,79.0,82.0,85.0,90.0,94.0,82.0,94.0,176.0,21,HKL,U23
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 77 kg,Eyvör Halla Jónsdóttir,72.0,-66.0,-67.0,68.0,87.0,-91.0,-93.0,68.0,87.0,155.0,27,LFR,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 77 kg,Erla Guðmundsdóttir,70.6,60.0,63.0,-65.0,78.0,81.0,-86.0,63.0,81.0,144.0,46,LFK,M45
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 77 kg,Íris Arnarsdóttir,70.05,-60.0,61.0,64.0,67.0,71.0,-74.0,64.0,71.0,135.0,25,HKL,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 77 kg,Sigríður Lína Viðarsdóttir,76.9,55.0,58.0,-60.0,-65.0,-67.0,67.0,58.0,67.0,125.0,38,LFK,M35
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 77 kg,Anna Dóra Ágústsdóttir,69.95,28.0,30.0,34.0,48.0,-50.0,-50.0,34.0,48.0,82.0,57,HAM,M55
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 86 kg,Auður Arna Eyþórsdóttir,85.9,63.0,-67.0,-69.0,78.0,-82.0,-82.0,63.0,78.0,141.0,28,STJ,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 86 kg,Bjarnheiður Hauksdóttir,86.0,30.0,33.0,-36.0,-43.0,-45.0,-48.0,33.0,0.0,0.0,46,LFK,M45
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 86+ kg,Máney Dögg Björvinsdóttir,88.85,63.0,-65.0,-65.0,73.0,76.0,-78.0,63.0,76.0,139.0,31,LFK,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 86+ kg,Harpa Björg Björnsdóttir,96.45,35.0,-38.0,-38.0,45.0,48.0,50.0,35.0,50.0,85.0,18,LFK,U20
+Frumherjamótið - Haustmót LSÍ,2026-09-19,female 86+ kg,Indíana Lind Gylfadóttir,97.2,-79.0,-79.0,79.0,-105.0,-105.0,-105.0,79.0,0.0,0.0,26,HKL,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 75 kg,Theodór Einar Magnússon,74.7,-83.0,83.0,90.0,103.0,109.0,-116.0,90.0,109.0,199.0,16,HKL,U17
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 75 kg,Kristinn Þór Hilmarsson,73.85,78.0,82.0,85.0,95.0,100.0,-108.0,85.0,100.0,185.0,19,HKL,U20
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 85 kg,Tindur Eliasen,84.8,-121.0,-125.0,126.0,140.0,-147.0,147.0,126.0,147.0,273.0,21,LFR,U23
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 85 kg,Kristófer Logi Hauksson,80.95,95.0,100.0,103.0,115.0,122.0,-128.0,103.0,122.0,225.0,18,HKL,U20
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 85 kg,Bergur Sverrisson,84.55,-136.0,-136.0,-136.0,-150.0,0.0,0.0,0.0,0.0,0.0,32,KA,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 85 kg,Ían Bergmann Guðmundsson,83.3,-82.0,-85.0,-86.0,105.0,112.0,118.0,0.0,118.0,0.0,27,HKL,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 95 kg,Rökkvi Guðnason,93.55,115.0,120.0,-124.0,148.0,154.0,-160.0,120.0,154.0,274.0,21,LFR,U23
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 95 kg,Sigurður Óli Magnússon,91.7,95.0,102.0,-110.0,130.0,-135.0,-140.0,102.0,130.0,232.0,31,HKL,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 95 kg,Bergsteinn Arason,94.25,60.0,65.0,70.0,-85.0,85.0,90.0,70.0,90.0,160.0,51,LFR,M50
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 110 kg,Viktor Jóhannes Kristófersson,103.3,-135.0,135.0,-140.0,160.0,165.0,-170.0,135.0,165.0,300.0,27,KA,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 110 kg,Einar Karelsson,107.7,110.0,114.0,120.0,-135.0,-140.0,142.0,120.0,142.0,262.0,28,STJ,S
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 110 kg,Guðmundur Grétar Magnússon,98.95,110.0,115.0,120.0,135.0,140.0,-145.0,120.0,140.0,260.0,22,LFK,U23
+Frumherjamótið - Haustmót LSÍ,2026-09-19,male 110 kg,Guðjón Gauti Vignisson,95.4,95.0,100.0,103.0,115.0,120.0,123.0,103.0,123.0,226.0,17,ÍA,U17

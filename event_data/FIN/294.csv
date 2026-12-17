@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+17-vuotiaiden EM-kilpailut,2014-04-27,female 58,Talasterä Suvi,57.59,63.0,0,0,75.0,0,0,63.0,75.0,138.0,15,PuKa,EM
+17-vuotiaiden EM-kilpailut,2014-04-27,male 56,Kankaanpää Joonas,53.2,68.0,0,0,87.0,0,0,68.0,87.0,155.0,17,PuKa,EM
+17-vuotiaiden EM-kilpailut,2014-04-27,male 69,Kosonen Jasper,66.1,86.0,0,0,110.0,0,0,86.0,110.0,196.0,16,PuKa,EM
+17-vuotiaiden EM-kilpailut,2014-04-27,male 85,Brunou Mikko,84.99,97.0,0,0,132.0,0,0,97.0,132.0,229.0,17,TP,EM

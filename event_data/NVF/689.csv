@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2024-06-27,male - Senior Menn,Bengt William Bokn,81,-72,72,-75,92,96,100,72,100,172
-Trondheim AK Seriestevne,2024-06-27,female - Senior Kvinner,Sarah Mari Sande,81,59,-61,61,78,81,-83,61,81,142
-Trondheim AK Seriestevne,2024-06-27,male - Veteran Menn over 60,Trond Kvilhaug,89,45,50,0,55,60,70,50,70,120
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2024-06-27,female - Senior Kvinner 81kg,Sarah Mari Sande,0,59,-61,61,78,81,-83,61,81,142,0,Trondheim AK,Senior Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2024-06-27,male - Veteran Menn over 60 89kg,Trond Kvilhaug,0,45,50,0,55,60,70,50,70,120,0,Nidelv IL,Veteran Menn over 60,Lademoen skole
+Trondheim AK Seriestevne,2024-06-27,male - Senior Menn 81kg,Bengt William Bokn,0,-72,72,-75,92,96,100,72,100,172,0,Trondheim AK,Senior Menn,Lademoen skole

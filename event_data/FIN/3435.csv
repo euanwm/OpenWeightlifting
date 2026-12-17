@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Lundin Muistokilpailu,2026-12-12,female 57,Niemelä Satu,55.5,48.0,0,0,64.0,0,0,48.0,64.0,112.0,58,APW,ks
+Lundin Muistokilpailu,2026-12-12,female 57,Seppänen Irene,56.5,33.0,0,0,45.0,0,0,33.0,45.0,78.0,63,OP,ks
+Lundin Muistokilpailu,2026-12-12,female 57,Juntunen Rauni,54.35,28.0,0,0,34.0,0,0,28.0,34.0,62.0,60,APW,ks
+Lundin Muistokilpailu,2026-12-12,female 57,Kuvaja Paula,54.3,26.0,0,0,36.0,0,0,26.0,36.0,62.0,43,APW,ks
+Lundin Muistokilpailu,2026-12-12,female 69,Ahonen Marika,68.4,73.0,0,0,90.0,0,0,73.0,90.0,163.0,37,APW,ks
+Lundin Muistokilpailu,2026-12-12,female 69,Niemi Susanna,65.8,50.0,0,0,60.0,0,0,50.0,60.0,110.0,55,OP,ks
+Lundin Muistokilpailu,2026-12-12,female 69,Korpela Hanna-Leena,68.2,45.0,0,0,57.0,0,0,45.0,57.0,102.0,43,APW,ks
+Lundin Muistokilpailu,2026-12-12,female 69,Viivi Ilona Turunen Netta,64.05,41.0,0,0,58.0,0,0,41.0,58.0,99.0,15,OP,ks
+Lundin Muistokilpailu,2026-12-12,female 69,Malmsten Milla,68.65,0.0,0,0,73.0,0,0,0.0,73.0,0.0,41,LoVe,ks
+Lundin Muistokilpailu,2026-12-12,female 77,Toppinen Susanna,75.05,58.0,0,0,77.0,0,0,58.0,77.0,135.0,41,OP,ks
+Lundin Muistokilpailu,2026-12-12,female 77,Antila Heidi,72.55,57.0,0,0,78.0,0,0,57.0,78.0,135.0,50,APW,ks
+Lundin Muistokilpailu,2026-12-12,female 77,Vasu Eini,75.8,51.0,0,0,67.0,0,0,51.0,67.0,118.0,45,OP,ks
+Lundin Muistokilpailu,2026-12-12,female 77,Tyynelä Hanna-Leena,76.25,60.0,0,0,0.0,0,0,60.0,0.0,0.0,41,APW,ks
+Lundin Muistokilpailu,2026-12-12,female 86,Vasankari Reetta,84.5,48.0,0,0,58.0,0,0,48.0,58.0,106.0,37,KJ,ks
+Lundin Muistokilpailu,2026-12-12,female 86,Sandell Satu,85.75,45.0,0,0,55.0,0,0,45.0,55.0,100.0,59,OP,ks
+Lundin Muistokilpailu,2026-12-12,female 86,Tervonen Sanna,79.6,40.0,0,0,55.0,0,0,40.0,55.0,95.0,49,APW,ks
+Lundin Muistokilpailu,2026-12-12,female 86+,Liius Jonna,123.1,57.0,0,0,76.0,0,0,57.0,76.0,133.0,41,KJ,ks
+Lundin Muistokilpailu,2026-12-12,male 65,Aleksanteri Manninen Topias,64.75,90.0,0,0,100.0,0,0,90.0,100.0,190.0,23,OP,ks
+Lundin Muistokilpailu,2026-12-12,male 65,Turunen Eppu,62.45,62.0,0,0,86.0,0,0,62.0,86.0,148.0,16,OP,ks
+Lundin Muistokilpailu,2026-12-12,male 65,Kannus Santeri,63.95,55.0,0,0,75.0,0,0,55.0,75.0,130.0,15,KJ,ks
+Lundin Muistokilpailu,2026-12-12,male 65,Väyrynen Santeri,63.55,63.0,0,0,0.0,0,0,63.0,0.0,0.0,28,OP,ks
+Lundin Muistokilpailu,2026-12-12,male 70,Kallio Arttu,68.75,85.0,0,0,108.0,0,0,85.0,108.0,193.0,17,KJ,ks
+Lundin Muistokilpailu,2026-12-12,male 70,Saari Pekka,68.55,71.0,0,0,85.0,0,0,71.0,85.0,156.0,42,KajKu,ks
+Lundin Muistokilpailu,2026-12-12,male 70,Depner Jari,68.65,60.0,0,0,80.0,0,0,60.0,80.0,140.0,56,OP,ks
+Lundin Muistokilpailu,2026-12-12,male 70,Tauriainen Eetu,69.25,85.0,0,0,0.0,0,0,85.0,0.0,0.0,22,KajKu,ks
+Lundin Muistokilpailu,2026-12-12,male 75,Pietikäinen Joonatan,73.05,95.0,0,0,122.0,0,0,95.0,122.0,217.0,25,OP,ks
+Lundin Muistokilpailu,2026-12-12,male 75,Kähtävä Janne,73.75,85.0,0,0,105.0,0,0,85.0,105.0,190.0,24,KJ,ks
+Lundin Muistokilpailu,2026-12-12,male 75,Okkonen Jarkko,74.05,75.0,0,0,95.0,0,0,75.0,95.0,170.0,49,OP,ks
+Lundin Muistokilpailu,2026-12-12,male 85,Witting Anders,80.45,90.0,0,0,120.0,0,0,90.0,120.0,210.0,43,APW,ks
+Lundin Muistokilpailu,2026-12-12,male 85,Ruokamo-Nampajärvi Alexi,82.05,80.0,0,0,100.0,0,0,80.0,100.0,180.0,30,PosPy,ks
+Lundin Muistokilpailu,2026-12-12,male 85,Pyykkönen Tero,84.25,75.0,0,0,92.0,0,0,75.0,92.0,167.0,56,OP,ks
+Lundin Muistokilpailu,2026-12-12,male 85,Höyhtyä Marko,82.65,65.0,0,0,85.0,0,0,65.0,85.0,150.0,47,OP,ks
+Lundin Muistokilpailu,2026-12-12,male 95,Suoniemi Väinö,92.05,132.0,0,0,170.0,0,0,132.0,170.0,302.0,25,OAK,ks
+Lundin Muistokilpailu,2026-12-12,male 95,Postareff Santtu,94.05,111.0,0,0,140.0,0,0,111.0,140.0,251.0,31,APW,ks
+Lundin Muistokilpailu,2026-12-12,male 95,Oja Veikka,92.15,78.0,0,0,100.0,0,0,78.0,100.0,178.0,15,KJ,ks
+Lundin Muistokilpailu,2026-12-12,male 110,Suoniemi Konsta,95.55,151.0,0,0,184.0,0,0,151.0,184.0,335.0,22,OAK,ks

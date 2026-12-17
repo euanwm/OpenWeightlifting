@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (PorPa),2022-04-11,female 64,Corneh Susana,61.1,28.0,0,0,45.0,0,0,28.0,45.0,73.0,41,PorPa,pk
+Piirikunnallinen kilpailu (PorPa),2022-04-11,male 67,Lammi Tuomo,61.9,43.0,0,0,62.0,0,0,43.0,62.0,105.0,16,PorPa,pk
+Piirikunnallinen kilpailu (PorPa),2022-04-11,male 89,Sylvin Santiago,85.3,70.0,0,0,95.0,0,0,70.0,95.0,165.0,18,PorPa,pk
+Piirikunnallinen kilpailu (PorPa),2022-04-11,male 102,Ahti Atte,98.9,75.0,0,0,96.0,0,0,75.0,96.0,171.0,27,PorPa,pk

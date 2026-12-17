@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+K/Ø 5-kamp,2011-09-03,male -56kg,Omed Alam,43.5,48.0,52.0,56.0,60.0,64.0,-0.0,56.0,64.0,120.0,12,Ålholm IF
+K/Ø 5-kamp,2011-09-03,male -56kg,Isah Gyldenris,52.7,38.0,42.0,46.0,49.0,53.0,56.0,46.0,56.0,102.0,14,AK Atlas
+K/Ø 5-kamp,2011-09-03,male -56kg,Oliver Hendriksen,55.3,37.0,41.0,44.0,45.0,49.0,52.0,44.0,52.0,96.0,14,AK Atlas
+K/Ø 5-kamp,2011-09-03,male -56kg,Jeff Clausen,56.0,30.0,32.0,-34.0,40.0,43.0,-44.0,32.0,43.0,75.0,11,Ålholm IF
+K/Ø 5-kamp,2011-09-03,male -56kg,Morten Mattias Mikkelsen,46.1,27.0,31.0,-35.0,37.0,-40.0,40.0,31.0,40.0,71.0,11,AK Atlas
+K/Ø 5-kamp,2011-09-03,male -56kg,Samuel Gyldenris,37.3,24.0,27.0,30.0,33.0,36.0,38.0,30.0,38.0,68.0,11,AK Atlas
+K/Ø 5-kamp,2011-09-03,male -56kg,Tobias Hyttel,29.2,15.0,17.0,-18.0,25.0,27.0,-28.0,17.0,27.0,44.0,9,Ålholm IF
+K/Ø 5-kamp,2011-09-03,male -62kg,Oliver Nissen,61.0,53.0,57.0,-60.0,65.0,-69.0,-0.0,57.0,65.0,122.0,15,Ålholm IF
+K/Ø 5-kamp,2011-09-03,male -62kg,Kresten Torp Jacobsen,56.9,37.0,40.0,42.0,45.0,47.0,50.0,42.0,50.0,92.0,14,Bagsværd VK
+K/Ø 5-kamp,2011-09-03,male -69kg,David Havmand,68.0,70.0,74.0,78.0,94.0,100.0,103.0,78.0,103.0,181.0,27,AK Gotha
+K/Ø 5-kamp,2011-09-03,male -77kg,Kris Suckow-Breum,69.6,90.0,-93.0,-0.0,110.0,115.0,-0.0,90.0,115.0,205.0,16,AK Atlas
+K/Ø 5-kamp,2011-09-03,male -77kg,Daniel Pablo Martinus Høybye,76.6,82.0,87.0,-89.0,101.0,106.0,-110.0,87.0,106.0,193.0,16,Ålholm IF
+K/Ø 5-kamp,2011-09-03,male -85kg,Mads Thøgersø,84.7,-88.0,88.0,92.0,105.0,111.0,115.0,92.0,115.0,207.0,27,AK Atlas
+K/Ø 5-kamp,2011-09-03,male -85kg,Dennis Pedersen,79.7,86.0,90.0,-95.0,111.0,116.0,-120.0,90.0,116.0,206.0,17,AK Atlas
+K/Ø 5-kamp,2011-09-03,male -85kg,Simon Strøyer,84.3,80.0,85.0,-90.0,100.0,105.0,110.0,85.0,110.0,195.0,23,IK 99
+K/Ø 5-kamp,2011-09-03,male -85kg,Peter Brünings-Hansen,79.7,70.0,75.0,82.0,95.0,100.0,108.0,82.0,108.0,190.0,27,Andre
+K/Ø 5-kamp,2011-09-03,male -85kg,Daniel Kapijimpanga,78.4,75.0,80.0,83.0,95.0,-100.0,100.0,83.0,100.0,183.0,26,Andre
+K/Ø 5-kamp,2011-09-03,male -85kg,Erling Johansen,80.8,65.0,70.0,75.0,85.0,90.0,-95.0,75.0,90.0,165.0,66,Bagsværd VK
+K/Ø 5-kamp,2011-09-03,male -94           kg,Ole Carstensen,85.8,57.0,60.0,-62.0,77.0,80.0,83.0,60.0,83.0,143.0,67,VK Esbern Snare
+K/Ø 5-kamp,2011-09-03,male -94           kg,Jeff Larsen,93.4,55.0,60.0,62.0,75.0,81.0,-84.0,62.0,81.0,143.0,16,Ålholm IF
+K/Ø 5-kamp,2011-09-03,male -105          kg,Thor Wowk Larsen,101.0,90.0,97.0,-102.0,120.0,-130.0,130.0,97.0,130.0,227.0,26,IK 99
+K/Ø 5-kamp,2011-09-03,female -48kg,Asta Hendriksen,34.2,20.0,23.0,26.0,30.0,33.0,36.0,26.0,36.0,62.0,11,AK Atlas
+K/Ø 5-kamp,2011-09-03,female -48kg,Sasha Suckow-Breum,35.0,20.0,23.0,-26.0,30.0,-32.0,32.0,23.0,32.0,55.0,10,AK Atlas
+K/Ø 5-kamp,2011-09-03,female -48kg,Josefine Jakobsen,38.5,-21.0,-22.0,22.0,30.0,32.0,-34.0,22.0,32.0,54.0,9,Ålholm IF
+K/Ø 5-kamp,2011-09-03,female -53           kg,Christina Trier Ejstrup,52.4,62.0,65.0,-70.0,73.0,76.0,-78.0,65.0,76.0,141.0,26,IK 99
+K/Ø 5-kamp,2011-09-03,female -53           kg,Jessie Sarah Larsen,50.8,32.0,34.0,36.0,43.0,46.0,48.0,36.0,48.0,84.0,12,Ålholm IF
+K/Ø 5-kamp,2011-09-03,female -63           kg,Laura Hammelstrup,62.5,65.0,68.0,71.0,85.0,90.0,93.0,71.0,93.0,164.0,21,AK Atlas
+K/Ø 5-kamp,2011-09-03,female -63           kg,Tina Hansen,62.1,18.0,21.0,23.0,26.0,28.0,30.0,23.0,30.0,53.0,13,AK Atlas
+K/Ø 5-kamp,2011-09-03,female -69           kg,Karina Hauge,67.0,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,22,IK 99
+K/Ø 5-kamp,2011-09-03,female +75kg,Sarah Troelsen Krarup,76.8,-55.0,55.0,60.0,68.0,72.0,-76.0,60.0,72.0,132.0,32,IK 99

@@ -1,0 +1,20 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EM Masters 2026,2026-06-19,male 35-39år  -94kg,Mikkel Beyer Jakobsen,92.2,100.0,106.0,-112.0,130.0,137.0,-142.0,106.0,137.0,243.0,34,VL365
+EM Masters 2026,2026-06-19,male 50-54år  -79kg,Janick Navne,78.8,76.0,-80.0,-80.0,-95.0,-98.0,-101.0,76.0,0.0,0.0,51,AK Thor
+EM Masters 2026,2026-06-19,male 50-54år  -88kg,Ronni Bærentsen,87.2,95.0,100.0,103.0,130.0,137.0,-140.0,103.0,137.0,240.0,51,AK Jyden
+EM Masters 2026,2026-06-19,male 60-64år  -94kg,Thomas Sandager,93.65,70.0,73.0,75.0,98.0,-100.0,101.0,75.0,101.0,176.0,63,HG Vægtløftning/Styrkeløft
+EM Masters 2026,2026-06-19,male 65-69år  -79kg,Klaus Lambæk,77.3,58.0,60.0,62.0,68.0,-73.0,74.0,62.0,74.0,136.0,64,Gladsaxe Crossfit
+EM Masters 2026,2026-06-19,male 65-69år  +110kg,Tom O. Jensen,113.6,70.0,-74.0,74.0,90.0,95.0,99.0,74.0,99.0,173.0,66,VK 49
+EM Masters 2026,2026-06-19,male 75-79år  -79kg,Erik Lennett,76.85,40.0,42.0,44.0,51.0,53.0,55.0,44.0,55.0,99.0,76,Ringsted IF
+EM Masters 2026,2026-06-19,male 80-84år  -88kg,Erling Johansen,81.5,50.0,-53.0,53.0,60.0,-63.0,-63.0,53.0,60.0,113.0,81,HG Vægtløftning/Styrkeløft
+EM Masters 2026,2026-06-19,female 40-44år  -58kg,Eline Thorn,57.95,-53.0,53.0,-56.0,70.0,73.0,-76.0,53.0,73.0,126.0,42,Alfa Omega
+EM Masters 2026,2026-06-19,female 40-44år  -77kg,Camilla Christensen,71.4,52.0,-55.0,56.0,73.0,75.0,-80.0,56.0,75.0,131.0,39,Århus Atlet Klub
+EM Masters 2026,2026-06-19,female 45-49år  -58kg,Kristina Hauge Smith Hansen,57.75,-52.0,52.0,55.0,-64.0,-64.0,64.0,55.0,64.0,119.0,48,Alfa Omega
+EM Masters 2026,2026-06-19,female 45-49år  -69kg,Cristina Gonzalez,67.6,66.0,70.0,72.0,-85.0,85.0,89.0,72.0,89.0,161.0,46,Ålholm IF
+EM Masters 2026,2026-06-19,female 45-49år  -77kg,Jeanette Uhrig,74.35,56.0,60.0,-65.0,-78.0,80.0,-84.0,60.0,80.0,140.0,47,Århus Crossfit Vægtløftning
+EM Masters 2026,2026-06-19,female 45-49år  +86kg,Louisa Simonsen,92.6,78.0,81.0,83.0,98.0,101.0,-104.0,83.0,101.0,184.0,44,AK Jyden
+EM Masters 2026,2026-06-19,female 45-49år  +86kg,Tine Rindholm,87.4,62.0,65.0,68.0,82.0,85.0,89.0,68.0,89.0,157.0,47,Alfa Omega
+EM Masters 2026,2026-06-19,female 55-59år  -63kg,Mette Brynjolf Jepsen,61.2,60.0,63.0,-64.0,70.0,73.0,75.0,63.0,75.0,138.0,56,Gladsaxe Crossfit
+EM Masters 2026,2026-06-19,female 55-59år  -77kg,Henriette Davidsen,75.25,42.0,-45.0,45.0,52.0,55.0,-58.0,45.0,55.0,100.0,58,Gladsaxe Crossfit
+EM Masters 2026,2026-06-19,female 70-74år  -53kg,Marga Jørgensen,49.1,20.0,-24.0,-24.0,28.0,31.0,34.0,20.0,34.0,54.0,70,Ringsted IF
+EM Masters 2026,2026-06-19,female 70-74år  -69kg,Lene Dorit Larsen,66.5,20.0,22.0,23.0,-27.0,27.0,30.0,23.0,30.0,53.0,71,Ringsted IF

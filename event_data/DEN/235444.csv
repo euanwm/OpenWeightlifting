@@ -1,0 +1,7 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+VM MASTERS,2000-10-08,male,Peter K. Nielsen,100.0,120.0,0.0,0.0,150.0,0.0,0.0,120.0,150.0,270.0,40,Roskilde AK
+VM MASTERS,2000-10-08,male,Preben Krebs,99.0,107.5,0.0,0.0,137.5,0.0,0.0,107.5,137.5,245.0,49,AK Jyden
+VM MASTERS,2000-10-08,male,Ole Carstensen,83.0,72.5,0.0,0.0,100.0,0.0,0.0,72.5,100.0,172.5,56,VK Esbern Snare
+VM MASTERS,2000-10-08,male,Preben Bejlegård Petersen,91.0,75.0,0.0,0.0,102.5,0.0,0.0,75.0,102.5,177.5,60,Ringsted IF
+VM MASTERS,2000-10-08,male,Roy Kerol,69.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,70,AK Jyden
+VM MASTERS,2000-10-08,female,Marga Jørgensen,53.0,45.0,0.0,0.0,65.0,0.0,0.0,45.0,65.0,110.0,45,Ringsted IF

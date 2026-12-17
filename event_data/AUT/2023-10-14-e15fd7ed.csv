@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+Manschaftskampf,2023-10-14,male -81,Sridhar Sathyanaarayanan,78.5,67.0,0,0,92.0,0,0,67.0,92.0,159.0,28,Polizei SV,W,yes
+Manschaftskampf,2023-10-14,female -71,Sunaric Dragana,65.0,47.0,0,0,60.0,0,0,47.0,60.0,107.0,24,Polizei SV,W,yes
+Manschaftskampf,2023-10-14,male -89,Macedo de Souza Pedro,85.2,106.0,0,0,123.0,0,0,106.0,123.0,229.0,26,Polizei SV,W,yes
+Manschaftskampf,2023-10-14,male -96,Breu Luca,93.0,102.0,0,0,127.0,0,0,102.0,127.0,229.0,27,Polizei SV,W,yes
+Manschaftskampf,2023-10-14,male -81,Mathis Frederic,73.5,70.0,0,0,85.0,0,0,70.0,85.0,155.0,24,USC Dornbirn,V,yes
+Manschaftskampf,2023-10-14,female -59,"Führinger Karina, MA",57.2,61.0,0,0,73.0,0,0,61.0,73.0,134.0,31,ASKÖ AK Traiskirchen,NÖ,yes
+Manschaftskampf,2023-10-14,female -81,Marounek Caroline,77.3,43.0,0,0,56.0,0,0,43.0,56.0,99.0,38,ASKÖ AK Traiskirchen,NÖ,yes
+Manschaftskampf,2023-10-14,male -102,Papes Bernhard,98.4,75.0,0,0,100.0,0,0,75.0,100.0,175.0,39,ASKÖ AK Traiskirchen,NÖ,yes
+Manschaftskampf,2023-10-14,female -64,Ponweiser Silvia,62.6,50.0,0,0,64.0,0,0,50.0,64.0,114.0,25,ASKÖ AK Traiskirchen,NÖ,yes
+Manschaftskampf,2023-10-14,female -71,"Pretterklieber Bettina, Dr.",65.2,50.0,0,0,62.0,0,0,50.0,62.0,112.0,45,ASKÖ AK Traiskirchen,NÖ,yes

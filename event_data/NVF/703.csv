@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2024-08-12,male - Ungdom Menn,Aaron Schmutz,998,40,44,47,-52,56,60,47,60,107
-T&IL National Seriestevne,2024-08-12,male - Ungdom Menn,Darian D. Amundsen,49,15,17,20,25,27,29,20,29,49
-T&IL National Seriestevne,2024-08-12,male - Veteran Menn over 35,Erlend Nordrum,89,55,60,65,80,85,-91,65,85,150
-T&IL National Seriestevne,2024-08-12,male - Veteran Menn over 35,John Anders Terland,999,100,-108,-112,120,-127,-130,100,120,220
-T&IL National Seriestevne,2024-08-12,male - Ungdom Menn,Jørgen Bysveen,61,58,61,63,73,77,81,63,81,144
-T&IL National Seriestevne,2024-08-12,female - Ungdom Kvinner,Luna Wangberg Møgster,55,20,22,23,25,27,29,23,29,52
-T&IL National Seriestevne,2024-08-12,male - Ungdom Menn,Marius Karagiannis,61,-56,-56,56,63,67,70,56,70,126
-T&IL National Seriestevne,2024-08-12,male - Senior Menn,Pooya Naemi,89,50,-54,-54,60,65,-72,50,65,115
-T&IL National Seriestevne,2024-08-12,male - Veteran Menn over 50,Roy Arne Bysveen,67,45,47,49,62,-65,65,49,65,114
-T&IL National Seriestevne,2024-08-12,male - Senior Menn,Steinar A. Aas,999,84,88,91,114,118,122,91,122,213
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2024-08-12,male - Ungdom Menn +102kg,Aaron Schmutz,0,40,44,47,-52,56,60,47,60,107,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,male - Veteran Menn over 35 89kg,Erlend Nordrum,0,55,60,65,80,85,-91,65,85,150,0,T&IL National,Veteran Menn over 35,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,male - Veteran Menn over 35 +109kg,John Anders Terland,0,100,-108,-112,120,-127,-130,100,120,220,0,Lenja AK,Veteran Menn over 35,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,male - Ungdom Menn 61kg,Jørgen Bysveen,0,58,61,63,73,77,81,63,81,144,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,female - Ungdom Kvinner 55kg,Luna Wangberg Møgster,0,20,22,23,25,27,29,23,29,52,0,T&IL National,Ungdom Kvinner,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,male - Ungdom Menn 61kg,Marius Karagiannis,0,-56,-56,56,63,67,70,56,70,126,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,male - Senior Menn 89kg,Pooya Naemi,0,50,-54,-54,60,65,-72,50,65,115,0,T&IL National,Senior Menn,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,45,47,49,62,-65,65,49,65,114,0,T&IL National,Veteran Menn over 50,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,male - Senior Menn +109kg,Steinar A. Aas,0,84,88,91,114,118,122,91,122,213,0,T&IL National,Senior Menn,Kulås alarmplass
+T&IL National Seriestevne,2024-08-12,male - Ungdom Menn 49kg,Darian D. Amundsen,0,15,17,20,25,27,29,20,29,49,0,T&IL National,Ungdom Menn,Kulås alarmplass

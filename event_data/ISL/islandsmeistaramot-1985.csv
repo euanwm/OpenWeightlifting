@@ -1,0 +1,7 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,1985-04-20,male 60 kg,Þorkell Þórisson,60.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,22,ARM,U23
+Íslandsmeistaramót,1985-04-20,male 67.5 kg,Þorvaldur B. Rögnvaldsson,67.5,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,23,KR,U23
+Íslandsmeistaramót,1985-04-20,male 75 kg,Rúnar Guðjónsson,75.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,0,KR,
+Íslandsmeistaramót,1985-04-20,male 90 kg,Guðgeir Jónsson,90.0,105.0,0.0,0.0,130.0,0.0,0.0,105.0,130.0,235.0,27,KR,S
+Íslandsmeistaramót,1985-04-20,male 100 kg,Guðmundur Sigurðsson,100.0,135.0,0.0,0.0,175.0,0.0,0.0,135.0,175.0,310.0,39,ARM,M35
+Íslandsmeistaramót,1985-04-20,male 110+ kg,Óskar Kárason,110.1,130.0,0.0,0.0,150.0,0.0,0.0,130.0,150.0,280.0,27,KR,S

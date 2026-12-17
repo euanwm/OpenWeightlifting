@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2023-09-24,female - Ungdom Kvinner,Ingeborg Liland,71,20,22,24,34,-36,36,24,36,60
-Vigrestad IK Seriestevne,2023-09-24,male - Ungdom Menn,Kristian Ege,73,65,67,-70,73,76,78,67,78,145
-Vigrestad IK Seriestevne,2023-09-24,male - Ungdom Menn,Kåre Jan Hansen,102,-37,37,-40,47,50,53,37,53,90
-Vigrestad IK Seriestevne,2023-09-24,male - Ungdom Menn,Nawat Mangmee,81,57,-62,62,-82,-82,82,62,82,144
-Vigrestad IK Seriestevne,2023-09-24,male - Ungdom Menn,Sondre K. Friestad,89,64,-67,-67,-80,80,83,64,83,147
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2023-09-24,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,20,22,24,34,-36,36,24,36,60,0,Vigrestad IK,Ungdom Kvinner,Vigrestad hallen
+Vigrestad IK Seriestevne,2023-09-24,male - Ungdom Menn 73kg,Kristian Ege,0,65,67,-70,73,76,78,67,78,145,0,Vigrestad IK,Ungdom Menn,Vigrestad hallen
+Vigrestad IK Seriestevne,2023-09-24,male - Ungdom Menn 102kg,Kåre Jan Hansen,0,-37,37,-40,47,50,53,37,53,90,0,Vigrestad IK,Ungdom Menn,Vigrestad hallen
+Vigrestad IK Seriestevne,2023-09-24,male - Ungdom Menn 89kg,Sondre K. Friestad,0,64,-67,-67,-80,80,83,64,83,147,0,Vigrestad IK,Ungdom Menn,Vigrestad hallen
+Vigrestad IK Seriestevne,2023-09-24,male - Ungdom Menn 81kg,Nawat Mangmee,0,57,-62,62,-82,-82,82,62,82,144,0,Vigrestad IK,Ungdom Menn,Vigrestad hallen

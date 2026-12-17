@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KVH 2.DIV.1.OMG,1999-09-09,male,Arne Daugaard Nielsen,86.0,90.0,0.0,0.0,107.5,0.0,0.0,90.0,107.5,197.5,35,AK Thor
+KVH 2.DIV.1.OMG,1999-09-09,male,Esben Madsen,77.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,31,AK Dan
+KVH 2.DIV.1.OMG,1999-09-09,male,Christopher Wessel,84.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,21,AK Dan
+KVH 2.DIV.1.OMG,1999-09-09,male,Tonny Brinkland,101.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,33,AK Viking
+KVH 2.DIV.1.OMG,1999-09-09,male,Michael Nielsen,105.0,100.0,0.0,0.0,105.0,0.0,0.0,100.0,105.0,205.0,33,AK Viking
+KVH 2.DIV.1.OMG,1999-09-09,male,Johnny Kaas Sørensen,110.0,85.0,0.0,0.0,115.0,0.0,0.0,85.0,115.0,200.0,35,VK Ares
+KVH 2.DIV.1.OMG,1999-09-09,male,Allan Vorre,86.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,33,IK 99
+KVH 2.DIV.1.OMG,1999-09-09,male,Finn B. Nielsen,78.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,38,AK Dan
+KVH 2.DIV.1.OMG,1999-09-09,male,Jimi Nielsen,78.0,70.0,0.0,0.0,100.0,0.0,0.0,70.0,100.0,170.0,26,AK Viking
+KVH 2.DIV.1.OMG,1999-09-09,male,Bjarne Pedersen,78.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,47,IK 99
+KVH 2.DIV.1.OMG,1999-09-09,male,Steen Sonne,90.0,70.0,0.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,36,AK Gotha
+KVH 2.DIV.1.OMG,1999-09-09,male,Adam Nielsen,79.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,27,AK Gotha
+KVH 2.DIV.1.OMG,1999-09-09,male,Morten Siemoniet Christensen,80.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,31,AK Dan
+KVH 2.DIV.1.OMG,1999-09-09,male,Erling Langtved,136.0,82.5,0.0,0.0,95.0,0.0,0.0,82.5,95.0,177.5,45,AK Viking
+KVH 2.DIV.1.OMG,1999-09-09,male,Kaj Helmer Madsen,74.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,56,IK 99
+KVH 2.DIV.1.OMG,1999-09-09,male,Allan Thurø Hansen,98.0,72.5,0.0,0.0,85.0,0.0,0.0,72.5,85.0,157.5,40,VK Ares
+KVH 2.DIV.1.OMG,1999-09-09,male,Morten Krogh,74.0,65.0,0.0,0.0,72.5,0.0,0.0,65.0,72.5,137.5,40,AK Thor
+KVH 2.DIV.1.OMG,1999-09-09,male,Per Lindstrøm,74.0,57.5,0.0,0.0,77.5,0.0,0.0,57.5,77.5,135.0,59,IK 99
+KVH 2.DIV.1.OMG,1999-09-09,male,Rene Hansen,93.0,70.0,0.0,0.0,77.5,0.0,0.0,70.0,77.5,147.5,55,AK Viking
+KVH 2.DIV.1.OMG,1999-09-09,male,Jørgen Pedersen,84.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,37,IK 99
+KVH 2.DIV.1.OMG,1999-09-09,male,Kasper R. Andersen,65.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,15,AK Dan
+KVH 2.DIV.1.OMG,1999-09-09,male,Michael Juul Jensen,89.0,50.0,0.0,0.0,80.0,0.0,0.0,50.0,80.0,130.0,39,AK Thor
+KVH 2.DIV.1.OMG,1999-09-09,male,Naveed Akhtar,67.0,50.0,0.0,0.0,55.0,0.0,0.0,50.0,55.0,105.0,15,AK Gotha
+KVH 2.DIV.1.OMG,1999-09-09,male,Rene S. Larsen,70.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,46,AK Thor
+KVH 2.DIV.1.OMG,1999-09-09,male,Lars Olsen,78.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,1998,AK Thor
+KVH 2.DIV.1.OMG,1999-09-09,female,Tanja Pedersen,75.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,19,AK Gotha

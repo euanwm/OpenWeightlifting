@@ -1,0 +1,38 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg cup 2026,2026-10-03,male -70kg,Jesper Nordentoft Jespersen,67.35,75.0,78.0,81.0,95.0,100.0,104.0,81.0,104.0,185.0,38,AK Jyden
+Aalborg cup 2026,2026-10-03,male -75kg,Mohammad Ali Saad Karim,74.65,90.0,95.0,-100.0,110.0,-115.0,-120.0,95.0,110.0,205.0,24,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,male -75kg,Aksel Bjerring Nørgaard,72.55,80.0,84.0,87.0,100.0,105.0,-110.0,87.0,105.0,192.0,18,AK Jyden
+Aalborg cup 2026,2026-10-03,male -75kg,Patrik Ørvad Tovgaard,73.95,73.0,76.0,79.0,83.0,87.0,90.0,79.0,90.0,169.0,17,AK Jyden
+Aalborg cup 2026,2026-10-03,male -85kg,Gergely Szabó,83.95,101.0,106.0,110.0,125.0,131.0,-135.0,110.0,131.0,241.0,30,AK Atlas
+Aalborg cup 2026,2026-10-03,male -85kg,Thomas Christian Lund Jensen,84.15,-100.0,100.0,105.0,120.0,125.0,131.0,105.0,131.0,236.0,26,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,male -85kg,Arne Skou Pedersen,82.35,97.0,-101.0,-101.0,-125.0,-125.0,125.0,97.0,125.0,222.0,29,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,male -85kg,Valdemar Faurholt,84.55,100.0,105.0,-110.0,111.0,-116.0,116.0,105.0,116.0,221.0,23,Bagsværd VK
+Aalborg cup 2026,2026-10-03,male -85kg,Moumen Machlah,79.55,95.0,100.0,-105.0,115.0,-120.0,120.0,100.0,120.0,220.0,29,Spartan Mentality Vægtløftning
+Aalborg cup 2026,2026-10-03,male -85kg,Cory Powers,84.35,-80.0,80.0,85.0,105.0,110.0,-115.0,85.0,110.0,195.0,37,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,male -95kg,Mads Neumann,90.55,93.0,-97.0,97.0,110.0,114.0,-117.0,97.0,114.0,211.0,23,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,male -110kg,Mathias Jørgensen,106.85,102.0,106.0,108.0,130.0,136.0,142.0,108.0,142.0,250.0,30,VK Herkules
+Aalborg cup 2026,2026-10-03,male -110kg,Andreas Giessing Nielsen,103.25,103.0,107.0,110.0,131.0,-136.0,-136.0,110.0,131.0,241.0,25,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,male -110kg,Oliver nybo hansen,101.25,96.0,100.0,-105.0,110.0,115.0,120.0,100.0,120.0,220.0,23,AK Atlas
+Aalborg cup 2026,2026-10-03,male -110kg,Mads Bruntt,99.25,85.0,90.0,-95.0,105.0,113.0,122.0,90.0,122.0,212.0,24,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,female -49kg,Johanne Møller Melchiorsen,41.35,28.0,30.0,32.0,38.0,40.0,42.0,32.0,42.0,74.0,11,AK Jyden
+Aalborg cup 2026,2026-10-03,female -53kg,Olivia Bjurling,52.35,-69.0,69.0,71.0,85.0,-88.0,-89.0,71.0,85.0,156.0,31,Swedish Weightlifting Federation
+Aalborg cup 2026,2026-10-03,female -57kg,Alberte Saugmann Schmidt,54.75,55.0,-57.0,58.0,70.0,73.0,76.0,58.0,76.0,134.0,16,AK Viking
+Aalborg cup 2026,2026-10-03,female -57kg,Susan Pourzal,56.55,56.0,-59.0,-59.0,-72.0,74.0,-79.0,56.0,74.0,130.0,25,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,female -61kg,Freja Heuckendorff,59.45,69.0,-72.0,72.0,86.0,89.0,93.0,72.0,93.0,165.0,24,Sportshøjskolen
+Aalborg cup 2026,2026-10-03,female -61kg,Siff Wibling,60.35,-70.0,70.0,73.0,85.0,-88.0,-88.0,73.0,85.0,158.0,23,AK Viking
+Aalborg cup 2026,2026-10-03,female -61kg,Smilla Dines Nørgaard,59.75,60.0,-63.0,63.0,74.0,-77.0,-77.0,63.0,74.0,137.0,14,AK Viking
+Aalborg cup 2026,2026-10-03,female -69kg,Sandra Sørensen,66.85,78.0,81.0,84.0,90.0,95.0,97.0,84.0,97.0,181.0,25,AK Jyden
+Aalborg cup 2026,2026-10-03,female -69kg,Freja Obel Rosendahl,67.65,80.0,83.0,85.0,91.0,94.0,-97.0,85.0,94.0,179.0,27,AK Viking
+Aalborg cup 2026,2026-10-03,female -69kg,Sigga Bay-Valdan,67.45,67.0,-69.0,70.0,88.0,-91.0,-92.0,70.0,88.0,158.0,25,AK Atlas
+Aalborg cup 2026,2026-10-03,female -69kg,Yvonne Meyer,67.85,60.0,64.0,66.0,83.0,87.0,-89.0,66.0,87.0,153.0,33,Andre
+Aalborg cup 2026,2026-10-03,female -69kg,Katrine M. Pedersen,67.35,-61.0,-61.0,61.0,74.0,77.0,79.0,61.0,79.0,140.0,23,AK Viking
+Aalborg cup 2026,2026-10-03,female -69kg,Mie Henningsen,66.95,56.0,59.0,-61.0,73.0,-76.0,-76.0,59.0,73.0,132.0,27,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,female -69kg,Sine Thordal,62.05,46.0,49.0,51.0,63.0,65.0,68.0,51.0,68.0,119.0,35,AK Jyden
+Aalborg cup 2026,2026-10-03,female -77kg,Andrea Rún Þorvaldsdóttir,71.75,-80.0,-83.0,83.0,90.0,94.0,-100.0,83.0,94.0,177.0,26,Spartan Mentality Vægtløftning
+Aalborg cup 2026,2026-10-03,female -77kg,Lisa Kramer,76.75,63.0,-66.0,67.0,93.0,97.0,101.0,67.0,101.0,168.0,28,Andre
+Aalborg cup 2026,2026-10-03,female -86kg,Karla Nygaard,77.45,80.0,-85.0,87.0,102.0,107.0,-113.0,87.0,107.0,194.0,21,Århus Atlet Klub
+Aalborg cup 2026,2026-10-03,female -86kg,Frederikke Bjerg,77.85,-68.0,68.0,-71.0,80.0,85.0,90.0,68.0,90.0,158.0,28,AK Atlas
+Aalborg cup 2026,2026-10-03,female -86kg,Freja Skifter Andersen,83.35,60.0,63.0,66.0,81.0,84.0,87.0,66.0,87.0,153.0,25,Spartan Mentality Vægtløftning
+Aalborg cup 2026,2026-10-03,female +86kg,Louisa Simonsen,96.65,75.0,78.0,80.0,95.0,98.0,101.0,80.0,101.0,181.0,44,AK Jyden
+Aalborg cup 2026,2026-10-03,female +86kg,Anna Rusbjerg,88.85,70.0,75.0,-80.0,95.0,-101.0,101.0,75.0,101.0,176.0,27,AK Atlas
+Aalborg cup 2026,2026-10-03,female +86kg,Mathilde Bjørnskov Reifenstein Olesen,96.85,63.0,66.0,-69.0,-79.0,79.0,82.0,66.0,82.0,148.0,24,VK Heden

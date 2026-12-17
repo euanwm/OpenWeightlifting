@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2023-02-16,male - Ungdom Menn,Jacob T. Sverdrup,49,26,-28,28,34,36,38,28,38,66
-Larvik AK Seriestevne,2023-02-16,female - Ungdom Kvinner,Julie Rahbeck Eriksen,59,32,34,-35,38,40,-42,34,40,74
-Larvik AK Seriestevne,2023-02-16,male - Ungdom Menn,Mikkel Lynum Refsdal,49,21,22,23,26,28,30,23,30,53
-Larvik AK Seriestevne,2023-02-16,male - Junior Menn,Ulrik Lie-Haugen,89,70,75,78,90,95,100,78,100,178
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2023-02-16,female - Ungdom Kvinner 59kg,Julie Rahbeck Eriksen,0,32,34,-35,38,40,-42,34,40,74,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK Seriestevne,2023-02-16,male - Junior Menn 89kg,Ulrik Lie-Haugen,0,70,75,78,90,95,100,78,100,178,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Seriestevne,2023-02-16,male - Ungdom Menn 49kg,Jacob T. Sverdrup,0,26,-28,28,34,36,38,28,38,66,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2023-02-16,male - Ungdom Menn 49kg,Mikkel Lynum Refsdal,0,21,22,23,26,28,30,23,30,53,0,Larvik AK,Ungdom Menn,Stavernhallen

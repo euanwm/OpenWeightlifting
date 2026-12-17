@@ -1,0 +1,41 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 90 kg,Freyja Mist Ólafsdóttir,78.8,92.0,-96.0,-96.0,-104.0,104.0,-107.0,92.0,104.0,196.0,21,LFR,U23
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 63 kg,Birna Aradóttir,60.3,-70.0,72.0,75.0,77.0,80.0,83.0,75.0,83.0,158.0,18,LFR,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 63 kg,Amalía Ósk Sigurðardóttir,61.1,55.0,60.0,-62.0,73.0,-77.0,-78.0,60.0,73.0,133.0,20,LFK,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 63 kg,Thelma Hrund Hermannsdóttir,61.8,56.0,-60.0,-62.0,-77.0,-77.0,-77.0,56.0,0.0,0.0,20,HEN,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 69 kg,Margrét Þórhildur Jóhannsdóttir,64.3,60.0,-64.0,66.0,-77.0,80.0,-83.0,66.0,80.0,146.0,20,LFK,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 69 kg,Aþena Eir Jónsdóttir,66.55,53.0,58.0,62.0,-73.0,73.0,-77.0,62.0,73.0,135.0,19,MAS,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 69 kg,Ásta Ólafsdóttir,65.6,-45.0,45.0,50.0,55.0,60.0,-64.0,50.0,60.0,110.0,19,LFK,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 75 kg,Vigdís Hind Gísladóttir,71.5,42.0,46.0,-50.0,50.0,-54.0,55.0,46.0,55.0,101.0,18,HEN,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 90 kg,Birta Hafþórsdóttir,75.3,73.0,-76.0,-76.0,80.0,85.0,87.0,73.0,87.0,160.0,19,LFG,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 69 kg,Guðjón Alex Flosason,67.85,75.0,81.0,83.0,95.0,101.0,-103.0,83.0,101.0,184.0,18,HEN,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 77 kg,Jón Kaldalóns Björnsson,75.15,97.0,-103.0,104.0,122.0,126.0,131.0,104.0,131.0,235.0,18,LFR,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 77 kg,Axel Máni Hilmarsson,76.0,-93.0,93.0,98.0,118.0,123.0,-126.0,98.0,123.0,221.0,18,LFR,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 77 kg,Alexander Giess,74.7,85.0,89.0,-95.0,105.0,110.0,-115.0,89.0,110.0,199.0,19,LFK,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 85 kg,Arnór Gauti Haraldsson,83.2,110.0,116.0,122.0,130.0,136.0,-142.0,122.0,136.0,258.0,19,LFH,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 85 kg,Guðmundur Juanito Ólafsson,82.95,92.0,98.0,-105.0,118.0,123.0,130.0,98.0,130.0,228.0,20,MAS,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 85 kg,Ingimar Jónsson,77.75,80.0,87.0,93.0,110.0,115.0,118.0,93.0,118.0,211.0,19,LFG,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 105 kg,Sigurjón Guðnason,100.8,95.0,101.0,104.0,127.0,-133.0,-133.0,104.0,127.0,231.0,18,LFR,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 105+ kg,Ingvi Karl Jónsson,114.0,92.0,98.0,-105.0,101.0,110.0,-119.0,98.0,110.0,208.0,19,ARM,U20
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 48 kg,Hrafnhildur Arnardóttir,47.8,25.0,28.0,-31.0,35.0,39.0,43.0,28.0,43.0,71.0,14,LFK,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 48 kg,Tinna María Stefnisdóttir,46.35,25.0,28.0,30.0,34.0,38.0,40.0,30.0,40.0,70.0,12,LFR,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 53 kg,Agnes Ísabella Guðmundsdóttir,51.65,35.0,38.0,-42.0,40.0,-45.0,45.0,38.0,45.0,83.0,15,LFH,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 53 kg,Úlfhildur Arna Unnarsdóttir,48.9,22.0,27.0,29.0,40.0,42.0,44.0,29.0,44.0,73.0,12,LFG,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 63 kg,Katla Björk Ketilsdóttir,60.7,-68.0,68.0,71.0,77.0,80.0,82.0,71.0,82.0,153.0,17,MAS,U17
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 63 kg,Hrafnhildur Finnbogadóttir,62.65,-58.0,61.0,63.0,-73.0,73.0,-77.0,63.0,73.0,136.0,17,LFK,U17
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 63 kg,Álfrún Tinna Guðnadóttir,59.2,35.0,40.0,43.0,50.0,-55.0,56.0,43.0,56.0,99.0,15,LFR,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 69 kg,Birta Líf Þórarinsdóttir,64.1,-45.0,45.0,50.0,65.0,-68.0,-70.0,50.0,65.0,115.0,15,LFR,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,female 69 kg,Guðrún Kristín Kristinsdóttir,67.8,45.0,47.0,-50.0,52.0,56.0,-60.0,47.0,56.0,103.0,17,LFK,U17
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 50 kg,Kristófer Guðmundsson,45.2,30.0,35.0,37.0,35.0,40.0,-42.0,37.0,40.0,77.0,14,LFG,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 50 kg,Borgþór Jóhannsson,39.15,25.0,27.0,30.0,32.0,35.0,39.0,30.0,39.0,69.0,12,LFG,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 56 kg,Einar Ísberg,55.1,50.0,54.0,58.0,65.0,69.0,74.0,58.0,74.0,132.0,15,HEN,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 56 kg,Rökkvi Guðnason,54.75,48.0,52.0,-55.0,66.0,-69.0,-69.0,52.0,66.0,118.0,12,LFR,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 62 kg,Matthías Abel Einarsson,59.3,62.0,68.0,-72.0,75.0,83.0,90.0,68.0,90.0,158.0,17,HEN,U17
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 62 kg,Bjartur Berg Baldursson,58.2,37.0,42.0,46.0,50.0,55.0,60.0,46.0,60.0,106.0,14,LFA,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 69 kg,Róbert Þór Guðmarsson,66.05,60.0,65.0,70.0,85.0,91.0,95.0,70.0,95.0,165.0,16,LFH,U17
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 69 kg,Alexander Sólon Kjartansson,67.4,50.0,55.0,60.0,50.0,55.0,65.0,60.0,65.0,125.0,17,LFH,U17
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 69 kg,Baldur Daðason,66.2,47.0,50.0,-53.0,-63.0,-63.0,65.0,50.0,65.0,115.0,16,LFR,U17
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 69 kg,Guðbjartur Daníelsson,62.1,40.0,45.0,48.0,45.0,50.0,53.0,48.0,53.0,101.0,15,ARM,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 77 kg,Brynjar Ari Magnússon,71.45,70.0,75.0,80.0,86.0,94.0,100.0,80.0,100.0,180.0,13,LFH,U15
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 77 kg,Matthías Björn Gíslason,77.0,50.0,55.0,61.0,65.0,70.0,73.0,61.0,73.0,134.0,16,LFH,U17
+Íslandsmeistaramót Unglinga U17 og U20,2017-09-09,male 94 kg,Veigar Ágúst Hafþórsson,88.0,90.0,95.0,100.0,110.0,115.0,120.0,100.0,120.0,220.0,17,LFH,U17

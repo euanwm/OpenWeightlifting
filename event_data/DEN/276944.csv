@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Bagsværd holdstævne,2024-03-09,male,Marcus Kjærgaard Andersen,94.4,113.0,118.0,122.0,146.0,151.0,-156.0,122.0,151.0,273.0,19,IK 99
+Bagsværd holdstævne,2024-03-09,male,Rasmus Knudsen,87.3,-110.0,110.0,-120.0,140.0,146.0,-150.0,110.0,146.0,256.0,26,AK Heros
+Bagsværd holdstævne,2024-03-09,male,Frederik Jakobsen,84.2,101.0,105.0,109.0,-130.0,135.0,142.0,109.0,142.0,251.0,38,Århus Atlet Klub
+Bagsværd holdstævne,2024-03-09,male,Carl Kornum,94.5,-112.0,-112.0,116.0,-137.0,-137.0,140.0,116.0,140.0,256.0,21,Alfa Omega
+Bagsværd holdstævne,2024-03-09,male,Johannes Bjørn Schwerin,87.7,-104.0,104.0,110.0,-125.0,125.0,135.0,110.0,135.0,245.0,18,IK 99
+Bagsværd holdstævne,2024-03-09,male,Bora Batur,109.4,110.0,117.0,-122.0,145.0,-151.0,-153.0,117.0,145.0,262.0,24,Ålholm IF
+Bagsværd holdstævne,2024-03-09,male,Mathias Kjeldsen,89.0,100.0,105.0,-110.0,130.0,135.0,-140.0,105.0,135.0,240.0,31,Bagsværd VK
+Bagsværd holdstævne,2024-03-09,male,Luka Tiago Jensen,61.7,87.0,-90.0,-90.0,100.0,105.0,-110.0,87.0,105.0,192.0,18,Alfa Omega
+Bagsværd holdstævne,2024-03-09,male,Martin Murmann Voldby,95.9,100.0,105.0,110.0,120.0,125.0,130.0,110.0,130.0,240.0,22,Bagsværd VK
+Bagsværd holdstævne,2024-03-09,male,Alexander Nyberg,73.9,-90.0,90.0,-94.0,113.0,116.0,-120.0,90.0,116.0,206.0,18,Århus Atlet Klub
+Bagsværd holdstævne,2024-03-09,male,Valdemar Faurholt,89.5,95.0,-99.0,101.0,115.0,-119.0,119.0,101.0,119.0,220.0,20,Ålholm IF
+Bagsværd holdstævne,2024-03-09,male,Benjamin Clemmensen,85.8,90.0,-93.0,-93.0,112.0,116.0,120.0,90.0,120.0,210.0,24,Alfa Omega
+Bagsværd holdstævne,2024-03-09,male,Mikkel Marryat Johansen,93.4,90.0,95.0,98.0,112.0,117.0,-122.0,98.0,117.0,215.0,18,Alfa Omega
+Bagsværd holdstævne,2024-03-09,male,Asger Søderberg,119.8,90.0,96.0,101.0,125.0,133.0,-142.0,101.0,133.0,234.0,25,Bagsværd VK
+Bagsværd holdstævne,2024-03-09,male,Thomas Christian Lund Jensen,85.7,-85.0,87.0,-92.0,115.0,-119.0,-123.0,87.0,115.0,202.0,23,Århus Atlet Klub
+Bagsværd holdstævne,2024-03-09,male,Rasmus Alexander Hansen Foged,94.9,95.0,-100.0,-100.0,115.0,-120.0,-120.0,95.0,115.0,210.0,34,AK Heros
+Bagsværd holdstævne,2024-03-09,male,Andreas Giessing Nielsen,102.7,-95.0,95.0,-100.0,120.0,-125.0,-125.0,95.0,120.0,215.0,22,Århus Atlet Klub
+Bagsværd holdstævne,2024-03-09,male,Silviu Calin,65.9,73.0,76.0,-78.0,80.0,83.0,86.0,76.0,86.0,162.0,39,Alfa Omega
+Bagsværd holdstævne,2024-03-09,male,Peter Freiberg,87.7,75.0,80.0,85.0,90.0,-95.0,95.0,85.0,95.0,180.0,19,Alfa Omega
+Bagsværd holdstævne,2024-03-09,male,Jonas Amundsen,93.5,73.0,-77.0,77.0,96.0,101.0,105.0,77.0,105.0,182.0,33,Alfa Omega
+Bagsværd holdstævne,2024-03-09,male,Rúni Mohr Jónsson,91.4,74.0,77.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,31,AK Thor
+Bagsværd holdstævne,2024-03-09,male,Jorge Nicolas Awwad Kokaly,72.4,63.0,66.0,-68.0,80.0,85.0,-90.0,66.0,85.0,151.0,16,Bagsværd VK
+Bagsværd holdstævne,2024-03-09,male,Christoffer Hanghøj,93.8,55.0,58.0,60.0,83.0,85.0,-88.0,60.0,85.0,145.0,23,AK Thor
+Bagsværd holdstævne,2024-03-09,male,Anders Richardt Møller Madsen,92.9,68.0,-72.0,-72.0,-96.0,-96.0,-96.0,68.0,0.0,0.0,51,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Julie Kissow,70.0,77.0,80.0,82.0,100.0,105.0,-110.0,82.0,105.0,187.0,29,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Sofie Seiersen,71.0,69.0,71.0,-74.0,87.0,91.0,-95.0,71.0,91.0,162.0,28,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Pernille Birch,64.0,65.0,68.0,71.0,77.0,81.0,-85.0,71.0,81.0,152.0,30,AK Thor
+Bagsværd holdstævne,2024-03-09,female,Kiki Andersen,63.5,65.0,69.0,-75.0,78.0,82.0,-85.0,69.0,82.0,151.0,30,IK 99
+Bagsværd holdstævne,2024-03-09,female,Clara Jarl Emborg,77.0,73.0,-76.0,76.0,90.0,-93.0,-93.0,76.0,90.0,166.0,27,IK 99
+Bagsværd holdstævne,2024-03-09,female,Simone Foged Mogensen,82.6,73.0,77.0,-80.0,88.0,-92.0,-92.0,77.0,88.0,165.0,32,AK Heros
+Bagsværd holdstævne,2024-03-09,female,Karla Nygaard,74.7,65.0,69.0,72.0,85.0,-90.0,-90.0,72.0,85.0,157.0,19,Århus Atlet Klub
+Bagsværd holdstævne,2024-03-09,female,Mie Lyborg,63.7,-62.0,62.0,64.0,72.0,74.0,76.0,64.0,76.0,140.0,31,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Hadia Soria,52.7,49.0,52.0,-55.0,62.0,-66.0,-70.0,52.0,62.0,114.0,39,Bagsværd VK
+Bagsværd holdstævne,2024-03-09,female,Sarah Oparah,63.5,-53.0,53.0,-57.0,-71.0,73.0,-78.0,53.0,73.0,126.0,29,Århus Atlet Klub
+Bagsværd holdstævne,2024-03-09,female,Lan Thuy Pham,52.9,50.0,-53.0,-53.0,57.0,-60.0,60.0,50.0,60.0,110.0,35,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Johanne Østerlund Jørgensen,78.6,60.0,64.0,-67.0,70.0,75.0,-80.0,64.0,75.0,139.0,26,Ålholm IF
+Bagsværd holdstævne,2024-03-09,female,Emilie Schmidt-Lund,70.7,-58.0,58.0,61.0,65.0,68.0,70.0,61.0,70.0,131.0,20,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Trisha Eliasson,62.9,49.0,51.0,-53.0,65.0,69.0,-71.0,51.0,69.0,120.0,22,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Maja Fjeldsøe Tønnesen,55.9,-45.0,-47.0,47.0,56.0,59.0,61.0,47.0,61.0,108.0,32,Århus Crossfit Vægtløftning
+Bagsværd holdstævne,2024-03-09,female,Gitte Büchmann-Møller,85.7,55.0,-60.0,-61.0,74.0,-77.0,77.0,55.0,77.0,132.0,43,AK Heros
+Bagsværd holdstævne,2024-03-09,female,Emma Thiesen Nielsen,55.0,41.0,43.0,-45.0,58.0,-62.0,-62.0,43.0,58.0,101.0,26,Bagsværd VK
+Bagsværd holdstævne,2024-03-09,female,Cilja Thomsen,61.8,43.0,45.0,47.0,-62.0,62.0,-66.0,47.0,62.0,109.0,26,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Kamilla Müller,59.5,-45.0,-45.0,45.0,-56.0,56.0,61.0,45.0,61.0,106.0,34,Alfa Omega
+Bagsværd holdstævne,2024-03-09,female,Sarah Stilling Lahn,103.5,60.0,-64.0,-64.0,70.0,75.0,-80.0,60.0,75.0,135.0,22,Århus Atlet Klub
+Bagsværd holdstævne,2024-03-09,female,Rebecca Rasmussen,65.5,-44.0,45.0,49.0,53.0,-57.0,57.0,49.0,57.0,106.0,27,Ålholm IF
+Bagsværd holdstævne,2024-03-09,female,Edith Ilsøe Simmelkjær,51.4,35.0,37.0,38.0,45.0,-48.0,48.0,38.0,48.0,86.0,13,Bagsværd VK
+Bagsværd holdstævne,2024-03-09,female,Vinnie Davida Søndergaard,74.4,43.0,44.0,-46.0,50.0,-55.0,60.0,44.0,60.0,104.0,43,Bagsværd VK
+Bagsværd holdstævne,2024-03-09,female,Signe Thomsen,64.0,60.0,-63.0,-64.0,-68.0,-70.0,-73.0,60.0,0.0,0.0,25,AK Thor

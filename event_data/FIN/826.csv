@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-2017,2017-08-15,male 62,Helin Harri,61.84,68.0,0,0,84.0,0,0,68.0,84.0,152.0,53,NuVo,EM
+Masters EM-2017,2017-08-15,male 69,Jylhä Kari,68.16,62.0,0,0,78.0,0,0,62.0,78.0,140.0,56,OP,EM
+Masters EM-2017,2017-08-15,male 94,Kohtamäki Timo,93.68,90.0,0,0,105.0,0,0,90.0,105.0,195.0,55,HPV,EM
+Masters EM-2017,2017-08-15,male 105,Pesu Martti,99.99,75.0,0,0,100.0,0,0,75.0,100.0,175.0,59,OP,EM

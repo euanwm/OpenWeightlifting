@@ -1,0 +1,56 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship (NTF) 2021,2021-11-14,female 49 kg,Surya Sundqvist,48.1,-65.0,66.0,-69.0,76.0,79.0,81.0,66.0,81.0,147.0,27,SWE,S
+Nordic Championship (NTF) 2021,2021-11-14,female 49 kg,Marianna Polvi,48.7,50.0,52.0,-55.0,66.0,71.0,-75.0,52.0,71.0,123.0,30,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 55 kg,Rebekka Tao Jacobsen,55.0,-76.0,76.0,78.0,-98.0,98.0,101.0,78.0,101.0,179.0,25,NOR,S
+Nordic Championship (NTF) 2021,2021-11-14,female 55 kg,Katrine Bruhn,54.8,72.0,76.0,79.0,95.0,99.0,-101.0,79.0,99.0,178.0,30,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 55 kg,Vilma Väisänen,55.0,62.0,-65.0,65.0,78.0,82.0,-84.0,65.0,82.0,147.0,19,FIN,U20
+Nordic Championship (NTF) 2021,2021-11-14,female 55 kg,Sarah Hovden Övsthus,54.3,-80.0,-80.0,-80.0,100.0,-104.0,104.0,0.0,104.0,0.0,27,NOR,S
+Nordic Championship (NTF) 2021,2021-11-14,female 59 kg,Saara Retulainen,58.7,-86.0,86.0,91.0,105.0,109.0,-111.0,91.0,109.0,200.0,28,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 59 kg,Mille Sögaard,58.4,73.0,76.0,79.0,90.0,95.0,-99.0,79.0,95.0,174.0,27,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 59 kg,Heiðrún Stella Þorvaldsdóttir,58.8,73.0,76.0,-80.0,-89.0,-89.0,-89.0,76.0,0.0,0.0,28,ICE,S
+Nordic Championship (NTF) 2021,2021-11-14,female 59 kg,Heidi Kupari,58.2,61.0,-64.0,-65.0,-75.0,-75.0,-75.0,61.0,0.0,0.0,22,FIN,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 64 kg,Ine Andersson,59.4,87.0,-89.0,0.0,111.0,-116.0,116.0,87.0,116.0,203.0,32,NOR,S
+Nordic Championship (NTF) 2021,2021-11-14,female 64 kg,Helena Rönnebæk,62.2,-80.0,81.0,-84.0,101.0,104.0,106.0,81.0,106.0,187.0,25,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 64 kg,Katla Björk Ketilsdóttir,62.7,78.0,81.0,-85.0,97.0,100.0,103.0,81.0,103.0,184.0,21,ICE,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 64 kg,Amalía Ósk Sigurðardóttir,63.0,77.0,81.0,84.0,-97.0,99.0,-104.0,84.0,99.0,183.0,24,ICE,S
+Nordic Championship (NTF) 2021,2021-11-14,female 64 kg,Julia Jordanger Loen,63.1,81.0,-84.0,-84.0,102.0,-106.0,-106.0,81.0,102.0,183.0,19,NOR,U20
+Nordic Championship (NTF) 2021,2021-11-14,female 71 kg,Line Ravn Gude,70.2,86.0,90.0,92.0,107.0,110.0,115.0,92.0,115.0,207.0,23,DEN,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 71 kg,Marit Årdalsbakke,66.3,89.0,-92.0,-93.0,105.0,-109.0,-111.0,89.0,105.0,194.0,29,NOR,S
+Nordic Championship (NTF) 2021,2021-11-14,female 71 kg,Eygló Fanndal Sturludóttir,69.7,82.0,-86.0,-89.0,100.0,106.0,-110.0,82.0,106.0,188.0,20,ICE,U20
+Nordic Championship (NTF) 2021,2021-11-14,female 71 kg,Nelli Nurmi,68.6,82.0,-85.0,85.0,-100.0,-100.0,101.0,85.0,101.0,186.0,28,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 71 kg,Helena Pétursdóttir,68.7,-74.0,-74.0,74.0,94.0,98.0,-101.0,74.0,98.0,172.0,25,ICE,S
+Nordic Championship (NTF) 2021,2021-11-14,female 71 kg,Laura Vest Tolstrup,70.9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,24,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 76 kg,Ida Ingalill Rönn,75.2,85.0,91.0,94.0,110.0,115.0,120.0,94.0,120.0,214.0,24,SWE,S
+Nordic Championship (NTF) 2021,2021-11-14,female 76 kg,Jutta Selin,75.0,87.0,-90.0,90.0,108.0,112.0,-115.0,90.0,112.0,202.0,22,FIN,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 76 kg,Maiken Buch Christensen,72.7,-83.0,83.0,-87.0,102.0,-106.0,-110.0,83.0,102.0,185.0,23,DEN,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 76 kg,Maya Marquard Nielsen,74.7,-83.0,-83.0,84.0,98.0,-102.0,-103.0,84.0,98.0,182.0,24,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 76 kg,Melissa Schanche,73.7,-85.0,85.0,-88.0,-103.0,-103.0,-104.0,85.0,0.0,0.0,32,NOR,S
+Nordic Championship (NTF) 2021,2021-11-14,female 81 kg,Meri Ilmarinen,77.3,89.0,91.0,93.0,115.0,118.0,120.0,93.0,120.0,213.0,30,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 81 kg,Clara Jul Andreasen,77.2,89.0,92.0,94.0,104.0,107.0,110.0,94.0,110.0,204.0,24,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,female 81 kg,Veronika Storm,80.8,76.0,80.0,-83.0,98.0,102.0,104.0,80.0,104.0,184.0,23,DEN,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 87 kg,Anne Sofie Vejsgaard Jensen,85.4,86.0,91.0,94.0,106.0,111.0,115.0,94.0,115.0,209.0,23,DEN,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 87 kg,Sara Tervonen,82.5,60.0,65.0,70.0,90.0,95.0,-100.0,70.0,95.0,165.0,23,FIN,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 87+ kg,Solfrid Koanda,90.1,90.0,94.0,98.0,120.0,125.0,130.0,98.0,130.0,228.0,23,NOR,U23
+Nordic Championship (NTF) 2021,2021-11-14,female 87+ kg,Nea Hukkinen,90.3,81.0,-86.0,86.0,102.0,106.0,109.0,86.0,109.0,195.0,24,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 67 kg,Henri Kaikkonen,66.9,105.0,-113.0,113.0,130.0,-137.0,-142.0,113.0,130.0,243.0,28,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 73 kg,Daniel Ronnes,73.0,-118.0,118.0,-125.0,155.0,160.0,-165.0,118.0,160.0,278.0,30,NOR,S
+Nordic Championship (NTF) 2021,2021-11-14,male 73 kg,Victor Ahlm,72.8,105.0,108.0,111.0,132.0,138.0,144.0,111.0,144.0,255.0,25,SWE,S
+Nordic Championship (NTF) 2021,2021-11-14,male 73 kg,Mikael Kouhia,72.8,112.0,-116.0,116.0,-138.0,-138.0,138.0,116.0,138.0,254.0,26,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 73 kg,Árni Rúnar Baldursson,71.8,-105.0,105.0,-110.0,-130.0,-130.0,130.0,105.0,130.0,235.0,26,ICE,S
+Nordic Championship (NTF) 2021,2021-11-14,male 81 kg,Tim Kring,74.7,131.0,136.0,-140.0,156.0,162.0,-167.0,136.0,162.0,298.0,31,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 81 kg,David Börjesson,80.6,125.0,-132.0,135.0,-155.0,155.0,-164.0,135.0,155.0,290.0,28,SWE,S
+Nordic Championship (NTF) 2021,2021-11-14,male 81 kg,Jonathan Räsänen,80.1,117.0,-120.0,-120.0,148.0,-154.0,154.0,117.0,154.0,271.0,27,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 81 kg,Samuel Lundberg,80.4,-120.0,-121.0,121.0,-148.0,-148.0,149.0,121.0,149.0,270.0,23,SWE,U23
+Nordic Championship (NTF) 2021,2021-11-14,male 81 kg,Daníel Róbertsson,80.6,115.0,120.0,-123.0,135.0,-140.0,-140.0,120.0,135.0,255.0,30,ICE,S
+Nordic Championship (NTF) 2021,2021-11-14,male 89 kg,Omed Alam,83.2,-145.0,145.0,150.0,175.0,182.0,0.0,150.0,182.0,332.0,22,DEN,U23
+Nordic Championship (NTF) 2021,2021-11-14,male 89 kg,Ivar Olsson,88.7,-130.0,130.0,-135.0,160.0,-165.0,165.0,130.0,165.0,295.0,27,SWE,S
+Nordic Championship (NTF) 2021,2021-11-14,male 96 kg,Christopher Vilagi,95.0,137.0,142.0,-145.0,163.0,-167.0,-169.0,142.0,163.0,305.0,26,SWE,S
+Nordic Championship (NTF) 2021,2021-11-14,male 96 kg,Antti Peltokangas,90.9,-130.0,130.0,-133.0,168.0,-176.0,-176.0,130.0,168.0,298.0,26,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 96 kg,Anders Holm-Nielsen,90.3,-130.0,130.0,-135.0,160.0,-166.0,167.0,130.0,167.0,297.0,29,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 96 kg,Pasi Liikka,94.8,-125.0,-127.0,127.0,161.0,-170.0,-170.0,127.0,161.0,288.0,23,FIN,U23
+Nordic Championship (NTF) 2021,2021-11-14,male 96 kg,Klas Ekberg,94.4,135.0,-138.0,-138.0,-171.0,-171.0,-171.0,135.0,0.0,0.0,25,SWE,S
+Nordic Championship (NTF) 2021,2021-11-14,male 102 kg,Jacob Panayotis Diakovasilis,101.8,130.0,135.0,0.0,165.0,172.0,0.0,135.0,172.0,307.0,25,DEN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 102 kg,Rebin Rezazadeh,101.6,-130.0,130.0,-134.0,-165.0,165.0,-178.0,130.0,165.0,295.0,26,FIN,S
+Nordic Championship (NTF) 2021,2021-11-14,male 109 kg,Stefan Agren,108.9,-152.0,-152.0,152.0,185.0,195.0,0.0,152.0,195.0,347.0,33,SWE,S
+Nordic Championship (NTF) 2021,2021-11-14,male 109+ kg,Kim Eirik Tollefsen,123.2,-155.0,155.0,158.0,190.0,198.0,-204.0,158.0,198.0,356.0,32,NOR,S
+Nordic Championship (NTF) 2021,2021-11-14,male 109+ kg,Erik Martin,133.7,150.0,-156.0,-156.0,180.0,-188.0,-188.0,150.0,180.0,330.0,23,SWE,U23

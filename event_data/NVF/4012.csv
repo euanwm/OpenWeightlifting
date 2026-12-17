@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2025-03-28,female - Senior Kvinner,Rebekka Tao Jacobsen,59,73,-76,76,90,97,-100,76,97,173
-Tønsberg-Kam. Seriestevne,2025-03-28,male - Veteran Menn over 85,Per Marstad,102,21,22,0,28,29,0,22,29,51
-Tønsberg-Kam. Seriestevne,2025-03-28,male - Veteran Menn over 40,Klaus Halbakken,109,70,75,80,90,95,0,80,95,175
-Tønsberg-Kam. Seriestevne,2025-03-28,male - Junior Menn,Emil Martin Harcourt,89,85,90,95,115,-120,-120,95,115,210
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2025-03-28,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,73,-76,76,90,97,-100,76,97,173,0,Larvik AK,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-03-28,male - Veteran Menn over 85 102kg,Per Marstad,0,21,22,0,28,29,0,22,29,51,0,Tønsberg-Kam.,Veteran Menn over 85,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-03-28,male - Veteran Menn over 40 109kg,Klaus Halbakken,0,70,75,80,90,95,0,80,95,175,0,Tønsberg-Kam.,Veteran Menn over 40,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-03-28,male - Junior Menn 89kg,Emil Martin Harcourt,0,85,90,95,115,-120,-120,95,115,210,0,Tønsberg-Kam.,Junior Menn,Tønsberg

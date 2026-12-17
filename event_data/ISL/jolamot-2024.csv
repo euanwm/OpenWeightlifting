@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Jólamót,2024-12-15,female 55 kg,Áslaug Scheving Thorsteinsson,51.45,27.0,30.0,32.0,38.0,41.0,44.0,32.0,44.0,76.0,15,LFR,U15
+Jólamót,2024-12-15,female 55 kg,Birna Ólafsdóttir,55.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16,LFK,U17
+Jólamót,2024-12-15,female 59 kg,Freyja Björt Svavarsdóttir,56.9,58.0,-60.0,60.0,-78.0,78.0,81.0,60.0,81.0,141.0,19,LFR,U20
+Jólamót,2024-12-15,female 59 kg,Heiða Máney Einarsdóttir Hafberg,57.35,35.0,38.0,-40.0,44.0,47.0,50.0,38.0,50.0,88.0,16,LFK,U17
+Jólamót,2024-12-15,female 64 kg,Snædís Líf P. Dison,62.35,70.0,72.0,-74.0,-88.0,88.0,94.0,72.0,94.0,166.0,24,LFR,S
+Jólamót,2024-12-15,female 64 kg,Sigurbjörg Eiríksdóttir,62.0,66.0,69.0,-72.0,80.0,84.0,87.0,69.0,87.0,156.0,23,MAS,U23
+Jólamót,2024-12-15,female 64 kg,Emilía Nótt Davíðsdóttir,63.55,-64.0,64.0,-66.0,79.0,83.0,-86.0,64.0,83.0,147.0,18,LFK,U20
+Jólamót,2024-12-15,female 64 kg,Dísa Edwards,62.5,55.0,58.0,61.0,65.0,69.0,73.0,61.0,73.0,134.0,37,MAS,M35
+Jólamót,2024-12-15,female 64 kg,Eva María Elíasdóttir,60.5,-31.0,-33.0,33.0,-45.0,45.0,-50.0,33.0,45.0,78.0,15,ÍA,U15
+Jólamót,2024-12-15,female 71 kg,Steindís Elín Magnúsdóttir,69.9,55.0,-58.0,-60.0,80.0,83.0,-85.0,55.0,83.0,138.0,16,LFR,U17
+Jólamót,2024-12-15,female 71 kg,Rakel Sara Snorradóttir,67.5,56.0,59.0,-62.0,63.0,-67.0,-68.0,59.0,63.0,122.0,18,LFR,U20
+Jólamót,2024-12-15,female 71 kg,Hólmfríður Bjartmarsdóttir,70.35,50.0,55.0,-60.0,60.0,65.0,-69.0,55.0,65.0,120.0,15,LFR,U15
+Jólamót,2024-12-15,female 71 kg,Birna Salóme Friðriksdóttir,64.7,37.0,40.0,42.0,45.0,50.0,53.0,42.0,53.0,95.0,15,LFR,U15
+Jólamót,2024-12-15,female 71 kg,Freydís Vera Bjarkardóttir,66.85,30.0,-33.0,-33.0,35.0,-37.0,-37.0,30.0,35.0,65.0,16,KFA,U17
+Jólamót,2024-12-15,female 76 kg,Birna Sól Björnsdóttir,74.6,25.0,29.0,33.0,45.0,-50.0,50.0,33.0,50.0,83.0,15,LFR,U15
+Jólamót,2024-12-15,female 81 kg,Indíana Lind Gylfadóttir,79.5,82.0,-85.0,-85.0,101.0,-105.0,-105.0,82.0,101.0,183.0,24,LFK,S
+Jólamót,2024-12-15,female 81 kg,Auður Arna Eyþórsdóttir,80.5,60.0,64.0,-68.0,75.0,-79.0,-80.0,64.0,75.0,139.0,26,STJ,S
+Jólamót,2024-12-15,female 87 kg,Ásta Sachi Jónasdóttir,85.7,65.0,68.0,70.0,85.0,88.0,-90.0,70.0,88.0,158.0,24,LFR,S
+Jólamót,2024-12-15,female 87 kg,Steinunn Sveinsdóttir,83.4,24.0,26.0,27.0,30.0,32.0,34.0,27.0,34.0,61.0,61,LFK,M60
+Jólamót,2024-12-15,female 87+ kg,Friðný Jónsdóttir,88.2,92.0,96.0,100.0,113.0,118.0,122.0,100.0,122.0,222.0,27,STJ,S
+Jólamót,2024-12-15,female 87+ kg,Unnur Sjöfn Jónasdóttir,99.8,-64.0,-65.0,66.0,87.0,92.0,95.0,66.0,95.0,161.0,20,STJ,U20
+Jólamót,2024-12-15,female 87+ kg,Guðrún Helga Sigurðardóttir,97.8,58.0,61.0,-64.0,78.0,81.0,84.0,61.0,84.0,145.0,18,ÍFV,U20
+Jólamót,2024-12-15,female 87+ kg,Máney Dögg Björvinsdóttir,89.55,56.0,-60.0,60.0,73.0,76.0,-78.0,60.0,76.0,136.0,29,MAS,S
+Jólamót,2024-12-15,female 87+ kg,Anna Guðrún Halldórsdóttir,89.4,-52.0,53.0,56.0,70.0,74.0,77.0,56.0,77.0,133.0,55,HAM,M55
+Jólamót,2024-12-15,male 55 kg,Tristan Bergmann Einarsson,55.0,27.0,-30.0,32.0,45.0,50.0,54.0,32.0,54.0,86.0,13,LFR,U15
+Jólamót,2024-12-15,male 61 kg,Theodór Einar Magnússon,60.5,40.0,45.0,49.0,60.0,65.0,70.0,49.0,70.0,119.0,14,LFR,U15
+Jólamót,2024-12-15,male 73 kg,Kristinn Þór Hilmarsson,69.4,63.0,67.0,70.0,80.0,83.0,85.0,70.0,85.0,155.0,17,LFR,U17
+Jólamót,2024-12-15,male 81 kg,Árni Rúnar Baldursson,75.75,-105.0,105.0,107.0,122.0,-130.0,130.0,107.0,130.0,237.0,29,ÍA,S
+Jólamót,2024-12-15,male 89 kg,Bergur Sverrisson,88.8,130.0,136.0,140.0,150.0,157.0,161.0,140.0,161.0,301.0,30,KA,S
+Jólamót,2024-12-15,male 89 kg,Axel Guðni Sigurðsson,88.45,122.0,127.0,-130.0,155.0,-161.0,-161.0,127.0,155.0,282.0,26,ÍA,S
+Jólamót,2024-12-15,male 89 kg,Kristófer Logi Hauksson,81.4,78.0,81.0,-84.0,100.0,106.0,110.0,81.0,110.0,191.0,16,LFK,U17
+Jólamót,2024-12-15,male 89 kg,Guðjón Gauti Vignisson,84.0,70.0,76.0,80.0,95.0,-100.0,-100.0,80.0,95.0,175.0,15,ÍA,U15
+Jólamót,2024-12-15,male 89 kg,Konráð Krummi Sigurðsson,87.6,-100.0,-100.0,-100.0,115.0,120.0,125.0,0.0,125.0,0.0,21,LFK,U23
+Jólamót,2024-12-15,male 96 kg,Haukur Parelius Finnsson,90.2,70.0,-76.0,-79.0,100.0,-106.0,-107.0,70.0,100.0,170.0,56,LFR,M55
+Jólamót,2024-12-15,male 96 kg,Hans Elías Róbertsson,94.2,60.0,66.0,-70.0,-60.0,65.0,-80.0,66.0,65.0,131.0,18,KFA,U20
+Jólamót,2024-12-15,male 96 kg,Caius Miechowski,91.15,60.0,65.0,-69.0,60.0,-69.0,-69.0,65.0,60.0,125.0,18,KFA,U20
+Jólamót,2024-12-15,male 96 kg,Árni Guðmundsson,89.4,50.0,54.0,-60.0,-50.0,50.0,69.0,54.0,69.0,123.0,18,KFA,U20
+Jólamót,2024-12-15,male 102 kg,Viktor Ýmir Elíasson,101.25,-105.0,105.0,110.0,-145.0,151.0,-156.0,110.0,151.0,261.0,33,ÍA,S
+Jólamót,2024-12-15,male 102 kg,Einar Alexander K. Haraldsson,101.8,95.0,104.0,109.0,120.0,130.0,137.0,109.0,137.0,246.0,30,HAM,S
+Jólamót,2024-12-15,male 102 kg,Ástþór Helgi Hjálmarsson,100.65,90.0,95.0,100.0,110.0,115.0,120.0,100.0,120.0,220.0,33,ÍA,S
+Jólamót,2024-12-15,male 109 kg,Einar Karelsson,108.4,90.0,95.0,100.0,110.0,115.0,120.0,100.0,120.0,220.0,26,STJ,S
+Jólamót,2024-12-15,male 109+ kg,Eduard Laur,115.05,-75.0,-75.0,-75.0,105.0,-112.0,-120.0,0.0,105.0,0.0,18,KFA,U20

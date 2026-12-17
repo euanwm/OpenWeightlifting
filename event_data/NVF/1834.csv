@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Nasjonalt stevne,2024-12-18,male - Senior Menn,Hans Gunnar Kvadsheim,999,115,-118,-118,145,-150,-150,115,145,260
-Vigrestad IK Nasjonalt stevne,2024-12-18,female - Ungdom Kvinner,Klara H. Høyland,71,19,20,21,24,26,28,21,28,49
-Vigrestad IK Nasjonalt stevne,2024-12-18,male - Ungdom Menn,Tellef Leiren,55,14,-17,-17,17,19,21,14,21,35
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Nasjonalt stevne,2024-12-18,male - Senior Menn +109kg,Hans Gunnar Kvadsheim,0,115,-118,-118,145,-150,-150,115,145,260,0,Vigrestad IK,Senior Menn,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2024-12-18,female - Ungdom Kvinner 71kg,Klara H. Høyland,0,19,20,21,24,26,28,21,28,49,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2024-12-18,male - Ungdom Menn 55kg,Tellef Leiren,0,14,-17,-17,17,19,21,14,21,35,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

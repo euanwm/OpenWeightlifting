@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+LEL X KORJAAMO PK ja JV,2026-09-11,female 57,Virtanen Pihla,55.05,43.0,0,0,53.0,0,0,43.0,53.0,96.0,14,LEL,pk
+LEL X KORJAAMO PK ja JV,2026-09-11,female 69,Vänttinen Janni,65.15,45.0,0,0,62.0,0,0,45.0,62.0,107.0,18,LEL,jv
+LEL X KORJAAMO PK ja JV,2026-09-11,female 77,Keinänen Hanna,70.15,61.0,0,0,84.0,0,0,61.0,84.0,145.0,26,LEL,pk
+LEL X KORJAAMO PK ja JV,2026-09-11,female 86,Ruuska Anna,79.65,32.0,0,0,39.0,0,0,32.0,39.0,71.0,43,LEL,jv

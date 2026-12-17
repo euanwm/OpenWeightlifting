@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,1988-04-16,male 52 kg,Sigurður Helgason,52.0,35.0,0.0,0.0,55.0,0.0,0.0,35.0,55.0,90.0,0,ÍR,
+Íslandsmeistaramót,1988-04-16,male 52 kg,Aðalsteinn Jóhannsson,52.0,30.0,0.0,0.0,50.0,0.0,0.0,30.0,50.0,80.0,0,LFA,
+Íslandsmeistaramót,1988-04-16,male 52 kg,Ingólfur Sigurðsson,52.0,35.0,0.0,0.0,40.0,0.0,0.0,35.0,40.0,75.0,0,ARM,
+Íslandsmeistaramót,1988-04-16,male 52 kg,Davíð Örn Ingason,52.0,32.5,0.0,0.0,35.0,0.0,0.0,32.5,35.0,67.5,0,ARM,
+Íslandsmeistaramót,1988-04-16,male 56 kg,Snorri Eyfjörð Arndalsson,56.0,47.5,0.0,0.0,62.5,0.0,0.0,47.5,62.5,110.0,14,LFA,U15
+Íslandsmeistaramót,1988-04-16,male 56 kg,Birgir Eiríksson,56.0,47.5,0.0,0.0,55.0,0.0,0.0,47.5,55.0,102.5,14,ARM,U15
+Íslandsmeistaramót,1988-04-16,male 60 kg,Tryggvi Jóhann Heimisson,60.0,67.5,0.0,0.0,80.0,0.0,0.0,67.5,80.0,147.5,17,LFA,U17
+Íslandsmeistaramót,1988-04-16,male 60 kg,Jón Geirsson,60.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,0,ARM,
+Íslandsmeistaramót,1988-04-16,male 67.5 kg,Þorvaldur B. Rögnvaldsson,67.5,95.0,0.0,0.0,127.5,0.0,0.0,95.0,127.5,222.5,26,KR,S
+Íslandsmeistaramót,1988-04-16,male 67.5 kg,Einar Brynjólfsson,67.5,60.0,0.0,0.0,85.0,0.0,0.0,60.0,85.0,145.0,0,LFA,
+Íslandsmeistaramót,1988-04-16,male 75 kg,Már Óskarsson,75.0,80.0,0.0,0.0,97.5,0.0,0.0,80.0,97.5,177.5,0,KR,
+Íslandsmeistaramót,1988-04-16,male 75 kg,Kristján Magnússon,75.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,0,LFA,
+Íslandsmeistaramót,1988-04-16,male 82.5 kg,Haraldur Óskar Ólafsson,82.5,138.0,0.0,0.0,174.0,0.0,0.0,138.0,174.0,312.0,26,LFA,S
+Íslandsmeistaramót,1988-04-16,male 82.5 kg,Þorsteinn Leifsson,82.5,122.5,0.0,0.0,160.0,0.0,0.0,122.5,160.0,282.5,27,KR,S
+Íslandsmeistaramót,1988-04-16,male 82.5 kg,Bárður B. Olsen,82.5,85.0,0.0,0.0,115.0,0.0,0.0,85.0,115.0,200.0,21,KR,U23
+Íslandsmeistaramót,1988-04-16,male 90 kg,Ólafur Ólafsson,90.0,95.0,0.0,0.0,117.5,0.0,0.0,95.0,117.5,212.5,0,ARM,
+Íslandsmeistaramót,1988-04-16,male 90 kg,Gísli Ólafsson,90.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,28,LFA,S
+Íslandsmeistaramót,1988-04-16,male 90 kg,Sigurður Rögnvaldsson,90.0,90.0,0.0,0.0,100.0,0.0,0.0,90.0,100.0,190.0,0,KR,
+Íslandsmeistaramót,1988-04-16,male 90 kg,Guðmundur Sigurðsson,90.0,135.0,0.0,0.0,0.0,0.0,0.0,135.0,0.0,0.0,42,ÍR,M40
+Íslandsmeistaramót,1988-04-16,male 100 kg,Birgir Þór Borgþórsson,100.0,100.0,0.0,0.0,127.5,0.0,0.0,100.0,127.5,227.5,30,KR,S
+Íslandsmeistaramót,1988-04-16,male 100 kg,Agnar Búi Þorvaldsson,100.0,102.5,0.0,0.0,125.0,0.0,0.0,102.5,125.0,227.5,23,KR,U23
+Íslandsmeistaramót,1988-04-16,male 100 kg,Gunnar Freyr Rúnarsson,100.0,85.0,0.0,0.0,95.0,0.0,0.0,85.0,95.0,180.0,23,ARM,U23
+Íslandsmeistaramót,1988-04-16,male 100 kg,Jón Hólm Stefánsson,100.0,30.0,0.0,0.0,50.0,0.0,0.0,30.0,50.0,80.0,0,ARM,
+Íslandsmeistaramót,1988-04-16,male 100 kg,Kristján Falsson,100.0,110.0,0.0,0.0,0.0,0.0,0.0,110.0,0.0,0.0,28,LFA,S
+Íslandsmeistaramót,1988-04-16,male 110 kg,Óskar Kárason,110.0,120.0,0.0,0.0,120.0,0.0,0.0,120.0,120.0,240.0,30,KR,S
+Íslandsmeistaramót,1988-04-16,male 110 kg,Ágúst Kárason,110.0,70.0,0.0,0.0,100.0,0.0,0.0,70.0,100.0,170.0,28,KR,S
+Íslandsmeistaramót,1988-04-16,male 110+ kg,Agnar Már Jónsson,110.1,120.0,0.0,0.0,170.0,0.0,0.0,120.0,170.0,290.0,22,KR,U23
+Íslandsmeistaramót,1988-04-16,male 110+ kg,Torfi Ólafsson,110.1,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,23,LFA,U23

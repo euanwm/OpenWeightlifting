@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2024-08-31,male - Veteran Menn over 55,Jan Gunnar Reke,89,55,-58,-58,75,-78,-78,55,75,130
-Stavanger AK Seriestevne,2024-08-31,female - Veteran Kvinner over 50,Jorunn Alvilde Meling,55,20,-25,-25,30,-33,-33,20,30,50
-Stavanger AK Seriestevne,2024-08-31,male - Veteran Menn over 45,Juraj Szigeti,96,80,85,-90,93,100,103,85,103,188
-Stavanger AK Seriestevne,2024-08-31,female - Veteran Kvinner over 40,Anna Szigeti,71,35,0,0,40,0,0,35,40,75
-Stavanger AK Seriestevne,2024-08-31,female - Ungdom Kvinner,Mia Wensberg,64,38,40,42,45,48,51,42,51,93
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2024-08-31,male - Veteran Menn over 55 89kg,Jan Gunnar Reke,0,55,-58,-58,75,-78,-78,55,75,130,0,Stavanger AK,Veteran Menn over 55,Revheim skole
+Stavanger AK Seriestevne,2024-08-31,female - Veteran Kvinner over 50 55kg,Jorunn Alvilde Meling,0,20,-25,-25,30,-33,-33,20,30,50,0,Stavanger AK,Veteran Kvinner over 50,Revheim skole
+Stavanger AK Seriestevne,2024-08-31,male - Veteran Menn over 45 96kg,Juraj Szigeti,0,80,85,-90,93,100,103,85,103,188,0,Stavanger AK,Veteran Menn over 45,Revheim skole
+Stavanger AK Seriestevne,2024-08-31,female - Veteran Kvinner over 40 71kg,Anna Szigeti,0,35,0,0,40,0,0,35,40,75,0,Stavanger AK,Veteran Kvinner over 40,Revheim skole
+Stavanger AK Seriestevne,2024-08-31,female - Ungdom Kvinner 64kg,Mia Wensberg,0,38,40,42,45,48,51,42,51,93,0,Stavanger AK,Ungdom Kvinner,Revheim skole

@@ -1,0 +1,45 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 4 2019 Borlänge,2019-10-19,male,Christopher VILAGI,90.85,130.0,-135.0,135.0,155.0,160.0,-165.0,135.0,160.0,295.0,24,Falu AK
+Serie 4 2019 Borlänge,2019-10-19,male,Simon JOHANSSON,91.45,115.0,120.0,-125.0,140.0,150.0,156.0,120.0,156.0,276.0,28,Falu AK
+Serie 4 2019 Borlänge,2019-10-19,male,Anton WIBERG,99.05,114.0,118.0,122.0,145.0,151.0,-155.0,122.0,151.0,273.0,23,Falu AK
+Serie 4 2019 Borlänge,2019-10-19,male,Jonathan PERSSON,66.5,90.0,-95.0,-95.0,115.0,120.0,125.0,90.0,125.0,215.0,23,Mora AK
+Serie 4 2019 Borlänge,2019-10-19,male,Alexander ANTFOLK,90.7,115.0,-120.0,-122.0,135.0,-140.0,-140.0,115.0,135.0,250.0,20,AK Nilas
+Serie 4 2019 Borlänge,2019-10-19,male,Liam MAGNUSSON,59.4,80.0,-85.0,87.0,100.0,105.0,-0.0,87.0,105.0,192.0,18,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,male,Linus VIKANDER,84.4,-100.0,101.0,106.0,118.0,125.0,130.0,106.0,130.0,236.0,18,Örebro City´s TK
+Serie 4 2019 Borlänge,2019-10-19,male,Anders BÜLOW,80.6,92.0,97.0,-100.0,120.0,125.0,-130.0,97.0,125.0,222.0,41,AK Nilas
+Serie 4 2019 Borlänge,2019-10-19,male,Marcus AHL,101.55,-105.0,105.0,115.0,130.0,-142.0,-142.0,115.0,130.0,245.0,28,Örebro City´s TK
+Serie 4 2019 Borlänge,2019-10-19,male,Linus NILSSON,91.6,93.0,98.0,102.0,120.0,125.0,-130.0,102.0,125.0,227.0,23,Örebro City´s TK
+Serie 4 2019 Borlänge,2019-10-19,male,Theodor THOR,98.2,90.0,-97.0,97.0,120.0,127.0,133.0,97.0,133.0,230.0,26,Örebro City´s TK
+Serie 4 2019 Borlänge,2019-10-19,male,Fredrik NORLANDER,72.7,80.0,85.0,-90.0,100.0,107.0,114.0,85.0,114.0,199.0,26,AK Nilas
+Serie 4 2019 Borlänge,2019-10-19,male,Erik BERGLUND,85.1,-92.0,92.0,96.0,113.0,118.0,-121.0,96.0,118.0,214.0,35,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,male,Henrik ERIKSSON,96.9,95.0,-102.0,-102.0,120.0,-130.0,130.0,95.0,130.0,225.0,31,Örebro City´s TK
+Serie 4 2019 Borlänge,2019-10-19,male,Fredrik SALMI,70.5,80.0,-85.0,-87.0,105.0,111.0,-115.0,80.0,111.0,191.0,25,Falu AK
+Serie 4 2019 Borlänge,2019-10-19,male,Emil FORSMAN,114.0,-100.0,100.0,106.0,115.0,121.0,127.0,106.0,127.0,233.0,28,Falu AK
+Serie 4 2019 Borlänge,2019-10-19,male,Jacob BERG,86.75,85.0,90.0,96.0,105.0,112.0,-116.0,96.0,112.0,208.0,31,Örebro City´s TK
+Serie 4 2019 Borlänge,2019-10-19,male,Jip VAN DULMEN KRUMPELMAN,92.35,86.0,-91.0,91.0,105.0,110.0,115.0,91.0,115.0,206.0,18,AK Nilas
+Serie 4 2019 Borlänge,2019-10-19,male,Daniel SJÖBLOM,84.25,83.0,87.0,-92.0,105.0,-110.0,-110.0,87.0,105.0,192.0,21,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,male,Markus SVEDBERG,85.8,-80.0,80.0,-85.0,-105.0,105.0,110.0,80.0,110.0,190.0,31,Falu AK
+Serie 4 2019 Borlänge,2019-10-19,male,Isac BACKMAN,49.35,56.0,-58.0,59.0,68.0,71.0,-73.0,59.0,71.0,130.0,16,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,male,Fredrik HERMANSSON,89.55,68.0,-72.0,-72.0,80.0,85.0,90.0,68.0,90.0,158.0,19,AK Nilas
+Serie 4 2019 Borlänge,2019-10-19,male,Felix ENGSTRÖM WALLMAN,80.65,-60.0,63.0,-65.0,77.0,-81.0,-81.0,63.0,77.0,140.0,13,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,male,Kimmo LAURILA,40.45,10.0,11.0,-12.0,13.0,15.0,-16.0,11.0,15.0,26.0,9,Vikmanshyttans AK
+Serie 4 2019 Borlänge,2019-10-19,female,Åsa MÅRTENSSON,64.75,58.0,65.0,70.0,82.0,89.0,95.0,70.0,95.0,165.0,34,Västerås AK
+Serie 4 2019 Borlänge,2019-10-19,female,Linnea LÖFSTRAND,61.0,59.0,63.0,-65.0,77.0,80.0,83.0,63.0,83.0,146.0,30,Falu AK
+Serie 4 2019 Borlänge,2019-10-19,female,Elina ISELSJÖ,60.35,55.0,-63.0,66.0,70.0,76.0,-82.0,66.0,76.0,142.0,25,Allmänna SK
+Serie 4 2019 Borlänge,2019-10-19,female,Linnea DAHLIN,65.15,-65.0,-65.0,65.0,78.0,83.0,-86.0,65.0,83.0,148.0,29,Mossebergs AK
+Serie 4 2019 Borlänge,2019-10-19,female,Petra ERIKSSON,78.65,60.0,65.0,70.0,80.0,87.0,92.0,70.0,92.0,162.0,24,Falu AK
+Serie 4 2019 Borlänge,2019-10-19,female,Ida WALLIN,57.8,50.0,53.0,56.0,70.0,75.0,78.0,56.0,78.0,134.0,15,Mossebergs AK
+Serie 4 2019 Borlänge,2019-10-19,female,Nerma SARKIS KRIKOR,62.8,65.0,-70.0,-70.0,75.0,-80.0,-80.0,65.0,75.0,140.0,24,Mossebergs AK
+Serie 4 2019 Borlänge,2019-10-19,female,Dio RATSAMI,52.65,-57.0,57.0,-60.0,67.0,-71.0,-71.0,57.0,67.0,124.0,20,AK Nilas
+Serie 4 2019 Borlänge,2019-10-19,female,Jennifer ORRGÅRDE,60.45,-60.0,60.0,-63.0,65.0,68.0,70.0,60.0,70.0,130.0,18,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,female,Ronja RIMSLER,66.85,62.0,-64.0,64.0,72.0,-75.0,-75.0,64.0,72.0,136.0,25,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,female,Johanna ANDERSSON,64.0,-62.0,62.0,-65.0,65.0,-68.0,-68.0,62.0,65.0,127.0,18,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,female,Amanda JOHANSSON,72.8,60.0,65.0,-68.0,70.0,-75.0,-75.0,65.0,70.0,135.0,21,AK Nilas
+Serie 4 2019 Borlänge,2019-10-19,female,Ebba LINDGREN,59.75,50.0,53.0,-55.0,60.0,63.0,65.0,53.0,65.0,118.0,15,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,female,Emilia HÄGG,54.2,46.0,49.0,51.0,52.0,55.0,58.0,51.0,58.0,109.0,14,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,female,Emely PERSSON,44.25,35.0,38.0,-41.0,45.0,47.0,50.0,38.0,50.0,88.0,13,Mora AK
+Serie 4 2019 Borlänge,2019-10-19,female,Lovisa LARSSON,59.3,40.0,43.0,46.0,-52.0,55.0,-60.0,46.0,55.0,101.0,15,Vikmanshyttans AK
+Serie 4 2019 Borlänge,2019-10-19,female,Minna HELOAHO,77.8,53.0,56.0,-58.0,60.0,-66.0,-66.0,56.0,60.0,116.0,14,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,female,Rebecka BERNBLAD,57.8,41.0,-43.0,43.0,52.0,55.0,-57.0,43.0,55.0,98.0,18,Borlänge AK
+Serie 4 2019 Borlänge,2019-10-19,female,Linn LINDSTRÖM,69.2,38.0,41.0,43.0,50.0,54.0,-57.0,43.0,54.0,97.0,15,Vikmanshyttans AK
+Serie 4 2019 Borlänge,2019-10-19,female,Michelle NYBERG,72.7,62.0,65.0,67.0,-70.0,-70.0,-70.0,67.0,0.0,0.0,28,Borlänge AK

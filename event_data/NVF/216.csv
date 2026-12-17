@@ -1,8 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2023-04-26,male - Ungdom Menn,Anders Lysø Slettvold,67,33,35,37,50,55,58,37,58,95
-Hitra VK Seriestevne,2023-04-26,male - Ungdom Menn,Daniel Mikalsen Jørstad,61,22,24,26,32,36,38,26,38,64
-Hitra VK Seriestevne,2023-04-26,female - Ungdom Kvinner,Mathea Kvaale,55,23,26,-28,30,35,37,26,37,63
-Hitra VK Seriestevne,2023-04-26,male - Senior Menn,Mikal Akseth,999,-120,-120,120,150,-155,0,120,150,270
-Hitra VK Seriestevne,2023-04-26,male - Ungdom Menn,Roland Siska,49,33,37,40,50,-54,55,40,55,95
-Hitra VK Seriestevne,2023-04-26,female - Ungdom Kvinner,Sigrid Johanne Røvik,59,18,22,25,24,28,32,25,32,57
-Hitra VK Seriestevne,2023-04-26,male - Ungdom Menn,Tomack Sand,67,68,72,-75,88,92,96,72,96,168
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2023-04-26,male - Ungdom Menn 67kg,Anders Lysø Slettvold,0,33,35,37,50,55,58,37,58,95,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2023-04-26,male - Ungdom Menn 61kg,Daniel Mikalsen Jørstad,0,22,24,26,32,36,38,26,38,64,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2023-04-26,female - Ungdom Kvinner 55kg,Mathea Kvaale,0,23,26,-28,30,35,37,26,37,63,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2023-04-26,male - Senior Menn +109kg,Mikal Akseth,0,-120,-120,120,150,-155,0,120,150,270,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2023-04-26,female - Ungdom Kvinner 59kg,Sigrid Johanne Røvik,0,18,22,25,24,28,32,25,32,57,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2023-04-26,male - Ungdom Menn 67kg,Tomack Sand,0,68,72,-75,88,92,96,72,96,168,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2023-04-26,male - Ungdom Menn 49kg,Roland Siska,0,33,37,40,50,-54,55,40,55,95,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2023-04-26,male - Senior Menn 89kg,Remy Heggvik Aune,0,-105,108,110,130,138,145,110,145,255,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2023-04-26,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,55,58,60,77,82,85,60,85,145,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Seriestevne,2023-04-26,male - Senior Menn 81kg,Marius Haranes,0,87,-90,90,107,-112,112,90,112,202,0,Hitra VK,Senior Menn,Sandstad

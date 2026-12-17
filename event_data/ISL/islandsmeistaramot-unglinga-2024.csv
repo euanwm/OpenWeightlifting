@@ -1,0 +1,23 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót Unglinga,2024-02-24,female 59 kg,Freyja Björt Svavarsdóttir,57.9,52.0,54.0,55.0,68.0,71.0,73.0,55.0,73.0,128.0,19,LFR,U20
+Íslandsmeistaramót Unglinga,2024-02-24,female 64 kg,Emilía Nótt Davíðsdóttir,62.75,55.0,-58.0,58.0,66.0,71.0,-74.0,58.0,71.0,129.0,18,LFK,U20
+Íslandsmeistaramót Unglinga,2024-02-24,female 71 kg,Rakel Sara Snorradóttir,69.75,47.0,50.0,54.0,55.0,60.0,-65.0,54.0,60.0,114.0,18,LFR,U20
+Íslandsmeistaramót Unglinga,2024-02-24,female 76 kg,Sólveig Þórðardóttir,75.3,55.0,59.0,-62.0,-70.0,73.0,-75.0,59.0,73.0,132.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2024-02-24,male 89 kg,Tindur Eliasen,88.6,-111.0,111.0,-116.0,120.0,-127.0,-131.0,111.0,120.0,231.0,19,LFR,U20
+Íslandsmeistaramót Unglinga,2024-02-24,male 96 kg,Þórbergur Ernir Hlynsson,94.75,117.0,122.0,-125.0,145.0,-151.0,-151.0,122.0,145.0,267.0,19,LFR,U20
+Íslandsmeistaramót Unglinga,2024-02-24,female 49 kg,Birna Ólafsdóttir,47.55,-43.0,-43.0,-43.0,0.0,0.0,0.0,0.0,0.0,0.0,16,LFK,U17
+Íslandsmeistaramót Unglinga,2024-02-24,female 59 kg,Heiða Máney Einarsdóttir Hafberg,56.3,33.0,35.0,38.0,40.0,-45.0,45.0,38.0,45.0,83.0,16,LFK,U17
+Íslandsmeistaramót Unglinga,2024-02-24,female 71 kg,Steindís Elín Magnúsdóttir,68.6,-50.0,50.0,53.0,68.0,72.0,-75.0,53.0,72.0,125.0,16,LFR,U17
+Íslandsmeistaramót Unglinga,2024-02-24,female 71 kg,Heiðdís Hrönn Jónasdóttir,67.4,48.0,-52.0,-52.0,58.0,-62.0,-62.0,48.0,58.0,106.0,17,LFK,U17
+Íslandsmeistaramót Unglinga,2024-02-24,male 61 kg,Magnús Heiðar Scheving,59.85,45.0,-50.0,55.0,62.0,67.0,71.0,55.0,71.0,126.0,17,LFK,U17
+Íslandsmeistaramót Unglinga,2024-02-24,male 67 kg,Stígur Bergmann Þórðarson,64.85,47.0,50.0,53.0,56.0,60.0,64.0,53.0,64.0,117.0,16,LFM,U17
+Íslandsmeistaramót Unglinga,2024-02-24,male 81 kg,Kristófer Logi Hauksson,76.2,60.0,65.0,-70.0,85.0,90.0,93.0,65.0,93.0,158.0,16,LFK,U17
+Íslandsmeistaramót Unglinga,2024-02-24,female 45 kg,Elínborg Dóra Tryggvadóttir,41.85,16.0,18.0,-20.0,20.0,23.0,25.0,18.0,25.0,43.0,14,LFK,U15
+Íslandsmeistaramót Unglinga,2024-02-24,female 71 kg,Hólmfríður Bjartmarsdóttir,69.5,50.0,53.0,55.0,65.0,68.0,71.0,55.0,71.0,126.0,15,LFR,U15
+Íslandsmeistaramót Unglinga,2024-02-24,male 73 kg,Guðjón Gauti Vignisson,73.0,50.0,55.0,-57.0,60.0,-65.0,66.0,55.0,66.0,121.0,15,LFM,U15
+Íslandsmeistaramót Unglinga,2024-02-24,female 59 kg,Thelma Mist Oddsdóttir,58.9,64.0,67.0,70.0,80.0,85.0,88.0,70.0,88.0,158.0,22,LFK,U23
+Íslandsmeistaramót Unglinga,2024-02-24,female 76 kg,Guðný Björk Stefánsdóttir,71.4,90.0,93.0,-95.0,105.0,110.0,112.0,93.0,112.0,205.0,23,LFK,U23
+Íslandsmeistaramót Unglinga,2024-02-24,female 87+ kg,Erla Ágústsdóttir,115.55,93.0,-97.0,-97.0,115.0,-120.0,-120.0,93.0,115.0,208.0,23,LFK,U23
+Íslandsmeistaramót Unglinga,2024-02-24,male 89 kg,Brynjar Logi Halldórsson,87.25,125.0,130.0,-135.0,150.0,-155.0,155.0,130.0,155.0,285.0,22,LFR,U23
+Íslandsmeistaramót Unglinga,2024-02-24,male 89 kg,Konráð Krummi Sigurðsson,86.3,-85.0,85.0,90.0,110.0,114.0,116.0,90.0,116.0,206.0,21,LFK,U23
+Íslandsmeistaramót Unglinga,2024-02-24,male 102 kg,Hafliði Jökull Jóhannesson,97.7,90.0,-95.0,95.0,-118.0,122.0,-130.0,95.0,122.0,217.0,22,MAS,U23

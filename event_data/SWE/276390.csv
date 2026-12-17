@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 3 2020 Gävle,2020-08-29,male,Erik MARTIN,130.65,150.0,155.0,160.0,175.0,185.0,-190.0,160.0,185.0,345.0,22,Upsala TK
+serie 3 2020 Gävle,2020-08-29,male,Klas EKBERG,95.1,-135.0,135.0,139.0,166.0,171.0,-180.0,139.0,171.0,310.0,24,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,male,Lars STÅLBERG,101.0,125.0,131.0,136.0,141.0,150.0,-180.0,136.0,150.0,286.0,28,Upsala TK
+serie 3 2020 Gävle,2020-08-29,male,Carl LODIN,55.5,-90.0,90.0,-96.0,105.0,-110.0,-110.0,90.0,105.0,195.0,24,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,male,Viktor ELMERSSON,100.6,120.0,124.0,126.0,-140.0,140.0,-146.0,126.0,140.0,266.0,28,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,male,Kristoffer NILSSON,100.85,-120.0,-120.0,120.0,140.0,-145.0,145.0,120.0,145.0,265.0,27,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,male,Tomas LUNDBERG,80.4,97.0,102.0,105.0,135.0,-140.0,-140.0,105.0,135.0,240.0,24,Mockfjärds AK
+serie 3 2020 Gävle,2020-08-29,male,Eric SJÖDÉN,104.45,100.0,110.0,120.0,120.0,130.0,140.0,120.0,140.0,260.0,27,Upsala TK
+serie 3 2020 Gävle,2020-08-29,male,Mikael LARSSON,99.8,100.0,110.0,115.0,120.0,130.0,-135.0,115.0,130.0,245.0,30,Upsala TK
+serie 3 2020 Gävle,2020-08-29,male,Martin BJÖRKLUND,88.1,95.0,-100.0,-100.0,-130.0,-130.0,130.0,95.0,130.0,225.0,29,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,male,Sebastian BRAMEFJORD,71.65,82.0,87.0,-92.0,110.0,115.0,-120.0,87.0,115.0,202.0,22,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,male,Benny JIANG,60.65,80.0,-86.0,-86.0,100.0,-105.0,-105.0,80.0,100.0,180.0,17,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,male,Sokrates GRIGORIADIS,102.75,102.0,-110.0,-110.0,125.0,-132.0,-135.0,102.0,125.0,227.0,20,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,male,Jesper BOLIN,120.6,90.0,95.0,105.0,115.0,120.0,130.0,105.0,130.0,235.0,21,Upsala TK
+serie 3 2020 Gävle,2020-08-29,male,August QVIST,66.02,75.0,-79.0,79.0,96.0,101.0,-105.0,79.0,101.0,180.0,15,Bergsjö AK
+serie 3 2020 Gävle,2020-08-29,male,Martin BENGTSSON,106.2,90.0,95.0,100.0,120.0,-125.0,125.0,100.0,125.0,225.0,28,Upsala TK
+serie 3 2020 Gävle,2020-08-29,male,Milo ENGZELL,52.4,45.0,49.0,52.0,55.0,60.0,65.0,52.0,65.0,117.0,14,Sandvikens AK
+serie 3 2020 Gävle,2020-08-29,male,Ture FRIBERG,76.75,-55.0,55.0,60.0,70.0,75.0,80.0,60.0,80.0,140.0,15,Dönje AK
+serie 3 2020 Gävle,2020-08-29,male,Johannes NILSSON,96.9,90.0,-100.0,-100.0,-120.0,-120.0,-120.0,90.0,0.0,0.0,28,Norrköpings AK
+serie 3 2020 Gävle,2020-08-29,female,Ida RÖNN,75.8,83.0,-87.0,-88.0,110.0,-121.0,-121.0,83.0,110.0,193.0,23,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,female,Elin SANDGREN,78.15,70.0,75.0,-80.0,90.0,95.0,100.0,75.0,100.0,175.0,28,Upsala TK
+serie 3 2020 Gävle,2020-08-29,female,Lisa ANDERSSON,78.0,65.0,70.0,75.0,92.0,97.0,-101.0,75.0,97.0,172.0,23,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,female,Julia HÖGNELID,58.35,-58.0,60.0,-63.0,78.0,82.0,-85.0,60.0,82.0,142.0,28,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,female,Jasmine GRACIA,58.45,55.0,-60.0,-60.0,75.0,-80.0,-85.0,55.0,75.0,130.0,22,Fyshuset klubb Gefle
+serie 3 2020 Gävle,2020-08-29,female,Katarina BOMAN,85.75,-60.0,60.0,63.0,78.0,82.0,-85.0,63.0,82.0,145.0,46,Upsala TK
+serie 3 2020 Gävle,2020-08-29,female,Frida LINDSTRÖM,70.0,45.0,48.0,50.0,60.0,63.0,65.0,50.0,65.0,115.0,37,Upsala TK

@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2024-04-08,male - Veteran Menn over 60,Bjørnar Olsen,81,91,-96,-96,-105,105,0,91,105,196
-Grenland AK Seriestevne,2024-04-08,female - Ungdom Kvinner,Emilie Hovland,55,43,46,48,58,61,-63,48,61,109
-Grenland AK Seriestevne,2024-04-08,male - Senior Menn,Erlend Raastad,109,110,-113,-113,130,-140,-140,110,130,240
-Grenland AK Seriestevne,2024-04-08,female - Senior Kvinner,Fride Olsen Mork,81,-55,55,-60,73,77,80,55,80,135
-Grenland AK Seriestevne,2024-04-08,female - Senior Kvinner,Susanne Arntsen Christoffersen,55,-50,50,53,67,70,-72,53,70,123
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2024-04-08,female - Ungdom Kvinner 55kg,Emilie Hovland,0,43,46,48,58,61,-63,48,61,109,0,Grenland AK,Ungdom Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-04-08,male - Senior Menn 109kg,Erlend Raastad,0,110,-113,-113,130,-140,-140,110,130,240,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2024-04-08,female - Senior Kvinner 81kg,Fride Olsen Mork,0,-55,55,-60,73,77,80,55,80,135,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-04-08,female - Senior Kvinner 55kg,Susanne Arntsen Christoffersen,0,-50,50,53,67,70,-72,53,70,123,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-04-08,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,91,-96,-96,-105,105,0,91,105,196,0,Grenland AK,Veteran Menn over 60,Porsgrunn

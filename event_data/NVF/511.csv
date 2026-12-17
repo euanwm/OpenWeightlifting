@@ -1,10 +1,21 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner,Lilje Kristine M. Røyseth,55,38,41,43,55,58,60,43,60,103
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner,Live Thune Vaulen,45,17,19,21,21,23,25,21,25,46
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Senior Kvinner,Lone Kalland,87,85,-88,-88,105,110,113,85,113,198
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner,Mariell Endestad Hellevang,71,63,-66,66,80,84,-86,66,84,150
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner,Hedda Stubhaug Bruflot,64,27,29,-30,31,34,36,29,36,65
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner,Nathalie Taigla Endestad,49,27,29,30,35,37,40,30,40,70
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner,Ronja Reiakvam,49,16,18,20,20,22,23,20,23,43
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner,Tina Sægrov,40,16,18,20,20,22,23,20,23,43
-Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Junior Kvinner,Trine Endestad Hellevang,87,73,-76,76,90,94,-97,76,94,170
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner 55kg,Lilje Kristine M. Røyseth,0,38,41,43,55,58,60,43,60,103,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner 45kg,Live Thune Vaulen,0,17,19,21,21,23,25,21,25,46,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Senior Kvinner 87kg,Lone Kalland,0,85,-88,-88,105,110,113,85,113,198,0,Tambarskjelvar IL,Senior Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner 71kg,Mariell Endestad Hellevang,0,63,-66,66,80,84,-86,66,84,150,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner 64kg,Hedda Stubhaug Bruflot,0,27,29,-30,31,34,36,29,36,65,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner 49kg,Nathalie Taigla Endestad,0,27,29,30,35,37,40,30,40,70,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner 49kg,Ronja Reiakvam,0,16,18,20,20,22,23,20,23,43,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Ungdom Kvinner 40kg,Tina Sægrov,0,16,18,20,20,22,23,20,23,43,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,female - Junior Kvinner 87kg,Trine Endestad Hellevang,0,73,-76,76,90,94,-97,76,94,170,0,Tambarskjelvar IL,Junior Kvinner,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 73kg,Aksel Lykkebø Svorstøl,0,-85,88,-90,105,0,0,88,105,193,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 89kg,Nima Berntsen Lama,0,90,95,100,115,120,125,100,125,225,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 96kg,Jakub Karol Kudyba,0,89,-91,-91,100,104,-107,89,104,193,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Junior Menn 89kg,Henrik Reiakvam,0,83,88,-90,105,110,117,88,117,205,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 67kg,Erik Orasmäe,0,68,71,73,80,85,87,73,87,160,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 73kg,Lyder Slagstad Aamot,0,47,50,-52,57,60,63,50,63,113,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Senior Menn 73kg,Robert Andre Moldestad,0,88,91,95,110,116,-120,95,116,211,0,Breimsbygda IL,Senior Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 81kg,Alvolai Myrvang Røyseth,0,108,112,-115,133,-137,138,112,138,250,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,71,74,-77,95,-101,101,74,101,175,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 81kg,Aaron Jensen Fauske,0,70,73,-75,84,88,90,73,90,163,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Nasjonalt stevne,2023-12-26,male - Ungdom Menn 81kg,Andreas Kvamsås Savland,0,62,65,-68,70,74,-77,65,74,139,0,Tambarskjelvar IL,Ungdom Menn,Naustdal

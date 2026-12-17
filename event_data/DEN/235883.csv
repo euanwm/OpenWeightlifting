@@ -1,0 +1,28 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Ungdom 2014,2014-04-26,male -40kg,Silas Danris,34.7,31.0,34.0,-36.0,40.0,43.0,45.0,34.0,45.0,79.0,13,AK Viking
+DM Ungdom 2014,2014-04-26,male -40kg,Magnus Johansen,25.9,10.0,11.0,-13.0,10.0,13.0,15.0,11.0,15.0,26.0,8,AK Viking
+DM Ungdom 2014,2014-04-26,male -45kg,Hamza Hassan,44.6,32.0,-35.0,-35.0,43.0,-47.0,-48.0,32.0,43.0,75.0,13,AK Viking
+DM Ungdom 2014,2014-04-26,male -45kg,Christoffer Johansen,40.2,21.0,24.0,26.0,-29.0,29.0,-32.0,26.0,29.0,55.0,10,AK Viking
+DM Ungdom 2014,2014-04-26,male -50kg,Rasmus Nancke Nilsson,45.7,25.0,27.0,-29.0,33.0,35.0,37.0,27.0,37.0,64.0,11,AK Viking
+DM Ungdom 2014,2014-04-26,male -50kg,Christian Denoux,45.3,-25.0,26.0,28.0,31.0,33.0,-35.0,28.0,33.0,61.0,11,AK Viking
+DM Ungdom 2014,2014-04-26,male -56           kg,Anders Warberg Johansen,52.7,36.0,-38.0,38.0,46.0,-48.0,48.0,38.0,48.0,86.0,13,AK Viking
+DM Ungdom 2014,2014-04-26,male -62           kg,Mark Schmidt,61.5,70.0,73.0,75.0,91.0,-95.0,-95.0,75.0,91.0,166.0,15,Forum
+DM Ungdom 2014,2014-04-26,male -62           kg,Samuel Gyldenris,59.1,48.0,51.0,-54.0,60.0,64.0,66.0,51.0,66.0,117.0,13,AK Atlas
+DM Ungdom 2014,2014-04-26,male -69           kg,Kevin Nielsen,66.9,67.0,71.0,-73.0,87.0,91.0,92.0,71.0,92.0,163.0,14,AK Jyden
+DM Ungdom 2014,2014-04-26,male -69           kg,Oskar Toldam Schneider,64.4,63.0,68.0,-70.0,85.0,-90.0,90.0,68.0,90.0,158.0,15,Roskilde AK
+DM Ungdom 2014,2014-04-26,male -69           kg,Viktor Jankovic,67.2,-60.0,60.0,63.0,80.0,85.0,-87.0,63.0,85.0,148.0,15,Ålholm IF
+DM Ungdom 2014,2014-04-26,male -69           kg,Arrash Karimi,64.3,53.0,56.0,58.0,73.0,76.0,-78.0,58.0,76.0,134.0,15,Ålholm IF
+DM Ungdom 2014,2014-04-26,male -69           kg,Dion Wibling,62.7,52.0,-56.0,-56.0,62.0,65.0,67.0,52.0,67.0,119.0,16,AK Viking
+DM Ungdom 2014,2014-04-26,male -69           kg,Magnus Pedersen,68.8,42.0,45.0,-49.0,57.0,-61.0,-61.0,45.0,57.0,102.0,14,AK Jyden
+DM Ungdom 2014,2014-04-26,male -77           kg,Casper Dokkedal,69.6,72.0,77.0,-80.0,77.0,83.0,-90.0,77.0,83.0,160.0,15,VK 49
+DM Ungdom 2014,2014-04-26,male -77           kg,Natthawut Buasai Mikkelsen,73.1,48.0,52.0,56.0,55.0,62.0,-0.0,56.0,62.0,118.0,13,Bagsværd VK
+DM Ungdom 2014,2014-04-26,male -77           kg,Emil Kringel,73.0,35.0,38.0,41.0,45.0,49.0,-52.0,41.0,49.0,90.0,13,AK Jyden
+DM Ungdom 2014,2014-04-26,male -85           kg,Mads Hørsholt,80.4,68.0,72.0,75.0,85.0,90.0,93.0,75.0,93.0,168.0,16,Ålholm IF
+DM Ungdom 2014,2014-04-26,male -94kg,Thor Jensen,90.1,45.0,50.0,-55.0,65.0,70.0,-75.0,50.0,70.0,120.0,14,AK Jyden
+DM Ungdom 2014,2014-04-26,female -40kg,Samia Danris,36.2,22.0,25.0,-27.0,28.0,31.0,32.0,25.0,32.0,57.0,12,AK Viking
+DM Ungdom 2014,2014-04-26,female -44kg,Siff Wibling,40.1,27.0,30.0,32.0,31.0,34.0,36.0,32.0,36.0,68.0,11,AK Viking
+DM Ungdom 2014,2014-04-26,female -48           kg,Sasha Suckow-Breum,47.4,34.0,36.0,-38.0,40.0,-43.0,-44.0,36.0,40.0,76.0,13,AK Atlas
+DM Ungdom 2014,2014-04-26,female -53kg,Freja Obel Rosendahl,52.4,48.0,-51.0,51.0,58.0,61.0,-63.0,51.0,61.0,112.0,14,AK Viking
+DM Ungdom 2014,2014-04-26,female -53kg,Nanna Filippa Habekost Berny,51.4,40.0,-43.0,43.0,52.0,55.0,-58.0,43.0,55.0,98.0,14,Forum
+DM Ungdom 2014,2014-04-26,female -58kg,Victoria Obel Rosendahl,57.8,-52.0,52.0,-55.0,55.0,58.0,-61.0,52.0,58.0,110.0,17,AK Viking
+DM Ungdom 2014,2014-04-26,female -63kg,Jessie Sarah Larsen,60.7,53.0,56.0,59.0,68.0,71.0,74.0,59.0,74.0,133.0,15,Ålholm IF

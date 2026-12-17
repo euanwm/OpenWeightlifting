@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC 2024 senior,2024-01-20,male,Thomas Strøier,89.0,120.0,130.0,-140.0,135.0,-153.0,153.0,130.0,153.0,283.0,27,IK 99
+CWC 2024 senior,2024-01-20,male,Rasmus Knudsen,87.5,-125.0,125.0,-130.0,155.0,-159.0,-159.0,125.0,155.0,280.0,26,AK Heros
+CWC 2024 senior,2024-01-20,male,Theo Morris,86.4,115.0,120.0,125.0,138.0,143.0,-150.0,125.0,143.0,268.0,22,SA1 WL
+CWC 2024 senior,2024-01-20,male,Marcus Traber,80.8,-105.0,105.0,110.0,135.0,145.0,-151.0,110.0,145.0,255.0,22,VK Esbern Snare
+CWC 2024 senior,2024-01-20,male,Louis Strøier,85.9,112.0,115.0,117.0,138.0,-143.0,-143.0,117.0,138.0,255.0,29,Alfa Omega
+CWC 2024 senior,2024-01-20,male,Mathias Kjeldsen,90.5,107.0,-112.0,112.0,132.0,137.0,-140.0,112.0,137.0,249.0,31,Bagsværd VK
+CWC 2024 senior,2024-01-20,male,David Marquis,97.0,-115.0,115.0,-118.0,-136.0,137.0,-141.0,115.0,137.0,252.0,31,Capital strength
+CWC 2024 senior,2024-01-20,male,Waqas Farooqui,84.3,93.0,97.0,101.0,122.0,127.0,-130.0,101.0,127.0,228.0,34,Bagsværd VK
+CWC 2024 senior,2024-01-20,male,Tommy Molter Thiesen,81.0,-95.0,98.0,102.0,115.0,120.0,-125.0,102.0,120.0,222.0,27,Bagsværd VK
+CWC 2024 senior,2024-01-20,male,Owen McDonnell,81.1,90.0,93.0,95.0,-122.0,123.0,-127.0,95.0,123.0,218.0,27,Capital strength
+CWC 2024 senior,2024-01-20,male,Lucas Versluis,71.0,87.0,-91.0,91.0,104.0,110.0,-115.0,91.0,110.0,201.0,22,Sportshøjskolen
+CWC 2024 senior,2024-01-20,male,Tomás Broe-Brady,96.2,103.0,-107.0,-107.0,128.0,133.0,-136.0,103.0,133.0,236.0,23,Capital strength
+CWC 2024 senior,2024-01-20,male,Valdemar Faurholt,87.8,94.0,98.0,-102.0,110.0,116.0,120.0,98.0,120.0,218.0,20,Ålholm IF
+CWC 2024 senior,2024-01-20,male,Jesper Nordentoft Jespersen,65.7,-77.0,-79.0,79.0,95.0,100.0,103.0,79.0,103.0,182.0,36,AK Jyden
+CWC 2024 senior,2024-01-20,male,Gustav Bendix Beiter,108.1,97.0,102.0,-106.0,115.0,120.0,-126.0,102.0,120.0,222.0,20,IK 99
+CWC 2024 senior,2024-01-20,male,Emil Grønvald Horstmann,89.0,78.0,81.0,-85.0,98.0,-102.0,-104.0,81.0,98.0,179.0,24,AK Thor
+CWC 2024 senior,2024-01-20,male,Olly Dodds,94.7,-116.0,-116.0,-116.0,136.0,-140.0,140.0,0.0,140.0,0.0,23,SA1 WL
+CWC 2024 senior,2024-01-20,female,Julie Kissow,68.55,-78.0,-78.0,78.0,-99.0,100.0,107.0,78.0,107.0,185.0,29,Alfa Omega
+CWC 2024 senior,2024-01-20,female,Roberta Tabone,70.65,81.0,83.0,85.0,101.0,103.0,-107.0,85.0,103.0,188.0,29,Capital strength
+CWC 2024 senior,2024-01-20,female,Mille Celina Søgaard,59.65,70.0,73.0,-76.0,90.0,93.0,95.0,73.0,95.0,168.0,29,IK 99
+CWC 2024 senior,2024-01-20,female,Mette Fasmila Pedersen,73.95,79.0,82.0,-85.0,96.0,99.0,-101.0,82.0,99.0,181.0,30,IK 99
+CWC 2024 senior,2024-01-20,female,Line Burmølle Knudsen,58.35,68.0,-70.0,-72.0,85.0,89.0,-92.0,68.0,89.0,157.0,27,AK Jyden
+CWC 2024 senior,2024-01-20,female,Maja Feil,75.65,78.0,81.0,-84.0,-98.0,98.0,-101.0,81.0,98.0,179.0,23,IK 99
+CWC 2024 senior,2024-01-20,female,Etna Jøker Dohn,58.65,60.0,63.0,65.0,84.0,-88.0,88.0,65.0,88.0,153.0,22,Sportshøjskolen
+CWC 2024 senior,2024-01-20,female,Kiki Andersen,63.65,65.0,69.0,72.0,80.0,-83.0,-83.0,72.0,80.0,152.0,30,IK 99
+CWC 2024 senior,2024-01-20,female,Aoife O’Moore,76.65,-68.0,-68.0,68.0,-97.0,-98.0,98.0,68.0,98.0,166.0,21,Capital strength
+CWC 2024 senior,2024-01-20,female,Clara Jarl Emborg,76.55,70.0,-74.0,75.0,88.0,-91.0,-91.0,75.0,88.0,163.0,26,IK 99
+CWC 2024 senior,2024-01-20,female,Caroline Rinfeldt,67.15,58.0,61.0,-65.0,81.0,85.0,90.0,61.0,90.0,151.0,27,IK 99
+CWC 2024 senior,2024-01-20,female,Isla Hoe,63.95,67.0,-69.0,-70.0,79.0,-81.0,-82.0,67.0,79.0,146.0,29,Capital strength
+CWC 2024 senior,2024-01-20,female,Sorcha Broe-Brady,70.05,63.0,67.0,69.0,77.0,80.0,83.0,69.0,83.0,152.0,20,Capital strength
+CWC 2024 senior,2024-01-20,female,Signe Ravnholt Gram,60.25,56.0,59.0,62.0,72.0,75.0,77.0,62.0,77.0,139.0,22,Sportshøjskolen
+CWC 2024 senior,2024-01-20,female,Sofie Seiersen,70.25,66.0,-69.0,-70.0,86.0,-89.0,-89.0,66.0,86.0,152.0,28,Alfa Omega
+CWC 2024 senior,2024-01-20,female,Kirstine Mose Schade,72.15,60.0,63.0,-66.0,-80.0,80.0,83.0,63.0,83.0,146.0,29,AK Thor
+CWC 2024 senior,2024-01-20,female,Elisa Lif Ingvarsdóttir,68.95,53.0,56.0,59.0,74.0,77.0,-80.0,59.0,77.0,136.0,29,AK Thor
+CWC 2024 senior,2024-01-20,female,Astrid Nielsen,74.25,55.0,58.0,-60.0,69.0,72.0,-75.0,58.0,72.0,130.0,25,IK 99

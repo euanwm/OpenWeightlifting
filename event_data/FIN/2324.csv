@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (KiurU),2023-06-10,female 76,Hankimo Katariina,73.15,51.0,0,0,62.0,0,0,51.0,62.0,113.0,40,KelVi,pk
+Piirikunnallinen kilpailu (KiurU),2023-06-10,female 81,Siiskonen Hanna,76.13,48.0,0,0,64.0,0,0,48.0,64.0,112.0,45,KiurU,pk
+Piirikunnallinen kilpailu (KiurU),2023-06-10,male 73,Tauriainen Eetu,70.76,65.0,0,0,90.0,0,0,65.0,90.0,155.0,19,KiurU,jv
+Piirikunnallinen kilpailu (KiurU),2023-06-10,male 81,Tikkanen Kalevi,77.88,70.0,0,0,75.0,0,0,70.0,75.0,145.0,65,KiurU,pk

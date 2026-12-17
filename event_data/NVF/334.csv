@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Seriestevne,2023-06-21,female - Junior Kvinner,Anastasia Fløtten,81,25,28,30,40,43,45,30,45,75
-Nidelv IL Seriestevne,2023-06-21,female - Senior Kvinner,Ida Regine Thorstensen,81,62,66,70,78,82,86,70,86,156
-Nidelv IL Seriestevne,2023-06-21,female - Senior Kvinner,Lovisa Hansen Dadadottir,87,20,23,25,40,43,45,25,45,70
-Nidelv IL Seriestevne,2023-06-21,male - Ungdom Menn,Sondre Fredriksen,81,50,-52,-52,63,65,68,50,68,118
-Nidelv IL Seriestevne,2023-06-21,male - Veteran Menn over 45,Steinar Wedø,89,-50,-55,55,60,65,-70,55,65,120
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Seriestevne,2023-06-21,female - Junior Kvinner 81kg,Anastasia Fløtten,0,25,28,30,40,43,45,30,45,75,0,Nidelv IL,Junior Kvinner,Tempebanen
+Nidelv IL Seriestevne,2023-06-21,female - Senior Kvinner 81kg,Ida Regine Thorstensen,0,62,66,70,78,82,86,70,86,156,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Seriestevne,2023-06-21,female - Senior Kvinner 87kg,Lovisa Hansen Dadadottir,0,20,23,25,40,43,45,25,45,70,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Seriestevne,2023-06-21,male - Veteran Menn over 45 89kg,Steinar Wedø,0,-50,-55,55,60,65,-70,55,65,120,0,Nidelv IL,Veteran Menn over 45,Tempebanen
+Nidelv IL Seriestevne,2023-06-21,male - Ungdom Menn 81kg,Sondre Fredriksen,0,50,-52,-52,63,65,68,50,68,118,0,Nidelv IL,Ungdom Menn,Tempebanen

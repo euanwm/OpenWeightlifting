@@ -1,0 +1,65 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Øst senior 2018,2018-11-17,male -73kg,Esben Helmø-Larsen,69.4,90.0,94.0,97.0,108.0,115.0,119.0,97.0,119.0,216.0,15,Bagsværd VK
+Øst senior 2018,2018-11-17,male -73kg,Asdet Langthong,71.5,68.0,-73.0,-73.0,80.0,85.0,90.0,68.0,90.0,158.0,27,AK Gotha
+Øst senior 2018,2018-11-17,male -81kg,Sebastian Robert Skærlund,81.0,110.0,115.0,-120.0,140.0,148.0,152.0,115.0,152.0,267.0,23,AK Atlas
+Øst senior 2018,2018-11-17,male -81kg,Mike Bjerregaard,79.8,115.0,120.0,125.0,130.0,137.0,141.0,125.0,141.0,266.0,26,Klub 100
+Øst senior 2018,2018-11-17,male -81kg,David Havmand,75.2,90.0,95.0,-100.0,110.0,117.0,-125.0,95.0,117.0,212.0,34,IK 99
+Øst senior 2018,2018-11-17,male -81kg,Lasse Donsbjerg,79.6,-70.0,70.0,-76.0,90.0,95.0,100.0,70.0,100.0,170.0,27,AK Thor
+Øst senior 2018,2018-11-17,male -81kg,Erling Johansen,81.0,-60.0,60.0,65.0,75.0,-80.0,80.0,65.0,80.0,145.0,74,HG Vægtløftning/Styrkeløft
+Øst senior 2018,2018-11-17,male -81kg,Henrik Høst,80.5,58.0,61.0,63.0,67.0,70.0,73.0,63.0,73.0,136.0,57,Ålholm IF
+Øst senior 2018,2018-11-17,male -81kg,Erik Lennett,76.0,50.0,55.0,58.0,70.0,75.0,77.0,58.0,77.0,135.0,69,Ringsted IF
+Øst senior 2018,2018-11-17,male -81kg,Mads Tarp,79.9,-90.0,-93.0,-93.0,105.0,-109.0,-109.0,0.0,105.0,0.0,34,Ålholm IF
+Øst senior 2018,2018-11-17,male -89kg,Nikolaj Vincentzen,88.7,113.0,117.0,121.0,138.0,143.0,-148.0,121.0,143.0,264.0,28,Ålholm IF
+Øst senior 2018,2018-11-17,male -89kg,Sebastian Agersø,86.1,100.0,-108.0,108.0,122.0,130.0,133.0,108.0,133.0,241.0,21,Bagsværd VK
+Øst senior 2018,2018-11-17,male -89kg,Anton Falch Rønager,85.5,100.0,105.0,-110.0,120.0,125.0,130.0,105.0,130.0,235.0,28,Klub 100
+Øst senior 2018,2018-11-17,male -89kg,Peter Lynge,87.2,102.0,107.0,110.0,125.0,-130.0,-130.0,110.0,125.0,235.0,26,Klub 100
+Øst senior 2018,2018-11-17,male -89kg,Mathias Fosbo,83.3,-81.0,81.0,85.0,101.0,105.0,-111.0,85.0,105.0,190.0,25,IK 99
+Øst senior 2018,2018-11-17,male -89kg,Christian Gjermstad,82.9,70.0,73.0,-75.0,83.0,87.0,90.0,73.0,90.0,163.0,35,AK Viking
+Øst senior 2018,2018-11-17,male -89kg,Timur Muratov,84.0,65.0,-70.0,-73.0,85.0,88.0,-91.0,65.0,88.0,153.0,43,Ålholm IF
+Øst senior 2018,2018-11-17,male -96kg,Jeppe Nørgaard,95.3,128.0,133.0,138.0,160.0,165.0,-170.0,138.0,165.0,303.0,30,AK Thor
+Øst senior 2018,2018-11-17,male -96kg,Ole Lykke Thomsen,95.0,120.0,125.0,129.0,160.0,165.0,-170.0,129.0,165.0,294.0,21,Bagsværd VK
+Øst senior 2018,2018-11-17,male -96kg,Alexander Andersen,90.2,95.0,100.0,-103.0,112.0,118.0,-125.0,100.0,118.0,218.0,25,Bagsværd VK
+Øst senior 2018,2018-11-17,male -96kg,Ditlev Rønn,95.2,-86.0,89.0,-93.0,112.0,116.0,120.0,89.0,120.0,209.0,26,Athlete Nation
+Øst senior 2018,2018-11-17,male -96kg,Jeff Henriksen,92.4,88.0,-92.0,-92.0,-110.0,110.0,-0.0,88.0,110.0,198.0,43,AK Thor
+Øst senior 2018,2018-11-17,male -96kg,Peter Sander Jensen,92.5,60.0,-65.0,-67.0,70.0,75.0,80.0,60.0,80.0,140.0,45,Ålholm IF
+Øst senior 2018,2018-11-17,male -102kg,Mathias Constantin Lindhardt,99.0,122.0,-127.0,-128.0,141.0,-146.0,146.0,122.0,146.0,268.0,24,AK Atlas
+Øst senior 2018,2018-11-17,male -102kg,Jonathan Manfeld Groves,99.9,113.0,117.0,-120.0,-135.0,135.0,-141.0,117.0,135.0,252.0,25,Bagsværd VK
+Øst senior 2018,2018-11-17,male -102kg,Gustav Jørgensen,96.1,105.0,-110.0,110.0,120.0,125.0,130.0,110.0,130.0,240.0,21,Bagsværd VK
+Øst senior 2018,2018-11-17,male -102kg,Thomas Prehn,100.9,75.0,-79.0,80.0,-95.0,-95.0,95.0,80.0,95.0,175.0,44,IK 99
+Øst senior 2018,2018-11-17,male -109kg,Mikkel Andersen,108.9,147.0,152.0,-155.0,181.0,-185.0,-185.0,152.0,181.0,333.0,29,AK Viking
+Øst senior 2018,2018-11-17,male -109kg,Mathias Nancke Nilsson,102.9,118.0,-122.0,-122.0,145.0,150.0,-155.0,118.0,150.0,268.0,25,AK Viking
+Øst senior 2018,2018-11-17,male +109kg,Elias Meskouk Mathiesen,148.5,120.0,130.0,-135.0,140.0,-155.0,-160.0,130.0,140.0,270.0,29,Bagsværd VK
+Øst senior 2018,2018-11-17,male +109kg,Lasse Aagaard Petersen,113.7,97.0,101.0,-104.0,117.0,122.0,-127.0,101.0,122.0,223.0,25,AK Thor
+Øst senior 2018,2018-11-17,female -55kg,Tina Himmelstrup Jensen,54.3,49.0,-52.0,52.0,62.0,65.0,68.0,52.0,68.0,120.0,35,IK 99
+Øst senior 2018,2018-11-17,female -59kg,Siff Wibling,56.8,60.0,63.0,65.0,70.0,73.0,-76.0,65.0,73.0,138.0,15,AK Viking
+Øst senior 2018,2018-11-17,female -59kg,Katia Thanild,58.1,53.0,56.0,59.0,73.0,77.0,-80.0,59.0,77.0,136.0,26,IK 99
+Øst senior 2018,2018-11-17,female -64kg,Amanda Novakowska Poulsen,62.7,78.0,81.0,-84.0,100.0,-104.0,-104.0,81.0,100.0,181.0,25,AK Atlas
+Øst senior 2018,2018-11-17,female -64kg,Mille Celina Søgaard,60.8,68.0,71.0,74.0,88.0,92.0,95.0,74.0,95.0,169.0,24,IK 99
+Øst senior 2018,2018-11-17,female -64kg,Anna Barta,63.9,50.0,54.0,57.0,77.0,80.0,85.0,57.0,85.0,142.0,21,IK 99
+Øst senior 2018,2018-11-17,female -64kg,Mette Brynjolf Jepsen,63.5,55.0,59.0,63.0,73.0,78.0,-81.0,63.0,78.0,141.0,48,Bagsværd VK
+Øst senior 2018,2018-11-17,female -64kg,Helena Isabell Zoffmann Rønnebæk,61.7,46.0,49.0,52.0,70.0,75.0,81.0,52.0,81.0,133.0,22,Bagsværd VK
+Øst senior 2018,2018-11-17,female -64kg,Jasmin Agertoft,61.5,51.0,55.0,59.0,65.0,70.0,73.0,59.0,73.0,132.0,17,Bagsværd VK
+Øst senior 2018,2018-11-17,female -64kg,Emilia Wodzka,62.4,50.0,54.0,58.0,65.0,-68.0,-68.0,58.0,65.0,123.0,24,Bagsværd VK
+Øst senior 2018,2018-11-17,female -64kg,Daniela Nicole Sørensen,63.1,50.0,-55.0,-55.0,60.0,65.0,70.0,50.0,70.0,120.0,26,IK 99
+Øst senior 2018,2018-11-17,female -64kg,Christel Hansen,62.9,50.0,52.0,-55.0,65.0,-70.0,-70.0,52.0,65.0,117.0,28,Klub 100
+Øst senior 2018,2018-11-17,female -64kg,Janany Jeyasingam,62.8,46.0,49.0,-52.0,64.0,-67.0,-68.0,49.0,64.0,113.0,32,AK Gotha
+Øst senior 2018,2018-11-17,female -64kg,Sofie Ankerstjerne,63.9,46.0,49.0,-51.0,58.0,61.0,64.0,49.0,64.0,113.0,22,AK Gotha
+Øst senior 2018,2018-11-17,female -64kg,Vibeke Kriegbaum,62.9,44.0,-47.0,47.0,57.0,62.0,-66.0,47.0,62.0,109.0,50,IK 99
+Øst senior 2018,2018-11-17,female -64kg,Amanda Obel Rosendahl,62.5,38.0,40.0,-41.0,50.0,53.0,55.0,40.0,55.0,95.0,56,AK Viking
+Øst senior 2018,2018-11-17,female -71kg,Mette Fasmila Pedersen,70.2,-77.0,78.0,82.0,93.0,98.0,-100.0,82.0,98.0,180.0,25,Bagsværd VK
+Øst senior 2018,2018-11-17,female -71kg,Pernille Kold Munch,70.0,69.0,72.0,75.0,85.0,88.0,-92.0,75.0,88.0,163.0,28,Athlete Nation
+Øst senior 2018,2018-11-17,female -71kg,Freja Obel Rosendahl,67.6,70.0,73.0,76.0,75.0,78.0,-0.0,76.0,78.0,154.0,19,AK Viking
+Øst senior 2018,2018-11-17,female -71kg,Maiken Buch Christensen,70.6,52.0,56.0,59.0,65.0,70.0,73.0,59.0,73.0,132.0,20,IK 99
+Øst senior 2018,2018-11-17,female -71kg,Amanda Drisgaard Hansen,67.9,50.0,-53.0,53.0,70.0,74.0,-78.0,53.0,74.0,127.0,30,IK 99
+Øst senior 2018,2018-11-17,female -71kg,Kristina Hauge Smith Hansen,64.9,49.0,52.0,-55.0,65.0,70.0,-72.0,52.0,70.0,122.0,40,IK 99
+Øst senior 2018,2018-11-17,female -71kg,Louise Merwald Poulsen,65.3,50.0,53.0,56.0,60.0,64.0,-68.0,56.0,64.0,120.0,34,IK 99
+Øst senior 2018,2018-11-17,female -71kg,Laura Muratov,68.7,-38.0,41.0,43.0,50.0,54.0,-57.0,43.0,54.0,97.0,40,Ålholm IF
+Øst senior 2018,2018-11-17,female -71kg,Rikke Koreska Andersen,66.2,58.0,61.0,63.0,-71.0,-73.0,-73.0,63.0,0.0,0.0,26,AK Viking
+Øst senior 2018,2018-11-17,female -76kg,Anna Kristina Niclasen,71.1,-66.0,66.0,-69.0,85.0,89.0,-92.0,66.0,89.0,155.0,31,AK Gotha
+Øst senior 2018,2018-11-17,female -76kg,Sofie Jensen,72.0,58.0,61.0,64.0,68.0,72.0,76.0,64.0,76.0,140.0,26,Bagsværd VK
+Øst senior 2018,2018-11-17,female -76kg,Jórunn Debess,71.6,-53.0,53.0,-56.0,70.0,73.0,-75.0,53.0,73.0,126.0,25,AK Viking
+Øst senior 2018,2018-11-17,female -76kg,Tine Rindholm,72.7,48.0,51.0,-54.0,67.0,71.0,74.0,51.0,74.0,125.0,40,IK 99
+Øst senior 2018,2018-11-17,female -76kg,Kira Gall Henriksen,73.3,36.0,39.0,-41.0,50.0,53.0,55.0,39.0,55.0,94.0,48,AK Viking
+Øst senior 2018,2018-11-17,female -81kg,Sofie Storm,77.4,-55.0,58.0,-62.0,80.0,86.0,90.0,58.0,90.0,148.0,21,Klub 100
+Øst senior 2018,2018-11-17,female -87kg,Emma Sofie V Karlsen,83.2,65.0,68.0,71.0,80.0,84.0,88.0,71.0,88.0,159.0,21,AK Atlas
+Øst senior 2018,2018-11-17,female +87kg,Anette Maria Christensen,91.5,-72.0,72.0,-75.0,91.0,-94.0,-94.0,72.0,91.0,163.0,34,Bagsværd VK

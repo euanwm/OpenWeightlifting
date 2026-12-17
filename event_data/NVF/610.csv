@@ -1,10 +1,15 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn,Emil Røvik,55,27,30,-32,29,32,34,30,34,64
-Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn,Henrik Eskerod,67,25,28,30,29,33,35,30,35,65
-Hitra VK Seriestevne,2024-03-20,male - Veteran Menn over 55,Jøran Herfjord,109,97,101,-105,115,120,-123,101,120,221
-Hitra VK Seriestevne,2024-03-20,male - Veteran Menn over 45,Kenneth Kaald Jørgensen,96,55,60,66,70,75,80,66,80,146
-Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn,Martin Christoffer Nordgård,67,28,31,34,34,-38,40,34,40,74
-Hitra VK Seriestevne,2024-03-20,male - Veteran Menn over 45,Martin Hatle,81,59,63,65,70,74,76,65,76,141
-Hitra VK Seriestevne,2024-03-20,female - Ungdom Kvinner,Natali Siska,45,15,18,-19,20,24,26,18,26,44
-Hitra VK Seriestevne,2024-03-20,female - Ungdom Kvinner,Solveig Olsen,45,-20,21,23,25,28,30,23,30,53
-Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn,Teo Mork,96,100,105,110,115,120,0,110,120,230
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn 67kg,Henrik Eskerod,0,25,28,30,29,33,35,30,35,65,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,97,101,-105,115,120,-123,101,120,221,0,Hitra VK,Veteran Menn over 55,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,55,60,66,70,75,80,66,80,146,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn 67kg,Martin Christoffer Nordgård,0,28,31,34,34,-38,40,34,40,74,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-03-20,female - Ungdom Kvinner 45kg,Natali Siska,0,15,18,-19,20,24,26,18,26,44,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2024-03-20,female - Ungdom Kvinner 45kg,Solveig Olsen,0,-20,21,23,25,28,30,23,30,53,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn 96kg,Teo Mork,0,100,105,110,115,120,0,110,120,230,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Veteran Menn over 45 81kg,Martin Hatle,0,59,63,65,70,74,76,65,76,141,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn 55kg,Emil Røvik,0,27,30,-32,29,32,34,30,34,64,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn 61kg,Anders Lysø Sletvold,0,46,-48,48,60,-63,63,48,63,111,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-03-20,female - Senior Kvinner 71kg,Julia Jordanger Loen,0,76,80,83,96,100,104,83,104,187,0,Breimsbygda IL,Senior Kvinner,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Senior Menn 89kg,Remy Heggvik Aune,0,108,112,115,140,145,148,115,148,263,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Ungdom Menn 67kg,Tomack Sand,0,-76,-76,-76,92,96,100,0.0,100,0.0,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2024-03-20,male - Senior Menn 81kg,Marius Haranes,0,85,90,-95,100,105,110,90,110,200,0,Hitra VK,Senior Menn,Sandstad

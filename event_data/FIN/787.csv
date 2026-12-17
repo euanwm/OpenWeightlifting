@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansallinen kilpailu,2017-05-20,female 58,Similä Elina,58.0,55.0,0,0,78.0,0,0,55.0,78.0,133.0,30,TAK,ks
+Kansallinen kilpailu,2017-05-20,female 58,Keskitalo Asta,56.7,50.0,0,0,64.0,0,0,50.0,64.0,114.0,32,TAK,ks
+Kansallinen kilpailu,2017-05-20,female 63,Parjanen Tytti,61.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,32,PuKa,ks
+Kansallinen kilpailu,2017-05-20,female 69,Nurmi Nelli,68.1,75.0,0,0,92.0,0,0,75.0,92.0,167.0,24,TAK,ks
+Kansallinen kilpailu,2017-05-20,female 69,Tuovinen Jasmin,68.1,71.0,0,0,88.0,0,0,71.0,88.0,159.0,22,TAK,ks
+Kansallinen kilpailu,2017-05-20,female 69,Hallikainen Vilma,65.5,59.0,0,0,81.0,0,0,59.0,81.0,140.0,24,TAK,ks
+Kansallinen kilpailu,2017-05-20,female 69,Sjögren Noora,67.9,61.0,0,0,75.0,0,0,61.0,75.0,136.0,26,TAK,ks
+Kansallinen kilpailu,2017-05-20,female 90,Ahonen Roosa,78.0,74.0,0,0,90.0,0,0,74.0,90.0,164.0,26,TAK,jv
+Kansallinen kilpailu,2017-05-20,male 69,Seppälä Antti,68.3,85.0,0,0,110.0,0,0,85.0,110.0,195.0,35,Bodonos,ks
+Kansallinen kilpailu,2017-05-20,male 77,Ossi Veeti,75.0,86.0,0,0,116.0,0,0,86.0,116.0,202.0,19,TAK,ks
+Kansallinen kilpailu,2017-05-20,male 77,Vainio Akseli,70.5,78.0,0,0,100.0,0,0,78.0,100.0,178.0,21,TAK,ks
+Kansallinen kilpailu,2017-05-20,male 85,Koskimäki Kalle,83.0,114.0,0,0,140.0,0,0,114.0,140.0,254.0,25,TAK,ks
+Kansallinen kilpailu,2017-05-20,male 85,Svartberg Oliver,84.7,87.0,0,0,108.0,0,0,87.0,108.0,195.0,18,TAK,ks
+Kansallinen kilpailu,2017-05-20,male 85,Parkkali Konsta,84.95,105.0,0,0,0.0,0,0,105.0,0.0,0.0,18,TAK,ks
+Kansallinen kilpailu,2017-05-20,male 105,Kinnunen Matias,100.75,100.0,0,0,125.0,0,0,100.0,125.0,225.0,25,TAK,ks

@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Jesper Jørgensen,83.0,125.0,0.0,0.0,150.0,0.0,0.0,125.0,150.0,275.0,22,AK Jyden
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Jimmi Foldberg,81.0,125.0,0.0,0.0,135.0,0.0,0.0,125.0,135.0,260.0,34,AK Jyden
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Dennis Thomsen,75.0,105.0,0.0,0.0,120.0,0.0,0.0,105.0,120.0,225.0,24,AK Jyden
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Jan Severinsen,85.0,107.5,0.0,0.0,127.5,0.0,0.0,107.5,127.5,235.0,19,AK Frem
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Stefan Borup,67.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,18,AK Jyden
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Asbjørn Sander Ettrup,73.0,80.0,0.0,0.0,92.5,0.0,0.0,80.0,92.5,172.5,15,AK Jyden
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Kasper Andreasen,57.0,57.5,0.0,0.0,70.0,0.0,0.0,57.5,70.0,127.5,17,AK Jyden
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Roy Kerol,67.0,60.0,0.0,0.0,65.0,0.0,0.0,60.0,65.0,125.0,68,AK Jyden
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Thomas Toftdal,82.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,16,AK Frem
+SOMMERSTÆVNE JYDEN,1999-07-03,male,Kenneth Mogensen,42.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,13,KLOKKERHOLM IF
+SOMMERSTÆVNE JYDEN,1999-07-03,female,Lisbeth Østergaard,52.0,62.5,0.0,0.0,75.0,0.0,0.0,62.5,75.0,137.5,25,AK Jyden
+SOMMERSTÆVNE JYDEN,1999-07-03,female,Tina Beiter,69.0,65.0,0.0,0.0,95.0,0.0,0.0,65.0,95.0,160.0,30,IK 99
+SOMMERSTÆVNE JYDEN,1999-07-03,female,Mette Brynjolf Jepsen,64.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,29,IK 99
+SOMMERSTÆVNE JYDEN,1999-07-03,female,Rikke Moosdorf,60.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,34,AK Jyden

@@ -1,0 +1,55 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 Stockholm 2025,2025-02-22,male -61kg,Casey CLAASEN,59.7,-81.0,-81.0,81.0,105.0,-108.0,-108.0,81.0,105.0,186.0,35,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,male -67kg,Jesper ERIKSSON,66.4,84.0,-87.0,87.0,108.0,-113.0,-113.0,87.0,108.0,195.0,35,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,male -73kg,Olof SVENSSON,71.8,-80.0,80.0,86.0,101.0,110.0,-114.0,86.0,110.0,196.0,40,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,male -81kg,Emil JOHANSSON,78.5,108.0,-112.0,-114.0,137.0,142.0,-145.0,108.0,142.0,250.0,29,Become an Athlete SS
+Serie 2 Stockholm 2025,2025-02-22,male -81kg,Vilgot LUTZ,75.9,104.0,110.0,-115.0,128.0,135.0,138.0,110.0,138.0,248.0,19,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,male -81kg,Christoffer ÅKERSTRÖM,78.7,100.0,105.0,-110.0,-125.0,125.0,130.0,105.0,130.0,235.0,26,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,male -81kg,Ruben STÅLNACKE,79.8,-84.0,90.0,93.0,110.0,120.0,122.0,93.0,122.0,215.0,19,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,male -81kg,Elias BERGSTRÖM PERSSON,76.7,-75.0,75.0,78.0,-93.0,93.0,102.0,78.0,102.0,180.0,26,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,male -81kg,Gustav LARSSON,73.1,60.0,65.0,-70.0,78.0,-81.0,82.0,65.0,82.0,147.0,29,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,male -81kg,August JÖNSSON,77.5,55.0,58.0,60.0,75.0,-80.0,80.0,60.0,80.0,140.0,28,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,male -81kg,Johan BERG,74.4,55.0,58.0,62.0,-70.0,-70.0,-70.0,62.0,0.0,0.0,45,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,male -89kg,Albert KLEIN,83.8,115.0,118.0,120.0,135.0,140.0,-145.0,120.0,140.0,260.0,27,Become an Athlete SS
+Serie 2 Stockholm 2025,2025-02-22,male -89kg,Jozef MIHOK,86.5,95.0,103.0,-110.0,120.0,128.0,134.0,103.0,134.0,237.0,31,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,male -89kg,Johan ENGBERG,84.3,65.0,70.0,73.0,90.0,93.0,95.0,73.0,95.0,168.0,50,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,male -89kg,Daniel ENGMAN,84.3,60.0,66.0,-70.0,80.0,-85.0,85.0,66.0,85.0,151.0,42,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,male -96kg,Adam MOHAMMADI,94.4,103.0,107.0,0.0,-125.0,130.0,134.0,107.0,134.0,241.0,44,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,male -96kg,Jordi RIERA AYALA,89.8,-73.0,75.0,80.0,93.0,100.0,110.0,80.0,110.0,190.0,33,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,male -102kg,Henrik DAGMALM,98.2,73.0,77.0,81.0,95.0,98.0,102.0,81.0,102.0,183.0,50,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,male -109kg,Edvin PERNÄNG THORMODSEN,106.5,85.0,-89.0,89.0,112.0,-118.0,118.0,89.0,118.0,207.0,19,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,male -109kg,Johan ISRAELSSON,105.7,75.0,-80.0,-80.0,105.0,111.0,117.0,75.0,117.0,192.0,25,Become an Athlete SS
+Serie 2 Stockholm 2025,2025-02-22,male -109kg,Gustaf AHNE,105.1,-75.0,-75.0,75.0,95.0,100.0,-105.0,75.0,100.0,175.0,34,Become an Athlete SS
+Serie 2 Stockholm 2025,2025-02-22,male -109kg,Anton EKELUND,107.5,-62.0,63.0,-70.0,82.0,87.0,91.0,63.0,91.0,154.0,34,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -49  kg,Caroline LAGERBORG,46.7,48.0,-51.0,51.0,64.0,67.0,68.0,51.0,68.0,119.0,39,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,female -55kg,Olivia BJURLING,52.4,67.0,-71.0,-71.0,76.0,80.0,82.0,67.0,82.0,149.0,30,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -55kg,Izabella JENNEHOLM,53.8,55.0,-58.0,-58.0,65.0,-68.0,68.0,55.0,68.0,123.0,33,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,female -55kg,Jenny RUNDGREN,53.3,48.0,-50.0,-50.0,62.0,-65.0,-65.0,48.0,62.0,110.0,48,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,female -55kg,Elaine WANG,49.2,45.0,48.0,-50.0,55.0,58.0,60.0,48.0,60.0,108.0,28,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,female -55kg,Johanna ÖRBOM,50.9,43.0,45.0,47.0,55.0,58.0,-60.0,47.0,58.0,105.0,37,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,female -55kg,Nora MORÉN,50.5,35.0,38.0,40.0,37.0,41.0,-45.0,40.0,41.0,81.0,23,Become an Athlete SS
+Serie 2 Stockholm 2025,2025-02-22,female -59kg,Frida WESTEMAN,58.9,60.0,64.0,-66.0,72.0,76.0,-80.0,64.0,76.0,140.0,31,Become an Athlete SS
+Serie 2 Stockholm 2025,2025-02-22,female -59kg,Katharine VASQUEZ GOMEZ,57.8,-60.0,60.0,-63.0,-70.0,74.0,-78.0,60.0,74.0,134.0,38,Sigtuna AK
+Serie 2 Stockholm 2025,2025-02-22,female -59kg,Elin JUNSJÖ BJÄRKSTEDT,56.4,47.0,-49.0,50.0,55.0,58.0,60.0,50.0,60.0,110.0,47,Lagrets Lyftare AK
+Serie 2 Stockholm 2025,2025-02-22,female -64kg,Kitty THAI,61.8,66.0,-69.0,-71.0,87.0,-91.0,-91.0,66.0,87.0,153.0,26,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -64kg,Erin HENDRY,61.5,60.0,62.0,-64.0,83.0,85.0,-88.0,62.0,85.0,147.0,35,Spårvägens TLK
+Serie 2 Stockholm 2025,2025-02-22,female -64kg,Lina HAGMAN,60.5,52.0,56.0,63.0,65.0,70.0,75.0,63.0,75.0,138.0,44,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,female -64kg,Ronica MARKÉ,63.9,55.0,58.0,-60.0,-70.0,74.0,75.0,58.0,75.0,133.0,28,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,female -64kg,Anna IVARSON,61.1,48.0,51.0,54.0,67.0,71.0,-75.0,54.0,71.0,125.0,31,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,female -64kg,Ankita KANJILAL,59.7,-50.0,50.0,-54.0,-65.0,67.0,-71.0,50.0,67.0,117.0,30,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -64kg,Nora WESTBERG,60.7,40.0,42.0,-44.0,55.0,-58.0,-58.0,42.0,55.0,97.0,30,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -71kg,Sumeia ASSENAI,70.5,55.0,-58.0,58.0,67.0,70.0,73.0,58.0,73.0,131.0,35,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -71kg,Sara ELFSTRAND,67.2,-50.0,50.0,53.0,60.0,64.0,67.0,53.0,67.0,120.0,34,Lagrets Lyftare AK
+Serie 2 Stockholm 2025,2025-02-22,female -71kg,Martina SCHRIWER,67.7,46.0,50.0,52.0,62.0,-65.0,65.0,52.0,65.0,117.0,36,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,female -71kg,Iro CHRISTAKOPOULOU,66.9,42.0,45.0,48.0,-65.0,65.0,-70.0,48.0,65.0,113.0,30,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -71kg,Karin LIND,70.9,42.0,45.0,-48.0,-53.0,55.0,-58.0,45.0,55.0,100.0,26,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,female -71kg,Jenny ATMER,70.9,40.0,-42.0,42.0,54.0,57.0,-60.0,42.0,57.0,99.0,47,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,female -76kg,Kristin SÖDERBERG,72.8,63.0,66.0,68.0,89.0,92.0,97.0,68.0,97.0,165.0,32,Nordic AK
+Serie 2 Stockholm 2025,2025-02-22,female -76kg,Lise PEDERSEN,72.7,56.0,59.0,61.0,75.0,78.0,-81.0,61.0,78.0,139.0,45,Lagrets Lyftare AK
+Serie 2 Stockholm 2025,2025-02-22,female -76kg,Angelika PÄRLHAMN,72.7,55.0,-60.0,-60.0,65.0,70.0,74.0,55.0,74.0,129.0,30,Become an Athlete SS
+Serie 2 Stockholm 2025,2025-02-22,female -76kg,Helena SÄLLSTRÖM,75.6,38.0,40.0,-43.0,47.0,49.0,50.0,40.0,50.0,90.0,37,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -76kg,Anna HEDLUND,73.4,33.0,36.0,-39.0,47.0,49.0,51.0,36.0,51.0,87.0,38,Lagrets Lyftare AK
+Serie 2 Stockholm 2025,2025-02-22,female -81kg,Fanny SCHRIWER,76.4,47.0,50.0,-55.0,70.0,74.0,76.0,50.0,76.0,126.0,34,Hägerstens TK
+Serie 2 Stockholm 2025,2025-02-22,female -81kg,Fanny THOMSEN,79.5,-43.0,45.0,48.0,55.0,62.0,-68.0,48.0,62.0,110.0,40,Rosenlunds AF
+Serie 2 Stockholm 2025,2025-02-22,female -87kg,Selma GISLADOTTIR,84.3,70.0,73.0,76.0,90.0,93.0,96.0,76.0,96.0,172.0,25,Become an Athlete SS
+Serie 2 Stockholm 2025,2025-02-22,female +87kg,Amanda GUSTAVSSON,88.0,35.0,36.0,38.0,-45.0,-45.0,45.0,38.0,45.0,83.0,38,Lagrets Lyftare AK

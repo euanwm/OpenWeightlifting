@@ -1,14 +1,14 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Andreas Khoi,96,20,40,50,50,60,-72,50,60,110
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Emre Askim Pettersen,73,20,40,-45,45,-50,50,40,50,90
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Erling Jensen Lien,89,20,42,-45,48,55,60,42,60,102
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Imre Leirmo Steinvik,81,20,30,-40,40,45,-51,30,45,75
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Leon Hoff,49,20,-22,-22,25,27,30,20,30,50
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Lukas Emilian Sævre,61,20,30,0,31,35,-40,30,35,65
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Olav Refshus Leinum,67,20,30,36,35,40,-43,36,40,76
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Peder Brennholm,81,20,40,-45,45,52,56,40,56,96
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Petter Wist-Johansen,81,20,40,-45,45,52,-57,40,52,92
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Sebastian Halvorsen,61,20,30,40,40,45,50,40,50,90
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Silas Andre Forsmo,81,20,45,50,50,55,66,50,66,116
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Ulrik Kjendlie Uv,998,20,45,50,50,56,-68,50,56,106
-Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn,Øystein Jensen Lien,96,20,45,48,48,53,60,48,60,108
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 96kg,Andreas Khoi,0,20,40,50,50,60,-72,50,60,110,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 73kg,Emre Askim Pettersen,0,20,40,-45,45,-50,50,40,50,90,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 89kg,Erling Jensen Lien,0,20,42,-45,48,55,60,42,60,102,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 61kg,Lukas Emilian Sævre,0,20,30,0,31,35,-40,30,35,65,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 67kg,Olav Refshus Leinum,0,20,30,36,35,40,-43,36,40,76,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 61kg,Sebastian Halvorsen,0,20,30,40,40,45,50,40,50,90,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn +102kg,Ulrik Kjendlie Uv,0,20,45,50,50,56,-68,50,56,106,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 96kg,Øystein Jensen Lien,0,20,45,48,48,53,60,48,60,108,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 81kg,Imre Leirmo Steinvik,0,20,30,-40,40,45,-51,30,45,75,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 81kg,Peder Brennholm,0,20,40,-45,45,52,56,40,56,96,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 81kg,Petter Wist-Johansen,0,20,40,-45,45,52,-57,40,52,92,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 81kg,Silas Andre Forsmo,0,20,45,50,50,55,66,50,66,116,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-03-19,male - Ungdom Menn 49kg,Leon Hoff,0,20,-22,-22,25,27,30,20,30,50,0,Nidelv IL,Ungdom Menn,Tempebanen

@@ -1,0 +1,60 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 Stockholm 2025,2025-01-25,male -67kg,Emanuel PIERONG,67.0,83.0,-86.0,86.0,109.0,0.0,0.0,86.0,109.0,195.0,40,Sigtuna AK
+Serie 1 Stockholm 2025,2025-01-25,male -73kg,Mats ROUPÉ,70.0,66.0,-68.0,70.0,-86.0,88.0,90.0,70.0,90.0,160.0,50,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,male -73kg,Oliver VELLNER KRAFT,68.6,48.0,51.0,54.0,62.0,66.0,-68.0,54.0,66.0,120.0,13,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,male -81kg,Emil JOHANSSON,79.6,-111.0,111.0,-115.0,-139.0,140.0,-145.0,111.0,140.0,251.0,29,Become an Athlete SS
+Serie 1 Stockholm 2025,2025-01-25,male -81kg,Vilgot LUTZ,75.9,-103.0,103.0,111.0,-128.0,128.0,-135.0,111.0,128.0,239.0,19,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,male -81kg,Martin SVENSSON,77.3,80.0,85.0,88.0,100.0,105.0,110.0,88.0,110.0,198.0,32,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,male -81kg,Ruben STÅLNACKE,80.1,81.0,84.0,-86.0,105.0,113.0,-116.0,84.0,113.0,197.0,19,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,male -81kg,Olof SVENSSON,75.5,80.0,-85.0,85.0,102.0,110.0,112.0,85.0,112.0,197.0,40,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,male -81kg,Johan BERG,75.4,55.0,-58.0,58.0,60.0,67.0,70.0,58.0,70.0,128.0,45,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,male -81kg,Björn NILSSON,76.8,46.0,50.0,54.0,63.0,67.0,70.0,54.0,70.0,124.0,58,Väsby AK
+Serie 1 Stockholm 2025,2025-01-25,male -89kg,Jonas LINDGREN,88.8,75.0,-80.0,-81.0,90.0,95.0,-98.0,75.0,95.0,170.0,48,Nordic AK
+Serie 1 Stockholm 2025,2025-01-25,male -89kg,Tuomas PYHÄJÄRVI,83.4,66.0,71.0,76.0,-91.0,93.0,-96.0,76.0,93.0,169.0,50,Väsby AK
+Serie 1 Stockholm 2025,2025-01-25,male -89kg,Johan ENGBERG,82.3,-60.0,65.0,-70.0,80.0,85.0,90.0,65.0,90.0,155.0,50,Nordic AK
+Serie 1 Stockholm 2025,2025-01-25,male -89kg,Per FORSLUND,81.3,35.0,-38.0,0.0,40.0,-45.0,45.0,35.0,45.0,80.0,81,Väsby AK
+Serie 1 Stockholm 2025,2025-01-25,male -89kg,Daniel ENGMAN,82.7,50.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,42,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,male -96kg,Simon JUSTESEN,95.3,108.0,-112.0,112.0,130.0,135.0,-140.0,112.0,135.0,247.0,34,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,male -96kg,Samir UPPUGUNDURI,93.0,93.0,-97.0,97.0,112.0,117.0,120.0,97.0,120.0,217.0,32,Become an Athlete SS
+Serie 1 Stockholm 2025,2025-01-25,male -96kg,Niklas ZETTERVALL,93.6,83.0,88.0,92.0,110.0,115.0,-120.0,92.0,115.0,207.0,37,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,male -96kg,Karl ASP,90.6,-60.0,61.0,64.0,80.0,83.0,-86.0,64.0,83.0,147.0,53,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,male -102kg,Victor SUNDH,101.1,130.0,136.0,142.0,175.0,185.0,-195.0,142.0,185.0,327.0,21,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,male -102kg,William ROZENEK,96.9,112.0,-115.0,-117.0,-133.0,136.0,139.0,112.0,139.0,251.0,25,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,male -102kg,Lage VIKLUND,96.4,-105.0,105.0,110.0,125.0,-130.0,-135.0,110.0,125.0,235.0,21,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,male -102kg,Adam MOHAMMADI,96.3,102.0,106.0,0.0,123.0,128.0,0.0,106.0,128.0,234.0,44,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,male -109kg,Edvin PERNÄNG THORMODSEN,105.0,80.0,85.0,90.0,112.0,-116.0,-116.0,90.0,112.0,202.0,19,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,male -109kg,Anton EKELUND,108.2,62.0,-66.0,66.0,80.0,85.0,-90.0,66.0,85.0,151.0,34,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,male -109kg,Björn MORÉN,107.7,50.0,54.0,58.0,-65.0,65.0,69.0,58.0,69.0,127.0,42,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,female -49  kg,Caroline LAGERBORG,46.4,47.0,50.0,52.0,64.0,66.0,-68.0,52.0,66.0,118.0,39,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,female -49  kg,Elaine WANG,48.2,43.0,45.0,47.0,53.0,55.0,57.0,47.0,57.0,104.0,28,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,female -55kg,Olivia BJURLING,52.9,67.0,70.0,-73.0,80.0,-84.0,-84.0,70.0,80.0,150.0,30,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,female -55kg,Jenny RUNDGREN,53.2,-48.0,-48.0,48.0,60.0,64.0,-66.0,48.0,64.0,112.0,48,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,female -55kg,Nora MORÉN,50.9,-32.0,32.0,-35.0,35.0,38.0,41.0,32.0,41.0,73.0,23,Become an Athlete SS
+Serie 1 Stockholm 2025,2025-01-25,female -59kg,Nicole HARTWIG,58.3,62.0,66.0,-68.0,75.0,78.0,-81.0,66.0,78.0,144.0,31,Become an Athlete SS
+Serie 1 Stockholm 2025,2025-01-25,female -59kg,Katharine VASQUEZ GOMEZ,58.3,57.0,60.0,62.0,-66.0,66.0,72.0,62.0,72.0,134.0,38,Sigtuna AK
+Serie 1 Stockholm 2025,2025-01-25,female -59kg,Malin FAHLANDER,57.9,56.0,-58.0,-58.0,66.0,69.0,-72.0,56.0,69.0,125.0,36,Become an Athlete SS
+Serie 1 Stockholm 2025,2025-01-25,female -59kg,Malin JAKOBSSON,56.6,48.0,52.0,-56.0,60.0,63.0,-66.0,52.0,63.0,115.0,38,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,female -59kg,Elin JUNSJÖ BJÄRKSTEDT,56.9,47.0,49.0,-52.0,55.0,58.0,-61.0,49.0,58.0,107.0,47,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,female -59kg,Anna JONSSON,58.4,25.0,30.0,33.0,40.0,45.0,-48.0,33.0,45.0,78.0,49,Nordic AK
+Serie 1 Stockholm 2025,2025-01-25,female -64kg,Kitty THAI,62.0,63.0,66.0,-70.0,83.0,87.0,90.0,66.0,90.0,156.0,26,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,female -64kg,Emma WINELL,62.5,63.0,66.0,-69.0,80.0,84.0,-87.0,66.0,84.0,150.0,29,Become an Athlete SS
+Serie 1 Stockholm 2025,2025-01-25,female -64kg,Lina HAGMAN,60.8,40.0,45.0,55.0,55.0,61.0,70.0,55.0,70.0,125.0,44,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,female -64kg,Florence BJURLING,61.7,40.0,44.0,-48.0,50.0,55.0,57.0,44.0,57.0,101.0,27,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,female -71kg,Emma BAUGHMAN,70.7,75.0,78.0,84.0,85.0,90.0,95.0,84.0,95.0,179.0,22,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,female -71kg,Sara LUNDBERG,64.6,65.0,67.0,-71.0,80.0,82.0,83.0,67.0,83.0,150.0,38,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,female -71kg,Ronica MARKÉ,67.6,54.0,57.0,-59.0,67.0,72.0,-75.0,57.0,72.0,129.0,28,Nordic AK
+Serie 1 Stockholm 2025,2025-01-25,female -71kg,Sara ELFSTRAND,66.7,-52.0,53.0,-57.0,-65.0,67.0,70.0,53.0,70.0,123.0,34,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,female -71kg,Martina SCHRIWER,68.5,40.0,44.0,47.0,53.0,57.0,61.0,47.0,61.0,108.0,36,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,female -71kg,Greta MONTÉN,70.2,36.0,39.0,-41.0,45.0,48.0,50.0,39.0,50.0,89.0,30,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,female -76kg,Mikaela PERSSON SILFVERBRAND,75.3,59.0,63.0,67.0,79.0,86.0,91.0,67.0,91.0,158.0,33,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,female -76kg,Angelika PÄRLHAMN,72.5,57.0,-61.0,-61.0,-71.0,-71.0,71.0,57.0,71.0,128.0,30,Become an Athlete SS
+Serie 1 Stockholm 2025,2025-01-25,female -76kg,Fanny SCHRIWER,75.4,-50.0,50.0,-55.0,70.0,73.0,75.0,50.0,75.0,125.0,34,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,female -76kg,Sumeia ASSENAI,71.5,52.0,55.0,58.0,67.0,-71.0,-71.0,58.0,67.0,125.0,35,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,female -76kg,Karin LIND,71.2,40.0,44.0,47.0,50.0,-54.0,55.0,47.0,55.0,102.0,26,Hägerstens TK
+Serie 1 Stockholm 2025,2025-01-25,female -76kg,Anna HEDLUND,74.2,31.0,34.0,37.0,45.0,48.0,52.0,37.0,52.0,89.0,38,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,female -76kg,Helena SÄLLSTRÖM,74.9,34.0,36.0,38.0,45.0,-49.0,-50.0,38.0,45.0,83.0,37,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,female -81kg,Fanny THOMSEN,79.1,43.0,46.0,50.0,55.0,60.0,64.0,50.0,64.0,114.0,40,Rosenlunds AF
+Serie 1 Stockholm 2025,2025-01-25,female -87kg,Pia ALIFE,83.4,60.0,63.0,66.0,73.0,77.0,81.0,66.0,81.0,147.0,37,Spårvägens TLK
+Serie 1 Stockholm 2025,2025-01-25,female +87kg,Lisa JOHANSSON,88.5,33.0,36.0,39.0,47.0,-51.0,52.0,39.0,52.0,91.0,53,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,female +87kg,Amanda GUSTAVSSON,87.4,32.0,35.0,38.0,43.0,47.0,48.0,38.0,48.0,86.0,38,Lagrets Lyftare AK
+Serie 1 Stockholm 2025,2025-01-25,female +87kg,Emma ENGDAHL,151.4,30.0,32.0,34.0,40.0,0.0,0.0,34.0,40.0,74.0,35,Väsby AK

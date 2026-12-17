@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Klubbmesterskap,2023-05-27,male - Veteran Menn over 55,Jøran Herfjord,109,90,-95,95,110,115,-120,95,115,210
-Hitra VK Klubbmesterskap,2023-05-27,female - Senior Kvinner,Line Svebak Berg,71,20,23,25,25,30,35,25,35,60
-Hitra VK Klubbmesterskap,2023-05-27,male - Veteran Menn over 50,Roar Aune,89,30,35,38,42,46,50,38,50,88
-Hitra VK Klubbmesterskap,2023-05-27,female - Veteran Kvinner over 50,Hege Bekkvik,87,18,21,24,30,35,39,24,39,63
-Hitra VK Klubbmesterskap,2023-05-27,female - Veteran Kvinner over 50,Randi Schei,81,21,24,27,40,44,-46,27,44,71
-Hitra VK Klubbmesterskap,2023-05-27,female - Veteran Kvinner over 50,Lindis Heggvik Aune,76,20,-25,25,25,30,33,25,33,58
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Klubbmesterskap,2023-05-27,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,90,-95,95,110,115,-120,95,115,210,0,Hitra VK,Veteran Menn over 55,Sandstad
+Hitra VK Klubbmesterskap,2023-05-27,female - Senior Kvinner 71kg,Line Svebak Berg,0,20,23,25,25,30,35,25,35,60,0,Hitra VK,Senior Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2023-05-27,male - Veteran Menn over 50 89kg,Roar Aune,0,30,35,38,42,46,50,38,50,88,0,Hitra VK,Veteran Menn over 50,Sandstad
+Hitra VK Klubbmesterskap,2023-05-27,female - Veteran Kvinner over 50 87kg,Hege Bekkvik,0,18,21,24,30,35,39,24,39,63,0,Hitra VK,Veteran Kvinner over 50,Sandstad
+Hitra VK Klubbmesterskap,2023-05-27,female - Veteran Kvinner over 50 81kg,Randi Schei,0,21,24,27,40,44,-46,27,44,71,0,Hitra VK,Veteran Kvinner over 50,Sandstad
+Hitra VK Klubbmesterskap,2023-05-27,female - Veteran Kvinner over 50 76kg,Lindis Heggvik Aune,0,20,-25,25,25,30,33,25,33,58,0,Hitra VK,Veteran Kvinner over 50,Sandstad

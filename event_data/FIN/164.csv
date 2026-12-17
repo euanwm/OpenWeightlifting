@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnalliset kilpailut,2013-03-23,male 56,Juntunen Veli-Matti,42.0,15.0,0,0,20.0,0,0,15.0,20.0,35.0,11,KuKi,pk
+Piirikunnalliset kilpailut,2013-03-23,male 62,Näsänen Eetu,60.8,48.0,0,0,66.0,0,0,48.0,66.0,114.0,17,KajKu,pk
+Piirikunnalliset kilpailut,2013-03-23,male 69,Heikkinen Reijo,68.6,81.0,0,0,96.0,0,0,81.0,96.0,177.0,51,KajKu,pk
+Piirikunnalliset kilpailut,2013-03-23,male 85,Pyykönen Raino,84.5,75.0,0,0,108.0,0,0,75.0,108.0,183.0,58,KajKu,pk
+Piirikunnalliset kilpailut,2013-03-23,male 94,Romppainen Pertti,93.0,85.0,0,0,115.0,0,0,85.0,115.0,200.0,54,KajKu,pk
+Piirikunnalliset kilpailut,2013-03-23,male 105,Puustinen Pasi,95.4,110.0,0,0,136.0,0,0,110.0,136.0,246.0,25,JoPuPo,pk
+Piirikunnalliset kilpailut,2013-03-23,male 105,Kääriäinen Vaito,100.0,66.0,0,0,81.0,0,0,66.0,81.0,147.0,68,KuKi,pk
+Piirikunnalliset kilpailut,2013-03-23,male 105,Pitäjämäki Heikki,98.5,50.0,0,0,60.0,0,0,50.0,60.0,110.0,66,KuKi,pk
+Piirikunnalliset kilpailut,2013-03-23,male 105+,Ylhäinen Jaakko,118.0,72.0,0,0,93.0,0,0,72.0,93.0,165.0,44,KuKi,pk

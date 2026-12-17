@@ -1,0 +1,18 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM JUNIOR,1996-02-24,male,Kenneth Nielsen,84.0,110.0,0.0,0.0,145.0,0.0,0.0,110.0,145.0,255.0,20,AK Frem
+JM JUNIOR,1996-02-24,male,Jan Severinsen,77.0,95.0,0.0,0.0,105.0,0.0,0.0,95.0,105.0,200.0,16,AK Frem
+JM JUNIOR,1996-02-24,male,Martin Mikkelsen,68.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,18,AK Frem
+JM JUNIOR,1996-02-24,male,Thomas Nyborg,71.0,75.0,0.0,0.0,92.5,0.0,0.0,75.0,92.5,167.5,16,VK 49
+JM JUNIOR,1996-02-24,male,Peter Hundebøl,76.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,15,VK 49
+JM JUNIOR,1996-02-24,male,Michael Buth Rasmussen,68.0,60.0,0.0,0.0,77.5,0.0,0.0,60.0,77.5,137.5,14,AK Jyden
+JM JUNIOR,1996-02-24,male,Brian Severinsen,44.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,12,AK Frem
+JM JUNIOR,1996-02-24,male,Mads Henriksen,57.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,13,AK Jyden
+JM JUNIOR,1996-02-24,male,Mikkel Henriksen,63.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,15,AK Frem
+JM JUNIOR,1996-02-24,male,Jacob Vester,80.0,50.0,0.0,0.0,67.5,0.0,0.0,50.0,67.5,117.5,17,AK Jyden
+JM JUNIOR,1996-02-24,male,Jesper Brandt,68.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,15,VK 49
+JM JUNIOR,1996-02-24,male,Thomas Smücker,46.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,11,AK Frem
+JM JUNIOR,1996-02-24,male,Anders Knudsen,43.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,13,VK 49
+JM JUNIOR,1996-02-24,male,Martin Rosingholm,77.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,14,AK Jyden
+JM JUNIOR,1996-02-24,male,Christian Birkebæk,57.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,12,VK 49
+JM JUNIOR,1996-02-24,female,Charlotte Maj Wåhlin,69.0,50.0,0.0,0.0,57.5,0.0,0.0,50.0,57.5,107.5,19,AK Frem
+JM JUNIOR,1996-02-24,female,Heidi Jensen,70.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,19,AK Frem

@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM masters 2021,2021-08-28,male 35-39år  -81kg,Frederik Jakobsen,79.7,90.0,95.0,100.0,120.0,128.0,-134.0,100.0,128.0,228.0,35,Århus Atlet Klub
+DM masters 2021,2021-08-28,male 35-39år  -102kg,Jacob Midtgaard,101.6,-87.0,91.0,94.0,115.0,-121.0,125.0,94.0,125.0,219.0,37,VK Heden
+DM masters 2021,2021-08-28,male 35-39år  +109kg,Michael Buth Rasmussen,129.5,108.0,-114.0,114.0,135.0,143.0,148.0,114.0,148.0,262.0,39,AK Atlas
+DM masters 2021,2021-08-28,male 35-39år  +109kg,Martin Aksel Jensen,136.4,85.0,-91.0,-91.0,100.0,106.0,-111.0,85.0,106.0,191.0,35,Århus Atlet Klub
+DM masters 2021,2021-08-28,male 40-44år  -96kg,Peter Lundsgaard,91.4,90.0,95.0,100.0,100.0,107.0,112.0,100.0,112.0,212.0,42,VK Heden
+DM masters 2021,2021-08-28,male 40-44år  -96kg,Stefan Daugaard Poulsen,92.8,46.0,51.0,-56.0,65.0,68.0,71.0,51.0,71.0,122.0,41,Århus Atlet Klub
+DM masters 2021,2021-08-28,male 40-44år  -102kg,Morten Trolle Ahrenkiel,98.0,110.0,117.0,-126.0,130.0,140.0,143.0,117.0,143.0,260.0,44,AK Gotha
+DM masters 2021,2021-08-28,male 45-49år  -81kg,Sofus Hansen,79.9,70.0,-75.0,-75.0,85.0,90.0,95.0,70.0,95.0,165.0,45,Alfa Omega
+DM masters 2021,2021-08-28,male 45-49år  -89kg,Daniel Dokkedal,86.8,87.0,92.0,-95.0,108.0,115.0,-0.0,92.0,115.0,207.0,46,Onshore WL Club
+DM masters 2021,2021-08-28,male 45-49år  -96kg,Ioan Lazar,90.7,90.0,96.0,98.0,110.0,115.0,120.0,98.0,120.0,218.0,46,AK Gotha
+DM masters 2021,2021-08-28,male 45-49år  -96kg,Henrik Schmidt-Lund,90.9,-77.0,77.0,81.0,94.0,97.0,101.0,81.0,101.0,182.0,47,Alfa Omega
+DM masters 2021,2021-08-28,male 45-49år  -109kg,Morten Winston Bligaard,105.4,90.0,95.0,100.0,105.0,111.0,120.0,100.0,120.0,220.0,47,Aalborg VLF
+DM masters 2021,2021-08-28,male 45-49år  -109kg,Luis Peluffo,105.5,90.0,-94.0,-94.0,-100.0,100.0,-0.0,90.0,100.0,190.0,48,Gladsaxe Crossfit
+DM masters 2021,2021-08-28,male 45-49år  +109kg,Heine Virenfeldt Kristensen,114.8,43.0,48.0,-52.0,65.0,71.0,-80.0,48.0,71.0,119.0,46,Dannebrog lifters
+DM masters 2021,2021-08-28,male 50-54år  -81kg,Kent Rømer,80.7,67.0,72.0,77.0,80.0,85.0,-90.0,77.0,85.0,162.0,53,Ålholm IF
+DM masters 2021,2021-08-28,male 50-54år  -81kg,Michael Olesen,78.0,50.0,-55.0,55.0,70.0,75.0,80.0,55.0,80.0,135.0,53,Svendborg Atlet Club
+DM masters 2021,2021-08-28,male 50-54år  -89kg,Peter Banke,86.1,75.0,85.0,-91.0,90.0,101.0,106.0,85.0,106.0,191.0,52,VK 49
+DM masters 2021,2021-08-28,male 50-54år  -96kg,Alex Nielsen,93.6,-73.0,73.0,-78.0,90.0,-95.0,-95.0,73.0,90.0,163.0,50,Ålholm IF
+DM masters 2021,2021-08-28,male 55-59år  -89kg,Claus Kappel,85.7,60.0,65.0,-70.0,70.0,75.0,-80.0,65.0,75.0,140.0,55,VK 49
+DM masters 2021,2021-08-28,male 60-64år  -89kg,Poul Knudsgaard,87.1,42.0,45.0,48.0,50.0,55.0,57.0,48.0,57.0,105.0,62,Aalborg VLF
+DM masters 2021,2021-08-28,male 65-69år  -81kg,Keld Petersen,79.8,45.0,50.0,-52.0,-55.0,55.0,-60.0,50.0,55.0,105.0,67,AK Teutonia
+DM masters 2021,2021-08-28,male 70-74år  -81kg,Erik Lennett,74.9,45.0,48.0,50.0,65.0,-68.0,-68.0,50.0,65.0,115.0,71,Ringsted IF
+DM masters 2021,2021-08-28,male 75-79år  -89kg,Ole Carstensen,88.9,30.0,35.0,37.0,35.0,40.0,45.0,37.0,45.0,82.0,77,VK Esbern Snare
+DM masters 2021,2021-08-28,female 35-39år  -55kg,Tina Himmelstrup Jensen,54.5,49.0,51.0,-53.0,64.0,-68.0,-70.0,51.0,64.0,115.0,38,Alfa Omega
+DM masters 2021,2021-08-28,female 35-39år  -64kg,Elisa Kofod Mogensen,61.7,53.0,56.0,-59.0,72.0,75.0,-78.0,56.0,75.0,131.0,35,VK Heden
+DM masters 2021,2021-08-28,female 35-39år  -71kg,Nina Babore Skyhøj,70.7,67.0,72.0,-75.0,85.0,90.0,-95.0,72.0,90.0,162.0,37,Alfa Omega
+DM masters 2021,2021-08-28,female 40-44år  -64kg,Kristina Hauge Smith Hansen,60.1,58.0,60.0,62.0,71.0,74.0,-76.0,62.0,74.0,136.0,43,Alfa Omega
+DM masters 2021,2021-08-28,female 40-44år  -64kg,Laura Muratov,61.2,40.0,45.0,48.0,50.0,55.0,-58.0,48.0,55.0,103.0,43,Ålholm IF
+DM masters 2021,2021-08-28,female 40-44år  -71kg,Line Marie Daugaard Poulsen,66.2,32.0,-35.0,35.0,43.0,46.0,50.0,35.0,50.0,85.0,40,Århus Atlet Klub
+DM masters 2021,2021-08-28,female 40-44år  -81kg,Tine Rindholm,80.1,-66.0,66.0,-70.0,80.0,-85.0,86.0,66.0,86.0,152.0,43,Alfa Omega
+DM masters 2021,2021-08-28,female 40-44år  +87kg,Diana Regitze Kjærulff,119.3,48.0,-50.0,50.0,-63.0,-63.0,63.0,50.0,63.0,113.0,40,Dannebrog lifters
+DM masters 2021,2021-08-28,female 45-49år  -49kg,Rikke Jakobsen,48.6,48.0,51.0,53.0,58.0,61.0,-64.0,53.0,61.0,114.0,46,Ålholm IF
+DM masters 2021,2021-08-28,female 45-49år  -71kg,Karina Fuhr,69.5,61.0,64.0,-66.0,-68.0,68.0,71.0,64.0,71.0,135.0,46,AK Jyden
+DM masters 2021,2021-08-28,female 45-49år  -76kg,Ann Frank Andresen,74.0,35.0,38.0,-40.0,50.0,53.0,55.0,38.0,55.0,93.0,47,Alfa Omega
+DM masters 2021,2021-08-28,female 50-54år  -59kg,Mette Brynjolf Jepsen,59.0,49.0,52.0,54.0,58.0,62.0,65.0,54.0,65.0,119.0,51,Gladsaxe Crossfit
+DM masters 2021,2021-08-28,female 50-54år  -64kg,Rikke Therese larsen,61.7,36.0,38.0,-40.0,45.0,48.0,50.0,38.0,50.0,88.0,51,AK Atlas
+DM masters 2021,2021-08-28,female 50-54år  -71kg,Lis Glasdam Jensen,67.6,30.0,33.0,35.0,34.0,39.0,-43.0,35.0,39.0,74.0,53,Alfa Omega
+DM masters 2021,2021-08-28,female 50-54år  -87kg,Kira Gall Henriksen,83.0,35.0,37.0,39.0,50.0,-53.0,53.0,39.0,53.0,92.0,50,AK Viking
+DM masters 2021,2021-08-28,female 55-59år  -81kg,Vinni Smith Dinesen,76.7,30.0,33.0,-35.0,40.0,-42.0,-42.0,33.0,40.0,73.0,55,Roskilde AK
+DM masters 2021,2021-08-28,female 60-64år  +87kg,Isodora Elisabeth Nielsen,87.4,21.0,25.0,-26.0,35.0,-37.0,-37.0,25.0,35.0,60.0,60,Roskilde AK
+DM masters 2021,2021-08-28,female 65-69år  -55kg,Marga Jørgensen,52.2,29.0,33.0,-35.0,38.0,40.0,42.0,33.0,42.0,75.0,66,Ringsted IF
+DM masters 2021,2021-08-28,female 65-69år  -64kg,Lene Dorit Larsen,63.5,25.0,26.0,28.0,35.0,37.0,-39.0,28.0,37.0,65.0,66,Ringsted IF

@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Junior/Youth Championship,2014-10-26,female 48 kg,Johanna Tammela,46.93,46.0,49.0,-52.0,54.0,57.0,-60.0,49.0,57.0,106.0,18,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,female 53 kg,Sarah Hovden Övsthus,50.32,65.0,68.0,69.0,-77.0,77.0,80.0,69.0,80.0,149.0,20,NOR,U20
+Nordic Junior/Youth Championship,2014-10-26,female 53 kg,Susanne Johansson,52.8,-58.0,58.0,-63.0,73.0,74.0,-75.0,58.0,74.0,132.0,18,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 53 kg,Rebekka Tao Jacobsen,52.0,-57.0,57.0,-59.0,70.0,-73.0,-74.0,57.0,70.0,127.0,18,NOR,U20
+Nordic Junior/Youth Championship,2014-10-26,female 58 kg,Emma Engberg,57.11,65.0,69.0,-71.0,82.0,86.0,88.0,69.0,88.0,157.0,18,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 58 kg,Sandra Högfel Jensen,56.03,58.0,-60.0,-61.0,70.0,-75.0,-75.0,58.0,70.0,128.0,20,DEN,U20
+Nordic Junior/Youth Championship,2014-10-26,female 58 kg,Iida Kalmari,57.51,50.0,-53.0,-53.0,65.0,68.0,70.0,50.0,70.0,120.0,20,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,female 63 kg,Samie Cornelia,60.23,63.0,65.0,68.0,76.0,79.0,-82.0,68.0,79.0,147.0,19,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 63 kg,Lita Söderqvist,59.66,56.0,59.0,62.0,72.0,76.0,78.0,62.0,78.0,140.0,20,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 63 kg,Sólveig Sigurðardóttir,62.97,55.0,-63.0,63.0,70.0,75.0,-80.0,63.0,75.0,138.0,19,ICE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 69 kg,Cornelia Hansson,64.59,75.0,-81.0,-81.0,90.0,-93.0,-93.0,75.0,90.0,165.0,19,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 75 kg,Freyja Mist Ólafsdóttir,69.38,60.0,-65.0,65.0,75.0,80.0,-88.0,65.0,80.0,145.0,18,ICE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 75 kg,Auður Ása Maríasdóttir,70.91,60.0,-63.0,63.0,70.0,75.0,-77.0,63.0,75.0,138.0,20,ICE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 75+ kg,Lilja Lind Helgadóttir,76.84,80.0,-85.0,-85.0,96.0,-100.0,103.0,80.0,103.0,183.0,18,ICE,U20
+Nordic Junior/Youth Championship,2014-10-26,female 75+ kg,Aida Almasi,97.6,-68.0,68.0,-72.0,88.0,-93.0,-93.0,68.0,88.0,156.0,18,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 62 kg,Erkka Ollonen,60.38,-75.0,75.0,82.0,95.0,100.0,-104.0,82.0,100.0,182.0,19,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 69 kg,Jantsen Øverås,67.53,105.0,-110.0,0.0,50.0,0.0,0.0,105.0,50.0,155.0,20,NOR,U20
+Nordic Junior/Youth Championship,2014-10-26,male 77 kg,Kris Suckow-Breum,76.96,103.0,108.0,111.0,127.0,132.0,137.0,111.0,137.0,248.0,19,DEN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 77 kg,Jaakko Lähteenmäki,76.85,-110.0,110.0,115.0,-132.0,-132.0,132.0,115.0,132.0,247.0,18,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 77 kg,Mikael Päiviniemi,76.84,95.0,-99.0,99.0,125.0,-130.0,130.0,99.0,130.0,229.0,19,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 77 kg,Emil Ragnar Ægisson,76.57,96.0,102.0,-107.0,121.0,126.0,-131.0,102.0,126.0,228.0,20,ICE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 77 kg,Oskar Johansson,75.89,96.0,98.0,-101.0,113.0,120.0,-123.0,98.0,120.0,218.0,20,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 77 kg,Bircan Kilinc,76.14,-93.0,-93.0,93.0,118.0,121.0,-127.0,93.0,121.0,214.0,19,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 85 kg,Jesse Nykänen,79.93,120.0,125.0,-128.0,145.0,-150.0,151.0,125.0,151.0,276.0,18,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 85 kg,Guðmundur Högni Hilmarsson,84.88,106.0,112.0,117.0,137.0,-146.0,-154.0,117.0,137.0,254.0,18,ICE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 85 kg,Rasmus Liwendahl,84.49,100.0,-105.0,-105.0,130.0,-136.0,136.0,100.0,136.0,236.0,20,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 85 kg,Adam Biske,84.03,-100.0,-102.0,102.0,130.0,133.0,-136.0,102.0,133.0,235.0,20,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 85 kg,Ilkka Kallioniemi,83.51,102.0,-108.0,-108.0,122.0,-128.0,-128.0,102.0,122.0,224.0,19,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 85 kg,Högni Hjálmtýr Kristjánsson,82.96,94.0,-101.0,-101.0,122.0,127.0,-131.0,94.0,127.0,221.0,20,ICE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 94 kg,Tore Gjøringbø,92.32,123.0,-128.0,-128.0,155.0,163.0,-166.0,123.0,163.0,286.0,19,NOR,U20
+Nordic Junior/Youth Championship,2014-10-26,male 94 kg,Robin Ridell,88.37,105.0,-110.0,-113.0,120.0,130.0,-135.0,105.0,130.0,235.0,19,SWE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 94 kg,Rikhard Pirkkiö,93.35,-133.0,-133.0,-133.0,0.0,0.0,0.0,0.0,0.0,0.0,20,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 105 kg,Hannes Keskitalo,94.19,110.0,115.0,-120.0,145.0,153.0,157.0,115.0,157.0,272.0,18,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 105 kg,Jani Lindberg,95.35,-118.0,118.0,122.0,142.0,-146.0,150.0,122.0,150.0,272.0,19,FIN,U20
+Nordic Junior/Youth Championship,2014-10-26,male 105 kg,Hilmar Örn Jónsson,99.04,108.0,115.0,121.0,140.0,-150.0,-152.0,121.0,140.0,261.0,18,ICE,U20
+Nordic Junior/Youth Championship,2014-10-26,male 105+ kg,Stefán Velemir,105.6,-110.0,110.0,-115.0,130.0,140.0,-150.0,110.0,140.0,250.0,20,ICE,U20

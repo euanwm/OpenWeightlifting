@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Haugesund VK Seriestevne,2023-03-22,male - Junior Menn,Alexander Eide,102,-100,-105,-105,120,-126,0,0.0,120,0.0
-Haugesund VK Seriestevne,2023-03-22,male - Senior Menn,Daniel Markus Mueller,96,85,92,-101,-105,110,-117,92,110,202
-Haugesund VK Seriestevne,2023-03-22,female - Junior Kvinner,Hanna Kongsvik Vihovde,81,70,-73,-75,78,83,-87,70,83,153
-Haugesund VK Seriestevne,2023-03-22,male - Senior Menn,Heine Martin Hauge Junge,81,75,80,-85,95,-100,-100,80,95,175
-Haugesund VK Seriestevne,2023-03-22,male - Junior Menn,Reinert Travieso Olsen,96,83,-87,-90,110,-115,-117,83,110,193
-Haugesund VK Seriestevne,2023-03-22,male - Ungdom Menn,Thomas Kongsvik Vihovde,49,10,-13,-13,12,14,16,10,16,26
-Haugesund VK Seriestevne,2023-03-22,male - Junior Menn,William Furdal-Ervik,73,45,50,57,70,75,-80,57,75,132
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Haugesund VK Seriestevne,2023-03-22,male - Junior Menn 102kg,Alexander Eide,0,-100,-105,-105,120,-126,0,0.0,120,0.0,0,Haugesund VK,Junior Menn,Haugesund
+Haugesund VK Seriestevne,2023-03-22,male - Senior Menn 96kg,Daniel Markus Mueller,0,85,92,-101,-105,110,-117,92,110,202,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK Seriestevne,2023-03-22,female - Junior Kvinner 81kg,Hanna Kongsvik Vihovde,0,70,-73,-75,78,83,-87,70,83,153,0,Haugesund VK,Junior Kvinner,Haugesund
+Haugesund VK Seriestevne,2023-03-22,male - Junior Menn 96kg,Reinert Travieso Olsen,0,83,-87,-90,110,-115,-117,83,110,193,0,Haugesund VK,Junior Menn,Haugesund
+Haugesund VK Seriestevne,2023-03-22,male - Junior Menn 73kg,William Furdal-Ervik,0,45,50,57,70,75,-80,57,75,132,0,Haugesund VK,Junior Menn,Haugesund
+Haugesund VK Seriestevne,2023-03-22,male - Senior Menn 81kg,Heine Martin Hauge Junge,0,75,80,-85,95,-100,-100,80,95,175,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK Seriestevne,2023-03-22,male - Ungdom Menn 49kg,Thomas Kongsvik Vihovde,0,10,-13,-13,12,14,16,10,16,26,0,Haugesund VK,Ungdom Menn,Haugesund

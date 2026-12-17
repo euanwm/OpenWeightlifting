@@ -1,0 +1,35 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Pokalstævne 2013,2013-05-25,male -56kg,Daniel Kristensen,53.2,73.0,75.0,-77.0,87.0,90.0,-92.0,75.0,90.0,165.0,15,Forum
+Pokalstævne 2013,2013-05-25,male -56kg,Mark Schmidt,52.4,-52.0,54.0,56.0,65.0,67.0,69.0,56.0,69.0,125.0,14,Forum
+Pokalstævne 2013,2013-05-25,male -56kg,Thomas Hansen,55.1,43.0,46.0,49.0,59.0,63.0,66.0,49.0,66.0,115.0,17,VK Kono
+Pokalstævne 2013,2013-05-25,male -56kg,Samuel Gyldenris,52.1,40.0,43.0,46.0,50.0,53.0,-56.0,46.0,53.0,99.0,12,AK Atlas
+Pokalstævne 2013,2013-05-25,male -56kg,William Pedersen,44.9,35.0,-38.0,-38.0,47.0,50.0,52.0,35.0,52.0,87.0,12,Forum
+Pokalstævne 2013,2013-05-25,male -62kg,Viktor Jankovic,58.7,40.0,43.0,46.0,50.0,54.0,57.0,46.0,57.0,103.0,14,Ålholm IF
+Pokalstævne 2013,2013-05-25,male -77kg,David Jensen,71.5,83.0,-87.0,87.0,104.0,108.0,-112.0,87.0,108.0,195.0,17,AK Viking
+Pokalstævne 2013,2013-05-25,male -77kg,Christian Madsen,75.3,80.0,84.0,-87.0,105.0,-109.0,-110.0,84.0,105.0,189.0,19,VK Kono
+Pokalstævne 2013,2013-05-25,male -77kg,Kristian Juul,77.0,-80.0,-80.0,80.0,100.0,-106.0,106.0,80.0,106.0,186.0,22,VK Kono
+Pokalstævne 2013,2013-05-25,male -77kg,Glen Poulsen,73.2,-65.0,65.0,70.0,105.0,-110.0,110.0,70.0,110.0,180.0,24,AK Atlas
+Pokalstævne 2013,2013-05-25,male -77kg,Kasper Mikkelsen,76.9,75.0,80.0,-85.0,90.0,93.0,97.0,80.0,97.0,177.0,18,AK Atlas
+Pokalstævne 2013,2013-05-25,male -77kg,Rasmus Jarlby,72.8,60.0,-65.0,65.0,80.0,85.0,90.0,65.0,90.0,155.0,18,Svendborg Atlet Club
+Pokalstævne 2013,2013-05-25,male -77kg,Teitur Strøm,76.1,-60.0,-60.0,60.0,85.0,92.0,-100.0,60.0,92.0,152.0,25,Svendborg Atlet Club
+Pokalstævne 2013,2013-05-25,male -77kg,Mads Hørsholt,76.6,50.0,53.0,56.0,64.0,68.0,72.0,56.0,72.0,128.0,15,Ålholm IF
+Pokalstævne 2013,2013-05-25,male -85kg,Dennis Pedersen,80.3,90.0,-95.0,96.0,116.0,121.0,124.0,96.0,124.0,220.0,18,AK Atlas
+Pokalstævne 2013,2013-05-25,male -94           kg,Torben Troldvad,94.0,90.0,-95.0,-95.0,120.0,-125.0,125.0,90.0,125.0,215.0,32,VK Kono
+Pokalstævne 2013,2013-05-25,male -94           kg,Lasse Elster Skovgaard,92.4,87.0,91.0,93.0,105.0,110.0,-114.0,93.0,110.0,203.0,16,Ålholm IF
+Pokalstævne 2013,2013-05-25,male -94           kg,Steffen Mølgaard Larsen,90.9,75.0,-80.0,-81.0,102.0,107.0,-110.0,75.0,107.0,182.0,25,Svendborg Atlet Club
+Pokalstævne 2013,2013-05-25,male -94           kg,Ronni Earl Frandsen,90.6,-65.0,65.0,-70.0,85.0,-90.0,90.0,65.0,90.0,155.0,27,Svendborg Atlet Club
+Pokalstævne 2013,2013-05-25,male -105          kg,Mikkel Andersen,103.9,138.0,-143.0,143.0,167.0,-172.0,-174.0,143.0,167.0,310.0,24,AK Viking
+Pokalstævne 2013,2013-05-25,male -105          kg,Mathias Nancke Nilsson,95.6,81.0,85.0,-87.0,103.0,-105.0,-105.0,85.0,103.0,188.0,19,AK Viking
+Pokalstævne 2013,2013-05-25,female -48kg,Sasha Suckow-Breum,44.0,31.0,33.0,35.0,37.0,40.0,-43.0,35.0,40.0,75.0,12,AK Atlas
+Pokalstævne 2013,2013-05-25,female -53           kg,Christina Trier Ejstrup,52.4,65.0,-68.0,-68.0,76.0,79.0,-80.0,65.0,79.0,144.0,28,AK Viking
+Pokalstævne 2013,2013-05-25,female -53           kg,Sandra Høgfeldt Jensen,52.1,45.0,48.0,-51.0,-55.0,55.0,-60.0,48.0,55.0,103.0,19,Løfteriet Vægtløftning
+Pokalstævne 2013,2013-05-25,female -53           kg,Nanna Filippa Habekost Berny,51.3,26.0,29.0,32.0,38.0,40.0,42.0,32.0,42.0,74.0,13,Forum
+Pokalstævne 2013,2013-05-25,female -58           kg,Jessie Sarah Larsen,57.3,50.0,-54.0,54.0,-68.0,71.0,-73.0,54.0,71.0,125.0,14,Ålholm IF
+Pokalstævne 2013,2013-05-25,female -58           kg,Line Jacobsen,57.8,-58.0,-58.0,-58.0,70.0,-75.0,75.0,0.0,75.0,0.0,20,AK Jyden
+Pokalstævne 2013,2013-05-25,female -63           kg,Sarah Hammelstrup,62.5,68.0,-71.0,-71.0,80.0,84.0,86.0,68.0,86.0,154.0,22,AK Atlas
+Pokalstævne 2013,2013-05-25,female -63           kg,Sara Ellegaard,59.1,52.0,54.0,-56.0,63.0,-67.0,67.0,54.0,67.0,121.0,20,AK Jyden
+Pokalstævne 2013,2013-05-25,female -69           kg,Pernille Sølund Wahlgren,68.6,60.0,63.0,66.0,81.0,86.0,90.0,66.0,90.0,156.0,23,VK Kono
+Pokalstævne 2013,2013-05-25,female -69           kg,Christine Rosa Pedersen,66.6,37.0,40.0,-43.0,55.0,-60.0,-61.0,40.0,55.0,95.0,18,AK Atlas
+Pokalstævne 2013,2013-05-25,female -75           kg,Mette Fasmila Pedersen,70.0,52.0,55.0,57.0,61.0,64.0,66.0,57.0,66.0,123.0,20,AK Viking
+Pokalstævne 2013,2013-05-25,female -75           kg,Sarah Tettenborn,69.9,43.0,-48.0,48.0,60.0,-65.0,-65.0,48.0,60.0,108.0,25,AK Atlas
+Pokalstævne 2013,2013-05-25,female -75           kg,Elisabeth Rosa Pedersen,71.3,-41.0,41.0,-45.0,50.0,-55.0,55.0,41.0,55.0,96.0,23,AK Atlas

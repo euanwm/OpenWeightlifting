@@ -1,0 +1,9 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin KM,1998-10-10,male - Ungdom Menn 77kg,Ørjan Stubhaug,0,52.5,0,0,65.0,0,0,52.5,65.0,117.5,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin KM,1998-10-10,male - Ungdom Menn 85kg,Thomas Solheim,0,70.0,0,0,85.0,0,0,70.0,85.0,155.0,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin KM,1998-10-10,male - Ungdom Menn +85kg,Ken Egil Hove,0,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin KM,1998-10-10,male - Junior Menn 69kg,Steinar Kvame,0,95.0,0,0,105.0,0,0,95.0,105.0,200.0,0,Tambarskjelvar IL,Junior Menn,Bergen
+AK Bjørgvin KM,1998-10-10,male - Junior Menn 85kg,Finn Ove Øen,0,80.0,0,0,95.0,0,0,80.0,95.0,175.0,0,Tambarskjelvar IL,Junior Menn,Bergen
+AK Bjørgvin KM,1998-10-10,male - Junior Menn 94kg,Geir Grønnevik,0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,0,Tambarskjelvar IL,Junior Menn,Bergen
+AK Bjørgvin KM,1998-10-10,male - Senior Menn 94kg,Odd Gunnar Røyseth,0,137.5,0,0,180.0,0,0,137.5,180.0,317.5,0,Tambarskjelvar IL,Senior Menn,Bergen
+AK Bjørgvin KM,1998-10-10,male - Senior Menn +105kg,Vidar Vassliås,0,125.0,0,0,160.0,0,0,125.0,160.0,285.0,0,Tambarskjelvar IL,Senior Menn,Bergen

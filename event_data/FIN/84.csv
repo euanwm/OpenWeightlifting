@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset kilpailut,2013-01-12,female 63,Everi Anna,63.0,75.0,0,0,93.0,0,0,75.0,93.0,168.0,26,PuKa,ks
+Kansalliset kilpailut,2013-01-12,male 56,Heikuksela Saku,38.3,39.0,0,0,51.0,0,0,39.0,51.0,90.0,14,KuKisa,ks
+Kansalliset kilpailut,2013-01-12,male 56,Helin Mikael,47.4,40.0,0,0,48.0,0,0,40.0,48.0,88.0,13,NuVo,ks
+Kansalliset kilpailut,2013-01-12,male 56,Heikuksela Timo,34.6,35.0,0,0,45.0,0,0,35.0,45.0,80.0,12,KuKisa,ks
+Kansalliset kilpailut,2013-01-12,male 56,Leskinen Riku,37.0,20.0,0,0,26.0,0,0,20.0,26.0,46.0,0,Atomi,ks
+Kansalliset kilpailut,2013-01-12,male 69,Nykänen Jesse,67.4,95.0,0,0,115.0,0,0,95.0,115.0,210.0,17,Atomi,ks
+Kansalliset kilpailut,2013-01-12,male 77,Koivisto Aleksi,76.6,100.0,0,0,0.0,0,0,100.0,0.0,0.0,24,NuVo,ks
+Kansalliset kilpailut,2013-01-12,male 85,Vola Petteri,84.4,67.0,0,0,95.0,0,0,67.0,95.0,162.0,17,Atomi,ks
+Kansalliset kilpailut,2013-01-12,male 105+,Nissinen Tomi,124.9,100.0,0,0,132.0,0,0,100.0,132.0,232.0,38,KelVi,ks

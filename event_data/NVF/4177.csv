@@ -1,7 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2025-04-15,male - Ungdom Menn,Nikolai K. Aadland,96,104,-109,109,135,-139,0,109,135,244
-AK Bjørgvin Seriestevne,2025-04-15,male - Senior Menn,Carlo Spitaleri,81,-85,85,90,110,115,121,90,121,211
-AK Bjørgvin Seriestevne,2025-04-15,male - Senior Menn,Adrian Henneli,89,120,125,-128,142,-148,148,125,148,273
-AK Bjørgvin Seriestevne,2025-04-15,male - Senior Menn,Sindre K. Nesheim,999,-128,-130,-130,155,163,170,0.0,170,0.0
-AK Bjørgvin Seriestevne,2025-04-15,male - Senior Menn,Joel Mathias Søvde,999,-53,53,55,60,65,70,55,70,125
-AK Bjørgvin Seriestevne,2025-04-15,male - Veteran Menn over 35,Stefan Knudsen,96,85,89,-95,100,-105,105,89,105,194
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2025-04-15,male - Ungdom Menn 96kg,Nikolai K. Aadland,0,104,-109,109,135,-139,0,109,135,244,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,male - Senior Menn 89kg,Adrian Henneli,0,120,125,-128,142,-148,148,125,148,273,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,male - Senior Menn +109kg,Sindre K. Nesheim,0,-128,-130,-130,155,163,170,0.0,170,0.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,male - Senior Menn +109kg,Joel Mathias Søvde,0,-53,53,55,60,65,70,55,70,125,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,male - Veteran Menn over 35 96kg,Stefan Knudsen,0,85,89,-95,100,-105,105,89,105,194,0,AK Bjørgvin,Veteran Menn over 35,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,male - Senior Menn 81kg,Carlo Spitaleri,0,-85,85,90,110,115,121,90,121,211,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,female - Ungdom Kvinner 55kg,Heidi Nævdal,0,48,50,52,60,63,-64,52,63,115,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,female - Junior Kvinner 59kg,Sandra Nævdal,0,64,66,-68,75,78,80,66,80,146,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,female - Senior Kvinner 71kg,Caroline Røsbø,0,-66,-67,67,84,87,91,67,91,158,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,female - Senior Kvinner 76kg,Lilly Småland,0,63,-66,67,-85,85,89,67,89,156,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,female - Senior Kvinner 76kg,Kaia Arnøy Høyheim,0,60,63,-65,-77,79,81,63,81,144,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-15,female - Veteran Kvinner over 45 87kg,Ingeborg Endresen,0,62,-64,-66,-77,77,-79,62,77,139,0,AK Bjørgvin,Veteran Kvinner over 45,Bergenshallen

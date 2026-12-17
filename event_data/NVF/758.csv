@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2024-09-04,male - Senior Menn,Bent André Midtbø,89,104,-108,-110,132,138,0,104,138,242
-AK Bjørgvin Seriestevne,2024-09-04,female - Senior Kvinner,Iselin Hatlenes,64,65,67,-69,81,-83,-83,67,81,148
-AK Bjørgvin Seriestevne,2024-09-04,female - Senior Kvinner,Kaia Arnøy Høyheim,76,49,51,53,67,70,73,53,73,126
-AK Bjørgvin Seriestevne,2024-09-04,female - Veteran Kvinner over 50,Line Søfteland,64,41,-43,-44,57,60,-62,41,60,101
-AK Bjørgvin Seriestevne,2024-09-04,female - Senior Kvinner,Maren Grøndahl,81,65,68,-71,82,85,-89,68,85,153
-AK Bjørgvin Seriestevne,2024-09-04,female - Senior Kvinner,Tonje Boge-Særsten,81,50,55,60,70,77,81,60,81,141
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2024-09-04,male - Senior Menn 89kg,Bent André Midtbø,0,104,-108,-110,132,138,0,104,138,242,0,Breimsbygda IL,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-09-04,female - Senior Kvinner 64kg,Iselin Hatlenes,0,65,67,-69,81,-83,-83,67,81,148,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-09-04,female - Senior Kvinner 76kg,Kaia Arnøy Høyheim,0,49,51,53,67,70,73,53,73,126,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-09-04,female - Veteran Kvinner over 50 64kg,Line Søfteland,0,41,-43,-44,57,60,-62,41,60,101,0,AK Bjørgvin,Veteran Kvinner over 50,Bergenshallen
+AK Bjørgvin Seriestevne,2024-09-04,female - Senior Kvinner 81kg,Maren Grøndahl,0,65,68,-71,82,85,-89,68,85,153,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-09-04,female - Senior Kvinner 81kg,Tonje Boge-Særsten,0,50,55,60,70,77,81,60,81,141,0,AK Bjørgvin,Senior Kvinner,Bergenshallen

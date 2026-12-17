@@ -1,0 +1,51 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg Cup 2007,2007-09-21,male,Maksim Dubrouski,68.8,115.0,-118.0,-119.0,145.0,-150.0,150.0,115.0,150.0,265.0,26,Andre
+Aalborg Cup 2007,2007-09-21,male,Antonio Mühlner,79.1,105.0,110.0,115.0,140.0,145.0,150.0,115.0,150.0,265.0,20,USC Viodrina Frankfurt
+Aalborg Cup 2007,2007-09-21,male,Andre Bartels,90.0,123.0,128.0,-131.0,145.0,150.0,-155.0,128.0,150.0,278.0,18,VFL Duisburg Süd
+Aalborg Cup 2007,2007-09-21,male,Roy Teichert,79.2,105.0,110.0,113.0,138.0,145.0,-0.0,113.0,145.0,258.0,18,TSV Blau-Weiss
+Aalborg Cup 2007,2007-09-21,male,Mikkel Andersen,99.0,125.0,130.0,-134.0,148.0,153.0,155.0,130.0,155.0,285.0,18,AK Viking
+Aalborg Cup 2007,2007-09-21,male,Ronny Matnisdal,72.5,105.0,-110.0,110.0,125.0,130.0,135.0,110.0,135.0,245.0,29,Vigrestad IK
+Aalborg Cup 2007,2007-09-21,male,Peter Banke,90.8,115.0,-125.0,-125.0,150.0,-161.0,-161.0,115.0,150.0,265.0,38,VK 49
+Aalborg Cup 2007,2007-09-21,male,Mario Taubert,68.0,93.0,97.0,100.0,113.0,118.0,125.0,100.0,125.0,225.0,18,TSV Blau-Weiss
+Aalborg Cup 2007,2007-09-21,male,David Owens,77.5,95.0,100.0,104.0,120.0,125.0,135.0,104.0,135.0,239.0,30,Inverclyde
+Aalborg Cup 2007,2007-09-21,male,Kristian Kofod,86.2,108.0,113.0,-117.0,130.0,139.0,-0.0,113.0,139.0,252.0,24,Bagsværd VK
+Aalborg Cup 2007,2007-09-21,male,Daniel Bærentsen,65.5,96.0,-101.0,-101.0,115.0,-120.0,-120.0,96.0,115.0,211.0,26,IK 99
+Aalborg Cup 2007,2007-09-21,male,Sonny Hartmann,77.0,95.0,100.0,-105.0,120.0,125.0,130.0,100.0,130.0,230.0,39,Århus Atlet Klub
+Aalborg Cup 2007,2007-09-21,male,Tommy Seifert,71.1,95.0,-100.0,-100.0,115.0,120.0,-126.0,95.0,120.0,215.0,19,ASK Frankfurt/O
+Aalborg Cup 2007,2007-09-21,male,Paul Rae,92.9,-104.0,104.0,108.0,130.0,136.0,-139.0,108.0,136.0,244.0,30,Pitlochry
+Aalborg Cup 2007,2007-09-21,male,Kristian Høyland,76.9,97.0,-102.0,-102.0,115.0,120.0,122.0,97.0,122.0,219.0,29,Vigrestad IK
+Aalborg Cup 2007,2007-09-21,male,Uffe Vilhelmsen,80.4,96.0,-100.0,-100.0,-120.0,125.0,-130.0,96.0,125.0,221.0,33,VK 49
+Aalborg Cup 2007,2007-09-21,male,Paw Møller,104.5,-115.0,-115.0,115.0,-130.0,130.0,-136.0,115.0,130.0,245.0,17,Bagsværd VK
+Aalborg Cup 2007,2007-09-21,male,Kim Therkelsen,83.6,90.0,-96.0,96.0,116.0,122.0,127.0,96.0,127.0,223.0,27,AK Jyden
+Aalborg Cup 2007,2007-09-21,male,Jacob Heiner Søndergaard,53.8,67.0,72.0,-77.0,85.0,92.0,97.0,72.0,97.0,169.0,22,VK Kono
+Aalborg Cup 2007,2007-09-21,male,Michael Knudsen,99.8,100.0,105.0,110.0,120.0,125.0,-0.0,110.0,125.0,235.0,40,IK 99
+Aalborg Cup 2007,2007-09-21,male,Nicolai Jørgensen,65.5,75.0,80.0,83.0,95.0,100.0,105.0,83.0,105.0,188.0,19,AK Atlas
+Aalborg Cup 2007,2007-09-21,male,Lasse Møller,89.6,95.0,100.0,-107.0,120.0,-0.0,-0.0,100.0,120.0,220.0,25,Ålholm IF
+Aalborg Cup 2007,2007-09-21,male,Jan Nissen,97.0,95.0,100.0,106.0,100.0,115.0,120.0,106.0,120.0,226.0,34,Ålholm IF
+Aalborg Cup 2007,2007-09-21,male,Joen Funder,74.1,-82.0,82.0,85.0,102.0,110.0,-115.0,85.0,110.0,195.0,19,Ålholm IF
+Aalborg Cup 2007,2007-09-21,male,Morten Olesen,74.5,82.0,87.0,-90.0,102.0,-107.0,107.0,87.0,107.0,194.0,25,AK Jyden
+Aalborg Cup 2007,2007-09-21,male,Rasmus Nørgaard Christiansen,76.6,75.0,80.0,83.0,100.0,107.0,110.0,83.0,110.0,193.0,32,Ålholm IF
+Aalborg Cup 2007,2007-09-21,male,Tore Bjørstad,81.9,82.0,87.0,-90.0,105.0,-110.0,110.0,87.0,110.0,197.0,17,Hitra VK
+Aalborg Cup 2007,2007-09-21,male,Erik Lau Kelner,100.5,85.0,90.0,100.0,105.0,112.0,115.0,100.0,115.0,215.0,21,IK 99
+Aalborg Cup 2007,2007-09-21,male,Thomas Jensen,90.5,87.0,92.0,95.0,103.0,110.0,-113.0,95.0,110.0,205.0,20,AK Jyden
+Aalborg Cup 2007,2007-09-21,male,Mark Lund Olesen,56.4,62.0,-67.0,70.0,80.0,85.0,-90.0,70.0,85.0,155.0,16,VK 49
+Aalborg Cup 2007,2007-09-21,male,Lasse Andersen,65.4,68.0,72.0,75.0,90.0,95.0,-100.0,75.0,95.0,170.0,23,AK Viking
+Aalborg Cup 2007,2007-09-21,male,Gareth Blakeley,52.5,60.0,-63.0,-63.0,75.0,80.0,-83.0,60.0,80.0,140.0,15,Andre
+Aalborg Cup 2007,2007-09-21,male,Dylon Scott,50.5,-60.0,60.0,-64.0,75.0,-80.0,-80.0,60.0,75.0,135.0,14,Andre
+Aalborg Cup 2007,2007-09-21,male,Anders B. Nielsen,98.4,75.0,80.0,85.0,105.0,110.0,115.0,85.0,115.0,200.0,35,Danish Weightlifting Federation
+Aalborg Cup 2007,2007-09-21,male,Torsteinar Herikstad,96.7,85.0,88.0,90.0,100.0,105.0,-110.0,90.0,105.0,195.0,42,Vigrestad IK
+Aalborg Cup 2007,2007-09-21,male,Frode Ueland,79.5,77.0,82.0,-85.0,95.0,-100.0,-100.0,82.0,95.0,177.0,31,Vigrestad IK
+Aalborg Cup 2007,2007-09-21,male,Carsten Nyborg,93.8,75.0,80.0,85.0,100.0,106.0,-108.0,85.0,106.0,191.0,17,AK Jyden
+Aalborg Cup 2007,2007-09-21,male,Kristian Frederik Ulvan,60.1,60.0,-65.0,65.0,80.0,83.0,-85.0,65.0,83.0,148.0,13,Hitra VK
+Aalborg Cup 2007,2007-09-21,male,Jerry Andersen,64.5,65.0,70.0,-75.0,85.0,-90.0,-90.0,70.0,85.0,155.0,20,AK Viking
+Aalborg Cup 2007,2007-09-21,male,Nicolai Helsinghoff,71.6,62.0,66.0,68.0,80.0,-85.0,85.0,68.0,85.0,153.0,17,VK 49
+Aalborg Cup 2007,2007-09-21,male,Karsten Bastberg,79.8,65.0,70.0,-75.0,80.0,85.0,-88.0,70.0,85.0,155.0,18,AK Viking
+Aalborg Cup 2007,2007-09-21,male,Stefan Lykke,66.7,55.0,60.0,-65.0,79.0,-85.0,-85.0,60.0,79.0,139.0,17,Bagsværd VK
+Aalborg Cup 2007,2007-09-21,male,Pietro Annuzzi,53.4,46.0,48.0,50.0,55.0,58.0,60.0,50.0,60.0,110.0,13,AK Atlas
+Aalborg Cup 2007,2007-09-21,male,Callum Downie,82.9,60.0,-65.0,-65.0,78.0,84.0,-87.0,60.0,84.0,144.0,17,Andre
+Aalborg Cup 2007,2007-09-21,male,Oskar Petersen,59.1,41.0,45.0,48.0,55.0,60.0,62.0,48.0,62.0,110.0,13,IK 99
+Aalborg Cup 2007,2007-09-21,male,Kasper Hansen,54.0,45.0,-48.0,-48.0,50.0,55.0,-57.0,45.0,55.0,100.0,12,AK Viking
+Aalborg Cup 2007,2007-09-21,male,Anik Ghose,59.7,40.0,45.0,-47.0,57.0,60.0,-64.0,45.0,60.0,105.0,12,AK Viking
+Aalborg Cup 2007,2007-09-21,male,Lasse M. Schaldemose,60.6,37.0,42.0,44.0,47.0,53.0,-56.0,44.0,53.0,97.0,14,Bagsværd VK
+Aalborg Cup 2007,2007-09-21,male,Frederik Guldbæk,76.9,35.0,40.0,42.0,50.0,-53.0,-53.0,42.0,50.0,92.0,14,AK Jyden
+Aalborg Cup 2007,2007-09-21,male,Lars Bojsen,103.3,125.0,-130.0,-130.0,-155.0,-155.0,-155.0,125.0,0.0,0.0,19,VK 49

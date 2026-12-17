@@ -1,0 +1,110 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+O'zbekiston kubogi U15,2023-10-15,female 33 kg,Ro'zmetova Zarina,0.0,30.0,32.0,-34.0,38.0,41.0,43.0,32.0,43.0,75.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 33 kg,Upayeva Gulbanu,0.0,-30.0,30.0,33.0,39.0,-41.0,41.0,33.0,41.0,74.0,0,Karakalpakstan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 33 kg,Xidrboyeva Zebuzar,0.0,26.0,30.0,-32.0,35.0,-38.0,-40.0,30.0,35.0,65.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 33 kg,Turdialiyeva Shahnoza,0.0,25.0,-27.0,-29.0,32.0,-35.0,-35.0,25.0,32.0,57.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 36 kg,Doniyarova Gulchehra,0.0,-30.0,30.0,35.0,37.0,42.0,44.0,35.0,44.0,79.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 36 kg,Azimboyeva Dinora,0.0,25.0,31.0,-34.0,35.0,-41.0,41.0,31.0,41.0,72.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 40 kg,Uralova Mushtariy,0.0,-47.0,47.0,50.0,62.0,65.0,67.0,50.0,67.0,117.0,0,Tashkent Region,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 40 kg,Musurmonova Gulmina,0.0,35.0,-39.0,-40.0,40.0,44.0,-47.0,35.0,44.0,79.0,0,Surkhandarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 40 kg,Jabbarova Sevinchoy,0.0,29.0,-32.0,-33.0,38.0,41.0,-46.0,29.0,41.0,70.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 40 kg,Abdumutalova Shaxzoda,0.0,25.0,30.0,-32.0,35.0,38.0,-40.0,30.0,38.0,68.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 40 kg,Dauletbaeva Biybinaz,0.0,25.0,27.0,-30.0,33.0,35.0,-36.0,27.0,35.0,62.0,0,Karakalpakstan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 45 kg,Xodjiyeva Malika,0.0,-52.0,52.0,55.0,63.0,65.0,-68.0,55.0,65.0,120.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 45 kg,Odilova Munisa,0.0,50.0,-53.0,53.0,65.0,-68.0,-68.0,53.0,65.0,118.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 45 kg,Qadamboyeva Feruza,0.0,45.0,48.0,51.0,55.0,58.0,61.0,51.0,61.0,112.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 45 kg,Boltayeva Munisa,0.0,44.0,47.0,50.0,54.0,57.0,59.0,50.0,59.0,109.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 45 kg,To'ramirzayeva Gulyora,0.0,25.0,30.0,-33.0,30.0,35.0,-38.0,30.0,35.0,65.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 49 kg,Tilavova Sarvara,0.0,48.0,52.0,-54.0,56.0,59.0,63.0,52.0,63.0,115.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 49 kg,Nurullayeva Shohzoda,0.0,45.0,47.0,49.0,-55.0,57.0,-63.0,49.0,57.0,106.0,0,Karakalpakstan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 49 kg,Bozorova Muxlisa,0.0,44.0,47.0,-52.0,-58.0,58.0,-61.0,47.0,58.0,105.0,0,Bukhara,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 55 kg,Abdullaxakova Zarina,0.0,60.0,63.0,65.0,70.0,75.0,-78.0,65.0,75.0,140.0,0,Andijan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 55 kg,G'aniyeva Rayxona,0.0,-60.0,60.0,-63.0,73.0,77.0,-80.0,60.0,77.0,137.0,0,Andijan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 55 kg,Qo'ziboyeva Shahina,0.0,56.0,59.0,-61.0,74.0,76.0,-77.0,59.0,76.0,135.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 55 kg,Raxmanova O'g'iloy,0.0,53.0,57.0,-60.0,72.0,77.0,-81.0,57.0,77.0,134.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 55 kg,Kupaysinova Sarvinoz,0.0,55.0,-60.0,60.0,72.0,-78.0,-78.0,60.0,72.0,132.0,0,Surkhandarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 55 kg,Kamilova Kamola,0.0,54.0,57.0,-61.0,65.0,69.0,73.0,57.0,73.0,130.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 55 kg,Abdurayimova Bibinur,0.0,15.0,0.0,0.0,20.0,0.0,0.0,15.0,20.0,35.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 55 kg,Ramazonova Zulfiya,0.0,68.0,70.0,72.0,0.0,0.0,0.0,72.0,0.0,0.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 59 kg,Komilova Nilufar,0.0,68.0,70.0,-73.0,80.0,83.0,-85.0,70.0,83.0,153.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 59 kg,Xudoynazarova Shaxrizoda,0.0,55.0,-58.0,-58.0,60.0,65.0,-68.0,55.0,65.0,120.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 59 kg,Komilova Shahrizoda,0.0,43.0,46.0,-50.0,55.0,60.0,63.0,46.0,63.0,109.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 59 kg,Sobirova Zarnigor,0.0,-40.0,40.0,42.0,50.0,52.0,-55.0,42.0,52.0,94.0,0,Andijan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 64 kg,Abdumutalova Marjona,0.0,84.0,-86.0,87.0,-101.0,-101.0,101.0,87.0,101.0,188.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 64 kg,Sharipova Amina,0.0,70.0,74.0,76.0,85.0,91.0,95.0,76.0,95.0,171.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 64 kg,Xoldorova Dilnura,0.0,71.0,74.0,-76.0,86.0,-90.0,-90.0,74.0,86.0,160.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 64 kg,Ro'ziqulova Hulkar,0.0,65.0,70.0,72.0,85.0,-88.0,88.0,72.0,88.0,160.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 64 kg,Matmuratova Gulmiyra,0.0,50.0,54.0,-57.0,63.0,67.0,-70.0,54.0,67.0,121.0,0,Karakalpakstan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 64 kg,Xojimurodova Suydixon,0.0,40.0,44.0,46.0,50.0,54.0,-56.0,46.0,54.0,100.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female 71 kg,Xudayarova Mehrangiz,0.0,45.0,50.0,53.0,55.0,60.0,-63.0,53.0,60.0,113.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female +71 kg,Karimova E'zoza,0.0,70.0,73.0,-75.0,-87.0,-87.0,87.0,73.0,87.0,160.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female +71 kg,Ulug'ova Durdona,0.0,65.0,70.0,73.0,77.0,82.0,-87.0,73.0,82.0,155.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female +71 kg,Jamolova Shabnam,0.0,65.0,68.0,70.0,78.0,81.0,83.0,70.0,83.0,153.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,female +71 kg,Temurova Gulzoda,0.0,53.0,-56.0,-56.0,67.0,70.0,0.0,53.0,70.0,123.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 36 kg,Sadullayev Samandar,0.0,47.0,49.0,-51.0,57.0,60.0,-65.0,49.0,60.0,109.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 36 kg,Kuzmin Farrux,0.0,41.0,44.0,45.0,53.0,-56.0,56.0,45.0,56.0,101.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 36 kg,Qadamboyev Boburbek,0.0,38.0,41.0,43.0,50.0,54.0,-56.0,43.0,54.0,97.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 36 kg,Madaminov Murat,0.0,37.0,40.0,42.0,47.0,50.0,53.0,42.0,53.0,95.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 36 kg,Do'lanov Xamdamboy,0.0,35.0,38.0,-40.0,-43.0,43.0,-46.0,38.0,43.0,81.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 36 kg,Akbarov Javlonbek,0.0,25.0,28.0,-30.0,32.0,35.0,-39.0,28.0,35.0,63.0,0,Samarkand,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 40 kg,Pardayev Alisher,0.0,50.0,54.0,55.0,63.0,65.0,-70.0,55.0,65.0,120.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 40 kg,Rustambekov Elbek,0.0,35.0,38.0,-40.0,43.0,46.0,-49.0,38.0,46.0,84.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 40 kg,Imomqulov Zuxriddin,0.0,33.0,36.0,-38.0,-40.0,43.0,-46.0,36.0,43.0,79.0,0,Surkhandarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,Abdiraximov Abdullobek,0.0,62.0,65.0,-67.0,77.0,82.0,85.0,65.0,85.0,150.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,G'aybullayev Adham,0.0,62.0,66.0,69.0,73.0,-77.0,77.0,69.0,77.0,146.0,0,Bukhara,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,Dadajonov Azizbek,0.0,-60.0,-60.0,60.0,70.0,74.0,77.0,60.0,77.0,137.0,0,University,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,Kurbanbayev Jasur,0.0,57.0,60.0,-62.0,71.0,75.0,-78.0,60.0,75.0,135.0,0,University,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,Toshkulov Shayboniyxon,0.0,56.0,-59.0,-59.0,79.0,-82.0,-82.0,56.0,79.0,135.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,Turdiyev Nurbek,0.0,45.0,50.0,-53.0,55.0,-60.0,60.0,50.0,60.0,110.0,0,University,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,G'anijonov Maxmudboy,0.0,45.0,-48.0,48.0,55.0,59.0,62.0,48.0,62.0,110.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,G'afurov Aziz,0.0,45.0,-47.0,-48.0,56.0,60.0,-62.0,45.0,60.0,105.0,0,Bukhara,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 44 kg,Eshimov Ozodbek,0.0,35.0,38.0,41.0,-45.0,45.0,-50.0,41.0,45.0,86.0,0,Jizzakh,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Zoxidjonov Maxmudjon,0.0,73.0,76.0,-79.0,90.0,-95.0,-96.0,76.0,90.0,166.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Hayrullayev Ruslan,0.0,70.0,73.0,75.0,90.0,-93.0,-93.0,75.0,90.0,165.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Maxmudjanov Asliddin,0.0,67.0,-70.0,-70.0,83.0,-85.0,-85.0,67.0,83.0,150.0,0,Tashkent Region,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Abdirashitov Sanjar,0.0,57.0,61.0,63.0,74.0,76.0,-78.0,63.0,76.0,139.0,0,University,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Shoaxmatov Anvar,0.0,58.0,61.0,-64.0,72.0,-76.0,78.0,61.0,78.0,139.0,0,University,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Bazarbaev Ramazan,0.0,58.0,62.0,-65.0,70.0,75.0,-78.0,62.0,75.0,137.0,0,Karakalpakstan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Axmadjanov Xayotbek,0.0,57.0,60.0,-63.0,71.0,-74.0,74.0,60.0,74.0,134.0,0,University,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Nomozov Elbek,0.0,56.0,59.0,-62.0,69.0,74.0,-76.0,59.0,74.0,133.0,0,Jizzakh,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Xaydarov Asliddin,0.0,45.0,50.0,-55.0,55.0,-60.0,0.0,50.0,55.0,105.0,0,Navoi,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 49 kg,Hotamov Abduraxmon,0.0,40.0,-42.0,-42.0,45.0,51.0,54.0,40.0,54.0,94.0,0,Fergana,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,ABDUMUTALOV ALIJON,0.0,79.0,82.0,84.0,100.0,103.0,105.0,84.0,105.0,189.0,0,Tashkent Region,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,Bahromov Aslbek,0.0,79.0,-82.0,-82.0,98.0,-101.0,-101.0,79.0,98.0,177.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,Qutbiddinov Azizbek,0.0,75.0,78.0,-80.0,93.0,95.0,-97.0,78.0,95.0,173.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,Toshpulatov Muxammadali,0.0,70.0,74.0,-77.0,88.0,92.0,95.0,74.0,95.0,169.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,JALGASHOV ALI,0.0,-66.0,66.0,71.0,88.0,91.0,-93.0,71.0,91.0,162.0,0,Tashkent Region,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,Isrojdinov Muhammadyusuf,0.0,65.0,-70.0,-72.0,80.0,-85.0,85.0,65.0,85.0,150.0,0,Fergana,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,Allaberdiev Alibek,0.0,63.0,66.0,-69.0,80.0,-85.0,-85.0,66.0,80.0,146.0,0,Karakalpakstan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,Ahmatqulov Islombek,0.0,50.0,53.0,-55.0,68.0,71.0,73.0,53.0,73.0,126.0,0,Syrdarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,Abduhalimov Anvar,0.0,40.0,45.0,48.0,51.0,57.0,-60.0,48.0,57.0,105.0,0,Surkhandarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 55 kg,Sodiqjonov Jaxongir,0.0,40.0,-44.0,-46.0,45.0,48.0,52.0,40.0,52.0,92.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,Yoqubjonov Mansurbek,0.0,87.0,90.0,92.0,109.0,112.0,115.0,92.0,115.0,207.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,Boltayev Asilbek,0.0,80.0,83.0,-85.0,104.0,110.0,113.0,83.0,113.0,196.0,0,Samarkand,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,ERGASHEV BEXRUZ,0.0,80.0,83.0,86.0,103.0,107.0,-111.0,86.0,107.0,193.0,0,Tashkent Region,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,Muxammadjonov Firdavs,0.0,78.0,83.0,-86.0,97.0,102.0,-105.0,83.0,102.0,185.0,0,Andijan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,Akramov Abudovud,0.0,76.0,79.0,-82.0,95.0,99.0,101.0,79.0,101.0,180.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,To'rayev Anvar,0.0,72.0,75.0,-78.0,88.0,91.0,94.0,75.0,94.0,169.0,0,Bukhara,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,Utemuratov Erjan,0.0,70.0,75.0,-77.0,83.0,85.0,90.0,75.0,90.0,165.0,0,Karakalpakstan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,Rozzoqberganov Razzoqbergan,0.0,55.0,60.0,63.0,75.0,-79.0,79.0,63.0,79.0,142.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 61 kg,Yusupov Sultonali,0.0,-35.0,-35.0,35.0,-47.0,-47.0,47.0,35.0,47.0,82.0,0,Surkhandarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,Ziyodullayev Nodir,0.0,100.0,103.0,105.0,119.0,124.0,127.0,105.0,127.0,232.0,0,Kashkadarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,ABDUMALIKOV NURMATJON,0.0,101.0,-104.0,-104.0,-122.0,-123.0,127.0,101.0,127.0,228.0,0,Tashkent Region,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,Uralov Dostonbek,0.0,94.0,-99.0,-100.0,115.0,120.0,123.0,94.0,123.0,217.0,0,Surkhandarya,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,Azimbayev Dastonbek,0.0,85.0,-89.0,-92.0,105.0,-110.0,-113.0,85.0,105.0,190.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,Xamidov Ilxomjon,0.0,-80.0,80.0,85.0,95.0,100.0,-105.0,85.0,100.0,185.0,0,Andijan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,Masharipov Jaloladdin,0.0,78.0,80.0,83.0,94.0,-97.0,97.0,83.0,97.0,180.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,Xakimov Sardor,0.0,66.0,69.0,71.0,82.0,86.0,89.0,71.0,89.0,160.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,Vasilev Roman,0.0,60.0,63.0,-65.0,80.0,83.0,86.0,63.0,86.0,149.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 67 kg,Abdumannobov Humoyun,0.0,50.0,-55.0,-55.0,68.0,73.0,-75.0,50.0,73.0,123.0,0,Fergana,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 73 kg,Berdiyev Behzodbek,0.0,113.0,-115.0,-117.0,131.0,136.0,-139.0,113.0,136.0,249.0,0,Tashkent Region,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 73 kg,Karimov Otabek,0.0,98.0,102.0,106.0,120.0,126.0,130.0,106.0,130.0,236.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 73 kg,Idiev Elbek,0.0,77.0,81.0,85.0,97.0,101.0,-105.0,85.0,101.0,186.0,0,Bukhara,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 73 kg,Bekturganov Bayrambay,0.0,70.0,-75.0,-75.0,80.0,85.0,-90.0,70.0,85.0,155.0,0,Karakalpakstan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 73 kg,Tursunboyev Muhammadaziz,0.0,45.0,47.0,50.0,60.0,65.0,-68.0,50.0,65.0,115.0,0,Andijan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 81 kg,Xakimjonov Muxammadsoli,0.0,100.0,104.0,106.0,120.0,124.0,-127.0,106.0,124.0,230.0,0,Andijan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 81 kg,Rustamxonov Sardorbek,0.0,95.0,98.0,100.0,114.0,-120.0,0.0,100.0,114.0,214.0,0,Namangan,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male 81 kg,Farxodov Kamoliddin,0.0,-77.0,77.0,83.0,95.0,-100.0,100.0,83.0,100.0,183.0,0,Tashkent City,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male +81 kg,Qadamov Bexruzbek,0.0,105.0,110.0,-115.0,131.0,140.0,-143.0,110.0,140.0,250.0,0,University,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male +81 kg,Zokirov Javoxir,0.0,75.0,80.0,-83.0,90.0,95.0,-100.0,80.0,95.0,175.0,0,Khorezm,Kichik o'smirlar
+O'zbekiston kubogi U15,2023-10-15,male +81 kg,Jumayev Otabek,0.0,-70.0,70.0,75.0,90.0,95.0,-100.0,75.0,95.0,170.0,0,Surkhandarya,Kichik o'smirlar

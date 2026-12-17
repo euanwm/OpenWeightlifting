@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Baltic Cup,2012-06-09,female 48,Mukkala Kirsi-Marja,29.8,30.0,0,0,35.0,0,0,30.0,35.0,65.0,13,RoRe,kv
+Baltic Cup,2012-06-09,female 63,Puputti Jenni,59.9,76.0,0,0,90.0,0,0,76.0,90.0,166.0,26,TP,kv
+Baltic Cup,2012-06-09,male 85,Kaikkonen Henri,77.25,110.0,0,0,140.0,0,0,110.0,140.0,250.0,19,PaPu,kv
+Baltic Cup,2012-06-09,male 94,Hartikainen Iiro,87.35,132.0,0,0,163.0,0,0,132.0,163.0,295.0,34,JoPuPo,kv

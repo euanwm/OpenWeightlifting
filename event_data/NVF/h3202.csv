@@ -1,0 +1,24 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin KM Hordaland,2016-10-15,female - Ungdom Kvinner 44kg,Mathilde Loy Enger,0,14.0,0,0,18.0,0,0,14.0,18.0,32.0,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Ungdom Kvinner 53kg,Tiril Boge,0,54.0,0,0,66.0,0,0,54.0,66.0,120.0,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Ungdom Kvinner 63kg,Hedda Hauge Aasgård,0,32.0,0,0,43.0,0,0,32.0,43.0,75.0,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Junior Kvinner 53kg,Bettine Carlsen,0,52.0,0,0,68.0,0,0,52.0,68.0,120.0,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Junior Kvinner 58kg,Malin Alise Forberg,0,41.0,0,0,58.0,0,0,41.0,58.0,99.0,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Junior Kvinner 75kg,Evina Güley Ucar,0,53.0,0,0,71.0,0,0,53.0,71.0,124.0,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Senior Kvinner 53kg,Sarah Hovden Øvsthus,0,77.0,0,0,93.0,0,0,77.0,93.0,170.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Senior Kvinner 58kg,Camilla Carlsen,0,55.0,0,0,68.0,0,0,55.0,68.0,123.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Senior Kvinner 69kg,Tonje Boge,0,56.0,0,0,75.0,0,0,56.0,75.0,131.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Senior Kvinner 69kg,Ingeborg Bern Egeland,0,0,0,0,67.0,0,0,0.0,67.0,0.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Senior Kvinner 69kg,Janne Skorpen Knudsen,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Senior Kvinner 75kg,Iben Bergstrøm,0,51.0,0,0,65.0,0,0,51.0,65.0,116.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Senior Kvinner 75kg,Ragnhild Sørensen,0,66.0,0,0,83.0,0,0,66.0,83.0,149.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,female - Senior Kvinner +75kg,Emily Ellefsen,0,65.0,0,0,83.0,0,0,65.0,83.0,148.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Senior Menn 85kg,Robin Lee Lange,0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Senior Menn 85kg,Lars Espedal,0,101.0,0,0,105.0,0,0,101.0,105.0,206.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Senior Menn 85kg,Patricio Yanez,0,94.0,0,0,121.0,0,0,94.0,121.0,215.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Senior Menn 94kg,Håkon Lorentzen,0,107.0,0,0,140.0,0,0,107.0,140.0,247.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Senior Menn 94kg,Øystein Sæten Hoff,0,84.0,0,0,109.0,0,0,84.0,109.0,193.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Senior Menn 94kg,Fabian Fosse,0,120.0,0,0,140.0,0,0,120.0,140.0,260.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Senior Menn +105kg,Ove Hordnes,0,121.0,0,0,155.0,0,0,121.0,155.0,276.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Veteran Menn M2 +105kg,Preben Solheim,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,AK Bjørgvin,Veteran Menn M2,Bergenshallen
+AK Bjørgvin KM Hordaland,2016-10-15,male - Veteran Menn M3 85kg,Paul Marhaug,0,80.0,0,0,106.0,0,0,80.0,106.0,186.0,0,MILO IL,Veteran Menn M3,Bergenshallen

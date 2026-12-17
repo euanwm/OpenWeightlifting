@@ -1,0 +1,28 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Ladies Open,2016-01-09,female -48kg,Siff Wibling,47.0,-40.0,41.0,-44.0,-50.0,-50.0,50.0,41.0,50.0,91.0,12,AK Viking
+Ladies Open,2016-01-09,female -53           kg,Rikke Jakobsen,51.3,42.0,45.0,47.0,51.0,54.0,-57.0,47.0,54.0,101.0,41,Ålholm IF
+Ladies Open,2016-01-09,female -53           kg,Maja Fjeldsøe Tønnesen,52.2,35.0,39.0,43.0,45.0,49.0,53.0,43.0,53.0,96.0,24,Århus Crossfit Vægtløftning
+Ladies Open,2016-01-09,female -53           kg,Marga Jørgensen,51.4,35.0,-38.0,-38.0,46.0,50.0,52.0,35.0,52.0,87.0,60,Ringsted IF
+Ladies Open,2016-01-09,female -53           kg,Jasmin Agertoft,49.7,27.0,30.0,33.0,40.0,-43.0,43.0,33.0,43.0,76.0,14,Napoleon Complex Barbell Club
+Ladies Open,2016-01-09,female -58           kg,Katrine Bruhn,54.5,-60.0,60.0,63.0,71.0,75.0,-78.0,63.0,75.0,138.0,24,Løfteriet Vægtløftning
+Ladies Open,2016-01-09,female -58           kg,Sandra Høgfeldt Jensen,57.5,61.0,-64.0,-64.0,70.0,73.0,-76.0,61.0,73.0,134.0,21,VK Kono
+Ladies Open,2016-01-09,female -58           kg,Mille Celina Søgaard,54.1,50.0,-52.0,52.0,64.0,68.0,70.0,52.0,70.0,122.0,21,Bagsværd VK
+Ladies Open,2016-01-09,female -58           kg,Josiane Uwera,57.1,-40.0,43.0,-47.0,55.0,60.0,-64.0,43.0,60.0,103.0,29,Århus Crossfit Vægtløftning
+Ladies Open,2016-01-09,female -58           kg,Freja Obel Rosendahl,57.8,-60.0,-60.0,-61.0,70.0,-74.0,-74.0,0.0,70.0,0.0,16,AK Viking
+Ladies Open,2016-01-09,female -63           kg,Vicki Lyager Jensen,63.0,45.0,49.0,54.0,60.0,64.0,-68.0,54.0,64.0,118.0,32,VK Heden
+Ladies Open,2016-01-09,female -63           kg,Birgitte Bundgaard,58.2,47.0,49.0,50.0,58.0,61.0,-64.0,50.0,61.0,111.0,49,Ålholm IF
+Ladies Open,2016-01-09,female -63           kg,Amanda Obel Rosendahl,62.1,33.0,36.0,-39.0,51.0,54.0,-57.0,36.0,54.0,90.0,53,AK Viking
+Ladies Open,2016-01-09,female -63           kg,Charlotte L. Rasmussen,61.7,35.0,38.0,40.0,44.0,48.0,-51.0,40.0,48.0,88.0,23,AK Atlas
+Ladies Open,2016-01-09,female -69           kg,Amanda Manfeld Groves,65.9,60.0,65.0,70.0,-70.0,70.0,75.0,70.0,75.0,145.0,24,Napoleon Complex Barbell Club
+Ladies Open,2016-01-09,female -69           kg,Rikke Koreska Andersen,68.6,48.0,51.0,53.0,58.0,61.0,-63.0,53.0,61.0,114.0,23,AK Viking
+Ladies Open,2016-01-09,female -69           kg,Nanna Lønstrup Vigild,65.4,45.0,-50.0,-50.0,60.0,65.0,68.0,45.0,68.0,113.0,21,Napoleon Complex Barbell Club
+Ladies Open,2016-01-09,female -69           kg,Eugenia Spiriadis,65.2,41.0,43.0,-45.0,61.0,-64.0,64.0,43.0,64.0,107.0,34,Landskrona Atletklubb
+Ladies Open,2016-01-09,female -69           kg,Tasha Mac Brayd,65.9,45.0,-51.0,51.0,50.0,55.0,-62.0,51.0,55.0,106.0,22,VK Heden
+Ladies Open,2016-01-09,female -69           kg,Elisa Kofod Mogensen,65.1,33.0,36.0,-41.0,47.0,53.0,60.0,36.0,60.0,96.0,30,VK Heden
+Ladies Open,2016-01-09,female -69           kg,Caroline Gernsøe,63.4,-35.0,35.0,37.0,45.0,47.0,49.0,37.0,49.0,86.0,16,Bagsværd VK
+Ladies Open,2016-01-09,female -69           kg,Mary Lee Hjort,65.5,35.0,-39.0,-39.0,45.0,47.0,-50.0,35.0,47.0,82.0,29,Ålholm IF
+Ladies Open,2016-01-09,female -75           kg,Maja Thomassen,74.4,70.0,-74.0,-78.0,75.0,80.0,-85.0,70.0,80.0,150.0,25,AK Atlas
+Ladies Open,2016-01-09,female -75           kg,Caroline Giessing,69.6,33.0,35.0,37.0,46.0,48.0,50.0,37.0,50.0,87.0,19,AK Viking
+Ladies Open,2016-01-09,female +75kg,Henriette Davidsen,81.8,50.0,54.0,57.0,58.0,63.0,64.0,57.0,64.0,121.0,48,Bagsværd VK
+Ladies Open,2016-01-09,female +75kg,Maddalena Tovazzi,75.8,41.0,45.0,-47.0,50.0,55.0,-58.0,45.0,55.0,100.0,27,Napoleon Complex Barbell Club
+Ladies Open,2016-01-09,female +75kg,Maria Sparrevath,83.5,30.0,35.0,-41.0,45.0,51.0,-56.0,35.0,51.0,86.0,35,Århus Atlet Klub

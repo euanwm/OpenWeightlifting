@@ -1,0 +1,21 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 48,Kononen Iita,43.2,24.0,0,0,37.0,0,0,24.0,37.0,61.0,11,ÄH,ks
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 53,Vanninen Anna,51.5,22.0,0,0,36.0,0,0,22.0,36.0,58.0,13,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 58,Vihantola Emilia,57.2,65.0,0,0,84.0,0,0,65.0,84.0,149.0,32,CFK,ks
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 58,Manninen Olivia,56.3,30.0,0,0,51.0,0,0,30.0,51.0,81.0,15,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 63,Holopainen Jonna,58.6,27.0,0,0,38.0,0,0,27.0,38.0,65.0,13,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 63,Korhonen Venla,61.6,0.0,0,0,48.0,0,0,0.0,48.0,0.0,15,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 69,Kääriäinen Annu,67.8,51.0,0,0,66.0,0,0,51.0,66.0,117.0,17,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 69,Ristolainen Linnea,68.4,40.0,0,0,52.0,0,0,40.0,52.0,92.0,18,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 75,Hiisjärvi Henna,73.4,60.0,0,0,78.0,0,0,60.0,78.0,138.0,33,Herakles,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 75,Ristolainen Kaisa,73.2,47.0,0,0,65.0,0,0,47.0,65.0,112.0,40,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 75,Sivonen Emmi,72.8,45.0,0,0,64.0,0,0,45.0,64.0,109.0,23,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,female 90,Ovaskainen Niina,76.1,54.0,0,0,66.0,0,0,54.0,66.0,120.0,38,CFK,ks
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,male 69,Niemelä Lasse,67.8,80.0,0,0,90.0,0,0,80.0,90.0,170.0,16,SaWo,ks
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,male 69,Riekkinen Arttu,64.3,65.0,0,0,75.0,0,0,65.0,75.0,140.0,15,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,male 77,Korhonen Juuso,74.7,85.0,0,0,100.0,0,0,85.0,100.0,185.0,23,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,male 77,Skriko Tuomas,76.4,60.0,0,0,90.0,0,0,60.0,90.0,150.0,34,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,male 85,Karppinen Lauri,83.6,105.0,0,0,120.0,0,0,105.0,120.0,225.0,30,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,male 85,Lyly Joona,80.0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,23,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,male 85,Mulari Ville,84.2,85.0,0,0,0.0,0,0,85.0,0.0,0.0,24,SaWo,jv
+Avoimet Kuopion mestaruuskilpailut,2017-12-06,male 94,Huovinen Sami,92.3,90.0,0,0,112.0,0,0,90.0,112.0,202.0,31,KiurU,jv

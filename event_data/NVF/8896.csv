@@ -1,3 +1,3 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2026-02-27,male - Veteran Menn over 55,Jan Robert Solli,79,50,0,0,85,90,0,50,90,140
-Tønsberg-Kam. Seriestevne,2026-02-27,male - Senior Menn,Emil Martin Harcourt,88,100,105,-107,-130,-130,-130,105,0.0,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2026-02-27,male - Veteran Menn over 55 79kg,Jan Robert Solli,0,50,0,0,85,90,0,50,90,140,0,Tønsberg-Kam.,Veteran Menn over 55,Tk-Hallen
+Tønsberg-Kam. Seriestevne,2026-02-27,male - Senior Menn 88kg,Emil Martin Harcourt,0,100,105,-107,-130,-130,-130,105,0.0,0.0,0,Tønsberg-Kam.,Senior Menn,Tk-Hallen

@@ -1,0 +1,24 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Haustmót LSÍ,2023-09-30,female 49 kg,Þórdís Viðarsdóttir,46.8,25.0,28.0,31.0,38.0,40.0,43.0,31.0,43.0,74.0,14,LFR,U15
+Haustmót LSÍ,2023-09-30,female 55 kg,Birna Ólafsdóttir,51.95,35.0,40.0,-45.0,-45.0,45.0,50.0,40.0,50.0,90.0,15,LFK,U15
+Haustmót LSÍ,2023-09-30,female 59 kg,Thelma Mist Oddsdóttir,57.9,67.0,70.0,-73.0,80.0,85.0,-88.0,70.0,85.0,155.0,21,LFK,U23
+Haustmót LSÍ,2023-09-30,female 59 kg,Freyja Björt Svavarsdóttir,57.9,-47.0,47.0,50.0,63.0,65.0,68.0,50.0,68.0,118.0,18,LFR,U20
+Haustmót LSÍ,2023-09-30,female 64 kg,Elísa Magnúsdóttir Dison,61.25,30.0,-34.0,35.0,40.0,43.0,46.0,35.0,46.0,81.0,16,ARM,U17
+Haustmót LSÍ,2023-09-30,female 64 kg,Árdís Grétarsdóttir,63.35,-56.0,-56.0,-56.0,0.0,0.0,0.0,0.0,0.0,0.0,51,LFM,M50
+Haustmót LSÍ,2023-09-30,female 64 kg,Bríet Anna Heiðarsdóttir,60.8,-61.0,61.0,64.0,-72.0,-73.0,-73.0,64.0,0.0,0.0,18,LFR,U20
+Haustmót LSÍ,2023-09-30,female 71 kg,Sólveig Þórðardóttir,70.4,59.0,-61.0,-62.0,70.0,73.0,-75.0,59.0,73.0,132.0,19,LFR,U20
+Haustmót LSÍ,2023-09-30,female 71 kg,Guðrún Katrín Viktorsdóttir,70.6,50.0,53.0,-56.0,65.0,68.0,70.0,53.0,70.0,123.0,23,LFK,U23
+Haustmót LSÍ,2023-09-30,female 71 kg,Steindís Elín Magnúsdóttir,67.9,45.0,47.0,-50.0,55.0,59.0,63.0,47.0,63.0,110.0,15,LFR,U15
+Haustmót LSÍ,2023-09-30,female 71 kg,Hólmfríður Bjartmarsdóttir,67.2,-42.0,43.0,46.0,53.0,57.0,-63.0,46.0,57.0,103.0,14,LFR,U15
+Haustmót LSÍ,2023-09-30,female 71 kg,Rakel Sara Snorradóttir,70.1,42.0,-45.0,-47.0,50.0,53.0,-58.0,42.0,53.0,95.0,17,LFR,U17
+Haustmót LSÍ,2023-09-30,female 81 kg,Selma Gísladóttir,79.1,68.0,72.0,-75.0,83.0,-87.0,-87.0,72.0,83.0,155.0,24,LFR,S
+Haustmót LSÍ,2023-09-30,female 87+ kg,Erla Ágústsdóttir,114.3,92.0,95.0,-97.0,100.0,105.0,108.0,95.0,108.0,203.0,22,LFK,U23
+Haustmót LSÍ,2023-09-30,female 87+ kg,Ragna Helgadóttir,104.1,60.0,-63.0,64.0,78.0,-82.0,82.0,64.0,82.0,146.0,30,LFK,S
+Haustmót LSÍ,2023-09-30,female 87+ kg,Guðrún Helga Sigurðardóttir,111.1,55.0,-60.0,60.0,-73.0,73.0,75.0,60.0,75.0,135.0,17,ÍFV,U17
+Haustmót LSÍ,2023-09-30,female 87+ kg,Ásta Sachi Jónasdóttir,91.7,-54.0,53.0,55.0,73.0,76.0,80.0,55.0,80.0,135.0,23,LFR,U23
+Haustmót LSÍ,2023-09-30,male 67 kg,Stígur Bergmann Þórðarson,61.45,42.0,45.0,-47.0,45.0,50.0,53.0,45.0,53.0,98.0,15,LFM,U15
+Haustmót LSÍ,2023-09-30,male 73 kg,Guðjón Gauti Vignisson,71.2,-35.0,37.0,42.0,40.0,47.0,-56.0,42.0,47.0,89.0,14,LFM,U15
+Haustmót LSÍ,2023-09-30,male 89 kg,Viktor Freyr Vilhjálmsson,87.65,-85.0,-85.0,85.0,107.0,113.0,120.0,85.0,120.0,205.0,27,LFK,S
+Haustmót LSÍ,2023-09-30,male 89 kg,Aron Kristinn Ágústsson,84.7,-85.0,85.0,-90.0,100.0,-110.0,-110.0,85.0,100.0,185.0,22,LFK,U23
+Haustmót LSÍ,2023-09-30,male 89 kg,Breki Snorrason,83.65,-105.0,-105.0,-107.0,-115.0,-115.0,115.0,0.0,115.0,0.0,22,LFK,U23
+Haustmót LSÍ,2023-09-30,male 109 kg,Svanur Þór Vilhjálmsson,106.0,115.0,118.0,-120.0,-140.0,140.0,144.0,118.0,144.0,262.0,23,LFK,U23

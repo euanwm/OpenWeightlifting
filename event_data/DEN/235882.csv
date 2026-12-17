@@ -1,0 +1,114 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Begynder,2014-04-05,male -56kg,Christian Denoux,44.8,24.0,27.0,-29.0,29.0,31.0,33.0,27.0,33.0,60.0,11,AK Viking
+DM Begynder,2014-04-05,male -56kg,Rasmus Nancke Nilsson,46.6,25.0,28.0,-30.0,-32.0,32.0,-36.0,28.0,32.0,60.0,11,AK Viking
+DM Begynder,2014-04-05,male -56kg,Christoffer Johansen,40.0,20.0,-22.0,23.0,26.0,29.0,32.0,23.0,32.0,55.0,10,AK Viking
+DM Begynder,2014-04-05,male -56kg,Marcus Mørkedal,54.8,11.0,13.0,14.0,13.0,15.0,17.0,14.0,17.0,31.0,11,Ringsted IF
+DM Begynder,2014-04-05,male -56kg,Magnus Johansen,25.6,10.0,11.0,12.0,-10.0,10.0,11.0,12.0,11.0,23.0,8,AK Viking
+DM Begynder,2014-04-05,male -62kg,Dion Wibling,62.0,50.0,55.0,-58.0,60.0,-65.0,65.0,55.0,65.0,120.0,16,AK Viking
+DM Begynder,2014-04-05,male -69kg,Thor Dal Wellendorph,65.6,-75.0,76.0,80.0,95.0,98.0,-106.0,80.0,98.0,178.0,20,AK Jyden
+DM Begynder,2014-04-05,male -69kg,Patrick Møller Filyo,65.9,61.0,65.0,70.0,88.0,93.0,97.0,70.0,97.0,167.0,24,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,male -69kg,Nicolai Borre Christensen,65.3,70.0,-74.0,-75.0,-90.0,90.0,96.0,70.0,96.0,166.0,22,Ålholm IF
+DM Begynder,2014-04-05,male -69kg,Viktor Jankovic,65.9,-61.0,-61.0,61.0,77.0,81.0,84.0,61.0,84.0,145.0,15,Ålholm IF
+DM Begynder,2014-04-05,male -69kg,Mikael Grønlund Larsen,67.6,59.0,62.0,-64.0,75.0,83.0,-88.0,62.0,83.0,145.0,20,AK Jyden
+DM Begynder,2014-04-05,male -69kg,Benjamin Lorenzen,68.6,-47.0,47.0,50.0,50.0,55.0,57.0,50.0,57.0,107.0,16,Freja VF
+DM Begynder,2014-04-05,male -69kg,Michael Pedersen,69.0,-42.0,42.0,47.0,50.0,53.0,55.0,47.0,55.0,102.0,16,Freja VF
+DM Begynder,2014-04-05,male -77kg,Glen Poulsen,75.4,85.0,-90.0,95.0,116.0,121.0,-125.0,95.0,121.0,216.0,25,AK Atlas
+DM Begynder,2014-04-05,male -77kg,Alexander Toulaev,75.7,91.0,96.0,100.0,111.0,-116.0,-116.0,100.0,111.0,211.0,28,Sportshøjskolen
+DM Begynder,2014-04-05,male -77kg,Sebastian Dam,75.8,75.0,80.0,86.0,100.0,105.0,112.0,86.0,112.0,198.0,22,Sportshøjskolen
+DM Begynder,2014-04-05,male -77kg,Christian Boelsgård Godskesen,75.3,70.0,75.0,80.0,90.0,100.0,105.0,80.0,105.0,185.0,25,IK 99
+DM Begynder,2014-04-05,male -77kg,Martin Phuc Tran,76.0,75.0,80.0,-0.0,95.0,100.0,-0.0,80.0,100.0,180.0,18,Sportshøjskolen
+DM Begynder,2014-04-05,male -77kg,Lasse Boelck Paulsen,76.5,66.0,70.0,74.0,88.0,93.0,-100.0,74.0,93.0,167.0,20,Bagsværd VK
+DM Begynder,2014-04-05,male -77kg,Nikita Kislichko,75.1,70.0,-75.0,75.0,85.0,88.0,90.0,75.0,90.0,165.0,25,AK Jyden
+DM Begynder,2014-04-05,male -77kg,Erland Gjersdal,69.7,-62.0,62.0,-70.0,78.0,84.0,-90.0,62.0,84.0,146.0,23,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,male -77kg,Martin Madsen,73.4,50.0,55.0,60.0,75.0,-80.0,80.0,60.0,80.0,140.0,25,Horsens Weightlifting
+DM Begynder,2014-04-05,male -77kg,Bo Rewers Nielsen,73.0,55.0,59.0,-62.0,75.0,80.0,-84.0,59.0,80.0,139.0,23,AK Gotha
+DM Begynder,2014-04-05,male -77kg,Peter Eskam,70.9,55.0,-58.0,58.0,75.0,79.0,81.0,58.0,81.0,139.0,35,AK Viking
+DM Begynder,2014-04-05,male -77kg,Natthawut Buasai Mikkelsen,73.5,50.0,55.0,-58.0,60.0,65.0,67.0,55.0,67.0,122.0,13,Bagsværd VK
+DM Begynder,2014-04-05,male -85kg,Niklas Sloth,84.0,105.0,-108.0,-112.0,125.0,130.0,-0.0,105.0,130.0,235.0,26,AK Jyden
+DM Begynder,2014-04-05,male -85kg,Anders Holm Meiltoft,83.4,92.0,97.0,-102.0,115.0,120.0,125.0,97.0,125.0,222.0,21,Sportshøjskolen
+DM Begynder,2014-04-05,male -85kg,Nicolai Engtoft Mark,83.7,-95.0,96.0,-101.0,110.0,-116.0,116.0,96.0,116.0,212.0,25,AK Jyden
+DM Begynder,2014-04-05,male -85kg,Mathias Glorvigen,79.6,-90.0,90.0,-95.0,105.0,115.0,120.0,90.0,120.0,210.0,23,Napoleon Complex Barbell Club
+DM Begynder,2014-04-05,male -85kg,Frederik Hess Andersen,83.8,85.0,90.0,93.0,110.0,-116.0,-120.0,93.0,110.0,203.0,20,AK Jyden
+DM Begynder,2014-04-05,male -85kg,Gudmundur Borgar Ingolfsson,83.2,82.0,87.0,-92.0,105.0,110.0,113.0,87.0,113.0,200.0,29,IK 99
+DM Begynder,2014-04-05,male -85kg,Thomas Friis,84.2,81.0,-85.0,-88.0,115.0,118.0,-120.0,81.0,118.0,199.0,31,AK Jyden
+DM Begynder,2014-04-05,male -85kg,Anders Frodo Mikkelsen,84.4,85.0,92.0,-96.0,105.0,-0.0,-0.0,92.0,105.0,197.0,30,Århus Atlet Klub
+DM Begynder,2014-04-05,male -85kg,Jimmi Peter Henriksen,83.6,-85.0,85.0,-87.0,100.0,105.0,110.0,85.0,110.0,195.0,30,Copenhagen BarBell Club
+DM Begynder,2014-04-05,male -85kg,Lasse Skovgård Olsen,78.3,75.0,80.0,85.0,101.0,104.0,-108.0,85.0,104.0,189.0,21,AK Gotha
+DM Begynder,2014-04-05,male -85kg,Kristian Frank,79.7,75.0,80.0,-83.0,100.0,-105.0,-105.0,80.0,100.0,180.0,25,Sportshøjskolen
+DM Begynder,2014-04-05,male -85kg,Thomas Holdersen,78.1,75.0,-80.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,20,Århus Atlet Klub
+DM Begynder,2014-04-05,male -85kg,Thomas Stig Jacobsen,78.0,70.0,75.0,81.0,90.0,-95.0,97.0,81.0,97.0,178.0,22,Sportshøjskolen
+DM Begynder,2014-04-05,male -85kg,Jens Christian Kofoed,84.9,76.0,80.0,-82.0,90.0,95.0,-100.0,80.0,95.0,175.0,27,Bagsværd VK
+DM Begynder,2014-04-05,male -85kg,Lasse Nielsen,84.2,65.0,70.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,20,AK Atlas
+DM Begynder,2014-04-05,male -85kg,Ali Abdul,80.3,55.0,-60.0,63.0,75.0,82.0,92.0,63.0,92.0,155.0,19,HG Vægtløftning/Styrkeløft
+DM Begynder,2014-04-05,male -85kg,Thomas Øst,77.5,50.0,56.0,61.0,80.0,85.0,90.0,61.0,90.0,151.0,25,Horsens Weightlifting
+DM Begynder,2014-04-05,male -85kg,Allan Torp,80.6,55.0,60.0,-63.0,75.0,80.0,85.0,60.0,85.0,145.0,34,IK 99
+DM Begynder,2014-04-05,male -85kg,Peter Laugesen,81.4,55.0,60.0,65.0,75.0,80.0,-85.0,65.0,80.0,145.0,22,Horsens Weightlifting
+DM Begynder,2014-04-05,male -85kg,Thomas Pedersen,84.0,55.0,58.0,60.0,70.0,75.0,80.0,60.0,80.0,140.0,16,Freja VF
+DM Begynder,2014-04-05,male -85kg,Emil Schou,77.7,47.0,50.0,-52.0,55.0,58.0,61.0,50.0,61.0,111.0,17,Freja VF
+DM Begynder,2014-04-05,male -85kg,Mikkel Marryat Johansen,83.0,42.0,-45.0,-45.0,45.0,50.0,55.0,42.0,55.0,97.0,8,Freja VF
+DM Begynder,2014-04-05,male -85kg,Michael Clausen,82.6,73.0,-77.0,80.0,-90.0,-95.0,-95.0,80.0,0.0,0.0,42,Bagsværd VK
+DM Begynder,2014-04-05,male -85kg,Klæmint B. Vagadal,82.4,50.0,53.0,-57.0,0.0,-0.0,-0.0,53.0,0.0,0.0,28,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,male -94           kg,Peter Thinggaard,93.0,-90.0,90.0,96.0,116.0,121.0,123.0,96.0,123.0,219.0,25,Løfteriet Vægtløftning
+DM Begynder,2014-04-05,male -94           kg,Martin Ejlskov,91.3,95.0,100.0,103.0,115.0,-120.0,-120.0,103.0,115.0,218.0,23,AK Jyden
+DM Begynder,2014-04-05,male -94           kg,Morten L. Sørensen,89.3,85.0,90.0,-100.0,115.0,120.0,125.0,90.0,125.0,215.0,29,IK 99
+DM Begynder,2014-04-05,male -94           kg,Sigurd Velling,90.2,93.0,96.0,-100.0,-108.0,108.0,-112.0,96.0,108.0,204.0,22,AK Jyden
+DM Begynder,2014-04-05,male -94           kg,Jakob Larsen,88.9,93.0,-96.0,-96.0,107.0,110.0,-114.0,93.0,110.0,203.0,21,AK Jyden
+DM Begynder,2014-04-05,male -94           kg,Casper Forum Zindel,88.4,76.0,81.0,84.0,95.0,100.0,-103.0,84.0,100.0,184.0,23,Bagsværd VK
+DM Begynder,2014-04-05,male -94           kg,Meinhardt Thorlund Haahr,86.7,60.0,65.0,70.0,85.0,90.0,95.0,70.0,95.0,165.0,27,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,male -94           kg,Stefan Eskam,89.1,63.0,66.0,-68.0,92.0,96.0,-100.0,66.0,96.0,162.0,37,AK Viking
+DM Begynder,2014-04-05,male -94           kg,Hjalte Rud Hansen,89.3,65.0,70.0,-75.0,-85.0,85.0,90.0,70.0,90.0,160.0,22,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,male -94           kg,Michael Kragh,93.7,65.0,-72.0,-75.0,80.0,85.0,92.0,65.0,92.0,157.0,33,HG Vægtløftning/Styrkeløft
+DM Begynder,2014-04-05,male -94           kg,Morten Jensen,85.5,65.0,-70.0,-70.0,87.0,-90.0,-90.0,65.0,87.0,152.0,34,AK Viking
+DM Begynder,2014-04-05,male -94           kg,Mikkel Bunch Johansen,88.8,55.0,62.0,-70.0,70.0,80.0,90.0,62.0,90.0,152.0,19,HG Vægtløftning/Styrkeløft
+DM Begynder,2014-04-05,male -94           kg,Simon Knudsen,86.5,53.0,56.0,60.0,72.0,76.0,-80.0,60.0,76.0,136.0,26,AK Viking
+DM Begynder,2014-04-05,male -94           kg,Simon Vyff Jensen,92.7,50.0,55.0,-60.0,-70.0,-70.0,70.0,55.0,70.0,125.0,28,Horsens Weightlifting
+DM Begynder,2014-04-05,male -94           kg,Mads Harfgarn,90.0,-50.0,50.0,52.0,60.0,65.0,68.0,52.0,68.0,120.0,17,Freja VF
+DM Begynder,2014-04-05,male -94           kg,Mads Fabricius,91.1,-92.0,-93.0,-93.0,-112.0,113.0,-116.0,0.0,113.0,0.0,27,AK Jyden
+DM Begynder,2014-04-05,male -94           kg,Khaled Valid,85.2,-90.0,-90.0,-92.0,117.0,120.0,-128.0,0.0,120.0,0.0,22,AK Jyden
+DM Begynder,2014-04-05,male -105          kg,Lars Puggaard,97.9,95.0,100.0,111.0,120.0,-130.0,130.0,111.0,130.0,241.0,26,Napoleon Complex Barbell Club
+DM Begynder,2014-04-05,male -105          kg,Søren Jørgensen,97.8,87.0,92.0,-100.0,110.0,115.0,120.0,92.0,120.0,212.0,21,VK 49
+DM Begynder,2014-04-05,male -105          kg,Stefan Hovgaard,98.1,88.0,92.0,-96.0,100.0,105.0,111.0,92.0,111.0,203.0,30,Sportshøjskolen
+DM Begynder,2014-04-05,male -105          kg,Morten Ørskov,95.3,80.0,-85.0,85.0,95.0,100.0,105.0,85.0,105.0,190.0,27,Århus Atlet Klub
+DM Begynder,2014-04-05,male -105          kg,Rasmus Jensen,94.9,50.0,55.0,60.0,70.0,75.0,-80.0,60.0,75.0,135.0,31,AK Gotha
+DM Begynder,2014-04-05,male +105kg,Bjørn Letager Christiansen,134.5,75.0,80.0,88.0,120.0,126.0,130.0,88.0,130.0,218.0,25,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,male +105kg,Marius Ødegård Wehus,121.1,-80.0,80.0,85.0,115.0,-120.0,-123.0,85.0,115.0,200.0,20,Sportshøjskolen
+DM Begynder,2014-04-05,male +105kg,Klaus Nielsen,105.5,80.0,-85.0,87.0,105.0,111.0,-116.0,87.0,111.0,198.0,22,VK 49
+DM Begynder,2014-04-05,male +105kg,Martin Bøstrup Jensen,106.0,-70.0,70.0,75.0,95.0,101.0,105.0,75.0,105.0,180.0,26,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,male +105kg,Patrick Schnipper,107.4,-70.0,70.0,75.0,90.0,95.0,100.0,75.0,100.0,175.0,25,IK 99
+DM Begynder,2014-04-05,male +105kg,Mikkel Boese Johnsen,118.8,65.0,71.0,-75.0,88.0,92.0,-97.0,71.0,92.0,163.0,22,AK Gotha
+DM Begynder,2014-04-05,female -48kg,Julie Marie Weigel,47.4,15.0,20.0,25.0,25.0,31.0,-36.0,25.0,31.0,56.0,22,Løfteriet Vægtløftning
+DM Begynder,2014-04-05,female -48kg,Samia Danris,35.4,20.0,22.0,24.0,27.0,-30.0,30.0,24.0,30.0,54.0,12,AK Viking
+DM Begynder,2014-04-05,female -53           kg,Monika Calov,52.2,43.0,45.0,47.0,55.0,57.0,60.0,47.0,60.0,107.0,24,Napoleon Complex Barbell Club
+DM Begynder,2014-04-05,female -53           kg,Maria Booth Nielsen,52.6,38.0,-41.0,41.0,55.0,58.0,60.0,41.0,60.0,101.0,27,Napoleon Complex Barbell Club
+DM Begynder,2014-04-05,female -58           kg,Julie Brændsgaard,56.8,57.0,60.0,62.0,75.0,80.0,-83.0,62.0,80.0,142.0,26,AK Jyden
+DM Begynder,2014-04-05,female -58           kg,Mie Jensen,56.4,50.0,55.0,60.0,65.0,-70.0,70.0,60.0,70.0,130.0,18,Sportshøjskolen
+DM Begynder,2014-04-05,female -58           kg,Sandra Høgfeldt Jensen,55.9,54.0,57.0,-59.0,-70.0,70.0,-73.0,57.0,70.0,127.0,20,Løfteriet Vægtløftning
+DM Begynder,2014-04-05,female -58           kg,Cecilie Claville Christiansen,58.0,52.0,-56.0,57.0,-66.0,66.0,-71.0,57.0,66.0,123.0,22,Sportshøjskolen
+DM Begynder,2014-04-05,female -58           kg,Marina Andersen,56.5,45.0,50.0,-55.0,60.0,65.0,-67.0,50.0,65.0,115.0,22,Sportshøjskolen
+DM Begynder,2014-04-05,female -58           kg,Cecilie Sølvsten Aaes,58.0,35.0,38.0,40.0,-50.0,50.0,55.0,40.0,55.0,95.0,23,Napoleon Complex Barbell Club
+DM Begynder,2014-04-05,female -58           kg,Betina Hansen,57.4,30.0,35.0,-40.0,42.0,47.0,53.0,35.0,53.0,88.0,30,HG Vægtløftning/Styrkeløft
+DM Begynder,2014-04-05,female -58           kg,Sine Koch Søresen,55.7,26.0,28.0,-31.0,43.0,45.0,48.0,28.0,48.0,76.0,22,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,female -63           kg,Amanda Manfeld Groves,62.9,52.0,-56.0,56.0,65.0,70.0,-75.0,56.0,70.0,126.0,22,Napoleon Complex Barbell Club
+DM Begynder,2014-04-05,female -63           kg,Anne Sophie Nielsen,59.6,-50.0,50.0,54.0,57.0,61.0,63.0,54.0,63.0,117.0,24,AK Jyden
+DM Begynder,2014-04-05,female -63           kg,Mette Holberg,61.9,-50.0,50.0,-54.0,60.0,-64.0,64.0,50.0,64.0,114.0,25,AK Jyden
+DM Begynder,2014-04-05,female -63           kg,Therese Kristensen,61.5,45.0,48.0,-51.0,49.0,53.0,56.0,48.0,56.0,104.0,25,AK Atlas
+DM Begynder,2014-04-05,female -63           kg,Malene Kjær Larsen,58.5,45.0,49.0,-52.0,50.0,55.0,-58.0,49.0,55.0,104.0,18,Sportshøjskolen
+DM Begynder,2014-04-05,female -63           kg,Stine Helbo Lunde,62.5,40.0,43.0,45.0,50.0,53.0,-56.0,45.0,53.0,98.0,21,Århus Crossfit Vægtløftning
+DM Begynder,2014-04-05,female -63           kg,Christine Klug,60.5,-38.0,-40.0,43.0,-48.0,-51.0,51.0,43.0,51.0,94.0,24,Sportshøjskolen
+DM Begynder,2014-04-05,female -63           kg,Kamilla Kofod,58.9,35.0,-38.0,38.0,40.0,43.0,46.0,38.0,46.0,84.0,21,AK Gotha
+DM Begynder,2014-04-05,female -69           kg,Stephanie Sommer,67.8,50.0,53.0,55.0,64.0,68.0,73.0,55.0,73.0,128.0,26,Bagsværd VK
+DM Begynder,2014-04-05,female -69           kg,Jonna Holst,64.6,50.0,54.0,-56.0,65.0,69.0,74.0,54.0,74.0,128.0,26,AK Jyden
+DM Begynder,2014-04-05,female -69           kg,Louise Merwald Poulsen,65.7,48.0,-53.0,53.0,63.0,68.0,-70.0,53.0,68.0,121.0,29,IK 99
+DM Begynder,2014-04-05,female -69           kg,Katrina Nagel,67.2,45.0,48.0,-51.0,60.0,-65.0,65.0,48.0,65.0,113.0,23,AK Atlas
+DM Begynder,2014-04-05,female -69           kg,Cilie Andersen,67.7,40.0,44.0,46.0,53.0,-56.0,57.0,46.0,57.0,103.0,20,AK Gotha
+DM Begynder,2014-04-05,female -75           kg,Line Leth Nielsen,74.7,55.0,60.0,-64.0,72.0,-77.0,77.0,60.0,77.0,137.0,22,Sportshøjskolen
+DM Begynder,2014-04-05,female -75           kg,Sarah Tettenborn,71.2,-52.0,52.0,-58.0,65.0,70.0,-74.0,52.0,70.0,122.0,26,AK Atlas
+DM Begynder,2014-04-05,female -75           kg,Louise Ravndal Hedelund,72.6,54.0,58.0,-60.0,64.0,-69.0,-69.0,58.0,64.0,122.0,21,Bagsværd VK
+DM Begynder,2014-04-05,female -75           kg,Anne Marie Søndergaard,74.7,-50.0,50.0,-55.0,60.0,-65.0,-65.0,50.0,60.0,110.0,23,Sportshøjskolen
+DM Begynder,2014-04-05,female -75           kg,Emma Badalyan,72.6,40.0,-44.0,45.0,52.0,57.0,-62.0,45.0,57.0,102.0,20,VK Ares
+DM Begynder,2014-04-05,female +75kg,Anette Maria Christensen,84.1,52.0,-56.0,56.0,66.0,70.0,72.0,56.0,72.0,128.0,29,Napoleon Complex Barbell Club
+DM Begynder,2014-04-05,female +75kg,Nicole Kaare Frømming,81.9,50.0,55.0,-58.0,60.0,66.0,-70.0,55.0,66.0,121.0,24,IK 99
+DM Begynder,2014-04-05,female +75kg,Elisabeth Rosa Pedersen,76.3,45.0,48.0,50.0,60.0,63.0,66.0,50.0,66.0,116.0,24,AK Atlas
+DM Begynder,2014-04-05,female +75kg,Sofia Denoux Newson,80.1,36.0,38.0,40.0,40.0,44.0,-47.0,40.0,44.0,84.0,43,AK Viking
+DM Begynder,2014-04-05,female +75kg,Kira Gall Henriksen,82.2,29.0,32.0,-36.0,47.0,50.0,52.0,32.0,52.0,84.0,43,AK Viking
+DM Begynder,2014-04-05,female +75kg,Maj Britt Jul Jørgensen,84.6,25.0,30.0,-35.0,35.0,40.0,45.0,30.0,45.0,75.0,45,Løfteriet Vægtløftning

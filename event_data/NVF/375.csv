@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2023-09-08,male - Ungdom Menn,Jacob T. Sverdrup,55,-31,31,33,36,38,41,33,41,74
-Larvik AK Seriestevne,2023-09-08,female - Junior Kvinner,Linn Christina Larssen,81,65,68,-71,87,90,93,68,93,161
-Larvik AK Seriestevne,2023-09-08,male - Junior Menn,Ulrik Lie-Haugen,89,-90,-90,-90,113,-118,0,0.0,113,0.0
-Larvik AK Seriestevne,2023-09-08,male - Ungdom Menn,William A. Christiansen,102,100,105,0,125,132,0,105,132,237
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2023-09-08,female - Junior Kvinner 81kg,Linn Christina Larssen,0,65,68,-71,87,90,93,68,93,161,0,Larvik AK,Junior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2023-09-08,male - Junior Menn 89kg,Ulrik Lie-Haugen,0,-90,-90,-90,113,-118,0,0.0,113,0.0,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Seriestevne,2023-09-08,male - Ungdom Menn 102kg,William A. Christiansen,0,100,105,0,125,132,0,105,132,237,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2023-09-08,male - Ungdom Menn 55kg,Jacob T. Sverdrup,0,-31,31,33,36,38,41,33,41,74,0,Larvik AK,Ungdom Menn,Stavernhallen

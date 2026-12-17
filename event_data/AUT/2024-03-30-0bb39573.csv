@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+Bezirksturnier Süd/Ost,2024-03-30,male -73,Legel Bernhard,69.0,90.0,0,0,125.0,0,0,90.0,125.0,215.0,31,AKH Vösendorf,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -73,Kanyka Mario,68.7,85.0,0,0,115.0,0,0,85.0,115.0,200.0,22,1. KSV Mödling,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -73,Posch Thomas,72.6,77.0,0,0,105.0,0,0,77.0,105.0,182.0,35,KSK Brunn/Gebirge,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -73,Janauschek Alexander,69.5,47.0,0,0,60.0,0,0,47.0,60.0,107.0,15,AKH Vösendorf,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -81,Najemnik Matthias,80.6,75.0,0,0,90.0,0,0,75.0,90.0,165.0,52,SVS OMV Schwechat,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -81,Schricker Thomas,73.6,80.0,0,0,100.0,0,0,80.0,100.0,180.0,31,Badener AC,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -89,Legel Christoph,86.5,100.0,0,0,120.0,0,0,100.0,120.0,220.0,33,AKH Vösendorf,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -89,Widerna Patrick,82.5,90.0,0,0,120.0,0,0,90.0,120.0,210.0,38,KSK Brunn/Gebirge,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -96,Drescher Peter,89.6,60.0,0,0,85.0,0,0,60.0,85.0,145.0,22,SVS OMV Schwechat,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -55,Huber Andreas,50.8,47.0,0,0,53.0,0,0,47.0,53.0,100.0,15,STK Breitenfurt,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -55,Huber Christoph,40.0,32.0,0,0,45.0,0,0,32.0,45.0,77.0,14,STK Breitenfurt,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -55,Koller Tiago,52.1,40.0,0,0,54.0,0,0,40.0,54.0,94.0,13,SVS OMV Schwechat,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -61,Synyavskyy Daniil,61.0,20.0,0,0,25.0,0,0,20.0,25.0,45.0,13,SVS OMV Schwechat,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -61,Melka Lukas,59.7,50.0,0,0,60.0,0,0,50.0,60.0,110.0,18,1. KSV Mödling,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -67,Fenzl Josef sen.,61.8,26.0,0,0,32.0,0,0,26.0,32.0,58.0,64,SVS OMV Schwechat,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -67,Görner Erik,66.0,65.0,0,0,83.0,0,0,65.0,83.0,148.0,16,Badener AC,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -45,Hadek Viktoria,41.5,19.0,0,0,23.0,0,0,19.0,23.0,42.0,11,AKH Vösendorf,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -45,Hadek Sophie,40.0,20.0,0,0,25.0,0,0,20.0,25.0,45.0,12,AKH Vösendorf,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -45,Janauschek Rebecca,40.7,22.0,0,0,32.0,0,0,22.0,32.0,54.0,11,AKH Vösendorf,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -96,Kanyka Michael,93.5,82.0,0,0,103.0,0,0,82.0,103.0,185.0,59,1. KSV Mödling,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -96,Tanase Darius-Daniel,94.7,100.0,0,0,130.0,0,0,100.0,130.0,230.0,29,Badener AC,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -102,Leitinger Tobias,100.5,91.0,0,0,115.0,0,0,91.0,115.0,206.0,18,KSK Brunn/Gebirge,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -102,Motsch Thomas,97.7,70.0,0,0,80.0,0,0,70.0,80.0,150.0,39,Badener AC,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male -102,"Leitinger Thomas, Ing.",96.1,65.0,0,0,81.0,0,0,65.0,81.0,146.0,43,KSK Brunn/Gebirge,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male +109,Lackner Hubert,111.6,65.0,0,0,80.0,0,0,65.0,80.0,145.0,63,SVS OMV Schwechat,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,male +109,Rab Benjamin,135.4,60.0,0,0,0.0,0,0,60.0,0.0,0.0,35,KSK Brunn/Gebirge,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -55,Mück Marlene,54.3,49.0,0,0,55.0,0,0,49.0,55.0,104.0,31,KSK Brunn/Gebirge,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -59,Freitag Sandra,56.2,40.0,0,0,46.0,0,0,40.0,46.0,86.0,33,1. KSV Mödling,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -64,Palaoglu Damla,62.8,42.0,0,0,60.0,0,0,42.0,60.0,102.0,26,1. KSV Mödling,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -64,Mendes Dagmar,61.8,41.0,0,0,52.0,0,0,41.0,52.0,93.0,49,ASKÖ AK Traiskirchen,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -64,Kurka Birgit,63.7,50.0,0,0,67.0,0,0,50.0,67.0,117.0,51,1. KSV Mödling,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -71,Weinknecht Petra,67.3,43.0,0,0,56.0,0,0,43.0,56.0,99.0,35,Badener AC,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -71,Buchmann Magdalena,68.3,47.0,0,0,58.0,0,0,47.0,58.0,105.0,30,1. KSV Mödling,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -71,"Pretterklieber Bettina, Dr.",65.8,50.0,0,0,62.0,0,0,50.0,62.0,112.0,46,ASKÖ AK Traiskirchen,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -71,Bartu Hanna,70.5,44.0,0,0,55.0,0,0,44.0,55.0,99.0,31,KSK Brunn/Gebirge,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -71,Widerna Regina,64.6,63.0,0,0,86.0,0,0,63.0,86.0,149.0,35,KSK Brunn/Gebirge,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -81,"Degelsegger Alexandra, BA",78.4,50.0,0,0,68.0,0,0,50.0,68.0,118.0,33,1. KSV Mödling,NÖ,no
+Bezirksturnier Süd/Ost,2024-03-30,female -81,Marounek Caroline,79.7,44.0,0,0,58.0,0,0,44.0,58.0,102.0,39,ASKÖ AK Traiskirchen,NÖ,no

@@ -1,0 +1,9 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters-MM,2016-10-04,male 56,Nuutinen Kalervo,55.85,50.0,0,0,63.0,0,0,50.0,63.0,113.0,60,KuKisa,kv
+Masters-MM,2016-10-04,male 62,Korpelainen Urpo,61.6,66.0,0,0,77.0,0,0,66.0,77.0,143.0,62,JoPuPo,kv
+Masters-MM,2016-10-04,male 69,Broman Jörgen,69.0,69.0,0,0,87.0,0,0,69.0,87.0,156.0,64,VaKi,kv
+Masters-MM,2016-10-04,male 77,Koivunen Timo,74.45,63.0,0,0,79.0,0,0,63.0,79.0,142.0,69,KelVi,kv
+Masters-MM,2016-10-04,male 77,Niemelä Heikki,75.8,55.0,0,0,75.0,0,0,55.0,75.0,130.0,69,LoVe,kv
+Masters-MM,2016-10-04,male 85,Tarkiainen Kari,82.1,77.0,0,0,94.0,0,0,77.0,94.0,171.0,65,LepU,kv
+Masters-MM,2016-10-04,male 85,Walamies Markku,84.35,65.0,0,0,84.0,0,0,65.0,84.0,149.0,64,Atomi,kv
+Masters-MM,2016-10-04,male 94,Sutinen Jouko,87.4,60.0,0,0,97.0,0,0,60.0,97.0,157.0,67,HauSi,kv

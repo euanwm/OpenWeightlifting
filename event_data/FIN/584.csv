@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-2016,2016-05-28,female 63,Alajuuma Maisa,62.75,54.0,0,0,71.0,0,0,54.0,71.0,125.0,46,CFO,EM
+Masters EM-2016,2016-05-28,female 69,Niemi Susanna,67.3,50.0,0,0,60.0,0,0,50.0,60.0,110.0,45,OP,EM
+Masters EM-2016,2016-05-28,female 75,Pärnä Kaisu,71.4,47.0,0,0,59.0,0,0,47.0,59.0,106.0,35,Bodonos,EM
+Masters EM-2016,2016-05-28,female 75+,Henriksson Merja,77.15,31.0,0,0,41.0,0,0,31.0,41.0,72.0,62,TAK,EM
+Masters EM-2016,2016-05-28,male 85,Salo Pekka,84.05,55.0,0,0,70.0,0,0,55.0,70.0,125.0,75,RiKi,EM
+Masters EM-2016,2016-05-28,male 94,Rättyä Keijo,92.25,99.0,0,0,118.0,0,0,99.0,118.0,217.0,48,RK,EM
+Masters EM-2016,2016-05-28,male 105,Aho Juha,103.3,90.0,0,0,135.0,0,0,90.0,135.0,225.0,47,LeKi,EM
+Masters EM-2016,2016-05-28,male 105+,Jokinen Rami J.,118.2,95.0,0,0,127.0,0,0,95.0,127.0,222.0,40,LeKi,EM
+Masters EM-2016,2016-05-28,male 105+,Kasanen Heikki,108.7,67.0,0,0,90.0,0,0,67.0,90.0,157.0,61,Bodonos,EM

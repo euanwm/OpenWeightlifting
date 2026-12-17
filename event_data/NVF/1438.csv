@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-11-17,female - Veteran Kvinner over 35,Anette Tømmerholen,64,45,48,-52,65,69,-73,48,69,117
-Spydeberg Atletene Seriestevne,2024-11-17,male - Senior Menn,Erlend Kraggerud,102,75,82,85,100,-110,-110,85,100,185
-Spydeberg Atletene Seriestevne,2024-11-17,male - Veteran Menn over 70,Johan Thonerud,96,46,0,0,56,0,0,46,56,102
-Spydeberg Atletene Seriestevne,2024-11-17,male - Senior Menn,Julius Ellertsson,96,110,115,-120,135,140,145,115,145,260
-Spydeberg Atletene Seriestevne,2024-11-17,female - Junior Kvinner,Linn Kempinger,71,45,48,52,60,-65,-66,52,60,112
-Spydeberg Atletene Seriestevne,2024-11-17,male - Senior Menn,Tom-Erik Lysenstøen,109,78,83,84,96,100,103,84,103,187
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-11-17,female - Veteran Kvinner over 35 64kg,Anette Tømmerholen,0,45,48,-52,65,69,-73,48,69,117,0,Spydeberg Atletene,Veteran Kvinner over 35,Gym Thonerud
+Spydeberg Atletene Seriestevne,2024-11-17,male - Senior Menn 102kg,Erlend Kraggerud,0,75,82,85,100,-110,-110,85,100,185,0,Spydeberg Atletene,Senior Menn,Gym Thonerud
+Spydeberg Atletene Seriestevne,2024-11-17,male - Veteran Menn over 70 96kg,Johan Thonerud,0,46,0,0,56,0,0,46,56,102,0,Spydeberg Atletene,Veteran Menn over 70,Gym Thonerud
+Spydeberg Atletene Seriestevne,2024-11-17,male - Senior Menn 96kg,Julius Ellertsson,0,110,115,-120,135,140,145,115,145,260,0,Spydeberg Atletene,Senior Menn,Gym Thonerud
+Spydeberg Atletene Seriestevne,2024-11-17,female - Junior Kvinner 71kg,Linn Kempinger,0,45,48,52,60,-65,-66,52,60,112,0,Spydeberg Atletene,Junior Kvinner,Gym Thonerud
+Spydeberg Atletene Seriestevne,2024-11-17,male - Senior Menn 109kg,Tom-Erik Lysenstøen,0,78,83,84,96,100,103,84,103,187,0,Spydeberg Atletene,Senior Menn,Gym Thonerud

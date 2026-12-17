@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Haustmót,2016-09-17,female 58 kg,Sigríður Jónsdóttir,57.05,35.0,38.0,-41.0,50.0,55.0,-58.0,38.0,55.0,93.0,24,LFK,S
+Haustmót,2016-09-17,female 63 kg,Katla Björk Ketilsdóttir,59.1,-64.0,65.0,66.0,78.0,80.0,82.0,66.0,82.0,148.0,16,MAS,U17
+Haustmót,2016-09-17,female 69 kg,Aníta Líf Aradóttir,67.95,-75.0,75.0,80.0,95.0,100.0,-104.0,80.0,100.0,180.0,28,LFR,S
+Haustmót,2016-09-17,female 69 kg,Lilja Lind Helgadóttir,68.7,75.0,-78.0,-82.0,90.0,92.0,-95.0,75.0,92.0,167.0,20,LFG,U20
+Haustmót,2016-09-17,female 69 kg,Viktoría Rós Guðmundsdóttir,65.3,62.0,65.0,-68.0,80.0,85.0,-90.0,65.0,85.0,150.0,25,LFH,S
+Haustmót,2016-09-17,female 75 kg,Vigdís Hind Gísladóttir,70.05,40.0,-42.0,42.0,45.0,48.0,52.0,42.0,52.0,94.0,17,LFG,U17
+Haustmót,2016-09-17,female 75 kg,Ásta Ólafsdóttir,71.75,-35.0,36.0,-40.0,-45.0,45.0,-50.0,36.0,45.0,81.0,18,LFK,U20
+Haustmót,2016-09-17,female 75 kg,Álfrún Ýr Björnsdóttir,72.15,68.0,-71.0,-72.0,-90.0,-95.0,0.0,68.0,0.0,0.0,23,LFH,U23
+Haustmót,2016-09-17,female 75+ kg,Birta Hafþórsdóttir,77.6,-65.0,65.0,-70.0,78.0,82.0,-85.0,65.0,82.0,147.0,18,LFH,U20
+Haustmót,2016-09-17,female 75+ kg,Guðrún Sólveig Sigurgrímsdóttir,82.5,40.0,45.0,-48.0,-65.0,65.0,-68.0,45.0,65.0,110.0,48,ARM,M45
+Haustmót,2016-09-17,female 75+ kg,Freydís María Friðriksdóttir,78.7,-42.0,43.0,-48.0,53.0,57.0,60.0,43.0,60.0,103.0,18,LFK,U20
+Haustmót,2016-09-17,female 75+ kg,Hildur Björk Þórðardóttir,104.35,45.0,-48.0,-48.0,-50.0,50.0,-53.0,45.0,50.0,95.0,31,LFR,S
+Haustmót,2016-09-17,male 56 kg,Einar Ísberg,50.6,27.0,30.0,33.0,40.0,50.0,-55.0,33.0,50.0,83.0,14,HEN,U15
+Haustmót,2016-09-17,male 69 kg,Brynjar Ari Magnússon,64.7,45.0,50.0,53.0,52.0,57.0,-62.0,53.0,57.0,110.0,12,LFH,U15
+Haustmót,2016-09-17,male 77 kg,Andri Orri Hreiðarsson,76.4,90.0,95.0,100.0,113.0,118.0,122.0,100.0,122.0,222.0,20,MAS,U20
+Haustmót,2016-09-17,male 77 kg,Daníel Askur Ingólfsson,76.4,93.0,98.0,-100.0,113.0,118.0,-120.0,98.0,118.0,216.0,19,LFH,U20
+Haustmót,2016-09-17,male 77 kg,Jón Kaldalóns Björnsson,74.9,75.0,80.0,-85.0,95.0,100.0,105.0,80.0,105.0,185.0,17,LFR,U17
+Haustmót,2016-09-17,male 77 kg,Atli Haukur Brynleifsson,74.3,70.0,75.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,18,MAS,U20
+Haustmót,2016-09-17,male 77 kg,Erik Nökkvi Magnússon,73.5,30.0,35.0,-40.0,45.0,50.0,55.0,35.0,55.0,90.0,14,LFK,U15
+Haustmót,2016-09-17,male 85 kg,Arnór Gauti Haraldsson,79.85,106.0,110.0,113.0,126.0,-130.0,-130.0,113.0,126.0,239.0,18,LFH,U20
+Haustmót,2016-09-17,male 85 kg,Birkir Örn Jónsson,82.5,100.0,-106.0,-106.0,130.0,138.0,-145.0,100.0,138.0,238.0,21,KFA,U23
+Haustmót,2016-09-17,male 85 kg,Veigar Ágúst Hafþórsson,83.55,-60.0,65.0,70.0,70.0,75.0,80.0,70.0,80.0,150.0,16,LFH,U17
+Haustmót,2016-09-17,male 85 kg,Guðmundur Juanito Ólafsson,82.65,-95.0,-95.0,-100.0,0.0,0.0,0.0,0.0,0.0,0.0,19,MAS,U20
+Haustmót,2016-09-17,male 85 kg,Kjartan Ásbjörnsson,85.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,26,LFK,S
+Haustmót,2016-09-17,male 94 kg,Hilmar Örn Jónsson,92.45,100.0,107.0,112.0,130.0,-135.0,-135.0,112.0,130.0,242.0,22,LFG,U23
+Haustmót,2016-09-17,male 94 kg,Jan Hinrik Hansen,93.7,100.0,-105.0,-107.0,120.0,127.0,-133.0,100.0,127.0,227.0,21,HEN,U23
+Haustmót,2016-09-17,male 94 kg,Þórhallur Andri Guðnason,86.45,-90.0,95.0,-100.0,-110.0,115.0,-122.0,95.0,115.0,210.0,26,KFA,S
+Haustmót,2016-09-17,male 94 kg,Þórður Daníel Ólafsson,93.25,-102.0,-104.0,-106.0,-123.0,127.0,-130.0,0.0,127.0,0.0,37,ARM,M35

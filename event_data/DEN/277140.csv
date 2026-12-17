@@ -1,0 +1,57 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B DM senior 2025,2025-02-01,male -61kg,Aron Traber,59.1,55.0,60.0,65.0,70.0,80.0,-85.0,65.0,80.0,145.0,16,VK Esbern Snare
+B DM senior 2025,2025-02-01,male -61kg,Anton Tran,59.3,45.0,48.0,50.0,64.0,70.0,-75.0,50.0,70.0,120.0,14,Svendborg Atlet Club
+B DM senior 2025,2025-02-01,male -67kg,Frederik Francker,66.9,40.0,45.0,47.0,55.0,-60.0,65.0,47.0,65.0,112.0,14,VK Esbern Snare
+B DM senior 2025,2025-02-01,male -73kg,Jonas Odgaard-Jans,70.4,-58.0,61.0,-65.0,76.0,81.0,-85.0,61.0,81.0,142.0,23,Århus Atlet Klub
+B DM senior 2025,2025-02-01,male -73kg,Jens Ole Frederiksen,68.6,47.0,50.0,-53.0,59.0,64.0,-69.0,50.0,64.0,114.0,14,Bagsværd VK
+B DM senior 2025,2025-02-01,male -81kg,Peter Klinge Wulff,78.6,85.0,-90.0,-92.0,105.0,109.0,112.0,85.0,112.0,197.0,23,Bagsværd VK
+B DM senior 2025,2025-02-01,male -81kg,Simon Westermann,79.2,80.0,-85.0,-90.0,100.0,105.0,-107.0,80.0,105.0,185.0,28,VK Kono
+B DM senior 2025,2025-02-01,male -81kg,Mads Neumann,81.0,80.0,84.0,88.0,-97.0,97.0,-102.0,88.0,97.0,185.0,21,Århus Atlet Klub
+B DM senior 2025,2025-02-01,male -81kg,Adam Anton Dinsen-Andersen,77.1,78.0,-82.0,-82.0,95.0,100.0,-105.0,78.0,100.0,178.0,18,Bagsværd VK
+B DM senior 2025,2025-02-01,male -81kg,Rasmus Hjøllund Davidsen,78.6,75.0,78.0,-81.0,90.0,95.0,-98.0,78.0,95.0,173.0,25,AK Jyden
+B DM senior 2025,2025-02-01,male -89kg,Jesper Voldsgaard Kjeldgaard,85.9,95.0,100.0,-105.0,115.0,120.0,125.0,100.0,125.0,225.0,23,Sportshøjskolen
+B DM senior 2025,2025-02-01,male -89kg,Emil Lyngholm Nielsen,87.0,91.0,95.0,97.0,-115.0,115.0,-118.0,97.0,115.0,212.0,22,Århus Crossfit Vægtløftning
+B DM senior 2025,2025-02-01,male -89kg,Benjamin Clemmensen,87.0,88.0,-92.0,-94.0,115.0,-118.0,-121.0,88.0,115.0,203.0,25,Bagsværd VK
+B DM senior 2025,2025-02-01,male -89kg,Alexander Dahl Mogensen,88.9,75.0,80.0,-83.0,105.0,112.0,-124.0,80.0,112.0,192.0,32,AK Atlas
+B DM senior 2025,2025-02-01,male -89kg,William Berg,89.0,73.0,78.0,83.0,100.0,108.0,-115.0,83.0,108.0,191.0,21,VK Heden
+B DM senior 2025,2025-02-01,male -89kg,Cory Powers,89.0,76.0,-81.0,-83.0,100.0,105.0,110.0,76.0,110.0,186.0,35,Århus Atlet Klub
+B DM senior 2025,2025-02-01,male -89kg,Valdemar Påbøl Hegli,84.8,75.0,80.0,85.0,90.0,95.0,100.0,85.0,100.0,185.0,22,Sportshøjskolen
+B DM senior 2025,2025-02-01,male -89kg,Dylan Nicholas Emil Thomas,89.0,-82.0,82.0,85.0,100.0,-105.0,-108.0,85.0,100.0,185.0,26,AK Gotha
+B DM senior 2025,2025-02-01,male -89kg,Alfred Jørgensen,83.3,-73.0,73.0,78.0,-93.0,98.0,101.0,78.0,101.0,179.0,20,Bagsværd VK
+B DM senior 2025,2025-02-01,male -89kg,Kristian Witthøft,85.7,55.0,-60.0,63.0,70.0,75.0,80.0,63.0,80.0,143.0,15,VK Esbern Snare
+B DM senior 2025,2025-02-01,male -89kg,Frederik Christian Krebs,82.9,45.0,-49.0,49.0,50.0,54.0,57.0,49.0,57.0,106.0,55,Bagsværd VK
+B DM senior 2025,2025-02-01,male -96kg,Victor Schurmann Johannsen,95.6,95.0,-100.0,-100.0,120.0,-128.0,-128.0,95.0,120.0,215.0,23,VK Kono
+B DM senior 2025,2025-02-01,male -96kg,Mikkel Marryat Johansen,95.6,92.0,95.0,-98.0,-120.0,120.0,-125.0,95.0,120.0,215.0,19,Bagsværd VK
+B DM senior 2025,2025-02-01,male -96kg,Mads Bruntt,93.4,93.0,-96.0,97.0,-112.0,112.0,116.0,97.0,116.0,213.0,22,Århus Atlet Klub
+B DM senior 2025,2025-02-01,male -96kg,Mikkel Rosenløv Bondo,95.6,88.0,92.0,-96.0,120.0,-124.0,-127.0,92.0,120.0,212.0,38,Bagsværd VK
+B DM senior 2025,2025-02-01,male -96kg,Elias Nørby Svane,95.5,-85.0,-85.0,90.0,-100.0,-100.0,100.0,90.0,100.0,190.0,27,Sportshøjskolen
+B DM senior 2025,2025-02-01,male -96kg,Morten Hyldahl Nissen,91.7,70.0,75.0,80.0,93.0,98.0,-103.0,80.0,98.0,178.0,14,Svendborg Atlet Club
+B DM senior 2025,2025-02-01,male -96kg,Mads Bech Hald,92.4,68.0,-72.0,74.0,95.0,100.0,-103.0,74.0,100.0,174.0,23,Århus Atlet Klub
+B DM senior 2025,2025-02-01,male -96kg,Frederik Rask Andersen,93.8,68.0,71.0,-73.0,92.0,-96.0,-96.0,71.0,92.0,163.0,28,AK Jyden
+B DM senior 2025,2025-02-01,male -102kg,William Henriksen,99.2,111.0,115.0,123.0,145.0,-150.0,-155.0,123.0,145.0,268.0,24,Århus Atlet Klub
+B DM senior 2025,2025-02-01,male -102kg,Eigil Norton,97.4,104.0,-109.0,111.0,118.0,-124.0,-130.0,111.0,118.0,229.0,23,AK Gotha
+B DM senior 2025,2025-02-01,male -102kg,Jacob Midtgaard,101.2,90.0,93.0,-95.0,115.0,-118.0,-118.0,93.0,115.0,208.0,40,VL365
+B DM senior 2025,2025-02-01,male -109kg,Johannes Birk Poulsen,107.5,105.0,110.0,-117.0,125.0,-135.0,140.0,110.0,140.0,250.0,26,Århus Atlet Klub
+B DM senior 2025,2025-02-01,male -109kg,Nicolaj Bogh Bøgelund,104.9,88.0,91.0,96.0,115.0,118.0,-121.0,96.0,118.0,214.0,36,VK Kono
+B DM senior 2025,2025-02-01,male +109kg,Daniel Christensen,139.8,104.0,109.0,114.0,140.0,146.0,152.0,114.0,152.0,266.0,34,VK Heden
+B DM senior 2025,2025-02-01,male +109kg,Filip Hansen,118.4,70.0,75.0,-80.0,105.0,110.0,115.0,75.0,115.0,190.0,20,AK Atlas
+B DM senior 2025,2025-02-01,female -55kg,Asta Egilstoft Nielsen,54.8,48.0,51.0,-54.0,60.0,64.0,-67.0,51.0,64.0,115.0,21,AK Atlas
+B DM senior 2025,2025-02-01,female -59kg,Herborg Eyðundóttir Justinussen,58.1,-55.0,-56.0,56.0,60.0,65.0,70.0,56.0,70.0,126.0,19,AK Atlas
+B DM senior 2025,2025-02-01,female -59kg,Edith Ilsøe Simmelkjær,57.4,40.0,42.0,-44.0,50.0,52.0,54.0,42.0,54.0,96.0,13,Bagsværd VK
+B DM senior 2025,2025-02-01,female -64kg,Natali Stig Pilegaard,63.7,60.0,-65.0,65.0,80.0,85.0,-88.0,65.0,85.0,150.0,27,VK Esbern Snare
+B DM senior 2025,2025-02-01,female -64kg,Barba Jansdóttir Andreasen,62.9,56.0,60.0,63.0,76.0,80.0,-83.0,63.0,80.0,143.0,35,AK Atlas
+B DM senior 2025,2025-02-01,female -64kg,Anne Katrine Kristensen,64.0,-44.0,45.0,-48.0,65.0,-67.0,68.0,45.0,68.0,113.0,34,VK Heden
+B DM senior 2025,2025-02-01,female -71kg,Katrine Duga Jensen,68.5,65.0,69.0,-73.0,-84.0,86.0,92.0,69.0,92.0,161.0,25,VK Heden
+B DM senior 2025,2025-02-01,female -71kg,Mathilde Toft,68.4,69.0,73.0,-77.0,79.0,84.0,87.0,73.0,87.0,160.0,17,Hobro SVF
+B DM senior 2025,2025-02-01,female -71kg,Sille Rosengreen,65.9,60.0,63.0,65.0,70.0,76.0,-80.0,65.0,76.0,141.0,24,Hobro SVF
+B DM senior 2025,2025-02-01,female -71kg,Malou Petersen Larsen,69.2,53.0,63.0,66.0,75.0,-80.0,-82.0,66.0,75.0,141.0,28,VK Kono
+B DM senior 2025,2025-02-01,female -71kg,Camilla Kruse Søgaard Hedevang,69.4,40.0,42.0,43.0,57.0,60.0,-62.0,43.0,60.0,103.0,34,VK Heden
+B DM senior 2025,2025-02-01,female -71kg,Mia Olsen,70.1,33.0,36.0,39.0,41.0,-44.0,45.0,39.0,45.0,84.0,21,AK Gotha
+B DM senior 2025,2025-02-01,female -76kg,Anne Doile Jensen,73.7,64.0,68.0,71.0,81.0,85.0,88.0,71.0,88.0,159.0,31,VK Heden
+B DM senior 2025,2025-02-01,female -76kg,Mille Andst,71.5,52.0,55.0,58.0,62.0,66.0,-70.0,58.0,66.0,124.0,22,AK Gotha
+B DM senior 2025,2025-02-01,female -76kg,Freja Hansen,74.1,-52.0,52.0,55.0,62.0,67.0,-71.0,55.0,67.0,122.0,23,Århus Atlet Klub
+B DM senior 2025,2025-02-01,female -81kg,Sidsel Gade Nielsen,76.5,57.0,-61.0,-63.0,75.0,79.0,-83.0,57.0,79.0,136.0,26,Århus Atlet Klub
+B DM senior 2025,2025-02-01,female -81kg,Gry Hasselbalch Jørgensen,78.7,-53.0,53.0,57.0,63.0,67.0,-71.0,57.0,67.0,124.0,19,Sportshøjskolen
+B DM senior 2025,2025-02-01,female -81kg,Mathilde Bjørnskov Reifenstein Olesen,79.6,45.0,48.0,-51.0,55.0,59.0,-63.0,48.0,59.0,107.0,22,VK Heden
+B DM senior 2025,2025-02-01,female -87kg,Julie Kondrup,82.0,20.0,25.0,-30.0,-30.0,35.0,40.0,25.0,40.0,65.0,20,VK Esbern Snare
+B DM senior 2025,2025-02-01,female +87kg,Anette Sørensen,90.8,24.0,28.0,-33.0,25.0,29.0,35.0,28.0,35.0,63.0,46,VK Heden

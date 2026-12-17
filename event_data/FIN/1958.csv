@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansallinen kisa (TAK),2022-04-27,female 55,Laine Stella,53.9,30.0,0,0,39.0,0,0,30.0,39.0,69.0,13,TAK,jv
+Kansallinen kisa (TAK),2022-04-27,female 59,Kunelius Hanna,56.0,70.0,0,0,87.0,0,0,70.0,87.0,157.0,34,LoLif,ks
+Kansallinen kisa (TAK),2022-04-27,female 64,Valtonen Miina,64.0,48.0,0,0,57.0,0,0,48.0,57.0,105.0,15,TAK,ks
+Kansallinen kisa (TAK),2022-04-27,female 71,Maikola Venla,70.7,57.0,0,0,78.0,0,0,57.0,78.0,135.0,21,TAK,ks
+Kansallinen kisa (TAK),2022-04-27,female 71,Kumlander Minea,65.6,52.0,0,0,68.0,0,0,52.0,68.0,120.0,15,TAK,ks
+Kansallinen kisa (TAK),2022-04-27,male 55,Lam Tommi,51.0,32.0,0,0,43.0,0,0,32.0,43.0,75.0,14,TAK,jv
+Kansallinen kisa (TAK),2022-04-27,male 55,Kallio Arttu,47.5,31.0,0,0,39.0,0,0,31.0,39.0,70.0,13,TAK,ks
+Kansallinen kisa (TAK),2022-04-27,male 55,Suomalainen Ville,42.2,31.0,0,0,38.0,0,0,31.0,38.0,69.0,15,TAK,ks
+Kansallinen kisa (TAK),2022-04-27,male 55,Susiaro Nemo,42.9,26.0,0,0,32.0,0,0,26.0,32.0,58.0,15,TAK,jv
+Kansallinen kisa (TAK),2022-04-27,male 55,Suomalainen Kalle,47.1,26.0,0,0,28.0,0,0,26.0,28.0,54.0,12,TAK,jv
+Kansallinen kisa (TAK),2022-04-27,male 67,Banauliker Otto,64.6,40.0,0,0,56.0,0,0,40.0,56.0,96.0,17,TAK,jv
+Kansallinen kisa (TAK),2022-04-27,male 67,Jaatinen Milo,67.0,25.0,0,0,32.0,0,0,25.0,32.0,57.0,12,TAK,jv
+Kansallinen kisa (TAK),2022-04-27,male 73,Karkjärvi Miska,70.0,32.0,0,0,45.0,0,0,32.0,45.0,77.0,15,TAK,jv
+Kansallinen kisa (TAK),2022-04-27,male 81,Ruoho Onni,78.4,100.0,0,0,111.0,0,0,100.0,111.0,211.0,18,TAK,ks
+Kansallinen kisa (TAK),2022-04-27,male 96,Lietzén Martin,94.8,112.0,0,0,134.0,0,0,112.0,134.0,246.0,26,TAK,ks

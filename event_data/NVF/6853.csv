@@ -1,14 +1,38 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Malin Hansen Hole,58,27,29,-31,35,38,-40,29,38,67
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Eline Høien,69,62,-64,64,-78,78,80,64,80,144
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Ingeborg Liland,77,58,-62,63,72,-76,76,63,76,139
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Ingrid Emilie Haugland,48,28,31,-33,30,33,35,31,35,66
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Live Sveinsvoll,44,14,15,-17,18,20,23,15,23,38
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Regine Hansen Hole,44,15,17,20,22,25,-30,20,25,45
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Klara H. Høyland,69,23,25,28,35,38,40,28,40,68
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Lea Berge Jensen,63,52,55,58,65,68,70,58,70,128
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Milla Bøckman,58,-28,28,-31,37,40,-43,28,40,68
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Kristina Sætre Fjell,44,11,12,-15,12,14,16,12,16,28
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Ane Voll,44,14,15,-16,13,15,16,15,16,31
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Martine Nordal Hetland,69,31,34,-36,35,40,-42,34,40,74
-Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner,Anna Siqveland,58,20,22,-24,23,25,-27,22,25,47
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 58kg,Malin Hansen Hole,0,27,29,-31,35,38,-40,29,38,67,0,Voll IL,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 69kg,Eline Høien,0,62,-64,64,-78,78,80,64,80,144,0,Vigrestad IK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 77kg,Ingeborg Liland,0,58,-62,63,72,-76,76,63,76,139,0,Vigrestad IK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 48kg,Ingrid Emilie Haugland,0,28,31,-33,30,33,35,31,35,66,0,Vigrestad IK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 44kg,Live Sveinsvoll,0,14,15,-17,18,20,23,15,23,38,0,Voll IL,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 44kg,Regine Hansen Hole,0,15,17,20,22,25,-30,20,25,45,0,Voll IL,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 69kg,Klara H. Høyland,0,23,25,28,35,38,40,28,40,68,0,Vigrestad IK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 63kg,Lea Berge Jensen,0,52,55,58,65,68,70,58,70,128,0,Vigrestad IK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 58kg,Milla Bøckman,0,-28,28,-31,37,40,-43,28,40,68,0,Vigrestad IK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 44kg,Kristina Sætre Fjell,0,11,12,-15,12,14,16,12,16,28,0,Stavanger AK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 44kg,Ane Voll,0,14,15,-16,13,15,16,15,16,31,0,Vigrestad IK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 69kg,Martine Nordal Hetland,0,31,34,-36,35,40,-42,34,40,74,0,Tysvær VK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Ungdom Kvinner 58kg,Anna Siqveland,0,20,22,-24,23,25,-27,22,25,47,0,Vigrestad IK,Ungdom Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 88kg,Thor Engelsvoll,0,42,45,-47,50,53,-55,45,53,98,0,Vigrestad IK,Ungdom Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 56kg,Leander Lindmo,0,12,13,14,14,-16,16,14,16,30,0,Vigrestad IK,Ungdom Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 56kg,Johan Sønderland,0,20,23,26,28,-33,33,26,33,59,0,Tysvær VK,Ungdom Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 65kg,Matteus Espedal,0,22,26,30,25,30,35,30,35,65,0,Stavanger AK,Ungdom Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 60kg,Joar Skåre,0,13,16,18,17,19,21,18,21,39,0,Voll IL,Ungdom Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Ungdom Menn 56kg,Elias K. Engelsvoll,0,16,18,-20,19,21,23,18,23,41,0,Vigrestad IK,Ungdom Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 40 63kg,Nhu Tran,0,50,-53,-57,-70,73,76,50,76,126,0,Stavanger AK,Veteran Kvinner over 40,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 45 86kg,Christine Berge Christiansen,0,38,41,-44,48,-53,-53,41,48,89,0,Tysvær VK,Veteran Kvinner over 45,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 50 86kg,Monika Zakrzewska,0,41,45,-47,62,-65,65,45,65,110,0,Tysvær VK,Veteran Kvinner over 50,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Senior Kvinner 63kg,Camilla Eiane Larsen,0,42,-47,50,55,60,-65,50,60,110,0,Stavanger AK,Senior Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 45 77kg,Larisa Izumrudova,0,44,47,-50,59,62,-65,47,62,109,0,Vigrestad IK,Veteran Kvinner over 45,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Senior Kvinner 69kg,Siren Tjensvoll Kverme,0,63,65,67,82,86,88,67,88,155,0,Stavanger AK,Senior Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Veteran Kvinner over 35 69kg,Iselin Brogeland,0,69,72,75,87,89,91,75,91,166,0,Stavanger AK,Veteran Kvinner over 35,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,female - Senior Kvinner 86kg,Vilde Elisabeth Davidsen,0,67,71,75,87,-89,0,75,87,162,0,Nidelv IL,Senior Kvinner,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 65 94kg,Vidar Sæland,0,63,67,70,83,90,93,70,93,163,0,Vigrestad IK,Veteran Menn over 65,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 40 94kg,Jon-Inge Nilsen,0,86,-90,-90,-115,-115,-115,86,0.0,0.0,0,Stavanger AK,Veteran Menn over 40,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Senior Menn 94kg,Eskil Andersen,0,105,111,115,0,0,0,115,0.0,0.0,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Senior Menn 110kg,Alexander Eide,0,123,-128,-128,-148,-148,148,123,148,271,0,Haugesund VK,Senior Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Junior Menn 71kg,Stefan Rønnevik,0,90,100,112,110,120,125,112,125,237,0,Tysvær VK,Junior Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Senior Menn 110kg,Tord Gravdal,0,105,111,-115,135,140,0,111,140,251,0,Vigrestad IK,Senior Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 55 110kg,Dag Rønnevik,0,65,70,75,90,97,105,75,105,180,0,Tysvær VK,Veteran Menn over 55,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Senior Menn 79kg,Andreas Klinkenberg,0,95,98,101,123,129,133,101,133,234,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 45 88kg,Yngve Sundt,0,70,-75,-75,90,-95,95,70,95,165,0,Stavanger AK,Veteran Menn over 45,Siddishallen
+Stavanger AK Regionsmesterskap,2025-10-18,male - Veteran Menn over 40 79kg,Mikal Bellesen Nygaard,0,75,80,-85,100,110,0,80,110,190,0,Stavanger AK,Veteran Menn over 40,Siddishallen

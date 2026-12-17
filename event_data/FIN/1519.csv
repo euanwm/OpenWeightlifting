@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Keljon Viestin piirikunnallinen kilpailu,2020-02-29,female 81,Rönkkö Sofia,80.1,55.0,0,0,81.0,0,0,55.0,81.0,136.0,21,KelVi,pk
+Keljon Viestin piirikunnallinen kilpailu,2020-02-29,male 73,Rossi Pertti,71.5,30.0,0,0,35.0,0,0,30.0,35.0,65.0,78,KonnU,pk
+Keljon Viestin piirikunnallinen kilpailu,2020-02-29,male 96,Viitala Ilpo,89.5,100.0,0,0,115.0,0,0,100.0,115.0,215.0,43,ViPa,pk

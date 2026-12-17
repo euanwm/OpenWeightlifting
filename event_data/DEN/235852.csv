@@ -1,0 +1,128 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Begynder 2013,2013-04-06,male -56kg,Søren Perregaard,54.0,34.0,36.0,-37.0,50.0,52.0,53.0,36.0,53.0,89.0,16,Freja VF
+DM Begynder 2013,2013-04-06,male -56kg,Mikkel G. Johansen,55.8,32.0,-34.0,34.0,45.0,-46.0,-46.0,34.0,45.0,79.0,17,Freja VF
+DM Begynder 2013,2013-04-06,male -56kg,Anders Warberg Johansen,48.4,25.0,28.0,-30.0,34.0,37.0,40.0,28.0,40.0,68.0,11,AK Viking
+DM Begynder 2013,2013-04-06,male -56kg,Tobias Hyttel,33.7,21.0,23.0,24.0,32.0,34.0,36.0,24.0,36.0,60.0,11,Ålholm IF
+DM Begynder 2013,2013-04-06,male -56kg,Silas Danris,31.2,-22.0,-22.0,22.0,30.0,-34.0,34.0,22.0,34.0,56.0,12,AK Viking
+DM Begynder 2013,2013-04-06,male -56kg,Hamza Hassan,40.2,18.0,21.0,-24.0,26.0,29.0,-32.0,21.0,29.0,50.0,12,AK Viking
+DM Begynder 2013,2013-04-06,male -56kg,Christian Denoux,39.3,17.0,19.0,-21.0,21.0,23.0,25.0,19.0,25.0,44.0,10,AK Viking
+DM Begynder 2013,2013-04-06,male -56kg,Kaj Mikkel V. Jørgensen,43.6,13.0,15.0,17.0,23.0,-26.0,-26.0,17.0,23.0,40.0,12,Forum
+DM Begynder 2013,2013-04-06,male -56kg,Nicolaj Sonne,29.1,13.0,-15.0,15.0,15.0,-17.0,17.0,15.0,17.0,32.0,10,AK Atlas
+DM Begynder 2013,2013-04-06,male -62kg,Christoffer Jørgensen,56.4,45.0,48.0,51.0,65.0,68.0,71.0,51.0,71.0,122.0,16,AK Jyden
+DM Begynder 2013,2013-04-06,male -62kg,Oskar Toldam Schneider,57.1,40.0,43.0,45.0,54.0,56.0,56.0,45.0,56.0,101.0,14,Roskilde AK
+DM Begynder 2013,2013-04-06,male -62kg,Dion Wibling,59.3,42.0,45.0,-47.0,50.0,54.0,-57.0,45.0,54.0,99.0,15,AK Viking
+DM Begynder 2013,2013-04-06,male -62kg,Viktor Jankovic,58.8,35.0,39.0,-41.0,45.0,48.0,50.0,39.0,50.0,89.0,14,Ålholm IF
+DM Begynder 2013,2013-04-06,male -62kg,Kasper Brix Henriksen,61.1,25.0,30.0,35.0,45.0,-50.0,-50.0,35.0,45.0,80.0,14,VK Esbern Snare
+DM Begynder 2013,2013-04-06,male -69kg,Frederik Jakobsen,68.6,70.0,-80.0,80.0,-105.0,105.0,110.0,80.0,110.0,190.0,27,VK Kono
+DM Begynder 2013,2013-04-06,male -69kg,Oliver Bach Larsen,67.1,58.0,-61.0,-61.0,74.0,77.0,81.0,58.0,81.0,139.0,17,AK Atlas
+DM Begynder 2013,2013-04-06,male -69kg,Casper Lindberg,66.5,45.0,50.0,53.0,72.0,75.0,78.0,53.0,78.0,131.0,27,Andre
+DM Begynder 2013,2013-04-06,male -69kg,Niels P. Thomsen,63.8,52.0,-54.0,54.0,65.0,-68.0,68.0,54.0,68.0,122.0,16,Freja VF
+DM Begynder 2013,2013-04-06,male -69kg,Tobias Pedersen,67.1,47.0,49.0,-51.0,60.0,62.0,64.0,49.0,64.0,113.0,17,Freja VF
+DM Begynder 2013,2013-04-06,male -77kg,Christopher Dehn Søgaard,75.0,85.0,90.0,-95.0,110.0,113.0,-115.0,90.0,113.0,203.0,22,AK Jyden
+DM Begynder 2013,2013-04-06,male -77kg,Alexander Toulaev,74.1,90.0,-95.0,-95.0,107.0,111.0,-113.0,90.0,111.0,201.0,27,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -77kg,Glen Poulsen,72.8,68.0,73.0,-77.0,96.0,101.0,106.0,73.0,106.0,179.0,24,AK Atlas
+DM Begynder 2013,2013-04-06,male -77kg,Andreas Høiberg Rasmussen,75.4,65.0,71.0,76.0,90.0,96.0,100.0,76.0,100.0,176.0,25,CrossFit Copenhagen
+DM Begynder 2013,2013-04-06,male -77kg,Jesper Frisk,72.4,60.0,67.0,73.0,95.0,102.0,-107.0,73.0,102.0,175.0,29,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,male -77kg,Anton Hørning,76.6,70.0,75.0,80.0,85.0,90.0,-97.0,80.0,90.0,170.0,23,CrossFit Copenhagen
+DM Begynder 2013,2013-04-06,male -77kg,Søren Murhart,73.5,57.0,-64.0,64.0,87.0,93.0,96.0,64.0,96.0,160.0,29,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,male -77kg,Allan Vestergaard Petersen,76.8,60.0,-65.0,65.0,85.0,89.0,-93.0,65.0,89.0,154.0,37,Bagsværd VK
+DM Begynder 2013,2013-04-06,male -77kg,Jonas Huusom,73.9,-55.0,55.0,60.0,75.0,82.0,88.0,60.0,88.0,148.0,24,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,male -77kg,Henrik Bruun,72.1,60.0,-65.0,-65.0,75.0,80.0,85.0,60.0,85.0,145.0,32,Bagsværd VK
+DM Begynder 2013,2013-04-06,male -77kg,Rasmus Jarlby,71.4,50.0,55.0,-60.0,70.0,75.0,80.0,55.0,80.0,135.0,18,Svendborg Atlet Club
+DM Begynder 2013,2013-04-06,male -77kg,Jakob Wiegesma,71.2,51.0,56.0,-60.0,65.0,70.0,-75.0,56.0,70.0,126.0,26,AK Gotha
+DM Begynder 2013,2013-04-06,male -77kg,Mads Hørsholt,74.9,-53.0,-53.0,-53.0,60.0,-65.0,-65.0,0.0,60.0,0.0,15,Ålholm IF
+DM Begynder 2013,2013-04-06,male -85kg,Malte Rosen Rommedahl,84.6,90.0,95.0,-101.0,135.0,-140.0,142.0,95.0,142.0,237.0,24,VK Kono
+DM Begynder 2013,2013-04-06,male -85kg,Chris Gejl Gregersen,80.3,95.0,100.0,-106.0,111.0,115.0,121.0,100.0,121.0,221.0,22,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -85kg,David Neumann Hansen,84.3,80.0,85.0,-90.0,115.0,120.0,123.0,85.0,123.0,208.0,23,Andre
+DM Begynder 2013,2013-04-06,male -85kg,Niklas Sloth,83.3,-85.0,85.0,89.0,110.0,115.0,-120.0,89.0,115.0,204.0,25,AK Jyden
+DM Begynder 2013,2013-04-06,male -85kg,Nikolaj Milandt,79.1,80.0,85.0,-87.0,105.0,-110.0,112.0,85.0,112.0,197.0,23,VK Kono
+DM Begynder 2013,2013-04-06,male -85kg,Rene Sørensen,79.9,-85.0,85.0,-88.0,105.0,-110.0,110.0,85.0,110.0,195.0,26,AK Jyden
+DM Begynder 2013,2013-04-06,male -85kg,Christoffer Gammelgaard,82.4,77.0,-81.0,81.0,105.0,110.0,-113.0,81.0,110.0,191.0,24,VK Kono
+DM Begynder 2013,2013-04-06,male -85kg,Mark Mejdal,84.9,70.0,77.0,-83.0,100.0,105.0,111.0,77.0,111.0,188.0,27,Andre
+DM Begynder 2013,2013-04-06,male -85kg,Anders Frodo Mikkelsen,84.1,70.0,77.0,-81.0,-105.0,105.0,110.0,77.0,110.0,187.0,29,VK Kono
+DM Begynder 2013,2013-04-06,male -85kg,Jacob Horslund Larsen,82.5,74.0,-78.0,78.0,95.0,100.0,105.0,78.0,105.0,183.0,19,AK Jyden
+DM Begynder 2013,2013-04-06,male -85kg,Niclas Tønsberg Holm Hansen,83.1,69.0,74.0,79.0,96.0,101.0,104.0,79.0,104.0,183.0,24,Ringsted IF
+DM Begynder 2013,2013-04-06,male -85kg,Nicolej Bo Nielsen,82.4,70.0,77.0,-86.0,95.0,105.0,-110.0,77.0,105.0,182.0,26,HG Vægtløftning/Styrkeløft
+DM Begynder 2013,2013-04-06,male -85kg,Jens Damgaard Eriksen,82.5,70.0,75.0,-77.0,90.0,95.0,98.0,75.0,98.0,173.0,23,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -85kg,Daniél Andreasen,79.0,60.0,-65.0,69.0,90.0,99.0,104.0,69.0,104.0,173.0,34,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,male -85kg,Søren Larsen,84.2,70.0,75.0,-80.0,90.0,-95.0,97.0,75.0,97.0,172.0,25,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -85kg,Lasse Bæk Krag,84.9,57.0,61.0,-70.0,85.0,-92.0,95.0,61.0,95.0,156.0,23,VK Kono
+DM Begynder 2013,2013-04-06,male -85kg,Morten Jensen,83.6,61.0,64.0,67.0,81.0,85.0,88.0,67.0,88.0,155.0,33,AK Viking
+DM Begynder 2013,2013-04-06,male -85kg,Jens Christian Kofoed,81.8,60.0,65.0,-70.0,70.0,76.0,80.0,65.0,80.0,145.0,26,Bagsværd VK
+DM Begynder 2013,2013-04-06,male -85kg,Christoffer Rasmussen,84.6,55.0,-57.0,57.0,80.0,82.0,85.0,57.0,85.0,142.0,17,Freja VF
+DM Begynder 2013,2013-04-06,male -85kg,Casper Forum Zindel,78.9,55.0,60.0,-65.0,75.0,80.0,-85.0,60.0,80.0,140.0,22,Bagsværd VK
+DM Begynder 2013,2013-04-06,male -85kg,Lewis Metcalfe,84.5,50.0,-55.0,55.0,80.0,-85.0,-85.0,55.0,80.0,135.0,22,AK Atlas
+DM Begynder 2013,2013-04-06,male -85kg,Mads Cortz Andreasen,83.3,45.0,50.0,-55.0,70.0,75.0,80.0,50.0,80.0,130.0,24,HG Vægtløftning/Styrkeløft
+DM Begynder 2013,2013-04-06,male -85kg,Rasmus Holmgaard,79.8,45.0,47.0,49.0,-55.0,55.0,56.0,49.0,56.0,105.0,18,Freja VF
+DM Begynder 2013,2013-04-06,male -94           kg,Morten Hannesbo,90.8,95.0,98.0,101.0,115.0,120.0,125.0,101.0,125.0,226.0,24,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -94           kg,Torben Troldvad,93.9,90.0,95.0,-99.0,-120.0,-120.0,120.0,95.0,120.0,215.0,32,VK Kono
+DM Begynder 2013,2013-04-06,male -94           kg,Jens Aslak Hansen,93.4,90.0,95.0,-100.0,115.0,-120.0,120.0,95.0,120.0,215.0,24,AK Jyden
+DM Begynder 2013,2013-04-06,male -94           kg,Frederik Rønne Pachler,92.9,85.0,88.0,-91.0,102.0,107.0,112.0,88.0,112.0,200.0,25,AK Jyden
+DM Begynder 2013,2013-04-06,male -94           kg,Tobias Bai,86.3,86.0,-90.0,-90.0,110.0,113.0,-116.0,86.0,113.0,199.0,34,AK Jyden
+DM Begynder 2013,2013-04-06,male -94           kg,Hasse Horslund Larsen,88.5,-85.0,85.0,-88.0,110.0,-115.0,-117.0,85.0,110.0,195.0,28,AK Jyden
+DM Begynder 2013,2013-04-06,male -94           kg,Baris Halitoglu,88.9,80.0,85.0,-90.0,-110.0,-110.0,110.0,85.0,110.0,195.0,25,CrossFit Copenhagen
+DM Begynder 2013,2013-04-06,male -94           kg,Mads Fabricius,88.0,80.0,85.0,-88.0,107.0,-110.0,-110.0,85.0,107.0,192.0,26,AK Jyden
+DM Begynder 2013,2013-04-06,male -94           kg,Jesper Dyhr,88.0,75.0,80.0,85.0,90.0,100.0,105.0,85.0,105.0,190.0,20,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -94           kg,Jesper Bruun Pedersen,90.5,-80.0,85.0,-90.0,90.0,95.0,102.0,85.0,102.0,187.0,27,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -94           kg,Niklas Laustsen,93.0,75.0,80.0,85.0,90.0,100.0,-105.0,85.0,100.0,185.0,20,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -94           kg,Steffen Mølgaard Larsen,94.0,72.0,75.0,80.0,95.0,-102.0,102.0,80.0,102.0,182.0,25,Svendborg Atlet Club
+DM Begynder 2013,2013-04-06,male -94           kg,Emil Larsen,93.3,73.0,-78.0,78.0,95.0,102.0,-106.0,78.0,102.0,180.0,21,HG Vægtløftning/Styrkeløft
+DM Begynder 2013,2013-04-06,male -94           kg,Sune Vest,88.1,70.0,75.0,81.0,90.0,95.0,-101.0,81.0,95.0,176.0,29,Andre
+DM Begynder 2013,2013-04-06,male -94           kg,Victor Vandel,88.4,67.0,71.0,75.0,77.0,83.0,90.0,75.0,90.0,165.0,23,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,male -94           kg,Ronni Earl Frandsen,90.5,60.0,-65.0,65.0,82.0,86.0,89.0,65.0,89.0,154.0,27,Svendborg Atlet Club
+DM Begynder 2013,2013-04-06,male -94           kg,Paw Vosbein Jensen,91.4,47.0,48.0,-50.0,-65.0,65.0,-66.0,48.0,65.0,113.0,16,Freja VF
+DM Begynder 2013,2013-04-06,male -94           kg,Odisho Warda,90.2,-95.0,-95.0,-98.0,120.0,130.0,135.0,0.0,135.0,0.0,22,Århus Atlet Klub
+DM Begynder 2013,2013-04-06,male -105          kg,Dines Andersen,99.8,95.0,100.0,-103.0,120.0,127.0,-0.0,100.0,127.0,227.0,30,AK Jyden
+DM Begynder 2013,2013-04-06,male -105          kg,Nicolai Duus,99.5,-90.0,90.0,-96.0,120.0,126.0,-130.0,90.0,126.0,216.0,23,AK Jyden
+DM Begynder 2013,2013-04-06,male -105          kg,Thomas Trøjborg Andersen,98.8,90.0,-95.0,95.0,110.0,115.0,120.0,95.0,120.0,215.0,18,Svendborg Atlet Club
+DM Begynder 2013,2013-04-06,male -105          kg,Morten Jakobsen,95.6,95.0,-100.0,-100.0,115.0,-120.0,-120.0,95.0,115.0,210.0,22,AK Jyden
+DM Begynder 2013,2013-04-06,male -105          kg,Peter Thinggaard,97.1,75.0,80.0,87.0,110.0,115.0,-120.0,87.0,115.0,202.0,24,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,male -105          kg,Lars Hvass,103.1,70.0,75.0,80.0,100.0,107.0,112.0,80.0,112.0,192.0,19,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -105          kg,Søren Jørgensen,95.4,77.0,82.0,-86.0,105.0,110.0,-115.0,82.0,110.0,192.0,20,VK 49
+DM Begynder 2013,2013-04-06,male -105          kg,Philip H. Christiansen,104.6,75.0,78.0,80.0,100.0,105.0,110.0,80.0,110.0,190.0,21,Sportshøjskolen
+DM Begynder 2013,2013-04-06,male -105          kg,Mathias Nancke Nilsson,99.5,80.0,83.0,-85.0,100.0,103.0,106.0,83.0,106.0,189.0,19,AK Viking
+DM Begynder 2013,2013-04-06,male -105          kg,Patric Vind Lübker,99.5,-50.0,60.0,70.0,75.0,85.0,90.0,70.0,90.0,160.0,20,VK Kono
+DM Begynder 2013,2013-04-06,male -105          kg,Lars Johansen,100.5,55.0,60.0,-65.0,-85.0,85.0,-90.0,60.0,85.0,145.0,36,AK Viking
+DM Begynder 2013,2013-04-06,male -105          kg,Andreas Wrona,100.6,50.0,-60.0,-0.0,70.0,71.0,80.0,50.0,80.0,130.0,31,Århus Atlet Klub
+DM Begynder 2013,2013-04-06,male -105          kg,Thomas Meineche,99.4,55.0,60.0,-65.0,-70.0,-75.0,-75.0,60.0,0.0,0.0,24,AK Atlas
+DM Begynder 2013,2013-04-06,male +105kg,Frederik N Grunwald Pedersen,114.8,70.0,-76.0,76.0,90.0,95.0,-101.0,76.0,95.0,171.0,24,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,male +105kg,Steffen Frisk,132.3,65.0,70.0,-73.0,85.0,-90.0,-90.0,70.0,85.0,155.0,25,AK Jyden
+DM Begynder 2013,2013-04-06,male +105kg,Mikkel Boese Johnsen,111.9,55.0,-60.0,60.0,70.0,75.0,-80.0,60.0,75.0,135.0,21,AK Gotha
+DM Begynder 2013,2013-04-06,female -48kg,Siff Wibling,35.6,20.0,-23.0,23.0,25.0,28.0,30.0,23.0,30.0,53.0,9,AK Viking
+DM Begynder 2013,2013-04-06,female -48kg,Maria Schmidt,39.3,17.0,19.0,21.0,27.0,30.0,-33.0,21.0,30.0,51.0,11,Forum
+DM Begynder 2013,2013-04-06,female -48kg,Nathasja Elise Johnsen,40.1,17.0,-20.0,20.0,24.0,-28.0,-28.0,20.0,24.0,44.0,9,Forum
+DM Begynder 2013,2013-04-06,female -48kg,Samia Danris,31.8,16.0,18.0,-20.0,19.0,21.0,23.0,18.0,23.0,41.0,11,AK Viking
+DM Begynder 2013,2013-04-06,female -53           kg,Helene S. Brøndsted,52.0,26.0,27.0,-28.0,35.0,37.0,39.0,27.0,39.0,66.0,15,Freja VF
+DM Begynder 2013,2013-04-06,female -53           kg,Nanna Filippa Habekost Berny,50.4,25.0,27.0,30.0,35.0,-38.0,-38.0,30.0,35.0,65.0,13,Forum
+DM Begynder 2013,2013-04-06,female -58           kg,Sveina Björk Karlsdóttir,57.1,48.0,53.0,58.0,-61.0,61.0,-66.0,58.0,61.0,119.0,26,AK Jyden
+DM Begynder 2013,2013-04-06,female -58           kg,Helene Bach Kjær,56.9,43.0,46.0,-50.0,63.0,-66.0,68.0,46.0,68.0,114.0,21,Sportshøjskolen
+DM Begynder 2013,2013-04-06,female -58           kg,Cecilie Claville Christiansen,55.9,45.0,-48.0,-50.0,50.0,-55.0,55.0,45.0,55.0,100.0,21,Sportshøjskolen
+DM Begynder 2013,2013-04-06,female -58           kg,Maria Mai Jensen,56.4,25.0,30.0,-35.0,35.0,40.0,-45.0,30.0,40.0,70.0,30,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,female -58           kg,Ida Marie Wellendorph Bertram,56.8,25.0,28.0,-33.0,-32.0,35.0,40.0,28.0,40.0,68.0,23,Andre
+DM Begynder 2013,2013-04-06,female -58           kg,Christine Kier Hansen,54.9,25.0,28.0,31.0,33.0,36.0,-40.0,31.0,36.0,67.0,25,AK Gotha
+DM Begynder 2013,2013-04-06,female -58           kg,Kia Johansen,53.8,18.0,-21.0,-21.0,25.0,26.0,27.0,18.0,27.0,45.0,14,AK Atlas
+DM Begynder 2013,2013-04-06,female -63           kg,Kathrine Hachenberger Rasmussen,62.0,45.0,48.0,-51.0,63.0,66.0,70.0,48.0,70.0,118.0,25,Århus Crossfit Vægtløftning
+DM Begynder 2013,2013-04-06,female -63           kg,Liselotte Kjep Nørgaard,63.0,40.0,45.0,48.0,45.0,50.0,56.0,48.0,56.0,104.0,19,Sportshøjskolen
+DM Begynder 2013,2013-04-06,female -63           kg,Cindie Christiansen,60.1,-40.0,40.0,45.0,55.0,-58.0,58.0,45.0,58.0,103.0,28,CrossFit Copenhagen
+DM Begynder 2013,2013-04-06,female -63           kg,Kamilla Liv Nielsen,60.7,-40.0,40.0,43.0,52.0,55.0,59.0,43.0,59.0,102.0,23,Ringsted IF
+DM Begynder 2013,2013-04-06,female -63           kg,Lisa Jørgensen,62.2,41.0,-44.0,-47.0,55.0,60.0,-65.0,41.0,60.0,101.0,40,AK Gotha
+DM Begynder 2013,2013-04-06,female -69           kg,Maja Thomassen,66.8,47.0,50.0,-53.0,63.0,68.0,-70.0,50.0,68.0,118.0,22,VK Kono
+DM Begynder 2013,2013-04-06,female -69           kg,Maya Schrøder,66.5,48.0,52.0,-54.0,57.0,62.0,-65.0,52.0,62.0,114.0,42,Ringsted IF
+DM Begynder 2013,2013-04-06,female -69           kg,Sigrun Katrinadóttir,65.4,45.0,-48.0,48.0,55.0,60.0,65.0,48.0,65.0,113.0,24,CrossFit Copenhagen
+DM Begynder 2013,2013-04-06,female -69           kg,Christina Brandt,67.8,45.0,-48.0,48.0,55.0,60.0,-63.0,48.0,60.0,108.0,27,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,female -69           kg,Katrina Nagel,67.7,37.0,-40.0,40.0,55.0,-58.0,-60.0,40.0,55.0,95.0,22,AK Atlas
+DM Begynder 2013,2013-04-06,female -69           kg,Eleonor Jönsson,67.3,-40.0,-40.0,40.0,55.0,-60.0,-62.0,40.0,55.0,95.0,26,VK Kono
+DM Begynder 2013,2013-04-06,female -69           kg,Christine Rosa Pedersen,65.1,30.0,34.0,37.0,48.0,51.0,-54.0,37.0,51.0,88.0,18,AK Atlas
+DM Begynder 2013,2013-04-06,female -75           kg,Dröfn Hilmarsdóttir,73.4,-70.0,-70.0,70.0,85.0,90.0,95.0,70.0,95.0,165.0,23,AK Jyden
+DM Begynder 2013,2013-04-06,female -75           kg,Line Leth Nielsen,74.0,40.0,45.0,48.0,55.0,60.0,65.0,48.0,65.0,113.0,21,Sportshøjskolen
+DM Begynder 2013,2013-04-06,female -75           kg,Elisabeth Rosa Pedersen,70.4,41.0,-44.0,44.0,50.0,52.0,54.0,44.0,54.0,98.0,23,AK Atlas
+DM Begynder 2013,2013-04-06,female -75           kg,Sofie Leidersdorff Johansen,74.7,25.0,30.0,35.0,47.0,49.0,52.0,35.0,52.0,87.0,28,Andre
+DM Begynder 2013,2013-04-06,female -75           kg,Maria Rose Lange Hansen,72.6,30.0,40.0,-43.0,35.0,40.0,45.0,40.0,45.0,85.0,29,Copenhagen BarBell Club
+DM Begynder 2013,2013-04-06,female -75           kg,Pouline Gringer,72.7,33.0,34.0,35.0,43.0,44.0,45.0,35.0,45.0,80.0,41,Ringsted IF
+DM Begynder 2013,2013-04-06,female -75           kg,Line Wittrup,72.4,-50.0,-50.0,-50.0,0.0,-0.0,-0.0,0.0,0.0,0.0,23,Sportshøjskolen
+DM Begynder 2013,2013-04-06,female +75kg,Pernille Laursen,76.6,50.0,54.0,56.0,65.0,70.0,-76.0,56.0,70.0,126.0,26,AK Jyden
+DM Begynder 2013,2013-04-06,female +75kg,Maria Mikkelsen,80.1,48.0,-52.0,-54.0,58.0,62.0,65.0,48.0,65.0,113.0,20,AK Jyden
+DM Begynder 2013,2013-04-06,female +75kg,Marianne Baunsgaard,88.7,40.0,-44.0,44.0,55.0,-60.0,60.0,44.0,60.0,104.0,45,CrossFit Copenhagen
+DM Begynder 2013,2013-04-06,female +75kg,Stephanie Sommer,77.7,35.0,-40.0,40.0,53.0,-59.0,-59.0,40.0,53.0,93.0,25,Bagsværd VK
+DM Begynder 2013,2013-04-06,female +75kg,Nicole Kaare Frømming,80.8,30.0,35.0,38.0,42.0,45.0,-50.0,38.0,45.0,83.0,23,Sportshøjskolen
+DM Begynder 2013,2013-04-06,female +75kg,Sofia Denoux Newson,78.3,-30.0,30.0,32.0,30.0,35.0,40.0,32.0,40.0,72.0,42,AK Viking

@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM UNGDOM,2003-04-05,male,Lars Bojsen,72.0,92.5,0.0,0.0,107.5,0.0,0.0,92.5,107.5,200.0,15,VK 49
+DM UNGDOM,2003-04-05,male,Mark Lessel Nielsen,57.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,15,IK 99
+DM UNGDOM,2003-04-05,male,Kennie Dahlmann,46.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,14,Ringsted IF
+DM UNGDOM,2003-04-05,male,Mikkel Andersen,62.0,62.5,0.0,0.0,80.0,0.0,0.0,62.5,80.0,142.5,14,AK Viking
+DM UNGDOM,2003-04-05,male,Jakob Ege Sørensen,72.0,65.0,0.0,0.0,90.0,0.0,0.0,65.0,90.0,155.0,14,Ålholm IF
+DM UNGDOM,2003-04-05,male,Jimmie Lund,66.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,17,AK Frem
+DM UNGDOM,2003-04-05,male,Michael Andersen,65.0,60.0,0.0,0.0,82.5,0.0,0.0,60.0,82.5,142.5,15,AK Viking
+DM UNGDOM,2003-04-05,male,Erik Lau Kelner,78.0,67.5,0.0,0.0,90.0,0.0,0.0,67.5,90.0,157.5,16,Ålholm IF
+DM UNGDOM,2003-04-05,male,Jon Pedersen,61.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,14,Ringsted IF
+DM UNGDOM,2003-04-05,male,Nicolai Jørgensen,50.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,15,AK Atlas
+DM UNGDOM,2003-04-05,male,Joen Funder,44.0,42.5,0.0,0.0,60.0,0.0,0.0,42.5,60.0,102.5,15,Ålholm IF
+DM UNGDOM,2003-04-05,male,Jacob Larsen,68.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,16,Ringsted IF
+DM UNGDOM,2003-04-05,male,Jonas Petersen,88.0,70.0,0.0,0.0,82.5,0.0,0.0,70.0,82.5,152.5,4,Ålholm IF
+DM UNGDOM,2003-04-05,male,Nicolai Grue Nymark,68.0,57.5,0.0,0.0,75.0,0.0,0.0,57.5,75.0,132.5,14,AK Jyden
+DM UNGDOM,2003-04-05,male,Lasse Slaikjer,64.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,16,AK Jyden
+DM UNGDOM,2003-04-05,male,Casper Rønhof,97.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,13,AK Viking
+DM UNGDOM,2003-04-05,male,Mike Lund Olesen,52.0,42.5,0.0,0.0,57.5,0.0,0.0,42.5,57.5,100.0,15,VK 49
+DM UNGDOM,2003-04-05,male,Martin Nielsen,70.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,16,AK Viking
+DM UNGDOM,2003-04-05,male,Lasse Lessel Larsen,42.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,13,IK 99
+DM UNGDOM,2003-04-05,male,Mark Lund Olesen,34.0,25.0,0.0,0.0,37.5,0.0,0.0,25.0,37.5,62.5,11,VK 49
+DM UNGDOM,2003-04-05,male,Gunnar Jensen,71.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,15,VK 49
+DM UNGDOM,2003-04-05,male,Stefan Petersen,36.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,10,HG Vægtløftning/Styrkeløft
+DM UNGDOM,2003-04-05,male,Jacob Jensen,59.0,40.0,0.0,0.0,60.0,0.0,0.0,40.0,60.0,100.0,15,AK Jyden
+DM UNGDOM,2003-04-05,male,Tobias Petersen,43.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,12,Ålholm IF
+DM UNGDOM,2003-04-05,male,Daniel Metzler,64.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,13,AK Viking
+DM UNGDOM,2003-04-05,male,Simon Hansen,48.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,14,Ålholm IF
+DM UNGDOM,2003-04-05,male,Stefan Lykke,41.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,12,Ålholm IF
+DM UNGDOM,2003-04-05,male,Jonas Glad,44.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,12,AK Viking
+DM UNGDOM,2003-04-05,male,Rasmus Cramer,64.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,12,Ålholm IF
+DM UNGDOM,2003-04-05,male,Jacob Hermann Olesen,65.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,14,Ålholm IF
+DM UNGDOM,2003-04-05,male,Marck Madsen,63.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,11,VK 49
+DM UNGDOM,2003-04-05,male,Carsten Nyborg,67.0,32.5,0.0,0.0,40.0,0.0,0.0,32.5,40.0,72.5,13,AK Jyden
+DM UNGDOM,2003-04-05,male,Ramin Alam,81.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,12,Ålholm IF
+DM UNGDOM,2003-04-05,male,Michael Nyborg,77.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,11,AK Jyden
+DM UNGDOM,2003-04-05,male,Simon Bek,40.0,20.0,0.0,0.0,25.0,0.0,0.0,20.0,25.0,45.0,10,AK Atlas
+DM UNGDOM,2003-04-05,male,Christoffer Bachmann,56.0,22.5,0.0,0.0,32.5,0.0,0.0,22.5,32.5,55.0,12,VK 49

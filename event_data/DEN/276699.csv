@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EM U23,2022-10-15,female -76kg,Caroline Gernsøe,74.45,78.0,-81.0,81.0,95.0,-99.0,103.0,81.0,103.0,184.0,23,Bagsværd VK
+EM U23,2022-10-15,male -73kg,Gustav Wang,72.8,114.0,118.0,122.0,141.0,146.0,150.0,122.0,150.0,272.0,20,Holstebro styrkesport
+EM U23,2022-10-15,male -89kg,Omed Alam,87.6,145.0,-150.0,151.0,177.0,182.0,-185.0,151.0,182.0,333.0,23,IK 99
+EM U23,2022-10-15,female -64kg,Siff Wibling,61.9,69.0,-72.0,72.0,84.0,-87.0,-87.0,72.0,84.0,156.0,19,AK Viking

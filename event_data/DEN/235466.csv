@@ -1,0 +1,50 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM UNGDOM 2001,2001-03-31,male,Jesper Bojsen,82.0,100.0,0.0,0.0,126.0,0.0,0.0,100.0,126.0,226.0,16,VK 49
+DM UNGDOM 2001,2001-03-31,male,Svend Pedersen,58.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,17,Ålholm IF
+DM UNGDOM 2001,2001-03-31,male,Alexey Boubnov,66.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,16,IK 99
+DM UNGDOM 2001,2001-03-31,male,Theis Larsen,68.0,70.0,0.0,0.0,97.5,0.0,0.0,70.0,97.5,167.5,14,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Henrik Jensen,56.0,62.5,0.0,0.0,77.5,0.0,0.0,62.5,77.5,140.0,16,Ålholm IF
+DM UNGDOM 2001,2001-03-31,male,Magnus Rasmussen,68.0,72.5,0.0,0.0,85.0,0.0,0.0,72.5,85.0,157.5,16,HG Vægtløftning/Styrkeløft
+DM UNGDOM 2001,2001-03-31,male,Stefan Down,54.0,60.0,0.0,0.0,70.0,0.0,0.0,60.0,70.0,130.0,16,AK Jyden
+DM UNGDOM 2001,2001-03-31,male,Rune Rasmussen,72.0,70.0,0.0,0.0,87.5,0.0,0.0,70.0,87.5,157.5,16,AK Frem
+DM UNGDOM 2001,2001-03-31,male,Asger L. Christoffersen,73.0,72.5,0.0,0.0,85.0,0.0,0.0,72.5,85.0,157.5,16,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Mike Lund Olesen,56.0,60.0,0.0,0.0,70.0,0.0,0.0,60.0,70.0,130.0,13,VK 49
+DM UNGDOM 2001,2001-03-31,male,Martin Iversen,74.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,17,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Lars Bojsen,55.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,13,VK 49
+DM UNGDOM 2001,2001-03-31,male,Jakob Ege Sørensen,58.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,12,Ålholm IF
+DM UNGDOM 2001,2001-03-31,male,Jacob Larsen,60.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,14,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Thomas Nielsen,95.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,16,AK Frem
+DM UNGDOM 2001,2001-03-31,male,Joen Funder,35.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,13,Ålholm IF
+DM UNGDOM 2001,2001-03-31,male,Frank Madsen,65.0,45.0,0.0,0.0,65.0,0.0,0.0,45.0,65.0,110.0,16,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Jimmie Lund,77.0,55.0,0.0,0.0,65.0,0.0,0.0,55.0,65.0,120.0,15,AK Frem
+DM UNGDOM 2001,2001-03-31,male,Michael Andersen,53.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,13,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Nicolai Grue Nymark,41.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,12,AK Jyden
+DM UNGDOM 2001,2001-03-31,male,Brian Steffen,113.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,16,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Jerry Andersen,40.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,13,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Dan Schwartz,64.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,15,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Nicki Scnipper,43.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,12,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Jon Pedersen,55.0,32.5,0.0,0.0,47.5,0.0,0.0,32.5,47.5,80.0,12,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Kennie Dahlmann,35.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,12,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Nick Sigurdson,64.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,14,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Mikkel Andersen,50.0,30.0,0.0,0.0,42.5,0.0,0.0,30.0,42.5,72.5,12,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Søren Mortensen,60.0,37.5,0.0,0.0,45.0,0.0,0.0,37.5,45.0,82.5,14,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Dennis Pedersen,29.0,17.5,0.0,0.0,22.5,0.0,0.0,17.5,22.5,40.0,10,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Michael Chapman,36.0,22.5,0.0,0.0,27.5,0.0,0.0,22.5,27.5,50.0,12,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Lasse Lessel Larsen,36.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,11,IK 99
+DM UNGDOM 2001,2001-03-31,male,Stefan Lykke,34.0,17.5,0.0,0.0,27.5,0.0,0.0,17.5,27.5,45.0,10,Ålholm IF
+DM UNGDOM 2001,2001-03-31,male,Patrick Kruse,59.0,32.5,0.0,0.0,40.0,0.0,0.0,32.5,40.0,72.5,13,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Desire Assi,62.0,30.0,0.0,0.0,45.0,0.0,0.0,30.0,45.0,75.0,12,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Kenneth Hansen,70.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,13,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Daniel Metzler,47.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,11,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Kevin Simonsen,62.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,13,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Lars Larsen,62.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,13,Ålholm IF
+DM UNGDOM 2001,2001-03-31,male,Jonas Glad,37.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,10,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Gunnar Jensen,58.0,25.0,0.0,0.0,37.5,0.0,0.0,25.0,37.5,62.5,13,VK 49
+DM UNGDOM 2001,2001-03-31,male,Rene Larsen,34.0,15.0,0.0,0.0,22.5,0.0,0.0,15.0,22.5,37.5,11,Ålholm IF
+DM UNGDOM 2001,2001-03-31,male,Mikkel Ringsted,44.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,12,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Lasse Mortensen,32.0,15.0,0.0,0.0,17.5,0.0,0.0,15.0,17.5,32.5,11,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Bjarne Nielsen,51.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,13,Ringsted IF
+DM UNGDOM 2001,2001-03-31,male,Christian Jacobsen,45.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,10,VK 49
+DM UNGDOM 2001,2001-03-31,male,Ruben Haastrup,43.0,17.5,0.0,0.0,22.5,0.0,0.0,17.5,22.5,40.0,10,IK 99
+DM UNGDOM 2001,2001-03-31,male,Patrik Andreasen,66.0,22.5,0.0,0.0,32.5,0.0,0.0,22.5,32.5,55.0,12,AK Viking
+DM UNGDOM 2001,2001-03-31,male,Simon Hansen,40.0,15.0,0.0,0.0,20.0,0.0,0.0,15.0,20.0,35.0,12,Ålholm IF

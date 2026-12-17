@@ -1,0 +1,42 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 1 2020 Landskrona,2020-02-08,male,Anton MÅRTENSSON,123.0,126.0,-133.0,137.0,-165.0,173.0,178.0,137.0,178.0,315.0,21,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Christian-roberto ERICSSON,88.2,115.0,120.0,125.0,-135.0,135.0,-145.0,125.0,135.0,260.0,21,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Alvin BROMAN,83.9,105.0,109.0,-112.0,133.0,137.0,-141.0,109.0,137.0,246.0,17,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,male,Efraim SANDGREN,80.2,100.0,-105.0,-105.0,120.0,125.0,130.0,100.0,130.0,230.0,27,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Charles HALLWORTH,82.4,90.0,95.0,98.0,110.0,115.0,121.0,98.0,121.0,219.0,24,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,male,Gabriel JOHANNESSON,77.9,90.0,-95.0,-95.0,110.0,115.0,120.0,90.0,120.0,210.0,18,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,male,Eric SVENSSON,76.6,85.0,-90.0,90.0,100.0,105.0,-110.0,90.0,105.0,195.0,16,Trelleborgs ABK
+serie 1 2020 Landskrona,2020-02-08,male,David MARTIN,94.7,95.0,-105.0,105.0,110.0,-120.0,-120.0,105.0,110.0,215.0,31,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Marcus AHL,109.7,90.0,-95.0,100.0,115.0,120.0,125.0,100.0,125.0,225.0,34,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,male,Andreas GUSTAFSSON,108.5,100.0,-105.0,105.0,-112.0,114.0,-120.0,105.0,114.0,219.0,39,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Hannes BRUNNER,83.5,-80.0,80.0,85.0,100.0,-107.0,110.0,85.0,110.0,195.0,36,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Kamil CYBULKO,80.6,75.0,-82.0,-82.0,102.0,107.0,-115.0,75.0,107.0,182.0,20,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Oliwer ANDERSSON,96.7,75.0,-80.0,-81.0,95.0,100.0,106.0,75.0,106.0,181.0,18,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,male,Patrik HELGESSON,88.9,70.0,75.0,78.0,85.0,90.0,95.0,78.0,95.0,173.0,50,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,male,Simon FRÄNDEVI,81.5,67.0,-70.0,-70.0,80.0,84.0,-88.0,67.0,84.0,151.0,30,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Anton NILSSON,70.1,54.0,-57.0,57.0,69.0,73.0,-76.0,57.0,73.0,130.0,17,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,male,Tautvydas RINDZEVICIUS,83.1,45.0,50.0,55.0,65.0,70.0,75.0,55.0,75.0,130.0,29,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,male,Fredrik HERTZBERG,102.0,52.0,-55.0,-55.0,78.0,82.0,-86.0,52.0,82.0,134.0,46,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,male,Oscar LEO,94.6,55.0,-0.0,-0.0,-65.0,65.0,68.0,55.0,68.0,123.0,22,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,male,William KAZEMZADEH,70.5,27.0,29.0,30.0,35.0,37.0,40.0,30.0,40.0,70.0,13,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Benjamin LARSSON,68.2,17.0,19.0,-21.0,23.0,-25.0,-25.0,19.0,23.0,42.0,11,Trelleborgs ABK
+serie 1 2020 Landskrona,2020-02-08,male,Thomas LUNDSTRÖM,84.1,-95.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,24,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,male,Emil MELANDER,61.5,55.0,58.0,61.0,-80.0,-80.0,-80.0,61.0,0.0,0.0,18,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Nicol ERICSSON,75.5,73.0,76.0,-80.0,88.0,93.0,-98.0,76.0,93.0,169.0,17,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Kathrine RASMUSSON,58.6,-47.0,47.0,51.0,58.0,-62.0,62.0,51.0,62.0,113.0,24,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,female,Åsa KALDERSTAM,59.8,46.0,48.0,-50.0,58.0,-62.0,-0.0,48.0,58.0,106.0,39,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,female,Zejna TURKOVIC,53.7,40.0,43.0,46.0,45.0,48.0,50.0,46.0,50.0,96.0,15,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,female,Anna VIKNER,80.5,52.0,55.0,-58.0,62.0,65.0,-68.0,55.0,65.0,120.0,26,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,female,Elisa DONNERHAG,45.0,33.0,-35.0,35.0,40.0,-43.0,-43.0,35.0,40.0,75.0,12,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,female,Frida SJÖGREN,66.1,35.0,38.0,-40.0,55.0,60.0,-65.0,38.0,60.0,98.0,21,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Thekla HALL,65.3,35.0,38.0,41.0,45.0,49.0,53.0,41.0,53.0,94.0,23,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Martina JENSEN,58.9,30.0,33.0,36.0,45.0,49.0,-53.0,36.0,49.0,85.0,21,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Tina BRÅNIN,63.8,35.0,-40.0,-42.0,42.0,45.0,-47.0,35.0,45.0,80.0,29,Malmö LK
+serie 1 2020 Landskrona,2020-02-08,female,Alice SESTAK,61.3,27.0,29.0,31.0,35.0,39.0,42.0,31.0,42.0,73.0,15,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Nicole CIECIERSKA,60.3,28.0,30.0,32.0,-35.0,37.0,40.0,32.0,40.0,72.0,16,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Lisa MÅNSSON,53.3,23.0,25.0,27.0,33.0,35.0,37.0,27.0,37.0,64.0,15,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Lucia DELGADO,57.4,24.0,26.0,28.0,30.0,33.0,35.0,28.0,35.0,63.0,16,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Alice LINDQVIST,58.7,23.0,25.0,26.0,33.0,-35.0,36.0,26.0,36.0,62.0,14,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Ida LINDSTRÖM,66.4,25.0,27.0,29.0,30.0,34.0,37.0,29.0,37.0,66.0,17,Gripen Barbell Club
+serie 1 2020 Landskrona,2020-02-08,female,Bianca WASBERGER,33.3,14.0,16.0,17.0,18.0,20.0,-22.0,17.0,20.0,37.0,11,Landskrona AK
+serie 1 2020 Landskrona,2020-02-08,female,Saga HERTZBERG,41.4,17.0,19.0,-22.0,-20.0,20.0,22.0,19.0,22.0,41.0,14,Landskrona AK

@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,nation,rank
+EWF Senior Championships Paris,1935-11-09,male 60kg,WALTER Max,59.45,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,GER,1
+EWF Senior Championships Paris,1935-11-09,male 60kg,LIEBSCH Georg,59.1,92.5,0,0,112.5,0,0,92.5,112.5,205.0,0,GER,2
+EWF Senior Championships Paris,1935-11-09,male 60kg,RICHTER Anton,59.7,92.5,0,0,115.0,0,0,92.5,115.0,207.5,0,AUT,3
+EWF Senior Championships Paris,1935-11-09,male 60kg,RIEGERT Alois,59.7,75.0,0,0,110.0,0,0,75.0,110.0,185.0,0,SUI,4
+EWF Senior Championships Paris,1935-11-09,male 60kg,SPREYER,60.0,80.0,0,0,110.0,0,0,80.0,110.0,190.0,0,GBR,5
+EWF Senior Championships Paris,1935-11-09,male 60kg,RIOUAL,59.2,80.0,0,0,105.0,0,0,80.0,105.0,185.0,0,FRA,6
+EWF Senior Championships Paris,1935-11-09,male 60kg,DUVERGER Charles,60.0,77.5,0,0,100.0,0,0,77.5,100.0,177.5,0,FRA,7
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,JANSEN Karl,67.4,100.0,0,0,132.5,0,0,100.0,132.5,232.5,0,GER,1
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,FEIN Robert,65.75,100.0,0,0,125.0,0,0,100.0,125.0,225.0,0,AUT,2
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,DUVERGER Rene,65.2,95.0,0,0,122.5,0,0,95.0,122.5,217.5,0,FRA,3
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,HANGEL Anton,67.2,100.0,0,0,125.0,0,0,100.0,125.0,225.0,0,AUT,4
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,KOLB,66.82,97.5,0,0,125.0,0,0,97.5,125.0,222.5,0,GER,5
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,CARLSSON,66.32,95.0,0,0,117.5,0,0,95.0,117.5,212.5,0,SWE,6
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,LINDEBERG Stefan,67.0,95.0,0,0,117.5,0,0,95.0,117.5,212.5,0,SWE,7
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,VAN Kerkhof,66.5,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,NED,8
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,BLANC Henri,67.4,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,SUI,9
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,TABAK Cornelis,66.1,92.5,0,0,117.5,0,0,92.5,117.5,210.0,0,NED,10
+EWF Senior Championships Paris,1935-11-09,male 67.5kg,BADUEL,67.15,87.5,0,0,120.0,0,0,87.5,120.0,207.5,0,FRA,11
+EWF Senior Championships Paris,1935-11-09,male 75kg,ISMAYR Rudolf,74.3,110.0,0,0,145.0,0,0,110.0,145.0,255.0,0,GER,1
+EWF Senior Championships Paris,1935-11-09,male 75kg,GOTTSCHALK Heinrich,74.8,110.0,0,0,142.5,0,0,110.0,142.5,252.5,0,GER,2
+EWF Senior Championships Paris,1935-11-09,male 75kg,LEPREUX Regis,72.76,105.0,0,0,130.0,0,0,105.0,130.0,235.0,0,FRA,3
+EWF Senior Championships Paris,1935-11-09,male 75kg,HIPFINGER Karl,74.23,102.5,0,0,135.0,0,0,102.5,135.0,237.5,0,AUT,4
+EWF Senior Championships Paris,1935-11-09,male 75kg,AMANIEU,74.0,95.0,0,0,130.0,0,0,95.0,130.0,225.0,0,FRA,5
+EWF Senior Championships Paris,1935-11-09,male 75kg,ASCHMANN Albert,73.85,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,SUI,6
+EWF Senior Championships Paris,1935-11-09,male 75kg,HERDLITZKA,71.55,97.5,0,0,0.0,0,0,97.5,0.0,0.0,0,AUT,Nc
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,HOSTIN Louis,81.1,115.0,0,0,150.0,0,0,115.0,150.0,265.0,0,FRA,1
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,DEUTSCH Eugen,81.35,112.5,0,0,145.0,0,0,112.5,145.0,257.5,0,GER,2
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,HALLER Fritz,81.3,107.5,0,0,140.0,0,0,107.5,140.0,247.5,0,AUT,3
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,LEOPOLD Richard,80.75,105.0,0,0,130.0,0,0,105.0,130.0,235.0,0,GER,4
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,SZABADOS Johann von,81.7,100.0,0,0,132.5,0,0,100.0,132.5,232.5,0,AUT,5
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,LEGLEYE,80.25,102.5,0,0,140.0,0,0,102.5,140.0,242.5,0,FRA,6
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,PETTERSSON,81.45,100.0,0,0,130.0,0,0,100.0,130.0,230.0,0,SWE,7
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,MUTSERS,81.2,95.0,0,0,130.0,0,0,95.0,130.0,225.0,0,NED,8
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,OUWERLING H.,81.2,97.5,0,0,130.0,0,0,97.5,130.0,227.5,0,NED,9
+EWF Senior Championships Paris,1935-11-09,male 82.5kg,SCHEITLER Nicolas,80.55,100.0,0,0,0.0,0,0,100.0,0.0,0.0,0,LUX,Nc
+EWF Senior Championships Paris,1935-11-09,male +82.5kg,MANGER Josef,104.0,120.0,0,0,150.0,0,0,120.0,150.0,270.0,0,GER,1
+EWF Senior Championships Paris,1935-11-09,male +82.5kg,WALKER Ronald,87.3,115.0,0,0,155.0,0,0,115.0,155.0,270.0,0,GBR,2
+EWF Senior Championships Paris,1935-11-09,male +82.5kg,PSENICKA Vaclav,98.6,112.5,0,0,150.0,0,0,112.5,150.0,262.5,0,TCH,3
+EWF Senior Championships Paris,1935-11-09,male +82.5kg,WAHL Paul,107.05,120.0,0,0,150.0,0,0,120.0,150.0,270.0,0,GER,4
+EWF Senior Championships Paris,1935-11-09,male +82.5kg,ZEMANN Josef,93.0,120.0,0,0,145.0,0,0,120.0,145.0,265.0,0,AUT,5
+EWF Senior Championships Paris,1935-11-09,male +82.5kg,FLORENT,107.85,110.0,0,0,145.0,0,0,110.0,145.0,255.0,0,FRA,6
+EWF Senior Championships Paris,1935-11-09,male +82.5kg,JURMALIETIS,96.5,100.0,0,0,142.5,0,0,100.0,142.5,242.5,0,LAT,7

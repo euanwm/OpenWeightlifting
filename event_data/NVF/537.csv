@@ -1,4 +1,68 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 50,Jorunn Alvilde Meling,71,23,25,-27,30,34,-36,25,34,59
-Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 45,Larisa Izumrudova,76,43,46,49,57,61,-64,49,61,110
-Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 45,Monika Zakrzewska,87,42,45,-48,60,64,69,45,69,114
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 45 76kg,Larisa Izumrudova,0,43,46,49,57,61,-64,49,61,110,0,Vigrestad IK,Veteran Kvinner over 45,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 50 71kg,Jorunn Alvilde Meling,0,23,25,-27,30,34,-36,25,34,59,0,Stavanger AK,Veteran Kvinner over 50,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 45 87kg,Monika Zakrzewska,0,42,45,-48,60,64,69,45,69,114,0,Tysvær VK,Veteran Kvinner over 45,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 45 109kg,Børge Aadland,0,92,97,-102,127,133,138,97,138,235,0,AK Bjørgvin,Veteran Menn over 45,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 55 102kg,Dag Rønnevik,0,65,70,73,90,-97,-97,73,90,163,0,Tysvær VK,Veteran Menn over 55,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 60 89kg,Jørn Helgheim,0,50,53,56,60,65,70,56,70,126,0,Tambarskjelvar IL,Veteran Menn over 60,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 65 89kg,Arne Larsen,0,53,-58,58,60,65,75,58,75,133,0,Tambarskjelvar IL,Veteran Menn over 65,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 50 89kg,Odd Gunnar Røyseth,0,85,90,95,105,110,115,95,115,210,0,Tambarskjelvar IL,Veteran Menn over 50,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 45kg,Live Thune Vaulen,0,21,23,24,28,31,33,24,33,57,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 59kg,Lea Berge Jensen,0,51,54,56,66,69,-71,56,69,125,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 55kg,Lilje Kristine M. Røyseth,0,40,-43,-43,55,58,61,40,61,101,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 59kg,Sandra Viktoria N. Amundsen,0,56,59,61,67,70,-72,61,70,131,0,AK Bjørgvin,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 49kg,Ronja Reiakvam,0,19,21,22,26,28,29,22,29,51,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,24,26,29,31,33,-35,29,33,62,0,AK Bjørgvin,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 55kg,Monika Øvrebø,0,25,27,30,37,41,44,30,44,74,0,Tysvær VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 59kg,Emmelin Kleppenes-Rygg,0,17,20,25,28,32,-36,25,32,57,0,Breimsbygda IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 55kg,Helle Møller,0,20,22,-24,24,25,26,22,26,48,0,AK Bjørgvin,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 55kg,Veslemøy Susort Toskedal,0,30,34,-37,38,44,48,34,48,82,0,Tysvær VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 49kg,Nathalie Taigla Endestad,0,31,33,35,39,42,44,35,44,79,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 40kg,Tina Sægrov,0,19,21,-22,22,25,27,21,27,48,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Junior Kvinner 76kg,Tine Rognaldsen Pedersen,0,80,83,85,-102,-102,102,85,102,187,0,Tambarskjelvar IL,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Junior Kvinner 81kg,Trine Endestad Hellevang,0,-74,74,-78,90,94,-97,74,94,168,0,Tambarskjelvar IL,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Junior Kvinner 64kg,Rina Tysse,0,37,41,-44,47,51,-54,41,51,92,0,Tysvær VK,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 64kg,Eline Høien,0,58,60,62,68,70,72,62,72,134,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Junior Kvinner 76kg,Laila Therese K. Bjørnarheim,0,75,79,-82,97,100,-103,79,100,179,0,Breimsbygda IL,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,39,41,43,51,53,-56,43,53,96,0,Vigrestad IK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 76kg,Mariell Endestad Hellevang,0,64,67,69,81,85,-88,69,85,154,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 64kg,Eline Svendsen,0,-47,47,-52,55,60,-63,47,60,107,0,Tysvær VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Junior Kvinner 59kg,Siv-Helene Haaland,0,37,39,-41,40,43,47,39,47,86,0,Tysvær VK,Junior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 64kg,Hedda Stubhaug Bruflot,0,27,29,-30,35,-38,38,29,38,67,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 76kg,Emma Aurora Hansen,0,45,-50,-53,64,70,73,45,73,118,0,Tysvær VK,Ungdom Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 81kg,William Kyvik,0,65,67,-72,84,87,-90,67,87,154,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,99,103,105,124,130,132,105,132,237,0,AK Bjørgvin,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 67kg,Erik Orasmäe,0,70,-74,-74,80,84,87,70,87,157,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 55kg,Andreas Kvame,0,28,30,32,37,40,42,32,42,74,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 81kg,Andreas Kvamsås Savland,0,65,-69,-69,73,77,-80,65,77,142,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn +102kg,Ove Berge Christiansen,0,57,-63,63,76,81,-85,63,81,144,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 81kg,Sondre K. Friestad,0,64,-67,-67,80,82,-84,64,82,146,0,Vigrestad IK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 81kg,Kristian Ege,0,-73,73,76,80,84,87,76,87,163,0,Vigrestad IK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 81kg,Aaron Jensen Fauske,0,70,74,76,85,90,95,76,95,171,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,75,78,-80,0,0,0,78,0.0,0.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 73kg,Sean Elliot Rafols Paudel,0,75,-80,-80,91,-97,-97,75,91,166,0,Tysvær VK,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 73kg,Lyder Slagstad Aamot,0,49,52,-55,62,65,67,52,67,119,0,Tambarskjelvar IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 102kg,Noah Gimmestad Støyva,0,30,35,40,35,40,45,40,45,85,0,Breimsbygda IL,Ungdom Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 96kg,Reinert Travieso Olsen,0,83,90,-94,105,113,-120,90,113,203,0,Haugesund VK,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 89kg,Kristen Røyseth,0,104,107,-110,125,-130,-131,107,125,232,0,Tambarskjelvar IL,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 81kg,Alvolai Myrvang Røyseth,0,108,112,-115,135,140,143,112,143,255,0,Tambarskjelvar IL,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Senior Menn 96kg,Bjarne Bergheim,0,60,65,70,80,85,0,70,85,155,0,Breimsbygda IL,Senior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 109kg,Alexander Eide,0,110,-118,118,130,137,-141,118,137,255,0,Haugesund VK,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 73kg,Aksel Lykkebø Svorstøl,0,-85,85,0,80,90,100,85,100,185,0,Tambarskjelvar IL,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 73kg,Stefan Rønnevik,0,-105,105,110,130,-138,-138,110,130,240,0,Tysvær VK,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 96kg,Jakub Karol Kudyba,0,85,-88,-88,100,-105,-105,85,100,185,0,Tambarskjelvar IL,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 81kg,Brede Tengel Lesto,0,72,75,-77,92,97,100,75,100,175,0,Tambarskjelvar IL,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-20,male - Junior Menn 89kg,Nima Berntsen Lama,0,-104,-104,104,125,-131,131,104,131,235,0,Tambarskjelvar IL,Junior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 87kg,Lone Kalland,0,-82,-82,82,105,110,-114,82,110,192,0,Tambarskjelvar IL,Senior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 64kg,Iselin Hatlenes,0,64,67,-70,81,83,-85,67,83,150,0,AK Bjørgvin,Senior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,female - Veteran Kvinner over 40 81kg,Ingeborg Endresen,0,68,-70,-71,75,79,-83,68,79,147,0,AK Bjørgvin,Veteran Kvinner over 40,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 71kg,Julia Jordanger Loen,0,-80,80,-83,98,-102,102,80,102,182,0,Breimsbygda IL,Senior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 81kg,Maren Grøndahl,0,67,-70,70,-85,86,88,70,88,158,0,Bryggen AK,Senior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 81kg,Hanna Kongsvik Vihovde,0,65,70,-73,83,-87,-87,70,83,153,0,Haugesund VK,Senior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 76kg,Tuva Loodtz,0,65,-67,-67,92,-96,-96,65,92,157,0,AK Bjørgvin,Senior Kvinner,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,male - Senior Menn 89kg,Adrian Henneli,0,115,120,125,140,145,150,125,150,275,0,AK Bjørgvin,Senior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,male - Senior Menn 96kg,Lars Espedal,0,95,-100,-105,115,123,-128,95,123,218,0,AK Bjørgvin,Senior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,male - Senior Menn 109kg,Sindre K. Nesheim,0,113,-118,118,145,151,156,118,156,274,0,AK Bjørgvin,Senior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,male - Senior Menn +109kg,Ragnar G. Holme,0,145,150,155,170,180,185,155,185,340,0,Tambarskjelvar IL,Senior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,male - Senior Menn 102kg,Vetle Andersen,0,-135,135,-140,145,150,155,135,155,290,0,AK Bjørgvin,Senior Menn,Naustdalshallen
+Tambarskjelvar IL Landsdelsmesterskap,2024-01-21,male - Senior Menn +109kg,Arnes Hrnjic,0,-110,-110,110,-141,141,-146,110,141,251,0,AK Bjørgvin,Senior Menn,Naustdalshallen

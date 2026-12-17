@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Tampereen Sisun jv-kilpailut,2016-03-11,female 48,Hollmérus Elisabet,36.9,19.0,0,0,24.0,0,0,19.0,24.0,43.0,11,TaSi,jv
+Tampereen Sisun jv-kilpailut,2016-03-11,female 48,Ranta Roosa,42.4,17.0,0,0,22.0,0,0,17.0,22.0,39.0,13,TaSi,jv
+Tampereen Sisun jv-kilpailut,2016-03-11,male 56,Hollmérus Jean,31.0,17.0,0,0,21.0,0,0,17.0,21.0,38.0,8,TaSi,jv
+Tampereen Sisun jv-kilpailut,2016-03-11,male 85,Kannasoja Mikko,80.0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,27,TaSi,jv

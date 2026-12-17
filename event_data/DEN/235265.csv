@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+PROMOTION CUP,1997-09-13,male,Armenak Takhmazian,70.0,132.5,0.0,0.0,152.5,0.0,0.0,132.5,152.5,285.0,25,VK Kono
+PROMOTION CUP,1997-09-13,male,Jesper Jørgensen,81.0,115.0,0.0,0.0,147.5,0.0,0.0,115.0,147.5,262.5,20,AK Jyden
+PROMOTION CUP,1997-09-13,male,Daniel Bærentsen,58.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,16,AK Jyden
+PROMOTION CUP,1997-09-13,female,Dorthe Marie Giessing,54.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,31,AK Jyden

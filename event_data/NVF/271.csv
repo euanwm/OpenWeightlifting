@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Oslo AK Seriestevne,2023-05-31,male - Veteran Menn over 50,Lars-Thomas Grønlien,96,-80,-80,-85,0,0,0,0.0,0.0,0.0
-Oslo AK Seriestevne,2023-05-31,male - Senior Menn,Magnus Nymoen Lund,81,65,72,-80,80,90,-102,72,90,162
-Oslo AK Seriestevne,2023-05-31,female - Senior Kvinner,Victoria Wille Waage,81,-60,60,62,81,84,86,62,86,148
-Oslo AK Seriestevne,2023-05-31,female - Senior Kvinner,Frida Baade,71,62,65,68,82,86,-88,68,86,154
-Oslo AK Seriestevne,2023-05-31,female - Veteran Kvinner over 35,Rebecca Tiffin,87,51,-54,54,58,62,65,54,65,119
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Oslo AK Seriestevne,2023-05-31,male - Veteran Menn over 50 96kg,Lars-Thomas Grønlien,0,-80,-80,-85,0,0,0,0.0,0.0,0.0,0,Oslo AK,Veteran Menn over 50,"Økern, Oslo"
+Oslo AK Seriestevne,2023-05-31,female - Senior Kvinner 81kg,Victoria Wille Waage,0,-60,60,62,81,84,86,62,86,148,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-05-31,female - Senior Kvinner 71kg,Frida Baade,0,62,65,68,82,86,-88,68,86,154,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-05-31,female - Veteran Kvinner over 35 87kg,Rebecca Tiffin,0,51,-54,54,58,62,65,54,65,119,0,Oslo AK,Veteran Kvinner over 35,"Økern, Oslo"
+Oslo AK Seriestevne,2023-05-31,male - Senior Menn 81kg,Magnus Nymoen Lund,0,65,72,-80,80,90,-102,72,90,162,0,Christiania AK,Senior Menn,"Økern, Oslo"

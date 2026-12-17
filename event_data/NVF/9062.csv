@@ -1,9 +1,16 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2026-03-11,male - Veteran Menn over 50,Martin Hatle,88,73,77,80,86,-91,-91,80,86,166
-Hitra VK Seriestevne,2026-03-11,female - Ungdom Kvinner,Ebba Schanche-Östervall,48,10,12,14,14,18,21,14,21,35
-Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn,Alfred Børø,56,12,14,16,17,19,21,16,21,37
-Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn,Storm Ulvan Sandvik,56,12,14,16,17,20,-22,16,20,36
-Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn,Lukas Buss,56,14,16,18,17,21,23,18,23,41
-Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn,Brage Aurheim,60,21,24,-25,23,27,30,24,30,54
-Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn,Theo Blåsberg Bjørstad,71,15,18,22,21,25,28,22,28,50
-Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn,Adam Hassan,79,12,15,18,19,23,26,18,26,44
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2026-03-11,male - Veteran Menn over 50 88kg,Martin Hatle,0,73,77,80,86,-91,-91,80,86,166,0,Hitra VK,Veteran Menn over 50,Sandstad
+Hitra VK Seriestevne,2026-03-11,female - Ungdom Kvinner 48kg,Ebba Schanche-Östervall,0,10,12,14,14,18,21,14,21,35,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn 56kg,Alfred Børø,0,12,14,16,17,19,21,16,21,37,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn 56kg,Storm Ulvan Sandvik,0,12,14,16,17,20,-22,16,20,36,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn 56kg,Lukas Buss,0,14,16,18,17,21,23,18,23,41,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn 60kg,Brage Aurheim,0,21,24,-25,23,27,30,24,30,54,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn 71kg,Theo Blåsberg Bjørstad,0,15,18,22,21,25,28,22,28,50,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn 79kg,Adam Hassan,0,12,15,18,19,23,26,18,26,44,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Junior Menn 79kg,Tomack Sand,0,92,-95,-95,115,120,-123,92,120,212,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Junior Menn 79kg,Rene A. Rand Djupå,0,75,80,0,90,0,0,80,90,170,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,female - Ungdom Kvinner 44kg,Natali Siska,0,17,20,23,25,28,31,23,31,54,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2026-03-11,female - Ungdom Kvinner 53kg,Solveig Olsen,0,35,38,-39,45,-47,48,38,48,86,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Junior Menn 71kg,Anders Lysø Sletvold,0,58,61,-63,70,75,78,61,78,139,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn 79kg,Sindre Lysø Sletvold,0,46,49,51,60,63,65,51,65,116,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-03-11,male - Ungdom Menn 88kg,Martin Christoffer Nordgård,0,54,56,58,67,70,0,58,70,128,0,Hitra VK,Ungdom Menn,Sandstad

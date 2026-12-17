@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+20-vuotiaiden MM-kilpailu,2015-06-09,male 77,Lähteenmäki Jaakko,76.82,0.0,0,0,150.0,0,0,0.0,150.0,0.0,19,MeVo,MM
+20-vuotiaiden MM-kilpailu,2015-06-09,male 85,Nykänen Jesse,81.72,125.0,0,0,0.0,0,0,125.0,0.0,0.0,19,Atomi,MM
+20-vuotiaiden MM-kilpailu,2015-06-09,male 94,Keskitalo Hannes,93.68,125.0,0,0,160.0,0,0,125.0,160.0,285.0,19,OAK,MM

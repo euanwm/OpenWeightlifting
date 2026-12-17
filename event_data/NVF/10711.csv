@@ -1,6 +1,26 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 35,John Anders Terland,999,105,-110,110,128,135,-141,110,135,245
-T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 35,Steinar A. Aas,999,-90,93,96,123,128,-133,96,128,224
-T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 40,Andreas Nordmo Skauen,94,75,-78,-78,90,95,100,75,100,175
-T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 50,Roy Arne Bysveen,71,50,54,-58,68,72,75,54,75,129
-T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 70,Johan Thonerud,94,47,50,0,60,63,0,50,63,113
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 35 +110kg,John Anders Terland,0,105,-110,110,128,135,-141,110,135,245,0,T&IL National,Veteran Menn over 35,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 35 +110kg,Steinar A. Aas,0,-90,93,96,123,128,-133,96,128,224,0,T&IL National,Veteran Menn over 35,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 40 94kg,Andreas Nordmo Skauen,0,75,-78,-78,90,95,100,75,100,175,0,Oslo AK,Veteran Menn over 40,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 50 71kg,Roy Arne Bysveen,0,50,54,-58,68,72,75,54,75,129,0,T&IL National,Veteran Menn over 50,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Veteran Menn over 70 94kg,Johan Thonerud,0,47,50,0,60,63,0,50,63,113,0,Spydeberg Atletene,Veteran Menn over 70,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 63kg,Josefine Skjeltorp Nyborg,0,22,24,26,32,35,40,26,40,66,0,Høybråten og Stovner IL,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 44kg,Emily Myhre,0,15,17,-19,20,-22,22,17,22,39,0,Høybråten og Stovner IL,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 48kg,Marit Reitan Ertsås,0,20,22,24,25,28,30,24,30,54,0,Høybråten og Stovner IL,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 69kg,Arwen Olea Dagsland Ravneng,0,34,36,38,46,50,55,38,55,93,0,T&IL National,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 63kg,Karoline Gjerstad,0,59,62,-64,78,-83,83,62,83,145,0,Oslo AK,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Ungdom Kvinner +77kg,Vipawdee Meemhodjob,0,43,46,-50,56,-60,-60,46,56,102,0,Spydeberg Atletene,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Ungdom Menn 65kg,Darian Aas,0,29,31,33,39,42,44,33,44,77,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Ungdom Menn 79kg,Ola Wilhelmsen,0,28,31,33,35,38,41,33,41,74,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Ungdom Menn 65kg,Pål-Steinar Pedersen Kure,0,25,-27,27,36,40,42,27,42,69,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Ungdom Menn 79kg,John Martin Torres Eriksen,0,55,59,-62,65,70,72,59,72,131,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Ungdom Menn 79kg,Julian Cao,0,-65,65,67,80,85,90,67,90,157,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Veteran Kvinner over 35 77kg,Asta Rønning Fjærli,0,58,60,62,71,73,75,62,75,137,0,Oslo AK,Veteran Kvinner over 35,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Senior Kvinner 63kg,Hanna Maroofi,0,66,69,72,80,-84,85,72,85,157,0,Oslo AK,Senior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Senior Kvinner 77kg,Louisa Hjelmås,0,68,72,76,83,86,-90,76,86,162,0,Gjøvik AK,Senior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Senior Kvinner 63kg,Serine Pedersen,0,65,68,70,82,85,88,70,88,158,0,Oslo AK,Senior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Senior Kvinner 69kg,Frida Baade,0,65,-67,-67,-82,82,-84,65,82,147,0,Oslo AK,Senior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,female - Senior Kvinner 69kg,Ina-Kristin Aasvang,0,65,67,69,88,92,94,69,94,163,0,Spydeberg Atletene,Senior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Senior Menn 94kg,Jakob Bergander,0,90,-95,-95,110,115,118,90,118,208,0,Spydeberg Atletene,Senior Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Senior Menn 94kg,Julius Ellertsson,0,120,125,-130,150,155,160,125,160,285,0,Spydeberg Atletene,Senior Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2026-06-06,male - Senior Menn +110kg,Jørgen Kjellevand,0,-135,140,-146,160,170,-179,140,170,310,0,Spydeberg Atletene,Senior Menn,Kulås alarmplass

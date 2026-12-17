@@ -1,0 +1,18 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Thor Cup,2008-05-17,female 53 kg,Samanta Schroettke,48.63,53.0,0.0,0.0,65.0,0.0,0.0,53.0,65.0,118.0,17,GER,U17
+Thor Cup,2008-05-17,female 58 kg,Ingrid Teeuwen,55.05,44.0,0.0,0.0,52.0,0.0,0.0,44.0,52.0,96.0,27,HOL,S
+Thor Cup,2008-05-17,female 69 kg,Carolin Fiedler,68.63,70.0,0.0,0.0,92.0,0.0,0.0,70.0,92.0,162.0,23,GER,U23
+Thor Cup,2008-05-17,female 69 kg,Elena Nicula,63.67,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,18,ROM,U20
+Thor Cup,2008-05-17,female 75 kg,Yvonne Kranz,74.68,90.0,0.0,0.0,120.0,0.0,0.0,90.0,120.0,210.0,24,GER,S
+Thor Cup,2008-05-17,female 75+ kg,Victoria Skeide,76.06,64.0,0.0,0.0,85.0,0.0,0.0,64.0,85.0,149.0,17,GER,U17
+Thor Cup,2008-05-17,male 56 kg,Kevin Reschke,55.65,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,17,GER,U17
+Thor Cup,2008-05-17,male 62 kg,Tom Goegebuer,60.45,113.0,0.0,0.0,138.0,0.0,0.0,113.0,138.0,251.0,33,BEL,S
+Thor Cup,2008-05-17,male 69 kg,Viktor Albrecht,65.22,90.0,0.0,0.0,116.0,0.0,0.0,90.0,116.0,206.0,17,GER,U17
+Thor Cup,2008-05-17,male 69 kg,Eik Lessing,67.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,16,GER,U17
+Thor Cup,2008-05-17,male 77 kg,Miraskhan Korzhakhme,75.56,120.0,0.0,0.0,150.0,0.0,0.0,120.0,150.0,270.0,19,KAZ,U20
+Thor Cup,2008-05-17,male 85 kg,Mark Eckhardt,84.24,110.0,0.0,0.0,135.0,0.0,0.0,110.0,135.0,245.0,19,GER,U20
+Thor Cup,2008-05-17,male 94 kg,Saur Panachow,87.72,125.0,0.0,0.0,160.0,0.0,0.0,125.0,160.0,285.0,21,GER,U23
+Thor Cup,2008-05-17,male 105 kg,Gunnar Logdahl,103.07,140.0,0.0,0.0,175.0,0.0,0.0,140.0,175.0,315.0,35,SWE,M35
+Thor Cup,2008-05-17,male 105 kg,Ásgeir Bjarnason,103.92,115.0,120.0,-125.0,135.0,-145.0,-145.0,120.0,135.0,255.0,23,ICE,U23
+Thor Cup,2008-05-17,male 105+ kg,Antti Everi,127.37,155.0,0.0,0.0,190.0,0.0,0.0,155.0,190.0,345.0,27,FIN,S
+Thor Cup,2008-05-17,male 105+ kg,Jon Peter Ueland,107.12,117.0,0.0,0.0,145.0,0.0,0.0,117.0,145.0,262.0,20,NOR,U20

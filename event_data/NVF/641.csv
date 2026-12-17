@@ -1,15 +1,68 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Emine Tefre Grønnevik,49,-35,35,37,-47,47,52,37,52,89
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Heidi Nævdal,49,40,-43,-43,46,49,51,40,51,91
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Ingrid Emilie Haugland,45,23,25,27,27,29,-32,27,29,56
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Ingrid Skag Skjefstad,45,28,-30,30,35,38,-40,30,38,68
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Lea Berge Jensen,59,-56,57,-59,69,-73,-73,57,69,126
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Lilje Kristine M. Røyseth,59,45,48,-50,63,-66,66,48,66,114
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Mathea Dypvik Kvaale,55,33,35,37,43,45,47,37,47,84
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Monika Øvrebø,55,33,36,-38,-37,37,42,36,42,78
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Nora Kristine Haugland,59,-40,40,43,48,51,53,43,53,96
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner,Ronja Lenvik,55,74,76,78,90,-92,-92,78,90,168
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner,Sandra Nævdal,59,67,-70,70,80,84,87,70,87,157
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,59,57,60,64,70,-73,75,64,75,139
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Veslemøy Susort Toskedal,59,-38,-38,38,50,-54,55,38,55,93
-Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner,Vilma Kornelie Hetle,55,41,43,45,54,57,60,45,60,105
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 59kg,Sandra Nævdal,0,67,-70,70,80,84,87,70,87,157,0,AK Bjørgvin,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 55kg,Ronja Lenvik,0,74,76,78,90,-92,-92,78,90,168,0,Hitra VK,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 59kg,Nora Kristine Haugland,0,-40,40,43,48,51,53,43,53,96,0,Vigrestad IK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 59kg,Lea Berge Jensen,0,-56,57,-59,69,-73,-73,57,69,126,0,Vigrestad IK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 59kg,Lilje Kristine M. Røyseth,0,45,48,-50,63,-66,66,48,66,114,0,Tambarskjelvar IL,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 59kg,Sandra Viktoria N. Amundsen,0,57,60,64,70,-73,75,64,75,139,0,AK Bjørgvin,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 55kg,Mathea Dypvik Kvaale,0,33,35,37,43,45,47,37,47,84,0,Hitra VK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 49kg,Heidi Nævdal,0,40,-43,-43,46,49,51,40,51,91,0,AK Bjørgvin,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 45kg,Ingrid Skag Skjefstad,0,28,-30,30,35,38,-40,30,38,68,0,AK Bjørgvin,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,-35,35,37,-47,47,52,37,52,89,0,Tambarskjelvar IL,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 55kg,Monika Øvrebø,0,33,36,-38,-37,37,42,36,42,78,0,Tysvær VK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 55kg,Vilma Kornelie Hetle,0,41,43,45,54,57,60,45,60,105,0,Trondheim AK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 59kg,Veslemøy Susort Toskedal,0,-38,-38,38,50,-54,55,38,55,93,0,Tysvær VK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 45kg,Ingrid Emilie Haugland,0,23,25,27,27,29,-32,27,29,56,0,Vigrestad IK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 73kg,Rasmus Heggvik Aune,0,80,85,88,100,-105,110,88,110,198,0,Hitra VK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 73kg,Aksel Lykkebø Svorstøl,0,92,-96,96,114,120,-125,96,120,216,0,Tambarskjelvar IL,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 73kg,Stefan Rønnevik,0,110,-115,-115,130,-138,138,110,138,248,0,Tysvær VK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 67kg,Erik Orasmäe,0,75,-78,-78,86,91,-93,75,91,166,0,Tambarskjelvar IL,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 61kg,Jørgen Bysveen,0,56,60,62,72,76,-80,62,76,138,0,T&IL National,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 55kg,Roland Siska,0,54,-57,-57,-66,66,71,54,71,125,0,Hitra VK,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 67kg,Noah Mathias R. Svanholm,0,-67,67,72,85,90,95,72,95,167,0,Gjøvik AK,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 67kg,Sean Elliot Rafols Paudel,0,70,75,-79,90,-95,-97,75,90,165,0,Tysvær VK,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 61kg,Emil Viktor Sveum,0,75,81,-86,95,105,-107,81,105,186,0,Gjøvik AK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 67kg,Tomack Sand,0,77,80,82,98,102,105,82,105,187,0,Hitra VK,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 81kg,William Kyvik,0,67,74,-78,87,-95,-95,74,87,161,0,Tysvær VK,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 81kg,Alvolai Myrvang Røyseth,0,113,-116,-116,137,-142,-145,113,137,250,0,Tambarskjelvar IL,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 81kg,Ruben Vikhals Bjerkan,0,97,-101,102,118,122,125,102,125,227,0,Nidelv IL,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 81kg,Brede Tengel Lesto,0,75,78,80,97,101,104,80,104,184,0,Tambarskjelvar IL,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 81kg,Oliver Mitseim-Haugan,0,80,85,87,105,110,-115,87,110,197,0,Tønsberg-Kam.,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 81kg,Kristian Ege,0,-78,78,-81,88,91,94,78,94,172,0,Vigrestad IK,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,75,79,83,106,-115,-115,83,106,189,0,Tambarskjelvar IL,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 81kg,Sander Vatland,0,63,-70,70,90,96,100,70,100,170,0,Haugesund VK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 81kg,Rene A. Rand Djupå,0,-72,72,75,88,91,94,75,94,169,0,Hitra VK,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 71kg,Mathilde Loy Enger,0,-56,56,60,72,76,80,60,80,140,0,AK Bjørgvin,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 64kg,Rina Tysse,0,41,45,-47,-50,50,-54,45,50,95,0,Tysvær VK,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 64kg,Eline Høien,0,58,61,-63,72,74,76,61,76,137,0,Vigrestad IK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,-44,-44,44,56,60,-63,44,60,104,0,Vigrestad IK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 71kg,Eline Svendsen,0,47,51,-55,57,61,64,51,64,115,0,Tysvær VK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 64kg,Elnaz Tajik,0,36,-38,-38,47,50,51,36,51,87,0,Tønsberg-Kam.,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 64kg,Hannah-Emilie D. Iversen,0,44,47,51,57,61,64,51,64,115,0,Gjøvik AK,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,37,39,41,47,51,-56,41,51,92,0,Hitra VK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 64kg,Mia Wensberg,0,-42,42,-44,50,52,54,42,54,96,0,Stavanger AK,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 64kg,Linn Kempinger,0,40,43,45,50,55,57,45,57,102,0,Spydeberg Atletene,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 96kg,Reinert Travieso Olsen,0,85,91,94,108,-114,114,94,114,208,0,Haugesund VK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,104,108,-110,134,140,-141,108,140,248,0,AK Bjørgvin,Ungdom Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 109kg,Alexander Eide,0,112,119,-122,-130,130,-139,119,130,249,0,Haugesund VK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 96kg,Ulrik Lie-Haugen,0,91,95,-100,117,121,126,95,126,221,0,Larvik AK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 102kg,William A. Christiansen,0,109,113,116,138,143,150,116,150,266,0,Larvik AK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 96kg,Adrian Rosmæl Skauge,0,95,99,-102,108,112,-115,99,112,211,0,Nidelv IL,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 96kg,Jakub Karol Kudyba,0,92,-97,-97,110,117,121,92,121,213,0,Tambarskjelvar IL,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 102kg,William Hjelde Stormoen,0,97,102,-107,125,130,-136,102,130,232,0,Nidelv IL,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 96kg,Nima Berntsen Lama,0,105,-109,-110,130,-134,-134,105,130,235,0,Tambarskjelvar IL,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 89kg,Even Matningsdal,0,110,112,-114,130,133,136,112,136,248,0,Vigrestad IK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 89kg,Anton Bruntland Gustavson,0,-84,-84,-84,85,95,105,0.0,105,0.0,0,Vigrestad IK,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,male - Junior Menn 89kg,Emil Martin Harcourt,0,-80,80,85,105,110,-115,85,110,195,0,Tønsberg-Kam.,Junior Menn,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 76kg,Marte A. Walseth,0,57,60,63,67,70,-73,63,70,133,0,Nidelv IL,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 76kg,Tine Rognaldsen Pedersen,0,78,80,82,104,108,111,82,111,193,0,Tambarskjelvar IL,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 81kg,Trine Endestad Hellevang,0,50,55,60,60,65,70,60,70,130,0,Tambarskjelvar IL,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 87kg,Hedda Øverli,0,64,66,68,86,88,-93,68,88,156,0,Tromsø AK,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 76kg,Lea Berle Horne,0,85,88,90,110,114,117,90,117,207,0,Tromsø AK,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 81kg,Mille Østli Dekke,0,42,45,-48,53,57,62,45,62,107,0,Spydeberg Atletene,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner +87kg,Maria-Isabel Velasquez Lie,0,63,66,-70,80,-85,85,66,85,151,0,Spydeberg Atletene,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 76kg,Mariell Endestad Hellevang,0,68,71,-73,87,90,92,71,92,163,0,Tambarskjelvar IL,Ungdom Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 76kg,Runa Molin Hugdal,0,46,49,52,65,68,71,52,71,123,0,Nidelv IL,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 76kg,Malin Amundsen,0,65,68,70,-83,83,89,70,89,159,0,AK Bjørgvin,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Junior Kvinner 87kg,Anita Haugseth,0,-64,64,68,83,87,-93,68,87,155,0,Vigrestad IK,Junior Kvinner,Hitrahallen
+Hitra VK Norgesmesterskap Junior,2024-04-20,female - Ungdom Kvinner 76kg,Emma Aurora Hansen,0,-55,55,-60,73,-76,77,55,77,132,0,Tysvær VK,Ungdom Kvinner,Hitrahallen

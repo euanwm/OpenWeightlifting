@@ -1,0 +1,42 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2022 Klippan,2022-02-05,male -55kg,Amadeus SIVIUS,46.7,32.0,36.0,-38.0,40.0,43.0,45.0,36.0,45.0,81.0,14,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,male -55kg,Viggo SANDÉN,48.3,-25.0,27.0,30.0,31.0,34.0,36.0,30.0,36.0,66.0,14,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,male -55kg,Milo SIVIUS,35.7,25.0,27.0,-29.0,30.0,32.0,-34.0,27.0,32.0,59.0,11,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,male -55kg,Viktor KIRKEGAARD SVALENBERG,54.0,15.0,18.0,21.0,25.0,-28.0,-28.0,21.0,25.0,46.0,13,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,male -61kg,Malte SANDBERG,55.8,53.0,57.0,-60.0,66.0,71.0,73.0,57.0,73.0,130.0,14,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -61kg,Tor PERSSON,57.5,21.0,23.0,25.0,29.0,33.0,35.0,25.0,35.0,60.0,12,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -67kg,Simon LANG,66.2,80.0,84.0,-87.0,-101.0,101.0,110.0,84.0,110.0,194.0,15,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -67kg,Charlie PALMÉR,63.3,52.0,55.0,57.0,63.0,67.0,71.0,57.0,71.0,128.0,14,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,male -73kg,Lucas AXELSSON,71.2,45.0,50.0,-55.0,60.0,63.0,70.0,50.0,70.0,120.0,20,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -81kg,Victor AHLM,77.2,110.0,116.0,-121.0,140.0,-146.0,146.0,116.0,146.0,262.0,25,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -81kg,Johan BARKENTIN,78.2,85.0,90.0,96.0,110.0,115.0,-120.0,96.0,115.0,211.0,55,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -81kg,Patrik HELGESSON,80.6,63.0,68.0,-71.0,79.0,83.0,85.0,68.0,85.0,153.0,52,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,male -81kg,Otto IVARSSON,75.5,24.0,26.0,27.0,36.0,38.0,41.0,27.0,41.0,68.0,13,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,male -89kg,Alvin BROMAN,87.4,120.0,125.0,-128.0,147.0,152.0,-155.0,125.0,152.0,277.0,19,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,male -89kg,Emil RINSE,82.2,85.0,90.0,95.0,110.0,120.0,125.0,95.0,125.0,220.0,34,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -89kg,Alexander LEYTON,81.3,90.0,95.0,98.0,110.0,-115.0,117.0,98.0,117.0,215.0,17,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -89kg,Marcus AHL,87.2,95.0,-100.0,-100.0,112.0,120.0,-130.0,95.0,120.0,215.0,36,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,male -109kg,Pierre ANDREASSON,107.4,85.0,90.0,95.0,110.0,118.0,-125.0,95.0,118.0,213.0,35,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -109kg,Henrik NORBERG,108.8,82.0,-87.0,88.0,105.0,110.0,-115.0,88.0,110.0,198.0,57,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male -109kg,Fredrik HERTZBERG,104.2,59.0,62.0,-65.0,80.0,84.0,-87.0,62.0,84.0,146.0,48,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,male +109kg,Hampus LITHÉN,139.5,150.0,156.0,-160.0,192.0,-207.0,-207.0,156.0,192.0,348.0,29,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male +109kg,Andreas DYBERG,109.7,100.0,110.0,-120.0,130.0,145.0,-195.0,110.0,145.0,255.0,27,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,male +109kg,Axel ISBERG,130.3,70.0,-0.0,-0.0,90.0,100.0,-110.0,70.0,100.0,170.0,17,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,female -45kg,Bianca WASBERGER,44.5,22.0,-25.0,25.0,26.0,30.0,34.0,25.0,34.0,59.0,13,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,female -45kg,Tindra GILLGREN,39.8,6.0,8.0,10.0,8.0,10.0,12.0,10.0,12.0,22.0,8,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,female -49  kg,Lottie BORGKVIST,48.1,49.0,53.0,55.0,60.0,64.0,66.0,55.0,66.0,121.0,31,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,female -49  kg,Saga HERTZBERG,46.8,28.0,-31.0,-31.0,-33.0,34.0,-37.0,28.0,34.0,62.0,16,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,female -55kg,Zejna TURKOVIC,53.2,-45.0,45.0,-48.0,45.0,49.0,-53.0,45.0,49.0,94.0,17,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,female -64kg,Filippa STRANDBERG,63.6,-68.0,68.0,72.0,80.0,84.0,-88.0,72.0,84.0,156.0,20,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,female -64kg,Wilma LILJA,63.2,60.0,63.0,66.0,-75.0,75.0,-83.0,66.0,75.0,141.0,22,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,female -64kg,Sara HELGESSON,63.8,-57.0,-57.0,57.0,72.0,76.0,-80.0,57.0,76.0,133.0,25,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,female -64kg,Elsa EICHHOLZER,61.3,43.0,46.0,48.0,54.0,-58.0,58.0,48.0,58.0,106.0,13,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,female -64kg,Wilma PERSSON,62.9,40.0,43.0,45.0,50.0,55.0,-58.0,45.0,55.0,100.0,16,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,female -71kg,Ebba NILSSON,68.9,60.0,63.0,67.0,74.0,77.0,-80.0,67.0,77.0,144.0,20,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,female -71kg,Andrea HALLBERG,65.3,48.0,50.0,-52.0,65.0,68.0,72.0,50.0,72.0,122.0,20,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,female -71kg,Marie ERIKSSON,64.8,45.0,48.0,50.0,58.0,61.0,63.0,50.0,63.0,113.0,50,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,female -76kg,Amanda TORNEMARK,71.3,56.0,59.0,-63.0,69.0,72.0,74.0,59.0,74.0,133.0,20,Klippans KK
+Serie 1 2022 Klippan,2022-02-05,female -76kg,Annika RUNSTEN,75.1,40.0,45.0,47.0,55.0,60.0,-62.0,47.0,60.0,107.0,51,HAK Greppet
+Serie 1 2022 Klippan,2022-02-05,female -76kg,Nathalie PERSSON,75.1,31.0,-34.0,-36.0,36.0,-39.0,40.0,31.0,40.0,71.0,17,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,female -81kg,Anna VIKNER,79.2,52.0,55.0,-57.0,63.0,-67.0,-67.0,55.0,63.0,118.0,28,Landskrona AK
+Serie 1 2022 Klippan,2022-02-05,female -81kg,Sigridur JÓNSDÓTTIR,77.1,45.0,-48.0,-48.0,58.0,-61.0,61.0,45.0,61.0,106.0,54,HAK Greppet

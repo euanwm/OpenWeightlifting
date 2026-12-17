@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Kong Valdemars Cup,2004-08-28,male,Jesper Jørgensen,84.3,122.5,125.0,130.0,150.0,-155.0,-155.0,130.0,150.0,280.0,27,AK Jyden
+Kong Valdemars Cup,2004-08-28,male,Jan Nissen,97.0,120.0,125.0,130.0,150.0,160.0,-170.0,130.0,160.0,290.0,31,Ålholm IF
+Kong Valdemars Cup,2004-08-28,male,Hans Jørgensen,84.2,115.0,120.0,122.5,145.0,150.0,-152.5,122.5,150.0,272.5,44,Ålholm IF
+Kong Valdemars Cup,2004-08-28,male,Lasse Møller,91.4,110.0,-115.0,115.0,140.0,145.0,152.5,115.0,152.5,267.5,22,Ålholm IF
+Kong Valdemars Cup,2004-08-28,male,Peter Banke,91.3,100.0,-110.0,110.0,135.0,145.0,155.0,110.0,155.0,265.0,35,VK 49
+Kong Valdemars Cup,2004-08-28,male,Jesper Bojsen,92.0,110.0,115.0,-117.5,135.0,145.0,-150.0,115.0,145.0,260.0,20,VK 49
+Kong Valdemars Cup,2004-08-28,male,Kristian Kofod,82.8,-107.5,107.5,-112.5,135.0,140.0,-145.0,107.5,140.0,247.5,21,AK Jyden
+Kong Valdemars Cup,2004-08-28,male,Niels Jacobsen,83.0,97.5,102.5,105.0,132.5,-137.5,137.5,105.0,137.5,242.5,44,AK Jyden
+Kong Valdemars Cup,2004-08-28,male,Rasmus Nørgaard Christiansen,79.0,95.0,102.5,107.5,-127.5,127.5,-135.0,107.5,127.5,235.0,29,Ålholm IF
+Kong Valdemars Cup,2004-08-28,male,Henrik Jensen,67.2,90.0,95.0,100.0,110.0,-115.0,-117.5,100.0,110.0,210.0,20,Ålholm IF
+Kong Valdemars Cup,2004-08-28,male,David Troelsen,84.0,100.0,107.5,-112.5,125.0,-135.0,-135.0,107.5,125.0,232.5,26,AK Gotha
+Kong Valdemars Cup,2004-08-28,male,Lars Bojsen,84.2,100.0,-105.0,-105.0,117.5,125.0,130.0,100.0,130.0,230.0,16,VK 49
+Kong Valdemars Cup,2004-08-28,male,Mark Lessel Nielsen,62.0,75.0,80.0,-85.0,100.0,105.0,110.0,80.0,110.0,190.0,16,IK 99
+Kong Valdemars Cup,2004-08-28,male,Anders Knudsen,76.5,90.0,-95.0,95.0,-115.0,115.0,120.0,95.0,120.0,215.0,21,VK 49
+Kong Valdemars Cup,2004-08-28,male,Jan Toft,69.0,85.0,90.0,-92.5,100.0,-105.0,105.0,90.0,105.0,195.0,35,Bagsværd VK
+Kong Valdemars Cup,2004-08-28,male,Markus P Hansen,93.6,92.5,97.5,100.0,117.5,122.5,-125.0,100.0,122.5,222.5,16,Bagsværd VK
+Kong Valdemars Cup,2004-08-28,male,Roland Giessing,109.3,100.0,105.0,110.0,115.0,120.0,125.0,110.0,125.0,235.0,38,AK Viking
+Kong Valdemars Cup,2004-08-28,male,Alexey Boubnov,75.8,85.0,90.0,-95.0,97.5,105.0,110.0,90.0,110.0,200.0,19,IK 99
+Kong Valdemars Cup,2004-08-28,male,Lasse Andersen,66.6,72.5,77.5,-80.0,97.5,102.5,-107.5,77.5,102.5,180.0,20,AK Viking
+Kong Valdemars Cup,2004-08-28,male,Christian Jensen,73.0,80.0,85.0,-87.5,97.5,102.5,105.0,85.0,105.0,190.0,16,AK Jyden
+Kong Valdemars Cup,2004-08-28,male,Martin Baltzer Hansen,70.0,-82.5,82.5,87.5,-95.0,-95.0,95.0,87.5,95.0,182.5,23,Ålholm IF
+Kong Valdemars Cup,2004-08-28,male,Dennis Thomsen,86.5,-90.0,-95.0,95.0,100.0,105.0,-0.0,95.0,105.0,200.0,29,AK Jyden
+Kong Valdemars Cup,2004-08-28,male,Mikkel Andersen,76.4,-82.5,-82.5,82.5,-97.5,100.0,105.0,82.5,105.0,187.5,15,AK Viking
+Kong Valdemars Cup,2004-08-28,male,Adam Nielsen,76.8,72.5,77.5,-82.5,102.5,110.0,-115.0,77.5,110.0,187.5,32,AK Gotha
+Kong Valdemars Cup,2004-08-28,male,Nicolai Jørgensen,58.8,60.0,65.0,67.5,82.5,87.5,90.0,67.5,90.0,157.5,16,AK Atlas
+Kong Valdemars Cup,2004-08-28,male,Anders B. Nielsen,101.2,80.0,85.0,90.0,110.0,115.0,120.0,90.0,120.0,210.0,32,IK 99
+Kong Valdemars Cup,2004-08-28,male,Jacob Heiner Søndergaard,51.3,60.0,62.5,-70.0,-75.0,77.5,-80.0,62.5,77.5,140.0,19,VK Kono
+Kong Valdemars Cup,2004-08-28,male,Erik Lau Kelner,87.5,-80.0,80.0,-87.5,110.0,115.0,-120.0,80.0,115.0,195.0,18,Ålholm IF
+Kong Valdemars Cup,2004-08-28,male,Thomas Hjort,110.2,80.0,85.0,92.5,110.0,-120.0,120.0,92.5,120.0,212.5,31,AK Viking
+Kong Valdemars Cup,2004-08-28,male,Kennie Dahlmann,53.4,55.0,60.0,65.0,72.5,-77.5,77.5,65.0,77.5,142.5,15,Ringsted IF
+Kong Valdemars Cup,2004-08-28,male,Per Bay Petersen,66.4,55.0,-60.0,60.0,80.0,85.0,90.0,60.0,90.0,150.0,24,AK Jyden
+Kong Valdemars Cup,2004-08-28,male,Mike Lund Olesen,55.5,52.5,57.5,60.0,65.0,70.0,-72.5,60.0,70.0,130.0,16,VK 49
+Kong Valdemars Cup,2004-08-28,male,Thomas Christensen,64.2,52.5,57.5,62.5,70.0,-75.0,-75.0,62.5,70.0,132.5,16,Bagsværd VK
+Kong Valdemars Cup,2004-08-28,male,Lasse Lessel Larsen,50.7,35.0,40.0,45.0,50.0,55.0,60.0,45.0,60.0,105.0,14,IK 99
+Kong Valdemars Cup,2004-08-28,male,Jonas Hoen,74.9,-50.0,50.0,-57.5,70.0,75.0,80.0,50.0,80.0,130.0,17,Bagsværd VK
+Kong Valdemars Cup,2004-08-28,male,Karsten Bastberg,57.8,40.0,45.0,-47.5,55.0,60.0,62.5,45.0,62.5,107.5,15,AK Viking
+Kong Valdemars Cup,2004-08-28,male,Ken Holst,52.0,20.0,25.0,-27.5,27.5,37.5,-0.0,25.0,37.5,62.5,16,Bagsværd VK
+Kong Valdemars Cup,2004-08-28,female,Lene Dorit Larsen,62.8,32.5,35.0,-37.5,47.5,50.0,52.5,35.0,52.5,87.5,49,Ringsted IF

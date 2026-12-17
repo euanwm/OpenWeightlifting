@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kirin salikisat (KarKi),2024-11-19,male 55,Koskinen Lenni,44.3,20.0,0,0,30.0,0,0,20.0,30.0,50.0,10,KarKi,jv
+Kirin salikisat (KarKi),2024-11-19,male 73,Sillanpää Santeri,70.1,22.0,0,0,30.0,0,0,22.0,30.0,52.0,12,KarKi,jv
+Kirin salikisat (KarKi),2024-11-19,male 81,Tuuliniemi Samuli,75.5,79.0,0,0,100.0,0,0,79.0,100.0,179.0,22,KarKi,jv
+Kirin salikisat (KarKi),2024-11-19,male 81,Tuuliniemi Timi,79.9,29.0,0,0,40.0,0,0,29.0,40.0,69.0,13,KarKi,jv

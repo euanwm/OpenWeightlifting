@@ -1,0 +1,63 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B-DM 2022,2022-02-05,male -55kg,Noah Hansen,48.1,-30.0,-30.0,32.0,40.0,45.0,-50.0,32.0,45.0,77.0,14,Ringsted IF
+B-DM 2022,2022-02-05,male -55kg,Storm Kolbjørn,53.2,25.0,30.0,33.0,30.0,35.0,40.0,33.0,40.0,73.0,13,VK Esbern Snare
+B-DM 2022,2022-02-05,male -55kg,Aron Traber,48.3,20.0,23.0,-25.0,25.0,30.0,-35.0,23.0,30.0,53.0,13,VK Esbern Snare
+B-DM 2022,2022-02-05,male -61kg,Christian Jensen,57.0,45.0,50.0,53.0,58.0,62.0,67.0,53.0,67.0,120.0,15,VK 49
+B-DM 2022,2022-02-05,male -61kg,Kristian Witthøft,59.3,25.0,-30.0,-30.0,30.0,-35.0,35.0,25.0,35.0,60.0,12,VK Esbern Snare
+B-DM 2022,2022-02-05,male -67kg,Nikolaj Lerche,65.0,70.0,75.0,-80.0,90.0,95.0,100.0,75.0,100.0,175.0,17,Svendborg Atlet Club
+B-DM 2022,2022-02-05,male -67kg,Magnus Olesen,65.5,60.0,65.0,70.0,70.0,75.0,80.0,70.0,80.0,150.0,16,Svendborg Atlet Club
+B-DM 2022,2022-02-05,male -67kg,Frode Mortensen,66.0,25.0,30.0,31.0,-35.0,35.0,40.0,31.0,40.0,71.0,15,Ringsted IF
+B-DM 2022,2022-02-05,male -73kg,Thomas Skov Schmitto,70.5,72.0,75.0,78.0,90.0,-94.0,94.0,78.0,94.0,172.0,22,Bagsværd VK
+B-DM 2022,2022-02-05,male -81kg,Marcus Traber,80.0,90.0,-100.0,100.0,115.0,125.0,-135.0,100.0,125.0,225.0,20,VK Esbern Snare
+B-DM 2022,2022-02-05,male -81kg,Waqas Farooqui,80.2,87.0,91.0,-95.0,114.0,-119.0,119.0,91.0,119.0,210.0,32,Bagsværd VK
+B-DM 2022,2022-02-05,male -81kg,Frederik Breinholt Juhl,77.8,85.0,-88.0,89.0,110.0,113.0,-117.0,89.0,113.0,202.0,21,Onshore WL Club
+B-DM 2022,2022-02-05,male -81kg,Kristian Lek,77.4,80.0,85.0,88.0,-110.0,113.0,-117.0,88.0,113.0,201.0,34,Dannebrog lifters
+B-DM 2022,2022-02-05,male -81kg,Kevin Gissel,76.9,83.0,-86.0,86.0,-90.0,100.0,105.0,86.0,105.0,191.0,22,AK Jyden
+B-DM 2022,2022-02-05,male -81kg,Stian Jørgensen,80.8,70.0,75.0,81.0,90.0,100.0,105.0,81.0,105.0,186.0,26,Ringsted IF
+B-DM 2022,2022-02-05,male -81kg,Nicklas Berwald Christensen,77.6,50.0,54.0,57.0,65.0,68.0,71.0,57.0,71.0,128.0,19,Århus Atlet Klub
+B-DM 2022,2022-02-05,male -89kg,Christian Madsen,87.5,95.0,-100.0,-101.0,112.0,120.0,123.0,95.0,123.0,218.0,28,Alfa Omega
+B-DM 2022,2022-02-05,male -89kg,Glenn Søndergård,86.9,90.0,96.0,-101.0,110.0,-117.0,119.0,96.0,119.0,215.0,28,Onshore WL Club
+B-DM 2022,2022-02-05,male -89kg,Christian Gjermstad,88.1,78.0,81.0,84.0,85.0,90.0,93.0,84.0,93.0,177.0,39,AK Viking
+B-DM 2022,2022-02-05,male -89kg,Ali Besirevic,83.5,-70.0,70.0,75.0,85.0,90.0,-95.0,75.0,90.0,165.0,20,Svendborg Atlet Club
+B-DM 2022,2022-02-05,male -89kg,Lasse Lindblad Riemenschneider,88.3,-70.0,70.0,-76.0,75.0,80.0,86.0,70.0,86.0,156.0,21,Sportshøjskolen
+B-DM 2022,2022-02-05,male -89kg,Kenneth Ladefoged,84.1,55.0,59.0,63.0,75.0,80.0,85.0,63.0,85.0,148.0,17,Holstebro styrkesport
+B-DM 2022,2022-02-05,male -96kg,Mathias Kjeldsen,91.9,100.0,106.0,-111.0,124.0,-130.0,130.0,106.0,130.0,236.0,29,Bagsværd VK
+B-DM 2022,2022-02-05,male -96kg,Kristoffer Schøler Kjeldsen,93.4,85.0,90.0,92.0,112.0,-116.0,119.0,92.0,119.0,211.0,29,Sportshøjskolen
+B-DM 2022,2022-02-05,male -96kg,Lars Andersen,89.7,80.0,85.0,-87.0,110.0,-115.0,-116.0,85.0,110.0,195.0,27,AK Gotha
+B-DM 2022,2022-02-05,male -96kg,Martin Enemark,93.3,80.0,84.0,87.0,100.0,-107.0,107.0,87.0,107.0,194.0,37,VK Kono
+B-DM 2022,2022-02-05,male -96kg,Kristian Stokholm,92.8,75.0,80.0,85.0,100.0,105.0,-111.0,85.0,105.0,190.0,40,Ålholm IF
+B-DM 2022,2022-02-05,male -96kg,Stefan Daugaard Poulsen,93.6,48.0,51.0,-56.0,68.0,-72.0,72.0,51.0,72.0,123.0,41,Århus Atlet Klub
+B-DM 2022,2022-02-05,male -102kg,Emil Præst,98.9,75.0,-82.0,82.0,110.0,115.0,122.0,82.0,122.0,204.0,22,Dannebrog lifters
+B-DM 2022,2022-02-05,male -102kg,Asger Søderberg,101.1,-78.0,78.0,-82.0,96.0,101.0,105.0,78.0,105.0,183.0,23,Bagsværd VK
+B-DM 2022,2022-02-05,male -102kg,Andreas Giessing Nielsen,97.8,62.0,65.0,68.0,85.0,91.0,95.0,68.0,95.0,163.0,20,Århus Atlet Klub
+B-DM 2022,2022-02-05,male -102kg,Emil Hellberg Jensen,96.3,60.0,67.0,-73.0,90.0,95.0,-103.0,67.0,95.0,162.0,24,Dannebrog lifters
+B-DM 2022,2022-02-05,male -102kg,Jacob Midtgaard,101.6,90.0,-94.0,96.0,-120.0,-121.0,-121.0,96.0,0.0,0.0,37,VK Heden
+B-DM 2022,2022-02-05,male -109kg,Nicolaj Bogh Bøgelund,106.5,92.0,96.0,-100.0,117.0,122.0,126.0,96.0,126.0,222.0,33,VK Kono
+B-DM 2022,2022-02-05,male -109kg,Thomas Herskind-Carlsen,106.0,73.0,-78.0,-78.0,85.0,95.0,-101.0,73.0,95.0,168.0,44,Ålholm IF
+B-DM 2022,2022-02-05,male -109kg,Rasmus Bunde Nielsen,106.8,-80.0,-80.0,-80.0,85.0,88.0,91.0,0.0,91.0,0.0,22,Sportshøjskolen
+B-DM 2022,2022-02-05,male +109kg,Nicklas Brodersen,110.5,60.0,65.0,72.0,80.0,90.0,95.0,72.0,95.0,167.0,26,Ringsted IF
+B-DM 2022,2022-02-05,female -55kg,Sophie Lerche,53.1,40.0,42.0,45.0,50.0,53.0,-58.0,45.0,53.0,98.0,14,Svendborg Atlet Club
+B-DM 2022,2022-02-05,female -59kg,Sarah Oparah,57.5,47.0,-50.0,51.0,67.0,70.0,-74.0,51.0,70.0,121.0,26,Århus Atlet Klub
+B-DM 2022,2022-02-05,female -59kg,Julie Skjellerup Jacobsen,57.7,46.0,-49.0,49.0,66.0,-69.0,70.0,49.0,70.0,119.0,19,Sportshøjskolen
+B-DM 2022,2022-02-05,female -59kg,Samia Danris,57.9,-50.0,52.0,-55.0,58.0,-61.0,61.0,52.0,61.0,113.0,19,AK Viking
+B-DM 2022,2022-02-05,female -64kg,Maibrit Reynheim Petersen,63.9,60.0,-65.0,-65.0,80.0,85.0,-88.0,60.0,85.0,145.0,25,AK Atlas
+B-DM 2022,2022-02-05,female -64kg,Josephine Rehl,62.4,-50.0,50.0,52.0,73.0,77.0,81.0,52.0,81.0,133.0,20,AK Atlas
+B-DM 2022,2022-02-05,female -64kg,Tulle Weisbjerg,61.8,50.0,53.0,-56.0,64.0,67.0,70.0,53.0,70.0,123.0,46,IK 99
+B-DM 2022,2022-02-05,female -64kg,Amalie Nissen,60.3,37.0,40.0,43.0,55.0,58.0,61.0,43.0,61.0,104.0,22,Holstebro styrkesport
+B-DM 2022,2022-02-05,female -64kg,Caroline Richelsen,63.5,45.0,-48.0,-48.0,55.0,58.0,-60.0,45.0,58.0,103.0,25,AK Gotha
+B-DM 2022,2022-02-05,female -64kg,Line Bornemann,62.3,37.0,-40.0,40.0,52.0,-54.0,-54.0,40.0,52.0,92.0,47,Alfa Omega
+B-DM 2022,2022-02-05,female -64kg,Julie Forstholm Laursen,60.9,30.0,33.0,-36.0,40.0,44.0,48.0,33.0,48.0,81.0,18,Dannebrog lifters
+B-DM 2022,2022-02-05,female -71kg,Freja Obel Rosendahl,67.5,71.0,74.0,76.0,83.0,86.0,-88.0,76.0,86.0,162.0,22,AK Viking
+B-DM 2022,2022-02-05,female -71kg,Melina Barhagh,64.3,57.0,60.0,63.0,75.0,79.0,-82.0,63.0,79.0,142.0,26,AK Thor
+B-DM 2022,2022-02-05,female -71kg,Susanne Khalaf,69.8,54.0,-57.0,58.0,75.0,-79.0,79.0,58.0,79.0,137.0,23,AK Jyden
+B-DM 2022,2022-02-05,female -71kg,Sandra Sørensen,68.2,58.0,61.0,63.0,68.0,71.0,73.0,63.0,73.0,136.0,20,AK Jyden
+B-DM 2022,2022-02-05,female -71kg,Celine Lythje,67.2,53.0,56.0,58.0,-73.0,73.0,-76.0,58.0,73.0,131.0,16,AK Jyden
+B-DM 2022,2022-02-05,female -71kg,Louise Rossau Larsen,70.4,48.0,51.0,-54.0,73.0,76.0,-79.0,51.0,76.0,127.0,29,Århus Atlet Klub
+B-DM 2022,2022-02-05,female -71kg,Sofia Schneider,64.7,50.0,-53.0,-53.0,60.0,63.0,65.0,50.0,65.0,115.0,23,IK 99
+B-DM 2022,2022-02-05,female -71kg,Ida Borg Knudsen,68.7,42.0,45.0,50.0,60.0,-65.0,65.0,50.0,65.0,115.0,24,Århus Atlet Klub
+B-DM 2022,2022-02-05,female -71kg,Katrine Kristensen,67.3,42.0,45.0,48.0,57.0,-62.0,-62.0,48.0,57.0,105.0,27,Alfa Omega
+B-DM 2022,2022-02-05,female -71kg,Line Marie Daugaard Poulsen,65.3,35.0,38.0,-41.0,45.0,-48.0,-51.0,38.0,45.0,83.0,40,Århus Atlet Klub
+B-DM 2022,2022-02-05,female -76kg,Caroline Gernsøe,75.1,-73.0,73.0,-77.0,82.0,85.0,-89.0,73.0,85.0,158.0,22,Bagsværd VK
+B-DM 2022,2022-02-05,female -76kg,Anne Doile Jensen,74.2,-60.0,62.0,65.0,76.0,79.0,-82.0,65.0,79.0,144.0,28,VK Heden
+B-DM 2022,2022-02-05,female -76kg,Maria B Petersen,73.9,48.0,51.0,-54.0,69.0,71.0,73.0,51.0,73.0,124.0,30,Gladsaxe Crossfit
+B-DM 2022,2022-02-05,female -87kg,Rikke Michaela Greve,86.2,37.0,40.0,42.0,45.0,48.0,-51.0,42.0,48.0,90.0,41,Alfa Omega

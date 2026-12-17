@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM master 2016,2016-11-19,male 35-39år  -94kg,Morten Trolle Ahrenkiel,89.0,90.0,96.0,-101.0,110.0,115.0,-120.0,96.0,115.0,211.0,39,AK Gotha
+DM master 2016,2016-11-19,male 35-39år  -105kg,Jacob Jensen,104.8,88.0,94.0,-100.0,120.0,130.0,135.0,94.0,135.0,229.0,38,VK 49
+DM master 2016,2016-11-19,male 35-39år  -105kg,Klaus Halbakken,95.3,85.0,90.0,95.0,107.0,111.0,-115.0,95.0,111.0,206.0,35,AK Gotha
+DM master 2016,2016-11-19,male 40-44år  -77kg,Henrik Eriksen,74.6,-73.0,73.0,76.0,93.0,97.0,101.0,76.0,101.0,177.0,43,VK Kono
+DM master 2016,2016-11-19,male 40-44år  -85kg,Allan Flittner,82.8,95.0,100.0,105.0,122.0,130.0,-135.0,105.0,130.0,235.0,40,HG Vægtløftning/Styrkeløft
+DM master 2016,2016-11-19,male 40-44år  -85kg,Ioan Lazar,83.0,86.0,92.0,-96.0,-108.0,108.0,-0.0,92.0,108.0,200.0,41,AK Gotha
+DM master 2016,2016-11-19,male 40-44år  -94kg,Daniel Dokkedal,88.3,87.0,95.0,-100.0,105.0,115.0,120.0,95.0,120.0,215.0,41,VK 49
+DM master 2016,2016-11-19,male 40-44år  -105kg,Tobias Dige Heiberg,100.0,-75.0,75.0,-80.0,-95.0,95.0,-105.0,75.0,95.0,170.0,40,AK Heros
+DM master 2016,2016-11-19,male 45-49år  -85kg,Mads Mortensen,84.9,60.0,65.0,70.0,80.0,-85.0,85.0,70.0,85.0,155.0,47,AK Viking
+DM master 2016,2016-11-19,male 50-54år  -94kg,Steen Sonne,88.9,78.0,68.0,72.0,90.0,94.0,96.0,78.0,96.0,174.0,53,AK Gotha
+DM master 2016,2016-11-19,male 50-54år  -94kg,Kim Jensen,91.9,70.0,-75.0,75.0,80.0,84.0,89.0,75.0,89.0,164.0,52,Ålholm IF
+DM master 2016,2016-11-19,male 50-54år  +105kg,Jens Peter Larsen,105.4,85.0,-90.0,-90.0,97.0,101.0,-106.0,85.0,101.0,186.0,50,AK Heros
+DM master 2016,2016-11-19,male 55-59år  -77kg,Peter Ursus,69.7,65.0,-70.0,-70.0,-80.0,80.0,-85.0,65.0,80.0,145.0,55,AK Heros
+DM master 2016,2016-11-19,male 55-59år  -85kg,Hans Jørgensen,79.3,-90.0,-90.0,90.0,-116.0,116.0,-126.0,90.0,116.0,206.0,56,Ålholm IF
+DM master 2016,2016-11-19,male 55-59år  -85kg,Henrik Høst,81.7,62.0,66.0,-68.0,71.0,74.0,77.0,66.0,77.0,143.0,55,Ålholm IF
+DM master 2016,2016-11-19,male 55-59år  -94kg,Bjørn Nielsen,93.0,65.0,-70.0,72.0,75.0,82.0,-86.0,72.0,82.0,154.0,57,Roskilde AK
+DM master 2016,2016-11-19,male 55-59år  -94kg,Lars Bromose,86.0,-55.0,55.0,-60.0,75.0,80.0,-85.0,55.0,80.0,135.0,57,Ålholm IF
+DM master 2016,2016-11-19,male 55-59år  -105kg,Georg Olesen,97.7,85.0,90.0,-95.0,105.0,110.0,-0.0,90.0,110.0,200.0,55,AK Jyden
+DM master 2016,2016-11-19,male 60-64år  -85kg,Keld Petersen,78.4,40.0,50.0,-52.0,55.0,-62.0,62.0,50.0,62.0,112.0,62,AK Teutonia
+DM master 2016,2016-11-19,male 65-69år  -77kg,Erik Lennett,75.3,55.0,-58.0,-58.0,70.0,-75.0,75.0,55.0,75.0,130.0,67,Ringsted IF
+DM master 2016,2016-11-19,male 70-74år  -85kg,Erling Johansen,83.0,65.0,-70.0,-76.0,80.0,-92.0,-92.0,65.0,80.0,145.0,72,HG Vægtløftning/Styrkeløft
+DM master 2016,2016-11-19,male 70-74år  -94kg,Rene Hansen,91.5,56.0,57.0,58.0,61.0,65.0,66.0,58.0,66.0,124.0,72,AK Viking
+DM master 2016,2016-11-19,male 70-74år  -94kg,Ole Carstensen,88.2,42.0,45.0,-48.0,55.0,60.0,-62.0,45.0,60.0,105.0,73,VK Esbern Snare
+DM master 2016,2016-11-19,male 75-79år  -77kg,Erling Hansen,76.5,35.0,36.0,37.0,45.0,46.0,-48.0,37.0,46.0,83.0,77,VK Esbern Snare
+DM master 2016,2016-11-19,male 75-79år  -94kg,Preben Bejlegård Petersen,89.6,50.0,-53.0,53.0,70.0,-75.0,-76.0,53.0,70.0,123.0,76,Ringsted IF
+DM master 2016,2016-11-19,female 35-39år  -75kg,Tina Facius,70.1,57.0,60.0,63.0,68.0,71.0,-73.0,63.0,71.0,134.0,36,Århus Atlet Klub
+DM master 2016,2016-11-19,female 40-44år  -53kg,Rikke Jakobsen,52.1,49.0,-51.0,-53.0,59.0,61.0,-63.0,49.0,61.0,110.0,42,Ålholm IF
+DM master 2016,2016-11-19,female 40-44år  -63kg,Christina Lillelund,59.5,38.0,40.0,-42.0,58.0,60.0,62.0,40.0,62.0,102.0,44,AK Jyden
+DM master 2016,2016-11-19,female 40-44år  -69kg,Karina Fuhr,68.2,61.0,-63.0,64.0,-70.0,-71.0,71.0,64.0,71.0,135.0,41,Weightlifting by the Mill
+DM master 2016,2016-11-19,female 45-49år  -75kg,Pouline Gringer,74.0,37.0,40.0,-42.0,50.0,53.0,55.0,40.0,55.0,95.0,45,Ringsted IF
+DM master 2016,2016-11-19,female 45-49år  +75kg,Dorthe Salin Lauridsen,117.5,41.0,44.0,-48.0,54.0,57.0,59.0,44.0,59.0,103.0,46,IK 99
+DM master 2016,2016-11-19,female 45-49år  +75kg,Kira Gall Henriksen,90.6,35.0,-38.0,38.0,50.0,53.0,55.0,38.0,55.0,93.0,46,AK Viking
+DM master 2016,2016-11-19,female 50-54år  -58kg,Birgitte Bundgaard,54.9,49.0,-52.0,-52.0,60.0,-63.0,-63.0,49.0,60.0,109.0,50,Ålholm IF
+DM master 2016,2016-11-19,female 50-54år  -63kg,Amanda Obel Rosendahl,61.9,33.0,35.0,-36.0,52.0,54.0,-56.0,35.0,54.0,89.0,54,AK Viking
+DM master 2016,2016-11-19,female 60-64år  -53kg,Marga Jørgensen,49.8,35.0,39.0,41.0,45.0,49.0,-51.0,41.0,49.0,90.0,61,Ringsted IF
+DM master 2016,2016-11-19,female 60-64år  -63kg,Lene Dorit Larsen,62.0,29.0,30.0,31.0,40.0,42.0,44.0,31.0,44.0,75.0,61,Ringsted IF

@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2023-06-01,female - Ungdom Kvinner,Andrea Gimmestad Eik,71,20,22,23,25,27,29,23,29,52
-AK Bjørgvin Seriestevne,2023-06-01,female - Senior Kvinner,Camilla Ravnevand,71,-26,26,29,-35,35,38,29,38,67
-AK Bjørgvin Seriestevne,2023-06-01,male - Veteran Menn over 45,Danckert Loodtz,96,88,91,-94,110,-115,-117,91,110,201
-AK Bjørgvin Seriestevne,2023-06-01,female - Senior Kvinner,Maren Grøndahl,81,56,60,-64,72,76,78,60,78,138
-AK Bjørgvin Seriestevne,2023-06-01,male - Junior Menn,Rasmus Heggvik Aune,73,90,-95,96,110,0,0,96,110,206
-AK Bjørgvin Seriestevne,2023-06-01,male - Senior Menn,Simen Vik,81,90,-96,-96,108,-112,115,90,115,205
-AK Bjørgvin Seriestevne,2023-06-01,male - Senior Menn,Sindre K. Nesheim,102,102,106,110,137,141,-145,110,141,251
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2023-06-01,female - Ungdom Kvinner 71kg,Andrea Gimmestad Eik,0,20,22,23,25,27,29,23,29,52,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-01,female - Senior Kvinner 71kg,Camilla Ravnevand,0,-26,26,29,-35,35,38,29,38,67,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-01,male - Veteran Menn over 45 96kg,Danckert Loodtz,0,88,91,-94,110,-115,-117,91,110,201,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-01,female - Senior Kvinner 81kg,Maren Grøndahl,0,56,60,-64,72,76,78,60,78,138,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-01,male - Junior Menn 73kg,Rasmus Heggvik Aune,0,90,-95,96,110,0,0,96,110,206,0,Hitra VK,Junior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-01,male - Senior Menn 102kg,Sindre K. Nesheim,0,102,106,110,137,141,-145,110,141,251,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-01,male - Senior Menn 81kg,Simen Vik,0,90,-96,-96,108,-112,115,90,115,205,0,AK Bjørgvin,Senior Menn,Bergenshallen

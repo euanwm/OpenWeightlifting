@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2023-06-25,male - Veteran Menn over 35,Kim Helge Boltfjord Vold,102,95,100,-104,120,125,128,100,128,228
-Vigrestad IK Seriestevne,2023-06-25,male - Ungdom Menn,Kristian Ege,73,57,60,-62,65,-68,-68,60,65,125
-Vigrestad IK Seriestevne,2023-06-25,male - Ungdom Menn,Sondre Friestad,89,58,62,65,77,-82,82,65,82,147
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2023-06-25,male - Veteran Menn over 35 102kg,Kim Helge Boltfjord Vold,0,95,100,-104,120,125,128,100,128,228,0,Vigrestad IK,Veteran Menn over 35,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-06-25,male - Ungdom Menn 73kg,Kristian Ege,0,57,60,-62,65,-68,-68,60,65,125,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-06-25,male - Ungdom Menn 89kg,Sondre Friestad,0,58,62,65,77,-82,82,65,82,147,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

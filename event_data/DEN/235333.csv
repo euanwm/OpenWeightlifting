@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM UNGDOM + LIGA,1998-11-21,male,Henrik Bruun Knudsen,93.0,117.5,0.0,0.0,147.5,0.0,0.0,117.5,147.5,265.0,32,AK Heros
+JM UNGDOM + LIGA,1998-11-21,male,Finn Olsen,91.0,110.0,0.0,0.0,130.0,0.0,0.0,110.0,130.0,240.0,33,AK Heros
+JM UNGDOM + LIGA,1998-11-21,male,Jens Peter Larsen,97.0,105.0,0.0,0.0,120.0,0.0,0.0,105.0,120.0,225.0,32,AK Heros
+JM UNGDOM + LIGA,1998-11-21,male,Paul Bengtsson,82.0,90.0,0.0,0.0,112.5,0.0,0.0,90.0,112.5,202.5,24,AK Heros
+JM UNGDOM + LIGA,1998-11-21,male,Stefan Borup,66.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,17,AK Jyden
+JM UNGDOM + LIGA,1998-11-21,male,Jesper Bojsen,58.0,65.0,0.0,0.0,82.5,0.0,0.0,65.0,82.5,147.5,14,VK 49
+JM UNGDOM + LIGA,1998-11-21,male,Kasper Andreasen,56.0,62.5,0.0,0.0,75.0,0.0,0.0,62.5,75.0,137.5,16,AK Jyden
+JM UNGDOM + LIGA,1998-11-21,male,Asbjørn Sander Ettrup,68.0,65.0,0.0,0.0,87.5,0.0,0.0,65.0,87.5,152.5,14,AK Jyden
+JM UNGDOM + LIGA,1998-11-21,male,Lars Bo Pedersen,60.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,17,AK Jyden
+JM UNGDOM + LIGA,1998-11-21,male,Flemming Skov,83.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,57,KLOKKERHOLM IF
+JM UNGDOM + LIGA,1998-11-21,male,Rune Rasmussen,61.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,14,AK Frem
+JM UNGDOM + LIGA,1998-11-21,male,Thomas Nielsen,81.0,42.5,0.0,0.0,70.0,0.0,0.0,42.5,70.0,112.5,14,AK Frem
+JM UNGDOM + LIGA,1998-11-21,male,Stefan Down,47.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,13,AK Jyden
+JM UNGDOM + LIGA,1998-11-21,male,Lars Bojsen,36.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,11,VK 49
+JM UNGDOM + LIGA,1998-11-21,male,Thomas Toftdal,76.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,15,AK Frem
+JM UNGDOM + LIGA,1998-11-21,male,Jesper Granau,71.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,12,AK Frem
+JM UNGDOM + LIGA,1998-11-21,male,Rasmus Rothman Larsen,38.0,22.5,0.0,0.0,32.5,0.0,0.0,22.5,32.5,55.0,12,KLOKKERHOLM IF
+JM UNGDOM + LIGA,1998-11-21,male,Kenneth Mogensen,37.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,12,KLOKKERHOLM IF
+JM UNGDOM + LIGA,1998-11-21,male,Jacob Gregersen,44.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,13,AK Frem
+JM UNGDOM + LIGA,1998-11-21,male,Kasper Jensen,45.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,12,AK Odin
+JM UNGDOM + LIGA,1998-11-21,male,Nick Hartmann,55.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,12,AK Odin
+JM UNGDOM + LIGA,1998-11-21,male,Søren Kristiansen,35.0,20.0,0.0,0.0,25.0,0.0,0.0,20.0,25.0,45.0,12,AK Frem
+JM UNGDOM + LIGA,1998-11-21,male,Morten Boni Jensen,46.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,14,KLOKKERHOLM IF
+JM UNGDOM + LIGA,1998-11-21,male,Rasmus Samuelsen,76.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,12,AK Frem
+JM UNGDOM + LIGA,1998-11-21,male,Søren Jacobsen,52.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,13,VK 49
+JM UNGDOM + LIGA,1998-11-21,male,Henrik Ferrari,57.0,25.0,0.0,0.0,37.5,0.0,0.0,25.0,37.5,62.5,14,VK 49
+JM UNGDOM + LIGA,1998-11-21,male,Mark Sindalsen,46.0,20.0,0.0,0.0,25.0,0.0,0.0,20.0,25.0,45.0,12,KLOKKERHOLM IF
+JM UNGDOM + LIGA,1998-11-21,female,Annitta Henriksen,56.0,57.5,0.0,0.0,72.5,0.0,0.0,57.5,72.5,130.0,31,AK Heros

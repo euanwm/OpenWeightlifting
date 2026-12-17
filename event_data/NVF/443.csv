@@ -1,9 +1,44 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Regionsmesterskap,2023-10-14,male - Veteran Menn over 35,Andreas Nordmo Skauen,96,70,-75,75,90,95,100,75,100,175
-T&IL National Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 35,Anette Tømmerholen,64,45,47,50,67,-70,70,50,70,120
-T&IL National Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40,Annett Thøgersen,997,42,44,-46,57,59,-61,44,59,103
-T&IL National Regionsmesterskap,2023-10-14,male - Veteran Menn over 50,Cornelius Wiedswang,102,58,61,-64,72,76,80,61,80,141
-T&IL National Regionsmesterskap,2023-10-14,male - Veteran Menn over 60,Geir Hestmann,102,82,86,88,95,-100,-100,88,95,183
-T&IL National Regionsmesterskap,2023-10-14,male - Veteran Menn over 70,Johan Thonerud,96,-60,-61,-61,0,0,0,0.0,0.0,0.0
-T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner,Linnea Johanssen,997,32,35,37,47,51,54,37,54,91
-T&IL National Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 35,Rebecca Tiffin,87,53,55,57,63,66,69,57,69,126
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Regionsmesterskap,2023-10-14,male - Veteran Menn over 35 96kg,Andreas Nordmo Skauen,0,70,-75,75,90,95,100,75,100,175,0,Oslo AK,Veteran Menn over 35,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner +87kg,Linnea Johanssen,0,32,35,37,47,51,54,37,54,91,0,Spydeberg Atletene,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Veteran Menn over 70 96kg,Johan Thonerud,0,-60,-61,-61,0,0,0,0.0,0.0,0.0,0,Spydeberg Atletene,Veteran Menn over 70,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 35 87kg,Rebecca Tiffin,0,53,55,57,63,66,69,57,69,126,0,Oslo AK,Veteran Kvinner over 35,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Veteran Menn over 60 102kg,Geir Hestmann,0,82,86,88,95,-100,-100,88,95,183,0,Oslo AK,Veteran Menn over 60,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Veteran Menn over 50 102kg,Cornelius Wiedswang,0,58,61,-64,72,76,80,61,80,141,0,Oslo AK,Veteran Menn over 50,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 35 64kg,Anette Tømmerholen,0,45,47,50,67,-70,70,50,70,120,0,Spydeberg Atletene,Veteran Kvinner over 35,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 +87kg,Annett Thøgersen,0,42,44,-46,57,59,-61,44,59,103,0,Christiania AK,Veteran Kvinner over 40,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 59kg,Ragnhild Haug Lillegård,0,67,70,-73,86,90,-93,70,90,160,0,Oslo AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 64kg,Celine Mariell Båtnes,0,64,67,70,87,93,-98,70,93,163,0,Spydeberg Atletene,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 71kg,Hanna Jørstad,0,62,-65,-65,79,-81,82,62,82,144,0,Spydeberg Atletene,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 64kg,Julie Kristine Brotangen,0,55,58,-61,75,79,83,58,83,141,0,Lørenskog AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 76kg,Asta Rønning Fjærli,0,55,58,60,70,73,-75,60,73,133,0,Oslo AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 64kg,Sara Broe Østvold,0,63,65,0,76,0,0,65,76,141,0,Spydeberg Atletene,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 71kg,Ina-Kristin Aasvang,0,63,-67,67,85,-89,89,67,89,156,0,Christiania AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 59kg,Serine Pedersen,0,54,58,60,72,-75,-75,60,72,132,0,Oslo AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 71kg,Frida Baade,0,-63,-63,63,82,85,89,63,89,152,0,Oslo AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 59kg,Evelina Galaibo,0,56,59,-61,-75,75,-79,59,75,134,0,Christiania AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 64kg,Andrine Teigland,0,55,58,-60,65,68,70,58,70,128,0,Oslo AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 71kg,Karoline Merli,0,60,-63,-63,70,73,-76,60,73,133,0,Oslo AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 71kg,Ane Westrheim,0,-63,65,0,87,91,-95,65,91,156,0,Spydeberg Atletene,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 73kg,Fredrik Kvist Gyllensten,0,98,-103,105,120,125,-130,105,125,230,0,Christiania AK,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 81kg,Jonas Grønstad,0,100,104,-107,120,125,130,104,130,234,0,Spydeberg Atletene,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 73kg,Simen Nerkvern,0,75,-81,81,-95,-95,-95,81,0.0,0.0,0,Spydeberg Atletene,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 81kg,Håkon E. Bekkevold,0,112,118,-123,150,158,164,118,164,282,0,Elverum AK,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Ungdom Menn 61kg,Jørgen Bysveen,0,50,53,-55,62,66,-70,53,66,119,0,T&IL National,Ungdom Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Junior Menn 73kg,Emil Slettum Rønningen,0,65,73,80,80,85,93,80,93,173,0,Ringsaker FF,Junior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 89kg,Simen Leithe Tajet,0,100,105,-107,120,-130,-130,105,120,225,0,Oslo AK,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Ungdom Menn 55kg,Cornelis Belsby,0,21,23,25,28,30,32,25,32,57,0,T&IL National,Ungdom Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Ungdom Menn 61kg,Marius Karagiannis,0,40,43,45,50,53,55,45,55,100,0,T&IL National,Ungdom Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner +87kg,Maren Matsson,0,63,-66,68,83,87,-91,68,87,155,0,Spydeberg Atletene,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 87kg,Eva Kristin Erikson,0,65,-68,-68,80,84,88,65,88,153,0,Spydeberg Atletene,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 81kg,Tuva Stephens Fjell,0,52,55,58,74,77,-80,58,77,135,0,Christiania AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 81kg,Mille Ø. Dekke,0,38,40,43,50,-57,-57,43,50,93,0,Spydeberg Atletene,Ungdom Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Ungdom Kvinner +81kg,Maria-Isabel V. Lie,0,57,61,63,67,71,-74,63,71,134,0,Spydeberg Atletene,Ungdom Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,female - Senior Kvinner 81kg,Victoria Wille Waage,0,62,65,-68,82,87,-92,65,87,152,0,Oslo AK,Senior Kvinner,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn +109kg,Jørgen Kjellevand,0,130,136,-141,160,-170,-173,136,160,296,0,Spydeberg Atletene,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 96kg,Roy Sømme Ommedal,0,107,112,116,145,149,155,116,155,271,0,Vigrestad IK,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 109kg,Tom-Erik Lysenstøen,0,80,85,-90,100,-105,106,85,106,191,0,Spydeberg Atletene,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 96kg,Julius Ellertsson,0,110,114,117,137,142,-147,117,142,259,0,IL Kraftsport,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 89kg,Håkon Bjørnseth,0,83,88,92,100,106,110,92,110,202,0,Christiania AK,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn 96kg,Emil André Sætran,0,74,-77,77,92,-95,95,77,95,172,0,Christiania AK,Senior Menn,"Grålumhallen, Sarpsborg"
+T&IL National Regionsmesterskap,2023-10-14,male - Senior Menn +109kg,Tor Johan Stokke,0,90,101,-111,110,120,-130,101,120,221,0,Oslo AK,Senior Menn,"Grålumhallen, Sarpsborg"

@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM UNGDOM,1996-04-13,male,Jan Severinsen,80.0,95.0,0.0,0.0,110.0,0.0,0.0,95.0,110.0,205.0,16,AK Frem
+DM UNGDOM,1996-04-13,male,Mikkel Henriksen,64.0,75.0,0.0,0.0,92.5,0.0,0.0,75.0,92.5,167.5,15,AK Frem
+DM UNGDOM,1996-04-13,male,Kenneth Hansen,68.0,75.0,0.0,0.0,92.5,0.0,0.0,75.0,92.5,167.5,16,AK Jyden
+DM UNGDOM,1996-04-13,male,Daniel Bærentsen,48.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,14,AK Jyden
+DM UNGDOM,1996-04-13,male,Thomas Nyborg,73.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,16,VK 49
+DM UNGDOM,1996-04-13,male,Michael Buth Rasmussen,72.0,72.5,0.0,0.0,85.0,0.0,0.0,72.5,85.0,157.5,14,AK Jyden
+DM UNGDOM,1996-04-13,male,Martin Baltzer Hansen,59.0,60.0,0.0,0.0,77.5,0.0,0.0,60.0,77.5,137.5,15,Ålholm IF
+DM UNGDOM,1996-04-13,male,Filip Johansen,84.0,77.5,0.0,0.0,90.0,0.0,0.0,77.5,90.0,167.5,16,AK Atlas
+DM UNGDOM,1996-04-13,male,Mads Henriksen,57.0,57.5,0.0,0.0,70.0,0.0,0.0,57.5,70.0,127.5,13,AK Jyden
+DM UNGDOM,1996-04-13,male,Flemming Jakobsen,62.0,65.0,0.0,0.0,70.0,0.0,0.0,65.0,70.0,135.0,16,AK Frem
+DM UNGDOM,1996-04-13,male,Peter Hundebøl,76.0,67.5,0.0,0.0,82.5,0.0,0.0,67.5,82.5,150.0,15,VK 49
+DM UNGDOM,1996-04-13,male,Søren Gandrup,83.0,65.0,0.0,0.0,87.5,0.0,0.0,65.0,87.5,152.5,16,AK Frem
+DM UNGDOM,1996-04-13,male,Søren Henriksen,45.0,42.5,0.0,0.0,57.5,0.0,0.0,42.5,57.5,100.0,12,AK Dan
+DM UNGDOM,1996-04-13,male,Mike Taagehøj,67.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,16,Ringsted IF
+DM UNGDOM,1996-04-13,male,Jens Larsen,70.0,57.5,0.0,0.0,72.5,0.0,0.0,57.5,72.5,130.0,15,Ringsted IF
+DM UNGDOM,1996-04-13,male,Henrik Jensen,34.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,11,Ålholm IF
+DM UNGDOM,1996-04-13,male,Alex Engell Thomsen,43.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,12,HG Vægtløftning/Styrkeløft
+DM UNGDOM,1996-04-13,male,Brian Severinsen,44.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,12,AK Frem
+DM UNGDOM,1996-04-13,male,Stefan Borup,57.0,42.5,0.0,0.0,62.5,0.0,0.0,42.5,62.5,105.0,15,AK Jyden
+DM UNGDOM,1996-04-13,male,David Mumm Brodersen,52.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,16,HG Vægtløftning/Styrkeløft
+DM UNGDOM,1996-04-13,male,Jimmi Peter Henriksen,52.0,40.0,0.0,0.0,52.5,0.0,0.0,40.0,52.5,92.5,12,AK Atlas
+DM UNGDOM,1996-04-13,male,Lasse Møller,51.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,13,Ålholm IF
+DM UNGDOM,1996-04-13,male,Claus Nielsen,58.0,45.0,0.0,0.0,52.5,0.0,0.0,45.0,52.5,97.5,16,VK Esbern Snare
+DM UNGDOM,1996-04-13,male,Alex Petersen,51.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,13,AK Atlas
+DM UNGDOM,1996-04-13,male,Christian Brix,60.0,42.5,0.0,0.0,50.0,0.0,0.0,42.5,50.0,92.5,13,AK Jyden
+DM UNGDOM,1996-04-13,male,Thomas Kristiansen,74.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,16,VK 49
+DM UNGDOM,1996-04-13,male,Lars Damgaard,43.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,12,AK Atlas
+DM UNGDOM,1996-04-13,male,Anders Knudsen,44.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,13,VK 49
+DM UNGDOM,1996-04-13,male,Martin Rosingholm,77.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,14,AK Jyden
+DM UNGDOM,1996-04-13,male,Rasmus Haak,62.0,40.0,0.0,0.0,45.0,0.0,0.0,40.0,45.0,85.0,15,Ringsted IF
+DM UNGDOM,1996-04-13,male,Thomas Smücker,45.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,12,AK Frem
+DM UNGDOM,1996-04-13,male,Michael Nyby,52.0,30.0,0.0,0.0,42.5,0.0,0.0,30.0,42.5,72.5,13,AK Atlas
+DM UNGDOM,1996-04-13,male,Christian Birkebæk,58.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,12,VK 49
+DM UNGDOM,1996-04-13,male,Thomas Mortensen,57.0,25.0,0.0,0.0,40.0,0.0,0.0,25.0,40.0,65.0,14,AK Atlas
+DM UNGDOM,1996-04-13,male,Nils Andersson,47.0,25.0,0.0,0.0,30.0,0.0,0.0,25.0,30.0,55.0,13,Ålholm IF
+DM UNGDOM,1996-04-13,male,Jacob Gregersen,34.0,17.5,0.0,0.0,20.0,0.0,0.0,17.5,20.0,37.5,10,AK Frem
+DM UNGDOM,1996-04-13,male,Peter Hulten,49.0,20.0,0.0,0.0,25.0,0.0,0.0,20.0,25.0,45.0,12,AK Frem
+DM UNGDOM,1996-04-13,male,Thomas Nielsen,56.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,11,AK Frem

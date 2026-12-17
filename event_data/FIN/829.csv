@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-2017,2017-08-18,male 69,Seppälä Antti,67.81,88.0,0,0,105.0,0,0,88.0,105.0,193.0,35,Bodonos,EM
+Masters EM-2017,2017-08-18,male 85,Toivonen Perttu,83.45,105.0,0,0,130.0,0,0,105.0,130.0,235.0,41,Atomi,EM
+Masters EM-2017,2017-08-18,male 94,Kupiainen Marko,89.98,106.0,0,0,133.0,0,0,106.0,133.0,239.0,43,LPN,EM
+Masters EM-2017,2017-08-18,male 94,Viitala Ilpo,91.76,0.0,0,0,0.0,0,0,0.0,0.0,0.0,40,ViPa,EM

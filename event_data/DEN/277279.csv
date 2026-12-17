@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Alfa Omega Cup 2025,2025-11-22,male -60kg,Jordan Arnaud Prehn,45.05,25.0,28.0,-30.0,30.0,-34.0,-36.0,28.0,30.0,58.0,11,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -60kg,Elias Riis,38.55,20.0,22.0,-25.0,27.0,-29.0,31.0,22.0,31.0,53.0,10,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -60kg,Harald Alfred Oldenborg,52.55,19.0,-20.0,20.0,20.0,22.0,-25.0,20.0,22.0,42.0,10,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -60kg,Sejr Arent,26.85,13.0,15.0,16.0,17.0,-19.0,21.0,16.0,21.0,37.0,8,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -60kg,Konrad Fosbo,27.75,8.0,9.0,10.0,8.0,9.0,-10.0,10.0,9.0,19.0,6,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -60kg,Opie Green,28.95,8.0,-9.0,10.0,8.0,9.0,-10.0,10.0,9.0,19.0,7,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -65kg,Luka Tiago Jensen,64.35,-94.0,94.0,100.0,105.0,110.0,-0.0,100.0,110.0,210.0,20,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -88kg,Jonas Amundsen,87.05,75.0,79.0,-82.0,95.0,100.0,105.0,79.0,105.0,184.0,34,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -88kg,Jakob Frandsen,80.25,70.0,74.0,77.0,87.0,91.0,95.0,77.0,95.0,172.0,49,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -88kg,Marco Bygmann,79.55,48.0,51.0,55.0,58.0,64.0,-71.0,55.0,64.0,119.0,37,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -94kg,Eldon Achara,90.15,92.0,100.0,105.0,108.0,-114.0,115.0,105.0,115.0,220.0,31,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -94kg,Peter Freiberg,92.25,88.0,92.0,-96.0,90.0,95.0,101.0,92.0,101.0,193.0,21,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -94kg,Mathias Fosbo,89.45,75.0,80.0,-83.0,90.0,94.0,-100.0,80.0,94.0,174.0,32,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -94kg,Anders Richardt Møller Madsen,92.35,-65.0,65.0,70.0,88.0,94.0,100.0,70.0,100.0,170.0,53,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -94kg,Henrik Schmidt-Lund,92.95,70.0,74.0,-77.0,80.0,86.0,91.0,74.0,91.0,165.0,52,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -94kg,Christoffer Riis,93.75,63.0,67.0,71.0,68.0,71.0,75.0,71.0,75.0,146.0,46,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -94kg,Niels Yde,88.65,30.0,36.0,-41.0,35.0,40.0,-46.0,36.0,40.0,76.0,73,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -110kg,Sylvester Torp,103.85,95.0,100.0,-105.0,131.0,136.0,140.0,100.0,140.0,240.0,24,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -110kg,Frederik Dilling Hansen,98.35,55.0,60.0,65.0,92.0,-100.0,-100.0,65.0,92.0,157.0,30,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,male -110kg,Thomas Prehn,94.25,55.0,60.0,65.0,70.0,75.0,80.0,65.0,80.0,145.0,51,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -44kg,Alba Babore Skyhøj,26.15,12.0,14.0,15.0,14.0,16.0,18.0,15.0,18.0,33.0,9,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -44kg,Mila Babore Skyhøj,26.15,12.0,14.0,15.0,14.0,16.0,18.0,15.0,18.0,33.0,9,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -44kg,Asta Bay Jensen,34.95,13.0,15.0,-16.0,15.0,17.0,-19.0,15.0,17.0,32.0,10,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -58kg,Tina Himmelstrup Jensen,55.75,52.0,55.0,57.0,68.0,72.0,-74.0,57.0,72.0,129.0,42,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -58kg,Eline Thorn,56.25,-52.0,52.0,-54.0,65.0,69.0,-73.0,52.0,69.0,121.0,41,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -63kg,Mie Lyborg,61.75,65.0,-68.0,-68.0,75.0,77.0,-80.0,65.0,77.0,142.0,33,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -63kg,Yen Anna Jenstrup,58.15,52.0,-55.0,-55.0,70.0,-73.0,-73.0,52.0,70.0,122.0,27,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -63kg,Kamilla Müller,60.05,46.0,-49.0,-50.0,60.0,63.0,66.0,46.0,66.0,112.0,36,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -63kg,Vita Marija Rendeniece,59.05,35.0,38.0,43.0,55.0,58.0,-63.0,43.0,58.0,101.0,26,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -63kg,Lis Glasdam Jensen,62.35,37.0,39.0,42.0,48.0,51.0,54.0,42.0,54.0,96.0,57,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -63kg,Emine Dogan,61.45,-27.0,27.0,-29.0,30.0,33.0,36.0,27.0,36.0,63.0,38,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -63kg,Kirsten Krebs Hansen,59.65,18.0,-19.0,19.0,20.0,22.0,-23.0,19.0,22.0,41.0,72,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -63kg,Kirsten Skyhøj,61.75,17.0,18.0,-19.0,20.0,-22.0,-22.0,18.0,20.0,38.0,74,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -69kg,Julie Kissow,68.55,72.0,75.0,78.0,86.0,90.0,-95.0,78.0,90.0,168.0,31,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -69kg,Nina Babore Skyhøj,67.85,64.0,67.0,-70.0,74.0,78.0,82.0,67.0,82.0,149.0,41,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -77kg,Ann Frank Andresen,73.55,38.0,40.0,43.0,49.0,52.0,-55.0,43.0,52.0,95.0,52,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female -86kg,Katrine Kristensen,82.25,-50.0,53.0,-56.0,60.0,63.0,66.0,53.0,66.0,119.0,30,Alfa Omega
+Alfa Omega Cup 2025,2025-11-22,female +86kg,Christine Schrøder-Sevald,97.95,48.0,-52.0,-52.0,61.0,65.0,70.0,48.0,70.0,118.0,33,Alfa Omega

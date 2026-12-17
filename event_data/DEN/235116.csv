@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM UNGDOM,1995-04-08,male,Jacob Jensen,82.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,16,VK 49
+DM UNGDOM,1995-04-08,male,Allan Grauengaard,68.0,72.5,0.0,0.0,87.5,0.0,0.0,72.5,87.5,160.0,17,AK Atlas
+DM UNGDOM,1995-04-08,male,Peter J. Nielsen,69.0,70.0,0.0,0.0,87.5,0.0,0.0,70.0,87.5,157.5,16,VK Esbern Snare
+DM UNGDOM,1995-04-08,male,Mikkel Henriksen,58.0,62.5,0.0,0.0,77.5,0.0,0.0,62.5,77.5,140.0,14,AK Frem
+DM UNGDOM,1995-04-08,male,Kenneth Hansen,64.0,67.5,0.0,0.0,77.5,0.0,0.0,67.5,77.5,145.0,15,AK Jyden
+DM UNGDOM,1995-04-08,male,Steffen Sejer Hansen,103.0,82.5,0.0,0.0,100.0,0.0,0.0,82.5,100.0,182.5,16,VK Esbern Snare
+DM UNGDOM,1995-04-08,male,Flemming Jakobsen,57.0,60.0,0.0,0.0,70.0,0.0,0.0,60.0,70.0,130.0,15,AK Frem
+DM UNGDOM,1995-04-08,male,Thomas Nyborg,71.0,65.0,0.0,0.0,82.5,0.0,0.0,65.0,82.5,147.5,15,VK 49
+DM UNGDOM,1995-04-08,male,Søren Gandrup,76.0,60.0,0.0,0.0,85.0,0.0,0.0,60.0,85.0,145.0,15,AK Frem
+DM UNGDOM,1995-04-08,male,Martin Baltzer Hansen,53.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,14,Ålholm IF
+DM UNGDOM,1995-04-08,male,Peter Hundebøl,72.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,14,VK 49
+DM UNGDOM,1995-04-08,male,Micki Grandt,68.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,16,Ålholm IF
+DM UNGDOM,1995-04-08,male,Kristian Sjøstrøm,41.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,14,Ålholm IF
+DM UNGDOM,1995-04-08,male,Brian Severinsen,40.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,11,AK Frem
+DM UNGDOM,1995-04-08,male,Michael Buth Rasmussen,58.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,13,AK Jyden
+DM UNGDOM,1995-04-08,male,Rasmus Kriegbaum,55.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,14,KLOKKERHOLM IF
+DM UNGDOM,1995-04-08,male,Svend Pedersen,33.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,11,Ålholm IF
+DM UNGDOM,1995-04-08,male,Henrik Jensen,30.0,22.5,0.0,0.0,27.5,0.0,0.0,22.5,27.5,50.0,10,Ålholm IF
+DM UNGDOM,1995-04-08,male,Jacob Klarup,48.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,14,IK 99
+DM UNGDOM,1995-04-08,male,Alex Engell Thomsen,38.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,11,HG Vægtløftning/Styrkeløft
+DM UNGDOM,1995-04-08,male,Peter Knudsen,54.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,13,VK 49
+DM UNGDOM,1995-04-08,male,Jens Larsen,66.0,40.0,0.0,0.0,57.5,0.0,0.0,40.0,57.5,97.5,14,Ringsted IF
+DM UNGDOM,1995-04-08,male,Christian Taagehøj,61.0,42.5,0.0,0.0,50.0,0.0,0.0,42.5,50.0,92.5,15,Ringsted IF
+DM UNGDOM,1995-04-08,male,Christoffer Hamilton Jee,69.0,45.0,0.0,0.0,50.0,0.0,0.0,45.0,50.0,95.0,15,Ålholm IF
+DM UNGDOM,1995-04-08,male,Jesper Brandt,58.0,35.0,0.0,0.0,47.5,0.0,0.0,35.0,47.5,82.5,14,VK 49
+DM UNGDOM,1995-04-08,male,Martin Corneliussen,63.0,40.0,0.0,0.0,45.0,0.0,0.0,40.0,45.0,85.0,14,HG Vægtløftning/Styrkeløft
+DM UNGDOM,1995-04-08,male,Leon Stokkebye,58.0,32.5,0.0,0.0,47.5,0.0,0.0,32.5,47.5,80.0,14,Ringsted IF
+DM UNGDOM,1995-04-08,male,Bent Iversen,64.0,40.0,0.0,0.0,45.0,0.0,0.0,40.0,45.0,85.0,15,HG Vægtløftning/Styrkeløft
+DM UNGDOM,1995-04-08,male,Kim Christensen,62.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,15,AK Frem
+DM UNGDOM,1995-04-08,male,Mike Taagehøj,62.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,15,Ringsted IF
+DM UNGDOM,1995-04-08,male,Troels Albertsen,113.0,40.0,0.0,0.0,60.0,0.0,0.0,40.0,60.0,100.0,16,Ringsted IF
+DM UNGDOM,1995-04-08,male,Thomas Smücker,42.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,11,AK Frem
+DM UNGDOM,1995-04-08,male,Anders Knudsen,40.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,12,VK 49
+DM UNGDOM,1995-04-08,male,Thomas Hundebøl,51.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,12,VK 49
+DM UNGDOM,1995-04-08,male,Christian Birkebæk,50.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,11,VK 49
+DM UNGDOM,1995-04-08,male,Tobias R. Poulsen,57.0,25.0,0.0,0.0,37.5,0.0,0.0,25.0,37.5,62.5,15,AK Frem
+DM UNGDOM,1995-04-08,male,Dennis Christensen,41.0,15.0,0.0,0.0,30.0,0.0,0.0,15.0,30.0,45.0,12,AK Frem
+DM UNGDOM,1995-04-08,male,Jan Severinsen,70.0,0.0,0.0,0.0,95.0,0.0,0.0,0.0,95.0,0.0,15,AK Frem

@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Tampere Cup (TP),2026-06-13,female 53,Varheenmaa Sanni,49.35,38.0,0,0,49.0,0,0,38.0,49.0,87.0,20,Red Weasels,ks
+Tampere Cup (TP),2026-06-13,female 53,Koponen Sonja,49.15,66.0,0,0,0.0,0,0,66.0,0.0,0.0,37,TP,ks
+Tampere Cup (TP),2026-06-13,female 58,Juntunen Essi,56.85,49.0,0,0,67.0,0,0,49.0,67.0,116.0,23,APW,ks
+Tampere Cup (TP),2026-06-13,female 58,Uusitalo Kerttu,57.55,42.0,0,0,53.0,0,0,42.0,53.0,95.0,16,TP,ks
+Tampere Cup (TP),2026-06-13,female 63,Seurujärvi Elisa,60.2,64.0,0,0,78.0,0,0,64.0,78.0,142.0,33,TP,ks
+Tampere Cup (TP),2026-06-13,female 63,Selin Jessica,61.5,60.0,0,0,77.0,0,0,60.0,77.0,137.0,21,TP,ks
+Tampere Cup (TP),2026-06-13,female 63,Hagelin Anni,60.7,58.0,0,0,71.0,0,0,58.0,71.0,129.0,31,Herakles,ks
+Tampere Cup (TP),2026-06-13,female 63,Lehto Veera,58.35,45.0,0,0,66.0,0,0,45.0,66.0,111.0,22,TP,ks
+Tampere Cup (TP),2026-06-13,female 63,Talvitie Miia-Maria,60.05,49.0,0,0,61.0,0,0,49.0,61.0,110.0,40,LA,ks
+Tampere Cup (TP),2026-06-13,female 69,Ojanen Juulia,67.4,72.0,0,0,90.0,0,0,72.0,90.0,162.0,29,TP,ks
+Tampere Cup (TP),2026-06-13,female 69,Kunnari Nea,68.95,67.0,0,0,87.0,0,0,67.0,87.0,154.0,26,AK,ks
+Tampere Cup (TP),2026-06-13,female 69,Holappa Tuula,67.5,64.0,0,0,85.0,0,0,64.0,85.0,149.0,48,TP,ks
+Tampere Cup (TP),2026-06-13,female 69,Saarelainen Saju,66.25,50.0,0,0,74.0,0,0,50.0,74.0,124.0,30,LEL,ks
+Tampere Cup (TP),2026-06-13,female 69,Ryynänen Marika,65.1,55.0,0,0,68.0,0,0,55.0,68.0,123.0,44,Red Weasels,ks
+Tampere Cup (TP),2026-06-13,female 69,Uusitalo Pinja,67.0,46.0,0,0,56.0,0,0,46.0,56.0,102.0,17,TP,ks
+Tampere Cup (TP),2026-06-13,female 77,Vilén  Sanna,75.2,67.0,0,0,90.0,0,0,67.0,90.0,157.0,44,TP,ks
+Tampere Cup (TP),2026-06-13,female 77,Keinänen Hanna,69.1,62.0,0,0,82.0,0,0,62.0,82.0,144.0,26,LEL,ks
+Tampere Cup (TP),2026-06-13,female 86,Rekonius Lumi,81.95,57.0,0,0,77.0,0,0,57.0,77.0,134.0,18,TP,ks
+Tampere Cup (TP),2026-06-13,female 86,Valtanen Irinja,77.35,54.0,0,0,63.0,0,0,54.0,63.0,117.0,42,TP,ks
+Tampere Cup (TP),2026-06-13,female 86+,Vähäsalo Vanessa,92.35,69.0,0,0,90.0,0,0,69.0,90.0,159.0,27,TP,ks
+Tampere Cup (TP),2026-06-13,female 86+,Honkanen Marianne,93.05,43.0,0,0,60.0,0,0,43.0,60.0,103.0,41,EVO,ks
+Tampere Cup (TP),2026-06-13,male 65,Isotalo Urho,63.2,58.0,0,0,76.0,0,0,58.0,76.0,134.0,16,TP,ks
+Tampere Cup (TP),2026-06-13,male 65,Salonen Eetu,61.85,57.0,0,0,73.0,0,0,57.0,73.0,130.0,18,TP,ks
+Tampere Cup (TP),2026-06-13,male 65,Huuhtanen Antti,62.35,55.0,0,0,75.0,0,0,55.0,75.0,130.0,18,TP,ks
+Tampere Cup (TP),2026-06-13,male 79,Kemppainen Lassi,78.5,92.0,0,0,120.0,0,0,92.0,120.0,212.0,37,Herakles,ks
+Tampere Cup (TP),2026-06-13,male 88,Lammi Toni,82.8,99.0,0,0,126.0,0,0,99.0,126.0,225.0,34,TP,ks
+Tampere Cup (TP),2026-06-13,male 88,Silanne Jere,87.3,91.0,0,0,128.0,0,0,91.0,128.0,219.0,30,TP,ks
+Tampere Cup (TP),2026-06-13,male 88,Laitinen Esa,86.05,81.0,0,0,101.0,0,0,81.0,101.0,182.0,38,Herakles,ks
+Tampere Cup (TP),2026-06-13,male 88,Vuorenmaa Aarni,84.7,76.0,0,0,87.0,0,0,76.0,87.0,163.0,16,TP,ks
+Tampere Cup (TP),2026-06-13,male 94,Kukkurainen Juha-Matti,91.85,100.0,0,0,134.0,0,0,100.0,134.0,234.0,44,Red Weasels,ks
+Tampere Cup (TP),2026-06-13,male 94,Tiensuu Tero,88.35,87.0,0,0,100.0,0,0,87.0,100.0,187.0,55,TaSi,ks
+Tampere Cup (TP),2026-06-13,male 94,Vähä-Touru Pasi,91.15,70.0,0,0,95.0,0,0,70.0,95.0,165.0,43,Herakles,ks
+Tampere Cup (TP),2026-06-13,male 110+,Salomäki Mikael,141.55,85.0,0,0,134.0,0,0,85.0,134.0,219.0,23,KaVo,ks

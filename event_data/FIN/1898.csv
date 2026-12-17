@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,female 76,Selkälä Eija,73.7,60.0,0,0,77.0,0,0,60.0,77.0,137.0,50,OAK,pk
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,male 73,Portti Juhani,72.7,52.0,0,0,62.0,0,0,52.0,62.0,114.0,44,OAK,pk
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,male 81,Tepsa Teuvo,80.9,71.0,0,0,100.0,0,0,71.0,100.0,171.0,62,RoRe,pk
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,male 81,Pahtakari Petri,78.0,53.0,0,0,62.0,0,0,53.0,62.0,115.0,48,OAK,pk
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,male 96,Simonen Jouni,95.2,80.0,0,0,95.0,0,0,80.0,95.0,175.0,50,OAK,pk
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,male 96,Hietakangas Antti,93.0,75.0,0,0,95.0,0,0,75.0,95.0,170.0,45,OAK,pk
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,male 109,Ulvas Kimmo,106.1,120.0,0,0,171.0,0,0,120.0,171.0,291.0,42,OAK,pk
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,male 109,Pesonen Ossi,102.5,70.0,0,0,80.0,0,0,70.0,80.0,150.0,44,OAK,pk
+Masters piirikunnallinen kilpailu (OAK),2022-02-13,male 109+,Kylmäluoma Ilpo,113.9,45.0,0,0,45.0,0,0,45.0,45.0,90.0,72,OAK,pk

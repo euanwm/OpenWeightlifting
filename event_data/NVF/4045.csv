@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2025-04-10,female - Ungdom Kvinner,Miriam Mella,45,23,25,27,32,35,-36,27,35,62
-AK Bjørgvin Seriestevne,2025-04-10,female - Ungdom Kvinner,Oline Mella,45,23,25,26,29,31,33,26,33,59
-AK Bjørgvin Seriestevne,2025-04-10,female - Junior Kvinner,Mathilde Loy Enger,76,64,67,70,79,83,87,70,87,157
-AK Bjørgvin Seriestevne,2025-04-10,female - Senior Kvinner,Maren Grøndahl,76,-67,67,70,-84,84,88,70,88,158
-AK Bjørgvin Seriestevne,2025-04-10,female - Veteran Kvinner over 40,Elisabeth Pirolt,997,-27,27,30,40,45,49,30,49,79
-AK Bjørgvin Seriestevne,2025-04-10,female - Veteran Kvinner over 45,Siren Loy,71,53,56,58,65,68,70,58,70,128
-AK Bjørgvin Seriestevne,2025-04-10,female - Veteran Kvinner over 60,Margit Skjervheim,76,-46,46,-49,-56,-56,0,46,0.0,0.0
-AK Bjørgvin Seriestevne,2025-04-10,male - Ungdom Menn,Anton Rivera,61,15,18,21,24,28,-32,21,28,49
-AK Bjørgvin Seriestevne,2025-04-10,male - Ungdom Menn,Vinjar Kronen,49,10,-12,12,12,14,17,12,17,29
-AK Bjørgvin Seriestevne,2025-04-10,male - Veteran Menn over 45,Fredrik Enger,81,72,75,-78,90,95,100,75,100,175
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2025-04-10,female - Ungdom Kvinner 45kg,Miriam Mella,0,23,25,27,32,35,-36,27,35,62,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,female - Ungdom Kvinner 45kg,Oline Mella,0,23,25,26,29,31,33,26,33,59,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,female - Junior Kvinner 76kg,Mathilde Loy Enger,0,64,67,70,79,83,87,70,87,157,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,female - Senior Kvinner 76kg,Maren Grøndahl,0,-67,67,70,-84,84,88,70,88,158,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,female - Veteran Kvinner over 40 +87kg,Elisabeth Pirolt,0,-27,27,30,40,45,49,30,49,79,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,female - Veteran Kvinner over 45 71kg,Siren Loy,0,53,56,58,65,68,70,58,70,128,0,AK Bjørgvin,Veteran Kvinner over 45,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,female - Veteran Kvinner over 60 76kg,Margit Skjervheim,0,-46,46,-49,-56,-56,0,46,0.0,0.0,0,AK Bjørgvin,Veteran Kvinner over 60,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,male - Ungdom Menn 61kg,Anton Rivera,0,15,18,21,24,28,-32,21,28,49,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,male - Veteran Menn over 45 81kg,Fredrik Enger,0,72,75,-78,90,95,100,75,100,175,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen
+AK Bjørgvin Seriestevne,2025-04-10,male - Ungdom Menn 49kg,Vinjar Kronen,0,10,-12,12,12,14,17,12,17,29,0,AK Bjørgvin,Ungdom Menn,Bergenshallen

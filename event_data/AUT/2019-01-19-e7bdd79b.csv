@@ -1,0 +1,38 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -49,Steidl Anja,46.3,38.0,0,0,52.0,0,0,38.0,52.0,90.0,16,SC Harland,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -55,Tanzer Magdalena,55.0,40.0,0,0,55.0,0,0,40.0,55.0,95.0,40,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -59,Nagl Sandra,57.1,34.0,0,0,44.0,0,0,34.0,44.0,78.0,27,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -59,"Riegler Elisabeth, BSc MAS",56.5,58.0,0,0,70.0,0,0,58.0,70.0,128.0,32,SC Harland,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -59,Grabenschweiger Isabella,57.5,61.0,0,0,75.0,0,0,61.0,75.0,136.0,23,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -64,"Pretterklieber Bettina, Dr.",61.0,32.0,0,0,49.0,0,0,32.0,49.0,81.0,41,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -64,Wodak Nina,62.1,38.0,0,0,47.0,0,0,38.0,47.0,85.0,16,SVS OMV Schwechat,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -71,Gasiorova Hana,64.7,57.0,0,0,75.0,0,0,57.0,75.0,132.0,26,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -71,Bauer Carina,65.0,33.0,0,0,44.0,0,0,33.0,44.0,77.0,33,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -76,Steinbrecher Sonja,75.5,38.0,0,0,50.0,0,0,38.0,50.0,88.0,50,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -81,Bohusch Karin,78.1,41.0,0,0,51.0,0,0,41.0,51.0,92.0,60,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,female -45,Petscher Jasmin,26.9,17.0,0,0,24.0,0,0,17.0,24.0,41.0,11,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -55,Heiss Leon,48.7,21.0,0,0,30.0,0,0,21.0,30.0,51.0,10,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -55,Morina Hasan,38.2,31.0,0,0,36.0,0,0,31.0,36.0,67.0,12,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -61,Oberparleiter Ben Luca,55.5,30.0,0,0,38.0,0,0,30.0,38.0,68.0,12,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -55,Morina Erdonit,38.1,30.0,0,0,36.0,0,0,30.0,36.0,66.0,14,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -67,Oberparleiter Nicolas,63.0,43.0,0,0,58.0,0,0,43.0,58.0,101.0,14,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -61,Pinther Mario,60.5,71.0,0,0,84.0,0,0,71.0,84.0,155.0,32,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -67,Bohatschek Kurt,63.2,39.0,0,0,45.0,0,0,39.0,45.0,84.0,84,STK Breitenfurt,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -73,Gril Nicolas-Noah,68.0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,19,SC Harland,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -81,Grielenberger Erik,76.6,121.0,0,0,140.0,0,0,121.0,140.0,261.0,19,SC Harland,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -81,Najemnik Matthias,75.2,85.0,0,0,95.0,0,0,85.0,95.0,180.0,47,SVS OMV Schwechat,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -89,Graf Franz,83.8,55.0,0,0,58.0,0,0,55.0,58.0,113.0,71,SVS OMV Schwechat,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -89,Najemnik Christoph,83.0,106.0,0,0,0.0,0,0,106.0,0.0,0.0,22,SVS OMV Schwechat,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -89,Schrall Tobias,88.6,60.0,0,0,80.0,0,0,60.0,80.0,140.0,16,SVS OMV Schwechat,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -89,Figl Peter,83.0,93.0,0,0,115.0,0,0,93.0,115.0,208.0,35,SC Harland,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -89,Nowak Heinz,84.8,62.0,0,0,75.0,0,0,62.0,75.0,137.0,48,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -89,Legel Christoph,84.5,105.0,0,0,130.0,0,0,105.0,130.0,235.0,28,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -96,Steger Klaus,95.0,105.0,0,0,132.0,0,0,105.0,132.0,237.0,28,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -96,Fischer Thomas,95.8,75.0,0,0,0.0,0,0,75.0,0.0,0.0,47,SVS OMV Schwechat,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -102,Kazic Erdi,99.0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,26,SC Harland,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -109,Lamatsch Fabian,103.1,95.0,0,0,110.0,0,0,95.0,110.0,205.0,26,AKH Vösendorf,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -109,Lackner Hubert,105.0,80.0,0,0,92.0,0,0,80.0,92.0,172.0,58,SVS OMV Schwechat,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male -109,Unger Hannes,108.0,100.0,0,0,122.0,0,0,100.0,122.0,222.0,33,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male +109,Posch Thomas,112.0,58.0,0,0,85.0,0,0,58.0,85.0,143.0,47,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male +109,Pfeifer Dieter,113.1,91.0,0,0,113.0,0,0,91.0,113.0,204.0,37,SC Harland,NÖ,no
+ASKÖ NÖ Landesmeisterschaft 2019,2019-01-19,male +109,Burger Anton,127.0,62.0,0,0,79.0,0,0,62.0,79.0,141.0,60,STK Breitenfurt,NÖ,no

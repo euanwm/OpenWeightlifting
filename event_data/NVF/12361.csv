@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2026-09-30,male - Veteran Menn over 80,Jan Olav Nystrøm,110,-43,-43,-43,0,0,0,0.0,0.0,0.0
-Trondheim AK Seriestevne,2026-09-30,male - Veteran Menn over 40,Magnus Mikalsen,110,55,60,65,75,80,85,65,85,150
-Trondheim AK Seriestevne,2026-09-30,male - Veteran Menn over 70,Jan Egil Trøan,85,40,45,0,60,65,0,45,65,110
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2026-09-30,male - Veteran Menn over 80 110kg,Jan Olav Nystrøm,0,-43,-43,-43,0,0,0,0.0,0.0,0.0,0,Trondheim AK,Veteran Menn over 80,Lademoen skole
+Trondheim AK Seriestevne,2026-09-30,male - Veteran Menn over 40 110kg,Magnus Mikalsen,0,55,60,65,75,80,85,65,85,150,0,Trondheim AK,Veteran Menn over 40,Lademoen skole
+Trondheim AK Seriestevne,2026-09-30,male - Veteran Menn over 70 85kg,Jan Egil Trøan,0,40,45,0,60,65,0,45,65,110,0,Trondheim AK,Veteran Menn over 70,Lademoen skole

@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 4 Kalmar 2026,2026-09-26,male -60kg,Emil NYRÉN EKEHAGE,45.05,30.0,32.0,34.0,39.0,-41.0,41.0,34.0,41.0,75.0,12,Värnamo AK
+Serie 4 Kalmar 2026,2026-09-26,male -60kg,Hugo NYRÉN EKEHAGE,42.3,22.0,24.0,26.0,29.0,32.0,-34.0,26.0,32.0,58.0,10,Värnamo AK
+Serie 4 Kalmar 2026,2026-09-26,male -60kg,Alexander HÖLLER,52.6,14.0,16.0,18.0,19.0,21.0,23.0,18.0,23.0,41.0,12,Värnamo AK
+Serie 4 Kalmar 2026,2026-09-26,male -65kg,Viggo TANNERSTEDT,62.15,63.0,67.0,70.0,80.0,85.0,87.0,70.0,87.0,157.0,17,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -75kg,Magnus SCHÖN,73.85,77.0,80.0,84.0,97.0,99.0,102.0,84.0,102.0,186.0,46,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -85kg,Ted OLSSON GUNHAMN,84.85,102.0,106.0,-110.0,128.0,132.0,-135.0,106.0,132.0,238.0,32,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -85kg,Daniel PERSSON,80.75,70.0,75.0,80.0,90.0,95.0,-100.0,80.0,95.0,175.0,37,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -95kg,Martin BERGSTRÖM,87.9,90.0,95.0,-100.0,115.0,120.0,125.0,95.0,125.0,220.0,34,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -95kg,Jerker KARLSSON,94.75,-90.0,90.0,-95.0,110.0,120.0,-125.0,90.0,120.0,210.0,47,Värnamo AK
+Serie 4 Kalmar 2026,2026-09-26,male -95kg,Filip RUDBRATT,92.8,80.0,-86.0,86.0,110.0,115.0,-118.0,86.0,115.0,201.0,32,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -95kg,Björn ANDERSSON,93.85,80.0,-85.0,85.0,100.0,-105.0,-110.0,85.0,100.0,185.0,59,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -95kg,Thony RAGNARSSON,90.95,68.0,72.0,75.0,90.0,95.0,-100.0,75.0,95.0,170.0,57,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -95kg,Tor ADRIANSSON,88.9,68.0,72.0,-75.0,0.0,-0.0,-0.0,72.0,0.0,0.0,15,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -110kg,Karl ROSENQUIST,100.95,108.0,112.0,-115.0,-135.0,135.0,-145.0,112.0,135.0,247.0,31,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -110kg,Svante RAGNARSSON,98.4,50.0,55.0,-60.0,70.0,-75.0,-0.0,55.0,70.0,125.0,78,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male -110kg,Tommie LUNDSTEDT,102.7,32.0,34.0,-36.0,45.0,48.0,50.0,34.0,50.0,84.0,78,Värnamo AK
+Serie 4 Kalmar 2026,2026-09-26,male +110kg,Emil ANDERSSON,134.45,113.0,118.0,-125.0,130.0,140.0,-150.0,118.0,140.0,258.0,28,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,male +110kg,Mikael GOOD,110.4,65.0,68.0,-72.0,84.0,-87.0,-0.0,68.0,84.0,152.0,54,Värnamo AK
+Serie 4 Kalmar 2026,2026-09-26,female -49kg,Klara ADRIANSSON,43.6,28.0,30.0,32.0,38.0,40.0,42.0,32.0,42.0,74.0,12,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female -53kg,Nomi LUNDIN,49.75,30.0,32.0,35.0,38.0,40.0,-42.0,35.0,40.0,75.0,13,Växjö AK
+Serie 4 Kalmar 2026,2026-09-26,female -53kg,Freja NYBERG,50.6,28.0,30.0,-32.0,38.0,40.0,42.0,30.0,42.0,72.0,14,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female -53kg,Nelly WINGQVIST,51.45,19.0,21.0,-24.0,27.0,30.0,33.0,21.0,33.0,54.0,12,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female -61kg,Vilma HERMANSSON,59.45,38.0,40.0,42.0,50.0,53.0,55.0,42.0,55.0,97.0,16,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female -69kg,Sara LUNDGREN,61.2,57.0,-60.0,-60.0,68.0,70.0,73.0,57.0,73.0,130.0,30,Växjö AK
+Serie 4 Kalmar 2026,2026-09-26,female -69kg,Lisa NYSTRÖM,62.3,56.0,-59.0,59.0,64.0,67.0,70.0,59.0,70.0,129.0,36,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female -69kg,Lisa NEIGART,65.55,-57.0,57.0,-60.0,65.0,68.0,70.0,57.0,70.0,127.0,28,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female -69kg,Elin STÅHL,64.05,47.0,-50.0,50.0,67.0,-70.0,70.0,50.0,70.0,120.0,21,Värnamo AK
+Serie 4 Kalmar 2026,2026-09-26,female -69kg,Josefin GUSTAFSSON,64.95,50.0,52.0,-54.0,60.0,63.0,-65.0,52.0,63.0,115.0,37,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female -86kg,Moa PETERSÉN,83.9,-80.0,80.0,-83.0,100.0,-103.0,-103.0,80.0,100.0,180.0,27,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female -86kg,Saga BREDMAR,83.9,63.0,-66.0,66.0,80.0,-84.0,-0.0,66.0,80.0,146.0,19,Kalmar AK
+Serie 4 Kalmar 2026,2026-09-26,female +86kg,Elisa BENNEKOV,118.2,58.0,-61.0,-61.0,70.0,73.0,75.0,58.0,75.0,133.0,26,Värnamo AK

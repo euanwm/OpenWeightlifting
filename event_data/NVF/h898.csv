@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Gjøvik AK KM,2004-10-02,male - Senior Menn 77kg,David Haakonsen,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,T&IL National,Senior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Senior Menn 77kg,Marius Hovdum,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,T&IL National,Senior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Senior Menn +105kg,Geir Johansen,0,125.0,0,0,175.0,0,0,125.0,175.0,300.0,0,Lenja AK,Senior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Senior Menn 85kg,Hadi Jouhar,0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,Gjøvik AK,Senior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Veteran Menn M2 85kg,Roger Trones,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Oslo AK,Veteran Menn M2,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Veteran Menn M3 94kg,Geir Hestmann,0,90.0,0,0,107.5,0,0,90.0,107.5,197.5,0,Oslo AK,Veteran Menn M3,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Veteran Menn M1 94kg,Lars-Thomas Grønlien,0,92.5,0,0,110.0,0,0,92.5,110.0,202.5,0,Oslo AK,Veteran Menn M1,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Veteran Menn M1 62kg,Bjørn Thore Olsen,0,55.0,0,0,75.0,0,0,55.0,75.0,130.0,0,T&IL National,Veteran Menn M1,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Veteran Menn M2 94kg,Ole Jakob Aas,0,112.5,0,0,140.0,0,0,112.5,140.0,252.5,0,T&IL National,Veteran Menn M2,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Veteran Menn M4 105kg,Johan Thonerud,0,95.0,0,0,127.5,0,0,95.0,127.5,222.5,0,T&IL National,Veteran Menn M4,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Veteran Menn M1 +105kg,Terje Bjerke,0,125.0,0,0,162.5,0,0,125.0,162.5,287.5,0,Lenja AK,Veteran Menn M1,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Veteran Menn M6 85kg,Øyvind Kvakkestad,0,45.0,0,0,65.0,0,0,45.0,65.0,110.0,0,T&IL National,Veteran Menn M6,Gjøvik
+Gjøvik AK KM,2004-10-02,female - Ungdom Kvinner 53kg,Aase Vilde Follinglo,0,25.0,0,0,35.0,0,0,25.0,35.0,60.0,0,Gjøvik AK,Ungdom Kvinner,Gjøvik
+Gjøvik AK KM,2004-10-02,female - Ungdom Kvinner 53kg,Camilla Carlsen,0,50.0,0,0,62.5,0,0,50.0,62.5,112.5,0,AK Bjørgvin,Ungdom Kvinner,Gjøvik
+Gjøvik AK KM,2004-10-02,female - Ungdom Kvinner 69kg,Anja-Evelin Jordalen,0,65.0,0,0,82.5,0,0,65.0,82.5,147.5,0,AK Bjørgvin,Ungdom Kvinner,Gjøvik
+Gjøvik AK KM,2004-10-02,female - Ungdom Kvinner 63kg,Ragnhild Sørensen,0,50.0,0,0,60.0,0,0,50.0,60.0,110.0,0,AK Bjørgvin,Ungdom Kvinner,Gjøvik
+Gjøvik AK KM,2004-10-02,female - Ungdom Kvinner +69kg,Lillian Løkvik,0,45.0,0,0,55.0,0,0,45.0,55.0,100.0,0,AK Bjørgvin,Ungdom Kvinner,Gjøvik
+Gjøvik AK KM,2004-10-02,female - Senior Kvinner 53kg,Tine Rasmussen,0,55.0,0,0,65.0,0,0,55.0,65.0,120.0,0,T&IL National,Senior Kvinner,Gjøvik
+Gjøvik AK KM,2004-10-02,female - Senior Kvinner 63kg,Ruth Kasirye,0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,0,Tønsberg-Kam.,Senior Kvinner,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 45kg,Tom Martin Stensrud,0,17.5,0,0,20.0,0,0,17.5,20.0,37.5,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 69kg,Jørgen Skjærstad,0,27.5,0,0,37.5,0,0,27.5,37.5,65.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 85kg,Steinar A. Aas,0,37.5,0,0,47.5,0,0,37.5,47.5,85.0,0,T&IL National,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 56kg,Dag Aleksander Klethagen,0,42.5,0,0,52.5,0,0,42.5,52.5,95.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 45kg,Alexander Aronsen,0,45.0,0,0,62.5,0,0,45.0,62.5,107.5,0,T&IL National,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn +85kg,Jon Peter Ueland,0,75.0,0,0,92.5,0,0,75.0,92.5,167.5,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 77kg,Håvard Grostad,0,85.0,0,0,102.5,0,0,85.0,102.5,187.5,0,Nidelv IL,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 69kg,Leik Simon Aas,0,65.0,0,0,85.0,0,0,65.0,85.0,150.0,0,T&IL National,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 77kg,Moktar Sohailifar,0,65.0,0,0,75.0,0,0,65.0,75.0,140.0,0,Lenja AK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn +85kg,Kristoffer Solheimsnes,0,70.0,0,0,97.5,0,0,70.0,97.5,167.5,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 85kg,Jostein Gunderstuen,0,67.5,0,0,80.0,0,0,67.5,80.0,147.5,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 77kg,Jarleif Amdal,0,107.5,0,0,130.0,0,0,107.5,130.0,237.5,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn +85kg,Kim Helge Moe,0,107.5,0,0,140.0,0,0,107.5,140.0,247.5,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 77kg,Tor Kristoffer Klethagen,0,90.0,0,0,110.0,0,0,90.0,110.0,200.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 85kg,Asef Mostafaei,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Lenja AK,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn +85kg,Ove Hordnes,0,87.5,0,0,115.0,0,0,87.5,115.0,202.5,0,AK Bjørgvin,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Ungdom Menn 69kg,Runar Stikholmen,0,85.0,0,0,107.5,0,0,85.0,107.5,192.5,0,AK Bjørgvin,Ungdom Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 94kg,Espen Espenes,0,120.0,0,0,145.0,0,0,120.0,145.0,265.0,0,T&IL National,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 77kg,Sune Hagen,0,70.0,0,0,80.0,0,0,70.0,80.0,150.0,0,Tønsberg-Kam.,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 94kg,Per Andrew Lier,0,105.0,0,0,135.0,0,0,105.0,135.0,240.0,0,Tønsberg-Kam.,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 94kg,Espen Bjaaland,0,115.0,0,0,137.5,0,0,115.0,137.5,252.5,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 105kg,Olav Johansen,0,130.0,0,0,145.0,0,0,130.0,145.0,275.0,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 85kg,Svein Arne Follinglo,0,117.5,0,0,137.5,0,0,117.5,137.5,255.0,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 85kg,Joakim Sofienlund,0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 94kg,Jørgen Johnsen,0,92.5,0,0,115.0,0,0,92.5,115.0,207.5,0,Nidelv IL,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 85kg,Trond Engvik,0,75.0,0,0,90.0,0,0,75.0,90.0,165.0,0,Nidelv IL,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 105kg,Vegard Sletvold,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Nidelv IL,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 62kg,Kim Arne B. Weseth,0,50.0,0,0,72.5,0,0,50.0,72.5,122.5,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK KM,2004-10-02,male - Junior Menn 69kg,Martin Hårsvær,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,Nidelv IL,Junior Menn,Gjøvik

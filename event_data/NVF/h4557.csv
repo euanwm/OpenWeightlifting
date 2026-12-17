@@ -1,0 +1,89 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+NVF NM senior,2022-06-22,female - Senior Kvinner 49kg,Mari Nesse Bolstad,0,56.0,0,0,72.0,0,0,56.0,72.0,128.0,0,Christiania AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Veteran Kvinner K1 55kg,Kine Krøs,0,56.0,0,0,75.0,0,0,56.0,75.0,131.0,0,Spydeberg Atletene,Veteran Kvinner K1,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 59kg,Lene Garvik,0,56.0,0,0,71.0,0,0,56.0,71.0,127.0,0,Vigrestad IK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 59kg,Evelina Galaibo,0,56.0,0,0,71.0,0,0,56.0,71.0,127.0,0,Oslo AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 59kg,Ragnhild Haug Lillegård,0,73.0,0,0,91.0,0,0,73.0,91.0,164.0,0,Oslo AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 59kg,Emmy Kristine L. Rustad,0,69.0,0,0,84.0,0,0,69.0,84.0,153.0,0,Grenland Atletklubb,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 67kg,Willy Ly,0,84.0,0,0,110.0,0,0,84.0,110.0,194.0,0,Kvadraturen IK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Veteran Menn M3 67kg,Stefan Bender,0,91.0,0,0,105.0,0,0,91.0,105.0,196.0,0,Nidelv IL,Veteran Menn M3,Skienshallen
+NVF NM senior,2022-06-22,male - Veteran Menn M1 67kg,Mauricio Kjeldner,0,93.0,0,0,116.0,0,0,93.0,116.0,209.0,0,Christiania AK,Veteran Menn M1,Skienshallen
+NVF NM senior,2022-06-22,male - Junior Menn 67kg,Rasmus Aune,0,94.0,0,0,124.0,0,0,94.0,124.0,218.0,0,Hitra VK,Junior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 73kg,Adrian Mendis,0,93.0,0,0,120.0,0,0,93.0,120.0,213.0,0,Aasgård FVK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 73kg,Michael Rosenberg,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Elverum AK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Ungdom Menn 73kg,Alvolai Røyseth,0,94.0,0,0,119.0,0,0,94.0,119.0,213.0,0,Tambarskjelvar IL,Ungdom Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 73kg,Robert Andre Moldestad,0,102.0,0,0,120.0,0,0,102.0,120.0,222.0,0,Breimsbygda IL,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 73kg,Agung F. B. Raden,0,92.0,0,0,120.0,0,0,92.0,120.0,212.0,0,Kvadraturen IK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 73kg,Jonas Grønstad,0,99.0,0,0,117.0,0,0,99.0,117.0,216.0,0,Spydeberg Atletene,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 81kg,Adrian Henneli,0,111.0,0,0,129.0,0,0,111.0,129.0,240.0,0,AK Bjørgvin,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 81kg,Håkon Evensen Bekkevold,0,116.0,0,0,145.0,0,0,116.0,145.0,261.0,0,Elverum AK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 81kg,Danny Duy Vo,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Grenland Atletklubb,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 81kg,Remy Aune,0,110.0,0,0,146.0,0,0,110.0,146.0,256.0,0,Hitra VK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 81kg,Vegard Vikane,0,100.0,0,0,0,0,0,100.0,0.0,0.0,0,Leangen AK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Veteran Menn M1 81kg,Ciscomar Mogueis,0,100.0,0,0,131.0,0,0,100.0,131.0,231.0,0,Oslo AK,Veteran Menn M1,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 81kg,Jonas Nord,0,100.0,0,0,130.0,0,0,100.0,130.0,230.0,0,Spydeberg Atletene,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Junior Menn 81kg,Kristen Røyseth,0,105.0,0,0,136.0,0,0,105.0,136.0,241.0,0,Tambarskjelvar IL,Junior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Veteran Menn M2 81kg,Ronny Matnisdal,0,126.0,0,0,144.0,0,0,126.0,144.0,270.0,0,Vigrestad IK,Veteran Menn M2,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 81kg,Andreas Klinkenberg,0,99.0,0,0,133.0,0,0,99.0,133.0,232.0,0,Nidelv IL,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 89kg,Eskil Andersen,0,108.0,0,0,139.0,0,0,108.0,139.0,247.0,0,Stavanger VK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 89kg,Simen Leite Tajet,0,108.0,0,0,133.0,0,0,108.0,133.0,241.0,0,Oslo AK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 89kg,Mikal Akseth,0,112.0,0,0,0,0,0,112.0,0.0,0.0,0,Hitra VK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 89kg,Bent Andre Midtbø,0,120.0,0,0,152.0,0,0,120.0,152.0,272.0,0,Breimsbygda IL,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 89kg,Mats Olsen,0,115.0,0,0,150.0,0,0,115.0,150.0,265.0,0,Tønsberg-Kam.,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 89kg,Reza Benorouz,0,126.0,0,0,151.0,0,0,126.0,151.0,277.0,0,Spydeberg Atletene,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 89kg,Joel August Tobiassen,0,112.0,0,0,147.0,0,0,112.0,147.0,259.0,0,Kvadraturen IK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 96kg,Thomas Malmo,0,115.0,0,0,148.0,0,0,115.0,148.0,263.0,0,Leangen AK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 96kg,Daniel R. Erichsen,0,128.0,0,0,153.0,0,0,128.0,153.0,281.0,0,Tønsberg-Kam.,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 96kg,Roy Sømme Ommedal,0,110.0,0,0,125.0,0,0,110.0,125.0,235.0,0,Vigrestad IK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 96kg,Bjørn Olav Moe,0,0,0,0,130.0,0,0,0.0,130.0,0.0,0,Aasgård FVK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 102kg,Kim Helge Boltfjord,0,109.0,0,0,136.0,0,0,109.0,136.0,245.0,0,Vigrestad IK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 102kg,Erlend Raastad,0,111.0,0,0,156.0,0,0,111.0,156.0,267.0,0,Grenland Atletklubb,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 102kg,Oskar Emil Wavold,0,116.0,0,0,136.0,0,0,116.0,136.0,252.0,0,Nidelv IL,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Veteran Menn M1 102kg,Ørjan Hagelund,0,115.0,0,0,140.0,0,0,115.0,140.0,255.0,0,Vigrestad IK,Veteran Menn M1,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 102kg,Edvin Øygard,0,112.0,0,0,135.0,0,0,112.0,135.0,247.0,0,Breimsbygda IL,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 102kg,Hans-Robert Høgbrenna Krefting,0,105.0,0,0,136.0,0,0,105.0,136.0,241.0,0,Spydeberg Atletene,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Veteran Menn M3 102kg,Børge Aadland,0,109.0,0,0,147.0,0,0,109.0,147.0,256.0,0,AK Bjørgvin,Veteran Menn M3,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 102kg,Ole Christiansen,0,111.0,0,0,143.0,0,0,111.0,143.0,254.0,0,Grenland Atletklubb,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,female - Junior Kvinner 64kg,Celine Dorothea Opdal,0,65.0,0,0,82.0,0,0,65.0,82.0,147.0,0,Leangen AK,Junior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 64kg,Karoline Merli,0,58.0,0,0,76.0,0,0,58.0,76.0,134.0,0,Oslo AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 64kg,Astrid Sporstøl Rasmussen,0,63.0,0,0,81.0,0,0,63.0,81.0,144.0,0,Leangen AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 64kg,Sara Broe Østvold,0,64.0,0,0,78.0,0,0,64.0,78.0,142.0,0,Spydeberg Atletene,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 64kg,Maria Johnsen Tilset,0,60.0,0,0,84.0,0,0,60.0,84.0,144.0,0,Leangen AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 64kg,Frida Baade,0,64.0,0,0,81.0,0,0,64.0,81.0,145.0,0,Oslo AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 64kg,Celine Mariell Båtnes,0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,Spydeberg Atletene,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Kornelia Flo,0,56.0,0,0,86.0,0,0,56.0,86.0,142.0,0,Elverum AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Nina Humelvik Monsen,0,69.0,0,0,81.0,0,0,69.0,81.0,150.0,0,Spydeberg Atletene,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Hanna Jørstad,0,67.0,0,0,78.0,0,0,67.0,78.0,145.0,0,Spydeberg Atletene,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Karoline Aadne,0,78.0,0,0,94.0,0,0,78.0,94.0,172.0,0,Larvik AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Junior Kvinner 71kg,Emma Vittering,0,61.0,0,0,77.0,0,0,61.0,77.0,138.0,0,Tromsø AK,Junior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Ane Westerheim,0,68.0,0,0,93.0,0,0,68.0,93.0,161.0,0,Spydeberg Atletene,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Maria P.Eriksen Storteig,0,65.0,0,0,85.0,0,0,65.0,85.0,150.0,0,Aasgård FVK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Junior Kvinner 71kg,Tine Rognaldsen Pedersen,0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,Tambarskjelvar IL,Junior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Mariell Rørstabotnen,0,74.0,0,0,99.0,0,0,74.0,99.0,173.0,0,Tambarskjelvar IL,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 76kg,Tinna Ringsaker,0,84.0,0,0,105.0,0,0,84.0,105.0,189.0,0,Spydeberg Atletene,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 76kg,Lisbeth Lervik,0,70.0,0,0,85.0,0,0,70.0,85.0,155.0,0,Grenland Atletklubb,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 76kg,Linn Christina Larsen,0,68.0,0,0,81.0,0,0,68.0,81.0,149.0,0,Larvik AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 76kg,Solveig Hagelien,0,70.0,0,0,94.0,0,0,70.0,94.0,164.0,0,Gjøvik AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Junior Kvinner 76kg,Louisa Hjelmås,0,70.0,0,0,82.0,0,0,70.0,82.0,152.0,0,Gjøvik AK,Junior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 76kg,Nadine Ohla,0,68.0,0,0,85.0,0,0,68.0,85.0,153.0,0,Leangen AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Ungdom Kvinner 76kg,Lea Berle Horne,0,85.0,0,0,109.0,0,0,85.0,109.0,194.0,0,Tromsø AK,Ungdom Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Junior Kvinner 76kg,Mia Mundal,0,73.0,0,0,106.0,0,0,73.0,106.0,179.0,0,Tønsberg-Kam.,Junior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 76kg,Vilde Davidsen,0,64.0,0,0,80.0,0,0,64.0,80.0,144.0,0,Nidelv IL,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 76kg,Martine Halvorsen Sønju,0,82.0,0,0,90.0,0,0,82.0,90.0,172.0,0,Trondheim AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Veteran Kvinner K2 81kg,Ingeborg Endresen,0,62.0,0,0,78.0,0,0,62.0,78.0,140.0,0,AK Bjørgvin,Veteran Kvinner K2,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 81kg,Stine Mari Hasfjord,0,73.0,0,0,101.0,0,0,73.0,101.0,174.0,0,AK Bjørgvin,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 87kg,Anette Fredriksen Høyland,0,77.0,0,0,94.0,0,0,77.0,94.0,171.0,0,IL Kraftsport,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,male - Junior Menn 109kg,Hans Gunnar Kvadsheim,0,112.0,0,0,135.0,0,0,112.0,135.0,247.0,0,Vigrestad IK,Junior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn 109kg,Tord Gravdal,0,115.0,0,0,152.0,0,0,115.0,152.0,267.0,0,Vigrestad IK,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Junior Menn 81kg,Mats Hofstad,0,120.0,0,0,151.0,0,0,120.0,151.0,271.0,0,Trondheim AK,Junior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn +109kg,Ragnar Holme,0,150.0,0,0,185.0,0,0,150.0,185.0,335.0,0,Tambarskjelvar IL,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,male - Senior Menn +109kg,Kim Eirik Tollefsen,0,160.0,0,0,203.0,0,0,160.0,203.0,363.0,0,Tønsberg-Kam.,Senior Menn,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,85.0,0,0,102.0,0,0,85.0,102.0,187.0,0,AK Bjørgvin,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 55kg,Rebekka Tao Jacobsen,0,76.0,0,0,97.0,0,0,76.0,97.0,173.0,0,Larvik AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Junior Kvinner 64kg,Julia Jordanger Loen,0,80.0,0,0,97.0,0,0,80.0,97.0,177.0,0,Breimsbygda IL,Junior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Junior Kvinner 55kg,Ronja Lenvik,0,65.0,0,0,80.0,0,0,65.0,80.0,145.0,0,Hitra VK,Junior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 59kg,Ine Andersson,0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,Tambarskjelvar IL,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 59kg,Sol Anette Waaler,0,87.0,0,0,102.0,0,0,87.0,102.0,189.0,0,Trondheim AK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Veslemøy Kollstad,0,82.0,0,0,114.0,0,0,82.0,114.0,196.0,0,Kvadraturen IK,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 71kg,Marit Årdalsbakke,0,92.0,0,0,112.0,0,0,92.0,112.0,204.0,0,Tambarskjelvar IL,Senior Kvinner,Skienshallen
+NVF NM senior,2022-06-22,female - Senior Kvinner 87kg,Solfrid Koanda,0,111.0,0,0,145.0,0,0,111.0,145.0,256.0,0,Kvadraturen IK,Senior Kvinner,Skienshallen

@@ -1,0 +1,57 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Maderegger Juliane,24.2,8.0,0,0,10.0,0,0,8.0,10.0,18.0,9,Union SV Lochen,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Grundner Marie,28.5,5.0,0,0,7.0,0,0,5.0,7.0,12.0,8,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Greiner Nadine,23.4,7.0,0,0,8.0,0,0,7.0,8.0,15.0,8,AC ASKÖ Feldkirchen,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Mathes Marie,24.4,7.0,0,0,9.0,0,0,7.0,9.0,16.0,8,KSC Bad Häring,T,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Baumann Paul,30.1,11.0,0,0,14.0,0,0,11.0,14.0,25.0,9,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Klinger Jan,27.7,7.0,0,0,7.0,0,0,7.0,7.0,14.0,8,SK Vöest,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Heiss Leon,44.1,15.0,0,0,17.0,0,0,15.0,17.0,32.0,9,AKH Vösendorf,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Neumann Philip,22.4,8.0,0,0,10.0,0,0,8.0,10.0,18.0,9,Union Buchkirchen,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Strassmair Raphael,25.0,7.0,0,0,8.0,0,0,7.0,8.0,15.0,8,Union Buchkirchen,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Köberl Kristin,43.8,18.0,0,0,27.0,0,0,18.0,27.0,45.0,11,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Voggenberger Anna-Maria,43.9,22.0,0,0,24.0,0,0,22.0,24.0,46.0,11,Union SV Lochen,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Moule Emilie,28.6,13.0,0,0,16.0,0,0,13.0,16.0,29.0,10,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Petscher Jasmin,25.5,14.0,0,0,19.0,0,0,14.0,19.0,33.0,10,AKH Vösendorf,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Grundner Leona,45.3,16.0,0,0,19.0,0,0,16.0,19.0,35.0,10,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Maderegger Helena,32.8,14.0,0,0,16.0,0,0,14.0,16.0,30.0,11,Union SV Lochen,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Pretscherer Isabella,44.8,17.0,0,0,20.0,0,0,17.0,20.0,37.0,11,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Mathes Julia,43.1,15.0,0,0,19.0,0,0,15.0,19.0,34.0,10,KSC Bad Häring,T,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Morina Hasan,38.7,24.0,0,0,29.0,0,0,24.0,29.0,53.0,11,AKH Vösendorf,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Stoitzner Fabian,42.0,21.0,0,0,31.0,0,0,21.0,31.0,52.0,10,UAK Waldviertel,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Stöckl Josef,31.0,12.0,0,0,17.0,0,0,12.0,17.0,29.0,10,KSV Rum,T,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Kaserer Thomas,39.9,10.0,0,0,10.0,0,0,10.0,10.0,20.0,10,Union SV Lochen,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Görner Erik,36.9,12.0,0,0,17.0,0,0,12.0,17.0,29.0,10,Badener AC,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Fraberger Fabian,48.9,18.0,0,0,29.0,0,0,18.0,29.0,47.0,11,UAK Waldviertel,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Greiner Benjamin,46.2,24.0,0,0,30.0,0,0,24.0,30.0,54.0,11,AC ASKÖ Feldkirchen,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Firnkranz Noah,52.4,16.0,0,0,20.0,0,0,16.0,20.0,36.0,11,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Mayer Lukas,42.4,16.0,0,0,19.0,0,0,16.0,19.0,35.0,11,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Planitzer Johannes,49.7,17.0,0,0,19.0,0,0,17.0,19.0,36.0,10,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Weissenhofer Moritz,43.6,18.0,0,0,20.0,0,0,18.0,20.0,38.0,10,Union Buchkirchen,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Aflenzer Freija,44.3,45.0,0,0,57.0,0,0,45.0,57.0,102.0,13,HSV Langenlebarn-Kraftsport,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Stieg Sophia,42.3,37.0,0,0,47.0,0,0,37.0,47.0,84.0,13,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Pollin Ilvy Rahima,46.3,20.0,0,0,26.0,0,0,20.0,26.0,46.0,13,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Cooper Amalie,42.1,20.0,0,0,27.0,0,0,20.0,27.0,47.0,13,AK Innsbruck,T,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Harrauer Leonie,45.7,17.0,0,0,19.0,0,0,17.0,19.0,36.0,12,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -63,Tschach Charlotte,61.4,38.0,0,0,49.0,0,0,38.0,49.0,87.0,13,ATUS Bruck / Mur,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -90,Pfeilstöcker Johanna,88.1,50.0,0,0,60.0,0,0,50.0,60.0,110.0,13,ATUS Bruck / Mur,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -58,Kals Hannah,57.9,31.0,0,0,42.0,0,0,31.0,42.0,73.0,12,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -53,Sündermann Anja,49.2,18.0,0,0,23.0,0,0,18.0,23.0,41.0,12,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,female -48,Mayer Amanda,47.7,17.0,0,0,21.0,0,0,17.0,21.0,38.0,12,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Klinger Jonas,37.2,34.0,0,0,44.0,0,0,34.0,44.0,78.0,12,SK Vöest,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Jöbstl Alexander,34.3,30.0,0,0,35.0,0,0,30.0,35.0,65.0,12,AC ASKÖ Feldkirchen,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Planitzer Lukas,34.3,22.0,0,0,30.0,0,0,22.0,30.0,52.0,12,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Bodlak Sebastian,31.7,14.0,0,0,20.0,0,0,14.0,20.0,34.0,12,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Morina Erdonit,36.1,24.0,0,0,28.0,0,0,24.0,28.0,52.0,13,AKH Vösendorf,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Bocojevic Leon,30.4,12.0,0,0,14.0,0,0,12.0,14.0,26.0,12,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Modrey Luca,39.3,38.0,0,0,49.0,0,0,38.0,49.0,87.0,13,SK Vöest,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Barth Florian,50.2,43.0,0,0,55.0,0,0,43.0,55.0,98.0,13,KSV Rum,T,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Majer Paul,41.2,33.0,0,0,45.0,0,0,33.0,45.0,78.0,12,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Ritter Dominik,37.2,24.0,0,0,32.0,0,0,24.0,32.0,56.0,12,AC ASKÖ Feldkirchen,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Kainzbauer Alexander,41.9,20.0,0,0,23.0,0,0,20.0,23.0,43.0,12,SSV SportMS Tulln,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Ruff Tristan,42.2,19.0,0,0,23.0,0,0,19.0,23.0,42.0,13,ESV Wels,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -69,Pöltl Philipp,64.5,51.0,0,0,66.0,0,0,51.0,66.0,117.0,13,HSV Langenlebarn-Kraftsport,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -56,Bliem Thomas,53.9,35.0,0,0,45.0,0,0,35.0,45.0,80.0,13,AK Union Öblarn,STM,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -62,Oberparleiter Nicolas,59.2,38.0,0,0,45.0,0,0,38.0,45.0,83.0,13,AKH Vösendorf,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -69,Österbauer Michael,67.9,32.0,0,0,40.0,0,0,32.0,40.0,72.0,12,Union SV Lochen,OÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -62,Golda Robin,56.3,28.0,0,0,35.0,0,0,28.0,35.0,63.0,12,HSV Langenlebarn-Kraftsport,NÖ,no
+"OEM der Schüler, Bruck a.d.Mur",2018-04-28,male -77,Österbauer Manuel,72.8,26.0,0,0,35.0,0,0,26.0,35.0,61.0,12,Union SV Lochen,OÖ,no

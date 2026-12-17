@@ -1,0 +1,14 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 1 2023 Umeå,2023-02-04,male -73kg,Ossian NYROOS,68.0,67.0,70.0,72.0,86.0,-91.0,91.0,72.0,91.0,163.0,16,Skellefteå TK
+serie 1 2023 Umeå,2023-02-04,male -73kg,Anders PETTERSSON,70.4,60.0,65.0,-67.0,85.0,-90.0,-90.0,65.0,85.0,150.0,33,Vilhelmina TK
+serie 1 2023 Umeå,2023-02-04,male -81kg,Jakob GEHOLM,79.2,90.0,95.0,103.0,120.0,132.0,137.0,103.0,137.0,240.0,28,Garaget AK
+serie 1 2023 Umeå,2023-02-04,male -81kg,Stig VIIL,76.9,90.0,95.0,-99.0,110.0,115.0,125.0,95.0,125.0,220.0,29,Vilhelmina TK
+serie 1 2023 Umeå,2023-02-04,male -89kg,Arvid LÖFGREN,84.4,-70.0,70.0,75.0,90.0,-95.0,-95.0,75.0,90.0,165.0,29,Garaget AK
+serie 1 2023 Umeå,2023-02-04,male -96kg,Gustav HEDMAN,92.9,95.0,97.0,100.0,115.0,120.0,-125.0,100.0,120.0,220.0,28,Luleå AK
+serie 1 2023 Umeå,2023-02-04,male -96kg,Daniel MARTINSSON,93.0,90.0,96.0,-102.0,110.0,120.0,-130.0,96.0,120.0,216.0,28,Garaget AK
+serie 1 2023 Umeå,2023-02-04,male -102kg,Robin VIKNER,98.0,-120.0,120.0,130.0,-140.0,140.0,-160.0,130.0,140.0,270.0,29,Garaget AK
+serie 1 2023 Umeå,2023-02-04,female -55kg,Frida JOHANSSON,51.4,30.0,32.0,-35.0,-42.0,42.0,45.0,32.0,45.0,77.0,16,Skellefteå TK
+serie 1 2023 Umeå,2023-02-04,female -71kg,Sara CULLIGAN,70.85,62.0,-65.0,65.0,80.0,84.0,86.0,65.0,86.0,151.0,26,Garaget AK
+serie 1 2023 Umeå,2023-02-04,female -76kg,Sanna PERSSON,72.05,57.0,-60.0,61.0,75.0,-80.0,-80.0,61.0,75.0,136.0,27,Vilhelmina TK
+serie 1 2023 Umeå,2023-02-04,female -76kg,Trine MUNKVOLD LINDSET,73.4,52.0,54.0,-57.0,63.0,67.0,-70.0,54.0,67.0,121.0,43,Vilhelmina TK
+serie 1 2023 Umeå,2023-02-04,female +87kg,Sabina ANDERSSON,89.35,42.0,45.0,47.0,64.0,68.0,72.0,47.0,72.0,119.0,34,Garaget AK

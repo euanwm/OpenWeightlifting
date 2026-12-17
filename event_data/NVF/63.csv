@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Elverum AK Seriestevne,2023-01-15,female - Veteran Kvinner over 50,Hege Norman-Stormbringer,81,35,37,39,-48,50,-52,39,50,89
-Elverum AK Seriestevne,2023-01-15,female - Veteran Kvinner over 45,Satu Vänska-Westgarth,76,37,40,43,56,60,63,43,63,106
-Elverum AK Seriestevne,2023-01-15,female - Ungdom Kvinner,Frida L. Bakken,49,7,9,10,14,15,16,10,16,26
-Elverum AK Seriestevne,2023-01-15,female - Senior Kvinner,Kornelia S. Flo,71,60,65,68,81,85,90,68,90,158
-Elverum AK Seriestevne,2023-01-15,female - Ungdom Kvinner,Mie Elise Angell-Solås,45,7,8,10,15,17,18,10,18,28
-Elverum AK Seriestevne,2023-01-15,female - Ungdom Kvinner,Sara K. Olsen,55,19,20,22,28,30,32,22,32,54
-Elverum AK Seriestevne,2023-01-15,female - Senior Kvinner,Tiril H. Haget,64,30,35,38,40,45,50,38,50,88
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Elverum AK Seriestevne,2023-01-15,female - Veteran Kvinner over 50 81kg,Hege Norman-Stormbringer,0,35,37,39,-48,50,-52,39,50,89,0,Elverum AK,Veteran Kvinner over 50,CrossFit Elverum
+Elverum AK Seriestevne,2023-01-15,female - Veteran Kvinner over 45 76kg,Satu Vänska-Westgarth,0,37,40,43,56,60,63,43,63,106,0,Elverum AK,Veteran Kvinner over 45,CrossFit Elverum
+Elverum AK Seriestevne,2023-01-15,female - Ungdom Kvinner 49kg,Frida L. Bakken,0,7,9,10,14,15,16,10,16,26,0,Elverum AK,Ungdom Kvinner,CrossFit Elverum
+Elverum AK Seriestevne,2023-01-15,female - Senior Kvinner 71kg,Kornelia S. Flo,0,60,65,68,81,85,90,68,90,158,0,Elverum AK,Senior Kvinner,CrossFit Elverum
+Elverum AK Seriestevne,2023-01-15,female - Ungdom Kvinner 45kg,Mie Elise Angell-Solås,0,7,8,10,15,17,18,10,18,28,0,Elverum AK,Ungdom Kvinner,CrossFit Elverum
+Elverum AK Seriestevne,2023-01-15,female - Ungdom Kvinner 55kg,Sara K. Olsen,0,19,20,22,28,30,32,22,32,54,0,Elverum AK,Ungdom Kvinner,CrossFit Elverum
+Elverum AK Seriestevne,2023-01-15,female - Senior Kvinner 64kg,Tiril H. Haget,0,30,35,38,40,45,50,38,50,88,0,Elverum AK,Senior Kvinner,CrossFit Elverum

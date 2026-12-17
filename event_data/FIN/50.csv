@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+17-vuotiaiden EM-kilpailut,2012-08-27,female 58,Talasterä Suvi,54.82,47.0,0,0,60.0,0,0,47.0,60.0,107.0,13,PuKa,EM
+17-vuotiaiden EM-kilpailut,2012-08-27,male 69,Nykänen Jesse,67.65,95.0,0,0,115.0,0,0,95.0,115.0,210.0,16,Atomi,EM
+17-vuotiaiden EM-kilpailut,2012-08-27,male 77,Lindberg Jani,76.7,101.0,0,0,116.0,0,0,101.0,116.0,217.0,17,Atomi,EM
+17-vuotiaiden EM-kilpailut,2012-08-27,male 94,Kaikkonen Joonatan,90.55,102.0,0,0,135.0,0,0,102.0,135.0,237.0,17,PaPu,EM

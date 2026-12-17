@@ -1,0 +1,83 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Veteran SM 2026 Sandviken,2026-10-17,male 35-39år  -65kg,Casey CLAASEN,60.4,83.0,-87.0,-89.0,103.0,-109.0,-109.0,83.0,103.0,186.0,36,Stockholms AK
+Veteran SM 2026 Sandviken,2026-10-17,male 35-39år  -65kg,Martin GUSTAVSSON,60.1,58.0,-60.0,-60.0,-68.0,-68.0,-68.0,58.0,0.0,0.0,37,Ronneby AK
+Veteran SM 2026 Sandviken,2026-10-17,male 35-39år  -75kg,Nikita PETROV,71.35,95.0,-100.0,-103.0,123.0,131.0,-135.0,95.0,131.0,226.0,36,Malmö LK
+Veteran SM 2026 Sandviken,2026-10-17,male 35-39år  -75kg,Jakub JÍLEK,73.5,-73.0,73.0,76.0,-90.0,91.0,-95.0,76.0,91.0,167.0,38,Rosenlunds AF
+Veteran SM 2026 Sandviken,2026-10-17,male 35-39år  -85kg,Simon WERJEFELT THROPP,78.95,105.0,110.0,-115.0,135.0,140.0,-143.0,110.0,140.0,250.0,38,Skara AK
+Veteran SM 2026 Sandviken,2026-10-17,male 35-39år  -95kg,Kristoffer GLAAD,93.25,120.0,125.0,127.0,150.0,155.0,160.0,127.0,160.0,287.0,36,Värnamo AK
+Veteran SM 2026 Sandviken,2026-10-17,male 35-39år  -95kg,Kristian NORRBACK-PEDERSÉN,88.15,-85.0,-85.0,-85.0,105.0,110.0,-115.0,0.0,110.0,0.0,37,Sandvikens AK
+Veteran SM 2026 Sandviken,2026-10-17,male 35-39år  -110kg,Anton EKELUND,104.55,-63.0,-63.0,63.0,84.0,-89.0,-90.0,63.0,84.0,147.0,35,Rosenlunds AF
+Veteran SM 2026 Sandviken,2026-10-17,male 40-44år  -60kg,Filip ALMGREN,58.4,65.0,-70.0,-70.0,85.0,90.0,-92.0,65.0,90.0,155.0,42,Sandvikens AK
+Veteran SM 2026 Sandviken,2026-10-17,male 40-44år  -75kg,Andreas OLSEN,74.7,70.0,75.0,-80.0,95.0,-100.0,-100.0,75.0,95.0,170.0,41,Östersunds AK
+Veteran SM 2026 Sandviken,2026-10-17,male 40-44år  -85kg,Elshad ISMAILOV,76.85,90.0,95.0,-97.0,110.0,-115.0,-115.0,95.0,110.0,205.0,41,Väsby AK
+Veteran SM 2026 Sandviken,2026-10-17,male 40-44år  -85kg,Emin ISMAILOV,76.8,85.0,90.0,-92.0,105.0,110.0,-115.0,90.0,110.0,200.0,43,Väsby AK
+Veteran SM 2026 Sandviken,2026-10-17,male 40-44år  -85kg,Vitaliy GORYASHKO,83.2,60.0,-65.0,-65.0,-80.0,80.0,85.0,60.0,85.0,145.0,44,Upsala TK
+Veteran SM 2026 Sandviken,2026-10-17,male 40-44år  -95kg,Orri TÓMASSON,88.6,92.0,96.0,-100.0,112.0,-118.0,-121.0,96.0,112.0,208.0,43,Sundbybergs TK
+Veteran SM 2026 Sandviken,2026-10-17,male 40-44år  -95kg,Mikael ANDERSSON,90.45,80.0,-85.0,85.0,105.0,110.0,-116.0,85.0,110.0,195.0,44,Ronneby AK
+Veteran SM 2026 Sandviken,2026-10-17,male 40-44år  -110kg,Andreas LINDHOLM,97.45,80.0,85.0,-90.0,95.0,-100.0,-100.0,85.0,95.0,180.0,44,Sandvikens AK
+Veteran SM 2026 Sandviken,2026-10-17,male 45-49år  -75kg,Magnus SCHÖN,73.95,80.0,-83.0,84.0,100.0,-104.0,104.0,84.0,104.0,188.0,46,Kalmar AK
+Veteran SM 2026 Sandviken,2026-10-17,male 45-49år  -95kg,Benny PERSSON,86.25,88.0,92.0,97.0,121.0,125.0,128.0,97.0,128.0,225.0,49,Sörby BoIS
+Veteran SM 2026 Sandviken,2026-10-17,male 45-49år  -95kg,Adam MOHAMMADI,92.8,101.0,-106.0,106.0,122.0,-126.0,-131.0,106.0,122.0,228.0,46,Spårvägens TLK
+Veteran SM 2026 Sandviken,2026-10-17,male 45-49år  -95kg,Sipan LENNEVALD-CALLI,87.3,-85.0,-85.0,85.0,110.0,116.0,121.0,85.0,121.0,206.0,46,Rosenlunds AF
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -75kg,Anders HÖRNDAHL,72.7,70.0,-73.0,-73.0,-80.0,80.0,-83.0,70.0,80.0,150.0,53,Stockholms AK
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -75kg,Markus LEHTO,72.15,45.0,47.0,-50.0,60.0,65.0,68.0,47.0,68.0,115.0,52,Upsala TK
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -85kg,Rickard FRANSSON,84.6,88.0,-94.0,94.0,108.0,114.0,-118.0,94.0,114.0,208.0,52,TLK Lidköping
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -85kg,Lars-johan HÖGDAHL,81.85,-85.0,87.0,91.0,-100.0,100.0,-107.0,91.0,100.0,191.0,52,Bergsjö AK
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -85kg,Emil MORATH,76.95,40.0,45.0,-48.0,55.0,62.0,67.0,45.0,67.0,112.0,51,Sundsvalls AK
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -95kg,Robert KRONBERG,88.45,100.0,-102.0,-102.0,118.0,-121.0,121.0,100.0,121.0,221.0,50,Mossebergs AK
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -95kg,Mariusz DZIARKOWSKI,94.75,-80.0,82.0,-85.0,100.0,-105.0,105.0,82.0,105.0,187.0,51,TK Södertälje Lyftarna
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -95kg,Andreas SCHNEIDER WIRÉN,91.0,85.0,-88.0,-88.0,95.0,-100.0,-100.0,85.0,95.0,180.0,49,Stockholms AK
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  -110kg,Tobias WIKLUND,97.0,90.0,-100.0,-100.0,114.0,120.0,127.0,90.0,127.0,217.0,53,Sundsvalls AK
+Veteran SM 2026 Sandviken,2026-10-17,male 50-54år  +110kg,Mikael GOOD,111.05,62.0,67.0,72.0,82.0,85.0,88.0,72.0,88.0,160.0,54,Värnamo AK
+Veteran SM 2026 Sandviken,2026-10-17,male 55-59år  -75kg,Mats WESTLING,70.65,65.0,68.0,75.0,85.0,-89.0,93.0,75.0,93.0,168.0,59,Bergsjö AK
+Veteran SM 2026 Sandviken,2026-10-17,male 55-59år  -85kg,Lars BERGLUND,83.75,60.0,67.0,-75.0,80.0,85.0,-90.0,67.0,85.0,152.0,55,Sandvikens AK
+Veteran SM 2026 Sandviken,2026-10-17,male 55-59år  -85kg,Jörgen THELIN,80.95,54.0,56.0,58.0,-69.0,-69.0,-69.0,58.0,0.0,0.0,57,Värnamo AK
+Veteran SM 2026 Sandviken,2026-10-17,male 55-59år  -95kg,Karl ASP,88.2,58.0,-60.0,-62.0,-80.0,80.0,-85.0,58.0,80.0,138.0,55,Rosenlunds AF
+Veteran SM 2026 Sandviken,2026-10-17,male 60-64år  -85kg,Björn NILSSON,80.3,54.0,58.0,-61.0,70.0,74.0,78.0,58.0,78.0,136.0,60,Väsby AK
+Veteran SM 2026 Sandviken,2026-10-17,male 60-64år  -95kg,Klas ÅBERG,94.25,70.0,-75.0,-76.0,90.0,-98.0,-98.0,70.0,90.0,160.0,64,Sandvikens AK
+Veteran SM 2026 Sandviken,2026-10-17,male 60-64år  -95kg,Axel BALKE,93.5,53.0,-56.0,56.0,63.0,67.0,-71.0,56.0,67.0,123.0,64,TK Södertälje Lyftarna
+Veteran SM 2026 Sandviken,2026-10-17,male 65-69år  -85kg,Toni JOHANSSON,76.0,70.0,75.0,-78.0,90.0,93.0,-96.0,75.0,93.0,168.0,66,Vallentuna TK
+Veteran SM 2026 Sandviken,2026-10-17,male 65-69år  -85kg,Hannu VIRKKUNEN,83.7,65.0,-70.0,-73.0,85.0,90.0,-94.0,65.0,90.0,155.0,68,Sandvikens AK
+Veteran SM 2026 Sandviken,2026-10-17,male 70-74år  -70kg,Ove ÅSBERG,65.2,58.0,62.0,-65.0,70.0,-75.0,-75.0,62.0,70.0,132.0,71,Luleå AK
+Veteran SM 2026 Sandviken,2026-10-17,male 70-74år  -75kg,Peter WAHLGREN,71.85,48.0,51.0,-53.0,65.0,-70.0,-70.0,51.0,65.0,116.0,71,Stockholms AK
+Veteran SM 2026 Sandviken,2026-10-17,male 70-74år  -85kg,Jarmo JÄRVINEN,82.0,55.0,-58.0,58.0,65.0,70.0,-75.0,58.0,70.0,128.0,73,Södertälje AK
+Veteran SM 2026 Sandviken,2026-10-17,male 75-79år  -75kg,Ronald SANDERBERG,70.45,55.0,59.0,-61.0,-70.0,-70.0,-70.0,59.0,0.0,0.0,75,Sörby BoIS
+Veteran SM 2026 Sandviken,2026-10-17,male 75-79år  -85kg,Anders MATTSON,84.95,40.0,45.0,-50.0,50.0,55.0,57.0,45.0,57.0,102.0,75,Malmö LK
+Veteran SM 2026 Sandviken,2026-10-17,male 75-79år  -85kg,Håkan ASPLUND,78.45,30.0,33.0,35.0,45.0,-48.0,48.0,35.0,48.0,83.0,79,Kiruna AIF
+Veteran SM 2026 Sandviken,2026-10-17,male 75-79år  -110kg,Svante RAGNARSSON,97.6,55.0,58.0,-60.0,-71.0,71.0,-0.0,58.0,71.0,129.0,78,Kalmar AK
+Veteran SM 2026 Sandviken,2026-10-17,male 75-79år  -110kg,Tommie LUNDSTEDT,103.0,33.0,36.0,-38.0,-45.0,47.0,50.0,36.0,50.0,86.0,78,Värnamo AK
+Veteran SM 2026 Sandviken,2026-10-17,male 80-84år  -75kg,Hans MAGNUSSON,74.95,33.0,-35.0,35.0,50.0,52.0,-53.0,35.0,52.0,87.0,81,Vallentuna TK
+Veteran SM 2026 Sandviken,2026-10-17,male 80-84år  -85kg,Per FORSLUND,81.4,38.0,40.0,41.0,45.0,48.0,-50.0,41.0,48.0,89.0,83,Väsby AK
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -57kg,Cecilia LANDGREN,55.5,66.0,69.0,-72.0,88.0,92.0,-94.0,69.0,92.0,161.0,39,Birka AK
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -69kg,Matilda MODIN,67.75,70.0,73.0,75.0,84.0,90.0,-93.0,75.0,90.0,165.0,37,Jönköpings AK
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -69kg,Margareta HAMMER,61.55,55.0,59.0,-61.0,75.0,-78.0,78.0,59.0,78.0,137.0,39,Sörby BoIS
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -69kg,Sandra ANDRIAINEN,63.15,58.0,61.0,62.0,78.0,81.0,-84.0,62.0,81.0,143.0,35,Sandvikens AK
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -69kg,Sara ELFSTRAND,66.9,54.0,-57.0,57.0,69.0,-71.0,-72.0,57.0,69.0,126.0,36,Lagrets Lyftare AK
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -77kg,Maria HJALMARSSON,71.8,59.0,63.0,67.0,78.0,81.0,-85.0,67.0,81.0,148.0,35,Ronneby AK
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -77kg,Frida VESTLUND,76.15,52.0,55.0,58.0,68.0,71.0,-75.0,58.0,71.0,129.0,38,Birka AK
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -77kg,Anna LINDESTEN,72.05,36.0,38.0,-40.0,48.0,50.0,-53.0,38.0,50.0,88.0,37,Rosenlunds AF
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -86kg,Pia ALIFE,81.7,75.0,78.0,81.0,95.0,98.0,-101.0,81.0,98.0,179.0,39,Spårvägens TLK
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  -86kg,Helena SÄLLSTRÖM,77.5,44.0,46.0,-48.0,-54.0,-54.0,54.0,46.0,54.0,100.0,39,Rosenlunds AF
+Veteran SM 2026 Sandviken,2026-10-17,female 35-39år  +86kg,Emma ENGDAHL,149.2,33.0,35.0,-37.0,44.0,47.0,-50.0,35.0,47.0,82.0,37,Väsby AK
+Veteran SM 2026 Sandviken,2026-10-17,female 40-44år  -53kg,Helena FALKENSTRÖM,51.1,29.0,31.0,33.0,43.0,46.0,-48.0,33.0,46.0,79.0,42,Mockfjärds AK
+Veteran SM 2026 Sandviken,2026-10-17,female 40-44år  -69kg,Helena PLÜSS,61.3,67.0,71.0,73.0,84.0,88.0,90.0,73.0,90.0,163.0,43,Vallentuna TK
+Veteran SM 2026 Sandviken,2026-10-17,female 40-44år  -69kg,Charlotte JERNBOM,65.75,70.0,73.0,76.0,89.0,93.0,-98.0,76.0,93.0,169.0,41,Skara AK
+Veteran SM 2026 Sandviken,2026-10-17,female 40-44år  -69kg,Dajana BÖRJESSON,62.7,58.0,-61.0,61.0,72.0,74.0,76.0,61.0,76.0,137.0,41,Sörby BoIS
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  -53kg,Jenny RUNDGREN,52.95,48.0,-50.0,51.0,64.0,67.0,-70.0,51.0,67.0,118.0,49,Spårvägens TLK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  -57kg,Elin JUNSJÖ BJÄRKSTEDT,55.75,48.0,51.0,-53.0,58.0,-61.0,61.0,51.0,61.0,112.0,49,Lagrets Lyftare AK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  -61kg,Cecilia ALDOR,60.6,52.0,55.0,58.0,75.0,78.0,80.0,58.0,80.0,138.0,45,Mockfjärds AK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  -61kg,Sara EKSTRÖM,59.55,30.0,33.0,36.0,40.0,45.0,50.0,36.0,50.0,86.0,46,Södertälje AK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  -69kg,Mia TAKEI,62.6,40.0,43.0,45.0,53.0,57.0,60.0,45.0,60.0,105.0,48,Vallentuna TK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  -69kg,Nadezda ERSHOVA,62.85,42.0,44.0,-46.0,55.0,58.0,60.0,44.0,60.0,104.0,47,Sundbybergs TK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  -69kg,Anna MARAND,68.8,45.0,-47.0,47.0,55.0,58.0,60.0,47.0,60.0,107.0,46,Sundbybergs TK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  -77kg,Lena BLOMQVIST,77.0,52.0,56.0,-60.0,67.0,-70.0,71.0,56.0,71.0,127.0,46,Norrköpings AK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  +86kg,Josefin BRANDER-VALTERSSON,87.55,-62.0,62.0,68.0,-82.0,82.0,-88.0,68.0,82.0,150.0,48,Härryda KK
+Veteran SM 2026 Sandviken,2026-10-17,female 45-49år  +86kg,Sabina SCHILLER,97.95,40.0,45.0,50.0,70.0,-75.0,-75.0,50.0,70.0,120.0,44,Väsby AK
+Veteran SM 2026 Sandviken,2026-10-17,female 50-54år  -57kg,Petra WESTRING,54.35,30.0,33.0,35.0,40.0,43.0,46.0,35.0,46.0,81.0,53,Mockfjärds AK
+Veteran SM 2026 Sandviken,2026-10-17,female 50-54år  -61kg,Ulrika EMEGÅRD,59.95,40.0,42.0,-45.0,52.0,54.0,-56.0,42.0,54.0,96.0,50,Birka AK
+Veteran SM 2026 Sandviken,2026-10-17,female 50-54år  -69kg,Sara LINDQVIST,67.3,-45.0,45.0,48.0,55.0,-60.0,60.0,48.0,60.0,108.0,51,Sundsvalls AK
+Veteran SM 2026 Sandviken,2026-10-17,female 55-59år  -57kg,Christina TILLMAN,56.75,41.0,43.0,-45.0,53.0,55.0,-57.0,43.0,55.0,98.0,58,Mockfjärds AK
+Veteran SM 2026 Sandviken,2026-10-17,female 60-64år  -61kg,Lena TENGSTRAND,58.9,32.0,34.0,36.0,45.0,48.0,51.0,36.0,51.0,87.0,62,Mockfjärds AK
+Veteran SM 2026 Sandviken,2026-10-17,female 60-64år  -69kg,Eva KRÖNLEIN,63.2,50.0,53.0,56.0,65.0,69.0,71.0,56.0,71.0,127.0,60,Mockfjärds AK
+Veteran SM 2026 Sandviken,2026-10-17,female 65-69år  -57kg,Cecilia MARLOW,55.3,28.0,30.0,-32.0,37.0,39.0,-41.0,30.0,39.0,69.0,66,Vallentuna TK
+Veteran SM 2026 Sandviken,2026-10-17,female 70-74år  -61kg,Karin LINDSKOG,59.3,21.0,23.0,25.0,30.0,32.0,34.0,25.0,34.0,59.0,71,Sundbybergs TK

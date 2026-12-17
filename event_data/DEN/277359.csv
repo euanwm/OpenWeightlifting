@@ -1,0 +1,109 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM senior 2026,2026-03-21,male -65kg,Thomas Vinther Nielsen,63.25,98.0,102.0,-105.0,122.0,-127.0,-133.0,102.0,122.0,224.0,20,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -71kg,Luka Tiago Jensen,65.65,90.0,94.0,98.0,110.0,114.0,-120.0,98.0,114.0,212.0,20,Alfa Omega
+DM senior 2026,2026-03-21,male -71kg,Mohammad Ali Saad Karim,69.75,-86.0,86.0,91.0,111.0,115.0,-122.0,91.0,115.0,206.0,23,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -71kg,Jesper Nordentoft Jespersen,67.65,75.0,-78.0,78.0,97.0,100.0,103.0,78.0,103.0,181.0,38,AK Jyden
+DM senior 2026,2026-03-21,male -79kg,Gustav Wang,78.05,120.0,124.0,-127.0,-157.0,157.0,-162.0,124.0,157.0,281.0,23,Sportshøjskolen
+DM senior 2026,2026-03-21,male -79kg,Tim Kring,75.75,126.0,-130.0,-130.0,150.0,154.0,-158.0,126.0,154.0,280.0,35,Alfa Omega
+DM senior 2026,2026-03-21,male -79kg,Oliver Byllemos,76.55,100.0,105.0,-110.0,127.0,132.0,136.0,105.0,136.0,241.0,22,Butchers lab
+DM senior 2026,2026-03-21,male -79kg,Jorge Nicolas Awwad Kokaly,76.65,86.0,89.0,92.0,105.0,110.0,-115.0,92.0,110.0,202.0,18,Bagsværd VK
+DM senior 2026,2026-03-21,male -88kg,Marcus Traber,87.55,115.0,120.0,125.0,148.0,153.0,158.0,125.0,158.0,283.0,24,VK Esbern Snare
+DM senior 2026,2026-03-21,male -88kg,Thomas Strøier,84.35,123.0,127.0,131.0,145.0,-150.0,151.0,131.0,151.0,282.0,29,IK 99
+DM senior 2026,2026-03-21,male -88kg,Marcus Bang,87.75,-118.0,118.0,121.0,147.0,153.0,-156.0,121.0,153.0,274.0,25,Sportshøjskolen
+DM senior 2026,2026-03-21,male -88kg,Louis Strøier,87.15,116.0,-119.0,119.0,145.0,-150.0,-156.0,119.0,145.0,264.0,31,Bagsværd VK
+DM senior 2026,2026-03-21,male -88kg,Jonathan  Becktor,87.25,-110.0,110.0,-115.0,-135.0,135.0,-143.0,110.0,135.0,245.0,33,IK 99
+DM senior 2026,2026-03-21,male -88kg,Ignacio Pregnan Johannesen,86.85,105.0,109.0,-113.0,130.0,135.0,-140.0,109.0,135.0,244.0,31,IK 99
+DM senior 2026,2026-03-21,male -88kg,Simon Yamazaki Jensen,86.65,-101.0,104.0,107.0,125.0,130.0,134.0,107.0,134.0,241.0,28,IK 99
+DM senior 2026,2026-03-21,male -88kg,Gergely Szabó,84.35,100.0,105.0,108.0,125.0,131.0,-135.0,108.0,131.0,239.0,30,AK Atlas
+DM senior 2026,2026-03-21,male -88kg,Christoffer Vind Allsø,82.35,-98.0,-100.0,100.0,-126.0,126.0,-131.0,100.0,126.0,226.0,32,Bagsværd VK
+DM senior 2026,2026-03-21,male -88kg,Valdemar Faurholt,83.45,95.0,100.0,105.0,105.0,110.0,115.0,105.0,115.0,220.0,22,Bagsværd VK
+DM senior 2026,2026-03-21,male -88kg,Jonas Koch Kragelund,84.95,97.0,100.0,-104.0,112.0,115.0,117.0,100.0,117.0,217.0,32,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -88kg,Arne Skou Pedersen,86.45,85.0,90.0,95.0,-115.0,120.0,-125.0,95.0,120.0,215.0,28,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -88kg,Alexander Kjærgaard Mogensen,86.35,85.0,-90.0,90.0,113.0,118.0,123.0,90.0,123.0,213.0,33,AK Atlas
+DM senior 2026,2026-03-21,male -94kg,Andreas Panayotis,93.55,122.0,126.0,-129.0,153.0,160.0,-0.0,126.0,160.0,286.0,26,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -94kg,Sebastian Agersø,90.95,123.0,127.0,-132.0,145.0,153.0,158.0,127.0,158.0,285.0,28,Bagsværd VK
+DM senior 2026,2026-03-21,male -94kg,Johannes Bjørn Schwerin,89.75,126.0,131.0,-135.0,147.0,153.0,-158.0,131.0,153.0,284.0,20,IK 99
+DM senior 2026,2026-03-21,male -94kg,Gustav Jørgensen,93.25,113.0,117.0,-121.0,135.0,-140.0,-143.0,117.0,135.0,252.0,28,Bagsværd VK
+DM senior 2026,2026-03-21,male -94kg,Emil Thers Gøttsche,90.25,111.0,116.0,-120.0,131.0,-137.0,-139.0,116.0,131.0,247.0,16,Alfa Omega
+DM senior 2026,2026-03-21,male -94kg,Thomas Christian Lund Jensen,90.75,102.0,106.0,110.0,-135.0,136.0,-141.0,110.0,136.0,246.0,25,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -94kg,Eldon Achara,90.85,-112.0,113.0,116.0,-122.0,122.0,127.0,116.0,127.0,243.0,31,Alfa Omega
+DM senior 2026,2026-03-21,male -94kg,Jonas Koczubal,93.15,108.0,116.0,-120.0,115.0,-120.0,120.0,116.0,120.0,236.0,25,Holstebro styrkesport
+DM senior 2026,2026-03-21,male -94kg,Benjamin Clemmensen,89.35,95.0,100.0,105.0,125.0,130.0,-133.0,105.0,130.0,235.0,26,Bagsværd VK
+DM senior 2026,2026-03-21,male -94kg,Mikkel Marryat Johansen,92.45,96.0,100.0,-104.0,125.0,131.0,-135.0,100.0,131.0,231.0,20,Bagsværd VK
+DM senior 2026,2026-03-21,male -110kg,Jacob Alexander Panayotis Diakovasilis,107.55,-135.0,135.0,-140.0,174.0,180.0,-0.0,135.0,180.0,315.0,29,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -110kg,Natthawut Buasai Mikkelsen,109.15,130.0,134.0,137.0,-170.0,-170.0,171.0,137.0,171.0,308.0,25,Bagsværd VK
+DM senior 2026,2026-03-21,male -110kg,Marcus Kjærgaard Andersen,100.85,138.0,-142.0,-142.0,163.0,168.0,-171.0,138.0,168.0,306.0,21,IK 99
+DM senior 2026,2026-03-21,male -110kg,Jon Herskind,108.85,-128.0,131.0,-136.0,165.0,-170.0,-178.0,131.0,165.0,296.0,32,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -110kg,Jeppe Egholm,100.95,115.0,119.0,123.0,145.0,150.0,155.0,123.0,155.0,278.0,22,Sportshøjskolen
+DM senior 2026,2026-03-21,male -110kg,Patrick Fonseca Ryom Gauguin,102.65,-120.0,120.0,-125.0,145.0,153.0,-160.0,120.0,153.0,273.0,25,VK Kono
+DM senior 2026,2026-03-21,male -110kg,Kristian Hans Behrenthz Frederiksen,100.15,115.0,-118.0,118.0,146.0,151.0,-155.0,118.0,151.0,269.0,33,Sportshøjskolen
+DM senior 2026,2026-03-21,male -110kg,Jacob Hansen,108.15,105.0,110.0,115.0,140.0,145.0,150.0,115.0,150.0,265.0,30,Sportshøjskolen
+DM senior 2026,2026-03-21,male -110kg,Mick Thimes Kristiansen,103.45,105.0,110.0,113.0,-145.0,145.0,-150.0,113.0,145.0,258.0,35,Sportshøjskolen
+DM senior 2026,2026-03-21,male -110kg,Martin Murmann Voldby,97.35,111.0,116.0,120.0,125.0,130.0,-141.0,120.0,130.0,250.0,24,Bagsværd VK
+DM senior 2026,2026-03-21,male -110kg,Mads Skytte Thomasen,100.25,102.0,106.0,110.0,133.0,-140.0,140.0,110.0,140.0,250.0,32,VK Kono
+DM senior 2026,2026-03-21,male -110kg,Andreas Giessing Nielsen,105.15,103.0,107.0,111.0,131.0,135.0,-140.0,111.0,135.0,246.0,24,Århus Atlet Klub
+DM senior 2026,2026-03-21,male -110kg,Elias Nørby Svane,100.65,115.0,-118.0,-120.0,-130.0,130.0,-140.0,115.0,130.0,245.0,29,Sportshøjskolen
+DM senior 2026,2026-03-21,male -110kg,Gustav Bendix Beiter,109.25,104.0,108.0,110.0,130.0,135.0,-140.0,110.0,135.0,245.0,23,IK 99
+DM senior 2026,2026-03-21,male -110kg,Eigil Norton,99.85,-107.0,107.0,-112.0,-124.0,128.0,-132.0,107.0,128.0,235.0,24,AK Gotha
+DM senior 2026,2026-03-21,male -110kg,Sylvester Torp,102.65,-105.0,-105.0,105.0,-142.0,-142.0,-142.0,105.0,0.0,0.0,24,Alfa Omega
+DM senior 2026,2026-03-21,male -110kg,Carl Kornum,96.95,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,23,Bagsværd VK
+DM senior 2026,2026-03-21,male +110kg,Daniel Christensen,150.05,110.0,115.0,120.0,-155.0,159.0,-0.0,120.0,159.0,279.0,35,VK Heden
+DM senior 2026,2026-03-21,male +110kg,Asger Søderberg,122.35,116.0,121.0,124.0,145.0,151.0,-158.0,124.0,151.0,275.0,27,Bagsværd VK
+DM senior 2026,2026-03-21,male +110kg,Tobias Palmer Christensen,112.25,-105.0,108.0,-115.0,140.0,-141.0,-150.0,108.0,140.0,248.0,26,Ålholm IF
+DM senior 2026,2026-03-21,male +110kg,Nicklas Jensen Jakobsen,118.95,108.0,112.0,-116.0,122.0,128.0,135.0,112.0,135.0,247.0,24,Ålholm IF
+DM senior 2026,2026-03-21,male +110kg,Anders Laursen Rindom,114.65,118.0,-122.0,123.0,-135.0,-136.0,-138.0,123.0,0.0,0.0,29,Århus Atlet Klub
+DM senior 2026,2026-03-21,female -48kg,Ida Marie Bjørnstrup,46.45,-48.0,48.0,52.0,55.0,61.0,64.0,52.0,64.0,116.0,14,Ålholm IF
+DM senior 2026,2026-03-21,female -53kg,Diana Brogaard,52.65,65.0,70.0,-72.0,-85.0,85.0,-90.0,70.0,85.0,155.0,30,Sportshøjskolen
+DM senior 2026,2026-03-21,female -53kg,Alberte Saugmann Schmidt,50.35,52.0,-55.0,-55.0,-70.0,-70.0,70.0,52.0,70.0,122.0,16,AK Viking
+DM senior 2026,2026-03-21,female -53kg,Hadia Soria,52.15,45.0,-48.0,-48.0,60.0,-64.0,64.0,45.0,64.0,109.0,41,Bagsværd VK
+DM senior 2026,2026-03-21,female -58kg,Etna Jøker Dohn,57.75,65.0,68.0,-71.0,88.0,91.0,-93.0,68.0,91.0,159.0,24,Sportshøjskolen
+DM senior 2026,2026-03-21,female -58kg,Matilde Rasborg,54.45,65.0,68.0,70.0,88.0,-90.0,-90.0,70.0,88.0,158.0,21,Ålholm IF
+DM senior 2026,2026-03-21,female -58kg,Line Burmølle Knudsen,57.45,-68.0,-70.0,70.0,88.0,-91.0,-91.0,70.0,88.0,158.0,29,Holstebro styrkesport
+DM senior 2026,2026-03-21,female -58kg,Blanka Eva Simon,56.75,60.0,-64.0,-65.0,-79.0,81.0,-85.0,60.0,81.0,141.0,28,Århus Atlet Klub
+DM senior 2026,2026-03-21,female -58kg,Sine Ho Shun Olsen,56.65,-59.0,59.0,-63.0,77.0,80.0,-83.0,59.0,80.0,139.0,29,Århus Atlet Klub
+DM senior 2026,2026-03-21,female -58kg,Maya Bjørnvik,57.15,-57.0,57.0,-60.0,74.0,78.0,-82.0,57.0,78.0,135.0,23,Bagsværd VK
+DM senior 2026,2026-03-21,female -58kg,Herborg Eyðundóttir Justinussen,57.25,58.0,-61.0,-62.0,-70.0,70.0,-73.0,58.0,70.0,128.0,20,AK Atlas
+DM senior 2026,2026-03-21,female -58kg,Susan Pourzal,55.65,55.0,-58.0,-58.0,70.0,-74.0,-77.0,55.0,70.0,125.0,25,Århus Atlet Klub
+DM senior 2026,2026-03-21,female -58kg,Simone von Linstow,55.85,-54.0,54.0,-58.0,70.0,-74.0,-74.0,54.0,70.0,124.0,32,IK 99
+DM senior 2026,2026-03-21,female -63kg,Helena Isabell Zoffmann Rønnebæk,61.75,78.0,80.0,83.0,98.0,101.0,106.0,83.0,106.0,189.0,29,IK 99
+DM senior 2026,2026-03-21,female -63kg,Ida Caroline Mørck,62.55,75.0,-79.0,-79.0,95.0,-99.0,-99.0,75.0,95.0,170.0,19,Bagsværd VK
+DM senior 2026,2026-03-21,female -63kg,Thorkatala Fridriksdottir,61.05,69.0,71.0,73.0,90.0,93.0,96.0,73.0,96.0,169.0,21,Århus Atlet Klub
+DM senior 2026,2026-03-21,female -63kg,Signe Ravnholt Gram,61.55,66.0,69.0,-72.0,84.0,87.0,-89.0,69.0,87.0,156.0,25,Sportshøjskolen
+DM senior 2026,2026-03-21,female -63kg,Trisha Eliasson,62.35,63.0,67.0,-70.0,82.0,-86.0,86.0,67.0,86.0,153.0,24,Bagsværd VK
+DM senior 2026,2026-03-21,female -63kg,Mie Lyborg,60.45,65.0,-67.0,67.0,78.0,-80.0,-80.0,67.0,78.0,145.0,33,Alfa Omega
+DM senior 2026,2026-03-21,female -63kg,Siff Wibling,60.15,71.0,-74.0,74.0,-88.0,-88.0,-88.0,74.0,0.0,0.0,22,AK Viking
+DM senior 2026,2026-03-21,female -69kg,Julie Kissow,68.05,85.0,87.0,89.0,104.0,107.0,-111.0,89.0,107.0,196.0,31,Alfa Omega
+DM senior 2026,2026-03-21,female -69kg,Sabrina Raahauge,68.15,84.0,-87.0,87.0,-104.0,104.0,-110.0,87.0,104.0,191.0,35,IK 99
+DM senior 2026,2026-03-21,female -69kg,Emily lykke Nielsen,66.25,79.0,82.0,84.0,98.0,-101.0,-101.0,84.0,98.0,182.0,18,AK Viking
+DM senior 2026,2026-03-21,female -69kg,Andrea Rún Þorvaldsdóttir,67.85,75.0,80.0,85.0,90.0,95.0,-100.0,85.0,95.0,180.0,26,Spartan Mentality Vægtløftning
+DM senior 2026,2026-03-21,female -69kg,Maibrit Reynheim Petersen,67.05,70.0,75.0,79.0,92.0,96.0,99.0,79.0,99.0,178.0,29,AK Atlas
+DM senior 2026,2026-03-21,female -69kg,Leyla Muratov,65.45,78.0,81.0,-83.0,90.0,-93.0,-95.0,81.0,90.0,171.0,17,Ålholm IF
+DM senior 2026,2026-03-21,female -69kg,Katrine Duga Jensen,67.35,70.0,75.0,78.0,85.0,88.0,-93.0,78.0,88.0,166.0,26,VK Heden
+DM senior 2026,2026-03-21,female -69kg,Pernille Birch,66.55,70.0,73.0,76.0,88.0,-91.0,-91.0,76.0,88.0,164.0,32,AK Thor
+DM senior 2026,2026-03-21,female -69kg,Victoria Meulengracht,68.95,70.0,73.0,-76.0,86.0,-90.0,-90.0,73.0,86.0,159.0,26,Butchers lab
+DM senior 2026,2026-03-21,female -69kg,Jessie Sarah Larsen,67.05,66.0,68.0,70.0,84.0,86.0,88.0,70.0,88.0,158.0,27,Ålholm IF
+DM senior 2026,2026-03-21,female -69kg,Sigga Bay-Valdan,66.95,68.0,-71.0,-71.0,85.0,89.0,-92.0,68.0,89.0,157.0,25,AK Atlas
+DM senior 2026,2026-03-21,female -69kg,Pernille Ladefoged Pedersen,65.15,64.0,68.0,71.0,84.0,-88.0,-89.0,71.0,84.0,155.0,32,Århus Crossfit Vægtløftning
+DM senior 2026,2026-03-21,female -69kg,Ida Lodal,67.75,65.0,68.0,-71.0,80.0,83.0,-86.0,68.0,83.0,151.0,21,Ålholm IF
+DM senior 2026,2026-03-21,female -69kg,Michelle Stenbakken,66.15,-60.0,60.0,63.0,75.0,79.0,-82.0,63.0,79.0,142.0,23,Sportshøjskolen
+DM senior 2026,2026-03-21,female -69kg,Arey Rakel Guðnadóttir,64.95,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,24,Sportshøjskolen
+DM senior 2026,2026-03-21,female -77kg,Laura Vest Tolstrup,76.75,-91.0,91.0,-96.0,116.0,119.0,-123.0,91.0,119.0,210.0,28,Århus Atlet Klub
+DM senior 2026,2026-03-21,female -77kg,Caroline Gernsøe,75.85,84.0,-88.0,90.0,105.0,110.0,-117.0,90.0,110.0,200.0,26,Bagsværd VK
+DM senior 2026,2026-03-21,female -77kg,Freja Stenbakken,73.95,83.0,-87.0,89.0,102.0,106.0,109.0,89.0,109.0,198.0,19,AK Jyden
+DM senior 2026,2026-03-21,female -77kg,Karla Nygaard,76.75,-82.0,82.0,88.0,104.0,-108.0,-111.0,88.0,104.0,192.0,21,Århus Atlet Klub
+DM senior 2026,2026-03-21,female -77kg,Freja Duelund Gravsen,72.85,78.0,-80.0,-81.0,-94.0,94.0,-99.0,78.0,94.0,172.0,27,Alfa Omega
+DM senior 2026,2026-03-21,female -77kg,Simone Sørensen,76.45,68.0,-72.0,72.0,86.0,90.0,-93.0,72.0,90.0,162.0,26,Bagsværd VK
+DM senior 2026,2026-03-21,female -77kg,Frederikke Bjerg,74.85,68.0,-71.0,72.0,-85.0,-86.0,87.0,72.0,87.0,159.0,27,AK Atlas
+DM senior 2026,2026-03-21,female -77kg,Caroline Rinfeldt,72.95,69.0,72.0,75.0,-93.0,-96.0,-96.0,75.0,0.0,0.0,29,IK 99
+DM senior 2026,2026-03-21,female -86kg,Anne Sofie Vejsgaard Jensen,85.85,103.0,107.0,110.0,115.0,-120.0,-120.0,110.0,115.0,225.0,27,Hobro SVF
+DM senior 2026,2026-03-21,female -86kg,Astrid Tind Petersen,78.95,84.0,88.0,92.0,101.0,106.0,111.0,92.0,111.0,203.0,31,IK 99
+DM senior 2026,2026-03-21,female -86kg,Vibe Stendell Bøgedal,77.25,78.0,-82.0,-83.0,95.0,97.0,100.0,78.0,100.0,178.0,21,AK Atlas
+DM senior 2026,2026-03-21,female -86kg,Johanne Østerlund Jørgensen,82.05,76.0,80.0,82.0,90.0,94.0,-96.0,82.0,94.0,176.0,28,Ålholm IF
+DM senior 2026,2026-03-21,female -86kg,Gry Hasselbalch Jørgensen,83.25,-73.0,73.0,76.0,84.0,-87.0,-89.0,76.0,84.0,160.0,21,Sportshøjskolen
+DM senior 2026,2026-03-21,female -86kg,Sørine Blinkenberg Rossing,81.75,63.0,66.0,-68.0,83.0,86.0,90.0,66.0,90.0,156.0,29,Bagsværd VK
+DM senior 2026,2026-03-21,female -86kg,Anne Jorsal,77.95,65.0,-69.0,70.0,80.0,84.0,-88.0,70.0,84.0,154.0,31,IK 99
+DM senior 2026,2026-03-21,female +86kg,Aurelia Rebekka Pedersen,137.15,-97.0,97.0,-106.0,120.0,125.0,-130.0,97.0,125.0,222.0,22,AK Atlas
+DM senior 2026,2026-03-21,female +86kg,Nanna Nibe Boldt,94.55,85.0,-89.0,89.0,105.0,-109.0,111.0,89.0,111.0,200.0,26,Sportshøjskolen
+DM senior 2026,2026-03-21,female +86kg,Anna Rusbjerg,89.95,76.0,79.0,-82.0,93.0,96.0,-100.0,79.0,96.0,175.0,26,AK Atlas
+DM senior 2026,2026-03-21,female +86kg,Louisa Simonsen,90.95,76.0,-80.0,-80.0,97.0,-100.0,-100.0,76.0,97.0,173.0,44,AK Jyden
+DM senior 2026,2026-03-21,female +86kg,Mathilde Bjørnskov Reifenstein Olesen,94.45,62.0,65.0,-68.0,-80.0,80.0,-86.0,65.0,80.0,145.0,23,VK Heden

@@ -1,0 +1,45 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg Cup 2010,2010-10-02,male,Maciej Makinia,89.0,-145.0,145.0,150.0,175.0,180.0,-185.0,150.0,180.0,330.0,34,AK Atlas
+Aalborg Cup 2010,2010-10-02,male,Marc Wihlborg,81.7,107.0,112.0,-116.0,135.0,142.0,146.0,112.0,146.0,258.0,41,Andre
+Aalborg Cup 2010,2010-10-02,male,Lars Bojsen,101.4,120.0,125.0,130.0,140.0,146.0,151.0,130.0,151.0,281.0,22,VK 49
+Aalborg Cup 2010,2010-10-02,male,Anders Andersson,112.6,120.0,125.0,-128.0,145.0,153.0,158.0,125.0,158.0,283.0,37,Klippans AK
+Aalborg Cup 2010,2010-10-02,male,Jacob Heiner Søndergaard,57.4,70.0,75.0,81.0,100.0,105.0,-110.0,81.0,105.0,186.0,25,VK Kono
+Aalborg Cup 2010,2010-10-02,male,Stefan Petersen,81.7,95.0,100.0,-103.0,125.0,-130.0,130.0,100.0,130.0,230.0,18,HG Vægtløftning/Styrkeløft
+Aalborg Cup 2010,2010-10-02,male,Joen Funder,82.6,93.0,98.0,101.0,120.0,125.0,130.0,101.0,130.0,231.0,22,Ålholm IF
+Aalborg Cup 2010,2010-10-02,male,Uffe Vilhelmsen,83.2,-95.0,95.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,36,VK 49
+Aalborg Cup 2010,2010-10-02,male,Kris Suckow-Breum,68.6,80.0,85.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,15,AK Atlas
+Aalborg Cup 2010,2010-10-02,male,Daniel Thesner,100.2,95.0,102.0,106.0,128.0,132.0,-135.0,106.0,132.0,238.0,27,Klippans AK
+Aalborg Cup 2010,2010-10-02,male,Nikolaj Vincentzen,88.0,90.0,95.0,100.0,111.0,116.0,120.0,100.0,120.0,220.0,20,Ålholm IF
+Aalborg Cup 2010,2010-10-02,male,Hans Bagge,96.4,-105.0,105.0,-111.0,120.0,-0.0,-0.0,105.0,120.0,225.0,16,Ålholm IF
+Aalborg Cup 2010,2010-10-02,male,Kasper Mikkelsen,75.7,77.0,82.0,86.0,95.0,102.0,110.0,86.0,110.0,196.0,16,AK Atlas
+Aalborg Cup 2010,2010-10-02,male,Per Bay Petersen,64.9,76.0,-79.0,-79.0,95.0,98.0,101.0,76.0,101.0,177.0,31,AK Jyden
+Aalborg Cup 2010,2010-10-02,male,Mark Lund Olesen,66.9,70.0,76.0,-81.0,90.0,96.0,101.0,76.0,101.0,177.0,19,VK 49
+Aalborg Cup 2010,2010-10-02,male,Dennis Pedersen,72.5,-73.0,73.0,78.0,95.0,101.0,105.0,78.0,105.0,183.0,16,AK Atlas
+Aalborg Cup 2010,2010-10-02,male,Björn Inge Svarvarsson,83.9,80.0,83.0,-85.0,107.0,111.0,113.0,83.0,113.0,196.0,22,AK Jyden
+Aalborg Cup 2010,2010-10-02,male,Daniel Dokkedal,83.4,-85.0,85.0,-94.0,100.0,110.0,-0.0,85.0,110.0,195.0,35,VK 49
+Aalborg Cup 2010,2010-10-02,male,Preben Krebs,101.2,80.0,85.0,87.0,110.0,115.0,-0.0,87.0,115.0,202.0,59,AK Jyden
+Aalborg Cup 2010,2010-10-02,male,Omed Alam,38.2,40.0,44.0,46.0,50.0,54.0,55.0,46.0,55.0,101.0,11,Ålholm IF
+Aalborg Cup 2010,2010-10-02,male,Nikolaj Lindbjerg,83.0,66.0,72.0,-75.0,95.0,-101.0,-102.0,72.0,95.0,167.0,19,AK Heros
+Aalborg Cup 2010,2010-10-02,male,Mads Thøgersø,81.4,65.0,-72.0,-72.0,94.0,99.0,-103.0,65.0,99.0,164.0,26,AK Atlas
+Aalborg Cup 2010,2010-10-02,male,Malte Morten Dau,58.0,-50.0,50.0,55.0,65.0,70.0,74.0,55.0,74.0,129.0,15,AK Viking
+Aalborg Cup 2010,2010-10-02,male,Mathias Fosbo,78.1,65.0,69.0,-73.0,75.0,80.0,83.0,69.0,83.0,152.0,17,IK 99
+Aalborg Cup 2010,2010-10-02,male,Christian Madsen,66.9,55.0,-60.0,-63.0,75.0,80.0,81.0,55.0,81.0,136.0,16,VK Kono
+Aalborg Cup 2010,2010-10-02,male,Per Bomholt,79.5,-65.0,65.0,-70.0,-85.0,-85.0,85.0,65.0,85.0,150.0,28,AK Heros
+Aalborg Cup 2010,2010-10-02,male,Rasmus Nissen,59.9,45.0,-50.0,50.0,70.0,73.0,75.0,50.0,75.0,125.0,21,AK Jyden
+Aalborg Cup 2010,2010-10-02,male,David Havmand,71.5,52.0,56.0,59.0,73.0,77.0,81.0,59.0,81.0,140.0,26,AK Gotha
+Aalborg Cup 2010,2010-10-02,male,Lasse Elster Skovgaard,90.9,62.0,65.0,68.0,81.0,-85.0,85.0,68.0,85.0,153.0,14,Ålholm IF
+Aalborg Cup 2010,2010-10-02,male,Oliver Nissen,54.5,45.0,48.0,50.0,57.0,60.0,62.0,50.0,62.0,112.0,14,Ålholm IF
+Aalborg Cup 2010,2010-10-02,male,Rune Eisig,68.2,55.0,59.0,-61.0,68.0,-74.0,-74.0,59.0,68.0,127.0,14,AK Viking
+Aalborg Cup 2010,2010-10-02,male,Martin Skaksen Jacobsen,68.7,-50.0,50.0,52.0,65.0,70.0,-73.0,52.0,70.0,122.0,23,AK Jyden
+Aalborg Cup 2010,2010-10-02,male,Martin Andersen,34.5,26.0,-28.0,28.0,35.0,38.0,-40.0,28.0,38.0,66.0,12,Ålholm IF
+Aalborg Cup 2010,2010-10-02,male,Mikkel Hallund Christensen,39.9,-25.0,25.0,-27.0,30.0,33.0,35.0,25.0,35.0,60.0,10,AK Jyden
+Aalborg Cup 2010,2010-10-02,male,Thor Jensen,59.0,23.0,24.0,-27.0,30.0,33.0,35.0,24.0,35.0,59.0,10,AK Jyden
+Aalborg Cup 2010,2010-10-02,male,Magnus Pedersen,54.9,15.0,18.0,20.0,22.0,25.0,27.0,20.0,27.0,47.0,10,AK Jyden
+Aalborg Cup 2010,2010-10-02,male,Mikkel Andersen,93.1,135.0,140.0,-143.0,-170.0,-170.0,-170.0,140.0,0.0,0.0,21,AK Viking
+Aalborg Cup 2010,2010-10-02,female,Laura Hammelstrup,56.6,60.0,-63.0,63.0,70.0,75.0,-79.0,63.0,75.0,138.0,20,AK Atlas
+Aalborg Cup 2010,2010-10-02,female,Lise Mogensen,78.6,51.0,-54.0,55.0,62.0,65.0,67.0,55.0,67.0,122.0,28,IK 99
+Aalborg Cup 2010,2010-10-02,female,Zabrina Møller Petersen,52.1,38.0,40.0,42.0,48.0,51.0,-55.0,42.0,51.0,93.0,17,AK Atlas
+Aalborg Cup 2010,2010-10-02,female,Maja Møller,69.4,45.0,50.0,-54.0,55.0,60.0,-63.0,50.0,60.0,110.0,21,AK Atlas
+Aalborg Cup 2010,2010-10-02,female,Mette Louise Nielsen,74.0,-43.0,43.0,-47.0,55.0,-58.0,-58.0,43.0,55.0,98.0,18,HG Vægtløftning/Styrkeløft
+Aalborg Cup 2010,2010-10-02,female,Mona Al-Haj,62.5,-35.0,35.0,37.0,45.0,50.0,52.0,37.0,52.0,89.0,31,VK Herkules
+Aalborg Cup 2010,2010-10-02,female,Sarah Hammelstrup,57.8,58.0,-61.0,61.0,-70.0,-70.0,-74.0,61.0,0.0,0.0,20,AK Atlas

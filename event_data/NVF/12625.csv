@@ -1,10 +1,19 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner,Ingrid Skag Skjefstad,49,47,-49,-49,60,64,-67,47,64,111
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner,Emine Tefre Grønnevik,49,46,48,-50,62,-65,-66,48,62,110
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner,Heidi Nævdal,61,57,60,-62,66,70,-73,60,70,130
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,69,67,70,72,85,88,90,72,90,162
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner,Lilje Kristine M. Røyseth,69,48,-51,51,60,64,67,51,67,118
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Senior Kvinner,Kaia Arnøy Høyheim,86,62,-64,-65,70,73,-76,62,73,135
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 40,Alicia Hanson,999,36,38,40,54,57,59,40,59,99
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 45,Ingeborg Endresen,999,60,64,67,80,-85,-85,67,80,147
-AK Bjørgvin Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 60,Margit Skjervheim,86,-43,-45,45,53,55,57,45,57,102
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 49kg,Ingrid Skag Skjefstad,0,47,-49,-49,60,64,-67,47,64,111,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,46,48,-50,62,-65,-66,48,62,110,0,Tambarskjelvar IL,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 61kg,Heidi Nævdal,0,57,60,-62,66,70,-73,60,70,130,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 69kg,Sandra Viktoria N. Amundsen,0,67,70,72,85,88,90,72,90,162,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 69kg,Lilje Kristine M. Røyseth,0,48,-51,51,60,64,67,51,67,118,0,Tambarskjelvar IL,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Senior Kvinner 86kg,Kaia Arnøy Høyheim,0,62,-64,-65,70,73,-76,62,73,135,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 40 +86kg,Alicia Hanson,0,36,38,40,54,57,59,40,59,99,0,Tambarskjelvar IL,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 45 +86kg,Ingeborg Endresen,0,60,64,67,80,-85,-85,67,80,147,0,AK Bjørgvin,Veteran Kvinner over 45,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 60 86kg,Margit Skjervheim,0,-43,-45,45,53,55,57,45,57,102,0,AK Bjørgvin,Veteran Kvinner over 60,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Ungdom Menn 65kg,Matias Søgnebotnen Herstad,0,53,56,-58,67,70,-72,56,70,126,0,Tambarskjelvar IL,Ungdom Menn,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Ungdom Menn 70kg,Andreas Kvame,0,75,-80,-80,93,97,100,75,100,175,0,Tambarskjelvar IL,Ungdom Menn,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Ungdom Menn 85kg,Anton Rivera,0,53,56,59,63,67,-70,59,67,126,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Ungdom Menn 85kg,Lyder Slagstad Aamot,0,77,81,84,100,-105,105,84,105,189,0,Tambarskjelvar IL,Ungdom Menn,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Junior Menn 70kg,Erik Orasmäe,0,75,80,83,90,95,-99,83,95,178,0,Tambarskjelvar IL,Junior Menn,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Junior Menn 85kg,Brede Tengel Lesto,0,83,86,89,110,114,116,89,116,205,0,Tambarskjelvar IL,Junior Menn,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Junior Menn 85kg,Olai Slagstad Aamot,0,95,100,102,120,125,130,102,130,232,0,Tambarskjelvar IL,Junior Menn,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Junior Menn 110kg,Jakub Karol Kudyba,0,100,105,-108,120,-125,0,105,120,225,0,Tambarskjelvar IL,Junior Menn,Bergenshallen
+AK Bjørgvin Regionsmesterskap,2026-10-17,male - Ungdom Menn 65kg,Sigurd Kvame,0,48,50,52,-58,58,61,52,61,113,0,Tambarskjelvar IL,Ungdom Menn,Bergenshallen

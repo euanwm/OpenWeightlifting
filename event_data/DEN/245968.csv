@@ -1,0 +1,42 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Roswa cup 2016,2016-09-17,male,Omed Alam,74.3,101.0,106.0,112.0,130.0,135.0,-142.0,112.0,135.0,247.0,17,Ålholm IF
+Roswa cup 2016,2016-09-17,male,Anders Holm Meiltoft,83.5,110.0,115.0,120.0,130.0,137.0,-145.0,120.0,137.0,257.0,24,Sportshøjskolen
+Roswa cup 2016,2016-09-17,male,Thomas Holdersen,86.1,105.0,110.0,-113.0,126.0,131.0,-135.0,110.0,131.0,241.0,22,Århus Atlet Klub
+Roswa cup 2016,2016-09-17,male,Magnus Brandt,93.5,100.0,105.0,110.0,126.0,131.0,136.0,110.0,136.0,246.0,19,AK Atlas
+Roswa cup 2016,2016-09-17,male,Sebastian Robert Skærlund,83.7,97.0,102.0,-105.0,125.0,131.0,-135.0,102.0,131.0,233.0,21,VK Heden
+Roswa cup 2016,2016-09-17,male,Ole Lykke Thomsen,93.1,100.0,105.0,109.0,125.0,132.0,-138.0,109.0,132.0,241.0,19,Bagsværd VK
+Roswa cup 2016,2016-09-17,male,Stefan Hovaldt,98.5,-105.0,107.0,111.0,125.0,129.0,132.0,111.0,132.0,243.0,24,AK Jyden
+Roswa cup 2016,2016-09-17,male,Mathias Constantin Lindhardt,101.3,110.0,115.0,-119.0,125.0,-130.0,-130.0,115.0,125.0,240.0,22,Århus Atlet Klub
+Roswa cup 2016,2016-09-17,male,Oskar Toldam Schneider,74.1,85.0,90.0,-95.0,110.0,115.0,-120.0,90.0,115.0,205.0,18,Roskilde AK
+Roswa cup 2016,2016-09-17,male,Jonas Smidt,81.3,90.0,-95.0,96.0,110.0,117.0,-120.0,96.0,117.0,213.0,22,Ringsted IF
+Roswa cup 2016,2016-09-17,male,Kristian Hans Behrenthz Frederiksen,92.2,95.0,-100.0,100.0,120.0,-125.0,125.0,100.0,125.0,225.0,23,AK Jyden
+Roswa cup 2016,2016-09-17,male,Christian Madsen,84.6,-93.0,93.0,-100.0,-120.0,120.0,-0.0,93.0,120.0,213.0,22,Århus Atlet Klub
+Roswa cup 2016,2016-09-17,male,Kim Huynh,101.3,-100.0,100.0,104.0,-125.0,-125.0,125.0,104.0,125.0,229.0,33,AK Jyden
+Roswa cup 2016,2016-09-17,male,Elias Meskouk Mathiesen,158.4,100.0,108.0,-115.0,140.0,-150.0,-150.0,108.0,140.0,248.0,26,Bagsværd VK
+Roswa cup 2016,2016-09-17,male,Per Plauborg,77.9,-80.0,83.0,-92.0,102.0,-108.0,-111.0,83.0,102.0,185.0,32,VK Heden
+Roswa cup 2016,2016-09-17,male,Torsten Lauritsen,95.8,-70.0,70.0,75.0,100.0,105.0,110.0,75.0,110.0,185.0,32,Ringsted IF
+Roswa cup 2016,2016-09-17,male,Martin Aksel Jensen,116.0,75.0,-80.0,-82.0,95.0,100.0,106.0,75.0,106.0,181.0,30,Århus Atlet Klub
+Roswa cup 2016,2016-09-17,male,Mathias Kleinsøe,118.6,75.0,-80.0,-80.0,96.0,101.0,-107.0,75.0,101.0,176.0,20,Århus Atlet Klub
+Roswa cup 2016,2016-09-17,male,Christian Tofte,82.0,50.0,55.0,60.0,55.0,60.0,65.0,60.0,65.0,125.0,22,Bagsværd VK
+Roswa cup 2016,2016-09-17,male,Rasmus Gregersen,60.4,40.0,45.0,46.0,45.0,51.0,55.0,46.0,55.0,101.0,15,Ringsted IF
+Roswa cup 2016,2016-09-17,male,Marcus Mørkedal,85.3,30.0,35.0,-40.0,35.0,40.0,45.0,35.0,45.0,80.0,14,Ringsted IF
+Roswa cup 2016,2016-09-17,male,Lewis Metcalfe,86.9,-70.0,-74.0,-74.0,-92.0,92.0,95.0,0.0,95.0,0.0,26,AK Atlas
+Roswa cup 2016,2016-09-17,female,Amanda Manfeld Groves,64.7,74.0,77.0,80.0,84.0,87.0,90.0,80.0,90.0,170.0,25,Bagsværd VK
+Roswa cup 2016,2016-09-17,female,Katrine Bruhn,55.3,65.0,68.0,-70.0,80.0,-84.0,-85.0,68.0,80.0,148.0,24,AK Atlas
+Roswa cup 2016,2016-09-17,female,Sandra Høgfeldt Jensen,58.0,64.0,-67.0,67.0,80.0,83.0,-85.0,67.0,83.0,150.0,22,AK Atlas
+Roswa cup 2016,2016-09-17,female,Louise Vennekilde,89.7,75.0,80.0,-83.0,95.0,-100.0,-103.0,80.0,95.0,175.0,30,AK Atlas
+Roswa cup 2016,2016-09-17,female,Charlotte Balle,52.4,53.0,56.0,-58.0,68.0,-73.0,73.0,56.0,73.0,129.0,24,AK Jyden
+Roswa cup 2016,2016-09-17,female,Mette Fasmila Pedersen,71.6,62.0,66.0,70.0,73.0,77.0,81.0,70.0,81.0,151.0,23,Bagsværd VK
+Roswa cup 2016,2016-09-17,female,Mathilde Aagaard,94.3,64.0,67.0,-70.0,85.0,-90.0,92.0,67.0,92.0,159.0,19,AK Atlas
+Roswa cup 2016,2016-09-17,female,Nanna Lønstrup Vigild,66.1,55.0,-60.0,-60.0,75.0,80.0,-85.0,55.0,80.0,135.0,21,Napoleon Complex Barbell Club
+Roswa cup 2016,2016-09-17,female,Tasha Mac Brayd,66.3,52.0,56.0,62.0,-62.0,62.0,67.0,62.0,67.0,129.0,23,VK Heden
+Roswa cup 2016,2016-09-17,female,Pernille Sølund Wahlgren,68.9,55.0,-59.0,-60.0,68.0,72.0,75.0,55.0,75.0,130.0,26,Løfteriet Vægtløftning
+Roswa cup 2016,2016-09-17,female,Lærke Sofie Glamann,72.3,53.0,56.0,58.0,63.0,66.0,-68.0,58.0,66.0,124.0,27,AK Jyden
+Roswa cup 2016,2016-09-17,female,Elisa Kofod Mogensen,66.5,45.0,47.0,50.0,63.0,-66.0,67.0,50.0,67.0,117.0,30,VK Heden
+Roswa cup 2016,2016-09-17,female,Anna Grudinina,65.8,45.0,48.0,51.0,62.0,65.0,-68.0,51.0,65.0,116.0,27,VK Heden
+Roswa cup 2016,2016-09-17,female,Regitze Madsen,73.9,53.0,-56.0,-56.0,68.0,-72.0,-75.0,53.0,68.0,121.0,22,AK Jyden
+Roswa cup 2016,2016-09-17,female,Charlotte L. Rasmussen,62.0,38.0,-42.0,42.0,55.0,58.0,-60.0,42.0,58.0,100.0,24,AK Atlas
+Roswa cup 2016,2016-09-17,female,Maria Sparrevath,84.4,40.0,43.0,-47.0,57.0,62.0,-65.0,43.0,62.0,105.0,36,Århus Atlet Klub
+Roswa cup 2016,2016-09-17,female,Caroline Gernsøe,66.4,38.0,40.0,42.0,-48.0,48.0,51.0,42.0,51.0,93.0,17,Bagsværd VK
+Roswa cup 2016,2016-09-17,female,Signe Løgstrup Nordahl Jensen,69.2,-40.0,42.0,-45.0,45.0,50.0,-54.0,42.0,50.0,92.0,26,Århus Atlet Klub
+Roswa cup 2016,2016-09-17,female,Maddalena Tovazzi,73.1,47.0,-50.0,-51.0,-58.0,-58.0,-60.0,47.0,0.0,0.0,28,Napoleon Complex Barbell Club

@@ -1,8 +1,42 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 40,Andreas Nordmo Skauen,96,75,78,81,95,100,-104,81,100,181
-Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 70,Johan Thonerud,96,45,0,0,45,50,55,45,55,100
-Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 55,Lars-Thomas Grønlien,96,72,77,80,92,-97,-100,80,92,172
-Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 65,Pål Andersen,102,45,50,-52,55,60,-62,50,60,110
-Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 45,Robert Grønland,81,74,77,-80,96,102,110,77,110,187
-Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 50,Roy Arne Bysveen,67,45,48,50,62,65,67,50,67,117
-Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn,Steinar A. Aas,999,86,90,92,116,120,123,92,123,215
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 45 81kg,Robert Grønland,0,74,77,-80,96,102,110,77,110,187,0,Elverum AK,Veteran Menn over 45,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 40 96kg,Andreas Nordmo Skauen,0,75,78,81,95,100,-104,81,100,181,0,Oslo AK,Veteran Menn over 40,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 55 96kg,Lars-Thomas Grønlien,0,72,77,80,92,-97,-100,80,92,172,0,Oslo AK,Veteran Menn over 55,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn +109kg,Steinar A. Aas,0,86,90,92,116,120,123,92,123,215,0,T&IL National,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 70 96kg,Johan Thonerud,0,45,0,0,45,50,55,45,55,100,0,Spydeberg Atletene,Veteran Menn over 70,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,45,48,50,62,65,67,50,67,117,0,T&IL National,Veteran Menn over 50,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Veteran Menn over 65 102kg,Pål Andersen,0,45,50,-52,55,60,-62,50,60,110,0,Oslo AK,Veteran Menn over 65,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 35 59kg,Kine Krøs,0,52,55,58,72,75,78,58,78,136,0,Spydeberg Atletene,Veteran Kvinner over 35,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 45 71kg,Hege E. Grønland,0,35,-37,-37,42,46,50,35,50,85,0,Elverum AK,Veteran Kvinner over 45,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 35 76kg,Melissa Schanche,0,81,84,-86,100,-104,104,84,104,188,0,Spydeberg Atletene,Veteran Kvinner over 35,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 81kg,Mille Østli Dekke,0,43,-46,46,55,60,-65,46,60,106,0,Spydeberg Atletene,Ungdom Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Junior Kvinner +87kg,Maria-Isabel Velasquez Lie,0,35,40,45,50,55,60,45,60,105,0,Spydeberg Atletene,Junior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 71kg,Arwen Olea D. Ravneng,0,-30,30,-31,35,38,40,30,40,70,0,T&IL National,Ungdom Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 40 76kg,Linda Espenes,0,-70,70,79,85,-92,92,79,92,171,0,Spydeberg Atletene,Veteran Kvinner over 40,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 35 64kg,Anette Tømmerholen,0,45,48,51,65,68,72,51,72,123,0,Spydeberg Atletene,Veteran Kvinner over 35,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Junior Kvinner 71kg,Linn Kempinger,0,43,46,-50,58,-62,65,46,65,111,0,Spydeberg Atletene,Junior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 64kg,Julie Erdal Dingstad,0,50,54,56,68,72,-75,56,72,128,0,Spydeberg Atletene,Ungdom Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 40 +87kg,Annett Thøgersen,0,40,43,45,56,60,-62,45,60,105,0,Christiania AK,Veteran Kvinner over 40,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Junior Kvinner 59kg,Hanna Maroofi,0,64,68,70,79,84,87,70,87,157,0,Christiania AK,Junior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 55kg,Luna Wangberg Møgster,0,20,22,24,28,31,-33,24,31,55,0,T&IL National,Ungdom Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn +109kg,Jørgen Kjellevand,0,125,130,-135,155,163,168,130,168,298,0,Spydeberg Atletene,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn 109kg,Mikael Kristiansen,0,86,89,92,105,109,-112,92,109,201,0,Spydeberg Atletene,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn 109kg,Tom-Erik Lysenstøen,0,80,86,-90,100,-108,108,86,108,194,0,Spydeberg Atletene,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Ungdom Menn 67kg,Jørgen Bysveen,0,64,67,70,79,83,86,70,86,156,0,T&IL National,Ungdom Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn 96kg,Julius Ellertsson,0,114,118,-122,147,-152,152,118,152,270,0,IL Kraftsport,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn 67kg,Son Lam Phan,0,65,69,-75,85,90,92,69,92,161,0,Christiania AK,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Ungdom Menn 49kg,Darian D. Amundsen,0,17,19,-21,28,30,32,19,32,51,0,T&IL National,Ungdom Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn 96kg,Øystein Bekkavik Pettersen,0,94,100,-104,126,130,134,100,134,234,0,Christiania AK,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn 96kg,Emil André Sætran,0,70,74,-78,88,-91,-91,74,88,162,0,Christiania AK,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Ungdom Menn 61kg,Marius Karagiannis,0,-55,55,60,66,70,75,60,75,135,0,T&IL National,Ungdom Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Senior Menn 102kg,Daryll John-Charles,0,110,120,125,140,147,152,125,152,277,0,Spydeberg Atletene,Senior Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,male - Ungdom Menn 81kg,John Martin Torres Eriksen,0,-39,39,42,47,51,55,42,55,97,0,T&IL National,Ungdom Menn,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner +87kg,Maren Matsson,0,67,-70,-70,85,90,-93,67,90,157,0,Spydeberg Atletene,Senior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner 87kg,Eva Kristin Erikson,0,67,69,-71,85,-88,-88,69,85,154,0,Spydeberg Atletene,Senior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner 64kg,Ragnhild Haug Lillegård,0,67,-70,70,-87,88,92,70,92,162,0,Oslo AK,Senior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner 71kg,Ina-Kristin Aasvang,0,63,66,-70,83,-86,87,66,87,153,0,Christiania AK,Senior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner 59kg,Serine Pedersen,0,62,65,-67,80,83,85,65,85,150,0,Oslo AK,Senior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner 71kg,Frida Baade,0,-64,64,-67,-82,82,-86,64,82,146,0,Oslo AK,Senior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner 81kg,Victoria Wille Waage,0,65,-68,-68,86,88,-92,65,88,153,0,Oslo AK,Senior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner 76kg,Melissa Evja,0,-53,53,-57,65,70,-75,53,70,123,0,Christiania AK,Senior Kvinner,Pumphouse Oslo
+Christiania AK Regionsmesterskap,2024-10-13,female - Senior Kvinner 59kg,Andrine Teigland,0,-59,59,-62,70,-73,75,59,75,134,0,Oslo AK,Senior Kvinner,Pumphouse Oslo

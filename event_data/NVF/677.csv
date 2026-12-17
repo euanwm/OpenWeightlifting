@@ -1,9 +1,42 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner,Ida Regine Thorstensen,71,62,66,70,72,-76,0,70,72,142
-Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner,Kaja Elisabeth Nilsen,55,27,29,-31,40,42,44,29,44,73
-Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner,Lovisa Hansen Dadadottir,87,34,36,38,50,53,-55,38,53,91
-Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner,Maria Sødal,71,37,39,42,57,-61,61,42,61,103
-Nidelv IL Regionsmesterskap,2024-06-08,female - Junior Kvinner,Marte A. Walseth,81,57,60,-63,67,70,72,60,72,132
-Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner,Natasha-Anne Robson Moe,81,35,38,-40,45,48,51,38,51,89
-Nidelv IL Regionsmesterskap,2024-06-08,female - Junior Kvinner,Ronja Lenvik,59,68,70,72,83,86,88,72,88,160
-Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner,Sol Anette Waaler,59,82,-84,-84,-103,103,106,82,106,188
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 71kg,Ida Regine Thorstensen,0,62,66,70,72,-76,0,70,72,142,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 55kg,Kaja Elisabeth Nilsen,0,27,29,-31,40,42,44,29,44,73,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 87kg,Lovisa Hansen Dadadottir,0,34,36,38,50,53,-55,38,53,91,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 71kg,Maria Sødal,0,37,39,42,57,-61,61,42,61,103,0,Trondheim AK,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Junior Kvinner 81kg,Marte A. Walseth,0,57,60,-63,67,70,72,60,72,132,0,Nidelv IL,Junior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 81kg,Natasha-Anne Robson Moe,0,35,38,-40,45,48,51,38,51,89,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Junior Kvinner 59kg,Ronja Lenvik,0,68,70,72,83,86,88,72,88,160,0,Hitra VK,Junior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 59kg,Sol Anette Waaler,0,82,-84,-84,-103,103,106,82,106,188,0,Trondheim AK,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 40kg,Anine Sofie Fritz Almås,0,18,-19,19,19,20,21,19,21,40,0,Nidelv IL,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 67kg,Lennart Hafsmo Vitsø,0,35,40,42,42,47,-50,42,47,89,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 45kg,Natali Siska,0,16,18,-20,25,-28,-29,18,25,43,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,39,41,43,49,52,-54,43,52,95,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 45kg,Solveig Olsen,0,-24,24,26,-29,30,33,26,33,59,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 45 81kg,Martin Hatle,0,63,66,68,73,77,-79,68,77,145,0,Hitra VK,Veteran Menn over 45,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 61kg,Alexander Stormoen Bruun,0,35,38,39,46,48,50,39,50,89,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 61kg,Hauk Gulbrandsen,0,-40,40,-45,48,50,53,40,53,93,0,Trondheim AK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 67kg,Henrik Eskerod,0,28,30,32,33,36,38,32,38,70,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 67kg,Martin Christoffer Nordgård,0,36,39,-42,48,51,53,39,53,92,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 61kg,Theo Svankild Darell,0,-25,25,27,30,33,-35,27,33,60,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 61kg,Viktor Steiro,0,23,24,27,30,-34,-34,27,30,57,0,Trondheim AK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 49kg,Casper Moe-Akselsen,0,13,-15,15,18,20,21,15,21,36,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 55kg,Emil Røvik,0,30,33,35,37,40,-45,35,40,75,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 55kg,Kevin Moe-Akselsen,0,-17,17,-19,22,24,-25,17,24,41,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 49kg,Steffen Svebak Mastad,0,15,18,20,20,23,25,20,25,45,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,65,70,-75,85,91,-95,70,91,161,0,Hitra VK,Veteran Menn over 45,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Senior Menn 67kg,Kim Aleksander Kværnø,0,87,91,-94,110,115,119,91,119,210,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Senior Menn 102kg,Sigurd Haug Korsvoll,0,110,-115,115,150,156,-162,115,156,271,0,Trondheim AK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 50 89kg,Steinar Wedø,0,50,55,-60,65,-70,-70,55,65,120,0,Hitra VK,Veteran Menn over 50,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Senior Menn 89kg,Vegard Vikane,0,100,103,106,115,118,121,106,121,227,0,Leangen AK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 45 89kg,Øyvind Berg,0,65,71,75,85,90,95,75,95,170,0,Leangen AK,Veteran Menn over 45,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Senior Menn 81kg,Elijah Nhat Hoang,0,85,90,93,115,120,-122,93,120,213,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 40 81kg,Jakob Ciljan Skjelbred,0,71,76,80,87,92,100,80,100,180,0,Leangen AK,Veteran Menn over 40,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Senior Menn 81kg,Marius Haranes,0,95,-100,101,-120,120,-125,101,120,221,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Senior Menn 102kg,Mikal Akseth,0,110,-115,115,140,145,-150,115,145,260,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Junior Menn 73kg,Rasmus Heggvik Aune,0,75,80,85,100,108,112,85,112,197,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Senior Menn 89kg,Remy Heggvik Aune,0,100,105,110,135,140,145,110,145,255,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 67kg,Tomack Sand,0,77,81,-85,108,112,115,81,115,196,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Junior Menn 81kg,Henrik F. Kjeldsberg,0,60,64,-67,70,74,76,64,76,140,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 81kg,Rene A. Rand Djupå,0,72,76,78,90,95,100,78,100,178,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Junior Menn 81kg,Ruben Vikhals Bjerkan,0,90,-94,94,110,116,120,94,120,214,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 55kg,Roland Siska,0,54,57,-59,70,-74,74,57,74,131,0,Hitra VK,Ungdom Menn,Tempebanen
