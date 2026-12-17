@@ -1,5 +1,5 @@
 event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
-Øst senior mesterskaber,2016-11-05,male -77kg,Nicolas Bahamondes,75.6,80.0,8455.0,90.0,100.0,105.0,110.0,8455.0,110.0,8565.0,21,IK 99
+Øst senior mesterskaber,2016-11-05,male -77kg,Nicolas Bahamondes,75.6,80.0,85.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,21,IK 99
 Øst senior mesterskaber,2016-11-05,male -77kg,Lasse Andersen,72.5,68.0,72.0,-78.0,95.0,100.0,105.0,72.0,105.0,177.0,32,AK Viking
 Øst senior mesterskaber,2016-11-05,male -77kg,Dion Wibling,76.4,65.0,68.0,70.0,85.0,88.0,90.0,70.0,90.0,160.0,18,AK Viking
 Øst senior mesterskaber,2016-11-05,male -85kg,Anton Falch Rønager,83.9,95.0,100.0,105.0,115.0,120.0,124.0,105.0,124.0,229.0,25,Napoleon Complex Barbell Club
@@ -44,4 +44,4 @@ event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,
 Øst senior mesterskaber,2016-11-05,female +75kg,Louise Vennekilde,91.2,-75.0,77.0,-83.0,98.0,-105.0,-105.0,77.0,98.0,175.0,30,AK Atlas
 Øst senior mesterskaber,2016-11-05,female +75kg,Anette Maria Christensen,89.2,70.0,74.0,77.0,88.0,-94.0,-94.0,77.0,88.0,165.0,32,Bagsværd VK
 Øst senior mesterskaber,2016-11-05,female +75kg,Nicole Kaare Frømming,77.5,58.0,61.0,-63.0,68.0,72.0,75.0,61.0,75.0,136.0,27,IK 99
-Øst senior mesterskaber,2016-11-05,female +75kg,Dianna Christensen,80.7,52.0,55.0,58.0,70.0,773.0,76.0,58.0,773.0,831.0,31,AK Viking
+Øst senior mesterskaber,2016-11-05,female +75kg,Dianna Christensen,80.7,52.0,55.0,58.0,70.0,73.0,76.0,58.0,76.0,134.0,31,AK Viking
