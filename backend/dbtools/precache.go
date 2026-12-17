@@ -9,7 +9,7 @@ import (
 // I mean, you could literally pre-cache the whole fucking thing but as we all know from the previous sentence...I'm lazy.
 func PreCacheQuery() (permutation []structs.LeaderboardPayload) {
 	sortBy := []string{"total", "sinclair"}
-	federation := []string{"allfeds", "UK", "US", "NVF", "AUS", "FFH", "IWF", "IRE", "OTHER", "CH"}
+	federation := []string{"allfeds", "UK", "US", "NVF", "AUS", "FFH", "IWF", "IRE", "OTHER", "CH", "SWE", "DEN", "ISL", "KOR", "FIN", "HUN", "EST", "AUT", "TUR", "UZB", "SRB", "EWF"}
 	weightClass := []string{"MALL", "FALL", "MFALL"}
 	yearDates := [][2]string{
 		{enum.ZeroDate, enum.MaxDate},

@@ -192,7 +192,7 @@ func Test_getFedDirs(t *testing.T) {
 		name        string
 		wantFedDirs []string
 	}{
-		{name: "FedDirs", wantFedDirs: []string{"AUS", "CH", "FFH", "IRE", "IWF", "NVF", "OTHER", "UK", "US"}},
+		{name: "FedDirs", wantFedDirs: []string{"AUS", "AUT", "CH", "DEN", "EST", "EWF", "FFH", "FIN", "HUN", "IRE", "ISL", "IWF", "KOR", "NVF", "OTHER", "SRB", "SWE", "TUR", "UK", "US", "UZB"}},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -243,4 +243,20 @@ func Test_CreateSingleEvent(t *testing.T) {
 			}
 		}
 	})
+}
+
+func TestRulesChecker_PassesRules(t *testing.T) {
+	rules := LoadRules()
+	lift := func(bodyweight float64) *structs.Lift {
+		return &structs.Lift{Bodyweight: structs.NewFixedFloat(bodyweight), Total: structs.NewFixedFloat(200)}
+	}
+	if !rules.PassesRules(lift(0)) {
+		t.Error("bodyweight 0 (not published) should pass")
+	}
+	if rules.PassesRules(lift(10)) {
+		t.Error("bodyweight under the minimum should fail")
+	}
+	if !rules.PassesRules(lift(81)) {
+		t.Error("a normal bodyweight should pass")
+	}
 }

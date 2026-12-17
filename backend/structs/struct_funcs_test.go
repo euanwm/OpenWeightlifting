@@ -56,6 +56,18 @@ func TestLift_WithinWeightClass(t *testing.T) {
 	}
 }
 
+func TestLift_WithinWeightClass_UnknownBodyweight(t *testing.T) {
+	unknown := Lift{Bodyweight: NewFixedFloat(0)}
+	all := WeightClass{Gender: enum.Male, Upper: NewFixedFloat(enum.MaximumBodyweight), Lower: NewFixedFloat(0)}
+	lightest := WeightClass{Gender: enum.Male, Upper: NewFixedFloat(60), Lower: NewFixedFloat(0)}
+	if !unknown.WithinWeightClass(enum.Male, all) {
+		t.Error("bodyweight 0 should be on the all-weights board")
+	}
+	if unknown.WithinWeightClass(enum.Male, lightest) {
+		t.Error("bodyweight 0 should not be on the lightest class board")
+	}
+}
+
 func TestLift_WithinYear(t *testing.T) {
 	sampleLift := Lift{
 		Event: &Event{Date: "2020-01-01"},
