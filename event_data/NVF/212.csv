@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2023-04-23,female - Ungdom Kvinner,Ariela Giertsen Lind,45,15,17,19,18,21,24,19,24,43
-Trondheim AK Seriestevne,2023-04-23,male - Senior Menn,Ivan Haugvaldstad,81,65,68,70,85,90,95,70,95,165
-Trondheim AK Seriestevne,2023-04-23,female - Senior Kvinner,Johanna Ritter,76,51,53,55,66,68,70,55,70,125
-Trondheim AK Seriestevne,2023-04-23,female - Veteran Kvinner over 45,Gøril Kristiansen,76,20,25,30,30,35,40,30,40,70
-Trondheim AK Seriestevne,2023-04-23,female - Veteran Kvinner over 35,Susanne Eide,71,33,35,-37,47,50,52,35,52,87
-Trondheim AK Seriestevne,2023-04-23,female - Veteran Kvinner over 40,Cathrine Vassbotn,71,25,28,-32,35,40,-45,28,40,68
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2023-04-23,female - Ungdom Kvinner 45kg,Ariela Giertsen Lind,0,15,17,19,18,21,24,19,24,43,0,Trondheim AK,Ungdom Kvinner,Bodø
+Trondheim AK Seriestevne,2023-04-23,female - Senior Kvinner 76kg,Johanna Ritter,0,51,53,55,66,68,70,55,70,125,0,Trondheim AK,Senior Kvinner,Bodø
+Trondheim AK Seriestevne,2023-04-23,female - Veteran Kvinner over 45 76kg,Gøril Kristiansen,0,20,25,30,30,35,40,30,40,70,0,Trondheim AK,Veteran Kvinner over 45,Bodø
+Trondheim AK Seriestevne,2023-04-23,female - Veteran Kvinner over 35 71kg,Susanne Eide,0,33,35,-37,47,50,52,35,52,87,0,Trondheim AK,Veteran Kvinner over 35,Bodø
+Trondheim AK Seriestevne,2023-04-23,female - Veteran Kvinner over 40 71kg,Cathrine Vassbotn,0,25,28,-32,35,40,-45,28,40,68,0,Trondheim AK,Veteran Kvinner over 40,Bodø
+Trondheim AK Seriestevne,2023-04-23,male - Senior Menn 81kg,Ivan Haugvaldstad,0,65,68,70,85,90,95,70,95,165,0,Trondheim AK,Senior Menn,Bodø

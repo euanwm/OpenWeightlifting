@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-BFC - Championnats d'Europe - Batumi (geo) - M 110,2026-04-25,SEN Men 110,FERRE Benjamin,108.59,160.0,164.0,-166.0,208.0,-212.0,-212.0,164.0,208.0,372.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,nation,region,level
+BFC - Championnats d'Europe - Batumi (geo) - M 110,2026-04-25,SEN Men 110,FERRE Benjamin,108.59,160.0,164.0,-166.0,208.0,-212.0,-212.0,164.0,208.0,372.0,26,CLUB HALTEROPHILE LUXOVIEN,FR,BOURGOGNE-FRANCHE-COMTE,NAT

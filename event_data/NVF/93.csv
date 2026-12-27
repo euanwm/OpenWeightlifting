@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2024-10-18,female - Ungdom Kvinner,Eline Høien,64,53,-56,56,64,66,69,56,69,125
-AK Bjørgvin Seriestevne,2024-10-18,female - Ungdom Kvinner,Karoline Kroken,81,60,-63,63,80,84,-88,63,84,147
-AK Bjørgvin Seriestevne,2024-10-18,female - Ungdom Kvinner,Mariell Endestad Hellevang,71,56,-59,-60,65,70,75,56,75,131
-AK Bjørgvin Seriestevne,2024-10-18,male - Ungdom Menn,Nikolai K. Aadland,81,87,90,92,107,113,-116,92,113,205
-AK Bjørgvin Seriestevne,2024-10-18,male - Ungdom Menn,Nima Berntsen,89,95,-100,-100,-115,118,-121,95,118,213
-AK Bjørgvin Seriestevne,2024-10-18,male - Ungdom Menn,William A. Christiansen,96,75,80,0,125,128,-131,80,128,208
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2023-02-24,female - Ungdom Kvinner 64kg,Eline Høien,0,53,-56,56,64,66,69,56,69,125,0,Vigrestad IK,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-24,female - Ungdom Kvinner 81kg,Karoline Kroken,0,60,-63,63,80,84,-88,63,84,147,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-24,female - Ungdom Kvinner 71kg,Mariell Endestad Hellevang,0,56,-59,-60,65,70,75,56,75,131,0,Tambarskjelvar IL,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-24,male - Ungdom Menn 89kg,Nima Berntsen,0,95,-100,-100,-115,118,-121,95,118,213,0,Tambarskjelvar IL,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-24,male - Ungdom Menn 96kg,William A. Christiansen,0,75,80,0,125,128,-131,80,128,208,0,Larvik AK,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-02-24,male - Ungdom Menn 81kg,Nikolai K. Aadland,0,87,90,92,107,113,-116,92,113,205,0,AK Bjørgvin,Ungdom Menn,Bergenshallen

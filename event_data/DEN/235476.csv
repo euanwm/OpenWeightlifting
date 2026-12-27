@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM VETERAN 2001,2001-05-12,male,Peter Petersen,95.0,115.0,0.0,0.0,125.0,0.0,0.0,115.0,125.0,240.0,43,HG Vægtløftning/Styrkeløft
+DM VETERAN 2001,2001-05-12,male,Finn Olsen,98.0,115.0,0.0,0.0,125.0,0.0,0.0,115.0,125.0,240.0,36,AK Heros
+DM VETERAN 2001,2001-05-12,male,Benny Østerbye,85.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,42,AK Thor
+DM VETERAN 2001,2001-05-12,male,Preben Krebs,102.0,100.0,0.0,0.0,135.5,0.0,0.0,100.0,135.5,235.5,50,AK Jyden
+DM VETERAN 2001,2001-05-12,male,Faud Cehajic,100.0,105.0,0.0,0.0,125.0,0.0,0.0,105.0,125.0,230.0,41,HG Vægtløftning/Styrkeløft
+DM VETERAN 2001,2001-05-12,male,Jan Jørgensen,92.0,92.5,0.0,0.0,130.0,0.0,0.0,92.5,130.0,222.5,40,AK Atlas
+DM VETERAN 2001,2001-05-12,male,Erling Johansen,80.0,97.5,0.0,0.0,105.0,0.0,0.0,97.5,105.0,202.5,56,Bagsværd VK
+DM VETERAN 2001,2001-05-12,male,Jens Peter Larsen,97.0,102.5,0.0,0.0,117.5,0.0,0.0,102.5,117.5,220.0,35,AK Heros
+DM VETERAN 2001,2001-05-12,male,Bo Dokkedal,72.0,82.5,0.0,0.0,100.0,0.0,0.0,82.5,100.0,182.5,51,VK 49
+DM VETERAN 2001,2001-05-12,male,Lars Bromose,87.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,41,Ålholm IF
+DM VETERAN 2001,2001-05-12,male,Maqsgod Amjad Rathore,93.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,40,IK 99
+DM VETERAN 2001,2001-05-12,male,Peter Vintersborg,85.0,90.0,0.0,0.0,105.0,0.0,0.0,90.0,105.0,195.0,59,HG Vægtløftning/Styrkeløft
+DM VETERAN 2001,2001-05-12,male,Steen Krogh Noisen,82.0,82.5,0.0,0.0,102.5,0.0,0.0,82.5,102.5,185.0,46,AK Jyden
+DM VETERAN 2001,2001-05-12,male,Peter M. Wahlstrøm,84.0,75.0,0.0,0.0,107.5,0.0,0.0,75.0,107.5,182.5,53,Bagsværd VK
+DM VETERAN 2001,2001-05-12,male,Steen Sonne,88.0,80.0,0.0,0.0,102.5,0.0,0.0,80.0,102.5,182.5,38,AK Gotha
+DM VETERAN 2001,2001-05-12,male,Bjarne B. Petersen,75.0,72.5,0.0,0.0,95.0,0.0,0.0,72.5,95.0,167.5,53,Roskilde AK
+DM VETERAN 2001,2001-05-12,male,Dennis Feddersen,73.0,72.5,0.0,0.0,87.5,0.0,0.0,72.5,87.5,160.0,34,VK 49
+DM VETERAN 2001,2001-05-12,male,Preben Bejlegård Petersen,88.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,61,Roskilde AK
+DM VETERAN 2001,2001-05-12,male,Finn B. Nielsen,77.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,40,AK Dan
+DM VETERAN 2001,2001-05-12,male,Jørn Herløv Jensen,62.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,53,AK Dan
+DM VETERAN 2001,2001-05-12,male,Thomas Ramsing,110.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,36,HG Vægtløftning/Styrkeløft
+DM VETERAN 2001,2001-05-12,male,Ole Carstensen,84.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,57,VK Esbern Snare
+DM VETERAN 2001,2001-05-12,male,Erling Hansen,74.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,62,VK Esbern Snare
+DM VETERAN 2001,2001-05-12,male,John L. Carlsson,102.0,72.5,0.0,0.0,100.0,0.0,0.0,72.5,100.0,172.5,59,Bagsværd VK
+DM VETERAN 2001,2001-05-12,male,Henry Myrvang,94.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,62,VK Herkules
+DM VETERAN 2001,2001-05-12,male,Kaj Salling,76.0,70.0,0.0,0.0,75.0,0.0,0.0,70.0,75.0,145.0,58,VK Herkules
+DM VETERAN 2001,2001-05-12,male,Preben Jensen,76.0,60.0,0.0,0.0,77.5,0.0,0.0,60.0,77.5,137.5,43,VK 49
+DM VETERAN 2001,2001-05-12,male,Allan Thurø Hansen,92.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,41,VK Ares
+DM VETERAN 2001,2001-05-12,male,Roy Kerol,68.0,52.5,0.0,0.0,60.0,0.0,0.0,52.5,60.0,112.5,70,AK Jyden
+DM VETERAN 2001,2001-05-12,male,Flemming Sarup,78.0,55.0,0.0,0.0,62.5,0.0,0.0,55.0,62.5,117.5,67,AK Dan
+DM VETERAN 2001,2001-05-12,male,Kurt Corfitsen,87.0,47.5,0.0,0.0,67.5,0.0,0.0,47.5,67.5,115.0,70,AK Gotha
+DM VETERAN 2001,2001-05-12,male,Kurt Elfving,87.0,47.5,0.0,0.0,62.5,0.0,0.0,47.5,62.5,110.0,67,Ringsted IF
+DM VETERAN 2001,2001-05-12,female,Marga Jørgensen,52.0,42.5,0.0,0.0,65.0,0.0,0.0,42.5,65.0,107.5,45,Ringsted IF
+DM VETERAN 2001,2001-05-12,female,Birgitte Bundgaard,60.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,34,VK Ares
+DM VETERAN 2001,2001-05-12,female,Lene Dorit Larsen,63.0,35.0,0.0,0.0,50.0,0.0,0.0,35.0,50.0,85.0,46,Ringsted IF

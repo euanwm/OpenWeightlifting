@@ -1,0 +1,83 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM senior 2016,2016-02-26,male -62kg,Jack Xu,61.9,80.0,85.0,90.0,100.0,109.0,114.0,90.0,114.0,204.0,25,Napoleon Complex Barbell Club
+DM senior 2016,2016-02-26,male -69kg,Mathias Strøm,68.35,97.0,101.0,105.0,124.0,129.0,132.0,105.0,132.0,237.0,25,IK 99
+DM senior 2016,2016-02-26,male -69kg,Thor Dal Wellendorph,65.6,85.0,90.0,93.0,-110.0,110.0,113.0,93.0,113.0,206.0,22,AK Jyden
+DM senior 2016,2016-02-26,male -69kg,Michel Pham,66.2,75.0,-79.0,80.0,95.0,101.0,107.0,80.0,107.0,187.0,25,Århus Crossfit Vægtløftning
+DM senior 2016,2016-02-26,male -69kg,Frederik Holm Christensen,67.45,75.0,-79.0,-81.0,100.0,105.0,-108.0,75.0,105.0,180.0,21,IK 99
+DM senior 2016,2016-02-26,male -69kg,Lasse Andersen,67.5,70.0,-75.0,75.0,95.0,100.0,-106.0,75.0,100.0,175.0,32,AK Viking
+DM senior 2016,2016-02-26,male -69kg,Samuel Krogh,68.6,71.0,-76.0,76.0,93.0,96.0,-98.0,76.0,96.0,172.0,26,AK Jyden
+DM senior 2016,2016-02-26,male -69kg,Christian Wermuth,68.2,67.0,-70.0,-70.0,87.0,-90.0,-90.0,67.0,87.0,154.0,28,AK Jyden
+DM senior 2016,2016-02-26,male -77kg,Tim Kring,73.4,127.0,-132.0,-135.0,150.0,155.0,160.0,127.0,160.0,287.0,25,IK 99
+DM senior 2016,2016-02-26,male -77kg,Martin Phuc Tran,76.45,105.0,111.0,114.0,127.0,132.0,137.0,114.0,137.0,251.0,20,Sportshøjskolen
+DM senior 2016,2016-02-26,male -77kg,Ronni Bærentsen,75.25,105.0,-110.0,-110.0,133.0,-138.0,-138.0,105.0,133.0,238.0,41,AK Jyden
+DM senior 2016,2016-02-26,male -77kg,Omed Alam,71.65,103.0,110.0,-0.0,110.0,120.0,125.0,110.0,125.0,235.0,16,Ålholm IF
+DM senior 2016,2016-02-26,male -77kg,Nikolaj Hentze,76.1,79.0,84.0,-87.0,105.0,109.0,113.0,84.0,113.0,197.0,22,Bagsværd VK
+DM senior 2016,2016-02-26,male -85kg,Maciej Makinia,83.6,130.0,-140.0,-140.0,155.0,165.0,-170.0,130.0,165.0,295.0,39,AK Atlas
+DM senior 2016,2016-02-26,male -85kg,Kris Suckow-Breum,84.3,115.0,120.0,125.0,138.0,145.0,-0.0,125.0,145.0,270.0,20,AK Atlas
+DM senior 2016,2016-02-26,male -85kg,Frederik Jakobsen,82.25,100.0,106.0,108.0,130.0,-135.0,137.0,108.0,137.0,245.0,30,Århus Atlet Klub
+DM senior 2016,2016-02-26,male -85kg,Kristian Juul,82.45,-100.0,102.0,105.0,-127.0,-127.0,127.0,105.0,127.0,232.0,25,VK Kono
+DM senior 2016,2016-02-26,male -85kg,Thomas Holdersen,84.1,101.0,107.0,-109.0,118.0,123.0,-125.0,107.0,123.0,230.0,21,Århus Atlet Klub
+DM senior 2016,2016-02-26,male -85kg,Allan Flittner,84.1,90.0,95.0,-100.0,115.0,-121.0,125.0,95.0,125.0,220.0,39,HG Vægtløftning/Styrkeløft
+DM senior 2016,2016-02-26,male -85kg,Lasse Skovgård Olsen,83.3,97.0,-102.0,103.0,116.0,-121.0,-121.0,103.0,116.0,219.0,23,Sportshøjskolen
+DM senior 2016,2016-02-26,male -85kg,Kristian Hans Behrenthz Frederiksen,83.9,90.0,95.0,-98.0,-115.0,-115.0,116.0,95.0,116.0,211.0,23,AK Jyden
+DM senior 2016,2016-02-26,male -85kg,Sebastian Robert Skærlund,81.35,85.0,90.0,-95.0,115.0,120.0,-125.0,90.0,120.0,210.0,20,VK Heden
+DM senior 2016,2016-02-26,male -85kg,Bjørn Christiansen,83.0,90.0,94.0,97.0,105.0,110.0,-115.0,97.0,110.0,207.0,27,AK Jyden
+DM senior 2016,2016-02-26,male -94           kg,Simon Kastbjerg Darville,92.85,135.0,138.0,-141.0,160.0,-170.0,-170.0,138.0,160.0,298.0,22,Bagsværd VK
+DM senior 2016,2016-02-26,male -94           kg,Stefan Petersen,92.65,130.0,135.0,-138.0,155.0,160.0,-165.0,135.0,160.0,295.0,23,HG Vægtløftning/Styrkeløft
+DM senior 2016,2016-02-26,male -94           kg,Lars Bojsen,91.75,114.0,-119.0,121.0,132.0,138.0,-143.0,121.0,138.0,259.0,28,VK 49
+DM senior 2016,2016-02-26,male -94           kg,Rasmus Horslev,93.0,99.0,-104.0,104.0,130.0,-134.0,-134.0,104.0,130.0,234.0,23,Sportshøjskolen
+DM senior 2016,2016-02-26,male -94           kg,Anders Frodo Mikkelsen,92.95,96.0,100.0,-104.0,115.0,120.0,123.0,100.0,123.0,223.0,32,Århus Atlet Klub
+DM senior 2016,2016-02-26,male -94           kg,Henrik Breddam,92.95,98.0,-102.0,-102.0,-118.0,122.0,-126.0,98.0,122.0,220.0,25,Napoleon Complex Barbell Club
+DM senior 2016,2016-02-26,male -94           kg,Nicolai Engtoft Mark,88.4,100.0,-105.0,-105.0,115.0,-118.0,-121.0,100.0,115.0,215.0,27,AK Jyden
+DM senior 2016,2016-02-26,male -94           kg,Mathias Klitskov,88.1,100.0,-106.0,-106.0,110.0,114.0,-117.0,100.0,114.0,214.0,22,Sportshøjskolen
+DM senior 2016,2016-02-26,male -94           kg,Claus Skallerup,90.8,90.0,95.0,-98.0,-110.0,110.0,-116.0,95.0,110.0,205.0,25,AK Jyden
+DM senior 2016,2016-02-26,male -94           kg,Kasper Skovmann,93.0,-87.0,87.0,-91.0,-113.0,-113.0,114.0,87.0,114.0,201.0,26,IK 99
+DM senior 2016,2016-02-26,male -94           kg,Morten Salling Gudnitz,92.2,-104.0,108.0,115.0,-133.0,-139.0,-143.0,115.0,0.0,0.0,33,Ålholm IF
+DM senior 2016,2016-02-26,male -94           kg,Jeppe Nørgaard,93.45,-130.0,-130.0,-130.0,0.0,-0.0,-0.0,0.0,0.0,0.0,27,Sportshøjskolen
+DM senior 2016,2016-02-26,male -105          kg,Max Hildebrand,101.55,124.0,-136.0,-136.0,146.0,153.0,160.0,124.0,160.0,284.0,26,Sportshøjskolen
+DM senior 2016,2016-02-26,male -105          kg,Søren Larsen,95.85,-115.0,115.0,-121.0,140.0,146.0,153.0,115.0,153.0,268.0,28,Sportshøjskolen
+DM senior 2016,2016-02-26,male -105          kg,Mathias Nancke Nilsson,94.1,110.0,-115.0,-116.0,135.0,138.0,141.0,110.0,141.0,251.0,22,AK Viking
+DM senior 2016,2016-02-26,male -105          kg,Jonas Guldbæk,97.2,105.0,108.0,-111.0,-135.0,135.0,-140.0,108.0,135.0,243.0,31,AK Jyden
+DM senior 2016,2016-02-26,male -105          kg,Simon Hoeg,102.75,-95.0,95.0,100.0,-115.0,-120.0,120.0,100.0,120.0,220.0,30,AK Viking
+DM senior 2016,2016-02-26,male -105          kg,Casper Forum Zindel,96.5,-100.0,100.0,-105.0,114.0,119.0,-124.0,100.0,119.0,219.0,25,Bagsværd VK
+DM senior 2016,2016-02-26,male -105          kg,Mads Mogensen,103.75,-93.0,93.0,-97.0,115.0,120.0,-125.0,93.0,120.0,213.0,24,AK Thor
+DM senior 2016,2016-02-26,male -105          kg,David G. Nielsen,97.6,110.0,-115.0,-117.0,-133.0,-136.0,-136.0,110.0,0.0,0.0,26,AK Gotha
+DM senior 2016,2016-02-26,male +105kg,Mikkel Andersen,105.15,135.0,142.0,-147.0,170.0,175.0,180.0,142.0,180.0,322.0,27,AK Viking
+DM senior 2016,2016-02-26,male +105kg,Thomas Kronborg Larsen,109.35,125.0,130.0,-136.0,150.0,155.0,160.0,130.0,160.0,290.0,26,Sportshøjskolen
+DM senior 2016,2016-02-26,male +105kg,Mathias Constantin Lindhardt,105.15,105.0,108.0,112.0,130.0,-138.0,-138.0,112.0,130.0,242.0,21,Århus Atlet Klub
+DM senior 2016,2016-02-26,male +105kg,Stefan Hovaldt,105.3,100.0,103.0,106.0,120.0,-125.0,-125.0,106.0,120.0,226.0,24,AK Jyden
+DM senior 2016,2016-02-26,male +105kg,Lasse Bæk Krag,106.15,90.0,-100.0,-103.0,110.0,118.0,124.0,90.0,124.0,214.0,26,Århus Atlet Klub
+DM senior 2016,2016-02-26,male +105kg,Kim Huynh,107.9,97.0,-103.0,103.0,-130.0,-132.0,-132.0,103.0,0.0,0.0,33,AK Jyden
+DM senior 2016,2016-02-26,female -53           kg,Christina Trier Ejstrup,52.75,-64.0,64.0,66.0,82.0,84.0,-86.0,66.0,84.0,150.0,30,AK Viking
+DM senior 2016,2016-02-26,female -53           kg,Katrine Bruhn,52.2,60.0,63.0,-65.0,-74.0,77.0,-87.0,63.0,77.0,140.0,24,Løfteriet Vægtløftning
+DM senior 2016,2016-02-26,female -53           kg,Tina Himmelstrup Jensen,51.9,55.0,-58.0,58.0,71.0,74.0,76.0,58.0,76.0,134.0,32,IK 99
+DM senior 2016,2016-02-26,female -53           kg,Mille Celina Søgaard,53.0,50.0,53.0,55.0,68.0,72.0,-74.0,55.0,72.0,127.0,21,Bagsværd VK
+DM senior 2016,2016-02-26,female -53           kg,Charlotte Balle,52.3,52.0,56.0,-59.0,70.0,-74.0,-75.0,56.0,70.0,126.0,23,AK Jyden
+DM senior 2016,2016-02-26,female -53           kg,Rikke Jakobsen,50.2,47.0,-49.0,-51.0,55.0,58.0,-60.0,47.0,58.0,105.0,41,Ålholm IF
+DM senior 2016,2016-02-26,female -58           kg,Cecilie Claville Christiansen,57.65,64.0,68.0,69.0,79.0,82.0,86.0,69.0,86.0,155.0,24,Sportshøjskolen
+DM senior 2016,2016-02-26,female -58           kg,Sara Ellegaard,57.55,-65.0,65.0,-68.0,79.0,83.0,86.0,65.0,86.0,151.0,23,AK Jyden
+DM senior 2016,2016-02-26,female -58           kg,Roxana Baghi,57.9,60.0,-63.0,64.0,74.0,77.0,80.0,64.0,80.0,144.0,27,Napoleon Complex Barbell Club
+DM senior 2016,2016-02-26,female -58           kg,Sandra Høgfeldt Jensen,57.15,60.0,-63.0,-63.0,70.0,74.0,77.0,60.0,77.0,137.0,22,VK Kono
+DM senior 2016,2016-02-26,female -58           kg,Freja Obel Rosendahl,58.0,58.0,61.0,63.0,67.0,70.0,72.0,63.0,72.0,135.0,16,AK Viking
+DM senior 2016,2016-02-26,female -58           kg,Josefine Maria Frandsen,57.1,-53.0,53.0,56.0,-62.0,62.0,-65.0,56.0,62.0,118.0,22,IK 99
+DM senior 2016,2016-02-26,female -63           kg,Ine Andersson,61.8,74.0,-77.0,-77.0,95.0,97.0,101.0,74.0,101.0,175.0,26,Sportshøjskolen
+DM senior 2016,2016-02-26,female -63           kg,Line Holst,62.5,71.0,74.0,76.0,85.0,90.0,93.0,76.0,93.0,169.0,29,Sportshøjskolen
+DM senior 2016,2016-02-26,female -63           kg,Fie Cecilie Holmberg Hansen,60.1,-64.0,64.0,67.0,83.0,-87.0,-87.0,67.0,83.0,150.0,21,Sportshøjskolen
+DM senior 2016,2016-02-26,female -63           kg,Amanda Manfeld Groves,62.5,68.0,-71.0,-71.0,70.0,74.0,77.0,68.0,77.0,145.0,24,Napoleon Complex Barbell Club
+DM senior 2016,2016-02-26,female -63           kg,Hanna Andersen,59.5,-58.0,58.0,-61.0,68.0,-71.0,-71.0,58.0,68.0,126.0,24,AK Jyden
+DM senior 2016,2016-02-26,female -69           kg,Karina Hauge,68.6,74.0,77.0,-80.0,92.0,95.0,-98.0,77.0,95.0,172.0,27,IK 99
+DM senior 2016,2016-02-26,female -69           kg,Mette Fasmila Pedersen,68.8,68.0,71.0,-74.0,78.0,82.0,84.0,71.0,84.0,155.0,22,AK Viking
+DM senior 2016,2016-02-26,female -69           kg,Jessie Sarah Larsen,66.05,-63.0,-63.0,63.0,82.0,-85.0,-85.0,63.0,82.0,145.0,17,Ålholm IF
+DM senior 2016,2016-02-26,female -69           kg,Anne Marie Søndergaard,68.9,-65.0,67.0,-71.0,75.0,78.0,-85.0,67.0,78.0,145.0,25,Sportshøjskolen
+DM senior 2016,2016-02-26,female -69           kg,Anne Sophie Nielsen,64.6,58.0,61.0,63.0,68.0,71.0,-74.0,63.0,71.0,134.0,25,AK Jyden
+DM senior 2016,2016-02-26,female -69           kg,Rikke Koreska Andersen,68.25,-51.0,51.0,-54.0,-59.0,62.0,-64.0,51.0,62.0,113.0,24,AK Viking
+DM senior 2016,2016-02-26,female -75           kg,Line Leth Nielsen,73.15,71.0,-75.0,-75.0,90.0,95.0,-101.0,71.0,95.0,166.0,24,Sportshøjskolen
+DM senior 2016,2016-02-26,female -75           kg,Maja Thomassen,74.75,-70.0,-70.0,70.0,76.0,-79.0,-79.0,70.0,76.0,146.0,25,AK Atlas
+DM senior 2016,2016-02-26,female -75           kg,Mia Thimes,74.75,62.0,66.0,-68.0,72.0,-76.0,-78.0,66.0,72.0,138.0,24,Sportshøjskolen
+DM senior 2016,2016-02-26,female -75           kg,Regitze Madsen,74.4,52.0,-56.0,56.0,-72.0,72.0,-76.0,56.0,72.0,128.0,21,AK Jyden
+DM senior 2016,2016-02-26,female -75           kg,Lærke Sofie Glamann,73.1,50.0,-55.0,-55.0,-60.0,60.0,-65.0,50.0,60.0,110.0,26,AK Jyden
+DM senior 2016,2016-02-26,female -75           kg,Monica Mazzoli,73.75,42.0,45.0,47.0,53.0,-56.0,-58.0,47.0,53.0,100.0,24,AK Viking
+DM senior 2016,2016-02-26,female +75kg,Anette Maria Christensen,90.25,71.0,-75.0,-76.0,90.0,93.0,97.0,71.0,97.0,168.0,31,Napoleon Complex Barbell Club
+DM senior 2016,2016-02-26,female +75kg,Louise Vennekilde,90.95,68.0,72.0,77.0,87.0,-91.0,91.0,77.0,91.0,168.0,30,Løfteriet Vægtløftning
+DM senior 2016,2016-02-26,female +75kg,Shagheyegh Askani Arinfar,78.8,58.0,62.0,65.0,-80.0,80.0,87.0,65.0,87.0,152.0,24,AK Jyden
+DM senior 2016,2016-02-26,female +75kg,Anne Holm Jensen,84.5,57.0,60.0,-63.0,-70.0,70.0,73.0,60.0,73.0,133.0,23,AK Jyden

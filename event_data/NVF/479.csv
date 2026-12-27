@@ -1,4 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Klubbmesterskap,2023-12-16,female - Ungdom Kvinner,Hedda Øverli,996,62,-65,-67,-82,82,85,62,85,147
-Tromsø AK Klubbmesterskap,2023-12-16,female - Senior Kvinner,Linda Johansen,87,52,55,58,62,65,-68,58,65,123
-Tromsø AK Klubbmesterskap,2023-12-16,female - Veteran Kvinner over 50,Siv Vittring,71,30,32,-34,-40,42,44,32,44,76
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Klubbmesterskap,2023-12-16,female - Ungdom Kvinner +81kg,Hedda Øverli,0,62,-65,-67,-82,82,85,62,85,147,0,Tromsø AK,Ungdom Kvinner,Alfheim
+Tromsø AK Klubbmesterskap,2023-12-16,female - Senior Kvinner 87kg,Linda Johansen,0,52,55,58,62,65,-68,58,65,123,0,Tromsø AK,Senior Kvinner,Alfheim
+Tromsø AK Klubbmesterskap,2023-12-16,female - Veteran Kvinner over 50 71kg,Siv Vittring,0,30,32,-34,-40,42,44,32,44,76,0,Tromsø AK,Veteran Kvinner over 50,Alfheim
+Tromsø AK Klubbmesterskap,2023-12-16,female - Veteran Kvinner over 45 87kg,Ingvild Bratterud,0,47,50,53,63,66,70,53,70,123,0,Tromsø AK,Veteran Kvinner over 45,Alfheim
+Tromsø AK Klubbmesterskap,2023-12-16,male - Senior Menn 96kg,Thomas Nilsen,0,55,57,-59,-75,75,78,57,78,135,0,Tromsø AK,Senior Menn,Alfheim
+Tromsø AK Klubbmesterskap,2023-12-16,female - Veteran Kvinner over 40 87kg,Vibeke Aune,0,39,41,43,58,-60,62,43,62,105,0,Tromsø AK,Veteran Kvinner over 40,Alfheim
+Tromsø AK Klubbmesterskap,2023-12-16,female - Veteran Kvinner over 40 76kg,Hannah Ming Siu Vickers,0,36,38,-40,45,48,-50,38,48,86,0,Tromsø AK,Veteran Kvinner over 40,Alfheim
+Tromsø AK Klubbmesterskap,2023-12-16,female - Senior Kvinner 87kg,Lindsey Martinsen,0,44,47,50,57,61,65,50,65,115,0,Tromsø AK,Senior Kvinner,Alfheim
+Tromsø AK Klubbmesterskap,2023-12-16,female - Veteran Kvinner over 45 +87kg,Maria Israelsson,0,-38,40,43,49,52,-55,43,52,95,0,Tromsø AK,Veteran Kvinner over 45,Alfheim

@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (RK),2022-06-01,male 55,Sihvonen Niklas,45.7,20.0,0,0,25.0,0,0,20.0,25.0,45.0,15,RK,jv
+Piirikunnallinen kilpailu (RK),2022-06-01,male 67,Okkonen Iiro,61.6,22.0,0,0,35.0,0,0,22.0,35.0,57.0,13,RK,jv
+Piirikunnallinen kilpailu (RK),2022-06-01,male 96,Leppikorpi Aapo,89.9,63.0,0,0,81.0,0,0,63.0,81.0,144.0,16,RK,pk

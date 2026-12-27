@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK NM senior,2020-02-29,male - Veteran Menn M1 61kg,Mauricio Kjeldner,0,84.0,0,0,105.0,0,0,84.0,105.0,189.0,0,Spydeberg Atletene,Veteran Menn M1,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 67kg,Bendik Dalen,0,94.0,0,0,118.0,0,0,94.0,118.0,212.0,0,Kvadraturen IK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Junior Menn 67kg,Kim Alexander Kværnø,0,90.0,0,0,113.0,0,0,90.0,113.0,203.0,0,Hitra VK,Junior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Junior Menn 67kg,Robert Andre Moldestad,0,92.0,0,0,112.0,0,0,92.0,112.0,204.0,0,Breimsbygda IL,Junior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Junior Menn 67kg,Marcus Bratli,0,99.0,0,0,125.0,0,0,99.0,125.0,224.0,0,AK Bjørgvin,Junior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 67kg,Michael Rosenberg,0,98.0,0,0,120.0,0,0,98.0,120.0,218.0,0,Elverum AK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 73kg,Andreas Klinkenberg,0,92.0,0,0,115.0,0,0,92.0,115.0,207.0,0,Hafrsfjord VK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 73kg,Richard Minge,0,97.0,0,0,121.0,0,0,97.0,121.0,218.0,0,T&IL National,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 73kg,Jonas Grønstad,0,98.0,0,0,110.0,0,0,98.0,110.0,208.0,0,Spydeberg Atletene,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Junior Menn 73kg,Stephan Paulsen,0,90.0,0,0,113.0,0,0,90.0,113.0,203.0,0,Hitra VK,Junior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 73kg,Runar Klungervik,0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,0,Hitra VK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 73kg,Danny Duy Vo,0,102.0,0,0,120.0,0,0,102.0,120.0,222.0,0,Grenland Atletklubb,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Junior Menn 73kg,Mats Hofstad,0,102.0,0,0,125.0,0,0,102.0,125.0,227.0,0,Trondheim AK,Junior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Junior Menn 73kg,Aron Sussmann,0,100.0,0,0,0,0,0,100.0,0.0,0.0,0,Stavanger VK,Junior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 73kg,Alexander Kolstø Våge,0,96.0,0,0,110.0,0,0,96.0,110.0,206.0,0,Tysvær VK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 73kg,Fredrik Kvist Gyllensten,0,110.0,0,0,135.0,0,0,110.0,135.0,245.0,0,Christiania AK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 73kg,Ciscomar Mogueis,0,98.0,0,0,115.0,0,0,98.0,115.0,213.0,0,Oslo AK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Ungdom Kvinner 49kg,Sandra Nævdal,0,56.0,0,0,66.0,0,0,56.0,66.0,122.0,0,AK Bjørgvin,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Veteran Kvinner K1 55kg,Marie Haakstad,0,55.0,0,0,67.0,0,0,55.0,67.0,122.0,0,Spydeberg Atletene,Veteran Kvinner K1,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 55kg,Vibeke Carlsen,0,59.0,0,0,77.0,0,0,59.0,77.0,136.0,0,Tønsberg-Kam.,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 55kg,Margrete Sæter,0,52.0,0,0,70.0,0,0,52.0,70.0,122.0,0,Tromsø AK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Junior Kvinner 55kg,Tiril Boge,0,62.0,0,0,76.0,0,0,62.0,76.0,138.0,0,AK Bjørgvin,Junior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,82.0,0,0,101.0,0,0,82.0,101.0,183.0,0,AK Bjørgvin,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,0,0,0,104.0,0,0,0.0,104.0,0.0,0,Larvik AK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 59kg,Karoline Merli,0,53.0,0,0,67.0,0,0,53.0,67.0,120.0,0,Spydeberg Atletene,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 59kg,Linda Kolobekken,0,56.0,0,0,68.0,0,0,56.0,68.0,124.0,0,Gjøvik AK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 59kg,Iris Luna Millstein,0,53.0,0,0,77.0,0,0,53.0,77.0,130.0,0,Tambarskjelvar IL,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Junior Kvinner 59kg,Hedda Torp Nygård,0,58.0,0,0,68.0,0,0,58.0,68.0,126.0,0,Spydeberg Atletene,Junior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Junior Kvinner 59kg,Julia Jordanger Loen,0,68.0,0,0,85.0,0,0,68.0,85.0,153.0,0,Breimsbygda IL,Junior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 59kg,Ragnhild Haug Lillegård,0,71.0,0,0,83.0,0,0,71.0,83.0,154.0,0,Oslo AK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 59kg,Sol Anette Waaler,0,81.0,0,0,102.0,0,0,81.0,102.0,183.0,0,Trondheim AK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 59kg,Emmy Kristine L. Rustad,0,67.0,0,0,82.0,0,0,67.0,82.0,149.0,0,Grenland Atletklubb,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 81kg,Simen Angell,0,0,0,0,115.0,0,0,0.0,115.0,0.0,0,Hafrsfjord VK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Junior Menn 81kg,Remy Heggvik Aune,0,95.0,0,0,127.0,0,0,95.0,127.0,222.0,0,Hitra VK,Junior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 81kg,Hemen Palani,0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,0,Lørenskog AK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 81kg,Eskil Andersen,0,115.0,0,0,137.0,0,0,115.0,137.0,252.0,0,Stavanger VK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 81kg,Ruben Wåge Kristiansen,0,93.0,0,0,116.0,0,0,93.0,116.0,209.0,0,Tromsø AK,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 81kg,Jantsen Øverås,0,119.0,0,0,142.0,0,0,119.0,142.0,261.0,0,Tambarskjelvar IL,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Veteran Menn M2 81kg,Ronny Matnisdal,0,120.0,0,0,139.0,0,0,120.0,139.0,259.0,0,Vigrestad IK,Veteran Menn M2,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,male - Senior Menn 81kg,Reza Benorouz,0,117.0,0,0,135.0,0,0,117.0,135.0,252.0,0,Spydeberg Atletene,Senior Menn,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 64kg,Ingrid Elise Nilsen,0,59.0,0,0,69.0,0,0,59.0,69.0,128.0,0,Christiania AK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 64kg,Hanne Frafjord,0,63.0,0,0,83.0,0,0,63.0,83.0,146.0,0,Kvadraturen IK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 64kg,Julie Kristine Brotangen,0,60.0,0,0,79.0,0,0,60.0,79.0,139.0,0,Lørenskog AK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 64kg,Ida Vaka,0,56.0,0,0,65.0,0,0,56.0,65.0,121.0,0,Tysvær VK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 64kg,Iselin Hatlenes,0,74.0,0,0,87.0,0,0,74.0,87.0,161.0,0,AK Bjørgvin,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 64kg,Celine Mariell Bertheussen,0,70.0,0,0,92.0,0,0,70.0,92.0,162.0,0,Spydeberg Atletene,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 64kg,Veslemøy Kollstad,0,78.0,0,0,98.0,0,0,78.0,98.0,176.0,0,Kvadraturen IK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK NM senior,2020-02-29,female - Senior Kvinner 64kg,Lena Richter,0,77.0,0,0,97.0,0,0,77.0,97.0,174.0,0,Spydeberg Atletene,Senior Kvinner,Vigrestadhallen

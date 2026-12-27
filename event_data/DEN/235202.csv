@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JUB.STÆVNE,1996-08-08,male,Kenneth Hansen,68.0,77.5,0.0,0.0,95.0,0.0,0.0,77.5,95.0,172.5,16,AK Jyden
+JUB.STÆVNE,1996-08-08,male,Michael Buth Rasmussen,72.0,65.0,0.0,0.0,87.5,0.0,0.0,65.0,87.5,152.5,14,AK Jyden
+JUB.STÆVNE,1996-08-08,male,Martin Rosingholm,74.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,14,AK Jyden
+JUB.STÆVNE,1996-08-08,female,Lisa B. Rasmussen,33.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,9,AK Jyden

@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2026-10-01,male - Ungdom Menn,Mikkel Lynum Refsdal,85,53,57,60,65,68,0,60,68,128
-Larvik AK Seriestevne,2026-10-01,male - Ungdom Menn,Haakon Aursnes Ingebrigtsen,55,17,19,-22,22,24,-26,19,24,43
-Larvik AK Seriestevne,2026-10-01,male - Ungdom Menn,Theon Sæther,55,17,19,22,24,26,27,22,27,49
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2026-10-01,male - Ungdom Menn 85kg,Mikkel Lynum Refsdal,0,53,57,60,65,68,0,60,68,128,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2026-10-01,male - Ungdom Menn 55kg,Haakon Aursnes Ingebrigtsen,0,17,19,-22,22,24,-26,19,24,43,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2026-10-01,male - Ungdom Menn 55kg,Theon Sæther,0,17,19,22,24,26,27,22,27,49,0,Larvik AK,Ungdom Menn,Stavernhallen

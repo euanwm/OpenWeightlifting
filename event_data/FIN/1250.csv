@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+OAK:n piirikunnallinen kilpailu,2019-03-15,male 81,Suominen Juhani,80.6,35.0,0,0,55.0,0,0,35.0,55.0,90.0,59,OAK,pk
+OAK:n piirikunnallinen kilpailu,2019-03-15,male 89,Hiltunen Risto,83.4,60.0,0,0,75.0,0,0,60.0,75.0,135.0,40,OAK,pk
+OAK:n piirikunnallinen kilpailu,2019-03-15,male 102,Lantto Mikko,101.6,35.0,0,0,55.0,0,0,35.0,55.0,90.0,36,OAK,pk

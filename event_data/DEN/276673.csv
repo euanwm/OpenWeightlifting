@@ -1,0 +1,25 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EM masters 2022,2022-08-20,male 35-39år  -102kg,Jacob Midtgaard,101.52,90.0,95.0,-98.0,117.0,-124.0,124.0,95.0,124.0,219.0,38,VK Heden
+EM masters 2022,2022-08-20,male 40-44år  -96kg,Morten Salling Gudnitz,94.58,-106.0,-106.0,106.0,-131.0,132.0,-143.0,106.0,132.0,238.0,39,Ålholm IF
+EM masters 2022,2022-08-20,male 40-44år  -96kg,Kristian Stokholm,92.0,87.0,-92.0,-92.0,105.0,112.0,-117.0,87.0,112.0,199.0,40,Ålholm IF
+EM masters 2022,2022-08-20,male 45-49år  -81kg,Sofus Hansen,79.42,77.0,-81.0,82.0,90.0,95.0,100.0,82.0,100.0,182.0,46,Alfa Omega
+EM masters 2022,2022-08-20,male 45-49år  -89kg,Ronni Bærentsen,86.9,105.0,110.0,-113.0,131.0,136.0,141.0,110.0,141.0,251.0,47,AK Jyden
+EM masters 2022,2022-08-20,male 45-49år  -89kg,Henrik Schmidt-Lund,87.42,-76.0,76.0,-79.0,94.0,97.0,-101.0,76.0,97.0,173.0,48,Alfa Omega
+EM masters 2022,2022-08-20,male 50-54år  -81kg,Kent Rømer,81.0,75.0,-79.0,79.0,85.0,-91.0,-91.0,79.0,85.0,164.0,54,Ålholm IF
+EM masters 2022,2022-08-20,male 50-54år  -96kg,Alex Nielsen,95.78,-76.0,-78.0,78.0,-90.0,-90.0,90.0,78.0,90.0,168.0,51,Ålholm IF
+EM masters 2022,2022-08-20,male 55-59år  +109kg,Niels Juel Arge,122.5,75.0,80.0,-86.0,105.0,110.0,117.0,80.0,117.0,197.0,56,AK Atlas
+EM masters 2022,2022-08-20,male 80-84år  -89kg,Preben Bejlegård Petersen,85.14,38.0,41.0,43.0,51.0,54.0,-57.0,43.0,54.0,97.0,82,Ringsted IF
+EM masters 2022,2022-08-20,female 35-39år  -55kg,Tina Himmelstrup Jensen,54.54,-53.0,53.0,55.0,68.0,70.0,-72.0,55.0,70.0,125.0,39,Alfa Omega
+EM masters 2022,2022-08-20,female 35-39år  -76kg,Nina Babore Skyhøj,73.18,77.0,80.0,84.0,95.0,98.0,101.0,84.0,101.0,185.0,38,Alfa Omega
+EM masters 2022,2022-08-20,female 35-39år  +87kg,Anette Maria Christensen,94.92,62.0,65.0,68.0,82.0,85.0,88.0,68.0,88.0,156.0,38,Bagsværd VK
+EM masters 2022,2022-08-20,female 40-44år  -59kg,Kristina Hauge Smith Hansen,58.42,58.0,-61.0,-61.0,-70.0,-70.0,-70.0,58.0,0.0,0.0,44,Alfa Omega
+EM masters 2022,2022-08-20,female 40-44år  -81kg,Tine Rindholm,78.56,65.0,-68.0,-69.0,84.0,-86.0,-86.0,65.0,84.0,149.0,44,Alfa Omega
+EM masters 2022,2022-08-20,female 45-49år  -49kg,Rikke Jakobsen,48.7,48.0,-51.0,-51.0,58.0,61.0,-64.0,48.0,61.0,109.0,47,Ålholm IF
+EM masters 2022,2022-08-20,female 45-49år  -64kg,Line Bornemann,61.3,35.0,37.0,39.0,48.0,-50.0,-50.0,39.0,48.0,87.0,48,Alfa Omega
+EM masters 2022,2022-08-20,female 45-49år  -71kg,Karina Fuhr,69.66,62.0,-64.0,64.0,71.0,73.0,-75.0,64.0,73.0,137.0,47,AK Jyden
+EM masters 2022,2022-08-20,female 45-49år  -76kg,Ann Frank Andresen,73.18,40.0,42.0,44.0,-58.0,58.0,-60.0,44.0,58.0,102.0,48,Alfa Omega
+EM masters 2022,2022-08-20,female 50-54år  -59kg,Mette Brynjolf Jepsen,58.12,-57.0,58.0,-62.0,69.0,-74.0,78.0,58.0,78.0,136.0,52,Gladsaxe Crossfit
+EM masters 2022,2022-08-20,female 50-54år  -76kg,Maya Schrøder,73.66,48.0,51.0,53.0,58.0,62.0,-66.0,53.0,62.0,115.0,51,Ringsted IF
+EM masters 2022,2022-08-20,female 60-64år  -64kg,Amanda Obel Rosendahl,61.5,35.0,37.0,-39.0,46.0,-48.0,48.0,37.0,48.0,85.0,60,AK Viking
+EM masters 2022,2022-08-20,female 65-69år  -55kg,Marga Jørgensen,51.76,33.0,-35.0,35.0,40.0,42.0,-44.0,35.0,42.0,77.0,67,Ringsted IF
+EM masters 2022,2022-08-20,female 65-69år  -64kg,Lene Dorit Larsen,63.24,25.0,27.0,28.0,36.0,38.0,-40.0,28.0,38.0,66.0,67,Ringsted IF

@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Masters 2015,2015-11-14,male 35-39år  -77kg,Hans Peter Aavild,75.5,-76.0,76.0,80.0,96.0,103.0,108.0,80.0,108.0,188.0,39,VL 8500
+DM Masters 2015,2015-11-14,male 35-39år  -77kg,Peter Eskam,70.3,55.0,-60.0,-60.0,75.0,80.0,-85.0,55.0,80.0,135.0,37,AK Viking
+DM Masters 2015,2015-11-14,male 35-39år  -85kg,Allan Flittner,83.4,95.0,-101.0,-102.0,120.0,126.0,131.0,95.0,131.0,226.0,39,HG Vægtløftning/Styrkeløft
+DM Masters 2015,2015-11-14,male 35-39år  -105kg,Jacob Jensen,103.6,88.0,94.0,-100.0,120.0,128.0,133.0,94.0,133.0,227.0,37,VK 49
+DM Masters 2015,2015-11-14,male 35-39år  -105kg,Michael Kragh,101.5,85.0,90.0,95.0,107.0,-115.0,-117.0,95.0,107.0,202.0,35,HG Vægtløftning/Styrkeløft
+DM Masters 2015,2015-11-14,male 40-44år  -77kg,Henrik Eriksen,75.4,73.0,76.0,80.0,97.0,102.0,-106.0,80.0,102.0,182.0,41,VK 49
+DM Masters 2015,2015-11-14,male 40-44år  -77kg,Morten Østfeldt,76.8,68.0,74.0,-77.0,85.0,-90.0,-90.0,74.0,85.0,159.0,40,AK Atlas
+DM Masters 2015,2015-11-14,male 40-44år  -85kg,Ioan Lazar,82.5,75.0,77.0,82.0,90.0,95.0,97.0,82.0,97.0,179.0,40,AK Gotha
+DM Masters 2015,2015-11-14,male 40-44år  -94kg,Daniel Dokkedal,85.3,96.0,102.0,-105.0,116.0,123.0,128.0,102.0,128.0,230.0,40,VK 49
+DM Masters 2015,2015-11-14,male 40-44år  -105kg,Mikkel Vesterdal Poulsen,101.8,85.0,90.0,95.0,115.0,122.0,-130.0,95.0,122.0,217.0,40,Bagsværd VK
+DM Masters 2015,2015-11-14,male 40-44år  -105kg,Kim Mikkelsen,102.3,73.0,-78.0,80.0,95.0,102.0,-106.0,80.0,102.0,182.0,40,Bagsværd VK
+DM Masters 2015,2015-11-14,male 40-44år  -105kg,Jan Nissen,97.3,60.0,70.0,75.0,76.0,81.0,85.0,75.0,85.0,160.0,42,Ålholm IF
+DM Masters 2015,2015-11-14,male 40-44år  -105kg,Lars Starcke,99.5,63.0,-68.0,-68.0,75.0,80.0,-90.0,63.0,80.0,143.0,39,Bagsværd VK
+DM Masters 2015,2015-11-14,male 45-49år  -77kg,Esben Madsen,75.9,78.0,-81.0,82.0,98.0,-102.0,-103.0,82.0,98.0,180.0,47,AK Dan
+DM Masters 2015,2015-11-14,male 45-49år  -85kg,Mads Mortensen,78.8,62.0,67.0,-70.0,-83.0,-83.0,-83.0,67.0,0.0,0.0,46,AK Viking
+DM Masters 2015,2015-11-14,male 50-54år  -69kg,Peter Ursus,68.2,70.0,-75.0,-75.0,-90.0,-90.0,-90.0,70.0,0.0,0.0,54,AK Heros
+DM Masters 2015,2015-11-14,male 50-54år  -94kg,Steen Sonne,89.6,70.0,75.0,77.0,-92.0,92.0,95.0,77.0,95.0,172.0,52,AK Gotha
+DM Masters 2015,2015-11-14,male 50-54år  -105kg,Jens Peter Larsen,101.9,88.0,-91.0,-91.0,-95.0,95.0,101.0,88.0,101.0,189.0,49,AK Heros
+DM Masters 2015,2015-11-14,male 50-54år  -105kg,Frank Rasmussen,103.2,73.0,-77.0,-77.0,90.0,96.0,102.0,73.0,102.0,175.0,50,Bagsværd VK
+DM Masters 2015,2015-11-14,male 55-59år  -85kg,Hans Jørgensen,79.9,-90.0,92.0,96.0,121.0,-124.0,124.0,96.0,124.0,220.0,55,Ålholm IF
+DM Masters 2015,2015-11-14,male 55-59år  -85kg,Henrik Høst,77.9,63.0,66.0,-68.0,70.0,76.0,-80.0,66.0,76.0,142.0,54,Ålholm IF
+DM Masters 2015,2015-11-14,male 55-59år  -94kg,Bjørn Nielsen,92.7,65.0,-72.0,-72.0,70.0,77.0,81.0,65.0,81.0,146.0,56,Roskilde AK
+DM Masters 2015,2015-11-14,male 55-59år  -105kg,Peter Petersen,98.7,90.0,-94.0,94.0,100.0,-106.0,106.0,94.0,106.0,200.0,57,HG Vægtløftning/Styrkeløft
+DM Masters 2015,2015-11-14,male 55-59år  +105kg,Georg Olesen,108.1,90.0,100.0,-104.0,110.0,120.0,-0.0,100.0,120.0,220.0,54,AK Jyden
+DM Masters 2015,2015-11-14,male 60-64år  -85kg,Keld Petersen,77.4,40.0,45.0,-0.0,50.0,55.0,60.0,45.0,60.0,105.0,61,AK Teutonia
+DM Masters 2015,2015-11-14,male 65-69år  -77kg,Erik Lennett,74.6,55.0,-60.0,-60.0,72.0,76.0,78.0,55.0,78.0,133.0,66,Ringsted IF
+DM Masters 2015,2015-11-14,male 65-69år  -77kg,Bo Dokkedal,74.9,54.0,57.0,-59.0,70.0,-74.0,-75.0,57.0,70.0,127.0,66,VK 49
+DM Masters 2015,2015-11-14,male 70-74år  -85kg,Erling Johansen,80.9,55.0,-60.0,60.0,75.0,-80.0,80.0,60.0,80.0,140.0,71,HG Vægtløftning/Styrkeløft
+DM Masters 2015,2015-11-14,male 70-74år  -94kg,Rene Hansen,92.2,57.0,58.0,59.0,-66.0,66.0,67.0,59.0,67.0,126.0,71,AK Viking
+DM Masters 2015,2015-11-14,male 70-74år  -94kg,Ole Carstensen,89.9,43.0,45.0,-50.0,55.0,-60.0,62.0,45.0,62.0,107.0,72,VK Esbern Snare
+DM Masters 2015,2015-11-14,male 75-79år  -77kg,Erling Hansen,75.5,35.0,36.0,37.0,45.0,46.0,47.0,37.0,47.0,84.0,76,VK Esbern Snare
+DM Masters 2015,2015-11-14,male 75-79år  -94kg,Preben Bejlegård Petersen,90.9,53.0,-56.0,57.0,72.0,76.0,79.0,57.0,79.0,136.0,75,Ringsted IF
+DM Masters 2015,2015-11-14,female 40-44år  -53kg,Rikke Jakobsen,50.3,43.0,45.0,47.0,53.0,56.0,-58.0,47.0,56.0,103.0,41,Ålholm IF
+DM Masters 2015,2015-11-14,female 40-44år  -69kg,Karina Fuhr,66.8,59.0,62.0,-64.0,69.0,71.0,73.0,62.0,73.0,135.0,40,Weightlifting by the Mill
+DM Masters 2015,2015-11-14,female 40-44år  -75kg,Maya Schrøder,71.4,50.0,53.0,55.0,60.0,-64.0,-68.0,55.0,60.0,115.0,44,Ringsted IF
+DM Masters 2015,2015-11-14,female 40-44år  +75kg,Pouline Gringer,80.5,-40.0,40.0,43.0,53.0,-56.0,56.0,43.0,56.0,99.0,44,Ringsted IF
+DM Masters 2015,2015-11-14,female 45-49år  -69kg,Mette Brynjolf Jepsen,63.6,58.0,63.0,65.0,-73.0,74.0,80.0,65.0,80.0,145.0,45,Bagsværd VK
+DM Masters 2015,2015-11-14,female 45-49år  +75kg,Henriette Davidsen,81.4,50.0,53.0,56.0,58.0,62.0,65.0,56.0,65.0,121.0,48,Bagsværd VK
+DM Masters 2015,2015-11-14,female 45-49år  +75kg,Dorthe Salin Lauridsen,108.5,42.0,45.0,-48.0,53.0,-57.0,57.0,45.0,57.0,102.0,45,IK 99
+DM Masters 2015,2015-11-14,female 50-54år  -63kg,Amanda Obel Rosendahl,61.9,33.0,35.0,-38.0,48.0,50.0,53.0,35.0,53.0,88.0,53,AK Viking
+DM Masters 2015,2015-11-14,female 60-64år  -53kg,Marga Jørgensen,50.8,37.0,40.0,-42.0,48.0,52.0,54.0,40.0,54.0,94.0,60,Ringsted IF
+DM Masters 2015,2015-11-14,female 60-64år  -63kg,Lene Dorit Larsen,62.5,29.0,30.0,31.0,40.0,42.0,-45.0,31.0,42.0,73.0,60,Ringsted IF

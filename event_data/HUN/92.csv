@@ -1,0 +1,53 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Drat Kupa,2026-06-13,male férfi 48 kg,Kovács Martin,47.65,44.0,46.0,-48.0,54.0,57.0,60.0,46.0,60.0,106.0,14,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Drat Kupa,2026-06-13,male férfi 56 kg,Parádi Kende Márk,55.95,60.0,63.0,-65.0,70.0,-74.0,-74.0,63.0,70.0,133.0,14,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Drat Kupa,2026-06-13,male férfi 71 kg,Bán Gergely,69.25,-93.0,93.0,-96.0,114.0,-119.0,-119.0,93.0,114.0,207.0,15,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Serdülő
+Drat Kupa,2026-06-13,male férfi + 88 kg,Kis Botond,91.95,80.0,86.0,89.0,100.0,-0.0,-0.0,89.0,100.0,189.0,15,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Serdülő
+Drat Kupa,2026-06-13,male férfi 56 kg,Lukács Szabolcs,55.25,65.0,-67.0,-67.0,82.0,85.0,-87.0,65.0,85.0,150.0,16,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Drat Kupa,2026-06-13,male férfi 60 kg,Újfalvi Martin,59.75,80.0,-83.0,83.0,90.0,95.0,100.0,83.0,100.0,183.0,17,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Drat Kupa,2026-06-13,male férfi 65 kg,Szénási Botond,61.95,68.0,72.0,-76.0,75.0,-0.0,-0.0,72.0,75.0,147.0,17,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Drat Kupa,2026-06-13,male férfi 65 kg,Kocsi Gábor,64.45,-74.0,-74.0,-75.0,-0.0,-0.0,-0.0,0.0,0.0,0.0,16,Tamási Koppány Sportegyesület,Ifjúsági
+Drat Kupa,2026-06-13,male férfi 71 kg,György János István,68.95,65.0,70.0,-73.0,85.0,-90.0,-0.0,70.0,85.0,155.0,16,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Drat Kupa,2026-06-13,male férfi 79 kg,Tamtom Áron,78.25,-83.0,-83.0,84.0,-110.0,111.0,116.0,84.0,116.0,200.0,17,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Drat Kupa,2026-06-13,male férfi 79 kg,Boros Barnabás,78.45,-85.0,85.0,89.0,-105.0,-105.0,105.0,89.0,105.0,194.0,17,Győri Atlétikai Club – II. kerület Dózsa,Ifjúsági
+Drat Kupa,2026-06-13,male férfi + 94 kg,Azemi Kevin,107.55,-105.0,105.0,110.0,135.0,-140.0,141.0,110.0,141.0,251.0,16,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Ifjúsági
+Drat Kupa,2026-06-13,male férfi + 94 kg,Simai Attila Kende,96.95,105.0,-110.0,-110.0,130.0,-0.0,-0.0,105.0,130.0,235.0,16,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Ifjúsági
+Drat Kupa,2026-06-13,male férfi 60 kg,Láng András Árpád,58.15,65.0,68.0,70.0,85.0,88.0,-90.0,70.0,88.0,158.0,18,Scarbantia Súlyemelő Egyesület,Junior
+Drat Kupa,2026-06-13,male férfi 71 kg,Bunász Gábor,70.85,-115.0,115.0,-121.0,135.0,-141.0,141.0,115.0,141.0,256.0,19,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Junior
+Drat Kupa,2026-06-13,male férfi 71 kg,Gál Dávid Miklós,66.65,-80.0,-80.0,80.0,90.0,-0.0,-0.0,80.0,90.0,170.0,19,Tatabányai Sport Club,Junior
+Drat Kupa,2026-06-13,male férfi 79 kg,Országh Botond,78.85,100.0,104.0,-107.0,120.0,124.0,128.0,104.0,128.0,232.0,18,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Junior
+Drat Kupa,2026-06-13,male férfi 88 kg,Kovács Tamás Bálint,87.35,106.0,-111.0,-111.0,-135.0,-137.0,137.0,106.0,137.0,243.0,20,Pécsi Súlyemelő Egyesület,Junior
+Drat Kupa,2026-06-13,male férfi + 110 kg,Horváth Márk,139.65,117.0,-121.0,-124.0,145.0,153.0,-0.0,117.0,153.0,270.0,19,Pécsi Súlyemelő Egyesület,Junior
+Drat Kupa,2026-06-13,male férfi 65 kg,Papp Róbert Mihály,64.45,-80.0,80.0,-85.0,100.0,105.0,107.0,80.0,107.0,187.0,35,Szegedi Lelkesedés SK,Felnőtt
+Drat Kupa,2026-06-13,male férfi 79 kg,Vindich Martin,78.15,98.0,101.0,103.0,125.0,-128.0,-128.0,103.0,125.0,228.0,21,Kisbér Város Sport és Szabadidő Sportegyesülete,Felnőtt
+Drat Kupa,2026-06-13,male férfi 79 kg,Gyömörei Marcell,78.35,95.0,-100.0,-101.0,-125.0,-125.0,125.0,95.0,125.0,220.0,35,Kisbér Város Sport és Szabadidő Sportegyesülete,Felnőtt
+Drat Kupa,2026-06-13,male férfi 79 kg,Salamon Bence,78.95,-78.0,78.0,81.0,-103.0,105.0,109.0,81.0,109.0,190.0,24,Tatabányai Sport Club,Felnőtt
+Drat Kupa,2026-06-13,male férfi 88 kg,Stavarsz Ádám,86.95,-120.0,-120.0,120.0,140.0,-160.0,-0.0,120.0,140.0,260.0,21,Tatabányai Sport Club,Felnőtt
+Drat Kupa,2026-06-13,male férfi 94 kg,Fekécs Szilárd,93.05,-135.0,135.0,-145.0,175.0,-0.0,-0.0,135.0,175.0,310.0,22,Tatabányai Sport Club,Felnőtt
+Drat Kupa,2026-06-13,male férfi 94 kg,Antal Botond,93.95,120.0,-124.0,-125.0,145.0,-150.0,150.0,120.0,150.0,270.0,22,Pécsi Súlyemelő Egyesület,Felnőtt
+Drat Kupa,2026-06-13,male férfi 94 kg,Szabó Mihály,89.65,88.0,93.0,-98.0,118.0,123.0,128.0,93.0,128.0,221.0,37,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Drat Kupa,2026-06-13,male férfi 110 kg,Szücs Róbert,96.45,120.0,125.0,130.0,150.0,160.0,-165.0,130.0,160.0,290.0,34,Scarbantia Súlyemelő Egyesület,Felnőtt
+Drat Kupa,2026-06-13,male férfi 110 kg,Prohászka Kristóf,104.25,113.0,118.0,124.0,145.0,151.0,156.0,124.0,156.0,280.0,32,Téglásért Sportegyesület,Felnőtt
+Drat Kupa,2026-06-13,male férfi + 110 kg,Mánomics Gergő,125.45,-125.0,125.0,-130.0,150.0,-160.0,160.0,125.0,160.0,285.0,21,Tatabányai Sport Club,Felnőtt
+Drat Kupa,2026-06-13,male férfi + 110 kg,Kovács Ábel Barnabás,137.85,120.0,-124.0,-125.0,-140.0,-140.0,140.0,120.0,140.0,260.0,21,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Felnőtt
+Drat Kupa,2026-06-13,female női 40 kg,Lóránt Jázmin Regina,39.45,47.0,50.0,-0.0,58.0,-62.0,62.0,50.0,62.0,112.0,14,BKV Előre Sport Club Közhasznú Szervezet,Serdülő
+Drat Kupa,2026-06-13,female női 69 kg,Mózes Hanna,68.95,60.0,63.0,65.0,70.0,75.0,80.0,65.0,80.0,145.0,14,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Drat Kupa,2026-06-13,female női 48 kg,Szopkó Eszter,47.55,35.0,38.0,-39.0,48.0,-50.0,-50.0,38.0,48.0,86.0,16,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Drat Kupa,2026-06-13,female női 53 kg,Nagy Letícia,52.75,45.0,48.0,-50.0,58.0,61.0,64.0,48.0,64.0,112.0,17,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Drat Kupa,2026-06-13,female női 58 kg,Pusztai Kata,56.45,43.0,-45.0,45.0,54.0,56.0,-58.0,45.0,56.0,101.0,16,Győri Atlétikai Club – II. kerület Dózsa,Ifjúsági
+Drat Kupa,2026-06-13,female női 63 kg,Rives-Abreu Linda,60.75,-60.0,60.0,-63.0,70.0,75.0,-78.0,60.0,75.0,135.0,17,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Ifjúsági
+Drat Kupa,2026-06-13,female női + 77 kg,Gégény Anna Léna,112.35,57.0,62.0,65.0,78.0,82.0,85.0,65.0,85.0,150.0,17,Szerencs Város Sportegyesülete,Ifjúsági
+Drat Kupa,2026-06-13,female női + 77 kg,Nagy Korina,121.25,65.0,-67.0,-67.0,-85.0,-85.0,-86.0,65.0,0.0,0.0,17,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Drat Kupa,2026-06-13,female női 63 kg,Tomasovszki Franciska,60.85,60.0,64.0,67.0,80.0,84.0,88.0,67.0,88.0,155.0,20,Testvériség-Újpalota SE,Junior
+Drat Kupa,2026-06-13,female női 69 kg,Keresztes Dóra,67.35,70.0,72.0,74.0,88.0,92.0,95.0,74.0,95.0,169.0,20,Baranyai Sportegyesület Tata,Junior
+Drat Kupa,2026-06-13,female női 86 kg,Fábián Léna,77.55,-71.0,71.0,74.0,94.0,-97.0,97.0,74.0,97.0,171.0,20,Szerencs Város Sportegyesülete,Junior
+Drat Kupa,2026-06-13,female női 48 kg,Pósa Tamara Alexa,47.95,50.0,-53.0,-55.0,70.0,73.0,75.0,50.0,75.0,125.0,23,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Felnőtt
+Drat Kupa,2026-06-13,female női 53 kg,Kecskés Karina,52.95,63.0,67.0,70.0,83.0,87.0,-90.0,70.0,87.0,157.0,21,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Felnőtt
+Drat Kupa,2026-06-13,female női 58 kg,Breitner Vivien,57.65,68.0,71.0,-73.0,87.0,90.0,-92.0,71.0,90.0,161.0,26,Oroszlányi Szabadidő Egyesület,Felnőtt
+Drat Kupa,2026-06-13,female női 58 kg,Kovácsné Fábián Mária,56.75,48.0,-50.0,-50.0,-64.0,64.0,-0.0,48.0,64.0,112.0,50,Kazincbarcikai Városi Sport Egyesület,Felnőtt
+Drat Kupa,2026-06-13,female női 58 kg,Győrfi Ágnes,57.95,51.0,-53.0,-53.0,-61.0,61.0,-63.0,51.0,61.0,112.0,40,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Felnőtt
+Drat Kupa,2026-06-13,female női 63 kg,Belák Mercedes,60.85,57.0,-63.0,-63.0,70.0,76.0,-80.0,57.0,76.0,133.0,31,Oroszlányi Szabadidő Egyesület,Felnőtt
+Drat Kupa,2026-06-13,female női 63 kg,Klajó Viktória Kinga,61.05,52.0,54.0,56.0,61.0,64.0,66.0,56.0,66.0,122.0,24,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Felnőtt
+Drat Kupa,2026-06-13,female női 69 kg,Csillag Anett,66.45,-73.0,73.0,80.0,-98.0,98.0,104.0,80.0,104.0,184.0,37,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+Drat Kupa,2026-06-13,female női 77 kg,Kapitány Luca Anna,72.45,90.0,93.0,-95.0,105.0,108.0,-111.0,93.0,108.0,201.0,22,Szegedi Lelkesedés SK,Felnőtt
+Drat Kupa,2026-06-13,female női 77 kg,Molnár Boglárka,73.95,60.0,63.0,-66.0,75.0,-78.0,-78.0,63.0,75.0,138.0,29,Veszprémi Egyetemi és Diák Atlétikai Club,Felnőtt

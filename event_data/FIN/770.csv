@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+"MR-CUP, CUP",2017-04-29,female 48,Iivonen Ella,47.22,33.0,0,0,43.0,0,0,33.0,43.0,76.0,13,PuKa,ks
+"MR-CUP, CUP",2017-04-29,female 63,Tolonen Milla,60.31,38.0,0,0,55.0,0,0,38.0,55.0,93.0,16,PuKa,ks
+"MR-CUP, CUP",2017-04-29,female 69,Mäkelä Emilia,64.13,46.0,0,0,62.0,0,0,46.0,62.0,108.0,32,PuKa,jv
+"MR-CUP, CUP",2017-04-29,male 56,Niemelä Timi,51.06,38.0,0,0,53.0,0,0,38.0,53.0,91.0,14,PuKa,ks
+"MR-CUP, CUP",2017-04-29,male 56,Mikkola Eemeli,41.38,40.0,0,0,46.0,0,0,40.0,46.0,86.0,14,PuKa,ks
+"MR-CUP, CUP",2017-04-29,male 56,Ojala Veikko,37.0,37.0,0,0,42.0,0,0,37.0,42.0,79.0,11,PuKa,ks
+"MR-CUP, CUP",2017-04-29,male 56,Vallinen Touko,34.0,14.0,0,0,22.0,0,0,14.0,22.0,36.0,9,PuKa,jv
+"MR-CUP, CUP",2017-04-29,male 69,Kankaanpää Joonas,64.0,100.0,0,0,116.0,0,0,100.0,116.0,216.0,20,PuKa,ks
+"MR-CUP, CUP",2017-04-29,male 94,Rydman Kasper,89.91,100.0,0,0,133.0,0,0,100.0,133.0,233.0,18,PuKa,ks

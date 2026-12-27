@@ -1,0 +1,58 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM 5-kamp 2016,2016-06-12,male,Simon Kastbjerg Darville,94.1,110.0,120.0,125.0,130.0,145.0,150.0,125.0,150.0,275.0,22,Bagsværd VK
+DM 5-kamp 2016,2016-06-12,male,Morten Salling Gudnitz,91.5,105.0,113.0,116.0,130.0,-140.0,-0.0,116.0,130.0,246.0,33,Ålholm IF
+DM 5-kamp 2016,2016-06-12,male,Mathias Nancke Nilsson,93.7,110.0,-115.0,-115.0,130.0,-140.0,-140.0,110.0,130.0,240.0,22,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Allan Flittner,82.8,85.0,90.0,95.0,115.0,122.0,-126.0,95.0,122.0,217.0,40,HG Vægtløftning/Styrkeløft
+DM 5-kamp 2016,2016-06-12,male,David G. Nielsen,96.8,106.0,-110.0,-112.0,120.0,125.0,-128.0,106.0,125.0,231.0,26,AK Gotha
+DM 5-kamp 2016,2016-06-12,male,Natthawut Buasai Mikkelsen,85.0,95.0,-100.0,-103.0,115.0,-120.0,120.0,95.0,120.0,215.0,16,Bagsværd VK
+DM 5-kamp 2016,2016-06-12,male,Jimmi Peter Henriksen,88.8,90.0,96.0,101.0,116.0,-122.0,-122.0,101.0,116.0,217.0,32,IK 99
+DM 5-kamp 2016,2016-06-12,male,Mads Mogensen,104.5,98.0,-102.0,105.0,120.0,125.0,-130.0,105.0,125.0,230.0,24,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Ole Lykke Thomsen,89.7,-95.0,95.0,100.0,110.0,115.0,-120.0,100.0,115.0,215.0,18,Bagsværd VK
+DM 5-kamp 2016,2016-06-12,male,David Havmand,72.8,80.0,85.0,-88.0,100.0,-107.0,107.0,85.0,107.0,192.0,32,IK 99
+DM 5-kamp 2016,2016-06-12,male,Simon Hoeg,102.6,-93.0,98.0,-103.0,-115.0,120.0,125.0,98.0,125.0,223.0,30,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Andreas Specht Skov,76.0,79.0,84.0,-89.0,-100.0,100.0,106.0,84.0,106.0,190.0,24,AK Gotha
+DM 5-kamp 2016,2016-06-12,male,Arne Skou Pedersen,64.5,64.0,67.0,72.0,90.0,95.0,100.0,72.0,100.0,172.0,19,Forum
+DM 5-kamp 2016,2016-06-12,male,Jeppe Petersen,95.7,89.0,-95.0,-95.0,110.0,120.0,-125.0,89.0,120.0,209.0,21,Svendborg Atlet Club
+DM 5-kamp 2016,2016-06-12,male,Lasse Andersen,72.1,70.0,75.0,77.0,95.0,100.0,103.0,77.0,103.0,180.0,32,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Frederik Holm Christensen,68.9,-76.0,76.0,80.0,95.0,-102.0,-102.0,80.0,95.0,175.0,21,IK 99
+DM 5-kamp 2016,2016-06-12,male,Kasper Skovmann,93.5,86.0,-90.0,90.0,-113.0,-113.0,113.0,90.0,113.0,203.0,26,IK 99
+DM 5-kamp 2016,2016-06-12,male,Patrick Schnipper,111.3,90.0,-95.0,-96.0,112.0,116.0,-121.0,90.0,116.0,206.0,27,IK 99
+DM 5-kamp 2016,2016-06-12,male,Niels N. Pleimert,101.2,82.0,87.0,91.0,100.0,105.0,-110.0,91.0,105.0,196.0,33,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Jens Christian Kofoed,93.1,82.0,86.0,-90.0,95.0,100.0,-105.0,86.0,100.0,186.0,30,Bagsværd VK
+DM 5-kamp 2016,2016-06-12,male,Frederik Skov-Larsen,91.0,-70.0,70.0,74.0,94.0,100.0,104.0,74.0,104.0,178.0,42,Fighters
+DM 5-kamp 2016,2016-06-12,male,Dion Wibling,70.5,60.0,65.0,67.0,80.0,83.0,-86.0,67.0,83.0,150.0,18,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Henrik Schmidt-Lund,83.5,68.0,71.0,-73.0,82.0,86.0,90.0,71.0,90.0,161.0,42,IK 99
+DM 5-kamp 2016,2016-06-12,male,Roman Kocharyan,53.5,48.0,-52.0,-52.0,63.0,68.0,71.0,48.0,71.0,119.0,15,Svendborg Atlet Club
+DM 5-kamp 2016,2016-06-12,male,Rasmus Ølholm,96.4,65.0,68.0,71.0,77.0,85.0,90.0,71.0,90.0,161.0,21,Sportshøjskolen
+DM 5-kamp 2016,2016-06-12,male,Bjørn Nielsen,91.9,65.0,-70.0,72.0,80.0,85.0,-90.0,72.0,85.0,157.0,57,Roskilde AK
+DM 5-kamp 2016,2016-06-12,male,John Allan,115.9,70.0,75.0,-80.0,90.0,-95.0,95.0,75.0,95.0,170.0,32,Sportshøjskolen
+DM 5-kamp 2016,2016-06-12,male,Anders Warberg Johansen,83.9,60.0,64.0,66.0,75.0,80.0,84.0,66.0,84.0,150.0,15,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Kevin Høyer,78.1,55.0,60.0,-65.0,-75.0,80.0,-85.0,60.0,80.0,140.0,20,Sportshøjskolen
+DM 5-kamp 2016,2016-06-12,male,Michael Harbo Lassen,88.4,-60.0,60.0,-65.0,70.0,75.0,-80.0,60.0,75.0,135.0,26,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Thomas Jensen,75.2,50.0,-52.0,52.0,62.0,66.0,68.0,52.0,68.0,120.0,45,Fighters
+DM 5-kamp 2016,2016-06-12,male,Rene Hansen,92.9,58.0,59.0,60.0,64.0,67.0,-0.0,60.0,67.0,127.0,72,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Christian Tofte,78.1,40.0,45.0,50.0,50.0,55.0,-60.0,50.0,55.0,105.0,22,IK 99
+DM 5-kamp 2016,2016-06-12,male,Noah Mortensen,30.0,14.0,16.0,18.0,19.0,21.0,22.0,18.0,22.0,40.0,9,AK Viking
+DM 5-kamp 2016,2016-06-12,male,Luka Tiago Jensen,30.0,12.0,14.0,16.0,16.0,18.0,20.0,16.0,20.0,36.0,10,IK 99
+DM 5-kamp 2016,2016-06-12,male,Marcus Mørkedal,84.4,30.0,35.0,-40.0,40.0,45.0,-48.0,35.0,45.0,80.0,14,Ringsted IF
+DM 5-kamp 2016,2016-06-12,male,Alexander Schandorph,54.3,20.0,-22.0,-22.0,-26.0,26.0,30.0,20.0,30.0,50.0,12,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Katrine Bruhn,52.8,-65.0,65.0,68.0,78.0,82.0,-86.0,68.0,82.0,150.0,24,AK Atlas
+DM 5-kamp 2016,2016-06-12,female,Christina Trier Ejstrup,53.0,62.0,65.0,-67.0,80.0,-82.0,82.0,65.0,82.0,147.0,31,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Amanda Manfeld Groves,62.5,73.0,75.0,-77.0,82.0,-86.0,86.0,75.0,86.0,161.0,24,Bagsværd VK
+DM 5-kamp 2016,2016-06-12,female,Sandra Høgfeldt Jensen,57.8,-63.0,64.0,-67.0,75.0,79.0,82.0,64.0,82.0,146.0,22,AK Atlas
+DM 5-kamp 2016,2016-06-12,female,Amanda Novakowska Poulsen,61.3,62.0,-67.0,-67.0,82.0,86.0,-90.0,62.0,86.0,148.0,23,AK Atlas
+DM 5-kamp 2016,2016-06-12,female,Louise Vennekilde,90.0,73.0,78.0,-83.0,-93.0,95.0,-100.0,78.0,95.0,173.0,30,AK Atlas
+DM 5-kamp 2016,2016-06-12,female,Freja Obel Rosendahl,58.0,60.0,-63.0,-65.0,70.0,-74.0,-74.0,60.0,70.0,130.0,16,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Nicole Kaare Frømming,77.2,58.0,62.0,67.0,67.0,71.0,75.0,67.0,75.0,142.0,26,IK 99
+DM 5-kamp 2016,2016-06-12,female,Siff Wibling,47.4,42.0,44.0,46.0,48.0,-51.0,-53.0,46.0,48.0,94.0,13,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Victoria Obel Rosendahl,67.1,52.0,55.0,57.0,58.0,60.0,-63.0,57.0,60.0,117.0,19,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Rikke Koreska Andersen,68.2,50.0,-52.0,-53.0,60.0,63.0,-65.0,50.0,63.0,113.0,24,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Mariana Cartuliares,78.1,48.0,-53.0,53.0,64.0,68.0,-71.0,53.0,68.0,121.0,38,Fighters
+DM 5-kamp 2016,2016-06-12,female,Jasmin Agertoft,52.1,33.0,37.0,40.0,46.0,50.0,-53.0,40.0,50.0,90.0,14,Bagsværd VK
+DM 5-kamp 2016,2016-06-12,female,Monica Mazzoli,75.3,42.0,-45.0,-45.0,50.0,53.0,56.0,42.0,56.0,98.0,24,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Samia Danris,46.5,29.0,-32.0,-32.0,39.0,42.0,-44.0,29.0,42.0,71.0,14,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Emilie Schmidt-Lund,54.9,30.0,33.0,35.0,-38.0,38.0,41.0,35.0,41.0,76.0,13,IK 99
+DM 5-kamp 2016,2016-06-12,female,Nanna Nørregaard Bokelmann,66.1,33.0,35.0,37.0,40.0,42.0,44.0,37.0,44.0,81.0,12,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Pandora Julie Oppermann,39.4,17.0,19.0,-21.0,22.0,25.0,27.0,19.0,27.0,46.0,12,IK 99
+DM 5-kamp 2016,2016-06-12,female,Julie Kuhre Nyrup,34.0,13.0,15.0,16.0,16.0,-18.0,18.0,16.0,18.0,34.0,9,AK Viking
+DM 5-kamp 2016,2016-06-12,female,Mette Fasmila Pedersen,68.0,70.0,-73.0,-73.0,-83.0,-83.0,-83.0,70.0,0.0,0.0,23,AK Viking

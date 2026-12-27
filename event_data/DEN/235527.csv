@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+PROMOTION CUP,2002-06-29,male,Henrik Nobel,105.0,137.5,0.0,0.0,167.5,0.0,0.0,137.5,167.5,305.0,28,AK Gotha
+PROMOTION CUP,2002-06-29,male,Kristian Kofod,84.0,105.0,0.0,0.0,137.5,0.0,0.0,105.0,137.5,242.5,18,Bagsværd VK
+PROMOTION CUP,2002-06-29,male,Theis Larsen,74.0,75.0,0.0,0.0,110.0,0.0,0.0,75.0,110.0,185.0,16,Ringsted IF
+PROMOTION CUP,2002-06-29,female,Anja Bærentsen,63.0,62.5,0.0,0.0,77.5,0.0,0.0,62.5,77.5,140.0,23,AK Jyden

@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Tartumaa lahtised MV,2023-01-14,female Naised -45kg,Carolin Jalast,33.4,21.0,23.0,25.0,28.0,30.0,32.0,25.0,32.0,57.0,12,Vargamäe
+Tartumaa lahtised MV,2023-01-14,female Naised -45kg,Liisa Babak,44.7,30.0,32.0,-34.0,32.0,35.0,37.0,32.0,37.0,69.0,13,Vargamäe
+Tartumaa lahtised MV,2023-01-14,female Naised -45kg,Göta Veskioja,39.0,11.0,13.0,15.0,15.0,17.0,19.0,15.0,19.0,34.0,11,Jõud Junior
+Tartumaa lahtised MV,2023-01-14,female Naised -49kg,Lisann-Izabel Razduvalov,47.3,20.0,22.0,-24.0,28.0,30.0,32.0,22.0,32.0,54.0,11,Vargamäe
+Tartumaa lahtised MV,2023-01-14,female Naised -55kg,Sandija Keiša,51.6,45.0,49.0,-52.0,55.0,-58.0,0.0,49.0,55.0,104.0,0,Balvi
+Tartumaa lahtised MV,2023-01-14,female Naised +64kg,Inger-Iris Prants,88.25,53.0,0.0,-58.0,40.0,0.0,0.0,53.0,40.0,93.0,14,Vargamäe
+Tartumaa lahtised MV,2023-01-14,female Naised +64kg,Anna Karolina Polli,91.3,25.0,28.0,30.0,35.0,-39.0,39.0,30.0,39.0,69.0,14,Mäksa
+Tartumaa lahtised MV,2023-01-14,female Naised +64kg,Johanna Haljasorg,122.4,56.0,-61.0,63.0,78.0,-84.0,-85.0,63.0,78.0,141.0,18,Mäksa
+Tartumaa lahtised MV,2023-01-14,female Naised +64kg,Mona Saar,73.2,68.0,0.0,-75.0,85.0,-90.0,0.0,68.0,85.0,153.0,21,Mäksa
+Tartumaa lahtised MV,2023-01-14,male Mehed -34kg,Jasper Kikerman,28.05,8.0,9.0,10.0,9.0,10.0,11.0,10.0,11.0,21.0,0,Mäksa
+Tartumaa lahtised MV,2023-01-14,male Mehed -34kg,Allar Smirnov,19.8,5.0,6.0,7.0,7.0,-8.0,9.0,7.0,9.0,16.0,9,Jõud Junior
+Tartumaa lahtised MV,2023-01-14,male Mehed -34kg,Gustas Kergis Kariks,27.5,14.0,-16.0,16.0,20.0,22.0,-23.0,16.0,22.0,38.0,0,Balvi
+Tartumaa lahtised MV,2023-01-14,male Mehed -55kg,Radim Fadejev,46.9,24.0,26.0,28.0,31.0,34.0,-36.0,28.0,34.0,62.0,11,Jõud Junior
+Tartumaa lahtised MV,2023-01-14,male Mehed -55kg,Daniel Purk,35.9,33.0,35.0,37.0,42.0,44.0,-46.0,37.0,44.0,81.0,13,Vargamäe
+Tartumaa lahtised MV,2023-01-14,male Mehed -55kg,Nikita Silin,40.2,34.0,37.0,39.0,43.0,46.0,48.0,39.0,48.0,87.0,13,Jõud Junior
+Tartumaa lahtised MV,2023-01-14,male Mehed -55kg,Nikita Merkurjev,46.95,-44.0,44.0,48.0,53.0,56.0,59.0,48.0,59.0,107.0,13,Jõud Junior
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Alex Purk,58.0,20.0,22.0,-23.0,26.0,-29.0,-29.0,22.0,26.0,48.0,14,Vargamäe
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Linards Kolecenoks,56.25,38.0,-41.0,-41.0,50.0,53.0,-56.0,38.0,53.0,91.0,0,Balvi
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Harijs Bisenieks,55.65,40.0,45.0,-48.0,50.0,55.0,58.0,45.0,58.0,103.0,0,Balvi
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Erki Jalast,63.45,55.0,-58.0,-58.0,65.0,70.0,-73.0,55.0,70.0,125.0,15,Vargamäe
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Joonas Aviste,66.2,23.0,26.0,28.0,31.0,34.0,36.0,28.0,36.0,64.0,14,Mäksa
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Deivids Lukins,65.8,20.0,22.0,24.0,28.0,31.0,33.0,24.0,33.0,57.0,0,Balvi
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Maksim Javorski,67.65,25.0,28.0,30.0,33.0,36.0,38.0,30.0,38.0,68.0,13,Jõud Junior
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Ken-kendrick Lill,70.5,25.0,28.0,31.0,35.0,38.0,40.0,31.0,40.0,71.0,12,Mäksa
+Tartumaa lahtised MV,2023-01-14,male Mehed -61kg,Andis Zelcs,71.8,65.0,70.0,73.0,80.0,-85.0,85.0,73.0,85.0,158.0,0,Balvi
+Tartumaa lahtised MV,2023-01-14,male Mehed -89 kg,Carlis Vaino,87.5,25.0,29.0,32.0,33.0,36.0,38.0,32.0,38.0,70.0,13,Mäksa
+Tartumaa lahtised MV,2023-01-14,male Mehed -89 kg,Kait Viks,82.85,75.0,79.0,-81.0,93.0,97.0,0.0,79.0,97.0,176.0,16,Vargamäe
+Tartumaa lahtised MV,2023-01-14,male Mehed -89 kg,Aimar Kiivits,85.85,84.0,89.0,-91.0,82.0,0.0,0.0,89.0,82.0,171.0,18,Mäksa
+Tartumaa lahtised MV,2023-01-14,male Mehed -89 kg,Raivo Nagels,84.25,80.0,85.0,-90.0,100.0,105.0,-110.0,85.0,105.0,190.0,16,Balvi
+Tartumaa lahtised MV,2023-01-14,male Mehed -96kg,Karl-Jaagup Kägu,93.3,-60.0,60.0,-65.0,80.0,-85.0,0.0,60.0,80.0,140.0,19,Mäksa
+Tartumaa lahtised MV,2023-01-14,male Mehed -96kg,Artjoms Jaroha,89.9,40.0,45.0,-48.0,55.0,-60.0,-60.0,45.0,55.0,100.0,0,Balvi
+Tartumaa lahtised MV,2023-01-14,male Mehed -96kg,Maksims Bistrovs,95.8,80.0,-85.0,87.0,95.0,100.0,105.0,87.0,105.0,192.0,0,Balvi
+Tartumaa lahtised MV,2023-01-14,male Mehed -102kg,Andres Viksi,98.9,125.0,135.0,-140.0,153.0,160.0,165.0,135.0,165.0,300.0,34,Olustvere
+Tartumaa lahtised MV,2023-01-14,male Mehed -102kg,Ralf Grünberg,104.4,55.0,60.0,65.0,75.0,-85.0,-85.0,65.0,75.0,140.0,15,Olustvere
+Tartumaa lahtised MV,2023-01-14,male Mehed -102kg,Tristan Abel,102.2,80.0,-85.0,-85.0,105.0,-111.0,-112.0,80.0,105.0,185.0,21,+35
+Tartumaa lahtised MV,2023-01-14,male Mehed -102kg,Jaanus Hiiemäe,103.8,110.0,-119.0,120.0,140.0,150.0,-156.0,120.0,150.0,270.0,49,+35

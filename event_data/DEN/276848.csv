@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+VM 2023,2023-09-13,male -102kg,Jacob Alexander Panayotis Diakovasilis,101.89,142.0,146.0,-149.0,178.0,-185.0,-190.0,146.0,178.0,324.0,26,Århus Atlet Klub
+VM 2023,2023-09-13,female -59kg,Amalie Løvind,58.61,79.0,-82.0,82.0,103.0,106.0,-110.0,82.0,106.0,188.0,29,Ålholm IF
+VM 2023,2023-09-13,female -76kg,Laura Vest Tolstrup,73.63,89.0,-92.0,93.0,-116.0,116.0,-120.0,93.0,116.0,209.0,26,Århus Atlet Klub
+VM 2023,2023-09-13,female -87kg,Anne Sofie Vejsgaard Jensen,86.91,100.0,-105.0,105.0,-118.0,118.0,-122.0,105.0,118.0,223.0,25,Hobro SVF

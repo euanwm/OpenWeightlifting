@@ -1,0 +1,51 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM 5-Kamp 2010,2010-06-05,male,Hans Bagge,92.6,105.0,113.0,-115.0,135.0,140.0,-0.0,113.0,140.0,253.0,16,Ålholm IF
+DM 5-Kamp 2010,2010-06-05,male,Stefan Petersen,78.3,95.0,100.0,-103.0,-120.0,120.0,-122.0,100.0,120.0,220.0,18,HG Vægtløftning/Styrkeløft
+DM 5-Kamp 2010,2010-06-05,male,Kasper Mikkelsen,73.9,77.0,82.0,87.0,100.0,-105.0,110.0,87.0,110.0,197.0,15,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Kris Suckow-Breum,66.6,72.0,76.0,80.0,95.0,100.0,-0.0,80.0,100.0,180.0,15,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Dennis Pedersen,73.0,75.0,80.0,-85.0,97.0,101.0,105.0,80.0,105.0,185.0,15,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,David Jensen,59.3,61.0,65.0,-68.0,75.0,79.0,-82.0,65.0,79.0,144.0,14,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Daniel Pablo Martinus Høybye,69.0,67.0,70.0,-72.0,87.0,-91.0,-91.0,70.0,87.0,157.0,15,Ålholm IF
+DM 5-Kamp 2010,2010-06-05,male,Omed Alam,36.4,40.0,-42.0,-42.0,45.0,48.0,-0.0,40.0,48.0,88.0,11,Ålholm IF
+DM 5-Kamp 2010,2010-06-05,male,Mathias Fosbo,77.6,55.0,60.0,63.0,70.0,75.0,78.0,63.0,78.0,141.0,17,IK 99
+DM 5-Kamp 2010,2010-06-05,male,Mico Rohrberg,61.0,44.0,49.0,52.0,57.0,62.0,66.0,52.0,66.0,118.0,13,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Oliver Nissen,52.4,43.0,46.0,-47.0,53.0,56.0,59.0,46.0,59.0,105.0,14,Ålholm IF
+DM 5-Kamp 2010,2010-06-05,male,Martin Andersen,32.2,25.0,27.0,28.0,34.0,36.0,38.0,28.0,38.0,66.0,11,Ålholm IF
+DM 5-Kamp 2010,2010-06-05,male,Malte Morten Dau,57.4,45.0,47.0,-50.0,55.0,-60.0,60.0,47.0,60.0,107.0,15,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Simon Nielsen,62.3,42.0,46.0,-50.0,57.0,60.0,63.0,46.0,63.0,109.0,15,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Rune Eisig,68.5,47.0,-50.0,50.0,58.0,61.0,64.0,50.0,64.0,114.0,14,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Hjalte Petersen,41.2,30.0,-32.0,32.0,40.0,-43.0,43.0,32.0,43.0,75.0,12,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Albert Petersen,47.4,35.0,38.0,-40.0,42.0,45.0,47.0,38.0,47.0,85.0,12,IK 99
+DM 5-Kamp 2010,2010-06-05,male,Emil Nielsen,73.8,-46.0,48.0,-50.0,-62.0,62.0,65.0,48.0,65.0,113.0,12,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Carol Podjaska,62.3,39.0,-43.0,44.0,51.0,56.0,-63.0,44.0,56.0,100.0,13,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Nicolai H. Andersen,46.1,-30.0,30.0,33.0,40.0,45.0,-48.0,33.0,45.0,78.0,13,Ålholm IF
+DM 5-Kamp 2010,2010-06-05,male,Isah Gyldenris,42.5,26.0,30.0,-33.0,35.0,39.0,41.0,30.0,41.0,71.0,12,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Samuel Gyldenris,32.8,18.0,22.0,24.0,23.0,28.0,30.0,24.0,30.0,54.0,10,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Oliver Hendriksen,44.1,25.0,28.0,-31.0,35.0,38.0,40.0,28.0,40.0,68.0,13,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Jalal A el Awkawi,34.7,20.0,22.0,24.0,25.0,29.0,-34.0,24.0,29.0,53.0,13,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Kasper Bredahl,47.5,25.0,27.0,29.0,37.0,39.0,41.0,29.0,41.0,70.0,13,VK 49
+DM 5-Kamp 2010,2010-06-05,male,Morten Mattias Mikkelsen,39.6,19.0,23.0,-27.0,28.0,-31.0,31.0,23.0,31.0,54.0,10,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Lukas Rasmussen,54.8,25.0,30.0,-33.0,33.0,38.0,41.0,30.0,41.0,71.0,12,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Phillip Chor,42.1,20.0,23.0,25.0,26.0,27.0,31.0,25.0,31.0,56.0,11,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Magnus Kampman Brun,43.4,23.0,25.0,27.0,30.0,-33.0,-36.0,27.0,30.0,57.0,11,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Arthur Petersen,35.2,19.0,-21.0,-21.0,22.0,25.0,27.0,19.0,27.0,46.0,10,IK 99
+DM 5-Kamp 2010,2010-06-05,male,Casper Dokkedal,33.5,-14.0,14.0,15.0,22.0,24.0,26.0,15.0,26.0,41.0,11,VK 49
+DM 5-Kamp 2010,2010-06-05,male,Mikkel Hallund Christensen,39.7,15.0,18.0,19.0,25.0,28.0,29.0,19.0,29.0,48.0,9,AK Jyden
+DM 5-Kamp 2010,2010-06-05,male,Michael Haber Tomassen,32.4,15.0,16.0,-17.0,17.0,-19.0,20.0,16.0,20.0,36.0,11,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Carsten Haber Tomassen,58.4,24.0,26.0,-28.0,27.0,30.0,33.0,26.0,33.0,59.0,12,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Can Dzerferowski,49.2,20.0,21.0,-24.0,24.0,26.0,28.0,21.0,28.0,49.0,10,AK Viking
+DM 5-Kamp 2010,2010-06-05,male,Thor Jensen,56.7,-16.0,16.0,19.0,26.0,29.0,30.0,19.0,30.0,49.0,10,AK Jyden
+DM 5-Kamp 2010,2010-06-05,male,Mads Hedegård,61.5,15.0,18.0,-26.0,23.0,29.0,-32.0,18.0,29.0,47.0,13,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Job Elsafty,48.5,12.0,15.0,18.0,14.0,18.0,-23.0,18.0,18.0,36.0,9,AK Atlas
+DM 5-Kamp 2010,2010-06-05,male,Viktor Hollkær,30.4,7.0,10.0,12.0,10.0,-13.0,-14.0,12.0,10.0,22.0,9,HG Vægtløftning/Styrkeløft
+DM 5-Kamp 2010,2010-06-05,female,Zabrina Møller Petersen,52.8,37.0,39.0,41.0,52.0,54.0,56.0,41.0,56.0,97.0,17,AK Atlas
+DM 5-Kamp 2010,2010-06-05,female,Line Jacobsen,60.5,-42.0,-42.0,42.0,55.0,60.0,61.0,42.0,61.0,103.0,17,AK Jyden
+DM 5-Kamp 2010,2010-06-05,female,Sasha Suckow-Breum,27.5,15.0,17.0,19.0,19.0,23.0,25.0,19.0,25.0,44.0,9,AK Atlas
+DM 5-Kamp 2010,2010-06-05,female,Jessie Sarah Larsen,40.3,24.0,-27.0,27.0,33.0,36.0,37.0,27.0,37.0,64.0,11,Ålholm IF
+DM 5-Kamp 2010,2010-06-05,female,Asta Hendriksen,28.3,16.0,18.0,19.0,20.0,23.0,25.0,19.0,25.0,44.0,9,AK Atlas
+DM 5-Kamp 2010,2010-06-05,female,Mathilde Aagaard,58.3,28.0,-30.0,32.0,-38.0,38.0,-40.0,32.0,38.0,70.0,13,Bokseklubben Limfjord
+DM 5-Kamp 2010,2010-06-05,female,Julie Kaus Giessing,39.9,18.0,-21.0,-23.0,21.0,25.0,27.0,18.0,27.0,45.0,10,AK Viking
+DM 5-Kamp 2010,2010-06-05,female,Katja Petersen,30.7,12.0,14.0,15.0,15.0,17.0,19.0,15.0,19.0,34.0,10,AK Viking
+DM 5-Kamp 2010,2010-06-05,female,Sofie Garsdal,52.4,17.0,20.0,-25.0,27.0,32.0,35.0,20.0,35.0,55.0,14,AK Gotha
+DM 5-Kamp 2010,2010-06-05,female,Malene Rasmussen,27.4,10.0,11.0,-12.0,12.0,13.0,-16.0,11.0,13.0,24.0,10,AK Atlas
+DM 5-Kamp 2010,2010-06-05,female,Sofie Kaus Giessing,29.4,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,7,AK Viking

@@ -1,0 +1,38 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Stockholms TF,2018-11-03,male -61kg,Jesse SHI,60.1,-78.0,78.0,85.0,100.0,104.0,108.0,85.0,108.0,193.0,24,Sundbybergs TK
+DM Stockholms TF,2018-11-03,male -73kg,Fabian CABRÉ,69.1,85.0,90.0,92.0,110.0,115.0,-120.0,92.0,115.0,207.0,17,Spårvägens TLK
+DM Stockholms TF,2018-11-03,male -73kg,Emin ISMAILOV,72.5,80.0,-90.0,-90.0,100.0,-110.0,110.0,80.0,110.0,190.0,35,Väsby AK
+DM Stockholms TF,2018-11-03,male -73kg,Ludvig ERICSON,71.4,-70.0,71.0,-75.0,90.0,-95.0,-99.0,71.0,90.0,161.0,22,Vallentuna TK
+DM Stockholms TF,2018-11-03,male -81kg,Samir RAHBI,81.0,-98.0,99.0,105.0,120.0,125.0,-132.0,105.0,125.0,230.0,19,Vallentuna TK
+DM Stockholms TF,2018-11-03,male -81kg,Sebastian WESTERLUND,74.1,84.0,88.0,91.0,105.0,110.0,115.0,91.0,115.0,206.0,20,Spårvägens TLK
+DM Stockholms TF,2018-11-03,male -81kg,Tom JOHANSSON,80.9,80.0,85.0,-89.0,100.0,-105.0,-106.0,85.0,100.0,185.0,51,Sundbybergs TK
+DM Stockholms TF,2018-11-03,male -81kg,Jorma KORTELAINEN,80.0,63.0,69.0,73.0,88.0,92.0,-96.0,73.0,92.0,165.0,58,Vallentuna TK
+DM Stockholms TF,2018-11-03,male -81kg,Hans MAGNUSSON,80.6,35.0,-40.0,42.0,53.0,-58.0,-59.0,42.0,53.0,95.0,73,Vallentuna TK
+DM Stockholms TF,2018-11-03,male -89kg,Niclas SKARNES,87.7,108.0,-113.0,-113.0,-130.0,130.0,138.0,108.0,138.0,246.0,30,Nordic AK
+DM Stockholms TF,2018-11-03,male -89kg,Mats WILEEN HULTMAN,87.4,72.0,75.0,-78.0,95.0,98.0,102.0,75.0,102.0,177.0,55,Nordic AK
+DM Stockholms TF,2018-11-03,male -89kg,Robert EKLUND,85.6,55.0,58.0,61.0,75.0,78.0,-81.0,61.0,78.0,139.0,35,Fit4Life TK
+DM Stockholms TF,2018-11-03,male -89kg,Per FORSLUND,84.9,45.0,50.0,55.0,60.0,65.0,-70.0,55.0,65.0,120.0,75,Väsby AK
+DM Stockholms TF,2018-11-03,male -96kg,Christian SILFVERSKJÖLD,95.5,80.0,85.0,-90.0,100.0,105.0,111.0,85.0,111.0,196.0,29,IK Birka
+DM Stockholms TF,2018-11-03,male -96kg,Leif ANDERSSON,95.3,38.0,42.0,-46.0,55.0,60.0,-65.0,42.0,60.0,102.0,67,Vallentuna TK
+DM Stockholms TF,2018-11-03,male +109kg,Emir KURTI,112.8,-115.0,-115.0,116.0,150.0,160.0,-0.0,116.0,160.0,276.0,24,Vallentuna TK
+DM Stockholms TF,2018-11-03,male +109kg,Tomas KARLSSON,132.1,108.0,-115.0,-115.0,138.0,142.0,145.0,108.0,145.0,253.0,45,Vallentuna TK
+DM Stockholms TF,2018-11-03,male +109kg,Christian SKYMAN,113.8,75.0,80.0,-85.0,95.0,103.0,108.0,80.0,108.0,188.0,46,Vallentuna TK
+DM Stockholms TF,2018-11-03,female -49  kg,Caroline LAGERBORG,46.7,40.0,43.0,45.0,55.0,58.0,61.0,45.0,61.0,106.0,32,Fit4Life TK
+DM Stockholms TF,2018-11-03,female -55kg,Cecilia LANDGREN,55.0,-68.0,68.0,72.0,-90.0,90.0,95.0,72.0,95.0,167.0,31,Stockholms AK
+DM Stockholms TF,2018-11-03,female -55kg,Anna VIKSTRÖM,53.9,-54.0,54.0,57.0,-68.0,-68.0,68.0,57.0,68.0,125.0,45,Vega AK
+DM Stockholms TF,2018-11-03,female -59kg,Kristine GUSTAFSSON,58.0,-47.0,-47.0,-47.0,-55.0,55.0,-60.0,0.0,55.0,0.0,29,IK Birka
+DM Stockholms TF,2018-11-03,female -64kg,Karin NYLÉN,62.9,63.0,66.0,-70.0,75.0,78.0,81.0,66.0,81.0,147.0,45,Vallentuna TK
+DM Stockholms TF,2018-11-03,female -64kg,Sara ELFSTRAND,62.3,44.0,47.0,50.0,57.0,-62.0,-62.0,50.0,57.0,107.0,28,IK Birka
+DM Stockholms TF,2018-11-03,female -71kg,Therese LINDELL,64.7,62.0,65.0,67.0,74.0,-78.0,78.0,67.0,78.0,145.0,28,Vallentuna TK
+DM Stockholms TF,2018-11-03,female -71kg,My BJERREGAARD,70.7,65.0,-68.0,-68.0,-75.0,-75.0,75.0,65.0,75.0,140.0,24,Nordic AK
+DM Stockholms TF,2018-11-03,female -71kg,Amanda GUSTAVSSON,68.2,53.0,55.0,57.0,63.0,65.0,68.0,57.0,68.0,125.0,24,Stockholms AK
+DM Stockholms TF,2018-11-03,female -71kg,Lina PETRELL,67.7,-53.0,54.0,56.0,66.0,-70.0,-70.0,56.0,66.0,122.0,45,Vallentuna TK
+DM Stockholms TF,2018-11-03,female -71kg,Carola HANSEN,68.7,10.0,43.0,45.0,60.0,63.0,-65.0,45.0,63.0,108.0,54,Nordic AK
+DM Stockholms TF,2018-11-03,female -71kg,Nike KELBEL,69.7,45.0,48.0,-50.0,54.0,58.0,60.0,48.0,60.0,108.0,20,Spårvägens TLK
+DM Stockholms TF,2018-11-03,female -71kg,Nasaa ZVGZEE,67.4,-44.0,44.0,-48.0,55.0,-58.0,-58.0,44.0,55.0,99.0,37,Vallentuna TK
+DM Stockholms TF,2018-11-03,female -71kg,Josefin SASSE,64.8,40.0,-45.0,-45.0,50.0,55.0,-60.0,40.0,55.0,95.0,25,IK Birka
+DM Stockholms TF,2018-11-03,female -76kg,Gabriella PRÖCKL,71.8,56.0,60.0,-63.0,70.0,-73.0,-73.0,60.0,70.0,130.0,28,Sundbybergs TK
+DM Stockholms TF,2018-11-03,female -76kg,Anna LILJEGREN,75.2,35.0,38.0,-41.0,50.0,53.0,-57.0,38.0,53.0,91.0,44,Vallentuna TK
+DM Stockholms TF,2018-11-03,female -81kg,Linnea HUUSKO,80.0,40.0,44.0,47.0,50.0,55.0,60.0,47.0,60.0,107.0,21,Vallentuna TK
+DM Stockholms TF,2018-11-03,female -87kg,Paula JUNHOV RINDBERG,87.0,90.0,-93.0,-93.0,108.0,-112.0,112.0,90.0,112.0,202.0,30,Stockholms AK
+DM Stockholms TF,2018-11-03,female +87kg,Emma ENGDAHL,122.5,35.0,38.0,-40.0,45.0,47.0,49.0,38.0,49.0,87.0,29,Väsby AK

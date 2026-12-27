@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2024-08-08,male - Veteran Menn over 60,Atle Rønning Kauppinen,81,75,-78,78,95,100,-103,78,100,178
-Grenland AK Seriestevne,2024-08-08,male - Veteran Menn over 60,Bjørnar Olsen,81,87,-90,0,100,-103,-103,87,100,187
-Grenland AK Seriestevne,2024-08-08,female - Senior Kvinner,Kjersti Skarvang Olsen,71,53,-55,55,61,65,70,55,70,125
-Grenland AK Seriestevne,2024-08-08,male - Veteran Menn over 40,Pavel Petukhov,96,80,84,-87,95,99,-102,84,99,183
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2024-08-08,female - Senior Kvinner 71kg,Kjersti Skarvang Olsen,0,53,-55,55,61,65,70,55,70,125,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-08-08,male - Veteran Menn over 40 96kg,Pavel Petukhov,0,80,84,-87,95,99,-102,84,99,183,0,Grenland AK,Veteran Menn over 40,Porsgrunn
+Grenland AK Seriestevne,2024-08-08,male - Veteran Menn over 60 81kg,Atle Rønning Kauppinen,0,75,-78,78,95,100,-103,78,100,178,0,Grenland AK,Veteran Menn over 60,Porsgrunn
+Grenland AK Seriestevne,2024-08-08,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,87,-90,0,100,-103,-103,87,100,187,0,Grenland AK,Veteran Menn over 60,Porsgrunn

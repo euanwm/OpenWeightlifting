@@ -1,9 +1,17 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Arwen Olea D. Ravneng,64,-21,21,-25,27,30,32,21,32,53
-T&IL National Regionsmesterskap,2024-06-08,female - Junior Kvinner,Hanna Maroofi,64,-67,-68,-68,0,0,0,0.0,0.0,0.0
-T&IL National Regionsmesterskap,2024-06-08,female - Junior Kvinner,Linn Kempinger,64,40,43,-46,54,58,-60,43,58,101
-T&IL National Regionsmesterskap,2024-06-08,female - Senior Kvinner,Louisa Hjelmås,87,70,74,78,85,90,92,78,92,170
-T&IL National Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Luna Wangberg Møgster,55,17,19,21,23,-26,26,21,26,47
-T&IL National Regionsmesterskap,2024-06-08,female - Junior Kvinner,Maria-Isabel Velasquez Lie,997,-60,64,-67,78,-82,-86,64,78,142
-T&IL National Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Mille Østli Dekke,81,43,-46,46,55,59,-63,46,59,105
-T&IL National Regionsmesterskap,2024-06-08,female - Senior Kvinner,Tinna Henriette Ringsaker,76,88,-91,-91,113,-117,-119,88,113,201
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 64kg,Arwen Olea D. Ravneng,0,-21,21,-25,27,30,32,21,32,53,0,T&IL National,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,female - Junior Kvinner 64kg,Hanna Maroofi,0,-67,-68,-68,0,0,0,0.0,0.0,0.0,0,Christiania AK,Junior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,female - Junior Kvinner 64kg,Linn Kempinger,0,40,43,-46,54,58,-60,43,58,101,0,Spydeberg Atletene,Junior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,female - Senior Kvinner 87kg,Louisa Hjelmås,0,70,74,78,85,90,92,78,92,170,0,Gjøvik AK,Senior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 55kg,Luna Wangberg Møgster,0,17,19,21,23,-26,26,21,26,47,0,T&IL National,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,female - Junior Kvinner +87kg,Maria-Isabel Velasquez Lie,0,-60,64,-67,78,-82,-86,64,78,142,0,Spydeberg Atletene,Junior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 81kg,Mille Østli Dekke,0,43,-46,46,55,59,-63,46,59,105,0,Spydeberg Atletene,Ungdom Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,female - Senior Kvinner 76kg,Tinna Henriette Ringsaker,0,88,-91,-91,113,-117,-119,88,113,201,0,Spydeberg Atletene,Senior Kvinner,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,male - Ungdom Menn 61kg,Cornelis Belsby,0,25,-28,28,37,39,-41,28,39,67,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,male - Veteran Menn over 45 67kg,Harald Borgebund,0,-63,63,-65,75,77,-78,63,77,140,0,T&IL National,Veteran Menn over 45,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,male - Ungdom Menn 67kg,Jørgen Bysveen,0,60,63,-65,76,79,82,63,82,145,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,male - Ungdom Menn 61kg,Marius Karagiannis,0,51,-54,55,62,66,-70,55,66,121,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,male - Senior Menn 102kg,Mikael Kristiansen,0,84,87,-90,106,110,113,87,113,200,0,Spydeberg Atletene,Senior Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,male - Senior Menn 96kg,Reza Benorouz,0,115,122,127,150,156,-162,127,156,283,0,Spydeberg Atletene,Senior Menn,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,40,42,45,60,62,-65,45,62,107,0,T&IL National,Veteran Menn over 50,Kulås alarmplass
+T&IL National Regionsmesterskap,2024-06-08,male - Senior Menn 81kg,Håkon E. Bekkevold,0,110,-115,115,140,145,150,115,150,265,0,Elverum AK,Senior Menn,Kulås alarmplass

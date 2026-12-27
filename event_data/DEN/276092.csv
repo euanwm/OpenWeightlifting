@@ -1,0 +1,61 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM masters 2019,2019-02-16,male -73kg,Kim R Buch,72.7,59.0,62.0,-66.0,-70.0,70.0,75.0,62.0,75.0,137.0,44,IK 99
+DM masters 2019,2019-02-16,male -73kg,Timo Sirkka,72.4,50.0,-55.0,-56.0,65.0,70.0,74.0,50.0,74.0,124.0,57,AK Heros
+DM masters 2019,2019-02-16,male -81kg,Henrik Eriksen,76.1,-77.0,77.0,82.0,97.0,104.0,-107.0,82.0,104.0,186.0,45,VK Kono
+DM masters 2019,2019-02-16,male -81kg,Timur Muratov,80.1,63.0,67.0,70.0,80.0,84.0,-87.0,70.0,84.0,154.0,43,Ålholm IF
+DM masters 2019,2019-02-16,male -81kg,Henrik Høst,79.6,59.0,-61.0,62.0,72.0,-75.0,76.0,62.0,76.0,138.0,58,Ålholm IF
+DM masters 2019,2019-02-16,male -81kg,Erik Lennett,76.9,50.0,55.0,57.0,70.0,74.0,76.0,57.0,76.0,133.0,69,Ringsted IF
+DM masters 2019,2019-02-16,male -81kg,Hans Henrik Jensen,74.4,42.0,46.0,49.0,58.0,-62.0,-62.0,49.0,58.0,107.0,58,AK Gotha
+DM masters 2019,2019-02-16,male -81kg,Keld Petersen,79.0,42.0,-47.0,47.0,60.0,-65.0,-65.0,47.0,60.0,107.0,64,AK Teutonia
+DM masters 2019,2019-02-16,male -89kg,Daniel Dokkedal,88.2,-95.0,95.0,-100.0,115.0,122.0,-0.0,95.0,122.0,217.0,43,VK 49
+DM masters 2019,2019-02-16,male -89kg,Ioan Lazar,87.5,92.0,96.0,98.0,115.0,-121.0,-121.0,98.0,115.0,213.0,43,AK Gotha
+DM masters 2019,2019-02-16,male -89kg,Kim Kaldahl,86.5,89.0,93.0,-98.0,110.0,-116.0,118.0,93.0,118.0,211.0,35,CF North Vægtløftning
+DM masters 2019,2019-02-16,male -89kg,Allan Flittner,88.7,-86.0,-86.0,86.0,-115.0,115.0,-122.0,86.0,115.0,201.0,42,HG Vægtløftning/Styrkeløft
+DM masters 2019,2019-02-16,male -89kg,Peter Banke,86.0,76.0,86.0,-95.0,101.0,-114.0,-114.0,86.0,101.0,187.0,49,VK 49
+DM masters 2019,2019-02-16,male -89kg,Henrik Schmidt-Lund,85.3,70.0,74.0,77.0,90.0,94.0,97.0,77.0,97.0,174.0,45,IK 99
+DM masters 2019,2019-02-16,male -89kg,Scott Graham,87.1,67.0,70.0,73.0,85.0,90.0,94.0,73.0,94.0,167.0,52,IK 99
+DM masters 2019,2019-02-16,male -89kg,Erling Johansen,81.2,55.0,-60.0,60.0,75.0,-80.0,-80.0,60.0,75.0,135.0,74,HG Vægtløftning/Styrkeløft
+DM masters 2019,2019-02-16,male -89kg,Preben Bejlegård Petersen,87.6,40.0,45.0,48.0,60.0,63.0,65.0,48.0,65.0,113.0,79,Ringsted IF
+DM masters 2019,2019-02-16,male -89kg,Ole Carstensen,87.4,40.0,-45.0,-0.0,48.0,52.0,55.0,40.0,55.0,95.0,75,VK Esbern Snare
+DM masters 2019,2019-02-16,male -96kg,Morten Trolle Ahrenkiel,94.6,102.0,109.0,114.0,115.0,126.0,-131.0,114.0,126.0,240.0,41,AK Gotha
+DM masters 2019,2019-02-16,male -96kg,Jeff Henriksen,92.6,-86.0,-86.0,86.0,102.0,-107.0,107.0,86.0,107.0,193.0,43,AK Thor
+DM masters 2019,2019-02-16,male -96kg,René Schultz Madsen,91.3,70.0,75.0,80.0,100.0,105.0,110.0,80.0,110.0,190.0,36,Løfteriet Vægtløftning
+DM masters 2019,2019-02-16,male -96kg,Alex Nielsen,93.3,63.0,66.0,-69.0,76.0,81.0,86.0,66.0,86.0,152.0,48,Ålholm IF
+DM masters 2019,2019-02-16,male -96kg,Rene Hansen,90.0,55.0,56.0,-57.0,-62.0,62.0,-63.0,56.0,62.0,118.0,74,AK Viking
+DM masters 2019,2019-02-16,male -102kg,Mads Thøgersø,100.8,-95.0,95.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,34,HG Vægtløftning/Styrkeløft
+DM masters 2019,2019-02-16,male -102kg,Morten Salling Gudnitz,97.8,94.0,100.0,-105.0,114.0,119.0,129.0,100.0,129.0,229.0,36,Ålholm IF
+DM masters 2019,2019-02-16,male -102kg,Morten Winston Bligaard,101.0,-82.0,82.0,85.0,103.0,108.0,-112.0,85.0,108.0,193.0,44,Aalborg VLF
+DM masters 2019,2019-02-16,male -102kg,Klaus Halbakken,98.2,80.0,86.0,-91.0,100.0,106.0,-110.0,86.0,106.0,192.0,37,AK Gotha
+DM masters 2019,2019-02-16,male -102kg,Peter Petersen,98.5,85.0,90.0,-92.0,-100.0,100.0,-102.0,90.0,100.0,190.0,60,HG Vægtløftning/Styrkeløft
+DM masters 2019,2019-02-16,male -102kg,Georg Olesen,99.2,70.0,76.0,80.0,100.0,105.0,-110.0,80.0,105.0,185.0,58,AK Jyden
+DM masters 2019,2019-02-16,male -102kg,Bjørn Nielsen,96.6,63.0,68.0,71.0,66.0,71.0,75.0,71.0,75.0,146.0,60,Roskilde AK
+DM masters 2019,2019-02-16,male -102kg,Per Hansen,101.5,57.0,-63.0,-63.0,70.0,74.0,76.0,57.0,76.0,133.0,61,VK 49
+DM masters 2019,2019-02-16,male -109kg,Thomas Sandager,102.6,-75.0,75.0,82.0,100.0,109.0,-0.0,82.0,109.0,191.0,56,HG Vægtløftning/Styrkeløft
+DM masters 2019,2019-02-16,male -109kg,Luis Peluffo,107.5,-80.0,80.0,85.0,95.0,100.0,105.0,85.0,105.0,190.0,45,IK 99
+DM masters 2019,2019-02-16,male -109kg,Thomas Prehn,104.5,75.0,80.0,-84.0,100.0,105.0,-111.0,80.0,105.0,185.0,44,IK 99
+DM masters 2019,2019-02-16,male +109kg,Michael Buth Rasmussen,124.4,105.0,110.0,115.0,135.0,140.0,145.0,115.0,145.0,260.0,37,AK Atlas
+DM masters 2019,2019-02-16,male +109kg,Jacob Jensen,118.5,85.0,90.0,95.0,-120.0,125.0,136.0,95.0,136.0,231.0,40,VK 49
+DM masters 2019,2019-02-16,female -55kg,Tina Himmelstrup Jensen,54.4,50.0,53.0,55.0,63.0,66.0,-69.0,55.0,66.0,121.0,35,IK 99
+DM masters 2019,2019-02-16,female -55kg,Linn Abildtrup,53.2,46.0,49.0,51.0,62.0,64.0,-66.0,51.0,64.0,115.0,42,CF North Vægtløftning
+DM masters 2019,2019-02-16,female -55kg,Marga Jørgensen,51.8,35.0,39.0,41.0,45.0,49.0,51.0,41.0,51.0,92.0,63,Ringsted IF
+DM masters 2019,2019-02-16,female -59kg,Natasha Cassone,58.8,48.0,52.0,55.0,67.0,70.0,-75.0,55.0,70.0,125.0,35,IK 99
+DM masters 2019,2019-02-16,female -59kg,Birgitte Bundgaard,55.8,47.0,-50.0,-50.0,57.0,59.0,61.0,47.0,61.0,108.0,52,Ålholm IF
+DM masters 2019,2019-02-16,female -64kg,Louise Merwald Poulsen,63.2,54.0,57.0,-60.0,65.0,70.0,-73.0,57.0,70.0,127.0,34,IK 99
+DM masters 2019,2019-02-16,female -64kg,Kristina Hauge Smith Hansen,62.6,51.0,-55.0,55.0,67.0,-71.0,-72.0,55.0,67.0,122.0,40,IK 99
+DM masters 2019,2019-02-16,female -64kg,Louise Cloos Toftdal,63.3,53.0,55.0,-57.0,64.0,66.0,-68.0,55.0,66.0,121.0,42,AK Atlas
+DM masters 2019,2019-02-16,female -64kg,Vibeke Kriegbaum,63.4,44.0,47.0,-49.0,57.0,60.0,63.0,47.0,63.0,110.0,50,IK 99
+DM masters 2019,2019-02-16,female -64kg,Lise Normann,63.8,42.0,45.0,-47.0,58.0,-61.0,-61.0,45.0,58.0,103.0,45,AK Atlas
+DM masters 2019,2019-02-16,female -64kg,Amanda Obel Rosendahl,62.7,37.0,-39.0,-40.0,52.0,-54.0,-54.0,37.0,52.0,89.0,56,AK Viking
+DM masters 2019,2019-02-16,female -71kg,Maya Schrøder,68.6,50.0,53.0,55.0,60.0,64.0,66.0,55.0,66.0,121.0,47,Ringsted IF
+DM masters 2019,2019-02-16,female -71kg,Birthe Carstensen,67.8,52.0,56.0,-60.0,64.0,-70.0,-72.0,56.0,64.0,120.0,36,VK 49
+DM masters 2019,2019-02-16,female -71kg,Karina Reinhold Haahr,69.6,-40.0,40.0,44.0,52.0,56.0,-61.0,44.0,56.0,100.0,45,WL 8600
+DM masters 2019,2019-02-16,female -71kg,Laura Muratov,69.0,38.0,41.0,-45.0,48.0,52.0,-56.0,41.0,52.0,93.0,40,Ålholm IF
+DM masters 2019,2019-02-16,female -71kg,Line Bornemann,66.3,27.0,29.0,31.0,38.0,41.0,44.0,31.0,44.0,75.0,44,IK 99
+DM masters 2019,2019-02-16,female -76kg,Tina Facius,72.5,56.0,59.0,62.0,66.0,69.0,72.0,62.0,72.0,134.0,38,Århus Atlet Klub
+DM masters 2019,2019-02-16,female -76kg,Tine Rindholm,73.3,45.0,50.0,52.0,65.0,70.0,72.0,52.0,72.0,124.0,40,IK 99
+DM masters 2019,2019-02-16,female -76kg,Kira Gall Henriksen,73.6,37.0,-39.0,39.0,52.0,54.0,56.0,39.0,56.0,95.0,48,AK Viking
+DM masters 2019,2019-02-16,female -76kg,Ann Frank Andresen,71.8,27.0,29.0,31.0,38.0,41.0,44.0,31.0,44.0,75.0,45,IK 99
+DM masters 2019,2019-02-16,female -81kg,Louise Gjelstrup,77.3,-44.0,44.0,46.0,57.0,-60.0,60.0,46.0,60.0,106.0,41,AK Atlas
+DM masters 2019,2019-02-16,female -81kg,Pouline Gringer,76.2,35.0,37.0,-0.0,45.0,49.0,52.0,37.0,52.0,89.0,47,Ringsted IF
+DM masters 2019,2019-02-16,female -87kg,Rikke Michaela Greve,83.2,28.0,31.0,33.0,37.0,40.0,43.0,33.0,43.0,76.0,38,IK 99
+DM masters 2019,2019-02-16,female +87kg,Anette Maria Christensen,93.3,69.0,-72.0,72.0,89.0,93.0,95.0,72.0,95.0,167.0,34,Bagsværd VK

@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Nasjonalt stevne,2025-11-19,female - Ungdom Kvinner,Ingrid Skag Skjefstad,44,42,44,-47,52,-55,55,44,55,99
-AK Bjørgvin Nasjonalt stevne,2025-11-19,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,63,62,64,66,78,81,-85,66,81,147
-AK Bjørgvin Nasjonalt stevne,2025-11-19,female - Senior Kvinner,Caroline Røsbø,77,63,66,-68,84,88,91,66,91,157
-AK Bjørgvin Nasjonalt stevne,2025-11-19,female - Veteran Kvinner over 35,Iselin Hatlenes,69,66,68,70,79,82,-85,70,82,152
-AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Ungdom Menn,Nathaniel Mortensen,71,13,15,17,18,20,22,17,22,39
-AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Ungdom Menn,Nikolai K. Aadland,999,106,111,116,140,146,-150,116,146,262
-AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Junior Menn,Jakub Karol Kudyba,94,95,100,103,-125,-125,-125,103,0.0,0.0
-AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Junior Menn,Jan Snarski,110,-55,55,60,75,80,85,60,85,145
-AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Veteran Menn over 45,Børge Aadland,110,-97,97,-100,134,-138,0,97,134,231
-AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Veteran Menn over 45,Svein Gunnar Standnes,110,70,-75,75,90,95,100,75,100,175
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Nasjonalt stevne,2025-11-19,female - Ungdom Kvinner 44kg,Ingrid Skag Skjefstad,0,42,44,-47,52,-55,55,44,55,99,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,female - Ungdom Kvinner 63kg,Sandra Viktoria N. Amundsen,0,62,64,66,78,81,-85,66,81,147,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,female - Senior Kvinner 77kg,Caroline Røsbø,0,63,66,-68,84,88,91,66,91,157,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,female - Veteran Kvinner over 35 69kg,Iselin Hatlenes,0,66,68,70,79,82,-85,70,82,152,0,AK Bjørgvin,Veteran Kvinner over 35,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Ungdom Menn 71kg,Nathaniel Mortensen,0,13,15,17,18,20,22,17,22,39,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Ungdom Menn +94kg,Nikolai K. Aadland,0,106,111,116,140,146,-150,116,146,262,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Junior Menn 94kg,Jakub Karol Kudyba,0,95,100,103,-125,-125,-125,103,0.0,0.0,0,Tambarskjelvar IL,Junior Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Junior Menn 110kg,Jan Snarski,0,-55,55,60,75,80,85,60,85,145,0,AK Bjørgvin,Junior Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Veteran Menn over 45 110kg,Børge Aadland,0,-97,97,-100,134,-138,0,97,134,231,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2025-11-19,male - Veteran Menn over 45 110kg,Svein Gunnar Standnes,0,70,-75,75,90,95,100,75,100,175,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen

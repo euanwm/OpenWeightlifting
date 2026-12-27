@@ -1,0 +1,26 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Fyns Mesterskab,2013-04-20,male,Brian Møller Larsen,88.0,115.0,120.0,125.0,130.0,140.0,150.0,125.0,150.0,275.0,25,Svendborg Motion og Vægttrænin
+Fyns Mesterskab,2013-04-20,male,Malte Rosen Rommedahl,86.6,100.0,-103.0,105.0,140.0,145.0,-150.0,105.0,145.0,250.0,24,VK Kono
+Fyns Mesterskab,2013-04-20,male,Frederik Jakobsen,71.3,-70.0,75.0,82.0,105.0,112.0,115.0,82.0,115.0,197.0,27,VK Kono
+Fyns Mesterskab,2013-04-20,male,Nikolaj Milandt,79.5,-83.0,83.0,86.0,112.0,115.0,117.0,86.0,117.0,203.0,23,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,male,Thomas Trøjborg Andersen,97.4,95.0,-100.0,100.0,110.0,-120.0,120.0,100.0,120.0,220.0,18,Svendborg Motion og Vægttrænin
+Fyns Mesterskab,2013-04-20,male,Inge Granhus,77.4,80.0,85.0,-90.0,110.0,-115.0,-115.0,85.0,110.0,195.0,24,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,male,Anders Frodo Mikkelsen,83.5,75.0,-80.0,80.0,110.0,112.0,114.0,80.0,114.0,194.0,29,VK Kono
+Fyns Mesterskab,2013-04-20,male,Christian Madsen,72.9,-77.0,-77.0,77.0,-100.0,100.0,-110.0,77.0,100.0,177.0,19,VK Kono
+Fyns Mesterskab,2013-04-20,male,Kristian Juul,78.0,70.0,75.0,-80.0,95.0,100.0,-105.0,75.0,100.0,175.0,22,VK Kono
+Fyns Mesterskab,2013-04-20,male,Steffen Mølgaard Larsen,92.9,75.0,78.0,80.0,100.0,105.0,-107.0,80.0,105.0,185.0,25,Svendborg Atlet Club
+Fyns Mesterskab,2013-04-20,male,Sebastian Køhler Frandsen,87.2,65.0,70.0,-75.0,95.0,-97.0,-97.0,70.0,95.0,165.0,24,Odense Body Builder Club
+Fyns Mesterskab,2013-04-20,male,Patric Vind Lübker,97.8,60.0,-70.0,75.0,80.0,90.0,-100.0,75.0,90.0,165.0,20,VK Kono
+Fyns Mesterskab,2013-04-20,male,Ronni Earl Frandsen,91.5,65.0,-70.0,70.0,80.0,87.0,90.0,70.0,90.0,160.0,27,Svendborg Atlet Club
+Fyns Mesterskab,2013-04-20,male,Peter Folmer,112.2,60.0,70.0,72.0,85.0,90.0,95.0,72.0,95.0,167.0,19,Svendborg Motion og Vægttrænin
+Fyns Mesterskab,2013-04-20,male,Jens Phannoi Hansen,89.3,65.0,-69.0,-71.0,80.0,85.0,-90.0,65.0,85.0,150.0,19,VK Kono
+Fyns Mesterskab,2013-04-20,male,Lasse Carøe Larsen,72.7,55.0,-60.0,60.0,70.0,75.0,-77.0,60.0,75.0,135.0,19,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,male,René Schultz Madsen,84.8,50.0,55.0,57.0,80.0,85.0,87.0,57.0,87.0,144.0,30,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,male,Mikal Prasad,122.1,-45.0,45.0,47.0,50.0,55.0,60.0,47.0,60.0,107.0,29,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,male,Christoffer Gammelgaard,81.9,-80.0,-80.0,82.0,-111.0,-111.0,-111.0,82.0,0.0,0.0,24,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,male,Jacob Heiner Søndergaard,62.0,-85.0,-85.0,-85.0,105.0,110.0,-115.0,0.0,110.0,0.0,28,VK Kono
+Fyns Mesterskab,2013-04-20,female,Julie Almsten,76.1,60.0,65.0,-70.0,75.0,-0.0,-0.0,65.0,75.0,140.0,25,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,female,Sigrun Katrinadóttir,66.8,50.0,55.0,-57.0,-70.0,72.0,75.0,55.0,75.0,130.0,24,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,female,Maja Thomassen,65.1,50.0,55.0,-58.0,65.0,-70.0,72.0,55.0,72.0,127.0,22,VK Kono
+Fyns Mesterskab,2013-04-20,female,Sandra Høgfeldt Jensen,52.6,40.0,-47.0,-50.0,52.0,57.0,-60.0,40.0,57.0,97.0,19,Løfteriet Vægtløftning
+Fyns Mesterskab,2013-04-20,female,Natalie Gammelgaard,69.7,32.0,35.0,-38.0,40.0,43.0,45.0,35.0,45.0,80.0,20,Løfteriet Vægtløftning

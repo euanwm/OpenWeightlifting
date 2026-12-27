@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM-SENIOR  2004,2004-02-21,male,Jesper Jørgensen,84.0,130.0,0.0,0.0,162.5,0.0,0.0,130.0,162.5,292.5,26,AK Jyden
+DM-SENIOR  2004,2004-02-21,male,Hans Jørgensen,83.0,125.0,0.0,0.0,160.0,0.0,0.0,125.0,160.0,285.0,43,Ålholm IF
+DM-SENIOR  2004,2004-02-21,male,Peter Banke,92.0,130.0,0.0,0.0,165.0,0.0,0.0,130.0,165.0,295.0,34,VK 49
+DM-SENIOR  2004,2004-02-21,male,Kim Lynge Pedersen,94.0,132.5,0.0,0.0,160.0,0.0,0.0,132.5,160.0,292.5,38,Hirtshals VK79
+DM-SENIOR  2004,2004-02-21,male,Jan Nissen,94.0,127.5,0.0,0.0,160.0,0.0,0.0,127.5,160.0,287.5,30,Ålholm IF
+DM-SENIOR  2004,2004-02-21,male,Alex Engell Thomsen,75.0,107.5,0.0,0.0,135.0,0.0,0.0,107.5,135.0,242.5,20,HG Vægtløftning/Styrkeløft
+DM-SENIOR  2004,2004-02-21,male,Jan Severinsen,77.0,112.5,0.0,0.0,127.5,0.0,0.0,112.5,127.5,240.0,24,AK Frem
+DM-SENIOR  2004,2004-02-21,male,Sonny Hartmann,69.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,35,AK Odin
+DM-SENIOR  2004,2004-02-21,male,Rasmus Nørgaard Christiansen,76.0,102.5,0.0,0.0,132.5,0.0,0.0,102.5,132.5,235.0,28,Ålholm IF
+DM-SENIOR  2004,2004-02-21,male,Peter K. Nielsen,97.0,110.0,0.0,0.0,140.0,0.0,0.0,110.0,140.0,250.0,43,Roskilde AK
+DM-SENIOR  2004,2004-02-21,male,David Troelsen,91.0,110.0,0.0,0.0,130.0,0.0,0.0,110.0,130.0,240.0,26,AK Gotha
+DM-SENIOR  2004,2004-02-21,male,Roland Giessing,118.0,120.0,0.0,0.0,140.0,0.0,0.0,120.0,140.0,260.0,37,AK Viking
+DM-SENIOR  2004,2004-02-21,male,Gordon Lund,87.0,107.5,0.0,0.0,125.0,0.0,0.0,107.5,125.0,232.5,37,AK Gotha
+DM-SENIOR  2004,2004-02-21,male,Lars Bojsen,81.0,100.0,0.0,0.0,122.5,0.0,0.0,100.0,122.5,222.5,16,VK 49
+DM-SENIOR  2004,2004-02-21,male,Martin Faber,83.0,97.5,0.0,0.0,127.5,0.0,0.0,97.5,127.5,225.0,32,Ålholm IF
+DM-SENIOR  2004,2004-02-21,male,Lasse Andersen,62.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,20,AK Viking
+DM-SENIOR  2004,2004-02-21,male,Magnus Rasmussen,84.0,97.5,0.0,0.0,115.0,0.0,0.0,97.5,115.0,212.5,19,HG Vægtløftning/Styrkeløft
+DM-SENIOR  2004,2004-02-21,male,Alexey Boubnov,72.0,90.0,0.0,0.0,105.0,0.0,0.0,90.0,105.0,195.0,19,IK 99
+DM-SENIOR  2004,2004-02-21,male,Mark Lessel Nielsen,61.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,16,IK 99
+DM-SENIOR  2004,2004-02-21,male,Jan Toft,68.0,85.0,0.0,0.0,102.5,0.0,0.0,85.0,102.5,187.5,34,Bagsværd VK
+DM-SENIOR  2004,2004-02-21,male,Dennis Thomsen,82.0,100.0,0.0,0.0,100.0,0.0,0.0,100.0,100.0,200.0,28,AK Jyden
+DM-SENIOR  2004,2004-02-21,male,Jimi Nielsen,85.0,87.5,0.0,0.0,115.0,0.0,0.0,87.5,115.0,202.5,31,AK Viking
+DM-SENIOR  2004,2004-02-21,male,Mikkel Andersen,69.0,80.0,0.0,0.0,97.5,0.0,0.0,80.0,97.5,177.5,15,AK Viking
+DM-SENIOR  2004,2004-02-21,male,Jacob Heiner Søndergaard,53.0,62.5,0.0,0.0,80.0,0.0,0.0,62.5,80.0,142.5,19,VK Kono
+DM-SENIOR  2004,2004-02-21,male,Nicolai Jørgensen,55.0,62.5,0.0,0.0,82.5,0.0,0.0,62.5,82.5,145.0,15,AK Atlas
+DM-SENIOR  2004,2004-02-21,male,Kennie Dahlmann,52.0,57.5,0.0,0.0,77.5,0.0,0.0,57.5,77.5,135.0,15,Ringsted IF
+DM-SENIOR  2004,2004-02-21,male,Thomas Hjort,110.0,82.5,0.0,0.0,117.5,0.0,0.0,82.5,117.5,200.0,30,AK Viking
+DM-SENIOR  2004,2004-02-21,male,Michael Andersen,68.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,16,AK Viking
+DM-SENIOR  2004,2004-02-21,male,Lasse Lessel Larsen,49.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,14,IK 99
+DM-SENIOR  2004,2004-02-21,male,Uffe Vilhelmsen,75.0,0.0,0.0,0.0,117.5,0.0,0.0,0.0,117.5,0.0,30,AK Viking
+DM-SENIOR  2004,2004-02-21,male,Preben Krebs,99.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,52,AK Jyden

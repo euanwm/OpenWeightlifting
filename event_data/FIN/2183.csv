@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,female 59,Kymäläinen Marju,56.8,72.0,0,0,86.0,0,0,72.0,86.0,158.0,31,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,female 64,Salminen Jenni,63.2,68.0,0,0,82.0,0,0,68.0,82.0,150.0,25,TaSi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,female 64,Skonbäck Petra,62.7,58.0,0,0,80.0,0,0,58.0,80.0,138.0,25,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,female 71,Teittinen Ilona,66.9,76.0,0,0,101.0,0,0,76.0,101.0,177.0,22,Herakles,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,female 76,Reini Olivia,72.3,65.0,0,0,86.0,0,0,65.0,86.0,151.0,21,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,female 76,Hankimo Katariina,72.4,54.0,0,0,66.0,0,0,54.0,66.0,120.0,40,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,female 87,Anria Sari,86.2,49.0,0,0,70.0,0,0,49.0,70.0,119.0,50,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,female 87,Ihalainen Salla,86.7,44.0,0,0,62.0,0,0,44.0,62.0,106.0,39,ViPa,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 61,Puurunen Eemeli,57.5,30.0,0,0,38.0,0,0,30.0,38.0,68.0,13,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 73,Törmä Matti,67.2,48.0,0,0,68.0,0,0,48.0,68.0,116.0,72,SumKu,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 73,Oikarinen Juhani,69.7,42.0,0,0,55.0,0,0,42.0,55.0,97.0,85,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 73,Rossi Pertti,68.7,27.0,0,0,33.0,0,0,27.0,33.0,60.0,81,KonnU,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 81,Jutila Henri,81.0,104.0,0,0,136.0,0,0,104.0,136.0,240.0,30,LeKi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 81,Mäkelä Leevi,75.6,80.0,0,0,95.0,0,0,80.0,95.0,175.0,18,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 81,Seppälä Pekka,77.7,70.0,0,0,85.0,0,0,70.0,85.0,155.0,64,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 81,Silvonen Tero,79.6,60.0,0,0,85.0,0,0,60.0,85.0,145.0,40,ViPa,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 89,Timonen Paavo,86.7,95.0,0,0,120.0,0,0,95.0,120.0,215.0,39,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 89,Ollila Patrik,88.0,77.0,0,0,100.0,0,0,77.0,100.0,177.0,34,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 89,Kouhia Mikael,85.0,117.0,0,0,0.0,0,0,117.0,0.0,0.0,28,TP,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 89,Varis Kari,88.1,55.0,0,0,0.0,0,0,55.0,0.0,0.0,70,KonnU,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 96,Karvinen Iiro,95.7,112.0,0,0,147.0,0,0,112.0,147.0,259.0,34,ViPa,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 96,Keskiniemi Matti,92.9,96.0,0,0,112.0,0,0,96.0,112.0,208.0,27,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 102,Rasi Jussi,101.8,65.0,0,0,95.0,0,0,65.0,95.0,160.0,45,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 102,Rousku Oleksi,100.2,70.0,0,0,85.0,0,0,70.0,85.0,155.0,23,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 109+,Permikangas Joel,125.3,118.0,0,0,148.0,0,0,118.0,148.0,266.0,29,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2023-02-04,male 109+,Vilen Mikko,115.1,95.0,0,0,45.0,0,0,95.0,45.0,140.0,41,KelVi,ks

@@ -1,0 +1,77 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JSM 2021 Landskrona,2021-12-04,male -55kg,Qamar ALDAHAN,54.6,-74.0,74.0,-77.0,86.0,-0.0,-0.0,74.0,86.0,160.0,14,Väsby AK
+JSM 2021 Landskrona,2021-12-04,male -55kg,Malte SANDBERG,54.5,54.0,57.0,58.0,65.0,68.0,72.0,58.0,72.0,130.0,14,HAK Greppet
+JSM 2021 Landskrona,2021-12-04,male -55kg,Casper PELINDER,48.1,50.0,-54.0,-54.0,65.0,67.0,-69.0,50.0,67.0,117.0,14,Trelleborgs ABK
+JSM 2021 Landskrona,2021-12-04,male -55kg,Amadeus SIVIUS,44.4,36.0,38.0,-40.0,45.0,47.0,48.0,38.0,48.0,86.0,14,Klippans KK
+JSM 2021 Landskrona,2021-12-04,male -61kg,Andy TOHA,61.0,90.0,-95.0,-100.0,115.0,-120.0,123.0,90.0,123.0,213.0,20,Jönköpings AK
+JSM 2021 Landskrona,2021-12-04,male -61kg,Charlie PALMÉR,60.3,48.0,51.0,53.0,59.0,62.0,65.0,53.0,65.0,118.0,14,Klippans KK
+JSM 2021 Landskrona,2021-12-04,male -61kg,Linus LEANDERSSON,59.4,48.0,-51.0,52.0,58.0,61.0,63.0,52.0,63.0,115.0,14,Klippans KK
+JSM 2021 Landskrona,2021-12-04,male -67kg,August QVIST,66.7,85.0,89.0,-92.0,105.0,109.0,-112.0,89.0,109.0,198.0,17,Bergsjö AK
+JSM 2021 Landskrona,2021-12-04,male -67kg,Simon LANG,63.7,81.0,85.0,86.0,103.0,109.0,-113.0,86.0,109.0,195.0,14,HAK Greppet
+JSM 2021 Landskrona,2021-12-04,male -67kg,Nils STANG,66.2,64.0,67.0,-70.0,80.0,83.0,-86.0,67.0,83.0,150.0,18,Stockholms AK
+JSM 2021 Landskrona,2021-12-04,male -67kg,Kevin KURULA,63.2,-86.0,-86.0,-86.0,93.0,97.0,-102.0,0.0,97.0,0.0,18,Allmänna SK
+JSM 2021 Landskrona,2021-12-04,male -73kg,Linus PERSSON,72.5,85.0,89.0,93.0,120.0,-126.0,128.0,93.0,128.0,221.0,16,Sörby BoIS
+JSM 2021 Landskrona,2021-12-04,male -73kg,Andy CHRIS BASUKO,69.8,-68.0,-68.0,69.0,92.0,96.0,100.0,69.0,100.0,169.0,15,Falköpings AIK
+JSM 2021 Landskrona,2021-12-04,male -73kg,Oliver PERSSON,70.0,-68.0,68.0,71.0,80.0,-85.0,-87.0,71.0,80.0,151.0,14,Sörby BoIS
+JSM 2021 Landskrona,2021-12-04,male -73kg,Alfred GRABAR,72.0,43.0,47.0,52.0,55.0,62.0,67.0,52.0,67.0,119.0,14,Jönköpings AK
+JSM 2021 Landskrona,2021-12-04,male -73kg,Tihm WARDAH-LILJEGREN,68.2,30.0,33.0,37.0,40.0,-44.0,-44.0,37.0,40.0,77.0,13,Jönköpings AK
+JSM 2021 Landskrona,2021-12-04,male -81kg,William KARLSSON,80.3,-105.0,106.0,110.0,122.0,-123.0,-126.0,110.0,122.0,232.0,19,Ronneby AK
+JSM 2021 Landskrona,2021-12-04,male -81kg,Alexander LEYTON,80.1,94.0,97.0,101.0,110.0,-117.0,120.0,101.0,120.0,221.0,17,HAK Greppet
+JSM 2021 Landskrona,2021-12-04,male -81kg,Eric SVENSSON,79.0,96.0,101.0,104.0,116.0,-121.0,-124.0,104.0,116.0,220.0,18,Trelleborgs ABK
+JSM 2021 Landskrona,2021-12-04,male -81kg,Linus STILLMAN,79.2,90.0,-93.0,-95.0,-115.0,115.0,120.0,90.0,120.0,210.0,20,Visby AK
+JSM 2021 Landskrona,2021-12-04,male -81kg,Noah VIKLUND,78.5,86.0,91.0,93.0,103.0,-107.0,111.0,93.0,111.0,204.0,18,Falu AK
+JSM 2021 Landskrona,2021-12-04,male -81kg,Ayob HUSEIN,79.8,80.0,-84.0,84.0,98.0,102.0,-105.0,84.0,102.0,186.0,20,Allmänna SK
+JSM 2021 Landskrona,2021-12-04,male -81kg,David WEST,80.1,100.0,-106.0,106.0,-125.0,-128.0,-128.0,106.0,0.0,0.0,20,Vilhelmina TK
+JSM 2021 Landskrona,2021-12-04,male -89kg,Victor SUNDH,88.6,117.0,122.0,-125.0,138.0,145.0,150.0,122.0,150.0,272.0,18,Spårvägens TLK
+JSM 2021 Landskrona,2021-12-04,male -89kg,Alvin BROMAN,85.1,-116.0,116.0,121.0,144.0,147.0,-152.0,121.0,147.0,268.0,18,Landskrona AK
+JSM 2021 Landskrona,2021-12-04,male -89kg,Victor GÖRANSSON MÖLLER,87.2,81.0,85.0,87.0,-110.0,110.0,-115.0,87.0,110.0,197.0,17,Sörby BoIS
+JSM 2021 Landskrona,2021-12-04,male -89kg,Wiktor WARDHOFF,87.3,75.0,80.0,-83.0,-100.0,-101.0,101.0,80.0,101.0,181.0,19,Norrköpings AK
+JSM 2021 Landskrona,2021-12-04,male -89kg,Bernard JOHNSEN,85.7,36.0,40.0,-43.0,57.0,-62.0,-62.0,40.0,57.0,97.0,16,Jönköpings AK
+JSM 2021 Landskrona,2021-12-04,male -96kg,Mohammad MUSAVI,93.2,94.0,98.0,102.0,-114.0,115.0,120.0,102.0,120.0,222.0,16,Jönköpings AK
+JSM 2021 Landskrona,2021-12-04,male -96kg,Felix ENGSTRÖM WALLMAN,94.3,95.0,-100.0,-102.0,117.0,122.0,-128.0,95.0,122.0,217.0,15,Borlänge AK
+JSM 2021 Landskrona,2021-12-04,male -96kg,Alexander MDIVANI,94.6,92.0,96.0,-102.0,115.0,117.0,-123.0,96.0,117.0,213.0,20,Stockholms AK
+JSM 2021 Landskrona,2021-12-04,male -96kg,Oskar JILDERBO,93.4,68.0,72.0,76.0,85.0,-91.0,93.0,76.0,93.0,169.0,17,Skara AK
+JSM 2021 Landskrona,2021-12-04,male -102kg,Jesper WESTIN,99.0,105.0,-111.0,-114.0,125.0,132.0,137.0,105.0,137.0,242.0,19,Enångers AK
+JSM 2021 Landskrona,2021-12-04,male -102kg,Rasmus LINDQVIST,97.6,65.0,70.0,-74.0,75.0,80.0,-85.0,70.0,80.0,150.0,18,Landskrona AK
+JSM 2021 Landskrona,2021-12-04,male +109kg,Eddie FOGELBERG,113.7,-95.0,95.0,-100.0,117.0,125.0,129.0,95.0,129.0,224.0,15,Sörby BoIS
+JSM 2021 Landskrona,2021-12-04,male +109kg,Elvis PERSSON,112.6,80.0,85.0,-86.0,110.0,-115.0,-117.0,85.0,110.0,195.0,15,Olofströms FK
+JSM 2021 Landskrona,2021-12-04,female -45kg,Saga HEISKANEN,40.9,25.0,-29.0,29.0,36.0,-39.0,40.0,29.0,40.0,69.0,13,Olofströms FK
+JSM 2021 Landskrona,2021-12-04,female -49  kg,Emilia ALEXANDERSSON,45.4,21.0,-24.0,-24.0,32.0,36.0,-40.0,21.0,36.0,57.0,12,Landskrona AK
+JSM 2021 Landskrona,2021-12-04,female -55kg,Emely PERSSON,52.7,48.0,51.0,-54.0,58.0,61.0,63.0,51.0,63.0,114.0,15,Borlänge AK
+JSM 2021 Landskrona,2021-12-04,female -55kg,Tindra WESSMAN,54.5,47.0,49.0,51.0,58.0,-61.0,62.0,51.0,62.0,113.0,19,Allmänna SK
+JSM 2021 Landskrona,2021-12-04,female -55kg,Zejna TURKOVIC,53.3,46.0,48.0,50.0,50.0,53.0,56.0,50.0,56.0,106.0,17,Landskrona AK
+JSM 2021 Landskrona,2021-12-04,female -55kg,Elisa DONNERHAG,52.1,45.0,-47.0,47.0,55.0,56.0,-58.0,47.0,56.0,103.0,14,Landskrona AK
+JSM 2021 Landskrona,2021-12-04,female -55kg,Ellen LIBERG,55.0,-40.0,41.0,-44.0,45.0,-49.0,-49.0,41.0,45.0,86.0,18,Norrköpings AK
+JSM 2021 Landskrona,2021-12-04,female -59kg,Tilde MUHRMAN,57.8,70.0,73.0,-76.0,91.0,95.0,-101.0,73.0,95.0,168.0,17,Falu AK
+JSM 2021 Landskrona,2021-12-04,female -59kg,Nellie VIKSTRÖM,57.8,62.0,65.0,-67.0,82.0,85.0,-87.0,65.0,85.0,150.0,14,Falu AK
+JSM 2021 Landskrona,2021-12-04,female -59kg,Freya KOSKELA,57.9,52.0,55.0,57.0,-70.0,70.0,74.0,57.0,74.0,131.0,13,Olofströms FK
+JSM 2021 Landskrona,2021-12-04,female -59kg,Fiona NORDSTRÖM,57.2,48.0,51.0,54.0,56.0,60.0,64.0,54.0,64.0,118.0,18,Vilhelmina TK
+JSM 2021 Landskrona,2021-12-04,female -59kg,Tilde WESSMAN,58.0,-47.0,47.0,48.0,56.0,57.0,58.0,48.0,58.0,106.0,19,Allmänna SK
+JSM 2021 Landskrona,2021-12-04,female -64kg,Jennifer ANDERSSON,61.63,67.0,71.0,74.0,88.0,-93.0,-96.0,74.0,88.0,162.0,20,AK Nilas
+JSM 2021 Landskrona,2021-12-04,female -64kg,Filippa STRANDBERG,63.49,68.0,71.0,73.0,81.0,85.0,87.0,73.0,87.0,160.0,20,Klippans KK
+JSM 2021 Landskrona,2021-12-04,female -64kg,Elsa ÖRNEBLAD,60.8,57.0,-59.0,59.0,68.0,71.0,-73.0,59.0,71.0,130.0,16,Spårvägens TLK
+JSM 2021 Landskrona,2021-12-04,female -64kg,Sofie ERIKSSON,62.81,50.0,53.0,57.0,63.0,67.0,-70.0,57.0,67.0,124.0,17,Sörby BoIS
+JSM 2021 Landskrona,2021-12-04,female -64kg,Anna RITZLER,63.06,47.0,49.0,51.0,63.0,67.0,70.0,51.0,70.0,121.0,20,Sundbybergs TK
+JSM 2021 Landskrona,2021-12-04,female -64kg,Emelie SVENSSON,59.95,47.0,50.0,53.0,52.0,56.0,-60.0,53.0,56.0,109.0,20,Jönköpings AK
+JSM 2021 Landskrona,2021-12-04,female -64kg,Gabriella DANNBERG,59.74,45.0,48.0,-50.0,50.0,-54.0,54.0,48.0,54.0,102.0,16,Sandvikens AK
+JSM 2021 Landskrona,2021-12-04,female -64kg,Cassandra DANNBERG,60.74,-40.0,40.0,43.0,-50.0,50.0,55.0,43.0,55.0,98.0,16,Sandvikens AK
+JSM 2021 Landskrona,2021-12-04,female -64kg,Wilma PERSSON,63.03,39.0,42.0,-45.0,50.0,54.0,56.0,42.0,56.0,98.0,16,HAK Greppet
+JSM 2021 Landskrona,2021-12-04,female -64kg,Zahra HOSSEINI,63.54,27.0,29.0,31.0,35.0,38.0,-41.0,31.0,38.0,69.0,15,Jönköpings AK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Úlfhildur ARNA UNNARSDÓTTIR,70.5,75.0,80.0,85.0,93.0,-100.0,100.0,85.0,100.0,185.0,16,Falu AK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Alisa ROTHSTEIN,64.7,68.0,-71.0,72.0,84.0,88.0,90.0,72.0,90.0,162.0,18,Halmstad TSK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Ida MELIN SJÖ,69.2,66.0,69.0,71.0,77.0,82.0,87.0,71.0,87.0,158.0,16,Jönköpings AK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Fanny KÖHLER,67.5,60.0,63.0,65.0,-75.0,75.0,-80.0,65.0,75.0,140.0,15,Falköpings AIK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Alma GUSTAFSSON,69.3,54.0,58.0,-61.0,75.0,79.0,-82.0,58.0,79.0,137.0,16,Nordic AK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Ebba NILSSON,68.2,59.0,63.0,-67.0,72.0,-77.0,-78.0,63.0,72.0,135.0,20,HAK Greppet
+JSM 2021 Landskrona,2021-12-04,female -71kg,Nora BASIL,69.3,61.0,-65.0,-65.0,70.0,73.0,-76.0,61.0,73.0,134.0,17,Allmänna SK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Elin PAULSSON,68.2,53.0,56.0,-58.0,-64.0,67.0,70.0,56.0,70.0,126.0,19,Vallentuna TK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Klara WESTBERG,67.5,48.0,-52.0,-54.0,68.0,72.0,-75.0,48.0,72.0,120.0,20,Skara AK
+JSM 2021 Landskrona,2021-12-04,female -71kg,Mira HÄGGDAHL,66.3,45.0,48.0,-53.0,55.0,58.0,-63.0,48.0,58.0,106.0,18,Norrköpings AK
+JSM 2021 Landskrona,2021-12-04,female -76kg,Matilda MADRUSAN,72.2,65.0,68.0,-72.0,75.0,80.0,-85.0,68.0,80.0,148.0,19,Ronneby AK
+JSM 2021 Landskrona,2021-12-04,female -76kg,Emilia HÄGG,72.3,60.0,65.0,-67.0,68.0,71.0,74.0,65.0,74.0,139.0,16,Borlänge AK
+JSM 2021 Landskrona,2021-12-04,female -76kg,Nilla WERMERSSON,71.5,50.0,53.0,56.0,62.0,65.0,68.0,56.0,68.0,124.0,17,Stockholms AK
+JSM 2021 Landskrona,2021-12-04,female -81kg,Hillevi CARLSSON,79.4,-75.0,75.0,-82.0,95.0,-107.0,-0.0,75.0,95.0,170.0,19,AK Nilas
+JSM 2021 Landskrona,2021-12-04,female -81kg,Siri FOGELBERG,78.7,55.0,60.0,63.0,70.0,73.0,77.0,63.0,77.0,140.0,13,Sörby BoIS
+JSM 2021 Landskrona,2021-12-04,female -81kg,Nathalie PERSSON,76.1,27.0,30.0,33.0,36.0,-39.0,41.0,33.0,41.0,74.0,17,Landskrona AK
+JSM 2021 Landskrona,2021-12-04,female -87kg,Elina BÖRJESSON,83.7,64.0,66.0,71.0,80.0,85.0,90.0,71.0,90.0,161.0,18,Ronneby AK
+JSM 2021 Landskrona,2021-12-04,female -87kg,Minna HELOAHO,81.5,60.0,-63.0,-65.0,70.0,73.0,75.0,60.0,75.0,135.0,16,Borlänge AK

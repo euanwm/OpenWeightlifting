@@ -1,9 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2023-12-14,male - Senior Menn,Håkon E. Bekkevold,89,105,-110,114,130,140,144,114,144,258
-Larvik AK Seriestevne,2023-12-14,female - Ungdom Kvinner,Julie Rahbeck Eriksen,59,-35,-35,35,41,-43,-43,35,41,76
-Larvik AK Seriestevne,2023-12-14,female - Junior Kvinner,Linn Christina Larssen,81,73,75,-77,87,90,93,75,93,168
-Larvik AK Seriestevne,2023-12-14,male - Ungdom Menn,Mikkel Lynum Refsdal,49,27,-29,29,31,33,35,29,35,64
-Larvik AK Seriestevne,2023-12-14,male - Ungdom Menn,Oliver Mitseim-Haugan,89,77,82,85,100,105,-111,85,105,190
-Larvik AK Seriestevne,2023-12-14,female - Senior Kvinner,Rebekka Tao Jacobsen,59,73,-76,78,88,91,93,78,93,171
-Larvik AK Seriestevne,2023-12-14,female - Junior Kvinner,Tine Rognaldsen Pedersen,76,73,75,77,93,96,100,77,100,177
-Larvik AK Seriestevne,2023-12-14,male - Ungdom Menn,William A. Christiansen,102,106,110,114,134,140,144,114,144,258
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2023-12-14,male - Senior Menn 89kg,Håkon E. Bekkevold,0,105,-110,114,130,140,144,114,144,258,0,Elverum AK,Senior Menn,Stavernhallen
+Larvik AK Seriestevne,2023-12-14,female - Ungdom Kvinner 59kg,Julie Rahbeck Eriksen,0,-35,-35,35,41,-43,-43,35,41,76,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK Seriestevne,2023-12-14,female - Junior Kvinner 81kg,Linn Christina Larssen,0,73,75,-77,87,90,93,75,93,168,0,Larvik AK,Junior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2023-12-14,male - Ungdom Menn 89kg,Oliver Mitseim-Haugan,0,77,82,85,100,105,-111,85,105,190,0,Tønsberg-Kam.,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2023-12-14,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,73,-76,78,88,91,93,78,93,171,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2023-12-14,female - Junior Kvinner 76kg,Tine Rognaldsen Pedersen,0,73,75,77,93,96,100,77,100,177,0,Tambarskjelvar IL,Junior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2023-12-14,male - Ungdom Menn 102kg,William A. Christiansen,0,106,110,114,134,140,144,114,144,258,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2023-12-14,male - Ungdom Menn 49kg,Mikkel Lynum Refsdal,0,27,-29,29,31,33,35,29,35,64,0,Larvik AK,Ungdom Menn,Stavernhallen

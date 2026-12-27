@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,female 75,Mustonen Marjo-Nina,75.0,32.0,0,0,42.0,0,0,32.0,42.0,74.0,0,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 69,Oikarinen Juhani,69.0,45.0,0,0,68.0,0,0,45.0,68.0,113.0,75,KelVi,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 77,Ryynänen Tuomo,77.0,68.0,0,0,90.0,0,0,68.0,90.0,158.0,59,IisVi,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 77,Koivunen Timo,77.0,62.0,0,0,80.0,0,0,62.0,80.0,142.0,66,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 77,Terho Pekka,77.0,52.0,0,0,72.0,0,0,52.0,72.0,124.0,59,KelVi,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 77,Laitinen Tauno,77.0,24.0,0,0,34.0,0,0,24.0,34.0,58.0,0,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 85,Pesonen Aleksi,85.0,75.0,0,0,95.0,0,0,75.0,95.0,170.0,23,KiurU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 85,Tarkiainen Kari,85.0,71.0,0,0,88.0,0,0,71.0,88.0,159.0,62,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 85,Hård Risto,85.0,58.0,0,0,78.0,0,0,58.0,78.0,136.0,53,KelVi,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 94,Huovinen Sami,94.0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,27,KiurU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 94,Dufva Esa,94.0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,53,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 94,Rajakannas Jorma,94.0,50.0,0,0,50.0,0,0,50.0,50.0,100.0,0,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 105,Mustonen Jari,105.0,70.0,0,0,80.0,0,0,70.0,80.0,150.0,50,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 105,Nissinen Petteri,95.0,60.0,0,0,78.0,0,0,60.0,78.0,138.0,38,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 105,Hämäläinen Kalle,105.0,53.0,0,0,78.0,0,0,53.0,78.0,131.0,53,LepU,pk
+TUL:n mestaruuskilpailut (pk/jv),2013-11-02,male 105+,Nissinen Tomi,106.0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,38,KelVi,pk

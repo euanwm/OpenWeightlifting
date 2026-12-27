@@ -1,3 +1,3 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2023-02-09,male - Veteran Menn over 40,Harald Borgebund,61,50,55,57,67,-71,71,57,71,128
-T&IL National Seriestevne,2023-02-09,male - Ungdom Menn,Marius Karagiannis,55,-30,30,32,37,39,41,32,41,73
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2023-02-09,male - Veteran Menn over 40 61kg,Harald Borgebund,0,50,55,57,67,-71,71,57,71,128,0,T&IL National,Veteran Menn over 40,Sarpsborg
+T&IL National Seriestevne,2023-02-09,male - Ungdom Menn 55kg,Marius Karagiannis,0,-30,30,32,37,39,41,32,41,73,0,T&IL National,Ungdom Menn,Sarpsborg

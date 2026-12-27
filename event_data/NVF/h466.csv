@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK KM,2001-10-13,female - Ungdom Kvinner 53kg,Louise Ehrenberg,0,25.0,0,0,30.0,0,0,25.0,30.0,55.0,0,Stavanger VK,Ungdom Kvinner,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 45kg,Andreas Bjordal,0,25.0,0,0,32.5,0,0,25.0,32.5,57.5,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 45kg,Vegard Østhus,0,22.5,0,0,35.0,0,0,22.5,35.0,57.5,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 45kg,Tor Arne Faafeng,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 50kg,Ole Todnem,0,17.5,0,0,22.5,0,0,17.5,22.5,40.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 50kg,Jørn Petter Rasmussen,0,22.5,0,0,25.0,0,0,22.5,25.0,47.5,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 56kg,Kenneth Vold,0,60.0,0,0,65.0,0,0,60.0,65.0,125.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 56kg,Kim Eirik Jonassen,0,25.0,0,0,37.5,0,0,25.0,37.5,62.5,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 56kg,Edvin L. Jæger-Hansen,0,50.0,0,0,65.0,0,0,50.0,65.0,115.0,0,Haugesund VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 62kg,Roy Kenneth Salte,0,55.0,0,0,67.5,0,0,55.0,67.5,122.5,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 62kg,Jarleif Amdal,0,65.0,0,0,82.5,0,0,65.0,82.5,147.5,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 62kg,Tor Eirik Rasmussen,0,27.5,0,0,42.5,0,0,27.5,42.5,70.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 62kg,Erlend Søvik,0,42.5,0,0,60.0,0,0,42.5,60.0,102.5,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Senior Menn 69kg,Ronny Matnisdal,0,95.0,0,0,110.0,0,0,95.0,110.0,205.0,0,Vigrestad IK,Senior Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 77kg,Kim Helge Moe,0,62.5,0,0,80.0,0,0,62.5,80.0,142.5,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 77kg,Svein Ove Fuglestad,0,40.0,0,0,55.0,0,0,40.0,55.0,95.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn 77kg,Sigve Frafjord,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Ungdom Menn +85kg,Andreas Haugen,0,57.5,0,0,77.5,0,0,57.5,77.5,135.0,0,Haugesund VK,Ungdom Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Junior Menn 85kg,Morten Gjersvik,0,90.0,0,0,0,0,0,90.0,0.0,0.0,0,Vigrestad IK,Junior Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Senior Menn 77kg,Ole Kristian Håvardsen,0,65.0,0,0,85.0,0,0,65.0,85.0,150.0,0,Tysvær VK,Senior Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Senior Menn 77kg,Johnny Sandve,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Vigrestad IK,Senior Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Senior Menn 85kg,Frode Ueland,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Vigrestad IK,Senior Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Senior Menn 94kg,Jarle Vangsnes,0,90.0,0,0,110.0,0,0,90.0,110.0,200.0,0,Haugesund VK,Senior Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Senior Menn +105kg,Per Olav Dagsland,0,120.0,0,0,150.0,0,0,120.0,150.0,270.0,0,Haugesund VK,Senior Menn,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Veteran Menn M4 77kg,Tore Bjørnsen,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Stavanger VK,Veteran Menn M4,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Veteran Menn M0 85kg,Tor Steinar Herikstad,0,70.0,0,0,100.0,0,0,70.0,100.0,170.0,0,Vigrestad IK,Veteran Menn M0,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Veteran Menn M1 85kg,Vidar Sæland,0,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,Vigrestad IK,Veteran Menn M1,Vigrestad
+Vigrestad IK KM,2001-10-13,male - Veteran Menn M2 105kg,Oddmund Frafjord,0,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,Stavanger VK,Veteran Menn M2,Vigrestad

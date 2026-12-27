@@ -1,0 +1,44 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Senior 2005,2005-02-26,male,Jesper Jørgensen,84.4,135.0,-145.0,145.0,-165.0,165.0,-172.5,145.0,165.0,310.0,27,AK Jyden
+DM Senior 2005,2005-02-26,male,Hans Jørgensen,77.0,112.5,117.5,120.0,142.5,147.5,-150.0,120.0,147.5,267.5,44,Ålholm IF
+DM Senior 2005,2005-02-26,male,Jan Nissen,97.5,125.0,135.0,-0.0,150.0,160.0,-0.0,135.0,160.0,295.0,31,Ålholm IF
+DM Senior 2005,2005-02-26,male,Peter Banke,92.3,120.0,125.0,-130.0,147.5,160.0,-170.0,125.0,160.0,285.0,35,VK 49
+DM Senior 2005,2005-02-26,male,Daniel Bærentsen,67.8,100.0,105.0,-107.5,120.0,-125.0,125.0,105.0,125.0,230.0,23,AK Jyden
+DM Senior 2005,2005-02-26,male,Lars Bojsen,92.1,115.0,-120.0,120.0,132.5,140.0,145.0,120.0,145.0,265.0,17,VK 49
+DM Senior 2005,2005-02-26,male,Jesper Bojsen,105.1,115.0,120.0,-122.5,150.0,157.5,-162.5,120.0,157.5,277.5,20,VK 49
+DM Senior 2005,2005-02-26,male,Alex Engell Thomsen,75.4,105.0,-110.0,-110.0,132.5,-137.5,-140.0,105.0,132.5,237.5,21,HG Vægtløftning/Styrkeløft
+DM Senior 2005,2005-02-26,male,Rasmus Nørgaard Christiansen,76.0,100.0,107.5,110.0,127.5,-135.0,-135.0,110.0,127.5,237.5,29,Ålholm IF
+DM Senior 2005,2005-02-26,male,Dennis Thomsen,87.2,105.0,110.0,115.0,120.0,127.5,-132.5,115.0,127.5,242.5,29,AK Jyden
+DM Senior 2005,2005-02-26,male,Kim Therkelsen,76.7,100.0,-105.0,-105.0,125.0,-130.0,-130.0,100.0,125.0,225.0,24,AK Jyden
+DM Senior 2005,2005-02-26,male,Roland Giessing,115.2,117.5,-122.5,122.5,135.0,140.0,-145.0,122.5,140.0,262.5,38,AK Viking
+DM Senior 2005,2005-02-26,male,David Troelsen,83.1,95.0,100.0,102.5,120.0,125.0,127.5,102.5,127.5,230.0,27,AK Gotha
+DM Senior 2005,2005-02-26,male,Mark Lessel Nielsen,64.7,77.5,-82.5,82.5,102.5,107.5,115.0,82.5,115.0,197.5,17,IK 99
+DM Senior 2005,2005-02-26,male,Rasmus Haak,80.7,-95.0,95.0,-100.0,107.5,112.5,115.0,95.0,115.0,210.0,24,Ringsted IF
+DM Senior 2005,2005-02-26,male,Alexey Boubnov,72.2,85.0,90.0,-95.0,100.0,107.5,-115.0,90.0,107.5,197.5,20,IK 99
+DM Senior 2005,2005-02-26,male,Mikkel Andersen,82.3,90.0,-95.0,95.0,107.5,112.5,115.0,95.0,115.0,210.0,16,AK Viking
+DM Senior 2005,2005-02-26,male,Peter K. Nielsen,98.4,100.0,-122.5,-122.5,120.0,-0.0,-0.0,100.0,120.0,220.0,44,Roskilde AK
+DM Senior 2005,2005-02-26,male,Jacob Heiner Søndergaard,53.4,60.0,65.0,70.0,80.0,-87.5,-92.5,70.0,80.0,150.0,20,VK Kono
+DM Senior 2005,2005-02-26,male,Kennie Dahlmann,56.6,62.5,67.5,70.0,82.5,85.0,-90.0,70.0,85.0,155.0,16,Ringsted IF
+DM Senior 2005,2005-02-26,male,Jimi Nielsen,85.2,80.0,85.0,-90.0,-110.0,-110.0,110.0,85.0,110.0,195.0,32,AK Viking
+DM Senior 2005,2005-02-26,male,Nicolai Jørgensen,59.8,65.0,-70.0,-70.0,87.5,-92.5,92.5,65.0,92.5,157.5,16,AK Atlas
+DM Senior 2005,2005-02-26,male,Joen Funder,60.7,67.5,70.0,-75.0,85.0,87.5,-92.5,70.0,87.5,157.5,17,Ålholm IF
+DM Senior 2005,2005-02-26,male,Thomas Hjort,108.3,85.0,90.0,-95.0,120.0,-127.5,-130.0,90.0,120.0,210.0,31,AK Viking
+DM Senior 2005,2005-02-26,male,Mike Lund Olesen,58.3,57.5,62.5,65.0,75.0,-80.0,-80.0,65.0,75.0,140.0,17,VK 49
+DM Senior 2005,2005-02-26,male,Per Bay Petersen,66.6,-60.0,60.0,-65.0,85.0,-90.0,90.0,60.0,90.0,150.0,25,AK Jyden
+DM Senior 2005,2005-02-26,male,Lasse Lessel Larsen,54.7,50.0,55.0,-57.5,70.0,72.5,75.0,55.0,75.0,130.0,15,IK 99
+DM Senior 2005,2005-02-26,male,Michael Andersen,73.6,-62.5,65.0,-70.0,-87.5,90.0,92.5,65.0,92.5,157.5,17,AK Viking
+DM Senior 2005,2005-02-26,male,Jerry Andersen,59.9,55.0,-60.0,60.0,70.0,75.0,77.5,60.0,77.5,137.5,17,AK Viking
+DM Senior 2005,2005-02-26,male,Simon Hansen,55.2,47.5,-52.5,-52.5,-62.5,65.0,67.5,47.5,67.5,115.0,16,Ålholm IF
+DM Senior 2005,2005-02-26,male,Kristian Kofod,82.0,110.0,0.0,0.0,0.0,0.0,0.0,110.0,0.0,0.0,21,AK Jyden
+DM Senior 2005,2005-02-26,female,Mette Brynjolf Jepsen,59.5,57.5,-60.0,62.5,67.5,72.5,77.5,62.5,77.5,140.0,34,IK 99
+DM Senior 2005,2005-02-26,female,Tina Beiter,66.5,55.0,60.0,62.5,75.0,80.0,-85.0,62.5,80.0,142.5,36,IK 99
+DM Senior 2005,2005-02-26,female,Marga Jørgensen,52.9,45.0,47.5,50.0,57.5,62.5,-65.0,50.0,62.5,112.5,49,Ringsted IF
+DM Senior 2005,2005-02-26,female,Christina Trier Ejstrup,52.4,45.0,47.5,-50.0,57.5,-62.5,62.5,47.5,62.5,110.0,19,Bagsværd VK
+DM Senior 2005,2005-02-26,female,Mia Ørvad Jensen,47.8,42.5,-45.5,-45.5,55.0,-60.0,-60.0,42.5,55.0,97.5,25,AK Jyden
+DM Senior 2005,2005-02-26,female,Tina Hansen,69.4,45.0,50.0,-55.0,60.0,65.0,70.0,50.0,70.0,120.0,31,"Sejlflod Styrkeløfterklub, SSK"
+DM Senior 2005,2005-02-26,female,Lisa B. Rasmussen,60.7,42.5,45.0,47.5,50.0,55.0,57.5,47.5,57.5,105.0,18,AK Jyden
+DM Senior 2005,2005-02-26,female,Lene Spangsmann Madsen,82.5,40.0,42.5,45.0,55.0,60.0,-65.0,45.0,60.0,105.0,32,"Sejlflod Styrkeløfterklub, SSK"
+DM Senior 2005,2005-02-26,female,Dorthe Salin Lauridsen,109.3,45.0,-47.5,50.0,55.0,60.0,-65.0,50.0,60.0,110.0,35,IK 99
+DM Senior 2005,2005-02-26,female,Mona Al-Haj,57.9,40.0,45.0,-50.0,35.0,-0.0,-0.0,45.0,35.0,80.0,25,"Sejlflod Styrkeløfterklub, SSK"
+DM Senior 2005,2005-02-26,female,Susan Mahler,94.6,37.5,40.0,42.5,50.0,52.5,57.5,42.5,57.5,100.0,34,IK 99
+DM Senior 2005,2005-02-26,female,Berit Hjort Bek,92.4,40.0,-42.5,-42.5,50.0,52.5,55.0,40.0,55.0,95.0,29,IK 99

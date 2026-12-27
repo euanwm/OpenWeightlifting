@@ -1,2 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Haugesund VK Seriestevne,2024-07-18,male - Junior Menn,Alexander Eide,109,115,-118,-118,133,143,0,115,143,258
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Haugesund VK Seriestevne,2024-07-18,male - Junior Menn 109kg,Alexander Eide,0,115,-118,-118,133,143,0,115,143,258,0,Haugesund VK,Junior Menn,Haraldshallen
+Haugesund VK Seriestevne,2024-07-18,female - Senior Kvinner 81kg,Hanna Kongsvik Vihovde,0,-70,-73,-73,0,0,0,0.0,0.0,0.0,0,Haugesund VK,Senior Kvinner,Haraldshallen
+Haugesund VK Seriestevne,2024-07-18,female - Ungdom Kvinner 76kg,Tuva Bjerkeli,0,70,75,80,80,82,0,80,82,162,0,Haugesund VK,Ungdom Kvinner,Haraldshallen

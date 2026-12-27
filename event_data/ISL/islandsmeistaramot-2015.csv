@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,2015-05-03,female 48 kg,Íris Friðmey Sturludóttir,46.3,37.0,40.0,43.0,50.0,53.0,55.0,43.0,55.0,98.0,34,LFK,S
+Íslandsmeistaramót,2015-05-03,female 53 kg,Rakel Ragnheiður Jónsdóttir,49.45,30.0,35.0,40.0,40.0,45.0,50.0,40.0,50.0,90.0,16,LFG,U17
+Íslandsmeistaramót,2015-05-03,female 53 kg,Jóhanna Maggý Kristjánsdóttir,53.0,-28.0,28.0,32.0,45.0,50.0,53.0,32.0,53.0,85.0,28,LFR,S
+Íslandsmeistaramót,2015-05-03,female 58 kg,Oddrún Eik Gylfadóttir,56.3,60.0,64.0,-67.0,-78.0,78.0,-82.0,64.0,78.0,142.0,27,ARM,S
+Íslandsmeistaramót,2015-05-03,female 58 kg,Helena Ingvarsdóttir,58.0,40.0,44.0,-46.0,53.0,56.0,60.0,44.0,60.0,104.0,16,LFK,U17
+Íslandsmeistaramót,2015-05-03,female 63 kg,Þuríður Erla Helgadóttir,59.75,72.0,76.0,80.0,95.0,100.0,103.0,80.0,103.0,183.0,24,ARM,S
+Íslandsmeistaramót,2015-05-03,female 63 kg,Hjördís Ósk Óskarsdóttir,62.55,70.0,73.0,75.0,100.0,-105.0,105.0,75.0,105.0,180.0,31,FH,S
+Íslandsmeistaramót,2015-05-03,female 63 kg,Sandra Hrönn Arnardóttir,60.4,55.0,-58.0,-58.0,70.0,75.0,80.0,55.0,80.0,135.0,21,ARM,U23
+Íslandsmeistaramót,2015-05-03,female 63 kg,Ebba Karen Garðarsdóttir,59.45,-48.0,48.0,-54.0,65.0,70.0,-73.0,48.0,70.0,118.0,26,LFR,S
+Íslandsmeistaramót,2015-05-03,female 69 kg,Katrín Tanja Davíðsdóttir,68.9,77.0,82.0,85.0,90.0,95.0,97.0,85.0,97.0,182.0,22,LFR,U23
+Íslandsmeistaramót,2015-05-03,female 69 kg,Auður Ása Maríasdóttir,67.7,55.0,60.0,65.0,70.0,75.0,-80.0,65.0,75.0,140.0,21,LFG,U23
+Íslandsmeistaramót,2015-05-03,female 69 kg,Guðrún Ósk Maríasdóttir,66.05,47.0,52.0,-55.0,55.0,60.0,65.0,52.0,65.0,117.0,26,LFG,S
+Íslandsmeistaramót,2015-05-03,female 75 kg,Lilja Lind Helgadóttir,70.8,75.0,77.0,-80.0,88.0,91.0,95.0,77.0,95.0,172.0,19,LFG,U20
+Íslandsmeistaramót,2015-05-03,female 75 kg,Freyja Mist Ólafsdóttir,71.6,72.0,76.0,-78.0,90.0,-95.0,-95.0,76.0,90.0,166.0,19,LFR,U20
+Íslandsmeistaramót,2015-05-03,female 75+ kg,Hildur Björk Þórðardóttir,107.25,45.0,48.0,-50.0,54.0,-58.0,-60.0,48.0,54.0,102.0,30,LFR,S
+Íslandsmeistaramót,2015-05-03,male 69 kg,Einar Ingi Jónsson,66.1,96.0,-100.0,100.0,116.0,-120.0,-120.0,100.0,116.0,216.0,19,LFR,U20
+Íslandsmeistaramót,2015-05-03,male 69 kg,Guðmundur Steinn Gíslason Kjeld,68.95,92.0,-97.0,-100.0,-113.0,113.0,117.0,92.0,117.0,209.0,20,LFR,U20
+Íslandsmeistaramót,2015-05-03,male 69 kg,Haraldur Holgeirsson,68.4,60.0,66.0,71.0,88.0,-94.0,-101.0,71.0,88.0,159.0,17,LFG,U17
+Íslandsmeistaramót,2015-05-03,male 77 kg,Emil Ragnar Ægisson,75.65,100.0,106.0,-112.0,-122.0,-126.0,126.0,106.0,126.0,232.0,21,MAS,U23
+Íslandsmeistaramót,2015-05-03,male 77 kg,Davíð Björnsson,76.7,95.0,100.0,104.0,-121.0,122.0,126.0,104.0,126.0,230.0,20,ARM,U20
+Íslandsmeistaramót,2015-05-03,male 77 kg,Arnór Gauti Haraldsson,74.1,80.0,85.0,90.0,90.0,95.0,100.0,90.0,100.0,190.0,17,LFH,U17
+Íslandsmeistaramót,2015-05-03,male 77 kg,Fannar Már Arnarson,75.55,-65.0,65.0,70.0,85.0,92.0,101.0,70.0,101.0,171.0,24,LFK,S
+Íslandsmeistaramót,2015-05-03,male 77 kg,Daníel Askur Ingólfsson,70.85,67.0,-71.0,73.0,82.0,87.0,93.0,73.0,93.0,166.0,18,LFH,U20
+Íslandsmeistaramót,2015-05-03,male 94 kg,Bjarmi Hreinsson,93.75,125.0,-129.0,132.0,-152.0,152.0,-159.0,132.0,152.0,284.0,23,LFR,U23
+Íslandsmeistaramót,2015-05-03,male 94 kg,Sigurður Bjarki Einarsson,93.3,120.0,125.0,-130.0,150.0,155.0,-160.0,125.0,155.0,280.0,30,FH,S
+Íslandsmeistaramót,2015-05-03,male 94 kg,Jakob Daníel Magnússon,86.75,115.0,125.0,130.0,140.0,145.0,-150.0,130.0,145.0,275.0,27,LFH,S
+Íslandsmeistaramót,2015-05-03,male 94 kg,Árni Freyr Bjarnason,92.65,96.0,104.0,108.0,132.0,137.0,-141.0,108.0,137.0,245.0,27,ARM,S
+Íslandsmeistaramót,2015-05-03,male 94 kg,Ragnar Gauti Hauksson,93.85,-105.0,106.0,-112.0,125.0,130.0,-135.0,106.0,130.0,236.0,27,FH,S
+Íslandsmeistaramót,2015-05-03,male 94 kg,Guðmundur Högni Hilmarsson,87.85,120.0,-125.0,-125.0,0.0,0.0,0.0,120.0,0.0,0.0,19,LFR,U20
+Íslandsmeistaramót,2015-05-03,male 105 kg,Árni Björn Kristjánsson,97.45,115.0,120.0,-125.0,147.0,-152.0,-152.0,120.0,147.0,267.0,28,LFG,S
+Íslandsmeistaramót,2015-05-03,male 105 kg,Ingólfur Þór Ævarsson,100.4,115.0,-120.0,-120.0,-137.0,-137.0,137.0,115.0,137.0,252.0,24,MAS,S
+Íslandsmeistaramót,2015-05-03,male 105+ kg,Andri Gunnarsson,122.85,140.0,150.0,-157.0,170.0,180.0,-186.0,150.0,180.0,330.0,32,LFG,S

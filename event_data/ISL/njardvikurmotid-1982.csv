@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Njarðvíkurmótið,1982-04-03,male 82.5 kg,Baldur Borgþórsson,82.5,137.5,0.0,0.0,150.0,0.0,0.0,137.5,150.0,287.5,19,KR,U20
+Njarðvíkurmótið,1982-04-03,male 100 kg,Ingvar Jóel Ingvarsson,100.0,137.5,0.0,0.0,175.0,0.0,0.0,137.5,175.0,312.5,19,KR,U20
+Njarðvíkurmótið,1982-04-03,male 100 kg,Birgir Þór Borgþórsson,100.0,140.0,0.0,0.0,0.0,0.0,0.0,140.0,0.0,0.0,24,KR,S

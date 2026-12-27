@@ -1,15 +1,15 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2025-04-10,female - Senior Kvinner,Sarah Hovden Øvsthus,59,65,-68,0,83,86,-89,65,86,151
-Grenland AK Seriestevne,2025-04-10,female - Senior Kvinner,Martina Elise Gregersen,64,55,60,65,75,80,-85,65,80,145
-Grenland AK Seriestevne,2025-04-10,female - Senior Kvinner,Kjersti Skarvang Olsen,71,53,55,-58,60,65,70,55,70,125
-Grenland AK Seriestevne,2025-04-10,female - Senior Kvinner,Fride Olsen Mork,81,65,68,-71,80,-83,-83,68,80,148
-Grenland AK Seriestevne,2025-04-10,male - Junior Menn,Yuri Petukhov,96,45,-50,50,55,60,65,50,65,115
-Grenland AK Seriestevne,2025-04-10,male - Senior Menn,Danny Duy Vo,81,80,85,-95,95,110,0,85,110,195
-Grenland AK Seriestevne,2025-04-10,male - Senior Menn,Mats Olsen,89,100,104,108,125,133,-140,108,133,241
-Grenland AK Seriestevne,2025-04-10,male - Senior Menn,Steinar Fredriksen,96,75,80,-86,100,110,-120,80,110,190
-Grenland AK Seriestevne,2025-04-10,male - Veteran Menn over 35,Szymon Aleksander Korzeniowski,102,70,75,-80,92,100,-105,75,100,175
-Grenland AK Seriestevne,2025-04-10,male - Senior Menn,Victor Boquetale Gomez,109,110,120,130,130,140,150,130,150,280
-Grenland AK Seriestevne,2025-04-10,male - Senior Menn,Erlend Raastad,109,-108,-108,108,-130,130,0,108,130,238
-Grenland AK Seriestevne,2025-04-10,male - Veteran Menn over 60,Bjørnar Olsen,81,85,0,0,100,0,0,85,100,185
-Grenland AK Seriestevne,2025-04-10,male - Veteran Menn over 65,Lars Hage,96,50,55,-60,70,75,-80,55,75,130
-Grenland AK Seriestevne,2025-04-10,female - Junior Kvinner,Ingvild Holm,64,48,50,53,60,65,68,53,68,121
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2025-04-10,female - Senior Kvinner 59kg,Sarah Hovden Øvsthus,0,65,-68,0,83,86,-89,65,86,151,0,AK Bjørgvin,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,female - Senior Kvinner 64kg,Martina Elise Gregersen,0,55,60,65,75,80,-85,65,80,145,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,female - Senior Kvinner 71kg,Kjersti Skarvang Olsen,0,53,55,-58,60,65,70,55,70,125,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,female - Senior Kvinner 81kg,Fride Olsen Mork,0,65,68,-71,80,-83,-83,68,80,148,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Junior Menn 96kg,Yuri Petukhov,0,45,-50,50,55,60,65,50,65,115,0,Grenland AK,Junior Menn,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Senior Menn 89kg,Mats Olsen,0,100,104,108,125,133,-140,108,133,241,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Senior Menn 96kg,Steinar Fredriksen,0,75,80,-86,100,110,-120,80,110,190,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Veteran Menn over 35 102kg,Szymon Aleksander Korzeniowski,0,70,75,-80,92,100,-105,75,100,175,0,Grenland AK,Veteran Menn over 35,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Senior Menn 109kg,Victor Boquetale Gomez,0,110,120,130,130,140,150,130,150,280,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Senior Menn 109kg,Erlend Raastad,0,-108,-108,108,-130,130,0,108,130,238,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Veteran Menn over 65 96kg,Lars Hage,0,50,55,-60,70,75,-80,55,75,130,0,Grenland AK,Veteran Menn over 65,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,female - Junior Kvinner 64kg,Ingvild Holm,0,48,50,53,60,65,68,53,68,121,0,Grenland AK,Junior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Senior Menn 81kg,Danny Duy Vo,0,80,85,-95,95,110,0,85,110,195,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2025-04-10,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,85,0,0,100,0,0,85,100,185,0,Grenland AK,Veteran Menn over 60,Porsgrunn

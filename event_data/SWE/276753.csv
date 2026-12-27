@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2023 Göteborg,2023-02-04,male -81kg,Mark VILLAROSA,78.1,100.0,105.0,-108.0,125.0,130.0,-135.0,105.0,130.0,235.0,23,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,male -81kg,Liam JONASON,75.3,90.0,95.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,19,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,male -81kg,Ricardo ZAMORA SOLIS,79.0,85.0,93.0,-98.0,105.0,113.0,-116.0,93.0,113.0,206.0,31,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,male -89kg,Felix HENRIKSSON,83.9,95.0,103.0,108.0,118.0,125.0,130.0,108.0,130.0,238.0,26,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,male -89kg,Alexander TALJEGÅRD,81.5,90.0,95.0,100.0,115.0,120.0,125.0,100.0,125.0,225.0,34,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,male -89kg,Zaid MORALES MARTINEZ,86.3,70.0,75.0,-80.0,100.0,105.0,-108.0,75.0,105.0,180.0,32,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,male -89kg,Peter NYLUND,85.8,-60.0,60.0,70.0,-80.0,80.0,85.0,70.0,85.0,155.0,41,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,male -96kg,Ivar OLSSON,92.6,120.0,130.0,-135.0,150.0,160.0,-170.0,130.0,160.0,290.0,29,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,male -96kg,Christoffer PILSTRAND,94.8,-110.0,110.0,115.0,130.0,137.0,143.0,115.0,143.0,258.0,33,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,male -96kg,Ted OLSSON GUNHAMN,89.3,-100.0,100.0,-107.0,-130.0,130.0,-135.0,100.0,130.0,230.0,29,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,male -96kg,Jan CHMURA,95.3,75.0,80.0,-85.0,90.0,95.0,-101.0,80.0,95.0,175.0,27,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,male -102kg,Shian AMEDI,99.4,100.0,-105.0,108.0,120.0,126.0,-130.0,108.0,126.0,234.0,28,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,male +109kg,Mikael LENNEFORS,115.7,100.0,105.0,110.0,135.0,143.0,-150.0,110.0,143.0,253.0,28,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,female -45kg,Nasrin MOSAWI,44.8,50.0,55.0,-60.0,70.0,-76.0,-76.0,55.0,70.0,125.0,33,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,female -64kg,Fanny HEDBERG,61.8,63.0,67.0,-70.0,80.0,-83.0,-84.0,67.0,80.0,147.0,37,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,female -64kg,Shindy LEONG,60.0,45.0,-50.0,50.0,63.0,68.0,70.0,50.0,70.0,120.0,23,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,female -71kg,Lizel GÖRANSSON,67.2,60.0,-65.0,65.0,80.0,85.0,-90.0,65.0,85.0,150.0,27,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,female -71kg,Denise HOSSEIN POUR,67.9,45.0,50.0,-55.0,65.0,70.0,75.0,50.0,75.0,125.0,26,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,female -76kg,Maja NILSSON,73.1,68.0,-73.0,-73.0,80.0,85.0,88.0,68.0,88.0,156.0,27,Mossebergs AK
+Serie 1 2023 Göteborg,2023-02-04,female -76kg,Ingrid STRANDBERG,74.5,56.0,-60.0,60.0,77.0,80.0,83.0,60.0,83.0,143.0,32,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,female -76kg,Emina GOPO CLAESSON,74.0,55.0,58.0,61.0,72.0,77.0,81.0,61.0,81.0,142.0,43,Kungälvs AK
+Serie 1 2023 Göteborg,2023-02-04,female -81kg,Klara MODIN,80.1,-60.0,63.0,67.0,87.0,91.0,-95.0,67.0,91.0,158.0,26,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,female -87kg,Frida ANDERSSON,83.0,63.0,67.0,-70.0,83.0,86.0,-0.0,67.0,86.0,153.0,23,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,female -87kg,Rebecca ALFREDSSON,81.5,60.0,64.0,-66.0,75.0,-78.0,-78.0,64.0,75.0,139.0,29,Fysiken AK
+Serie 1 2023 Göteborg,2023-02-04,female -87kg,Malin EDOFSSON,83.2,47.0,-50.0,-50.0,55.0,58.0,-60.0,47.0,58.0,105.0,19,Kungälvs AK
+Serie 1 2023 Göteborg,2023-02-04,female +87kg,Pia Lente,89.8,-55.0,55.0,-60.0,75.0,80.0,-85.0,55.0,80.0,135.0,28,Mossebergs AK

@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JUBI CUP,1996-08-24,male,Armenak Takhmazian,68.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,24,VK Kono
+JUBI CUP,1996-08-24,male,Peter Koch Pedersen,78.0,105.0,0.0,0.0,135.0,0.0,0.0,105.0,135.0,240.0,41,Bagsværd VK
+JUBI CUP,1996-08-24,male,Johnny Larsen,83.0,102.5,0.0,0.0,127.5,0.0,0.0,102.5,127.5,230.0,31,Ringsted IF
+JUBI CUP,1996-08-24,male,Rene Petersen,92.0,100.0,0.0,0.0,140.0,0.0,0.0,100.0,140.0,240.0,30,Ålholm IF
+JUBI CUP,1996-08-24,male,Søren Nymand,82.0,97.5,0.0,0.0,127.5,0.0,0.0,97.5,127.5,225.0,22,Ålholm IF
+JUBI CUP,1996-08-24,male,Ivan Nørrgaard,85.0,102.5,0.0,0.0,120.0,0.0,0.0,102.5,120.0,222.5,23,Ringsted IF
+JUBI CUP,1996-08-24,male,Jan Toft,69.0,90.0,0.0,0.0,107.5,0.0,0.0,90.0,107.5,197.5,27,Bagsværd VK
+JUBI CUP,1996-08-24,male,Lennert Schultz,90.0,100.0,0.0,0.0,117.5,0.0,0.0,100.0,117.5,217.5,10,Ringsted IF
+JUBI CUP,1996-08-24,male,Peter M. Wahlstrøm,84.0,85.0,0.0,0.0,110.0,0.0,0.0,85.0,110.0,195.0,48,Bagsværd VK
+JUBI CUP,1996-08-24,male,Robert Kofod,77.0,75.0,0.0,0.0,107.5,0.0,0.0,75.0,107.5,182.5,17,Bagsværd VK
+JUBI CUP,1996-08-24,male,Peter J. Nielsen,73.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,18,VK Esbern Snare
+JUBI CUP,1996-08-24,male,Kasper Pulz Jensen,126.0,85.0,0.0,0.0,130.0,0.0,0.0,85.0,130.0,215.0,27,Ringsted IF
+JUBI CUP,1996-08-24,male,Verner Jensen,79.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,36,Ringsted IF
+JUBI CUP,1996-08-24,male,Rasmus Nørgaard Christiansen,68.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,21,Ålholm IF
+JUBI CUP,1996-08-24,male,Ole Carstensen,84.0,80.0,0.0,0.0,102.5,0.0,0.0,80.0,102.5,182.5,52,VK Esbern Snare
+JUBI CUP,1996-08-24,male,Svend Åge Westphalen,83.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,30,AK Atlas
+JUBI CUP,1996-08-24,male,Søren Rasmussen,82.0,75.0,0.0,0.0,92.5,0.0,0.0,75.0,92.5,167.5,17,VK Kono
+JUBI CUP,1996-08-24,male,Erling Hansen,75.0,65.0,0.0,0.0,90.0,0.0,0.0,65.0,90.0,155.0,57,VK Esbern Snare
+JUBI CUP,1996-08-24,male,Steffen Sejer Hansen,108.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,17,VK Esbern Snare
+JUBI CUP,1996-08-24,male,Preben Bejlegård Petersen,83.0,65.0,0.0,0.0,92.5,0.0,0.0,65.0,92.5,157.5,56,Ringsted IF
+JUBI CUP,1996-08-24,male,Jens Larsen,70.0,55.0,0.0,0.0,77.5,0.0,0.0,55.0,77.5,132.5,16,Ringsted IF
+JUBI CUP,1996-08-24,male,Mike Taagehøj,66.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,16,Ringsted IF
+JUBI CUP,1996-08-24,male,Alex Engell Thomsen,43.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,13,HG Vægtløftning/Styrkeløft
+JUBI CUP,1996-08-24,male,Henrik Jensen,35.0,32.5,0.0,0.0,37.5,0.0,0.0,32.5,37.5,70.0,12,Ålholm IF
+JUBI CUP,1996-08-24,male,David Mumm Brodersen,55.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,17,HG Vægtløftning/Styrkeløft
+JUBI CUP,1996-08-24,male,Jimmi Peter Henriksen,53.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,12,AK Atlas
+JUBI CUP,1996-08-24,male,Lasse Møller,55.0,40.0,0.0,0.0,57.5,0.0,0.0,40.0,57.5,97.5,14,Ålholm IF
+JUBI CUP,1996-08-24,male,Kristian Kofod,57.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,13,Bagsværd VK
+JUBI CUP,1996-08-24,male,Lars Damgaard,46.0,32.5,0.0,0.0,40.0,0.0,0.0,32.5,40.0,72.5,13,AK Atlas
+JUBI CUP,1996-08-24,male,Rasmus Haak,67.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,15,Ringsted IF
+JUBI CUP,1996-08-24,male,Michael Nyby,56.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,13,AK Atlas
+JUBI CUP,1996-08-24,male,Peter Vintersborg,91.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,55,HG Vægtløftning/Styrkeløft
+JUBI CUP,1996-08-24,female,Karina Bjørn Jakobsen,63.0,65.0,0.0,0.0,90.5,0.0,0.0,65.0,90.5,155.5,22,HG Vægtløftning/Styrkeløft

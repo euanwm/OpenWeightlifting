@@ -1,0 +1,13 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KM Helsingborg,2021-07-24,male -55kg,Malte SANDBERG,52.0,-50.0,50.0,-53.0,60.0,66.0,-68.0,50.0,66.0,116.0,14,HAK Greppet
+KM Helsingborg,2021-07-24,male -61kg,Simon LANG,58.6,71.0,75.0,-77.0,-90.0,90.0,-95.0,75.0,90.0,165.0,14,HAK Greppet
+KM Helsingborg,2021-07-24,male -73kg,Victor AHLM,72.0,105.0,110.0,-115.0,116.0,120.0,125.0,110.0,125.0,235.0,25,HAK Greppet
+KM Helsingborg,2021-07-24,male -81kg,Johan BARKENTIN,79.6,87.0,-92.0,-95.0,-115.0,115.0,-120.0,87.0,115.0,202.0,54,HAK Greppet
+KM Helsingborg,2021-07-24,male -81kg,Mark VILLAROSA,75.5,81.0,-85.0,85.0,100.0,105.0,-110.0,85.0,105.0,190.0,21,HAK Greppet
+KM Helsingborg,2021-07-24,male -81kg,Jesper DAHLGREN,75.0,80.0,84.0,-87.0,101.0,106.0,-110.0,84.0,106.0,190.0,28,HAK Greppet
+KM Helsingborg,2021-07-24,male -81kg,Alexander LEYTON,79.8,80.0,84.0,87.0,-95.0,96.0,-100.0,87.0,96.0,183.0,16,HAK Greppet
+KM Helsingborg,2021-07-24,male -109kg,Henrik NORBERG,107.2,80.0,-85.0,-87.0,-105.0,-106.0,-107.0,80.0,0.0,0.0,56,HAK Greppet
+KM Helsingborg,2021-07-24,male +109kg,Hampus LITHÉN,142.3,150.0,-159.0,-160.0,193.0,206.0,-211.0,150.0,206.0,356.0,29,HAK Greppet
+KM Helsingborg,2021-07-24,female -59kg,Elsa EICHHOLZER,58.7,38.0,41.0,44.0,50.0,-53.0,-53.0,44.0,50.0,94.0,12,HAK Greppet
+KM Helsingborg,2021-07-24,female -64kg,Wilma LILJA,63.1,52.0,55.0,58.0,72.0,-75.0,75.0,58.0,75.0,133.0,21,HAK Greppet
+KM Helsingborg,2021-07-24,female -71kg,Ebba NILSSON,68.7,-52.0,55.0,61.0,62.0,66.0,72.0,61.0,72.0,133.0,19,HAK Greppet

@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2023-04-29,male - Senior Menn,Kristian Eikvar,89,90,-95,95,125,130,-135,95,130,225
-Spydeberg Atletene Seriestevne,2023-04-29,female - Ungdom Kvinner,Mille Dekke,76,35,39,-42,50,-54,0,39,50,89
-Spydeberg Atletene Seriestevne,2023-04-29,male - Veteran Menn over 70,Johan Thonerud,96,65,0,0,-77,77,0,65,77,142
-Spydeberg Atletene Seriestevne,2023-04-29,female - Veteran Kvinner over 35,Kine Krøs,55,54,57,60,72,-75,-75,60,72,132
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2023-04-29,male - Senior Menn 89kg,Kristian Eikvar,0,90,-95,95,125,130,-135,95,130,225,0,Christiania AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2023-04-29,female - Ungdom Kvinner 76kg,Mille Dekke,0,35,39,-42,50,-54,0,39,50,89,0,Spydeberg Atletene,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2023-04-29,male - Veteran Menn over 70 96kg,Johan Thonerud,0,65,0,0,-77,77,0,65,77,142,0,Spydeberg Atletene,Veteran Menn over 70,Spydeberghallen
+Spydeberg Atletene Seriestevne,2023-04-29,female - Veteran Kvinner over 35 55kg,Kine Krøs,0,54,57,60,72,-75,-75,60,72,132,0,Spydeberg Atletene,Veteran Kvinner over 35,Spydeberghallen

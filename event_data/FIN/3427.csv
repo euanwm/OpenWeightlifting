@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnalliset (LoLift),2026-11-27,female 69,Airamaa Annukka,66.1,48.0,0,0,63.0,0,0,48.0,63.0,111.0,52,LoLif,pk
+Piirikunnalliset (LoLift),2026-11-27,female 77,Heikkilä Miia,72.12,66.0,0,0,80.0,0,0,66.0,80.0,146.0,40,LoLif,pk
+Piirikunnalliset (LoLift),2026-11-27,male 60,Räty Joonas,58.91,46.0,0,0,57.0,0,0,46.0,57.0,103.0,15,LoLif,pk
+Piirikunnalliset (LoLift),2026-11-27,male 65,Lähdeniemi Akseli,61.19,52.0,0,0,69.0,0,0,52.0,69.0,121.0,15,LoLif,pk

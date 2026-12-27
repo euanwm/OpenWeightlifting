@@ -1,8 +1,15 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Klubbmesterskap,2025-12-26,female - Ungdom Kvinner,Emine Tefre Grønnevik,48,42,45,-48,53,56,-59,45,56,101
-Tambarskjelvar IL Klubbmesterskap,2025-12-26,female - Ungdom Kvinner,Madeleine Indrebø,999,34,-36,-36,45,48,-51,34,48,82
-Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn,Oskar Kvame,56,12,14,16,20,22,25,16,25,41
-Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Veteran Menn over 60,Jørn Helgheim,94,50,54,57,65,70,75,57,75,132
-Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn,Matias Søgnebotnen Herstad,56,27,30,33,37,40,43,33,43,76
-Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn,Jardar Øvrebø-Feldt,60,43,45,47,52,56,-60,47,56,103
-Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn,Sander Lie Lidal,56,15,17,19,22,24,26,19,26,45
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,female - Ungdom Kvinner 48kg,Emine Tefre Grønnevik,0,42,45,-48,53,56,-59,45,56,101,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,female - Ungdom Kvinner +77kg,Madeleine Indrebø,0,34,-36,-36,45,48,-51,34,48,82,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn 56kg,Oskar Kvame,0,12,14,16,20,22,25,16,25,41,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Veteran Menn over 60 94kg,Jørn Helgheim,0,50,54,57,65,70,75,57,75,132,0,Tambarskjelvar IL,Veteran Menn over 60,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn 56kg,Matias Søgnebotnen Herstad,0,27,30,33,37,40,43,33,43,76,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn 60kg,Jardar Øvrebø-Feldt,0,43,45,47,52,56,-60,47,56,103,0,Breimsbygda IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn 56kg,Sander Lie Lidal,0,15,17,19,22,24,26,19,26,45,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Junior Menn 79kg,Aksel Lykkebø Svorstøl,0,92,95,100,115,121,-126,100,121,221,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Junior Menn 71kg,Erik Orasmäe,0,75,78,81,90,94,0,81,94,175,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Senior Menn 88kg,Kristen Røyseth,0,104,108,112,135,140,-145,112,140,252,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,female - Junior Kvinner 77kg,Trine Endestad Hellevang,0,68,72,-76,85,88,90,72,90,162,0,Tambarskjelvar IL,Junior Kvinner,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn 79kg,Lyder Slagstad Aamot,0,74,76,78,90,95,100,78,100,178,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn 88kg,Olai Slagstad Aamot,0,85,90,92,110,-115,-115,92,110,202,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2025-12-26,male - Ungdom Menn 79kg,Aaron Jensen Fauske,0,85,88,90,-104,104,110,90,110,200,0,Tambarskjelvar IL,Ungdom Menn,Naustdal

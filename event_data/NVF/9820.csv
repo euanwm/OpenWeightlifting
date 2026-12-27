@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2026-04-16,male - Ungdom Menn,Isach August Lamø Larsen,88,60,64,-66,78,81,85,64,85,149
-Grenland AK Seriestevne,2026-04-16,male - Junior Menn,Yuri Petukhov,110,67,-72,-72,-82,82,-87,67,82,149
-Grenland AK Seriestevne,2026-04-16,male - Veteran Menn over 40,Pavel Petukhov,110,-90,-90,-90,100,-107,-107,0.0,100,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2026-04-16,male - Ungdom Menn 88kg,Isach August Lamø Larsen,0,60,64,-66,78,81,85,64,85,149,0,Grenland AK,Ungdom Menn,Porsgrunn
+Grenland AK Seriestevne,2026-04-16,male - Junior Menn 110kg,Yuri Petukhov,0,67,-72,-72,-82,82,-87,67,82,149,0,Grenland AK,Junior Menn,Porsgrunn
+Grenland AK Seriestevne,2026-04-16,male - Veteran Menn over 40 110kg,Pavel Petukhov,0,-90,-90,-90,100,-107,-107,0.0,100,0.0,0,Grenland AK,Veteran Menn over 40,Porsgrunn

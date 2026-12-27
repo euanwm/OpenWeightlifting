@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2025-04-12,female - Veteran Kvinner over 45,Andrea Wensberg,76,40,-42,42,53,56,-58,42,56,98
-Stavanger AK Seriestevne,2025-04-12,female - Junior Kvinner,Mia Wensberg,64,42,-45,45,55,58,60,45,60,105
-Stavanger AK Seriestevne,2025-04-12,female - Veteran Kvinner over 50,Anita Kristoffersen,64,35,38,-40,48,50,0,38,50,88
-Stavanger AK Seriestevne,2025-04-12,male - Veteran Menn over 45,Juraj Szigeti,96,85,-90,-92,100,-105,-105,85,100,185
-Stavanger AK Seriestevne,2025-04-12,male - Senior Menn,Sondre Andersen Gysland,96,97,101,-105,125,-128,128,101,128,229
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2025-04-12,female - Veteran Kvinner over 45 76kg,Andrea Wensberg,0,40,-42,42,53,56,-58,42,56,98,0,Stavanger AK,Veteran Kvinner over 45,Siddishallen
+Stavanger AK Seriestevne,2025-04-12,female - Junior Kvinner 64kg,Mia Wensberg,0,42,-45,45,55,58,60,45,60,105,0,Stavanger AK,Junior Kvinner,Siddishallen
+Stavanger AK Seriestevne,2025-04-12,female - Veteran Kvinner over 50 64kg,Anita Kristoffersen,0,35,38,-40,48,50,0,38,50,88,0,Stavanger AK,Veteran Kvinner over 50,Siddishallen
+Stavanger AK Seriestevne,2025-04-12,male - Veteran Menn over 45 96kg,Juraj Szigeti,0,85,-90,-92,100,-105,-105,85,100,185,0,Stavanger AK,Veteran Menn over 45,Siddishallen
+Stavanger AK Seriestevne,2025-04-12,male - Senior Menn 96kg,Sondre Andersen Gysland,0,97,101,-105,125,-128,128,101,128,229,0,Stavanger AK,Senior Menn,Siddishallen

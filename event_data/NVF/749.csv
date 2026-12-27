@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2024-08-29,male - Senior Menn,Andreas Klinkenberg,89,97,-101,101,127,134,-142,101,134,235
-Stavanger AK Seriestevne,2024-08-29,male - Senior Menn,Joachim Meling Monsen,102,58,-62,62,65,69,73,62,73,135
-Stavanger AK Seriestevne,2024-08-29,male - Senior Menn,Sondre Andersen Gysland,89,-101,101,-104,128,134,0,101,134,235
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2024-08-29,male - Senior Menn 89kg,Andreas Klinkenberg,0,97,-101,101,127,134,-142,101,134,235,0,Stavanger AK,Senior Menn,Revheim skole
+Stavanger AK Seriestevne,2024-08-29,male - Senior Menn 102kg,Joachim Meling Monsen,0,58,-62,62,65,69,73,62,73,135,0,Stavanger AK,Senior Menn,Revheim skole
+Stavanger AK Seriestevne,2024-08-29,male - Senior Menn 89kg,Sondre Andersen Gysland,0,-101,101,-104,128,134,0,101,134,235,0,Stavanger AK,Senior Menn,Revheim skole

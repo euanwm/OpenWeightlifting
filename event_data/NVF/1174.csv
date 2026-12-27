@@ -1,12 +1,12 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Ungdom Kvinner,Ingrid Skag Skjefstad,45,31,33,-35,40,42,44,33,44,77
-AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Senior Kvinner,Kaia Arnøy Høyheim,76,56,59,-62,72,76,79,59,79,138
-AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Junior Kvinner,Laila Therese K. Bjørnarheim,76,75,-78,-78,93,96,99,75,99,174
-AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Senior Kvinner,Maren Grøndahl,81,65,68,-70,80,83,-86,68,83,151
-AK Bjørgvin Nasjonalt stevne,2024-10-23,male - Ungdom Menn,Nikolai K. Aadland,96,102,-107,0,130,136,-142,102,136,238
-AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Ungdom Kvinner,Oline Mella,45,20,22,24,23,25,26,24,26,50
-AK Bjørgvin Nasjonalt stevne,2024-10-23,male - Senior Menn,Vetle Andersen,109,120,125,130,140,150,-155,130,150,280
-AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Senior Kvinner,Caroline Røsbø,71,63,66,68,83,86,-88,68,86,154
-AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Junior Kvinner,Edle Eik Litland,76,66,70,75,85,90,93,75,93,168
-AK Bjørgvin Nasjonalt stevne,2024-10-23,male - Ungdom Menn,Filip Wøllo,96,15,17,-18,15,17,18,17,18,35
-AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Veteran Kvinner over 40,Ingeborg Endresen,87,70,-72,-74,-79,80,-84,70,80,150
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Ungdom Kvinner 45kg,Ingrid Skag Skjefstad,0,31,33,-35,40,42,44,33,44,77,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Senior Kvinner 76kg,Kaia Arnøy Høyheim,0,56,59,-62,72,76,79,59,79,138,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Junior Kvinner 76kg,Laila Therese K. Bjørnarheim,0,75,-78,-78,93,96,99,75,99,174,0,Breimsbygda IL,Junior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Senior Kvinner 81kg,Maren Grøndahl,0,65,68,-70,80,83,-86,68,83,151,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,male - Ungdom Menn 96kg,Nikolai K. Aadland,0,102,-107,0,130,136,-142,102,136,238,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Ungdom Kvinner 45kg,Oline Mella,0,20,22,24,23,25,26,24,26,50,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,male - Senior Menn 109kg,Vetle Andersen,0,120,125,130,140,150,-155,130,150,280,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Senior Kvinner 71kg,Caroline Røsbø,0,63,66,68,83,86,-88,68,86,154,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Junior Kvinner 76kg,Edle Eik Litland,0,66,70,75,85,90,93,75,93,168,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,male - Ungdom Menn 96kg,Filip Wøllo,0,15,17,-18,15,17,18,17,18,35,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2024-10-23,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,70,-72,-74,-79,80,-84,70,80,150,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen

@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Keravan kansalliset,2015-08-23,female 63,Saksa Riina,62.5,63.0,0,0,80.0,0,0,63.0,80.0,143.0,35,NuVo,ks
+Keravan kansalliset,2015-08-23,female 63,Nurmi Maija,62.2,52.0,0,0,63.0,0,0,52.0,63.0,115.0,28,NuVo,ks
+Keravan kansalliset,2015-08-23,male 69,Oikarinen Juhani,67.85,48.0,0,0,70.0,0,0,48.0,70.0,118.0,77,KelVi,ks
+Keravan kansalliset,2015-08-23,male 77,Seppälä Antti,76.55,81.0,0,0,100.0,0,0,81.0,100.0,181.0,33,Bodonos,ks
+Keravan kansalliset,2015-08-23,male 85,Nieminen Jarkko,84.35,113.0,0,0,130.0,0,0,113.0,130.0,243.0,39,Herakles,ks
+Keravan kansalliset,2015-08-23,male 85,Suihkonen Werneri,84.0,75.0,0,0,91.0,0,0,75.0,91.0,166.0,16,Bodonos,ks
+Keravan kansalliset,2015-08-23,male 85,Walamies Markku,84.2,70.0,0,0,88.0,0,0,70.0,88.0,158.0,63,Atomi,ks
+Keravan kansalliset,2015-08-23,male 94,Sundberg Peter,85.5,100.0,0,0,137.0,0,0,100.0,137.0,237.0,23,NuVo,ks
+Keravan kansalliset,2015-08-23,male 94,Minkkinen Ilpo,91.9,83.0,0,0,100.0,0,0,83.0,100.0,183.0,62,Bodonos,ks
+Keravan kansalliset,2015-08-23,male 105,Kukkonen Juha,105.0,120.0,0,0,125.0,0,0,120.0,125.0,245.0,39,Bodonos,ks
+Keravan kansalliset,2015-08-23,male 105+,Kyyrö Mikko,106.6,0.0,0,0,0.0,0,0,0.0,0.0,0.0,35,Bodonos,ks

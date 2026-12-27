@@ -1,0 +1,18 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Lainio Classic (OAK),2023-06-11,female 45,Juntto Wilhelmina,33.6,32.0,0,0,42.0,0,0,32.0,42.0,74.0,12,OAK,ks
+Lainio Classic (OAK),2023-06-11,female 64,Raudasoja Viivi,61.6,48.0,0,0,50.0,0,0,48.0,50.0,98.0,18,OAK,jv
+Lainio Classic (OAK),2023-06-11,female 71,Kujala Amalia,65.4,37.0,0,0,25.0,0,0,37.0,25.0,62.0,16,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 55,Russell Torbjørn,40.2,50.0,0,0,60.0,0,0,50.0,60.0,110.0,13,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 55,Ylinampa Lukas,43.7,20.0,0,0,25.0,0,0,20.0,25.0,45.0,12,OAK,jv
+Lainio Classic (OAK),2023-06-11,male 61,Ollonen Kai,55.6,75.0,0,0,101.0,0,0,75.0,101.0,176.0,15,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 81,Rauhala Mikko,77.3,105.0,0,0,120.0,0,0,105.0,120.0,225.0,22,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 81,Tuovinen Joni,77.4,83.0,0,0,110.0,0,0,83.0,110.0,193.0,31,OAK,jv
+Lainio Classic (OAK),2023-06-11,male 81,Akujärvi Peetu,78.1,64.0,0,0,83.0,0,0,64.0,83.0,147.0,14,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 89,Pränni Hannes,83.0,100.0,0,0,125.0,0,0,100.0,125.0,225.0,17,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 89,Vierelä Pasi,83.0,88.0,0,0,117.0,0,0,88.0,117.0,205.0,44,RoRe,ks
+Lainio Classic (OAK),2023-06-11,male 96,Suoniemi Konsta,95.3,140.0,0,0,170.0,0,0,140.0,170.0,310.0,19,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 96,Pohjanniemi Petteri,89.7,90.0,0,0,110.0,0,0,90.0,110.0,200.0,22,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 102,Suoniemi Väinö,98.1,127.0,0,0,160.0,0,0,127.0,160.0,287.0,22,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 102,Akujärvi Jonne,101.0,130.0,0,0,150.0,0,0,130.0,150.0,280.0,18,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 109,Keskitalo Hannes,103.6,140.0,0,0,190.0,0,0,140.0,190.0,330.0,27,OAK,ks
+Lainio Classic (OAK),2023-06-11,male 109+,Keskitalo Hanno,134.4,151.0,0,0,175.0,0,0,151.0,175.0,326.0,20,OAK,ks

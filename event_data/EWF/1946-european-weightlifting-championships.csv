@@ -1,0 +1,64 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,nation,rank
+EWF Senior Championships Paris,1946-10-18,male 60kg,ANDERSSON Arvid,59.95,100.0,0,0,130.0,0,0,100.0,130.0,230.0,0,SWE,1
+EWF Senior Championships Paris,1946-10-18,male 60kg,KASYANIK Moisey,59.95,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,URS,2
+EWF Senior Championships Paris,1946-10-18,male 60kg,RUNGE Johan,60.0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,DEN,3
+EWF Senior Championships Paris,1946-10-18,male 60kg,CREUS Julian,60.0,92.5,0,0,120.0,0,0,92.5,120.0,212.5,0,GBR,4
+EWF Senior Championships Paris,1946-10-18,male 60kg,BARIL Marcel,60.0,92.5,0,0,120.0,0,0,92.5,120.0,212.5,0,FRA,5
+EWF Senior Championships Paris,1946-10-18,male 60kg,RICHTER Anton,59.85,92.5,0,0,115.0,0,0,92.5,115.0,207.5,0,AUT,6
+EWF Senior Championships Paris,1946-10-18,male 60kg,HERAL Max,59.5,87.5,0,0,120.0,0,0,87.5,120.0,207.5,0,FRA,7
+EWF Senior Championships Paris,1946-10-18,male 60kg,BESCAPE Attilio,58.95,87.5,0,0,107.5,0,0,87.5,107.5,195.0,0,ITA,8
+EWF Senior Championships Paris,1946-10-18,male 60kg,COLANS Henri,59.8,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,BEL,9
+EWF Senior Championships Paris,1946-10-18,male 60kg,VAVRICKA Jindrich,59.85,77.5,0,0,100.0,0,0,77.5,100.0,177.5,0,TCH,10
+EWF Senior Championships Paris,1946-10-18,male 60kg,CLAES Willy,55.65,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,BEL,11
+EWF Senior Championships Paris,1946-10-18,male 60kg,LOPATIN Yevgeniy,60.0,92.5,0,0,120.0,0,0,92.5,120.0,212.5,0,URS,Nc
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,SVETILKO Vladimir,67.2,105.0,0,0,137.5,0,0,105.0,137.5,242.5,0,URS,1
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,POPOV Georgiy,67.15,110.0,0,0,135.0,0,0,110.0,135.0,245.0,0,URS,2
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,ESPEUT George,60.75,97.5,0,0,132.5,0,0,97.5,132.5,230.0,0,GBR,3
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,BUGNICOURT,66.7,97.5,0,0,122.5,0,0,97.5,122.5,220.0,0,FRA,4
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,HALLIDAY James,65.6,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,GBR,5
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,PETERSEN Jorgen,66.15,97.5,0,0,125.0,0,0,97.5,125.0,222.5,0,DEN,6
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,ANDREN E.,66.7,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,SWE,8
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,DUVERGER Rene,64.9,90.0,0,0,117.5,0,0,90.0,117.5,207.5,0,FRA,9
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,BALDA Antonin,66.15,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,TCH,10
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,HUYGE Theophile,67.5,85.0,0,0,120.0,0,0,85.0,120.0,205.0,0,BEL,11
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,RUBINI Roger,66.6,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,SUI,12
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,COLANTUONO Giuseppe,66.8,87.5,0,0,110.0,0,0,87.5,110.0,197.5,0,ITA,13
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,RETTENBACHER Franz,66.05,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,AUT,14
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,STERLE,66.45,85.0,0,0,115.0,0,0,85.0,115.0,200.0,0,AUT,15
+EWF Senior Championships Paris,1946-10-18,male 67.5kg,CANTI Alfonso,65.65,87.5,0,0,105.0,0,0,87.5,105.0,192.5,0,ITA,16
+EWF Senior Championships Paris,1946-10-18,male 75kg,SHATOV Nikolay,74.5,117.5,0,0,145.0,0,0,117.5,145.0,262.5,0,URS,1
+EWF Senior Championships Paris,1946-10-18,male 75kg,NELSON Lennart,74.7,110.0,0,0,137.5,0,0,110.0,137.5,247.5,0,SWE,2
+EWF Senior Championships Paris,1946-10-18,male 75kg,BOZHKO Alexandr,74.8,107.5,0,0,150.0,0,0,107.5,150.0,257.5,0,URS,3
+EWF Senior Championships Paris,1946-10-18,male 75kg,HERBAUX Raymond,74.65,102.5,0,0,132.5,0,0,102.5,132.5,235.0,0,FRA,4
+EWF Senior Championships Paris,1946-10-18,male 75kg,PEPPIATT Ernest,74.4,97.5,0,0,125.0,0,0,97.5,125.0,222.5,0,GBR,5
+EWF Senior Championships Paris,1946-10-18,male 75kg,HALLER Fritz,73.75,102.5,0,0,125.0,0,0,102.5,125.0,227.5,0,AUT,6
+EWF Senior Championships Paris,1946-10-18,male 75kg,BLANC Henri,74.95,95.0,0,0,125.0,0,0,95.0,125.0,220.0,0,SUI,9
+EWF Senior Championships Paris,1946-10-18,male 75kg,HORNISCHER,74.9,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,AUT,10
+EWF Senior Championships Paris,1946-10-18,male 75kg,HASEK Jaromir,73.2,92.5,0,0,120.0,0,0,92.5,120.0,212.5,0,TCH,11
+EWF Senior Championships Paris,1946-10-18,male 75kg,DE Schryver,72.9,82.5,0,0,0.0,0,0,82.5,0.0,0.0,0,BEL,Nc
+EWF Senior Championships Paris,1946-10-18,male 75kg,LIZZIO Salvatore,75.0,90.0,0,0,0.0,0,0,90.0,0.0,0.0,0,ITA,Nc
+EWF Senior Championships Paris,1946-10-18,male 75kg,SMELDERS,72.95,82.5,0,0,0.0,0,0,82.5,0.0,0.0,0,BEL,Nc
+EWF Senior Championships Paris,1946-10-18,male 75kg,WATSON William,72.6,97.5,0,0,0.0,0,0,97.5,0.0,0.0,0,GBR,Nc
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,NOVAK Grigoriy,81.95,130.0,0,0,155.0,0,0,130.0,155.0,285.0,0,URS,1
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,FERRARI Henri,81.0,120.0,0,0,160.0,0,0,120.0,160.0,280.0,0,FRA,2
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,KHOTIMSKIY Efim,81.3,107.5,0,0,137.5,0,0,107.5,137.5,245.0,0,URS,3
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,MAGNUSSEN Gosta,81.0,110.0,0,0,142.5,0,0,110.0,142.5,252.5,0,SWE,4
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,ROE Ernest,80.0,107.5,0,0,137.5,0,0,107.5,137.5,245.0,0,GBR,5
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,HANTYCH Josef,79.7,110.0,0,0,145.0,0,0,110.0,145.0,255.0,0,TCH,6
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,PERQUIER Michel,81.2,110.0,0,0,135.0,0,0,110.0,135.0,245.0,0,FRA,8
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,WILSON,82.0,105.0,0,0,135.0,0,0,105.0,135.0,240.0,0,GBR,9
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,PANKL Wilhelm,77.3,102.5,0,0,137.5,0,0,102.5,137.5,240.0,0,AUT,10
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,DOSSENBACH Walter,79.2,97.5,0,0,130.0,0,0,97.5,130.0,227.5,0,SUI,11
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,DOSMAN,76.1,87.5,0,0,115.0,0,0,87.5,115.0,202.5,0,BEL,12
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,MENIGOLA,81.5,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,ITA,13
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,POULA Bedrich,80.0,82.5,0,0,110.0,0,0,82.5,110.0,192.5,0,TCH,14
+EWF Senior Championships Paris,1946-10-18,male 82.5kg,EIBLER Franz,80.7,95.0,0,0,0.0,0,0,95.0,0.0,0.0,0,AUT,Nc
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,KUTSENKO Yakov,106.0,125.0,0,0,165.0,0,0,125.0,165.0,290.0,0,URS,1
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,PETERSEN Niels,96.2,115.0,0,0,150.0,0,0,115.0,150.0,265.0,0,DEN,2
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,AMBARTSUMYAN Sergo,119.0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,URS,3
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,BECVAR Vaclav,106.0,105.0,0,0,145.0,0,0,105.0,145.0,250.0,0,TCH,4
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,ALLART Robert,92.4,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,BEL,5
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,LINKA Lubomir,101.5,97.5,0,0,122.5,0,0,97.5,122.5,220.0,0,TCH,6
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,MANHINELLI Adelfino,104.0,92.5,0,0,120.0,0,0,92.5,120.0,212.5,0,ITA,7
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,CLAVARINO,89.5,97.5,0,0,125.0,0,0,97.5,125.0,222.5,0,ITA,8
+EWF Senior Championships Paris,1946-10-18,male +82.5kg,BERGSTROM Gosta,106.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,SWE,Nc

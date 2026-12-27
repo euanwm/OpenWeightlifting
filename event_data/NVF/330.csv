@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2023-06-14,male - Senior Menn,Adrian Henneli,89,105,110,-115,-133,-133,-133,110,0.0,0.0
-AK Bjørgvin Seriestevne,2023-06-14,female - Senior Kvinner,Caroline Røsbø,71,60,63,65,81,-84,-84,65,81,146
-AK Bjørgvin Seriestevne,2023-06-14,female - Ungdom Kvinner,Edle Eik Litland,71,65,70,75,90,95,100,75,100,175
-AK Bjørgvin Seriestevne,2023-06-14,male - Senior Menn,Håkon Lorentzen,89,-95,95,-100,125,133,0,95,133,228
-AK Bjørgvin Seriestevne,2023-06-14,female - Ungdom Kvinner,Ingrid Skag Skjefstad,40,19,22,-23,26,29,-31,22,29,51
-AK Bjørgvin Seriestevne,2023-06-14,female - Senior Kvinner,Maren Grøndahl,81,59,-63,64,75,79,-81,64,79,143
-AK Bjørgvin Seriestevne,2023-06-14,female - Senior Kvinner,Sarah Hovden Øvsthus,55,73,75,77,94,98,-100,77,98,175
-AK Bjørgvin Seriestevne,2023-06-14,male - Senior Menn,Simen Vik,81,90,-95,97,108,111,-115,97,111,208
-AK Bjørgvin Seriestevne,2023-06-14,female - Veteran Kvinner over 55,Margit Skjervheim,81,46,48,-50,57,-60,-60,48,57,105
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2023-06-14,male - Senior Menn 89kg,Adrian Henneli,0,105,110,-115,-133,-133,-133,110,0.0,0.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-14,female - Senior Kvinner 71kg,Caroline Røsbø,0,60,63,65,81,-84,-84,65,81,146,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-14,female - Ungdom Kvinner 71kg,Edle Eik Litland,0,65,70,75,90,95,100,75,100,175,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-14,male - Senior Menn 89kg,Håkon Lorentzen,0,-95,95,-100,125,133,0,95,133,228,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-14,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,19,22,-23,26,29,-31,22,29,51,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-14,female - Senior Kvinner 81kg,Maren Grøndahl,0,59,-63,64,75,79,-81,64,79,143,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-14,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,73,75,77,94,98,-100,77,98,175,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-14,female - Veteran Kvinner over 55 81kg,Margit Skjervheim,0,46,48,-50,57,-60,-60,48,57,105,0,AK Bjørgvin,Veteran Kvinner over 55,Bergenshallen
+AK Bjørgvin Seriestevne,2023-06-14,male - Senior Menn 81kg,Simen Vik,0,90,-95,97,108,111,-115,97,111,208,0,AK Bjørgvin,Senior Menn,Bergenshallen

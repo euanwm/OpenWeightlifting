@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2025-03-29,female - Veteran Kvinner over 40,Inger Marie Godeseth,71,33,34,-35,42,45,-47,34,45,79
-Stavanger AK Seriestevne,2025-03-29,female - Veteran Kvinner over 45,Andrea Wensberg,76,36,38,41,53,-56,-56,41,53,94
-Stavanger AK Seriestevne,2025-03-29,male - Veteran Menn over 55,Jan Gunnar Reke,89,55,-58,60,-75,75,78,60,78,138
-Stavanger AK Seriestevne,2025-03-29,female - Ungdom Kvinner,Kristina Sætre Fjell,40,10,12,0,12,13,14,12,14,26
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2025-03-29,female - Veteran Kvinner over 40 71kg,Inger Marie Godeseth,0,33,34,-35,42,45,-47,34,45,79,0,Stavanger AK,Veteran Kvinner over 40,Siddishallen
+Stavanger AK Seriestevne,2025-03-29,female - Veteran Kvinner over 45 76kg,Andrea Wensberg,0,36,38,41,53,-56,-56,41,53,94,0,Stavanger AK,Veteran Kvinner over 45,Siddishallen
+Stavanger AK Seriestevne,2025-03-29,male - Veteran Menn over 55 89kg,Jan Gunnar Reke,0,55,-58,60,-75,75,78,60,78,138,0,Stavanger AK,Veteran Menn over 55,Siddishallen
+Stavanger AK Seriestevne,2025-03-29,female - Ungdom Kvinner 40kg,Kristina Sætre Fjell,0,10,12,0,12,13,14,12,14,26,0,Stavanger AK,Ungdom Kvinner,Siddishallen

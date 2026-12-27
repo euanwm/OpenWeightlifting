@@ -1,0 +1,61 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -55,Morina Bledi,47.3,9.0,0,0,11.0,0,0,9.0,11.0,20.0,8,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -55,Hofer Benjamin,32.2,21.0,0,0,29.0,0,0,21.0,29.0,50.0,11,KSV Rum,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -55,Moderbacher Matthias,38.3,21.0,0,0,29.0,0,0,21.0,29.0,50.0,11,SC Harland,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -45,Hadek Viktoria,37.7,15.0,0,0,19.0,0,0,15.0,19.0,34.0,10,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -45,Janauschek Rebecca,36.7,14.0,0,0,20.0,0,0,14.0,20.0,34.0,10,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -45,Hadek Sophie,34.5,20.0,0,0,22.0,0,0,20.0,22.0,42.0,11,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -55,Ostheimer Manuel,47.1,33.0,0,0,44.0,0,0,33.0,44.0,77.0,13,KSV Rum,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -61,Aigner Maximilian,55.7,43.0,0,0,58.0,0,0,43.0,58.0,101.0,12,KSV Rum,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -55,Koller Tiago,51.2,37.0,0,0,51.0,0,0,37.0,51.0,88.0,12,SVS OMV Schwechat,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -55,Moderbacher Michael,46.8,38.0,0,0,49.0,0,0,38.0,49.0,87.0,13,SC Harland,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -55,"Riegler Elisabeth, BSc MAS",54.6,59.0,0,0,71.0,0,0,59.0,71.0,130.0,36,SC Harland,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -59,Cervinka Annika,55.5,42.0,0,0,51.0,0,0,42.0,51.0,93.0,23,SVS OMV Schwechat,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -64,Winkler Lena,61.8,55.0,0,0,67.0,0,0,55.0,67.0,122.0,27,ASKÖ Athletik Verein Graz,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -64,Zwietasch Anna,62.6,69.0,0,0,90.0,0,0,69.0,90.0,159.0,29,ASKÖ Athletik Verein Graz,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -64,Mendes Dagmar,60.4,40.0,0,0,50.0,0,0,40.0,50.0,90.0,48,ASKÖ AK Traiskirchen,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -64,Novak Alina,62.3,75.0,0,0,100.0,0,0,75.0,100.0,175.0,20,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -71,"Pretterklieber Bettina, Dr.",64.7,50.0,0,0,62.0,0,0,50.0,62.0,112.0,45,ASKÖ AK Traiskirchen,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -76,Meissner Vivienne,74.8,79.0,0,0,93.0,0,0,79.0,93.0,172.0,28,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -76,Regner Flora,71.9,67.0,0,0,87.0,0,0,67.0,87.0,154.0,36,ASKÖ Athletik Verein Graz,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -76,Steiner Victoria,72.6,81.0,0,0,102.0,0,0,81.0,102.0,183.0,20,KSV Rum,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -81,Diglas Katrin,77.0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,36,AC ASKÖ Feldkirchen,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -81,Franek Klara,76.2,74.0,0,0,92.0,0,0,74.0,92.0,166.0,25,ATUS Bruck / Mur,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -87,Koprivica Vanesa,83.6,64.0,0,0,70.0,0,0,64.0,70.0,134.0,27,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -87,Priesching Daniela,82.6,59.0,0,0,76.0,0,0,59.0,76.0,135.0,33,SC Harland,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female -87,Dröxler Stefanie,85.1,45.0,0,0,55.0,0,0,45.0,55.0,100.0,30,ATUS Bruck / Mur,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,female +87,Pfeilstöcker Johanna,96.1,80.0,0,0,85.0,0,0,80.0,85.0,165.0,18,ATUS Bruck / Mur,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -55,Jöbstl Alexander,51.9,55.0,0,0,60.0,0,0,55.0,60.0,115.0,17,AC ASKÖ Feldkirchen,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -67,Janauschek Alexander,65.9,41.0,0,0,49.0,0,0,41.0,49.0,90.0,14,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -67,Morina Erdonit,65.5,75.0,0,0,91.0,0,0,75.0,91.0,166.0,18,AKH Vösendorf,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -73,Tischler Paul,72.9,100.0,0,0,125.0,0,0,100.0,125.0,225.0,26,ATUS Bruck / Mur,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -73,Rauch Julian,68.4,56.0,0,0,76.0,0,0,56.0,76.0,132.0,19,AC ASKÖ Feldkirchen,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -81,Tischler Maximilian,80.9,106.0,0,0,127.0,0,0,106.0,127.0,233.0,26,ATUS Bruck / Mur,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -81,Sathianathan Marc,80.6,76.0,0,0,96.0,0,0,76.0,96.0,172.0,46,KSV Rum,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -81,Latschenberger Philipp,80.8,90.0,0,0,105.0,0,0,90.0,105.0,195.0,44,FAK Goliath,W,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -81,Diglas Ernst,79.8,68.0,0,0,80.0,0,0,68.0,80.0,148.0,40,AC ASKÖ Feldkirchen,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -81,Messner Manfred,77.6,78.0,0,0,90.0,0,0,78.0,90.0,168.0,61,WSV-ATSV Ranshofen,OÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -89,Kamerer Patrick,84.6,112.0,0,0,138.0,0,0,112.0,138.0,250.0,35,ESV Wels,OÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -89,Kathrein Christian,88.0,103.0,0,0,118.0,0,0,103.0,118.0,221.0,31,ATUS Bruck / Mur,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -89,Weilnböck Stefan,86.4,83.0,0,0,103.0,0,0,83.0,103.0,186.0,30,ESV Wels,OÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -89,Najemnik Christoph,84.1,105.0,0,0,0.0,0,0,105.0,0.0,0.0,26,SVS OMV Schwechat,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -89,Graf Franz,84.0,51.0,0,0,48.0,0,0,51.0,48.0,99.0,75,SVS OMV Schwechat,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -89,Bognar Johann,81.9,69.0,0,0,75.0,0,0,69.0,75.0,144.0,57,SVS OMV Schwechat,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -89,Pöcher Stefan,83.6,60.0,0,0,85.0,0,0,60.0,85.0,145.0,26,AC ASKÖ Feldkirchen,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -96,Koc Martin,92.6,91.0,0,0,111.0,0,0,91.0,111.0,202.0,32,ATUS Bruck / Mur,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -96,Lochs Matthias,94.1,90.0,0,0,110.0,0,0,90.0,110.0,200.0,33,AK Innsbruck,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -96,Leitner Martin,94.4,0.0,0,0,0.0,0,0,0.0,0.0,0.0,55,AK Innsbruck,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -96,Gök Cemil,95.7,87.0,0,0,120.0,0,0,87.0,120.0,207.0,23,FAK Goliath,W,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -96,Thaler Josef,93.2,69.0,0,0,0.0,0,0,69.0,0.0,0.0,62,ESV Wels,OÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -96,"Matuschek Klaus, Dipl.Ing.",92.0,70.0,0,0,93.0,0,0,70.0,93.0,163.0,50,ASKÖ Athletik Verein Graz,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -102,Neubauer Patrick,97.9,85.0,0,0,105.0,0,0,85.0,105.0,190.0,32,ASKÖ Athletik Verein Graz,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -102,Walkam Lukas,102.0,77.0,0,0,95.0,0,0,77.0,95.0,172.0,25,KSV Rum,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -102,Barth Florian,100.3,100.0,0,0,113.0,0,0,100.0,113.0,213.0,18,KSV Rum,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -102,Scharf Christian,100.6,65.0,0,0,90.0,0,0,65.0,90.0,155.0,44,AK Innsbruck,T,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -102,"Kettlgruber Gerald, Dipl.Ing.",99.7,70.0,0,0,111.0,0,0,70.0,111.0,181.0,35,SK Vöest,OÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -102,"Nemec Martin, Mag.",99.7,72.0,0,0,82.0,0,0,72.0,82.0,154.0,59,AK Nord Wien,W,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -102,Papes Bernhard,97.0,81.0,0,0,96.0,0,0,81.0,96.0,177.0,39,ASKÖ AK Traiskirchen,NÖ,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male -109,Schinhan Roman,108.9,66.0,0,0,86.0,0,0,66.0,86.0,152.0,59,KSK Eiche Wien Ottakring,W,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male +109,Heidenbauer Julian,112.2,147.0,0,0,180.0,0,0,147.0,180.0,327.0,24,AC ASKÖ Feldkirchen,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male +109,Greiner Thomas,116.8,56.0,0,0,76.0,0,0,56.0,76.0,132.0,50,AC ASKÖ Feldkirchen,STM,no
+"ASKÖ Bundemeisterschaft, Schwechat",2023-06-24,male +109,Schrall Tobias,121.8,80.0,0,0,106.0,0,0,80.0,106.0,186.0,20,SVS OMV Schwechat,NÖ,no

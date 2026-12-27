@@ -1,7 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2026-04-29,female - Ungdom Kvinner,Natali Siska,44,22,24,26,30,33,35,26,35,61
-Hitra VK Seriestevne,2026-04-29,female - Ungdom Kvinner,Ebba Schanche-Östervall,48,12,14,16,17,19,21,16,21,37
-Hitra VK Seriestevne,2026-04-29,female - Ungdom Kvinner,Solveig Olsen,53,35,37,-39,48,-51,-51,37,48,85
-Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn,Lukas Buss,56,15,17,20,20,22,24,20,24,44
-Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn,Alfred Børø,56,13,15,-18,18,-20,20,15,20,35
-Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn,Theo Blåsberg Bjørstad,71,20,23,25,25,27,30,25,30,55
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2026-04-29,female - Ungdom Kvinner 44kg,Natali Siska,0,22,24,26,30,33,35,26,35,61,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2026-04-29,female - Ungdom Kvinner 48kg,Ebba Schanche-Östervall,0,12,14,16,17,19,21,16,21,37,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2026-04-29,female - Ungdom Kvinner 53kg,Solveig Olsen,0,35,37,-39,48,-51,-51,37,48,85,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn 56kg,Lukas Buss,0,15,17,20,20,22,24,20,24,44,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn 56kg,Alfred Børø,0,13,15,-18,18,-20,20,15,20,35,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn 71kg,Theo Blåsberg Bjørstad,0,20,23,25,25,27,30,25,30,55,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-04-29,male - Veteran Menn over 50 94kg,Kenneth Kaald Jørgensen,0,-50,50,60,70,75,80,60,80,140,0,Hitra VK,Veteran Menn over 50,Sandstad
+Hitra VK Seriestevne,2026-04-29,male - Senior Menn 65kg,Kim Alexander Kvernø,0,88,91,94,110,115,121,94,121,215,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2026-04-29,female - Ungdom Kvinner 77kg,Sigrid Johanne Røvik,0,-55,55,-57,-62,0,0,55,0.0,0.0,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn 65kg,Emil Røvik,0,-62,62,65,72,75,78,65,78,143,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn 79kg,Sindre Lysø Sletvold,0,-50,52,-55,64,-68,-68,52,64,116,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2026-04-29,male - Ungdom Menn 88kg,Martin Christoffer Nordgård,0,55,60,-64,73,78,82,60,82,142,0,Hitra VK,Ungdom Menn,Sandstad

@@ -1,0 +1,8 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship,1977-04-23,male 52 kg,Haraldur Óskar Ólafsson,52.0,57.5,0.0,0.0,82.5,0.0,0.0,57.5,82.5,140.0,15,ICE,U15
+Nordic Championship,1977-04-23,male 75 kg,Már Vilhjálmsson,75.0,110.0,0.0,0.0,145.0,0.0,0.0,110.0,145.0,255.0,21,ICE,U23
+Nordic Championship,1977-04-23,male 82.5 kg,Hjörtur Gíslason,82.5,125.0,0.0,0.0,152.5,0.0,0.0,125.0,152.5,277.5,22,ICE,U23
+Nordic Championship,1977-04-23,male 90 kg,Ólafur Sigurgeirsson,90.0,110.0,0.0,0.0,140.0,0.0,0.0,110.0,140.0,250.0,29,ICE,S
+Nordic Championship,1977-04-23,male 100 kg,Guðmundur Sigurðsson,100.0,140.0,0.0,0.0,185.0,0.0,0.0,140.0,185.0,325.0,31,ICE,S
+Nordic Championship,1977-04-23,male 110 kg,Gústaf Agnarsson,110.0,152.5,0.0,0.0,185.0,0.0,0.0,152.5,185.0,337.5,25,ICE,S
+Nordic Championship,1977-04-23,male 110+ kg,Hreinn Halldórsson,110.1,140.0,0.0,0.0,170.0,0.0,0.0,140.0,170.0,310.0,28,ICE,S

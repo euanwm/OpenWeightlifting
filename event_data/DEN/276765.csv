@@ -1,0 +1,104 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM senior 2023,2023-03-11,male -61kg,Niels Áki Mørk,60.5,88.0,-95.0,96.0,105.0,110.0,-115.0,96.0,110.0,206.0,20,AK Atlas
+DM senior 2023,2023-03-11,male -61kg,Thomas Vinther Nielsen,57.8,76.0,78.0,-80.0,93.0,-97.0,97.0,78.0,97.0,175.0,17,Århus Atlet Klub
+DM senior 2023,2023-03-11,male -61kg,Luka Tiago Jensen,57.0,74.0,-77.0,-77.0,81.0,84.0,86.0,74.0,86.0,160.0,17,Alfa Omega
+DM senior 2023,2023-03-11,male -67kg,Alexander Nyberg,66.1,85.0,89.0,-92.0,107.0,111.0,114.0,89.0,114.0,203.0,17,AK Atlas
+DM senior 2023,2023-03-11,male -67kg,Pól Hendrikur Andreasen,66.7,88.0,-91.0,91.0,108.0,111.0,-114.0,91.0,111.0,202.0,28,AK Atlas
+DM senior 2023,2023-03-11,male -73kg,Gustav Wang,71.7,112.0,117.0,-122.0,142.0,146.0,-150.0,117.0,146.0,263.0,20,Holstebro styrkesport
+DM senior 2023,2023-03-11,male -73kg,Matias Hauge Böttcher,72.8,95.0,-100.0,102.0,120.0,-126.0,-132.0,102.0,120.0,222.0,25,Århus Crossfit Vægtløftning
+DM senior 2023,2023-03-11,male -73kg,Hyo Cortzen,71.6,-100.0,100.0,-105.0,-120.0,120.0,-125.0,100.0,120.0,220.0,32,Siam
+DM senior 2023,2023-03-11,male -73kg,Lucas Versluis,72.9,-86.0,-86.0,90.0,105.0,115.0,-120.0,90.0,115.0,205.0,21,Sportshøjskolen
+DM senior 2023,2023-03-11,male -81kg,Tim Kring,74.7,111.0,125.0,130.0,140.0,145.0,-151.0,130.0,145.0,275.0,32,Alfa Omega
+DM senior 2023,2023-03-11,male -81kg,Leif á Bøgarði,80.6,101.0,104.0,107.0,-132.0,-132.0,132.0,107.0,132.0,239.0,35,AK Atlas
+DM senior 2023,2023-03-11,male -81kg,Buster Andreas Thorsen,79.5,-98.0,101.0,-106.0,-127.0,132.0,136.0,101.0,136.0,237.0,23,AK Jyden
+DM senior 2023,2023-03-11,male -81kg,William Hichmann Madsen,80.0,100.0,103.0,106.0,122.0,126.0,130.0,106.0,130.0,236.0,15,IK 99
+DM senior 2023,2023-03-11,male -81kg,Marcus Traber,80.8,-100.0,100.0,-110.0,120.0,130.0,-140.0,100.0,130.0,230.0,21,VK Esbern Snare
+DM senior 2023,2023-03-11,male -81kg,Rasmus Brøgger,77.0,-95.0,-95.0,95.0,100.0,110.0,-0.0,95.0,110.0,205.0,21,Sportshøjskolen
+DM senior 2023,2023-03-11,male -81kg,Tommy Molter Thiesen,78.1,85.0,90.0,-94.0,105.0,-111.0,111.0,90.0,111.0,201.0,26,Bagsværd VK
+DM senior 2023,2023-03-11,male -81kg,Gergely Szabó,77.3,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,27,AK Atlas
+DM senior 2023,2023-03-11,male -81kg,Felix Kleinschmidt,79.2,-95.0,-98.0,100.0,-120.0,-121.0,-123.0,100.0,0.0,0.0,31,AK Gotha
+DM senior 2023,2023-03-11,male -89kg,Rasmus Knudsen,88.8,125.0,129.0,133.0,152.0,156.0,161.0,133.0,161.0,294.0,25,AK Heros
+DM senior 2023,2023-03-11,male -89kg,Thomas Strøier,85.8,128.0,132.0,-136.0,140.0,150.0,-155.0,132.0,150.0,282.0,26,IK 99
+DM senior 2023,2023-03-11,male -89kg,Louis Strøier,88.0,112.0,116.0,-118.0,135.0,140.0,-146.0,116.0,140.0,256.0,28,Alfa Omega
+DM senior 2023,2023-03-11,male -89kg,Janus Møller,86.1,102.0,-107.0,107.0,133.0,138.0,-145.0,107.0,138.0,245.0,31,Århus Atlet Klub
+DM senior 2023,2023-03-11,male -89kg,Christian Madsen,88.4,98.0,103.0,-108.0,128.0,133.0,-137.0,103.0,133.0,236.0,29,Århus Atlet Klub
+DM senior 2023,2023-03-11,male -89kg,Johannes Bjørn Schwerin,84.6,95.0,100.0,-105.0,115.0,-120.0,123.0,100.0,123.0,223.0,17,IK 99
+DM senior 2023,2023-03-11,male -89kg,Waqas Farooqui,82.7,-93.0,93.0,-96.0,115.0,121.0,-125.0,93.0,121.0,214.0,33,Bagsværd VK
+DM senior 2023,2023-03-11,male -89kg,Christoffer Vind Allsø,83.0,87.0,-91.0,-93.0,117.0,-123.0,123.0,87.0,123.0,210.0,29,Bagsværd VK
+DM senior 2023,2023-03-11,male -89kg,Jonas Koch Kragelund,85.5,-93.0,-93.0,93.0,106.0,-110.0,111.0,93.0,111.0,204.0,29,Århus Atlet Klub
+DM senior 2023,2023-03-11,male -89kg,Jonas Smidt,87.7,90.0,94.0,-97.0,0.0,-0.0,-0.0,94.0,0.0,0.0,29,Bagsværd VK
+DM senior 2023,2023-03-11,male -96kg,Andreas Panayotis,93.7,119.0,123.0,126.0,150.0,155.0,-160.0,126.0,155.0,281.0,23,Århus Atlet Klub
+DM senior 2023,2023-03-11,male -96kg,Benjamin Bennetzen,94.3,-122.0,124.0,-127.0,148.0,154.0,-157.0,124.0,154.0,278.0,22,AK Jyden
+DM senior 2023,2023-03-11,male -96kg,Alexander Underwood,95.3,123.0,126.0,-129.0,150.0,-154.0,-156.0,126.0,150.0,276.0,30,Alfa Omega
+DM senior 2023,2023-03-11,male -96kg,Mathias Kjeldsen,94.2,107.0,111.0,115.0,130.0,137.0,-142.0,115.0,137.0,252.0,30,Bagsværd VK
+DM senior 2023,2023-03-11,male -96kg,Lars Aktor,95.7,96.0,-101.0,103.0,125.0,128.0,-131.0,103.0,128.0,231.0,31,Alfa Omega
+DM senior 2023,2023-03-11,male -96kg,Mads William Rasmussen,95.7,87.0,91.0,95.0,125.0,-130.0,-131.0,95.0,125.0,220.0,30,Århus Atlet Klub
+DM senior 2023,2023-03-11,male -102kg,Jacob Alexander Panayotis Diakovasilis,101.4,137.0,141.0,-145.0,169.0,174.0,-183.0,141.0,174.0,315.0,26,Århus Atlet Klub
+DM senior 2023,2023-03-11,male -102kg,Jacob Hansen,100.7,112.0,-117.0,-117.0,135.0,140.0,-145.0,112.0,140.0,252.0,27,Sportshøjskolen
+DM senior 2023,2023-03-11,male -102kg,Sofus Bech,97.3,106.0,110.0,113.0,135.0,-140.0,-141.0,113.0,135.0,248.0,28,AK Atlas
+DM senior 2023,2023-03-11,male -102kg,Mads Skytte Thomasen,102.0,-100.0,-100.0,-100.0,125.0,-130.0,132.0,0.0,132.0,0.0,29,VK Kono
+DM senior 2023,2023-03-11,male -109kg,Ole Lykke Thomsen,102.1,125.0,-128.0,-130.0,156.0,-0.0,-0.0,125.0,156.0,281.0,25,Bagsværd VK
+DM senior 2023,2023-03-11,male -109kg,Jonas Kehler,106.2,120.0,124.0,127.0,140.0,144.0,147.0,127.0,147.0,274.0,29,Alfa Omega
+DM senior 2023,2023-03-11,male -109kg,Mick Thimes Kristiansen,105.9,110.0,115.0,120.0,150.0,-151.0,-155.0,120.0,150.0,270.0,32,Sportshøjskolen
+DM senior 2023,2023-03-11,male -109kg,Nicolaj Bogh Bøgelund,106.5,98.0,101.0,-0.0,126.0,132.0,-136.0,101.0,132.0,233.0,34,VK Kono
+DM senior 2023,2023-03-11,male -109kg,Lucas Olesen,102.1,104.0,108.0,-112.0,110.0,116.0,121.0,108.0,121.0,229.0,22,AK Gotha
+DM senior 2023,2023-03-11,male -109kg,Lucas Plovmand,103.5,110.0,116.0,-122.0,-135.0,-135.0,-136.0,116.0,0.0,0.0,25,Århus Crossfit Vægtløftning
+DM senior 2023,2023-03-11,male +109kg,Martin Minkwitz,122.8,125.0,130.0,135.0,157.0,162.0,167.0,135.0,167.0,302.0,30,IK 99
+DM senior 2023,2023-03-11,male +109kg,Bora Batur,109.3,121.0,126.0,-131.0,138.0,143.0,147.0,126.0,147.0,273.0,23,Ålholm IF
+DM senior 2023,2023-03-11,male +109kg,Asger Søderberg,113.3,90.0,-95.0,-95.0,115.0,-123.0,-130.0,90.0,115.0,205.0,24,Bagsværd VK
+DM senior 2023,2023-03-11,female -49  kg,Hadia Soria,49.0,38.0,-42.0,-45.0,48.0,-51.0,-51.0,38.0,48.0,86.0,38,Bagsværd VK
+DM senior 2023,2023-03-11,female -55kg,Katrine Bruhn,54.6,75.0,79.0,-82.0,95.0,-100.0,100.0,79.0,100.0,179.0,31,AK Atlas
+DM senior 2023,2023-03-11,female -55kg,Diana Brogaard,54.5,63.0,65.0,-67.0,84.0,87.0,89.0,65.0,89.0,154.0,27,Århus Atlet Klub
+DM senior 2023,2023-03-11,female -55kg,Simone von Linstow,54.4,59.0,-62.0,63.0,-73.0,73.0,-77.0,63.0,73.0,136.0,29,Ålholm IF
+DM senior 2023,2023-03-11,female -55kg,Maya Bjørnvik,54.5,51.0,-55.0,-55.0,61.0,66.0,-71.0,51.0,66.0,117.0,20,Bagsværd VK
+DM senior 2023,2023-03-11,female -59kg,Amalie Løvind,58.1,80.0,83.0,86.0,-103.0,103.0,108.0,86.0,108.0,194.0,28,Ålholm IF
+DM senior 2023,2023-03-11,female -59kg,Sandra Høgfeldt Jensen,58.7,72.0,76.0,-81.0,89.0,91.0,-96.0,76.0,91.0,167.0,29,AK Atlas
+DM senior 2023,2023-03-11,female -59kg,Line Burmølle Knudsen,58.3,65.0,68.0,70.0,84.0,87.0,-90.0,70.0,87.0,157.0,26,AK Jyden
+DM senior 2023,2023-03-11,female -59kg,Freja Heuckendorff,58.2,63.0,-66.0,-67.0,83.0,86.0,-89.0,63.0,86.0,149.0,21,Aalborg VLF
+DM senior 2023,2023-03-11,female -59kg,Anna Barta,58.9,60.0,-63.0,63.0,83.0,-86.0,-87.0,63.0,83.0,146.0,26,Århus Atlet Klub
+DM senior 2023,2023-03-11,female -59kg,Thorkatala Fridriksdottir,59.0,56.0,59.0,61.0,72.0,-76.0,76.0,61.0,76.0,137.0,18,Holstebro styrkesport
+DM senior 2023,2023-03-11,female -59kg,Agnete Andreassen,59.0,-63.0,64.0,-66.0,-72.0,72.0,-75.0,64.0,72.0,136.0,21,VK Heden
+DM senior 2023,2023-03-11,female -59kg,Sarah Oparah,58.9,53.0,56.0,-60.0,-73.0,-73.0,73.0,56.0,73.0,129.0,28,Århus Atlet Klub
+DM senior 2023,2023-03-11,female -59kg,Asta Egilstoft Nielsen,58.8,50.0,54.0,56.0,67.0,-71.0,-74.0,56.0,67.0,123.0,19,AK Atlas
+DM senior 2023,2023-03-11,female -59kg,Julie Skjellerup Jacobsen,55.8,48.0,-52.0,53.0,68.0,-71.0,-72.0,53.0,68.0,121.0,20,VK Kono
+DM senior 2023,2023-03-11,female -64kg,Helena Isabell Zoffmann Rønnebæk,63.3,80.0,83.0,86.0,100.0,105.0,-110.0,86.0,105.0,191.0,26,IK 99
+DM senior 2023,2023-03-11,female -64kg,Emilia Wodzka,62.9,76.0,78.0,81.0,92.0,-96.0,-98.0,81.0,92.0,173.0,28,Bagsværd VK
+DM senior 2023,2023-03-11,female -64kg,Josephine Rehl,62.1,72.0,-76.0,76.0,93.0,97.0,-101.0,76.0,97.0,173.0,21,AK Atlas
+DM senior 2023,2023-03-11,female -64kg,Arey Rakel Guðnadóttir,63.0,72.0,75.0,77.0,90.0,-95.0,95.0,77.0,95.0,172.0,21,AK Jyden
+DM senior 2023,2023-03-11,female -64kg,Siff Wibling,62.7,70.0,-73.0,-73.0,87.0,-91.0,-91.0,70.0,87.0,157.0,19,AK Viking
+DM senior 2023,2023-03-11,female -64kg,Jessie Sarah Larsen,62.9,65.0,68.0,-70.0,85.0,-88.0,88.0,68.0,88.0,156.0,24,Ålholm IF
+DM senior 2023,2023-03-11,female -64kg,Amalie Breiner Havmand,63.2,67.0,-70.0,70.0,85.0,-89.0,-90.0,70.0,85.0,155.0,28,IK 99
+DM senior 2023,2023-03-11,female -64kg,Kiki Andersen,63.0,65.0,68.0,71.0,-76.0,76.0,80.0,71.0,80.0,151.0,29,IK 99
+DM senior 2023,2023-03-11,female -64kg,Mie Lyborg,62.8,63.0,-66.0,-66.0,73.0,76.0,-79.0,63.0,76.0,139.0,30,Alfa Omega
+DM senior 2023,2023-03-11,female -64kg,Signe Ravnholt Gram,62.3,50.0,53.0,-56.0,68.0,71.0,73.0,53.0,73.0,126.0,22,Sportshøjskolen
+DM senior 2023,2023-03-11,female -71kg,Maibrit Reynheim Petersen,70.1,-76.0,76.0,81.0,95.0,99.0,-102.0,81.0,99.0,180.0,26,AK Atlas
+DM senior 2023,2023-03-11,female -71kg,Julie Kissow,68.5,74.0,77.0,-80.0,-94.0,95.0,96.0,77.0,96.0,173.0,28,Alfa Omega
+DM senior 2023,2023-03-11,female -71kg,Melina Barhagh,67.9,65.0,-68.0,69.0,92.0,97.0,-104.0,69.0,97.0,166.0,27,AK Thor
+DM senior 2023,2023-03-11,female -71kg,Sandra Sørensen,66.2,75.0,-78.0,-78.0,86.0,90.0,-93.0,75.0,90.0,165.0,21,AK Jyden
+DM senior 2023,2023-03-11,female -71kg,Pernille Amalie Kristensen,70.9,68.0,71.0,-75.0,-90.0,90.0,-97.0,71.0,90.0,161.0,27,AK Thor
+DM senior 2023,2023-03-11,female -71kg,Pernille Birch,64.9,68.0,71.0,74.0,82.0,-86.0,-86.0,74.0,82.0,156.0,29,AK Thor
+DM senior 2023,2023-03-11,female -71kg,Daniela Nicole Sørensen,71.0,65.0,67.0,-69.0,-79.0,81.0,84.0,67.0,84.0,151.0,31,Alfa Omega
+DM senior 2023,2023-03-11,female -71kg,Celine Lythje,68.0,65.0,68.0,-70.0,83.0,-87.0,-87.0,68.0,83.0,151.0,17,AK Jyden
+DM senior 2023,2023-03-11,female -71kg,Kirstine Mose Schade,70.7,66.0,-69.0,-69.0,81.0,84.0,-87.0,66.0,84.0,150.0,28,AK Thor
+DM senior 2023,2023-03-11,female -71kg,Sofie Seiersen,70.7,59.0,62.0,65.0,78.0,81.0,-84.0,65.0,81.0,146.0,27,Alfa Omega
+DM senior 2023,2023-03-11,female -71kg,Naomi Kongsbak Fossaberg,69.6,47.0,51.0,54.0,60.0,65.0,-70.0,54.0,65.0,119.0,24,VK Kono
+DM senior 2023,2023-03-11,female -71kg,Line Ravn Gude,69.5,-88.0,-88.0,-90.0,112.0,116.0,120.0,0.0,120.0,0.0,25,Århus Atlet Klub
+DM senior 2023,2023-03-11,female -71kg,Emily lykke Nielsen,65.4,65.0,-68.0,-70.0,-80.0,-83.0,-83.0,65.0,0.0,0.0,15,AK Viking
+DM senior 2023,2023-03-11,female -76kg,Laura Vest Tolstrup,72.0,-87.0,87.0,-91.0,110.0,114.0,-118.0,87.0,114.0,201.0,25,Århus Atlet Klub
+DM senior 2023,2023-03-11,female -76kg,Maiken Buch Christensen,71.9,-82.0,82.0,-85.0,-105.0,105.0,-111.0,82.0,105.0,187.0,24,IK 99
+DM senior 2023,2023-03-11,female -76kg,Caroline Gernsøe,74.9,80.0,-84.0,-85.0,100.0,104.0,-110.0,80.0,104.0,184.0,23,Bagsværd VK
+DM senior 2023,2023-03-11,female -76kg,Mette Fasmila Pedersen,74.7,80.0,-83.0,-84.0,98.0,-101.0,102.0,80.0,102.0,182.0,29,IK 99
+DM senior 2023,2023-03-11,female -76kg,Maja Feil,75.6,-73.0,73.0,77.0,95.0,-102.0,102.0,77.0,102.0,179.0,22,IK 99
+DM senior 2023,2023-03-11,female -76kg,Anne Doile Jensen,73.8,-65.0,67.0,-70.0,-85.0,85.0,-90.0,67.0,85.0,152.0,29,VK Heden
+DM senior 2023,2023-03-11,female -76kg,Louise Rossau Larsen,75.9,-58.0,58.0,61.0,78.0,81.0,-83.0,61.0,81.0,142.0,30,Århus Atlet Klub
+DM senior 2023,2023-03-11,female -76kg,Ida Hother Le Fevre,72.7,-54.0,54.0,57.0,73.0,77.0,81.0,57.0,81.0,138.0,19,Bagsværd VK
+DM senior 2023,2023-03-11,female -81kg,Clara Jul Andreasen,80.0,77.0,81.0,-0.0,101.0,-0.0,-0.0,81.0,101.0,182.0,25,IK 99
+DM senior 2023,2023-03-11,female -81kg,Camilla Stefansen,79.6,70.0,73.0,76.0,90.0,95.0,-100.0,76.0,95.0,171.0,26,AK Atlas
+DM senior 2023,2023-03-11,female -81kg,Simone Foged Mogensen,80.3,-71.0,72.0,-76.0,87.0,-91.0,-92.0,72.0,87.0,159.0,31,AK Heros
+DM senior 2023,2023-03-11,female -81kg,Clara Jarl Emborg,79.2,-66.0,66.0,-72.0,75.0,-80.0,80.0,66.0,80.0,146.0,26,IK 99
+DM senior 2023,2023-03-11,female -81kg,Tilde Busk,78.7,63.0,-66.0,-66.0,-72.0,-72.0,72.0,63.0,72.0,135.0,25,Sportshøjskolen
+DM senior 2023,2023-03-11,female -87kg,Anne Sofie Vejsgaard Jensen,86.4,95.0,100.0,104.0,112.0,118.0,-124.0,104.0,118.0,222.0,24,Hobro SVF
+DM senior 2023,2023-03-11,female -87kg,Veronika Storm,84.8,-85.0,85.0,90.0,105.0,-110.0,-110.0,90.0,105.0,195.0,24,AK Atlas
+DM senior 2023,2023-03-11,female +87kg,Louise Vennekilde,101.5,76.0,80.0,83.0,95.0,98.0,101.0,83.0,101.0,184.0,37,AK Atlas
+DM senior 2023,2023-03-11,female +87kg,Frederikke Emilie Bach,87.3,70.0,73.0,75.0,-93.0,93.0,-97.0,75.0,93.0,168.0,26,AK Jyden
+DM senior 2023,2023-03-11,female +87kg,Laura Albrecht Møller Nielsen,107.5,65.0,69.0,73.0,82.0,87.0,-93.0,73.0,87.0,160.0,17,AK Atlas

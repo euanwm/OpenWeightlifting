@@ -1,8 +1,16 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2025-02-26,female - Ungdom Kvinner,Christel Svebak Mastad,40,5,7,8,7,8,9,8,9,17
-Hitra VK Seriestevne,2025-02-26,female - Ungdom Kvinner,Emilie Kristiansen Yttereng,49,10,12,14,12,14,15,14,15,29
-Hitra VK Seriestevne,2025-02-26,male - Ungdom Menn,Brage Aurheim,49,10,12,14,12,14,15,14,15,29
-Hitra VK Seriestevne,2025-02-26,female - Ungdom Kvinner,Natali Siska,40,19,22,-24,29,32,33,22,33,55
-Hitra VK Seriestevne,2025-02-26,female - Ungdom Kvinner,Sigrid Johanne Røvik,71,45,-47,48,-56,-56,0,48,0.0,0.0
-Hitra VK Seriestevne,2025-02-26,male - Veteran Menn over 45,Martin Hatle,89,65,68,70,75,80,82,70,82,152
-Hitra VK Seriestevne,2025-02-26,male - Veteran Menn over 45,Kenneth Kaald Jørgensen,96,50,0,0,70,0,0,50,70,120
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2025-02-26,female - Ungdom Kvinner 40kg,Christel Svebak Mastad,0,5,7,8,7,8,9,8,9,17,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2025-02-26,female - Ungdom Kvinner 49kg,Emilie Kristiansen Yttereng,0,10,12,14,12,14,15,14,15,29,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2025-02-26,female - Ungdom Kvinner 40kg,Natali Siska,0,19,22,-24,29,32,33,22,33,55,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2025-02-26,female - Ungdom Kvinner 71kg,Sigrid Johanne Røvik,0,45,-47,48,-56,-56,0,48,0.0,0.0,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Veteran Menn over 45 89kg,Martin Hatle,0,65,68,70,75,80,82,70,82,152,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,50,0,0,70,0,0,50,70,120,0,Hitra VK,Veteran Menn over 45,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Ungdom Menn 49kg,Brage Aurheim,0,10,12,14,12,14,15,14,15,29,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Ungdom Menn 73kg,Lennart Hafsmo Vitsø,0,48,52,55,62,66,70,55,70,125,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Ungdom Menn 61kg,Emil Røvik,0,40,-44,44,55,-58,-58,44,55,99,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Ungdom Menn 67kg,Martin Christoffer Nordgård,0,46,50,52,61,65,-67,52,65,117,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Junior Menn 81kg,Rene A. Rand Djupå,0,84,87,-90,-101,101,105,87,105,192,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Junior Menn 81kg,Tomack Sand,0,88,91,94,110,-115,115,94,115,209,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Senior Menn 81kg,Marius Haranes,0,90,95,-98,118,-122,0,95,118,213,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Ungdom Menn 81kg,Yosef Hassan,0,40,-44,44,52,57,60,44,60,104,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Seriestevne,2025-02-26,male - Ungdom Menn 55kg,Roland Siska,0,53,56,-58,68,71,-75,56,71,127,0,Hitra VK,Ungdom Menn,Sandstad

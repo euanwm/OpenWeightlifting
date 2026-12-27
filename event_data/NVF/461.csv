@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2023-11-29,male - Ungdom Menn,Emil Gystøl Heien,49,21,-23,23,25,27,29,23,29,52
-Vigrestad IK Seriestevne,2023-11-29,female - Ungdom Kvinner,Gina Risdal,59,20,22,24,25,27,29,24,29,53
-Vigrestad IK Seriestevne,2023-11-29,male - Ungdom Menn,Kåre Jan Hansen,102,-45,45,47,-50,50,53,47,53,100
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2023-11-29,female - Ungdom Kvinner 59kg,Gina Risdal,0,20,22,24,25,27,29,24,29,53,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-11-29,male - Ungdom Menn 102kg,Kåre Jan Hansen,0,-45,45,47,-50,50,53,47,53,100,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-11-29,male - Ungdom Menn 49kg,Emil Gystøl Heien,0,21,-23,23,25,27,29,23,29,52,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

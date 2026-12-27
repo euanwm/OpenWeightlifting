@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2024-05-30,female - Veteran Kvinner over 45,Andrea Wensberg,71,37,40,-43,50,53,-55,40,53,93
-Stavanger AK Seriestevne,2024-05-30,female - Ungdom Kvinner,Mia Wensberg,64,40,-43,43,50,-53,-53,43,50,93
-Stavanger AK Seriestevne,2024-05-30,female - Veteran Kvinner over 40,Nhu Tran,64,50,55,-57,70,-73,73,55,73,128
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2024-05-30,female - Veteran Kvinner over 45 71kg,Andrea Wensberg,0,37,40,-43,50,53,-55,40,53,93,0,Stavanger AK,Veteran Kvinner over 45,Siddishallen
+Stavanger AK Seriestevne,2024-05-30,female - Ungdom Kvinner 64kg,Mia Wensberg,0,40,-43,43,50,-53,-53,43,50,93,0,Stavanger AK,Ungdom Kvinner,Siddishallen
+Stavanger AK Seriestevne,2024-05-30,female - Veteran Kvinner over 40 64kg,Nhu Tran,0,50,55,-57,70,-73,73,55,73,128,0,Stavanger AK,Veteran Kvinner over 40,Siddishallen

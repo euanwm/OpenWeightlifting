@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EM masters 2018,2018-06-16,male 40-44år  -77kg,Ronni Bærentsen,76.6,100.0,105.0,107.0,130.0,-135.0,136.0,107.0,136.0,243.0,43,AK Jyden
+EM masters 2018,2018-06-16,male 55-59år  -77kg,Hans Jørgensen,76.5,-70.0,-70.0,-70.0,0.0,-0.0,-0.0,0.0,0.0,0.0,58,Ålholm IF
+EM masters 2018,2018-06-16,male 65-69år  -77kg,Erik Lennett,74.7,50.0,55.0,-60.0,70.0,-75.0,75.0,55.0,75.0,130.0,68,Ringsted IF
+EM masters 2018,2018-06-16,male 75-79år  -85kg,Preben Bejlegård Petersen,83.7,47.0,-50.0,-50.0,63.0,67.0,71.0,47.0,71.0,118.0,78,Ringsted IF
+EM masters 2018,2018-06-16,female 35-39år  -58kg,Natasha Cassone,57.9,-49.0,-49.0,49.0,67.0,70.0,74.0,49.0,74.0,123.0,34,IK 99
+EM masters 2018,2018-06-16,female 35-39år  -69kg,Tina Facius,68.7,58.0,60.0,62.0,-67.0,67.0,-70.0,62.0,67.0,129.0,37,Århus Atlet Klub
+EM masters 2018,2018-06-16,female 40-44år  -63kg,Kristina Hauge Smith Hansen,61.2,50.0,53.0,55.0,62.0,65.0,-67.0,55.0,65.0,120.0,40,AK Atlas
+EM masters 2018,2018-06-16,female 40-44år  -69kg,Karina Fuhr,67.8,60.0,63.0,-65.0,70.0,-73.0,74.0,63.0,74.0,137.0,42,AK Jyden
+EM masters 2018,2018-06-16,female 40-44år  -75kg,Tine Rindholm,71.7,47.0,49.0,51.0,68.0,-70.0,71.0,51.0,71.0,122.0,39,Bagsværd VK
+EM masters 2018,2018-06-16,female 45-49år  -58kg,Trine Daarbak Trudslev,57.7,38.0,-40.0,-40.0,48.0,51.0,-53.0,38.0,51.0,89.0,46,AK Jyden
+EM masters 2018,2018-06-16,female 45-49år  -90kg,Kira Gall Henriksen,78.1,35.0,37.0,39.0,50.0,53.0,55.0,39.0,55.0,94.0,47,AK Viking
+EM masters 2018,2018-06-16,female 45-49år  +90kg,Dorthe Salin Lauridsen,123.0,36.0,-39.0,-39.0,-54.0,-54.0,-54.0,36.0,0.0,0.0,48,IK 99
+EM masters 2018,2018-06-16,female 50-54år  -75kg,Maria Blumenthal,72.5,45.0,48.0,50.0,60.0,64.0,-68.0,50.0,64.0,114.0,51,Ringsted IF
+EM masters 2018,2018-06-16,female 50-54år  -90kg,Henriette Davidsen,86.1,45.0,48.0,-51.0,56.0,59.0,-63.0,48.0,59.0,107.0,50,Bagsværd VK
+EM masters 2018,2018-06-16,female 60-64år  -58kg,Marga Jørgensen,54.0,35.0,-40.0,40.0,45.0,50.0,-53.0,40.0,50.0,90.0,62,Ringsted IF
+EM masters 2018,2018-06-16,female 60-64år  -63kg,Lene Dorit Larsen,61.92,29.0,30.0,31.0,40.0,42.0,-44.0,31.0,42.0,73.0,63,Ringsted IF

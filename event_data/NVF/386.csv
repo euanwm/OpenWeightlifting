@@ -1,3 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2023-09-23,female - Ungdom Kvinner,Hedda Øverli,81,62,-64,64,82,-84,84,64,84,148
-Tromsø AK Seriestevne,2023-09-23,female - Ungdom Kvinner,Karoline Kroken,81,59,62,-66,82,-85,-85,62,82,144
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2023-09-23,female - Ungdom Kvinner 81kg,Hedda Øverli,0,62,-64,64,82,-84,84,64,84,148,0,Tromsø AK,Ungdom Kvinner,Klubblokalet på Alfheim
+Tromsø AK Seriestevne,2023-09-23,female - Ungdom Kvinner 81kg,Karoline Kroken,0,59,62,-66,82,-85,-85,62,82,144,0,AK Bjørgvin,Ungdom Kvinner,Klubblokalet på Alfheim
+Tromsø AK Seriestevne,2023-09-23,female - Veteran Kvinner over 50 59kg,Eva Bjørkeng,0,-42,42,45,52,55,-58,45,55,100,0,Tromsø AK,Veteran Kvinner over 50,Klubblokalet på Alfheim
+Tromsø AK Seriestevne,2023-09-23,female - Veteran Kvinner over 40 87kg,Vibeke Aune,0,35,-37,-37,54,58,-64,35,58,93,0,Tromsø AK,Veteran Kvinner over 40,Klubblokalet på Alfheim
+Tromsø AK Seriestevne,2023-09-23,female - Senior Kvinner 87kg,Linda Johansen,0,-45,49,52,57,61,-64,52,61,113,0,Tromsø AK,Senior Kvinner,Klubblokalet på Alfheim
+Tromsø AK Seriestevne,2023-09-23,male - Senior Menn 89kg,Thomas Nilsen,0,55,57,-60,75,78,-81,57,78,135,0,Tromsø AK,Senior Menn,Klubblokalet på Alfheim

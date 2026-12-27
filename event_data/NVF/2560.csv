@@ -1,5 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Mjøsa FFAK Seriestevne,2025-01-23,female - Veteran Kvinner over 35,Veronicha Johnsen,71,30,32,-35,40,45,-48,32,45,77
-Mjøsa FFAK Seriestevne,2025-01-23,female - Senior Kvinner,Marthe Jostad,71,35,40,45,45,50,55,45,55,100
-Mjøsa FFAK Seriestevne,2025-01-23,male - Ungdom Menn,Oliver Kjeldsberg,73,60,65,-70,80,85,90,65,90,155
-Mjøsa FFAK Seriestevne,2025-01-23,male - Veteran Menn over 35,Jon Peter Ueland,109,105,111,-115,135,-140,140,111,140,251
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Mjøsa FFAK Seriestevne,2025-01-23,female - Veteran Kvinner over 35 71kg,Veronicha Johnsen,0,30,32,-35,40,45,-48,32,45,77,0,Mjøsa FFAK,Veteran Kvinner over 35,"Crossfit Mjøsa, Gjøvik"
+Mjøsa FFAK Seriestevne,2025-01-23,female - Senior Kvinner 71kg,Marthe Jostad,0,35,40,45,45,50,55,45,55,100,0,Mjøsa FFAK,Senior Kvinner,"Crossfit Mjøsa, Gjøvik"
+Mjøsa FFAK Seriestevne,2025-01-23,male - Ungdom Menn 73kg,Oliver Kjeldsberg,0,60,65,-70,80,85,90,65,90,155,0,Mjøsa FFAK,Ungdom Menn,"Crossfit Mjøsa, Gjøvik"
+Mjøsa FFAK Seriestevne,2025-01-23,male - Veteran Menn over 35 109kg,Jon Peter Ueland,0,105,111,-115,135,-140,140,111,140,251,0,Vigrestad IK,Veteran Menn over 35,"Crossfit Mjøsa, Gjøvik"
+Mjøsa FFAK Seriestevne,2025-01-23,male - Veteran Menn over 35 +109kg,Tor Kristoffer Klethagen,0,115,-120,120,145,150,155,120,155,275,0,Mjøsa FFAK,Veteran Menn over 35,"Crossfit Mjøsa, Gjøvik"

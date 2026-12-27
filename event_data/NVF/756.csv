@@ -1,8 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2024-08-28,female - Junior Kvinner,Anita Haugseth,81,-63,63,-66,83,86,-90,63,86,149
-Vigrestad IK Seriestevne,2024-08-28,female - Veteran Kvinner over 40,Cecilie Waland,81,58,61,64,75,-80,80,64,80,144
-Vigrestad IK Seriestevne,2024-08-28,female - Ungdom Kvinner,Ingeborg Liland,71,47,49,51,62,64,66,51,66,117
-Vigrestad IK Seriestevne,2024-08-28,female - Ungdom Kvinner,Klara H. Høyland,64,15,16,17,18,20,22,17,22,39
-Vigrestad IK Seriestevne,2024-08-28,female - Ungdom Kvinner,Kristell Arvesen,64,14,15,16,16,17,18,16,18,34
-Vigrestad IK Seriestevne,2024-08-28,female - Ungdom Kvinner,Lily Stokka,55,30,33,-36,33,35,39,33,39,72
-Vigrestad IK Seriestevne,2024-08-28,male - Ungdom Menn,Thor Engelsvoll,81,29,30,-33,38,40,42,30,42,72
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2024-08-28,female - Junior Kvinner 81kg,Anita Haugseth,0,-63,63,-66,83,86,-90,63,86,149,0,Vigrestad IK,Junior Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,female - Veteran Kvinner over 40 81kg,Cecilie Waland,0,58,61,64,75,-80,80,64,80,144,0,Vigrestad IK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,47,49,51,62,64,66,51,66,117,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,female - Ungdom Kvinner 64kg,Klara H. Høyland,0,15,16,17,18,20,22,17,22,39,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,female - Ungdom Kvinner 64kg,Kristell Arvesen,0,14,15,16,16,17,18,16,18,34,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,female - Ungdom Kvinner 55kg,Lily Stokka,0,30,33,-36,33,35,39,33,39,72,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,male - Ungdom Menn 81kg,Thor Engelsvoll,0,29,30,-33,38,40,42,30,42,72,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,male - Ungdom Menn 89kg,Sondre K. Friestad,0,-70,-70,70,86,88,-90,70,88,158,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,male - Senior Menn +109kg,Hans Gunnar Kvadsheim,0,112,116,-120,127,132,140,116,140,256,0,Vigrestad IK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,male - Veteran Menn over 65 89kg,Vidar Sæland,0,60,64,-67,76,81,86,64,86,150,0,Vigrestad IK,Veteran Menn over 65,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,male - Junior Menn 89kg,Even Matnisdal,0,110,113,-116,124,127,132,113,132,245,0,Vigrestad IK,Junior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-08-28,male - Ungdom Menn 81kg,Kristian Ege,0,80,83,85,95,100,103,85,103,188,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

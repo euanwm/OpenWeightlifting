@@ -1,0 +1,81 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+Landesmeisterschaft NÖ 2024,2024-03-02,female -49,Steidl Anja,48.8,51.0,0,0,60.0,0,0,51.0,60.0,111.0,21,SC Harland,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -55,Mück Marlene,53.8,48.0,0,0,55.0,0,0,48.0,55.0,103.0,31,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -55,Bauer Carmen,54.3,47.0,0,0,68.0,0,0,47.0,68.0,115.0,25,UAK Waldviertel,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -55,Hinterkörner Pia,51.2,28.0,0,0,35.0,0,0,28.0,35.0,63.0,25,SK Loosdorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -59,"Riegler Elisabeth, BSc MAS",55.4,63.0,0,0,76.0,0,0,63.0,76.0,139.0,37,SC Harland,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -59,Hainfellner Sophie,58.7,42.0,0,0,57.0,0,0,42.0,57.0,99.0,28,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -59,"Vaculik Verena, MA",58.8,64.0,0,0,77.0,0,0,64.0,77.0,141.0,32,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -64,Mendes Dagmar,62.3,39.0,0,0,48.0,0,0,39.0,48.0,87.0,49,ASKÖ AK Traiskirchen,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -64,"Pretterklieber Bettina, Dr.",63.1,46.0,0,0,59.0,0,0,46.0,59.0,105.0,46,ASKÖ AK Traiskirchen,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -64,Melka Erika,62.5,35.0,0,0,38.0,0,0,35.0,38.0,73.0,15,1. KSV Mödling,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -64,"Zikowsky Paula, Dr.",63.3,89.0,0,0,108.0,0,0,89.0,108.0,197.0,29,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -64,Netopilek Anja,62.4,40.0,0,0,50.0,0,0,40.0,50.0,90.0,35,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -64,Kurka Birgit,63.9,48.0,0,0,70.0,0,0,48.0,70.0,118.0,51,1. KSV Mödling,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -55,Huber Christoph,39.3,37.0,0,0,43.0,0,0,37.0,43.0,80.0,14,STK Breitenfurt,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -55,Moderbacher Michael,51.4,49.0,0,0,55.0,0,0,49.0,55.0,104.0,14,SC Harland,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -55,Huber Andreas,50.5,45.0,0,0,50.0,0,0,45.0,50.0,95.0,15,STK Breitenfurt,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -61,Galuska Franz,60.2,55.0,0,0,73.0,0,0,55.0,73.0,128.0,67,SK Loosdorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -61,Melka Lukas,59.0,50.0,0,0,60.0,0,0,50.0,60.0,110.0,18,1. KSV Mödling,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -67,Neuhauser Siegfried,62.3,71.0,0,0,98.0,0,0,71.0,98.0,169.0,31,SK Loosdorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -67,Görner Erik,64.0,66.0,0,0,81.0,0,0,66.0,81.0,147.0,16,Badener AC,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -73,Posch Thomas,72.0,75.0,0,0,95.0,0,0,75.0,95.0,170.0,35,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -73,Legel Bernhard,69.8,105.0,0,0,130.0,0,0,105.0,130.0,235.0,31,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -73,Kanyka Mario,69.5,83.0,0,0,110.0,0,0,83.0,110.0,193.0,22,1. KSV Mödling,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -73,Janauschek Alexander,68.0,40.0,0,0,57.0,0,0,40.0,57.0,97.0,15,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -96,Tanase Darius-Daniel,94.6,106.0,0,0,127.0,0,0,106.0,127.0,233.0,29,Badener AC,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -96,Orth Pavol,91.0,100.0,0,0,130.0,0,0,100.0,130.0,230.0,35,ASKÖ AK Traiskirchen,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -102,Pöltl Philipp,99.8,86.0,0,0,113.0,0,0,86.0,113.0,199.0,19,HSV Langenlebarn-Kraftsport,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -102,"Leitinger Thomas, Ing.",96.6,65.0,0,0,85.0,0,0,65.0,85.0,150.0,43,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -102,Schieber Friedrich,98.2,97.0,0,0,116.0,0,0,97.0,116.0,213.0,29,Badener AC,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -102,Poucherk Maximilian,98.0,35.0,0,0,41.0,0,0,35.0,41.0,76.0,77,STK Breitenfurt,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -102,Leitinger Tobias,98.6,82.0,0,0,100.0,0,0,82.0,100.0,182.0,18,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -102,Fellner Felix,99.3,86.0,0,0,112.0,0,0,86.0,112.0,198.0,40,FAC Gitti-City,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -109,Zivkovic Milos,106.8,130.0,0,0,160.0,0,0,130.0,160.0,290.0,32,KSV Klosterneuburg,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -109,Gill Alexander,106.3,100.0,0,0,120.0,0,0,100.0,120.0,220.0,31,KSK Milon St.Pölten,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -109,Aleksanjan Samvel,108.5,101.0,0,0,135.0,0,0,101.0,135.0,236.0,41,Badener AC,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male +109,Stütz Patrick,122.7,82.0,0,0,116.0,0,0,82.0,116.0,198.0,34,UAK Waldviertel,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male +109,Forster Philipp,109.2,140.0,0,0,180.0,0,0,140.0,180.0,320.0,30,FAC Gitti-City,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male +109,Leidenfrost Hannes,109.3,111.0,0,0,115.0,0,0,111.0,115.0,226.0,28,UAK Waldviertel,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -71,Bartu Hanna,69.3,45.0,0,0,57.0,0,0,45.0,57.0,102.0,31,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -71,Novak Alina,66.0,80.0,0,0,104.0,0,0,80.0,104.0,184.0,21,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -71,Teuschl Katharina,69.5,51.0,0,0,73.0,0,0,51.0,73.0,124.0,50,AC Union Krems,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -71,Özcicek Pervin,69.7,52.0,0,0,58.0,0,0,52.0,58.0,110.0,36,HSV Langenlebarn-Kraftsport,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -71,Troger Victoria,67.7,51.0,0,0,60.0,0,0,51.0,60.0,111.0,25,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -71,Buchmann Magdalena,67.8,46.0,0,0,60.0,0,0,46.0,60.0,106.0,30,1. KSV Mödling,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -71,Großmann Nadja,68.4,72.0,0,0,94.0,0,0,72.0,94.0,166.0,22,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -71,Widerna Regina,66.8,66.0,0,0,90.0,0,0,66.0,90.0,156.0,35,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -81,Galuska Christopher,74.6,65.0,0,0,82.0,0,0,65.0,82.0,147.0,36,SK Loosdorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -81,Karazmann Oliver,78.2,76.0,0,0,104.0,0,0,76.0,104.0,180.0,28,STK Breitenfurt,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -81,Malkowsky Mario,80.4,98.0,0,0,120.0,0,0,98.0,120.0,218.0,31,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -81,Perreaux Florian,78.9,80.0,0,0,117.0,0,0,80.0,117.0,197.0,20,KSV Pressbaum,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -81,Stoitzner Fabian,78.8,71.0,0,0,76.0,0,0,71.0,76.0,147.0,16,UAK Waldviertel,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Gruber Daniel,85.6,75.0,0,0,105.0,0,0,75.0,105.0,180.0,27,STK Breitenfurt,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Ruprechter Raphael,81.4,77.0,0,0,100.0,0,0,77.0,100.0,177.0,33,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Pfeffer Alexander-Maximilian,82.5,58.0,0,0,75.0,0,0,58.0,75.0,133.0,21,KSK Milon St.Pölten,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Tudosze-Piehslinger Adrian,88.9,75.0,0,0,95.0,0,0,75.0,95.0,170.0,22,KSV Klosterneuburg,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Pruckmoser Felix,87.7,105.0,0,0,126.0,0,0,105.0,126.0,231.0,21,KSV Klosterneuburg,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Stanek Lukas,81.6,83.0,0,0,100.0,0,0,83.0,100.0,183.0,32,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Certov Dominik,87.0,148.0,0,0,175.0,0,0,148.0,175.0,323.0,30,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Widmeyer Reinhard,87.7,90.0,0,0,112.0,0,0,90.0,112.0,202.0,24,SK Loosdorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Hrdlicka Christoph,85.0,90.0,0,0,111.0,0,0,90.0,111.0,201.0,39,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Baumann Matthias,84.8,103.0,0,0,129.0,0,0,103.0,129.0,232.0,31,KSK Milon St.Pölten,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Gruber Daniel,85.6,75.0,0,0,105.0,0,0,75.0,105.0,180.0,27,STK Breitenfurt,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Ruprechter Raphael,81.4,77.0,0,0,100.0,0,0,77.0,100.0,177.0,33,KSK Brunn/Gebirge,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Tudosze-Piehslinger Adrian,88.9,75.0,0,0,95.0,0,0,75.0,95.0,170.0,22,KSV Klosterneuburg,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -89,Pfeffer Alexander-Maximilian,82.5,58.0,0,0,75.0,0,0,58.0,75.0,133.0,21,KSK Milon St.Pölten,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -96,Kanyka Michael,93.8,78.0,0,0,103.0,0,0,78.0,103.0,181.0,59,1. KSV Mödling,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -96,Zöchbauer Samuel,90.5,70.0,0,0,95.0,0,0,70.0,95.0,165.0,18,SC Harland,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -96,"Sedlacek Claus, Mag.",93.4,90.0,0,0,116.0,0,0,90.0,116.0,206.0,53,KSV Pressbaum,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -96,Pichler Patrick,95.1,78.0,0,0,105.0,0,0,78.0,105.0,183.0,26,FAC Gitti-City,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -96,Kainrath Mathias,92.7,85.0,0,0,115.0,0,0,85.0,115.0,200.0,40,KSV Klosterneuburg,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,male -96,Pruckner Bernhard,91.8,112.0,0,0,145.0,0,0,112.0,145.0,257.0,30,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -76,Meissner Vivienne,74.7,78.0,0,0,100.0,0,0,78.0,100.0,178.0,29,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -76,Schulte Mercedes,74.4,55.0,0,0,73.0,0,0,55.0,73.0,128.0,25,STK Breitenfurt,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -76,Rauscher Leonie,74.9,53.0,0,0,73.0,0,0,53.0,73.0,126.0,26,FAC Gitti-City,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -76,"Storka Katrin, DI",75.2,60.0,0,0,74.0,0,0,60.0,74.0,134.0,43,HSV Langenlebarn-Kraftsport,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -81,Marounek Caroline,78.2,47.0,0,0,56.0,0,0,47.0,56.0,103.0,39,ASKÖ AK Traiskirchen,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -81,Waldkircher Stefanie,77.0,72.0,0,0,85.0,0,0,72.0,85.0,157.0,36,Badener AC,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -81,Apfelthaler Sandra,79.1,55.0,0,0,70.0,0,0,55.0,70.0,125.0,24,UAK Waldviertel,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -87,Jeitler Verena,85.4,51.0,0,0,66.0,0,0,51.0,66.0,117.0,31,AKH Vösendorf,NÖ,no
+Landesmeisterschaft NÖ 2024,2024-03-02,female -87,Priesching Daniela,86.0,61.0,0,0,75.0,0,0,61.0,75.0,136.0,34,SC Harland,NÖ,no

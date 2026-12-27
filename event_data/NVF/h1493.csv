@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M8 85kg,Bjørn Lie,0,40.0,0,0,55.0,0,0,40.0,55.0,95.0,0,Namsos VK,Veteran Menn M8,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M8 77kg,Øystein Johansen,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Namsos VK,Veteran Menn M8,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M5 69kg,Kjell Kalvaa,0,56.0,0,0,72.0,0,0,56.0,72.0,128.0,0,Trondheim AK,Veteran Menn M5,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M7 105kg,Leif Hepsø,0,67.0,0,0,95.0,0,0,67.0,95.0,162.0,0,Namsos VK,Veteran Menn M7,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M4 77kg,Bjørn Johnsen,0,65.0,0,0,83.0,0,0,65.0,83.0,148.0,0,Nidelv IL,Veteran Menn M4,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M6 105kg,Eskil Lian,0,70.0,0,0,95.0,0,0,70.0,95.0,165.0,0,Trondheim AK,Veteran Menn M6,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M1 85kg,Bjørn Tore Wiik,0,86.0,0,0,105.0,0,0,86.0,105.0,191.0,0,Namsos VK,Veteran Menn M1,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M3 94kg,Trond Kvilhaug,0,91.0,0,0,110.0,0,0,91.0,110.0,201.0,0,Nidelv IL,Veteran Menn M3,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M7 +105kg,Jan Nystrøm,0,74.0,0,0,101.0,0,0,74.0,101.0,175.0,0,Trondheim AK,Veteran Menn M7,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Veteran Menn M2 94kg,Eskil Forås,0,125.0,0,0,153.0,0,0,125.0,153.0,278.0,0,Trondheim AK,Veteran Menn M2,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 56kg,Stian Hanssen,0,27.0,0,0,41.0,0,0,27.0,41.0,68.0,0,Nidelv IL,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 94kg,Jonas Hals,0,45.0,0,0,70.0,0,0,45.0,70.0,115.0,0,Namsos VK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 56kg,Kristian Sivertsen,0,42.0,0,0,55.0,0,0,42.0,55.0,97.0,0,Hitra VK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 62kg,Kevin Lund,0,47.0,0,0,63.0,0,0,47.0,63.0,110.0,0,Hitra VK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 94kg,Vegard Orekåsa,0,55.0,0,0,81.0,0,0,55.0,81.0,136.0,0,Nidelv IL,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 77kg,Markus Settemsdal,0,55.0,0,0,80.0,0,0,55.0,80.0,135.0,0,Nidelv IL,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 69kg,Johan A. S. Mellemsæther,0,57.0,0,0,74.0,0,0,57.0,74.0,131.0,0,Hitra VK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 85kg,Tommy Gjertås,0,66.0,0,0,73.0,0,0,66.0,73.0,139.0,0,Hitra VK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 85kg,Yngve Lervik,0,63.0,0,0,80.0,0,0,63.0,80.0,143.0,0,Hitra VK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 69kg,Fredrik R. Lian,0,71.0,0,0,85.0,0,0,71.0,85.0,156.0,0,Trondheim AK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 69kg,Kristian Ulvan,0,77.0,0,0,100.0,0,0,77.0,100.0,177.0,0,Hitra VK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Ungdom Menn 62kg,Alexander Ørndal,0,25.0,0,0,35.0,0,0,25.0,35.0,60.0,0,Trondheim AK,Ungdom Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,female - Ungdom Kvinner 63kg,Maria Wågan,0,30.0,0,0,45.0,0,0,30.0,45.0,75.0,0,Namsos VK,Ungdom Kvinner,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,female - Senior Kvinner 53kg,Kajsa Kristensen,0,25.0,0,0,37.0,0,0,25.0,37.0,62.0,0,Trondheim AK,Senior Kvinner,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,female - Senior Kvinner +75kg,Stine Hoøy,0,45.0,0,0,52.0,0,0,45.0,52.0,97.0,0,Hitra VK,Senior Kvinner,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,female - Senior Kvinner +75kg,Johanna Wasjø,0,48.0,0,0,62.0,0,0,48.0,62.0,110.0,0,Nidelv IL,Senior Kvinner,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,female - Senior Kvinner 69kg,Elisabeth Holmstrøm,0,61.0,0,0,71.0,0,0,61.0,71.0,132.0,0,Trondheim AK,Senior Kvinner,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Junior Menn 94kg,Axel Aglen Hanslien,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Namsos VK,Junior Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Junior Menn 77kg,Alexander Hanssen,0,95.0,0,0,118.0,0,0,95.0,118.0,213.0,0,Nidelv IL,Junior Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Senior Menn 85kg,Andreas Settemsdal,0,70.0,0,0,95.0,0,0,70.0,95.0,165.0,0,Nidelv IL,Senior Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Senior Menn 85kg,Even Forås,0,78.0,0,0,95.0,0,0,78.0,95.0,173.0,0,Namsos VK,Senior Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Senior Menn 94kg,Ingar Storsve,0,90.0,0,0,110.0,0,0,90.0,110.0,200.0,0,Trondheim AK,Senior Menn,Namsos
+Namsos VK Nordenfjeldske Mesterskap,2009-01-24,male - Senior Menn 85kg,Iver Strandheim,0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,0,Trondheim AK,Senior Menn,Namsos

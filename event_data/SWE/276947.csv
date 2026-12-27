@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -61kg,Evald SCHYGGE,55.4,30.0,33.0,-35.0,37.0,39.0,41.0,33.0,41.0,74.0,11,Jönköpings AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -61kg,Alexander LIEBSCH,60.6,-67.0,-70.0,-70.0,0.0,0.0,0.0,0.0,0.0,0.0,20,Jönköpings AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -81kg,Martin BERGSTRÖM,80.85,95.0,-100.0,103.0,120.0,125.0,130.0,103.0,130.0,233.0,31,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -81kg,Roy ANDERSSON,73.5,55.0,60.0,64.0,75.0,81.0,86.0,64.0,86.0,150.0,52,Växjö AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -89kg,Ted OLSSON GUNHAMN,87.4,102.0,-107.0,107.0,-125.0,125.0,-133.0,107.0,125.0,232.0,30,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -89kg,Mahdi MUSAVI,83.8,80.0,85.0,-90.0,102.0,-107.0,-107.0,85.0,102.0,187.0,15,Jönköpings AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -89kg,Daniel PERSSON,82.9,70.0,75.0,-80.0,90.0,95.0,-100.0,75.0,95.0,170.0,35,Ronneby AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -96kg,Anders PETERSÉN,90.7,70.0,75.0,-78.0,90.0,95.0,-100.0,75.0,95.0,170.0,53,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -96kg,Thomas LUNDH,90.5,40.0,45.0,50.0,70.0,-75.0,75.0,50.0,75.0,125.0,65,Värnamo AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -96kg,Mohammad MUSAVI,91.85,-114.0,-116.0,-116.0,140.0,-146.0,-150.0,0.0,140.0,0.0,18,Jönköpings AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -102kg,Elias LUNDQVIST,96.45,-108.0,108.0,110.0,133.0,-140.0,-140.0,110.0,133.0,243.0,23,Linné AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -102kg,Filip RUDBRATT,99.05,103.0,107.0,109.0,130.0,-138.0,-138.0,109.0,130.0,239.0,29,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -102kg,Svante RAGNARSSON,99.95,60.0,65.0,0.0,80.0,-85.0,0.0,65.0,80.0,145.0,76,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -109kg,Karl ROSENQUIST,103.0,98.0,103.0,105.0,125.0,-133.0,-136.0,105.0,125.0,230.0,29,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male -109kg,Johan TAPPER,105.25,95.0,-100.0,-104.0,111.0,116.0,-126.0,95.0,116.0,211.0,32,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male +109kg,Emil ANDERSSON,126.75,102.0,107.0,-111.0,123.0,127.0,-131.0,107.0,127.0,234.0,25,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male +109kg,Kestutis SASNAUSKAS,128.95,82.0,-90.0,90.0,102.0,110.0,115.0,90.0,115.0,205.0,50,Mockfjärds AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male +109kg,Daniel SANDBERG,111.2,77.0,-82.0,82.0,100.0,105.0,-108.0,82.0,105.0,187.0,53,Växjö AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,male +109kg,Robert ANDERSSON,121.4,65.0,70.0,-77.0,85.0,90.0,0.0,70.0,90.0,160.0,55,Jönköpings AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -55kg,Mia ARNHULT,53.45,30.0,32.0,-34.0,40.0,43.0,-45.0,32.0,43.0,75.0,54,Mockfjärds AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -59kg,Sara LUNDGREN,58.4,-57.0,59.0,62.0,72.0,75.0,78.0,62.0,78.0,140.0,27,Växjö AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -59kg,Chanica NORD,57.25,47.0,-49.0,-50.0,64.0,67.0,-70.0,47.0,67.0,114.0,47,Växjö AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -64kg,Moa HENRIKSSON,62.3,80.0,84.0,87.0,-100.0,100.0,-104.0,87.0,100.0,187.0,25,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -64kg,Matilda MODIN,64.0,65.0,68.0,70.0,80.0,84.0,-87.0,70.0,84.0,154.0,34,Jönköpings AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -64kg,Katarina VUORENSYRJÄ EMILSSON,59.6,70.0,74.0,-77.0,-85.0,-86.0,-86.0,74.0,0.0,0.0,29,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -71kg,Emmie ÅKESSON,69.8,65.0,68.0,70.0,-86.0,90.0,-91.0,70.0,90.0,160.0,26,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -71kg,Emma WENNERSTRÖM,68.9,61.0,65.0,68.0,78.0,81.0,-85.0,68.0,81.0,149.0,29,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -71kg,Wilma SAMUELSSON OLSSON,70.4,48.0,-51.0,-51.0,66.0,69.0,-72.0,48.0,69.0,117.0,21,Linné AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -71kg,Josefin GUSTAFSSON,67.7,51.0,54.0,-56.0,-62.0,-62.0,62.0,54.0,62.0,116.0,34,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -76kg,Hanna GLAD,75.25,57.0,62.0,65.0,78.0,84.0,85.0,65.0,85.0,150.0,30,Värnamo AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -81kg,Ida MELIN SJÖ,77.5,75.0,-82.0,82.0,93.0,98.0,104.0,82.0,104.0,186.0,18,Jönköpings AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -81kg,Sabina HJELMBERG,80.05,72.0,76.0,-80.0,-90.0,91.0,-94.0,76.0,91.0,167.0,32,Linné AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female -87kg,Moa PETERSÉN,84.3,65.0,-70.0,70.0,82.0,87.0,-90.0,70.0,87.0,157.0,24,Kalmar AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female +87kg,Elina BÖRJESSON,96.95,71.0,-75.0,76.0,91.0,96.0,100.0,76.0,100.0,176.0,21,Ronneby AK
+SDM Södra Götalands TF 2004 Jönköping,2024-03-16,female +87kg,Elisa BENNEKOV,108.3,52.0,55.0,57.0,60.0,63.0,-65.0,57.0,63.0,120.0,23,Värnamo AK

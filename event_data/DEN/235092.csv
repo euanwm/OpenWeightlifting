@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EEC-CUP,1994-03-27,male,Henrik Herr,92.0,135.0,0.0,0.0,162.5,0.0,0.0,135.0,162.5,297.5,28,AK Viking
+EEC-CUP,1994-03-27,male,Henrik Nobel,95.0,135.0,0.0,0.0,165.0,0.0,0.0,135.0,165.0,300.0,20,AK Gotha
+EEC-CUP,1994-03-27,male,Jesper Hein Jørgensen,87.0,125.0,0.0,0.0,160.0,0.0,0.0,125.0,160.0,285.0,24,VK Kono
+EEC-CUP,1994-03-27,female,Birgitte Olsen,80.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,27,Roskilde AK

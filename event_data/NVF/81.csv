@@ -1,12 +1,12 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2023-02-09,male - Veteran Menn over 55,Atle Rønning Kauppinen,81,75,80,-82,95,100,105,80,105,185
-Grenland AK Seriestevne,2023-02-09,male - Senior Menn,Bjønn Åmund Nordjore,109,96,-103,-103,-117,117,-122,96,117,213
-Grenland AK Seriestevne,2023-02-09,male - Senior Menn,Christian Hockman,89,90,-95,-96,120,-130,-130,90,120,210
-Grenland AK Seriestevne,2023-02-09,female - Ungdom Kvinner,Emilie Hovland,49,35,-38,38,48,50,52,38,52,90
-Grenland AK Seriestevne,2023-02-09,male - Senior Menn,Erlend Raastad,102,113,118,-122,152,-160,-164,118,152,270
-Grenland AK Seriestevne,2023-02-09,female - Senior Kvinner,Martina Elise Gregersen,64,40,43,45,67,71,73,45,73,118
-Grenland AK Seriestevne,2023-02-09,female - Senior Kvinner,Merethe Solli,64,65,-68,-68,77,80,82,65,82,147
-Grenland AK Seriestevne,2023-02-09,male - Junior Menn,Olaf Haga Hofstad,67,55,60,-63,-70,70,73,60,73,133
-Grenland AK Seriestevne,2023-02-09,male - Senior Menn,Ole Christiansen,109,100,105,110,130,135,140,110,140,250
-Grenland AK Seriestevne,2023-02-09,female - Senior Kvinner,Symre Sørheim,64,42,45,49,57,60,-63,49,60,109
-Grenland AK Seriestevne,2023-02-09,female - Senior Kvinner,Tonje Eriksen Riise,71,60,63,65,80,83,-85,65,83,148
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2023-02-09,male - Senior Menn 109kg,Bjønn Åmund Nordjore,0,96,-103,-103,-117,117,-122,96,117,213,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,male - Senior Menn 89kg,Christian Hockman,0,90,-95,-96,120,-130,-130,90,120,210,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,female - Ungdom Kvinner 49kg,Emilie Hovland,0,35,-38,38,48,50,52,38,52,90,0,Grenland AK,Ungdom Kvinner,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,male - Senior Menn 102kg,Erlend Raastad,0,113,118,-122,152,-160,-164,118,152,270,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,female - Senior Kvinner 64kg,Martina Elise Gregersen,0,40,43,45,67,71,73,45,73,118,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,female - Senior Kvinner 64kg,Merethe Solli,0,65,-68,-68,77,80,82,65,82,147,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,male - Junior Menn 67kg,Olaf Haga Hofstad,0,55,60,-63,-70,70,73,60,73,133,0,Grenland AK,Junior Menn,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,male - Senior Menn 109kg,Ole Christiansen,0,100,105,110,130,135,140,110,140,250,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,female - Senior Kvinner 64kg,Symre Sørheim,0,42,45,49,57,60,-63,49,60,109,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,female - Senior Kvinner 71kg,Tonje Eriksen Riise,0,60,63,65,80,83,-85,65,83,148,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2023-02-09,male - Veteran Menn over 55 81kg,Atle Rønning Kauppinen,0,75,80,-82,95,100,105,80,105,185,0,Grenland AK,Veteran Menn over 55,Porsgrunn

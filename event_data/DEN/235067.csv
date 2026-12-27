@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JUBI CUP,1994-08-20,male,Hans Jørgensen,78.0,110.0,0.0,0.0,140.0,0.0,0.0,110.0,140.0,250.0,34,Ålholm IF
+JUBI CUP,1994-08-20,male,Jan Nissen,83.0,102.5,0.0,0.0,135.0,0.0,0.0,102.5,135.0,237.5,21,Ålholm IF
+JUBI CUP,1994-08-20,male,Peter Vintersborg,92.0,110.0,0.0,0.0,130.0,0.0,0.0,110.0,130.0,240.0,53,HG Vægtløftning/Styrkeløft
+JUBI CUP,1994-08-20,male,Nils Erlandsen,118.0,110.0,0.0,0.0,150.0,0.0,0.0,110.0,150.0,260.0,23,Ringsted IF
+JUBI CUP,1994-08-20,male,Johnny Larsen,83.0,95.0,0.0,0.0,125.0,0.0,0.0,95.0,125.0,220.0,29,Ringsted IF
+JUBI CUP,1994-08-20,male,Jan Jørgensen,85.0,92.5,0.0,0.0,130.0,0.0,0.0,92.5,130.0,222.5,34,AK Atlas
+JUBI CUP,1994-08-20,male,John Englund,113.0,105.0,0.0,0.0,130.0,0.0,0.0,105.0,130.0,235.0,28,Ålholm IF
+JUBI CUP,1994-08-20,male,Lennert Schultz,86.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,8,Ringsted IF
+JUBI CUP,1994-08-20,male,Jens Ibsen,68.0,85.0,0.0,0.0,90.0,0.0,0.0,85.0,90.0,175.0,18,Ålholm IF
+JUBI CUP,1994-08-20,male,Stefan Rennebod,66.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,18,VK Kono
+JUBI CUP,1994-08-20,male,Lars Enevoldsen,66.0,55.0,0.0,0.0,77.5,0.0,0.0,55.0,77.5,132.5,17,Ålholm IF
+JUBI CUP,1994-08-20,male,Micki Grandt,63.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,15,Ålholm IF
+JUBI CUP,1994-08-20,male,Peter J. Nielsen,66.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,16,VK Esbern Snare
+JUBI CUP,1994-08-20,male,Benny Bay,65.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,18,VK Esbern Snare
+JUBI CUP,1994-08-20,male,Anders Sejer Hansen,66.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,15,VK Esbern Snare
+JUBI CUP,1994-08-20,male,Simon Ravn,97.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,17,VK Esbern Snare
+JUBI CUP,1994-08-20,male,Kristian Sjøstrøm,43.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,13,Ålholm IF
+JUBI CUP,1994-08-20,male,Stefan Jørgensen,55.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,17,VK Esbern Snare

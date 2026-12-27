@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Reykjavik International Games,2023-01-29,female 59,Kunelius Heidi,56.65,66.0,0,0,80.0,0,0,66.0,80.0,146.0,35,LoLif,kv
+Reykjavik International Games,2023-01-29,female 71,Tiainen Emilia,69.2,76.0,0,0,101.0,0,0,76.0,101.0,177.0,23,LoLif,kv
+Reykjavik International Games,2023-01-29,male 81,Kemppainen Lassi,79.7,93.0,0,0,120.0,0,0,93.0,120.0,213.0,34,Atomi,kv
+Reykjavik International Games,2023-01-29,male 102,Nykänen Jesse,99.8,141.0,0,0,174.0,0,0,141.0,174.0,315.0,27,Atomi,kv

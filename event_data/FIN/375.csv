@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Turun kansalliset,2014-12-31,female 75,Pasanen Anna-Maria,74.3,58.0,0,0,76.0,0,0,58.0,76.0,134.0,27,TAK,jv
+Turun kansalliset,2014-12-31,female 75+,Ilmarinen Meri,75.8,95.0,0,0,113.0,0,0,95.0,113.0,208.0,23,LoLif,ks
+Turun kansalliset,2014-12-31,female 75+,Nykänen Elina,75.4,53.0,0,0,75.0,0,0,53.0,75.0,128.0,22,TAK,jv
+Turun kansalliset,2014-12-31,female 75+,Henriksson Merja,77.4,26.0,0,0,37.0,0,0,26.0,37.0,63.0,60,TAK,jv
+Turun kansalliset,2014-12-31,male 62,Vainio Akseli,60.8,72.0,0,0,94.0,0,0,72.0,94.0,166.0,18,TAK,ks
+Turun kansalliset,2014-12-31,male 69,Kärkkäinen Niko,68.9,75.0,0,0,95.0,0,0,75.0,95.0,170.0,28,TAK,jv
+Turun kansalliset,2014-12-31,male 69,Kärkkäinen Voitto,68.3,60.0,0,0,82.0,0,0,60.0,82.0,142.0,26,TAK,jv
+Turun kansalliset,2014-12-31,male 69,Svartberg Oliver,65.0,57.0,0,0,77.0,0,0,57.0,77.0,134.0,15,TAK,ks
+Turun kansalliset,2014-12-31,male 77,Eloranta Klaus,76.4,111.0,0,0,131.0,0,0,111.0,131.0,242.0,21,TAK,ks
+Turun kansalliset,2014-12-31,male 77,Parkkali Konsta,74.7,82.0,0,0,94.0,0,0,82.0,94.0,176.0,15,TAK,ks
+Turun kansalliset,2014-12-31,male 77,Heino Jami,76.9,0.0,0,0,0.0,0,0,0.0,0.0,0.0,35,TAK,jv
+Turun kansalliset,2014-12-31,male 85,Laurila Jussi,84.4,104.0,0,0,141.0,0,0,104.0,141.0,245.0,26,LoLif,ks
+Turun kansalliset,2014-12-31,male 85,Varpio Kerkko,77.7,78.0,0,0,90.0,0,0,78.0,90.0,168.0,41,TAK,jv
+Turun kansalliset,2014-12-31,male 94,Kallio Toni,89.2,102.0,0,0,131.0,0,0,102.0,131.0,233.0,25,TAK,jv
+Turun kansalliset,2014-12-31,male 105,Hirvonen Jari,104.8,110.0,0,0,0.0,0,0,110.0,0.0,0.0,51,LoLif,ks

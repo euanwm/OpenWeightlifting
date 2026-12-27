@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK NM veteran 2021,2021-10-02,female - Veteran Kvinner K1 59kg,Nicole Assmann,0,48.0,0,0,64.0,0,0,48.0,64.0,112.0,0,Oslo AK,Veteran Kvinner K1,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,female - Veteran Kvinner K1 59kg,Tinna Marina Jonsdottir,0,49.0,0,0,70.0,0,0,49.0,70.0,119.0,0,Tysvær VK,Veteran Kvinner K1,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,female - Veteran Kvinner K1 87kg,Ragnhild Størseth Hakkebo,0,41.0,0,0,59.0,0,0,41.0,59.0,100.0,0,Tromsø AK,Veteran Kvinner K1,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,female - Veteran Kvinner K2 71kg,Siren Loy,0,53.0,0,0,70.0,0,0,53.0,70.0,123.0,0,AK Bjørgvin,Veteran Kvinner K2,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,female - Veteran Kvinner K2 81kg,Ingeborg Endresen,0,69.0,0,0,82.0,0,0,69.0,82.0,151.0,0,AK Bjørgvin,Veteran Kvinner K2,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,female - Veteran Kvinner K3 87kg,Monika Zakrzewska,0,38.0,0,0,60.0,0,0,38.0,60.0,98.0,0,Tysvær VK,Veteran Kvinner K3,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,female - Veteran Kvinner K4 64kg,Line Søfteland,0,42.0,0,0,61.0,0,0,42.0,61.0,103.0,0,AK Bjørgvin,Veteran Kvinner K4,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,female - Veteran Kvinner K5 81kg,Margit Skjervheim,0,50.0,0,0,57.0,0,0,50.0,57.0,107.0,0,AK Bjørgvin,Veteran Kvinner K5,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M1 73kg,Mauricio Kjeldner,0,95.0,0,0,118.0,0,0,95.0,118.0,213.0,0,Oslo AK,Veteran Menn M1,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M1 89kg,Patricio Yanez,0,88.0,0,0,116.0,0,0,88.0,116.0,204.0,0,AK Bjørgvin,Veteran Menn M1,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M1 102kg,Ørjan Hagelund,0,112.0,0,0,140.0,0,0,112.0,140.0,252.0,0,Vigrestad IK,Veteran Menn M1,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M2 81kg,Robert Grønland,0,78.0,0,0,108.0,0,0,78.0,108.0,186.0,0,Elverum AK,Veteran Menn M2,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M2 81kg,Fredrik Enger,0,80.0,0,0,105.0,0,0,80.0,105.0,185.0,0,AK Bjørgvin,Veteran Menn M2,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M2 89kg,Juraj Szigeti,0,85.0,0,0,95.0,0,0,85.0,95.0,180.0,0,Vigrestad IK,Veteran Menn M2,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M2 96kg,Ørjan Østhus,0,105.0,0,0,135.0,0,0,105.0,135.0,240.0,0,Haugesund VK,Veteran Menn M2,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M2 +109kg,Johnny Sandve,0,76.0,0,0,108.0,0,0,76.0,108.0,184.0,0,Vigrestad IK,Veteran Menn M2,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M3 81kg,Frode Vihovde,0,60.0,0,0,86.0,0,0,60.0,86.0,146.0,0,Haugesund VK,Veteran Menn M3,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M3 109kg,Børge Aadland,0,111.0,0,0,152.0,0,0,111.0,152.0,263.0,0,AK Bjørgvin,Veteran Menn M3,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M4 109kg,Dag Rønnevik,0,70.0,0,0,105.0,0,0,70.0,105.0,175.0,0,Tysvær VK,Veteran Menn M4,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M4 96kg,Lars-Thomas Grønlien,0,84.0,0,0,104.0,0,0,84.0,104.0,188.0,0,Oslo AK,Veteran Menn M4,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M4 102kg,Cornelius Widswang,0,68.0,0,0,83.0,0,0,68.0,83.0,151.0,0,Oslo AK,Veteran Menn M4,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M5 89kg,Dag A Klinkenberg,0,74.0,0,0,93.0,0,0,74.0,93.0,167.0,0,Stavanger VK,Veteran Menn M5,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M5 89kg,Jørn Helgheim,0,50.0,0,0,62.0,0,0,50.0,62.0,112.0,0,Tambarskjelvar IL,Veteran Menn M5,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M6 81kg,Terje Gulvik,0,75.0,0,0,98.0,0,0,75.0,98.0,173.0,0,Larvik AK,Veteran Menn M6,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M6 102kg,Pål Andersen,0,58.0,0,0,65.0,0,0,58.0,65.0,123.0,0,Oslo AK,Veteran Menn M6,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M6 102kg,Geir Hestmann,0,93.0,0,0,110.0,0,0,93.0,110.0,203.0,0,Oslo AK,Veteran Menn M6,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M7 89kg,Arne Larsen,0,63.0,0,0,80.0,0,0,63.0,80.0,143.0,0,Tambarskjelvar IL,Veteran Menn M7,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M8 109kg,Terje Grimstad,0,70.0,0,0,96.0,0,0,70.0,96.0,166.0,0,Larvik AK,Veteran Menn M8,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M9 73kg,Kåre Sagmyr,0,45.0,0,0,57.0,0,0,45.0,57.0,102.0,0,Nidelv IL,Veteran Menn M9,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M9 102kg,Kolbjørn Bjerkholt,0,57.0,0,0,70.0,0,0,57.0,70.0,127.0,0,Larvik AK,Veteran Menn M9,Tysværtunet
+Tysvær VK NM veteran 2021,2021-10-02,male - Veteran Menn M10 96kg,Roald Bjerkholt,0,42.0,0,0,52.0,0,0,42.0,52.0,94.0,0,Larvik AK,Veteran Menn M10,Tysværtunet

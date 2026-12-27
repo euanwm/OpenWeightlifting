@@ -1,0 +1,80 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 53 kg,Rebekka Tao Jacobsen,53.0,68.0,70.0,71.0,87.0,90.0,92.0,71.0,92.0,163.0,20,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 53 kg,Bettine Carlsen,50.35,52.0,56.0,58.0,66.0,70.0,-72.0,58.0,70.0,128.0,20,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 58 kg,Emma Engberg,56.9,70.0,-73.0,73.0,90.0,94.0,96.0,73.0,96.0,169.0,20,SWE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 58 kg,Kamilla Storstein Grönnestad,57.65,60.0,-63.0,-63.0,75.0,-80.0,80.0,60.0,80.0,140.0,20,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 63 kg,Emma Hald,62.65,70.0,75.0,78.0,90.0,-95.0,-97.0,78.0,90.0,168.0,19,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 63 kg,Susanne Johansson,61.15,70.0,73.0,75.0,85.0,90.0,92.0,75.0,92.0,167.0,20,SWE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 63 kg,Bryndís Jónsdóttir,62.1,57.0,60.0,64.0,72.0,75.0,80.0,64.0,80.0,144.0,20,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 63 kg,Piia Koski,62.25,64.0,-68.0,-68.0,75.0,78.0,-81.0,64.0,78.0,142.0,20,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 63 kg,Pihla Säynäjäkangas,62.2,56.0,60.0,-62.0,70.0,-75.0,-75.0,60.0,70.0,130.0,20,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Lilja Lind Helgadóttir,68.6,75.0,80.0,-86.0,93.0,-100.0,-100.0,80.0,93.0,173.0,20,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Nora Skuggedal,68.35,63.0,-67.0,-67.0,85.0,87.0,91.0,63.0,91.0,154.0,18,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Jessie Sarah Larsen,63.95,65.0,-68.0,68.0,83.0,-85.0,85.0,68.0,85.0,153.0,18,DEN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Fanni Niemelä,65.05,60.0,-63.0,63.0,78.0,-83.0,-85.0,63.0,78.0,141.0,19,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 75 kg,Michaela Modigh,71.55,70.0,76.0,-79.0,80.0,85.0,88.0,76.0,88.0,164.0,20,SWE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 75 kg,Kira Selvenius,71.8,55.0,-61.0,63.0,72.0,-78.0,-84.0,63.0,72.0,135.0,20,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 75+ kg,Freyja Mist Ólafsdóttir,76.75,-80.0,80.0,89.0,95.0,100.0,-107.0,89.0,100.0,189.0,20,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 75+ kg,Emma Gleisner,75.5,-62.0,62.0,67.0,75.0,80.0,85.0,67.0,85.0,152.0,19,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 69 kg,Einar Ingi Jónsson,69.0,-107.0,107.0,112.0,140.0,-146.0,0.0,112.0,140.0,252.0,20,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 69 kg,Victor Ahlm,68.05,100.0,105.0,107.0,125.0,130.0,140.0,107.0,140.0,247.0,20,SWE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 69 kg,Joonas Kankaanpää,66.1,97.0,101.0,-105.0,120.0,125.0,-130.0,101.0,125.0,226.0,19,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 69 kg,Runar Klungervik,68.95,90.0,94.0,97.0,112.0,116.0,119.0,97.0,119.0,216.0,20,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 69 kg,Samuel Kaikkonen,67.4,95.0,100.0,-102.0,115.0,-120.0,-121.0,100.0,115.0,215.0,18,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Jaakko Lähteenmä,76.9,113.0,-118.0,118.0,143.0,-152.0,-155.0,118.0,143.0,261.0,20,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Eric Weil,76.95,-100.0,100.0,-106.0,-122.0,122.0,129.0,100.0,129.0,229.0,19,SWE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Jo-Magne E. Rönning,72.35,102.0,-104.0,104.0,124.0,-127.0,-127.0,104.0,124.0,228.0,20,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Jasper Kosonen,74.6,95.0,-100.0,-100.0,118.0,121.0,-125.0,95.0,121.0,216.0,18,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Andri Orri Hreiðarsson,76.45,-93.0,-93.0,94.0,115.0,-120.0,-123.0,94.0,115.0,209.0,20,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Daníel Askur Ingólfsson,76.8,-98.0,-98.0,-98.0,116.0,120.0,-125.0,0.0,120.0,0.0,19,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,Jesse Nykänen,82.0,-132.0,132.0,-137.0,155.0,160.0,165.0,132.0,165.0,297.0,20,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,William Blomqvist,85.0,110.0,115.0,119.0,130.0,-134.0,134.0,119.0,134.0,253.0,20,SWE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,Hans Sandre,84.2,103.0,106.0,109.0,135.0,-139.0,141.0,109.0,141.0,250.0,20,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,Aapo Ylä-Autio,84.25,100.0,104.0,107.0,130.0,-137.0,137.0,107.0,137.0,244.0,20,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,Arnór Gauti Haraldsson,80.9,116.0,-120.0,-120.0,126.0,-130.0,-132.0,116.0,126.0,242.0,18,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,Ingimar Jónsson,77.3,90.0,100.0,-105.0,120.0,-125.0,126.0,100.0,126.0,226.0,18,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 94 kg,Guðmundur Högni Hilmarsson,89.65,127.0,133.0,-135.0,155.0,-162.0,-162.0,133.0,155.0,288.0,20,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 94 kg,Magnus Brandt,93.25,110.0,116.0,121.0,135.0,-143.0,145.0,121.0,145.0,266.0,20,DEN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 94 kg,Ole Magnus Strand,88.3,104.0,-109.0,-109.0,130.0,133.0,138.0,104.0,138.0,242.0,19,NOR,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 94 kg,Guðmundur Juanito Ólafsson,85.25,91.0,96.0,103.0,120.0,126.0,132.0,103.0,132.0,235.0,19,ICE,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 105 kg,Hannes Keskitalo,101.55,90.0,100.0,105.0,160.0,170.0,-175.0,105.0,170.0,275.0,20,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 105+ kg,Roni Peltonen,106.65,140.0,145.0,-150.0,165.0,175.0,-185.0,145.0,175.0,320.0,18,FIN,U20
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 48 kg,Kirsi-Marja Mukkala,47.2,55.0,-58.0,58.0,66.0,70.0,-72.0,58.0,70.0,128.0,17,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 48 kg,Frida Söderman,47.2,45.0,47.0,-48.0,62.0,-64.0,65.0,47.0,65.0,112.0,15,SWE,U15
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 48 kg,Anni Toivonen,47.25,-43.0,43.0,46.0,54.0,-58.0,58.0,46.0,58.0,104.0,15,FIN,U15
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 48 kg,Siff Wibling,47.25,45.0,47.0,48.0,53.0,55.0,-58.0,48.0,55.0,103.0,13,DEN,U15
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 53 kg,Anette Kirkanen,52.2,-56.0,56.0,60.0,-70.0,70.0,77.0,60.0,77.0,137.0,16,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 53 kg,Siri Sytelä,51.55,58.0,61.0,-64.0,70.0,75.0,-77.0,61.0,75.0,136.0,16,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 53 kg,Rakel Ragnheiður Jónsdóttir,52.8,-55.0,55.0,-60.0,65.0,70.0,-73.0,55.0,70.0,125.0,17,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 53 kg,Tiril Boge,49.3,53.0,56.0,-58.0,63.0,66.0,-69.0,56.0,66.0,122.0,16,NOR,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 53 kg,Helena Skuggedal,50.45,47.0,49.0,51.0,65.0,67.0,69.0,51.0,69.0,120.0,15,NOR,U15
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 58 kg,Suvi Talasterä,57.8,68.0,71.0,-74.0,83.0,-87.0,87.0,71.0,87.0,158.0,17,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 58 kg,Filippa Ferm,57.35,65.0,69.0,-73.0,76.0,-81.0,81.0,69.0,81.0,150.0,16,SWE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 58 kg,Jenna Koski,56.95,50.0,-52.0,-52.0,60.0,64.0,-66.0,50.0,64.0,114.0,17,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 58 kg,Hrafnhildur Finnbogadóttir,58.0,47.0,-51.0,51.0,-58.0,58.0,-65.0,51.0,58.0,109.0,16,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 63 kg,Alva Cederholm,61.45,70.0,74.0,-78.0,85.0,-90.0,90.0,74.0,90.0,164.0,17,SWE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 63 kg,Katla Björk Ketilsdóttir,58.7,-64.0,65.0,68.0,78.0,-81.0,83.0,68.0,83.0,151.0,16,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 63 kg,Freja Obel Rosendahl,61.65,63.0,66.0,-68.0,73.0,76.0,-78.0,66.0,76.0,142.0,17,DEN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Jutta Selin,64.0,58.0,61.0,63.0,80.0,82.0,85.0,63.0,85.0,148.0,17,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Mimmi Liwendahl,68.4,65.0,-68.0,-69.0,80.0,83.0,-85.0,65.0,83.0,148.0,17,SWE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Sofie Prytz Löwer,64.6,58.0,-61.0,-63.0,67.0,69.0,72.0,58.0,72.0,130.0,15,NOR,U15
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Brynja Maren Ingólfsdóttir,69.0,-45.0,45.0,-48.0,60.0,63.0,67.0,45.0,67.0,112.0,17,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,female 69 kg,Andrea Rún Þorvaldsdóttir,66.2,45.0,48.0,50.0,55.0,58.0,60.0,50.0,60.0,110.0,16,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 56 kg,Adam Lantz,53.05,62.0,67.0,-73.0,80.0,86.0,-90.0,67.0,86.0,153.0,17,SWE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 62 kg,David Lantz,60.9,81.0,85.0,90.0,95.0,100.0,104.0,90.0,104.0,194.0,17,SWE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 62 kg,Robert Andre Moldestad,61.65,-78.0,78.0,81.0,99.0,103.0,-105.0,81.0,103.0,184.0,16,NOR,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 62 kg,Kim Alexander Kvæmö,59.55,72.0,76.0,-78.0,95.0,98.0,-100.0,76.0,98.0,174.0,16,NOR,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 62 kg,Mauro Nieminen,61.75,-72.0,72.0,-76.0,94.0,-99.0,-102.0,72.0,94.0,166.0,17,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 62 kg,Matthías Abel Einarsson,61.35,60.0,64.0,68.0,73.0,77.0,83.0,68.0,83.0,151.0,16,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 69 kg,Pepe Raappana,68.2,80.0,85.0,-88.0,105.0,-110.0,-110.0,85.0,105.0,190.0,17,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Axel Máni Hilmarsson,75.4,-93.0,93.0,-97.0,112.0,117.0,-120.0,93.0,117.0,210.0,17,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Jón Kaldalóns Björnsson,75.3,80.0,86.0,92.0,109.0,-114.0,115.0,92.0,115.0,207.0,17,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Omed Alam,74.1,93.0,0.0,0.0,105.0,110.0,-120.0,93.0,110.0,203.0,17,DEN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 77 kg,Oliver Svartberg,76.5,84.0,88.0,90.0,-105.0,105.0,-112.0,90.0,105.0,195.0,17,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,Eskil Andersen,77.05,116.0,121.0,-126.0,-140.0,140.0,147.0,121.0,147.0,268.0,17,NOR,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,Cristian-Roberto Ericsson,83.65,105.0,-112.0,116.0,125.0,-135.0,-141.0,116.0,125.0,241.0,17,SWE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 85 kg,Einar Örn Steinarsson,80.35,-85.0,-85.0,85.0,106.0,112.0,-116.0,85.0,112.0,197.0,17,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 94 kg,Oskar Emil Wavold,86.25,-100.0,100.0,104.0,110.0,114.0,118.0,104.0,118.0,222.0,17,NOR,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 94 kg,Konsta Parkkali,85.3,-95.0,-97.0,97.0,107.0,113.0,-119.0,97.0,113.0,210.0,17,FIN,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 94 kg,Sigurjón Guðnason,90.1,87.0,-92.0,96.0,107.0,-113.0,-113.0,96.0,107.0,203.0,17,ICE,U17
+Nordic Junior/Youth Championship (NTF),2016-10-30,male 94+ kg,Anton Seppä,108.3,95.0,102.0,108.0,125.0,133.0,140.0,108.0,140.0,248.0,17,FIN,U17

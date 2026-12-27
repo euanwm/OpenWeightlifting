@@ -1,0 +1,28 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Mikulás Kupa,2026-12-05,male férfi 51 kg,Trinh Long Nam,30.55,20.0,22.0,-23.0,-23.0,25.0,27.0,22.0,27.0,49.0,13,Scarbantia Súlyemelő Egyesület,Serdülő
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Borz Balázs,76.85,57.0,61.0,65.0,77.0,82.0,84.0,65.0,84.0,149.0,15,Fehérvár Rugby Club Sportegyesület,Serdülő
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Trinfa Lóránd,77.45,-55.0,55.0,-58.0,65.0,70.0,73.0,55.0,73.0,128.0,15,Tatabányai Sport Club,Serdülő
+Mikulás Kupa,2026-12-05,male férfi + 85 kg,Németh Rudolf,88.75,58.0,60.0,63.0,70.0,74.0,77.0,63.0,77.0,140.0,13,Oroszlányi Szabadidő Egyesület,Serdülő
+Mikulás Kupa,2026-12-05,male férfi + 85 kg,Palotás Tibor,90.35,45.0,50.0,-53.0,65.0,-70.0,-70.0,50.0,65.0,115.0,13,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Mikulás Kupa,2026-12-05,male férfi + 85 kg,Tollas Dominik,86.55,-47.0,47.0,-50.0,57.0,60.0,-62.0,47.0,60.0,107.0,14,Scarbantia Súlyemelő Egyesület,Serdülő
+Mikulás Kupa,2026-12-05,male,Borz Dániel,92.75,77.0,83.0,88.0,90.0,95.0,100.0,88.0,100.0,188.0,18,Fehérvár Rugby Club Sportegyesület,Junior
+Mikulás Kupa,2026-12-05,male férfi 65 kg,Endrédi Benett Dániel,63.65,65.0,70.0,73.0,84.0,88.0,90.0,73.0,90.0,163.0,18,Győri Atlétikai Club – II. kerület Dózsa,Junior
+Mikulás Kupa,2026-12-05,male férfi 75 kg,Strasser Péter,74.75,70.0,75.0,-80.0,90.0,85.0,100.0,75.0,100.0,175.0,27,Scarbantia Súlyemelő Egyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Vindich Martin,81.55,-105.0,-105.0,108.0,130.0,135.0,-137.0,108.0,135.0,243.0,21,Kisbér Város Sport és Szabadidő Sportegyesülete,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Gazsó Márk Tamás,77.45,55.0,60.0,62.0,70.0,75.0,80.0,62.0,80.0,142.0,30,Scarbantia Súlyemelő Egyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 95 kg,Kiss Bálint,89.15,80.0,83.0,85.0,105.0,-110.0,-110.0,85.0,105.0,190.0,38,Scarbantia Súlyemelő Egyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 110 kg,Tremel Mihály Béla,108.15,105.0,110.0,115.0,130.0,-135.0,140.0,115.0,140.0,255.0,38,Műegyetemi Atlétikai és Football Club,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 110 kg,Balázs Szabolcs,100.65,75.0,80.0,-82.0,90.0,-93.0,93.0,80.0,93.0,173.0,53,Kisbér Város Sport és Szabadidő Sportegyesülete,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi + 110 kg,Molnár Gábor,135.95,100.0,105.0,-110.0,125.0,130.0,-133.0,105.0,130.0,235.0,25,Műegyetemi Atlétikai és Football Club,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi + 110 kg,Miklós Alex,117.05,-90.0,90.0,-95.0,115.0,120.0,-125.0,90.0,120.0,210.0,26,Oroszlányi Szabadidő Egyesület,Felnőtt
+Mikulás Kupa,2026-12-05,female női 61 kg,Burai Anna,57.25,40.0,43.0,45.0,50.0,54.0,58.0,45.0,58.0,103.0,13,Tatabányai Sport Club,Serdülő
+Mikulás Kupa,2026-12-05,female női 69 kg,Turi Ilka Szaffi,67.15,21.0,23.0,25.0,30.0,35.0,36.0,25.0,36.0,61.0,13,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Mikulás Kupa,2026-12-05,female női + 69 kg,Csomor Jázmin,106.65,25.0,30.0,35.0,40.0,45.0,50.0,35.0,50.0,85.0,15,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Mikulás Kupa,2026-12-05,female női 57 kg,Kertes Dóra Natália,56.55,36.0,39.0,42.0,45.0,50.0,53.0,42.0,53.0,95.0,17,Győri Atlétikai Club – II. kerület Dózsa,Ifjúsági
+Mikulás Kupa,2026-12-05,female női 61 kg,Töltl Jázmin,59.55,45.0,-48.0,-50.0,52.0,54.0,-56.0,45.0,54.0,99.0,17,Scarbantia Súlyemelő Egyesület,Ifjúsági
+Mikulás Kupa,2026-12-05,female női 69 kg,Schável Anna,68.45,34.0,37.0,40.0,44.0,47.0,-48.0,40.0,47.0,87.0,17,Fehérvár Rugby Club Sportegyesület,Ifjúsági
+Mikulás Kupa,2026-12-05,female női 77 kg,Ungi Borbála Bolda,71.55,40.0,44.0,-46.0,53.0,56.0,58.0,44.0,58.0,102.0,19,Műegyetemi Atlétikai és Football Club,Junior
+Mikulás Kupa,2026-12-05,female női 69 kg,Végerbauer Aletta,68.55,-42.0,42.0,-45.0,58.0,-60.0,-60.0,42.0,58.0,100.0,21,Scarbantia Súlyemelő Egyesület,Felnőtt
+Mikulás Kupa,2026-12-05,female női 69 kg,Németh Zsófia Fanni,67.25,-35.0,-40.0,-42.0,-45.0,-50.0,-55.0,0.0,0.0,0.0,27,Műegyetemi Atlétikai és Football Club,Felnőtt
+Mikulás Kupa,2026-12-05,female női 77 kg,Molnár Enikő Ilona,75.75,-44.0,-44.0,44.0,50.0,54.0,-58.0,44.0,54.0,98.0,24,Fehérvár Rugby Club Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,female női 86 kg,Gulyás Enikő,78.75,30.0,35.0,37.0,43.0,45.0,-47.0,37.0,45.0,82.0,54,Budafoki Küzdősport Egyesület,Felnőtt

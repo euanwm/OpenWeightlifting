@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC ungdom 2023,2023-05-13,male,Moritz Hennig,80.0,103.0,108.0,113.0,-125.0,125.0,132.0,113.0,132.0,245.0,16,Brandenburg
+CWC ungdom 2023,2023-05-13,male,William Hichmann Madsen,80.1,105.0,-110.0,110.0,125.0,130.0,135.0,110.0,135.0,245.0,15,IK 99
+CWC ungdom 2023,2023-05-13,male,Tomas Holm Hauff,78.1,97.0,102.0,106.0,125.0,131.0,135.0,106.0,135.0,241.0,17,Brandenburg
+CWC ungdom 2023,2023-05-13,male,Constantin Schwarzer,104.2,113.0,118.0,-123.0,141.0,146.0,151.0,118.0,151.0,269.0,15,Brandenburg
+CWC ungdom 2023,2023-05-13,female,Emily lykke Nielsen,67.7,72.0,-75.0,75.0,92.0,95.0,-100.0,75.0,95.0,170.0,15,AK Viking
+CWC ungdom 2023,2023-05-13,female,Nellie Vikström,63.4,61.0,64.0,67.0,81.0,84.0,87.0,67.0,87.0,154.0,16,Falu AK
+CWC ungdom 2023,2023-05-13,female,Lucy Herweg,64.9,67.0,-70.0,70.0,77.0,80.0,82.0,70.0,82.0,152.0,16,Brandenburg
+CWC ungdom 2023,2023-05-13,female,Elin Franzen Nilsson,43.9,45.0,48.0,-50.0,57.0,60.0,-62.0,48.0,60.0,108.0,13,AK Viking
+CWC ungdom 2023,2023-05-13,female,Alberte Saugmann Schmidt,39.5,38.0,40.0,43.0,50.0,53.0,-58.0,43.0,53.0,96.0,13,AK Viking
+CWC ungdom 2023,2023-05-13,female,Lærke Røpke Schmidt,42.8,34.0,36.0,-38.0,42.0,-45.0,45.0,36.0,45.0,81.0,12,IK 99
+CWC ungdom 2023,2023-05-13,female,Dicte Aviaaja Bech,49.0,37.0,-39.0,-39.0,46.0,-48.0,-48.0,37.0,46.0,83.0,13,IK 99

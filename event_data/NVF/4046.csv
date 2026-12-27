@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2025-04-10,male - Veteran Menn over 65,Bernt Petter Andersen,109,65,-70,70,85,90,95,70,95,165
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2025-04-10,male - Veteran Menn over 65 109kg,Bernt Petter Andersen,0,65,-70,70,85,90,95,70,95,165,0,Stavanger AK,Veteran Menn over 65,Siddishallen

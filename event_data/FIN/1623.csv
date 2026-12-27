@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,female 71,Salorinne Senni,67.35,45.0,0,0,62.0,0,0,45.0,62.0,107.0,18,KuKisa,pk
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 89,Spännäri Aaro,87.3,90.0,0,0,122.0,0,0,90.0,122.0,212.0,22,KuKisa,pk
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 89,Liljeqvist Henrik,84.25,75.0,0,0,108.0,0,0,75.0,108.0,183.0,38,KuKisa,pk
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 89,Rautiainen Jari,81.25,80.0,0,0,100.0,0,0,80.0,100.0,180.0,41,KuKisa,jv
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 96,Liikka Pasi,94.65,130.0,0,0,161.0,0,0,130.0,161.0,291.0,22,KuKisa,pk
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 96,Kallunki Sami,94.8,90.0,0,0,120.0,0,0,90.0,120.0,210.0,36,KuKisa,pk
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 102,Hasu Joonas,97.6,107.0,0,0,147.0,0,0,107.0,147.0,254.0,21,KuKisa,pk
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 102,Sundberg Roy,97.0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,47,KuKisa,pk
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 102,Inkeroinen Markku,99.5,70.0,0,0,90.0,0,0,70.0,90.0,160.0,48,KuKisa,pk
+Kuusankosken mestaruuskilpailut (KuKisa),2020-11-28,male 109+,Alastalo Henrik,120.4,70.0,0,0,100.0,0,0,70.0,100.0,170.0,48,KuKisa,jv

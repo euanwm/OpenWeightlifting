@@ -1,0 +1,25 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC,1996-01-20,male,Jesper Jørgensen,75.0,115.0,0.0,0.0,145.0,0.0,0.0,115.0,145.0,260.0,18,AK Heros
+CWC,1996-01-20,male,Lasse Møller,91.0,115.0,0.0,0.0,152.5,0.0,0.0,115.0,152.5,267.5,13,Ålholm IF
+CWC,1996-01-20,male,Kenneth Nielsen,80.0,105.0,0.0,0.0,135.0,0.0,0.0,105.0,135.0,240.0,19,AK Frem
+CWC,1996-01-20,male,Nils Erlandsen,117.0,117.5,0.0,0.0,145.0,0.0,0.0,117.5,145.0,262.5,25,Ringsted IF
+CWC,1996-01-20,male,Johnny Larsen,83.0,100.0,0.0,0.0,130.0,0.0,0.0,100.0,130.0,230.0,31,Ringsted IF
+CWC,1996-01-20,male,Morten Siemoniet Christensen,75.0,95.0,0.0,0.0,120.0,0.0,0.0,95.0,120.0,215.0,27,AK Dan
+CWC,1996-01-20,male,Martin Thomsen,100.0,107.5,0.0,0.0,137.5,0.0,0.0,107.5,137.5,245.0,32,AK Heros
+CWC,1996-01-20,male,Finn Olsen,94.0,105.0,0.0,0.0,130.0,0.0,0.0,105.0,130.0,235.0,30,AK Heros
+CWC,1996-01-20,male,Peter Pfeiffer,90.0,105.0,0.0,0.0,125.0,0.0,0.0,105.0,125.0,230.0,24,IK 99
+CWC,1996-01-20,male,Jan Severinsen,76.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,16,AK Frem
+CWC,1996-01-20,male,Lennert Schultz,87.0,100.0,0.0,0.0,115.0,0.0,0.0,100.0,115.0,215.0,9,Ringsted IF
+CWC,1996-01-20,male,Anders B. Nielsen,98.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,24,IK 99
+CWC,1996-01-20,male,Mikkel Henriksen,63.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,15,AK Frem
+CWC,1996-01-20,male,Søren Poder,62.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,15,AK Viking
+CWC,1996-01-20,male,Bo Dokkedal,73.0,82.5,0.0,0.0,100.0,0.0,0.0,82.5,100.0,182.5,46,VK 49
+CWC,1996-01-20,male,Ivan Nørrgaard,83.0,90.0,0.0,0.0,105.0,0.0,0.0,90.0,105.0,195.0,22,Ringsted IF
+CWC,1996-01-20,male,Verner Jensen,78.0,75.0,0.0,0.0,105.0,0.0,0.0,75.0,105.0,180.0,35,Ringsted IF
+CWC,1996-01-20,male,Martin Baltzer Hansen,59.0,67.5,0.0,0.0,77.5,0.0,0.0,67.5,77.5,145.0,14,Ålholm IF
+CWC,1996-01-20,male,Thomas Nyborg,72.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,16,VK 49
+CWC,1996-01-20,male,Svend Pedersen,41.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,11,Ålholm IF
+CWC,1996-01-20,male,Henrik Jensen,33.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,11,Ålholm IF
+CWC,1996-01-20,male,Anders Knudsen,42.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,13,VK 49
+CWC,1996-01-20,male,Nils Andersson,45.0,25.0,0.0,0.0,27.5,0.0,0.0,25.0,27.5,52.5,13,Ålholm IF
+CWC,1996-01-20,female,Annitta Henriksen,59.0,57.5,0.0,0.0,72.5,0.0,0.0,57.5,72.5,130.0,28,AK Heros

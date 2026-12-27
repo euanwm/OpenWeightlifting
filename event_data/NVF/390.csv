@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2025-07-04,male - Ungdom Menn,Hauk Gulbrandsen,55,25,30,-32,30,33,35,30,35,65
-Trondheim AK Seriestevne,2025-07-04,male - Senior Menn,Ingimar Jönsson,89,-107,107,112,130,135,140,112,140,252
-Trondheim AK Seriestevne,2025-07-04,female - Senior Kvinner,Katla Ketilsdottir,71,68,71,-75,80,85,-90,71,85,156
-Trondheim AK Seriestevne,2025-07-04,male - Ungdom Menn,Markus Ansnes,67,25,-30,-30,30,33,35,25,35,60
-Trondheim AK Seriestevne,2025-07-04,male - Ungdom Menn,Marlon Gulbrandsen,49,-15,-15,15,20,23,25,15,25,40
-Trondheim AK Seriestevne,2025-07-04,male - Veteran Menn over 75,Reidar Vårvik,96,35,40,45,45,50,55,45,55,100
-Trondheim AK Seriestevne,2025-07-04,male - Senior Menn,Torbjørn Øverås,89,90,-95,95,120,125,130,95,130,225
-Trondheim AK Seriestevne,2025-07-04,male - Veteran Menn over 40,Tord Steiro,89,35,38,40,40,45,50,40,50,90
-Trondheim AK Seriestevne,2025-07-04,male - Ungdom Menn,Viktor Steiro,55,15,17,19,20,23,25,19,25,44
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2023-09-27,male - Senior Menn 89kg,Ingimar Jönsson,0,-107,107,112,130,135,140,112,140,252,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2023-09-27,female - Senior Kvinner 71kg,Katla Ketilsdottir,0,68,71,-75,80,85,-90,71,85,156,0,Trondheim AK,Senior Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2023-09-27,male - Ungdom Menn 67kg,Markus Ansnes,0,25,-30,-30,30,33,35,25,35,60,0,Trondheim AK,Ungdom Menn,Lademoen skole
+Trondheim AK Seriestevne,2023-09-27,male - Veteran Menn over 75 96kg,Reidar Vårvik,0,35,40,45,45,50,55,45,55,100,0,Trondheim AK,Veteran Menn over 75,Lademoen skole
+Trondheim AK Seriestevne,2023-09-27,male - Senior Menn 89kg,Torbjørn Øverås,0,90,-95,95,120,125,130,95,130,225,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2023-09-27,male - Veteran Menn over 40 89kg,Tord Steiro,0,35,38,40,40,45,50,40,50,90,0,Trondheim AK,Veteran Menn over 40,Lademoen skole
+Trondheim AK Seriestevne,2023-09-27,male - Ungdom Menn 55kg,Hauk Gulbrandsen,0,25,30,-32,30,33,35,30,35,65,0,Trondheim AK,Ungdom Menn,Lademoen skole
+Trondheim AK Seriestevne,2023-09-27,male - Ungdom Menn 49kg,Marlon Gulbrandsen,0,-15,-15,15,20,23,25,15,25,40,0,Trondheim AK,Ungdom Menn,Lademoen skole
+Trondheim AK Seriestevne,2023-09-27,male - Ungdom Menn 55kg,Viktor Steiro,0,15,17,19,20,23,25,19,25,44,0,Trondheim AK,Ungdom Menn,Lademoen skole

@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2026-09-30,male - Senior Menn,Oliver Vasanoja,110,80,85,-90,105,-110,-112,85,105,190
-Vigrestad IK Seriestevne,2026-09-30,female - Veteran Kvinner over 40,Cecilie Waland,77,-57,57,60,75,-80,-80,60,75,135
-Vigrestad IK Seriestevne,2026-09-30,male - Veteran Menn over 35,Tord Gravdal,999,110,113,-115,140,145,151,113,151,264
-Vigrestad IK Seriestevne,2026-09-30,female - Veteran Kvinner over 45,Larisa Izumrudova,77,42,44,46,54,56,59,46,59,105
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2026-09-30,male - Senior Menn 110kg,Oliver Vasanoja,0,80,85,-90,105,-110,-112,85,105,190,0,Vigrestad IK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2026-09-30,female - Veteran Kvinner over 40 77kg,Cecilie Waland,0,-57,57,60,75,-80,-80,60,75,135,0,Vigrestad IK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Seriestevne,2026-09-30,male - Veteran Menn over 35 +110kg,Tord Gravdal,0,110,113,-115,140,145,151,113,151,264,0,Vigrestad IK,Veteran Menn over 35,Vigrestadhallen
+Vigrestad IK Seriestevne,2026-09-30,female - Veteran Kvinner over 45 77kg,Larisa Izumrudova,0,42,44,46,54,56,59,46,59,105,0,Vigrestad IK,Veteran Kvinner over 45,Vigrestadhallen

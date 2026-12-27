@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnalliset kilpailut,2015-05-21,female 69,Hallikainen Vilma,68.8,50.0,0,0,70.0,0,0,50.0,70.0,120.0,22,n/a,pk
+Piirikunnalliset kilpailut,2015-05-21,female 75,Ojanen Heta,75.0,58.0,0,0,80.0,0,0,58.0,80.0,138.0,24,n/a,pk
+Piirikunnalliset kilpailut,2015-05-21,female 75,Urpilainen Viivi,71.4,57.0,0,0,65.0,0,0,57.0,65.0,122.0,27,CFJKL,pk
+Piirikunnalliset kilpailut,2015-05-21,female 75,Salonen Milla,71.7,50.0,0,0,66.0,0,0,50.0,66.0,116.0,26,KelVi,jv
+Piirikunnalliset kilpailut,2015-05-21,female 75,Lindström Matilda,69.6,35.0,0,0,50.0,0,0,35.0,50.0,85.0,23,ViPa,pk
+Piirikunnalliset kilpailut,2015-05-21,male 69,Hartio Mika,68.4,65.0,0,0,92.0,0,0,65.0,92.0,157.0,21,ViPa,jv
+Piirikunnalliset kilpailut,2015-05-21,male 69,Oikarinen Juhani,68.9,45.0,0,0,60.0,0,0,45.0,60.0,105.0,77,KelVi,pk
+Piirikunnalliset kilpailut,2015-05-21,male 77,Riekkinen Janne,76.7,83.0,0,0,106.0,0,0,83.0,106.0,189.0,28,KelVi,pk
+Piirikunnalliset kilpailut,2015-05-21,male 85,Tarkiainen Kari,84.5,78.0,0,0,100.0,0,0,78.0,100.0,178.0,64,LepU,pk
+Piirikunnalliset kilpailut,2015-05-21,male 85,Terho Pekka,77.8,52.0,0,0,75.0,0,0,52.0,75.0,127.0,61,KelVi,pk
+Piirikunnalliset kilpailut,2015-05-21,male 94,Kivimäki Jukka,91.1,100.0,0,0,125.0,0,0,100.0,125.0,225.0,32,ViPa,pk
+Piirikunnalliset kilpailut,2015-05-21,male 94,Senilä Jani,86.6,90.0,0,0,120.0,0,0,90.0,120.0,210.0,41,ViPa,pk
+Piirikunnalliset kilpailut,2015-05-21,male 94,Laitinen Joonas,91.7,65.0,0,0,75.0,0,0,65.0,75.0,140.0,19,ViPa,pk
+Piirikunnalliset kilpailut,2015-05-21,male 105+,Nissinen Tomi,135.9,100.0,0,0,150.0,0,0,100.0,150.0,250.0,40,KelVi,pk

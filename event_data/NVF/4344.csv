@@ -1,15 +1,48 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Ingrid Emilie Haugland,45,27,-30,30,27,30,32,30,32,62
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Solveig Olsen,45,25,27,29,34,36,38,29,38,67
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Ingrid Skag Skjefstad,45,35,38,40,46,-49,50,40,50,90
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Emine Tefre Grønnevik,49,42,45,-47,57,-61,-61,45,57,102
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Heidi Nævdal,55,50,52,54,60,-63,-64,54,60,114
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Vilma Kornelie Hetle,55,49,52,54,60,63,65,54,65,119
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner,Rina Tysse,64,47,-51,-51,58,-62,-62,47,58,105
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner,Eline Svendsen,64,47,50,53,58,60,-62,53,60,113
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Lea Berge Jensen,64,57,-60,-60,62,65,68,57,68,125
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Lilje Kristine M. Røyseth,64,55,57,59,71,-75,76,59,76,135
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner,Melissa Magnes,64,45,48,-52,60,-63,63,48,63,111
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner,Elnaz Tajik,64,41,-44,44,56,-58,-58,44,56,100
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner,Mia Wensberg,64,48,-51,-51,60,-63,-64,48,60,108
-Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,64,66,69,71,81,84,86,71,86,157
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 64kg,Rina Tysse,0,47,-51,-51,58,-62,-62,47,58,105,0,Tysvær VK,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 64kg,Eline Svendsen,0,47,50,53,58,60,-62,53,60,113,0,Haugesund VK,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 64kg,Elnaz Tajik,0,41,-44,44,56,-58,-58,44,56,100,0,Tønsberg-Kam.,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 64kg,Lea Berge Jensen,0,57,-60,-60,62,65,68,57,68,125,0,Vigrestad IK,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 64kg,Lilje Kristine M. Røyseth,0,55,57,59,71,-75,76,59,76,135,0,Tambarskjelvar IL,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 64kg,Sandra Viktoria N. Amundsen,0,66,69,71,81,84,86,71,86,157,0,AK Bjørgvin,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 55kg,Heidi Nævdal,0,50,52,54,60,-63,-64,54,60,114,0,AK Bjørgvin,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 45kg,Ingrid Skag Skjefstad,0,35,38,40,46,-49,50,40,50,90,0,AK Bjørgvin,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,42,45,-47,57,-61,-61,45,57,102,0,Tambarskjelvar IL,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 64kg,Melissa Magnes,0,45,48,-52,60,-63,63,48,63,111,0,Spydeberg Atletene,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 45kg,Solveig Olsen,0,25,27,29,34,36,38,29,38,67,0,Hitra VK,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 64kg,Mia Wensberg,0,48,-51,-51,60,-63,-64,48,60,108,0,Stavanger AK,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 55kg,Vilma Kornelie Hetle,0,49,52,54,60,63,65,54,65,119,0,Trondheim AK,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 45kg,Ingrid Emilie Haugland,0,27,-30,30,27,30,32,30,32,62,0,Vigrestad IK,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 73kg,Rasmus Heggvik Aune,0,104,108,110,134,139,-145,110,139,249,0,Hitra VK,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 73kg,Stefan Rønnevik,0,-112,112,121,135,140,-145,121,140,261,0,Tysvær VK,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 67kg,Erik Orasmäe,0,78,81,-83,91,96,-100,81,96,177,0,Tambarskjelvar IL,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 67kg,Andreas Kvame,0,-60,60,-63,-75,77,-81,60,77,137,0,Tambarskjelvar IL,Ungdom Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 73kg,Jørgen Bysveen,0,82,86,-88,105,-110,-110,86,105,191,0,T&IL National,Ungdom Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 55kg,Roland Siska,0,56,60,-63,73,76,-79,60,76,136,0,Hitra VK,Ungdom Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 67kg,Emil Viktor Sveum,0,80,85,-90,100,110,0,85,110,195,0,Gjøvik AK,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 73kg,Tomack Sand,0,88,92,96,110,115,118,96,118,214,0,Hitra VK,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 67kg,Marius Lunde Karagiannis,0,63,-65,-65,73,77,-79,63,77,140,0,T&IL National,Ungdom Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 81kg,Trine Endestad Hellevang,0,65,-69,-69,80,85,88,65,88,153,0,Tambarskjelvar IL,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 81kg,Hedda Øverli,0,78,-81,82,98,103,105,82,105,187,0,Tromsø AK,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 71kg,Mathilde Loy Enger,0,63,-66,66,80,85,89,66,89,155,0,AK Bjørgvin,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 71kg,Eline Høien,0,60,63,65,-77,-77,-77,65,0.0,0.0,0,Vigrestad IK,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,-55,-55,55,70,-74,74,55,74,129,0,Vigrestad IK,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 81kg,Malin Amundsen,0,79,-82,83,96,101,-105,83,101,184,0,AK Bjørgvin,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 81kg,Kristina Haugsbø Smådal,0,45,48,-50,52,-56,57,48,57,105,0,Tambarskjelvar IL,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Ungdom Kvinner 71kg,Sigrid Johanne Røvik,0,48,51,53,56,-59,59,53,59,112,0,Hitra VK,Ungdom Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 71kg,Alexandra Sandsgård Schirru,0,53,56,-62,68,72,75,56,75,131,0,Haugesund VK,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,female - Junior Kvinner 71kg,Anna Johansen,0,35,37,39,-50,50,54,39,54,93,0,Nidelv IL,Junior Kvinner,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 81kg,Aksel Lykkebø Svorstøl,0,91,94,-96,119,124,-127,94,124,218,0,Tambarskjelvar IL,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 81kg,Ruben Vikhals Bjerkan,0,80,85,90,105,112,115,90,115,205,0,Nidelv IL,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 81kg,Brede Tengel Lesto,0,80,-83,83,103,107,-110,83,107,190,0,Tambarskjelvar IL,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 81kg,Sondre Elias Fredriksen,0,87,90,-93,106,-111,-111,90,106,196,0,Nidelv IL,Ungdom Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 81kg,Rene A. Rand Djupå,0,88,91,93,-107,107,111,93,111,204,0,Hitra VK,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 81kg,Emil Martin Harcourt,0,94,97,-99,115,120,-122,97,120,217,0,Tønsberg-Kam.,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 81kg,Lyder Slagstad Aamot,0,68,71,-73,86,-90,91,71,91,162,0,Tambarskjelvar IL,Ungdom Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 96kg,Nikolai K. Aadland,0,109,113,116,138,143,147,116,147,263,0,AK Bjørgvin,Ungdom Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 96kg,Adrian Rosmæl Skauge,0,102,107,110,115,120,125,110,125,235,0,Nidelv IL,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 96kg,Jakub Karol Kudyba,0,93,97,-100,-123,123,-130,97,123,220,0,Tambarskjelvar IL,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 89kg,Andreas Kvamsås Savland,0,82,85,-89,-92,92,-96,85,92,177,0,Tambarskjelvar IL,Ungdom Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 89kg,Teo Martinus Mork-Tøvik,0,115,119,123,144,148,152,123,152,275,0,Hitra VK,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Junior Menn 89kg,Kristian Ege,0,91,95,97,-110,110,115,97,115,212,0,Vigrestad IK,Junior Menn,Ranheimshallen
+Nidelv IL Norgesmesterskap Junior,2025-04-26,male - Ungdom Menn 89kg,Olai Slagstad Aamot,0,85,89,93,115,120,125,93,125,218,0,Tambarskjelvar IL,Ungdom Menn,Ranheimshallen

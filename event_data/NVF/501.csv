@@ -1,7 +1,22 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Senior Menn,Adrian Henneli,81,115,120,-125,143,-147,-150,120,143,263
-AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Veteran Menn over 45,Børge Aadland,109,101,104,106,140,147,-151,106,147,253
-AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Veteran Menn over 35,Patricio Yanez,89,86,89,91,115,-119,119,91,119,210
-AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Senior Menn,Sigurd Kristoffer Notøy,81,75,80,85,90,95,100,85,100,185
-AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Veteran Menn over 45,Sigurd Vedøy,102,70,75,78,90,-95,95,78,95,173
-AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Senior Menn,Sindre K. Nesheim,109,110,115,120,142,148,153,120,153,273
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Veteran Menn over 45 109kg,Børge Aadland,0,101,104,106,140,147,-151,106,147,253,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Veteran Menn over 35 89kg,Patricio Yanez,0,86,89,91,115,-119,119,91,119,210,0,AK Bjørgvin,Veteran Menn over 35,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Veteran Menn over 45 102kg,Sigurd Vedøy,0,70,75,78,90,-95,95,78,95,173,0,Bryggen AK,Veteran Menn over 45,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Senior Menn 109kg,Sindre K. Nesheim,0,110,115,120,142,148,153,120,153,273,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Senior Menn 81kg,Adrian Henneli,0,115,120,-125,143,-147,-150,120,143,263,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Senior Menn 81kg,Sigurd Kristoffer Notøy,0,75,80,85,90,95,100,85,100,185,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Junior Kvinner 76kg,Malin Amundsen,0,62,65,68,80,84,86,68,86,154,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Junior Kvinner 71kg,Mathilde Loy Enger,0,55,59,62,68,71,75,62,75,137,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,98,-102,102,123,-130,-131,102,123,225,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Ungdom Kvinner 71kg,Edle Eik Litland,0,68,72,-76,-90,94,-101,72,94,166,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,male - Ungdom Menn 73kg,Lukas Haukefær,0,37,40,-42,45,48,52,40,52,92,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Ungdom Kvinner 40kg,Oline Mella,0,11,13,-15,13,-16,16,13,16,29,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Ungdom Kvinner 59kg,Sandra Viktoria N. Amundsen,0,56,58,60,66,69,71,60,71,131,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Senior Kvinner 71kg,Caroline Røsbø,0,62,-64,-66,82,84,-86,62,84,146,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Senior Kvinner 71kg,Ida Johannessen,0,42,45,48,-63,63,66,48,66,114,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Veteran Kvinner over 40 81kg,Ingeborg Endresen,0,62,66,-70,75,79,-83,66,79,145,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Senior Kvinner 76kg,Kaia Arnøy Høyheim,0,53,57,-60,73,-76,-79,57,73,130,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Senior Kvinner 76kg,Lilly Småland,0,62,-65,-65,82,85,-88,62,85,147,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Senior Kvinner 81kg,Maren Grøndahl,0,66,-69,-70,83,85,-87,66,85,151,0,Bryggen AK,Senior Kvinner,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Veteran Kvinner over 55 76kg,Margit Skjervheim,0,45,48,50,56,-59,59,50,59,109,0,AK Bjørgvin,Veteran Kvinner over 55,Bergenshallen
+AK Bjørgvin Nasjonalt stevne,2023-12-28,female - Veteran Kvinner over 45 71kg,Siren Loy,0,52,55,59,65,68,70,59,70,129,0,AK Bjørgvin,Veteran Kvinner over 45,Bergenshallen

@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Mjøsa FFAK Seriestevne,2025-02-27,female - Veteran Kvinner over 35,Veronicha Johnsen,71,33,-35,-35,43,46,-50,33,46,79
-Mjøsa FFAK Seriestevne,2025-02-27,male - Ungdom Menn,Oliver Kjeldsberg,81,72,77,-81,97,-101,102,77,102,179
-Mjøsa FFAK Seriestevne,2025-02-27,male - Veteran Menn over 35,Dag Aleksander Klethagen,89,70,75,80,95,102,107,80,107,187
-Mjøsa FFAK Seriestevne,2025-02-27,male - Veteran Menn over 50,Stein Tore Flatøy,89,45,50,-57,60,65,70,50,70,120
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Mjøsa FFAK Seriestevne,2025-02-27,female - Veteran Kvinner over 35 71kg,Veronicha Johnsen,0,33,-35,-35,43,46,-50,33,46,79,0,Mjøsa FFAK,Veteran Kvinner over 35,"Crossfit Mjøsa, Gjøvik"
+Mjøsa FFAK Seriestevne,2025-02-27,male - Veteran Menn over 35 89kg,Dag Aleksander Klethagen,0,70,75,80,95,102,107,80,107,187,0,Mjøsa FFAK,Veteran Menn over 35,"Crossfit Mjøsa, Gjøvik"
+Mjøsa FFAK Seriestevne,2025-02-27,male - Veteran Menn over 50 89kg,Stein Tore Flatøy,0,45,50,-57,60,65,70,50,70,120,0,Mjøsa FFAK,Veteran Menn over 50,"Crossfit Mjøsa, Gjøvik"
+Mjøsa FFAK Seriestevne,2025-02-27,male - Ungdom Menn 81kg,Oliver Kjeldsberg,0,72,77,-81,97,-101,102,77,102,179,0,Mjøsa FFAK,Ungdom Menn,"Crossfit Mjøsa, Gjøvik"

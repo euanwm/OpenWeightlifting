@@ -1,0 +1,71 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JSM 2020 Landskrona,2020-09-26,male -55kg,Lukas SVENSSON,53.5,60.0,63.0,65.0,78.0,81.0,-83.0,65.0,81.0,146.0,15,Jönköpings AK
+JSM 2020 Landskrona,2020-09-26,male -55kg,Isac BACKMAN,52.0,63.0,65.0,-67.0,-80.0,-80.0,80.0,65.0,80.0,145.0,17,Borlänge AK
+JSM 2020 Landskrona,2020-09-26,male -55kg,Melker LUNDIN,54.6,58.0,60.0,62.0,75.0,78.0,80.0,62.0,80.0,142.0,15,Spårvägens TLK
+JSM 2020 Landskrona,2020-09-26,male -55kg,Simon LANG,54.0,55.0,59.0,61.0,75.0,78.0,-80.0,61.0,78.0,139.0,13,HAK Greppet
+JSM 2020 Landskrona,2020-09-26,male -55kg,Milo ENGZELL,53.2,55.0,-58.0,58.0,65.0,70.0,75.0,58.0,75.0,133.0,14,Sandvikens AK
+JSM 2020 Landskrona,2020-09-26,male -55kg,Viggo BJÖRK,51.3,50.0,53.0,55.0,63.0,67.0,70.0,55.0,70.0,125.0,15,Mossebergs AK
+JSM 2020 Landskrona,2020-09-26,male -55kg,Malte SANDBERG,50.0,43.0,46.0,-48.0,54.0,57.0,60.0,46.0,60.0,106.0,13,HAK Greppet
+JSM 2020 Landskrona,2020-09-26,male -55kg,Charlie PALMÉR,51.9,37.0,40.0,-42.0,-47.0,47.0,-50.0,40.0,47.0,87.0,13,Klippans KK
+JSM 2020 Landskrona,2020-09-26,male -55kg,Linus LEANDERSSON,53.3,34.0,-36.0,36.0,42.0,44.0,-47.0,36.0,44.0,80.0,13,Klippans KK
+JSM 2020 Landskrona,2020-09-26,male -55kg,Amadeus SIVIUS,41.3,-30.0,32.0,34.0,38.0,41.0,43.0,34.0,43.0,77.0,12,Klippans KK
+JSM 2020 Landskrona,2020-09-26,male -61kg,Andy TOHA,58.4,81.0,85.0,86.0,105.0,107.0,112.0,86.0,112.0,198.0,19,Jönköpings AK
+JSM 2020 Landskrona,2020-09-26,male -61kg,Benny JIANG,60.8,-80.0,80.0,85.0,100.0,106.0,-111.0,85.0,106.0,191.0,17,Fyshuset klubb Gefle
+JSM 2020 Landskrona,2020-09-26,male -61kg,Andy CHRIS BASUKO,59.3,-39.0,42.0,44.0,65.0,-67.0,-67.0,44.0,65.0,109.0,14,Falköpings AIK
+JSM 2020 Landskrona,2020-09-26,male -67kg,Kevin KURULA,64.0,85.0,90.0,-96.0,95.0,-100.0,-103.0,90.0,95.0,185.0,17,Allmänna SK
+JSM 2020 Landskrona,2020-09-26,male -67kg,August QVIST,63.7,75.0,79.0,-82.0,99.0,-104.0,106.0,79.0,106.0,185.0,15,Bergsjö AK
+JSM 2020 Landskrona,2020-09-26,male -67kg,Linus PERSSON,67.0,76.0,80.0,-83.0,98.0,-102.0,103.0,80.0,103.0,183.0,15,Sörby BoIS
+JSM 2020 Landskrona,2020-09-26,male -67kg,Noa FRANZÉN,65.6,65.0,69.0,72.0,-97.0,97.0,-103.0,72.0,97.0,169.0,17,Jönköpings AK
+JSM 2020 Landskrona,2020-09-26,male -73kg,Fabian CABRÉ,72.0,93.0,97.0,99.0,118.0,122.0,125.0,99.0,125.0,224.0,19,Spårvägens TLK
+JSM 2020 Landskrona,2020-09-26,male -73kg,Joel HÅKANSSON,73.0,-94.0,94.0,98.0,115.0,120.0,124.0,98.0,124.0,222.0,17,HAK Greppet
+JSM 2020 Landskrona,2020-09-26,male -73kg,Armin BAYMANI,69.6,88.0,92.0,95.0,103.0,108.0,112.0,95.0,112.0,207.0,20,Sundbybergs TK
+JSM 2020 Landskrona,2020-09-26,male -73kg,Ayob HUSEIN,72.4,75.0,-80.0,80.0,95.0,100.0,-105.0,80.0,100.0,180.0,18,Allmänna SK
+JSM 2020 Landskrona,2020-09-26,male -73kg,Mark VILLAROSA,73.0,-90.0,90.0,-94.0,-110.0,-110.0,-113.0,90.0,0.0,0.0,20,HAK Greppet
+JSM 2020 Landskrona,2020-09-26,male -81kg,Adrian ÖSTER,80.5,100.0,-105.0,105.0,125.0,-130.0,130.0,105.0,130.0,235.0,20,HAK Greppet
+JSM 2020 Landskrona,2020-09-26,male -81kg,Eric SVENSSON,78.6,90.0,95.0,-100.0,105.0,110.0,115.0,95.0,115.0,210.0,16,Trelleborgs ABK
+JSM 2020 Landskrona,2020-09-26,male -81kg,Donny DAHLMAN,77.8,80.0,85.0,-90.0,103.0,107.0,-111.0,85.0,107.0,192.0,18,Fyshuset klubb Gefle
+JSM 2020 Landskrona,2020-09-26,male -81kg,Mohammad MUSAVI,79.0,82.0,86.0,-90.0,102.0,-107.0,-108.0,86.0,102.0,188.0,15,Jönköpings AK
+JSM 2020 Landskrona,2020-09-26,male -89kg,Joen VIKINGSSON SJÖBLOM,87.6,117.0,121.0,123.0,145.0,150.0,-155.0,123.0,150.0,273.0,17,C4 KS
+JSM 2020 Landskrona,2020-09-26,male -89kg,Alvin BROMAN,83.3,118.0,-122.0,122.0,140.0,146.0,-151.0,122.0,146.0,268.0,17,Landskrona AK
+JSM 2020 Landskrona,2020-09-26,male -89kg,Lage VIKLUND,82.6,65.0,69.0,72.0,80.0,85.0,88.0,72.0,88.0,160.0,17,Spårvägens TLK
+JSM 2020 Landskrona,2020-09-26,male -96kg,Jesper WESTIN,94.5,96.0,101.0,105.0,125.0,130.0,-135.0,105.0,130.0,235.0,18,Enångers AK
+JSM 2020 Landskrona,2020-09-26,male -96kg,Kevin ZEMANN,93.1,100.0,104.0,-107.0,124.0,129.0,-133.0,104.0,129.0,233.0,17,HAK Greppet
+JSM 2020 Landskrona,2020-09-26,male -96kg,Ivar MOISANDER,92.5,92.0,96.0,100.0,115.0,120.0,-126.0,100.0,120.0,220.0,20,AK Nilas
+JSM 2020 Landskrona,2020-09-26,male -96kg,Felix ENGSTRÖM WALLMAN,93.0,75.0,-78.0,80.0,93.0,-96.0,-100.0,80.0,93.0,173.0,14,Borlänge AK
+JSM 2020 Landskrona,2020-09-26,male -96kg,Pelle ANDERSSON,95.7,85.0,-90.0,90.0,-120.0,-120.0,-120.0,90.0,0.0,0.0,20,Skara AK
+JSM 2020 Landskrona,2020-09-26,male -102kg,Sokrates GRIGORIADIS,101.0,107.0,112.0,-117.0,121.0,127.0,-0.0,112.0,127.0,239.0,20,Fyshuset klubb Gefle
+JSM 2020 Landskrona,2020-09-26,male -102kg,David FORCADO,100.8,95.0,100.0,-103.0,-120.0,120.0,125.0,100.0,125.0,225.0,19,Allmänna SK
+JSM 2020 Landskrona,2020-09-26,male -102kg,Theodore LÖÖV VON HAGE,101.2,115.0,-122.0,-122.0,0.0,-0.0,-0.0,115.0,0.0,0.0,17,Sundbybergs TK
+JSM 2020 Landskrona,2020-09-26,male -109kg,Jonathan BERGKVIST,107.0,135.0,-140.0,-140.0,-170.0,-170.0,170.0,135.0,170.0,305.0,20,Allmänna SK
+JSM 2020 Landskrona,2020-09-26,male +109kg,Pontus BERGVALL,115.5,-100.0,-100.0,100.0,125.0,130.0,135.0,100.0,135.0,235.0,20,Norrköpings AK
+JSM 2020 Landskrona,2020-09-26,female -45kg,Elina TILJANDER,39.4,21.0,22.0,-23.0,23.0,25.0,-27.0,22.0,25.0,47.0,13,Klippans KK
+JSM 2020 Landskrona,2020-09-26,female -55kg,Maja JÖNSSON,54.1,54.0,56.0,-58.0,69.0,-74.0,-74.0,56.0,69.0,125.0,17,Ronneby AK
+JSM 2020 Landskrona,2020-09-26,female -55kg,Emely PERSSON,49.2,45.0,47.0,-50.0,55.0,57.0,-59.0,47.0,57.0,104.0,14,Borlänge AK
+JSM 2020 Landskrona,2020-09-26,female -55kg,Elsa EICHHOLZER,52.0,33.0,35.0,37.0,43.0,-45.0,45.0,37.0,45.0,82.0,11,HAK Greppet
+JSM 2020 Landskrona,2020-09-26,female -55kg,Elisa DONNERHAG,49.4,34.0,36.0,-38.0,40.0,42.0,44.0,36.0,44.0,80.0,13,Landskrona AK
+JSM 2020 Landskrona,2020-09-26,female -59kg,Tilde MUHRMAN,57.7,62.0,-65.0,-66.0,82.0,85.0,88.0,62.0,88.0,150.0,16,Falu AK
+JSM 2020 Landskrona,2020-09-26,female -59kg,Ida WALLIN,58.5,57.0,61.0,-64.0,78.0,82.0,-86.0,61.0,82.0,143.0,16,Mossebergs AK
+JSM 2020 Landskrona,2020-09-26,female -59kg,Nellie VIKSTRÖM,57.0,52.0,55.0,-58.0,69.0,72.0,75.0,55.0,75.0,130.0,13,Falu AK
+JSM 2020 Landskrona,2020-09-26,female -59kg,Ebba LINDGREN,58.1,56.0,59.0,-62.0,68.0,70.0,-72.0,59.0,70.0,129.0,16,Borlänge AK
+JSM 2020 Landskrona,2020-09-26,female -59kg,Tuva DEVAD,58.2,53.0,56.0,59.0,63.0,68.0,-71.0,59.0,68.0,127.0,16,Allmänna SK
+JSM 2020 Landskrona,2020-09-26,female -59kg,Ida EDVARDSSON,55.8,53.0,55.0,57.0,63.0,65.0,68.0,57.0,68.0,125.0,17,United Fighters IF
+JSM 2020 Landskrona,2020-09-26,female -59kg,Fanny KÖHLER,57.0,53.0,55.0,-57.0,61.0,63.0,64.0,55.0,64.0,119.0,14,Falköpings AIK
+JSM 2020 Landskrona,2020-09-26,female -59kg,Amanda TORNEMARK,57.2,-59.0,59.0,-61.0,-70.0,-70.0,-70.0,59.0,0.0,0.0,19,C4 KS
+JSM 2020 Landskrona,2020-09-26,female -64kg,Wilma ANTFOLK,63.6,72.0,75.0,77.0,95.0,100.0,-102.0,77.0,100.0,177.0,19,AK Nilas
+JSM 2020 Landskrona,2020-09-26,female -64kg,Alisa ROTHSTEIN,62.7,-71.0,71.0,-74.0,-90.0,90.0,-0.0,71.0,90.0,161.0,17,Halmstad TSK
+JSM 2020 Landskrona,2020-09-26,female -64kg,Jennifer ANDERSSON,62.1,65.0,68.0,70.0,83.0,-86.0,86.0,70.0,86.0,156.0,19,AK Nilas
+JSM 2020 Landskrona,2020-09-26,female -64kg,Lina BACKLUND,62.8,65.0,68.0,71.0,-83.0,-84.0,84.0,71.0,84.0,155.0,18,Nordic AK
+JSM 2020 Landskrona,2020-09-26,female -64kg,Filippa STRANDBERG,62.8,55.0,59.0,-62.0,72.0,77.0,-81.0,59.0,77.0,136.0,18,Klippans KK
+JSM 2020 Landskrona,2020-09-26,female -64kg,Ida MELIN SJÖ,62.6,55.0,-59.0,59.0,68.0,72.0,-76.0,59.0,72.0,131.0,15,Jönköpings AK
+JSM 2020 Landskrona,2020-09-26,female -64kg,Wilma PERSSON,61.0,37.0,39.0,41.0,45.0,-48.0,48.0,41.0,48.0,89.0,15,HAK Greppet
+JSM 2020 Landskrona,2020-09-26,female -71kg,Moa ÖGREN,68.6,70.0,74.0,-76.0,88.0,93.0,96.0,74.0,96.0,170.0,20,IFK Umeå
+JSM 2020 Landskrona,2020-09-26,female -71kg,Nora BASIL,70.2,62.0,-67.0,-67.0,70.0,75.0,-80.0,62.0,75.0,137.0,16,Allmänna SK
+JSM 2020 Landskrona,2020-09-26,female -71kg,Emilia HÄGG,66.0,55.0,-58.0,58.0,66.0,-68.0,-68.0,58.0,66.0,124.0,15,Borlänge AK
+JSM 2020 Landskrona,2020-09-26,female -71kg,Klara WESTBERG,69.5,48.0,51.0,-54.0,-65.0,-66.0,66.0,51.0,66.0,117.0,19,Skara AK
+JSM 2020 Landskrona,2020-09-26,female -76kg,Hillevi CARLSSON,72.7,72.0,-74.0,74.0,95.0,-100.0,100.0,74.0,100.0,174.0,18,AK Nilas
+JSM 2020 Landskrona,2020-09-26,female -76kg,Nicol ERICSSON,74.3,-75.0,75.0,78.0,90.0,94.0,-98.0,78.0,94.0,172.0,17,Gripen Barbell Club
+JSM 2020 Landskrona,2020-09-26,female -81kg,Tyra HOLST,80.6,72.0,75.0,78.0,90.0,95.0,100.0,78.0,100.0,178.0,19,Norrköpings AK
+JSM 2020 Landskrona,2020-09-26,female -81kg,Sara ALMROTH,77.2,57.0,61.0,-65.0,65.0,70.0,74.0,61.0,74.0,135.0,18,Sörby BoIS
+JSM 2020 Landskrona,2020-09-26,female -87kg,Eleonora SJÖGREN,81.7,33.0,35.0,38.0,40.0,43.0,46.0,38.0,46.0,84.0,14,Landskrona AK
+JSM 2020 Landskrona,2020-09-26,female -87kg,Minna HELOAHO,81.9,-58.0,-61.0,-61.0,68.0,-70.0,70.0,0.0,70.0,0.0,15,Borlänge AK
+JSM 2020 Landskrona,2020-09-26,female -87kg,Thea BERG,85.7,-57.0,-57.0,-57.0,77.0,81.0,85.0,0.0,85.0,0.0,18,Allmänna SK

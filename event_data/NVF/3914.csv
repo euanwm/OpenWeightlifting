@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Breimsbygda IL Seriestevne,2025-04-04,male - Ungdom Menn,Jardar Øvrebø-Feldt,55,30,33,-35,35,38,-40,33,38,71
-Breimsbygda IL Seriestevne,2025-04-04,male - Junior Menn,Gaute Lerpold Hauge,73,-60,60,65,80,85,87,65,87,152
-Breimsbygda IL Seriestevne,2025-04-04,male - Senior Menn,Mathias Dale,109,80,85,90,105,110,-116,90,110,200
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Breimsbygda IL Seriestevne,2025-04-04,male - Junior Menn 73kg,Gaute Lerpold Hauge,0,-60,60,65,80,85,87,65,87,152,0,Breimsbygda IL,Junior Menn,Byrkjelo
+Breimsbygda IL Seriestevne,2025-04-04,male - Senior Menn 109kg,Mathias Dale,0,80,85,90,105,110,-116,90,110,200,0,Breimsbygda IL,Senior Menn,Byrkjelo
+Breimsbygda IL Seriestevne,2025-04-04,male - Ungdom Menn 55kg,Jardar Øvrebø-Feldt,0,30,33,-35,35,38,-40,33,38,71,0,Breimsbygda IL,Ungdom Menn,Byrkjelo

@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+"""Sweden-Cup""",1984-03-10,male 75 kg,Haraldur Óskar Ólafsson,75.0,125.0,0.0,0.0,162.5,0.0,0.0,125.0,162.5,287.5,22,LFA,U23
+"""Sweden-Cup""",1984-03-10,male 100 kg,Garðar Gíslason,100.0,150.0,0.0,0.0,180.0,0.0,0.0,150.0,180.0,330.0,21,LFA,U23
+"""Sweden-Cup""",1984-03-10,male 100 kg,Gylfi Gíslason,100.0,140.0,0.0,0.0,180.0,0.0,0.0,140.0,180.0,320.0,21,LFA,U23

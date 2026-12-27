@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters MM-kilpailut,2018-08-18,male 56,Nuutinen Kalervo,55.73,50.0,0,0,62.0,0,0,50.0,62.0,112.0,62,KuKisa,MM
+Masters MM-kilpailut,2018-08-18,male 62,Korpelainen Urpo,61.76,60.0,0,0,70.0,0,0,60.0,70.0,130.0,64,JoPuPo,MM
+Masters MM-kilpailut,2018-08-18,male 77,Tarkiainen Kari,76.19,71.0,0,0,81.0,0,0,71.0,81.0,152.0,67,KelVi,MM
+Masters MM-kilpailut,2018-08-18,male 77,Koivunen Timo,74.23,64.0,0,0,81.0,0,0,64.0,81.0,145.0,71,KelVi,MM
+Masters MM-kilpailut,2018-08-18,male 85,Niemelä Heikki,81.9,58.0,0,0,75.0,0,0,58.0,75.0,133.0,71,LoVe,MM

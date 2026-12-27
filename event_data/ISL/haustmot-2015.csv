@@ -1,0 +1,42 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Haustmót,2015-09-19,female 48 kg,Birna Dís Ólafsdóttir,46.25,45.0,-50.0,50.0,60.0,63.0,65.0,50.0,65.0,115.0,23,LFH,U23
+Haustmót,2015-09-19,female 58 kg,Jakobína Jónsdóttir,56.65,65.0,68.0,-71.0,80.0,82.0,-84.0,68.0,82.0,150.0,30,LFR,S
+Haustmót,2015-09-19,female 58 kg,Katrín Guðmunds Sigrúnardóttir,57.6,20.0,-22.0,-25.0,20.0,22.0,25.0,20.0,25.0,45.0,17,ARM,U17
+Haustmót,2015-09-19,female 63 kg,Hjördís Ósk Óskarsdóttir,63.0,67.0,73.0,-76.0,96.0,100.0,-102.0,73.0,100.0,173.0,31,FH,S
+Haustmót,2015-09-19,female 63 kg,Anna Hulda Ólafsdóttir,62.75,70.0,-75.0,76.0,85.0,90.0,-95.0,76.0,90.0,166.0,30,LFR,S
+Haustmót,2015-09-19,female 63 kg,Sandra Hrönn Arnardóttir,62.7,55.0,60.0,-65.0,73.0,78.0,-83.0,60.0,78.0,138.0,21,ARM,U23
+Haustmót,2015-09-19,female 63 kg,Birna Blöndal Sveinsdóttir,61.15,62.0,65.0,-68.0,-80.0,-80.0,-80.0,65.0,0.0,0.0,28,KFA,S
+Haustmót,2015-09-19,female 69 kg,Aníta Líf Aradóttir,67.35,65.0,68.0,-72.0,85.0,90.0,95.0,68.0,95.0,163.0,27,LFR,S
+Haustmót,2015-09-19,female 69 kg,Sólveig Sigurðardóttir,65.1,65.0,70.0,-72.0,-85.0,85.0,-88.0,70.0,85.0,155.0,20,LFG,U20
+Haustmót,2015-09-19,female 69 kg,Viktoría Rós Guðmundsdóttir,65.1,50.0,55.0,60.0,65.0,70.0,75.0,60.0,75.0,135.0,24,LFH,S
+Haustmót,2015-09-19,female 69 kg,Birna Almarsdóttir,64.3,50.0,55.0,-60.0,62.0,66.0,70.0,55.0,70.0,125.0,22,HEN,U23
+Haustmót,2015-09-19,female 69 kg,María Rún Þorsteinsdóttir,65.45,52.0,56.0,-60.0,62.0,65.0,-70.0,56.0,65.0,121.0,30,HEN,S
+Haustmót,2015-09-19,female 69 kg,Una Mist Óðinsdóttir,63.4,32.0,-38.0,-38.0,40.0,45.0,47.0,32.0,47.0,79.0,14,LFR,U15
+Haustmót,2015-09-19,female 69 kg,Lára Kristín Friðriksdóttir,64.3,28.0,32.0,34.0,34.0,-41.0,-41.0,34.0,34.0,68.0,14,LFK,U15
+Haustmót,2015-09-19,female 69 kg,Hrafnhildur Vala Friðriksdóttir,67.35,20.0,25.0,-28.0,30.0,35.0,40.0,25.0,40.0,65.0,19,ARM,U20
+Haustmót,2015-09-19,female 69 kg,Sirra Sigrún Sigurðardóttir,65.15,-20.0,-20.0,-20.0,0.0,0.0,0.0,0.0,0.0,0.0,38,ARM,M35
+Haustmót,2015-09-19,female 75 kg,Álfrún Ýr Björnsdóttir,70.75,63.0,-66.0,-66.0,-78.0,82.0,85.0,63.0,85.0,148.0,22,LFH,U23
+Haustmót,2015-09-19,female 75+ kg,Freydís María Friðriksdóttir,75.2,28.0,-32.0,32.0,35.0,42.0,45.0,32.0,45.0,77.0,17,LFK,U17
+Haustmót,2015-09-19,female 75+ kg,Anna Dröfn Óladóttir,80.5,25.0,30.0,-32.0,30.0,35.0,41.0,30.0,41.0,71.0,17,ARM,U17
+Haustmót,2015-09-19,male 69 kg,Einar Ingi Jónsson,67.3,95.0,100.0,103.0,122.0,128.0,-131.0,103.0,128.0,231.0,19,LFR,U20
+Haustmót,2015-09-19,male 69 kg,Jökull Máni Þrastarson,66.2,55.0,60.0,65.0,60.0,70.0,75.0,65.0,75.0,140.0,17,ARM,U17
+Haustmót,2015-09-19,male 77 kg,Guðmundur Steinn Gíslason Kjeld,71.1,95.0,-101.0,102.0,116.0,121.0,-126.0,102.0,121.0,223.0,20,LFR,U20
+Haustmót,2015-09-19,male 77 kg,Árni Rúnar Baldursson,72.0,85.0,90.0,95.0,110.0,115.0,120.0,95.0,120.0,215.0,20,HEN,U20
+Haustmót,2015-09-19,male 77 kg,Jón Þórarinn Úlfsson,75.4,80.0,-85.0,85.0,-105.0,105.0,111.0,85.0,111.0,196.0,22,STJ,U23
+Haustmót,2015-09-19,male 77 kg,Daníel Askur Ingólfsson,75.6,75.0,80.0,85.0,95.0,100.0,105.0,85.0,105.0,190.0,18,LFH,U20
+Haustmót,2015-09-19,male 77 kg,Örn Freyr Jóhannsson,74.6,-80.0,80.0,-87.0,100.0,-105.0,-107.0,80.0,100.0,180.0,21,LFR,U23
+Haustmót,2015-09-19,male 77 kg,Viktor Kári Bukasa,73.05,-40.0,-40.0,-40.0,60.0,65.0,-67.0,0.0,65.0,0.0,14,LFK,U15
+Haustmót,2015-09-19,male 85 kg,Stefán Ernir Rossen,79.45,-95.0,100.0,-103.0,120.0,125.0,-130.0,100.0,125.0,225.0,21,FH,U23
+Haustmót,2015-09-19,male 85 kg,Daníel Ómar Guðmundsson,79.45,-90.0,90.0,95.0,115.0,120.0,-122.0,95.0,120.0,215.0,22,LFR,U23
+Haustmót,2015-09-19,male 85 kg,Orri Bergmann Valtýsson,81.3,80.0,87.0,93.0,100.0,-110.0,114.0,93.0,114.0,207.0,19,LFH,U20
+Haustmót,2015-09-19,male 85 kg,Birkir Örn Jónsson,81.8,90.0,-95.0,-97.0,110.0,117.0,-125.0,90.0,117.0,207.0,20,KFA,U20
+Haustmót,2015-09-19,male 85 kg,Arnór Gauti Haraldsson,77.7,85.0,-90.0,92.0,100.0,107.0,113.0,92.0,113.0,205.0,17,LFH,U17
+Haustmót,2015-09-19,male 85 kg,Steinar Grettisson,85.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,27,ARM,S
+Haustmót,2015-09-19,male 94 kg,Árni Freyr Bjarnason,91.05,107.0,-112.0,112.0,133.0,138.0,143.0,112.0,143.0,255.0,27,ARM,S
+Haustmót,2015-09-19,male 94 kg,Goði Ómarsson,92.9,95.0,102.0,-106.0,130.0,137.0,143.0,102.0,143.0,245.0,24,LFG,S
+Haustmót,2015-09-19,male 94 kg,Jón Elí Rúnarsson,93.0,100.0,-110.0,110.0,-130.0,-130.0,135.0,110.0,135.0,245.0,20,LFR,U20
+Haustmót,2015-09-19,male 94 kg,Gunnar Gylfason,93.2,101.0,-105.0,107.0,116.0,-126.0,-130.0,107.0,116.0,223.0,26,STJ,S
+Haustmót,2015-09-19,male 94 kg,Einar Alexander K. Haraldsson,85.2,90.0,-95.0,-97.0,-110.0,115.0,120.0,90.0,120.0,210.0,21,HEN,U23
+Haustmót,2015-09-19,male 105 kg,Bjarmi Hreinsson,96.05,115.0,-122.0,-122.0,145.0,-153.0,-156.0,115.0,145.0,260.0,23,LFR,U23
+Haustmót,2015-09-19,male 105 kg,Jan Hinrik Hansen,96.1,90.0,95.0,100.0,115.0,-120.0,121.0,100.0,121.0,221.0,20,HEN,U20
+Haustmót,2015-09-19,male 105 kg,Kristján Óðinn Unnarsson,96.1,80.0,-83.0,-83.0,107.0,110.0,-112.0,80.0,110.0,190.0,28,HEN,S

@@ -1,0 +1,46 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 56kg,Vegar Farsund,0,52.5,0,0,62.5,0,0,52.5,62.5,115.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 56kg,Torstein Olsen,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,AK Bjørgvin,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 56kg,Torstein N. Mellingen,0,32.5,0,0,42.5,0,0,32.5,42.5,75.0,0,AK Bjørgvin,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 56kg,Edvin L. Jæger-Hansen,0,57.5,0,0,75.0,0,0,57.5,75.0,132.5,0,Haugesund VK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 56kg,Espen Solberg,0,27.5,0,0,37.5,0,0,27.5,37.5,65.0,0,Førde IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 56kg,Magnus Kallekleiv,0,22.5,0,0,32.5,0,0,22.5,32.5,55.0,0,Tysvær VK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 56kg,Kenneth Vold,0,60.0,0,0,72.5,0,0,60.0,72.5,132.5,0,Vigrestad IK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 62kg,Ove Hordnes,0,52.5,0,0,62.5,0,0,52.5,62.5,115.0,0,AK Bjørgvin,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 62kg,Jarleif Amdal,0,72.5,0,0,92.5,0,0,72.5,92.5,165.0,0,Vigrestad IK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 62kg,Roy Kenneth Salte,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,Vigrestad IK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 69kg,Daniel Fonnes,0,77.5,0,0,100.0,0,0,77.5,100.0,177.5,0,AK Bjørgvin,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 69kg,Andre Grepstad,0,25.0,0,0,35.0,0,0,25.0,35.0,60.0,0,Førde IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 69kg,Anders Farsund,0,35.0,0,0,47.5,0,0,35.0,47.5,82.5,0,Førde IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 69kg,Ben Arve Hopland,0,27.5,0,0,42.5,0,0,27.5,42.5,70.0,0,Tysvær VK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,female - Ungdom Kvinner 48kg,Camilla Carlsen,0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,female - Ungdom Kvinner 58kg,Ragnhild Sørensen,0,27.5,0,0,37.5,0,0,27.5,37.5,65.0,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,female - Ungdom Kvinner 69kg,Cecilie Sørensen,0,32.5,0,0,40.0,0,0,32.5,40.0,72.5,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,female - Ungdom Kvinner +69kg,Margrethe Schønhardt,0,27.5,0,0,40.0,0,0,27.5,40.0,67.5,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,female - Junior Kvinner 53kg,Veronica Sørensen,0,47.5,0,0,55.0,0,0,47.5,55.0,102.5,0,AK Bjørgvin,Junior Kvinner,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,female - Junior Kvinner 63kg,Beate Henriksen,0,32.5,0,0,50.0,0,0,32.5,50.0,82.5,0,AK Bjørgvin,Junior Kvinner,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 45kg,Andreas Reiakvam,0,40.0,0,0,52.5,0,0,40.0,52.5,92.5,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 45kg,Stig Andre Pettersen,0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,0,Tysvær VK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 45kg,Vegar Farsund,0,22.5,0,0,27.5,0,0,22.5,27.5,50.0,0,Førde IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 50kg,Andreas Bjordal,0,25.0,0,0,40.0,0,0,25.0,40.0,65.0,0,Tysvær VK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 77kg,Sturle Hordnes,0,90.0,0,0,102.5,0,0,90.0,102.5,192.5,0,AK Bjørgvin,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 77kg,Kim Helge Moe,0,65.0,0,0,80.0,0,0,65.0,80.0,145.0,0,Vigrestad IK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 77kg,Svein Ove Fuglestad,0,42.5,0,0,50.0,0,0,42.5,50.0,92.5,0,Vigrestad IK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 77kg,Jardar Jacobsen,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Tysvær VK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 77kg,Per Gunnar Teigen,0,62.5,0,0,85.0,0,0,62.5,85.0,147.5,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 77kg,Ole Andre Teigen,0,55.0,0,0,60.0,0,0,55.0,60.0,115.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn 85kg,Tor André Bjørnsen,0,47.5,0,0,67.5,0,0,47.5,67.5,115.0,0,Tysvær VK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn +85kg,Bernt Inge Berg,0,60.0,0,0,77.5,0,0,60.0,77.5,137.5,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Ungdom Menn +85kg,Andreas Haugen,0,65.0,0,0,92.5,0,0,65.0,92.5,157.5,0,Haugesund VK,Ungdom Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Senior Menn 77kg,Ole Kristian Håvardsen,0,65.0,0,0,85.0,0,0,65.0,85.0,150.0,0,Tysvær VK,Senior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Senior Menn 85kg,Steinar Kvame,0,120.0,0,0,140.0,0,0,120.0,140.0,260.0,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Senior Menn 94kg,Ken Egil Hove,0,107.5,0,0,140.0,0,0,107.5,140.0,247.5,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Junior Menn 94kg,Thomas Solheim,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Senior Menn 105kg,Geir Grønnevik,0,145.0,0,0,170.0,0,0,145.0,170.0,315.0,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Senior Menn 105kg,Børge Aadland,0,127.5,0,0,180.0,0,0,127.5,180.0,307.5,0,Tysvær VK,Senior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Senior Menn +105kg,Ivar Nordtveit,0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,0,Tysvær VK,Senior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Senior Menn +105kg,Per Olav Dagsland,0,127.5,0,0,155.0,0,0,127.5,155.0,282.5,0,Haugesund VK,Senior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Senior Menn +105kg,Vidar Vassliås,0,125.0,0,0,150.0,0,0,125.0,150.0,275.0,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Veteran Menn M1 69kg,Tom Carlsen,0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,AK Bjørgvin,Veteran Menn M1,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Veteran Menn M1 77kg,Gunnar Reiakvam,0,90.0,0,0,112.5,0,0,90.0,112.5,202.5,0,Tambarskjelvar IL,Veteran Menn M1,Naustdal
+Tambarskjelvar IL Vestlandsmesterskapet,2002-01-19,male - Veteran Menn M1 77kg,Audun Rørvik,0,87.5,0,0,117.5,0,0,87.5,117.5,205.0,0,Tysvær VK,Veteran Menn M1,Naustdal

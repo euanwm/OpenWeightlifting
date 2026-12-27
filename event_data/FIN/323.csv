@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Riihimäen kansalliset,2014-08-23,female 69,Männistö Noora,65.8,52.0,0,0,66.0,0,0,52.0,66.0,118.0,27,RiKi,ks
+Riihimäen kansalliset,2014-08-23,female 75,Pärnä Kaisu,69.4,37.0,0,0,60.0,0,0,37.0,60.0,97.0,33,Bodonos,ks
+Riihimäen kansalliset,2014-08-23,male 69,Silvennoinen Tomi,68.5,71.0,0,0,90.0,0,0,71.0,90.0,161.0,36,RiKi,ks
+Riihimäen kansalliset,2014-08-23,male 105+,Laine Sami,114.4,105.0,0,0,133.0,0,0,105.0,133.0,238.0,23,RiKi,ks

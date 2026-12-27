@@ -1,0 +1,48 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Hammarlingpokalen,2018-12-08,male -55kg,Isac BACKMAN,45.1,45.0,47.0,49.0,55.0,58.0,-60.0,49.0,58.0,107.0,16,Borlänge AK
+Hammarlingpokalen,2018-12-08,male -55kg,Melker LUNDIN,45.8,43.0,45.0,48.0,53.0,56.0,58.0,48.0,58.0,106.0,13,Spårvägens TLK
+Hammarlingpokalen,2018-12-08,male -55kg,Malte FRIGGHE,53.5,40.0,44.0,47.0,50.0,53.0,55.0,47.0,55.0,102.0,12,Spårvägens TLK
+Hammarlingpokalen,2018-12-08,male -55kg,Viggo BJÖRK,41.9,35.0,40.0,45.0,48.0,53.0,-57.0,45.0,53.0,98.0,14,Mossebergs AK
+Hammarlingpokalen,2018-12-08,male -61kg,Liam MAGNUSSON,59.3,72.0,75.0,78.0,92.0,97.0,-100.0,78.0,97.0,175.0,17,Borlänge AK
+Hammarlingpokalen,2018-12-08,male -61kg,Kalle LINDHOLM,59.5,60.0,-63.0,63.0,73.0,76.0,79.0,63.0,79.0,142.0,18,Spårvägens TLK
+Hammarlingpokalen,2018-12-08,male -67kg,Melker SANDQVIST,66.9,60.0,63.0,-66.0,80.0,83.0,-87.0,63.0,83.0,146.0,15,Upsala TK
+Hammarlingpokalen,2018-12-08,male -73kg,Gabriel ABRAHAMSSON,70.4,105.0,-110.0,-116.0,-125.0,125.0,-128.0,105.0,125.0,230.0,20,Marks TK
+Hammarlingpokalen,2018-12-08,male -73kg,Fabian CABRÉ,68.1,85.0,90.0,94.0,111.0,116.0,120.0,94.0,120.0,214.0,17,Spårvägens TLK
+Hammarlingpokalen,2018-12-08,male -73kg,Andreas HÄRSTRÖM,72.2,81.0,-86.0,-86.0,105.0,110.0,112.0,81.0,112.0,193.0,27,Falköpings AIK
+Hammarlingpokalen,2018-12-08,male -81kg,Albin EKWALL,76.8,102.0,106.0,-109.0,131.0,135.0,-138.0,106.0,135.0,241.0,20,Bergsjö AK
+Hammarlingpokalen,2018-12-08,male -81kg,Viktor EWALD,80.0,80.0,-85.0,87.0,110.0,-115.0,115.0,87.0,115.0,202.0,27,Upsala TK
+Hammarlingpokalen,2018-12-08,male -81kg,Milad HADDAD,81.0,77.0,-82.0,82.0,97.0,101.0,105.0,82.0,105.0,187.0,18,Upsala TK
+Hammarlingpokalen,2018-12-08,male -81kg,Emil LINDSTRÖM,81.0,53.0,58.0,-63.0,0.0,-0.0,-0.0,58.0,0.0,0.0,13,Upsala TK
+Hammarlingpokalen,2018-12-08,male -81kg,Sebastian WESTERLUND,75.2,-88.0,-88.0,-88.0,106.0,111.0,-116.0,0.0,111.0,0.0,20,Spårvägens TLK
+Hammarlingpokalen,2018-12-08,male -89kg,Dan ENGLUND,83.9,107.0,-112.0,-113.0,146.0,-156.0,-156.0,107.0,146.0,253.0,20,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,male -89kg,Erik BLOMFJORD,86.8,90.0,95.0,-100.0,120.0,125.0,130.0,95.0,130.0,225.0,23,Jönköpings AK
+Hammarlingpokalen,2018-12-08,male -89kg,Elias BLOMQVIST,87.5,80.0,-84.0,88.0,100.0,104.0,-111.0,88.0,104.0,192.0,18,Upsala TK
+Hammarlingpokalen,2018-12-08,male -89kg,Petter LUNDGREN,85.8,60.0,65.0,70.0,90.0,-95.0,-95.0,70.0,90.0,160.0,21,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,male -96kg,Jan-philip PÅLSSON,94.6,120.0,-126.0,-126.0,-150.0,-150.0,150.0,120.0,150.0,270.0,25,Väsby AK
+Hammarlingpokalen,2018-12-08,male -96kg,Sokrates GRIGORIADIS,89.5,-110.0,110.0,-118.0,126.0,132.0,-136.0,110.0,132.0,242.0,18,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,male -96kg,Theodore LÖÖV VON HAGE,93.9,92.0,97.0,-99.0,108.0,114.0,-117.0,97.0,114.0,211.0,15,Spårvägens TLK
+Hammarlingpokalen,2018-12-08,male -102kg,Lars STÅLBERG,99.8,122.0,126.0,-132.0,150.0,160.0,166.0,126.0,166.0,292.0,26,Upsala TK
+Hammarlingpokalen,2018-12-08,male -102kg,Kristoffer NILSSON,101.0,-123.0,-123.0,123.0,140.0,-147.0,-147.0,123.0,140.0,263.0,25,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,male -109kg,Eric SJÖDÉN,105.8,125.0,-132.0,-135.0,-165.0,170.0,-176.0,125.0,170.0,295.0,26,Upsala TK
+Hammarlingpokalen,2018-12-08,male -109kg,Viktor ELMERSSON,106.8,-120.0,-120.0,125.0,-150.0,-150.0,-150.0,125.0,0.0,0.0,26,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,female -45kg,Emely PERSSON,42.1,27.0,30.0,-32.0,35.0,40.0,-42.0,30.0,40.0,70.0,12,Mora AK
+Hammarlingpokalen,2018-12-08,female -49  kg,Wilda QUIST,45.3,31.0,33.0,-35.0,42.0,-45.0,45.0,33.0,45.0,78.0,12,Spårvägens TLK
+Hammarlingpokalen,2018-12-08,female -55kg,Ella FRIGGHE,54.1,52.0,54.0,57.0,62.0,66.0,70.0,57.0,70.0,127.0,15,Spårvägens TLK
+Hammarlingpokalen,2018-12-08,female -55kg,Dio RATSAMI,53.6,51.0,-54.0,-54.0,61.0,64.0,67.0,51.0,67.0,118.0,19,AK Nilas
+Hammarlingpokalen,2018-12-08,female -55kg,Linda THAM,54.7,-65.0,-68.0,-68.0,-80.0,-80.0,-84.0,0.0,0.0,0.0,33,Mockfjärds AK
+Hammarlingpokalen,2018-12-08,female -55kg,Julia HÖGNELID,54.7,-58.0,-58.0,-60.0,68.0,70.0,72.0,0.0,72.0,0.0,26,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,female -59kg,Cecilia LANDGREN,56.5,68.0,-72.0,73.0,90.0,-94.0,95.0,73.0,95.0,168.0,31,Stockholms AK
+Hammarlingpokalen,2018-12-08,female -59kg,Emily CLAW,58.7,-57.0,57.0,-60.0,72.0,-77.0,-77.0,57.0,72.0,129.0,22,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,female -59kg,Frida ALDENBÄCK,57.6,40.0,43.0,-45.0,53.0,56.0,59.0,43.0,59.0,102.0,20,Upsala TK
+Hammarlingpokalen,2018-12-08,female -64kg,Lita SÖDERQVIST,63.5,70.0,75.0,-78.0,90.0,95.0,-98.0,75.0,95.0,170.0,24,Sundsvalls AK
+Hammarlingpokalen,2018-12-08,female -64kg,Cornelia HANSSON,63.7,60.0,64.0,66.0,70.0,75.0,78.0,66.0,78.0,144.0,23,Stockholms AK
+Hammarlingpokalen,2018-12-08,female -64kg,Hanna MEDÉN,62.7,58.0,-62.0,62.0,67.0,73.0,77.0,62.0,77.0,139.0,22,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,female -64kg,My JONSSON,63.9,-50.0,-53.0,-53.0,-60.0,-60.0,60.0,0.0,60.0,0.0,17,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,female -71kg,Anna FOMINA,67.8,80.0,-84.0,84.0,98.0,103.0,108.0,84.0,108.0,192.0,20,Karlstads AK
+Hammarlingpokalen,2018-12-08,female -71kg,Wilma ANTFOLK,64.8,-70.0,70.0,73.0,88.0,90.0,-92.0,73.0,90.0,163.0,18,AK Nilas
+Hammarlingpokalen,2018-12-08,female -71kg,My NORDBERG,68.2,55.0,-58.0,58.0,-75.0,77.0,-80.0,58.0,77.0,135.0,17,Östersunds AK
+Hammarlingpokalen,2018-12-08,female -71kg,Amanda GUSTAVSSON,68.7,52.0,55.0,-57.0,65.0,68.0,-70.0,55.0,68.0,123.0,25,Stockholms AK
+Hammarlingpokalen,2018-12-08,female -76kg,Elin SANDGREN,74.3,69.0,72.0,75.0,-90.0,90.0,-100.0,75.0,90.0,165.0,26,Upsala TK
+Hammarlingpokalen,2018-12-08,female -76kg,Agnes PERSSON BÅRMAN,75.6,30.0,-35.0,35.0,48.0,53.0,-56.0,35.0,53.0,88.0,17,Fyshuset klubb Gefle
+Hammarlingpokalen,2018-12-08,female -87kg,Paula JUNHOV RINDBERG,86.7,90.0,93.0,-95.0,107.0,112.0,-114.0,93.0,112.0,205.0,30,Stockholms AK
+Hammarlingpokalen,2018-12-08,female -87kg,Katarina BOMAN,84.3,64.0,-68.0,68.0,84.0,-88.0,-88.0,68.0,84.0,152.0,44,Upsala TK

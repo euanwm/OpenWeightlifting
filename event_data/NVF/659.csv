@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2024-05-12,female - Veteran Kvinner over 55,Eva Bjørkeng,59,44,47,50,54,57,60,50,60,110
-Tromsø AK Seriestevne,2024-05-12,female - Veteran Kvinner over 45,Ingvild Bratterud,87,50,53,56,70,73,-75,56,73,129
-Tromsø AK Seriestevne,2024-05-12,female - Veteran Kvinner over 45,Maria Israelsson,997,40,44,-48,-52,53,-55,44,53,97
-Tromsø AK Seriestevne,2024-05-12,male - Senior Menn,Thomas Nilsen,96,63,66,-69,78,82,-86,66,82,148
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2024-05-12,female - Veteran Kvinner over 55 59kg,Eva Bjørkeng,0,44,47,50,54,57,60,50,60,110,0,Tromsø AK,Veteran Kvinner over 55,Alfheim
+Tromsø AK Seriestevne,2024-05-12,female - Veteran Kvinner over 45 87kg,Ingvild Bratterud,0,50,53,56,70,73,-75,56,73,129,0,Tromsø AK,Veteran Kvinner over 45,Alfheim
+Tromsø AK Seriestevne,2024-05-12,female - Veteran Kvinner over 45 +87kg,Maria Israelsson,0,40,44,-48,-52,53,-55,44,53,97,0,Tromsø AK,Veteran Kvinner over 45,Alfheim
+Tromsø AK Seriestevne,2024-05-12,male - Senior Menn 96kg,Thomas Nilsen,0,63,66,-69,78,82,-86,66,82,148,0,Tromsø AK,Senior Menn,Alfheim

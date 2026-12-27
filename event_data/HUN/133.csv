@@ -1,0 +1,25 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Mikulás Kupa,2026-12-05,male férfi 51 kg,Kiss Martin,49.0,33.0,35.0,37.0,43.0,46.0,49.0,37.0,49.0,86.0,14,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Mikulás Kupa,2026-12-05,male férfi 55 kg,Jáger Milán,52.3,29.0,31.0,33.0,39.0,41.0,43.0,33.0,43.0,76.0,13,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Mikulás Kupa,2026-12-05,male férfi 65 kg,Orsós Dominik,64.9,82.0,85.0,88.0,102.0,106.0,-110.0,88.0,106.0,194.0,15,ZTE Súlyemelő Klub,Serdülő
+Mikulás Kupa,2026-12-05,male férfi 75 kg,Penczák Benjamin Adrián,74.8,52.0,56.0,60.0,65.0,70.0,73.0,60.0,73.0,133.0,13,ZTE Súlyemelő Klub,Serdülő
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Németh Barnabás,84.9,-57.0,57.0,-0.0,65.0,-0.0,-0.0,57.0,65.0,122.0,16,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Ifjúsági
+Mikulás Kupa,2026-12-05,male férfi 70 kg,Tóth Tamás,69.8,64.0,-70.0,-70.0,90.0,95.0,-100.0,64.0,95.0,159.0,52,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 75 kg,Gyallai Tibor,70.1,-63.0,63.0,65.0,73.0,75.0,77.0,65.0,77.0,142.0,54,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Szemán Gábor Zoltán,84.5,80.0,85.0,90.0,105.0,110.0,-0.0,90.0,110.0,200.0,38,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Jáger Tamás István,83.2,70.0,75.0,80.0,95.0,105.0,-0.0,80.0,105.0,185.0,50,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Kiss István Csaba,84.6,65.0,72.0,-0.0,85.0,91.0,-0.0,72.0,91.0,163.0,57,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 85 kg,Puchala Miklós,80.1,35.0,40.0,-0.0,50.0,-55.0,-0.0,40.0,50.0,90.0,83,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 95 kg,Szabó Mihály,91.8,85.0,90.0,95.0,120.0,125.0,131.0,95.0,131.0,226.0,37,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 95 kg,Bödei Károly,93.1,77.0,82.0,85.0,100.0,110.0,-115.0,85.0,110.0,195.0,54,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,male férfi 110 kg,Varga Martin Csongor,107.0,100.0,105.0,108.0,125.0,130.0,134.0,108.0,134.0,242.0,21,ZTE Súlyemelő Klub,Felnőtt
+Mikulás Kupa,2026-12-05,female női + 69 kg,Márkus Kinga,89.0,50.0,54.0,57.0,63.0,67.0,71.0,57.0,71.0,128.0,15,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Mikulás Kupa,2026-12-05,female női + 69 kg,Márkus Dóra,110.0,30.0,32.0,34.0,30.0,35.0,38.0,34.0,38.0,72.0,13,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Mikulás Kupa,2026-12-05,female női 53 kg,Kertész Fanni,52.9,32.0,35.0,-37.0,43.0,46.0,-48.0,35.0,46.0,81.0,16,ZTE Súlyemelő Klub,Ifjúsági
+Mikulás Kupa,2026-12-05,female női 77 kg,Bakos Nóra Evelin,69.9,35.0,38.0,40.0,43.0,45.0,48.0,40.0,48.0,88.0,16,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Ifjúsági
+Mikulás Kupa,2026-12-05,female női 49 kg,Tóth Léna Gréta,38.0,21.0,-22.0,22.0,26.0,28.0,-30.0,22.0,28.0,50.0,20,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Mikulás Kupa,2026-12-05,female női 57 kg,Hopp Kata,56.8,35.0,38.0,40.0,48.0,51.0,55.0,40.0,55.0,95.0,19,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Mikulás Kupa,2026-12-05,female női 61 kg,Horváth Luca,60.8,45.0,50.0,53.0,65.0,70.0,73.0,53.0,73.0,126.0,19,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Mikulás Kupa,2026-12-05,female női 77 kg,Chroméj Fanni,76.3,48.0,51.0,-55.0,60.0,65.0,-68.0,51.0,65.0,116.0,18,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Mikulás Kupa,2026-12-05,female női 86 kg,Boros Viktória,84.6,65.0,70.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,25,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+Mikulás Kupa,2026-12-05,female női + 86 kg,Danicser Anita Melinda,90.8,48.0,50.0,52.0,57.0,60.0,62.0,52.0,62.0,114.0,47,ZTE Súlyemelő Klub,Felnőtt

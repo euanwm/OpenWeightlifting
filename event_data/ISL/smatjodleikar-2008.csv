@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Smáþjóðleikar,2008-08-02,male 77 kg,Hrannar Gudmundsson,76.1,80.0,-84.0,80.0,108.0,112.0,116.0,80.0,116.0,196.0,22,ICE,U23
+Smáþjóðleikar,2008-08-02,male 85 kg,Sigurður Bjarki Einarsson,84.6,-102.0,-104.0,104.0,130.0,-133.0,133.0,104.0,133.0,237.0,23,ICE,U23
+Smáþjóðleikar,2008-08-02,male 105+ kg,Gísli Kristjánsson,118.5,-140.0,-145.0,-146.0,0.0,0.0,0.0,0.0,0.0,0.0,44,ICE,M40

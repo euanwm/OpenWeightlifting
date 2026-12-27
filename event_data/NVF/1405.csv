@@ -1,12 +1,36 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 65,Arne Larsen,96,55,60,-65,70,-75,75,60,75,135
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 55,Dag Rønnevik,102,65,-72,-75,90,97,-105,65,97,162
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 60,Gunnar Reiakvam,81,60,-65,65,80,85,-90,65,85,150
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 55,Jøran Herfjord,109,85,90,95,106,111,-115,95,111,206
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 60,Jørn Helgheim,96,50,55,58,65,69,-72,58,69,127
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 55,Lars-Thomas Grønlien,96,60,69,73,73,-79,-88,73,73,146
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 80,Ole Kolbjørn Bjerkholt,102,45,48,50,60,63,-65,50,63,113
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 80,Roald Bjerkholt,96,30,35,36,35,40,43,36,43,79
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 60,Terje Gulvik,81,70,74,-76,-90,90,-95,74,90,164
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 55,Tom Danielsen,89,70,75,78,90,95,98,78,98,176
-Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 65,Vidar Sæland,89,68,-71,73,85,90,-95,73,90,163
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 65 96kg,Arne Larsen,0,55,60,-65,70,-75,75,60,75,135,0,Tambarskjelvar IL,Veteran Menn over 65,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 55 102kg,Dag Rønnevik,0,65,-72,-75,90,97,-105,65,97,162,0,Tysvær VK,Veteran Menn over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,85,90,95,106,111,-115,95,111,206,0,Hitra VK,Veteran Menn over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 60 96kg,Jørn Helgheim,0,50,55,58,65,69,-72,58,69,127,0,Tambarskjelvar IL,Veteran Menn over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 55 96kg,Lars-Thomas Grønlien,0,60,69,73,73,-79,-88,73,73,146,0,Oslo AK,Veteran Menn over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 80 102kg,Ole Kolbjørn Bjerkholt,0,45,48,50,60,63,-65,50,63,113,0,Larvik AK,Veteran Menn over 80,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 80 96kg,Roald Bjerkholt,0,30,35,36,35,40,43,36,43,79,0,Larvik AK,Veteran Menn over 80,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 55 89kg,Tom Danielsen,0,70,75,78,90,95,98,78,98,176,0,Larvik AK,Veteran Menn over 55,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 65 89kg,Vidar Sæland,0,68,-71,73,85,90,-95,73,90,163,0,Vigrestad IK,Veteran Menn over 65,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 60 81kg,Gunnar Reiakvam,0,60,-65,65,80,85,-90,65,85,150,0,Tambarskjelvar IL,Veteran Menn over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 60 81kg,Terje Gulvik,0,70,74,-76,-90,90,-95,74,90,164,0,Larvik AK,Veteran Menn over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 60 76kg,Margit Skjervheim,0,45,48,-50,-56,56,58,48,58,106,0,AK Bjørgvin,Veteran Kvinner over 60,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 50 55kg,Jorunn Alvilde Meling,0,15,20,-22,24,-29,29,20,29,49,0,Stavanger AK,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 50 64kg,Line Søfteland,0,40,-43,-46,56,-59,-62,40,56,96,0,AK Bjørgvin,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 50 59kg,Anita Kristoffersen,0,35,38,40,47,-50,-50,40,47,87,0,Stavanger AK,Veteran Kvinner over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 45 71kg,Siren Loy,0,50,53,56,65,68,71,56,71,127,0,AK Bjørgvin,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 45 71kg,Hege E. Grønland,0,32,34,36,48,51,-54,36,51,87,0,Elverum AK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 45 76kg,Larisa Izumrudova,0,40,43,46,54,58,60,46,60,106,0,Vigrestad IK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 45 81kg,Satu Vänska-Westgarth,0,42,-45,46,62,66,-70,46,66,112,0,Elverum AK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 45 81kg,Monika Zakrzewska,0,37,-40,-40,55,58,61,37,61,98,0,Tysvær VK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 45 87kg,Christine Berge Christiansen,0,35,-39,39,48,-52,-52,39,48,87,0,Tysvær VK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 40 59kg,Anne Mari Knarvik,0,50,53,-56,70,74,76,53,76,129,0,Elverum AK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 40 76kg,Cecilie Waland,0,58,61,-65,75,-80,80,61,80,141,0,Vigrestad IK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 40 76kg,Hannah Ming Siu Vickers,0,37,39,41,50,53,-55,41,53,94,0,Tromsø AK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 40 64kg,Nhu Tran,0,50,53,-56,70,73,75,53,75,128,0,Stavanger AK,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,-65,-65,65,75,-80,-82,65,75,140,0,AK Bjørgvin,Veteran Kvinner over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,45,50,53,60,65,70,53,70,123,0,T&IL National,Veteran Menn over 50,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 45 89kg,Yngve Sundt,0,65,-70,70,90,95,100,70,100,170,0,Stavanger AK,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 45 96kg,Juraj Szigeti,0,83,88,90,100,-105,-110,90,100,190,0,Stavanger AK,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 45 89kg,Ronny Matnisdal,0,115,120,126,130,138,143,126,143,269,0,Vigrestad IK,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 45 109kg,Børge Aadland,0,100,103,106,133,140,-145,106,140,246,0,AK Bjørgvin,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 40 89kg,Ørjan Østhus,0,85,93,100,110,118,125,100,125,225,0,Tysvær VK,Veteran Menn over 40,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 35 +109kg,John Anders Terland,0,100,105,110,115,-118,0,110,115,225,0,Lenja AK,Veteran Menn over 35,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 45 81kg,Robert Grønland,0,75,-78,80,95,105,110,80,110,190,0,Elverum AK,Veteran Menn over 45,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Veteran,2024-11-10,male - Veteran Menn over 40 81kg,Mikal Bellesen Nygaard,0,75,80,-84,95,105,-110,80,105,185,0,Stavanger AK,Veteran Menn over 40,Vigrestadhallen

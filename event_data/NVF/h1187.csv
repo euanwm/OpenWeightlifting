@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Rogaland Cup,2006-11-11,female - Ungdom Kvinner 44kg,Linn Therese Dagsland,0,18.0,0,0,27.0,0,0,18.0,27.0,45.0,0,Haugesund VK,Ungdom Kvinner,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,female - Ungdom Kvinner 69kg,Hege Herikstad,0,32.0,0,0,40.0,0,0,32.0,40.0,72.0,0,Vigrestad IK,Ungdom Kvinner,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,female - Ungdom Kvinner 69kg,Ingrid Vold,0,34.0,0,0,41.0,0,0,34.0,41.0,75.0,0,Vigrestad IK,Ungdom Kvinner,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,female - Senior Kvinner +75kg,Jorunn M. Monsen,0,30.0,0,0,43.0,0,0,30.0,43.0,73.0,0,Stavanger VK,Senior Kvinner,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 50kg,Glenn Henning Salte,0,35.0,0,0,44.0,0,0,35.0,44.0,79.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 50kg,Thomas Eide,0,35.0,0,0,47.0,0,0,35.0,47.0,82.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 50kg,Stian Aniksdal,0,27.0,0,0,39.0,0,0,27.0,39.0,66.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 56kg,Kristoffer P. Vikse,0,35.0,0,0,43.0,0,0,35.0,43.0,78.0,0,Haugesund VK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 56kg,Noraldin Nia,0,48.0,0,0,60.0,0,0,48.0,60.0,108.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 62kg,Kristian Helleren,0,48.0,0,0,62.0,0,0,48.0,62.0,110.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 62kg,Joar Holen,0,35.0,0,0,48.0,0,0,35.0,48.0,83.0,0,Vigrestad IK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 62kg,Sondre Fjælberg,0,45.0,0,0,61.0,0,0,45.0,61.0,106.0,0,Voll IL,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 69kg,Halvor Hodne,0,46.0,0,0,52.0,0,0,46.0,52.0,98.0,0,Voll IL,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 77kg,Lars Ole Reve,0,49.0,0,0,65.0,0,0,49.0,65.0,114.0,0,Voll IL,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 69kg,Elias Grindheim,0,58.0,0,0,80.0,0,0,58.0,80.0,138.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 69kg,Abo Edelbijev,0,61.0,0,0,73.0,0,0,61.0,73.0,134.0,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 77kg,Erik Moen Birkeland,0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn 85kg,Arbi Edelbijev,0,80.0,0,0,92.0,0,0,80.0,92.0,172.0,0,Tysvær VK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Ungdom Menn +94kg,Kim Eirik Jonassen,0,105.0,0,0,137.0,0,0,105.0,137.0,242.0,0,Stavanger VK,Ungdom Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Junior Menn 85kg,Roy Kenneth Salte,0,87.0,0,0,105.0,0,0,87.0,105.0,192.0,0,Vigrestad IK,Junior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Junior Menn 85kg,Jørn Petter Rasmussen,0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,Stavanger VK,Junior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Junior Menn 85kg,Jarleif Amdal,0,118.0,0,0,145.0,0,0,118.0,145.0,263.0,0,Vigrestad IK,Junior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Junior Menn 77kg,Tor Eirik Rasmussen,0,85.0,0,0,106.0,0,0,85.0,106.0,191.0,0,Stavanger VK,Junior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Junior Menn 105kg,Geir Espen Handeland,0,85.0,0,0,123.0,0,0,85.0,123.0,208.0,0,Vigrestad IK,Junior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Junior Menn +105kg,Kim Helge Moe,0,105.0,0,0,132.0,0,0,105.0,132.0,237.0,0,Vigrestad IK,Junior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Junior Menn 105kg,Jon Peter Ueland,0,107.0,0,0,130.0,0,0,107.0,130.0,237.0,0,Vigrestad IK,Junior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Senior Menn 69kg,Ronny Matnisdal,0,95.0,0,0,110.0,0,0,95.0,110.0,205.0,0,Vigrestad IK,Senior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Senior Menn 94kg,Jarle Hammersvik,0,118.0,0,0,157.0,0,0,118.0,157.0,275.0,0,Haugesund VK,Senior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Senior Menn 94kg,Trond Runar Rasmussen,0,50.0,0,0,65.0,0,0,50.0,65.0,115.0,0,Stavanger VK,Senior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Senior Menn +105kg,Per Olav Dagsland,0,130.0,0,0,150.0,0,0,130.0,150.0,280.0,0,Haugesund VK,Senior Menn,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Veteran Menn M1 +105kg,Dag Rønnevik,0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,Tysvær VK,Veteran Menn M1,Vigrestad
+Vigrestad IK Rogaland Cup,2006-11-11,male - Veteran Menn M2 94kg,Tor Steinar Herikstad,0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,Vigrestad IK,Veteran Menn M2,Vigrestad

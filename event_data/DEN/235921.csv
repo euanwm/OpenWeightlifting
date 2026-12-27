@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+AK Jydens Julestævne,2014-02-12,male -69kg,Mikael Grønlund Larsen,67.7,70.0,75.0,76.0,93.0,98.0,101.0,76.0,101.0,177.0,20,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -69kg,Christoffer Jørgensen,65.8,55.0,60.0,62.0,85.0,88.0,91.0,62.0,91.0,153.0,17,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -77kg,Sebastian Vestergaard,76.6,75.0,-81.0,81.0,105.0,110.0,115.0,81.0,115.0,196.0,18,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -77kg,Nikita Kislichko,75.5,-75.0,81.0,-85.0,95.0,-98.0,-100.0,81.0,95.0,176.0,25,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -85kg,Nicolai Engtoft Mark,84.1,-92.0,92.0,101.0,106.0,113.0,-117.0,101.0,113.0,214.0,25,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -85kg,Simon Bruhn,84.5,-80.0,85.0,87.0,105.0,110.0,-115.0,87.0,110.0,197.0,18,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -85kg,Claus Skallerup,83.7,-80.0,81.0,-85.0,100.0,-103.0,-103.0,81.0,100.0,181.0,23,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -94           kg,Morten Jakobsen,89.8,103.0,107.0,-111.0,124.0,128.0,-130.0,107.0,128.0,235.0,23,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -94           kg,Mads Fabricius,91.0,100.0,-103.0,-103.0,120.0,125.0,-128.0,100.0,125.0,225.0,27,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -94           kg,Peter Kiel,91.5,-95.0,95.0,100.0,115.0,118.0,-120.0,100.0,118.0,218.0,23,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -94           kg,Kristian Hans Behrenthz Frederiksen,86.2,-83.0,83.0,-86.0,-105.0,105.0,-110.0,83.0,105.0,188.0,21,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -105          kg,Jens Aslak Hansen,97.0,110.0,115.0,120.0,130.0,135.0,-140.0,120.0,135.0,255.0,25,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -105          kg,Jonas Guldbæk,99.2,106.0,110.0,-112.0,132.0,136.0,141.0,110.0,141.0,251.0,29,AK Jyden
+AK Jydens Julestævne,2014-02-12,male -105          kg,Kim Huynh,96.0,95.0,-100.0,-100.0,120.0,-126.0,-126.0,95.0,120.0,215.0,31,AK Jyden

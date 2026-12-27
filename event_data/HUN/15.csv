@@ -1,0 +1,64 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Masters OB,2025-03-02,male férfi 67 kg,Ferenczy Dániel András,66.8,-85.0,-85.0,85.0,-110.0,-110.0,110.0,85.0,110.0,195.0,37,BKV Előre Sport Club Közhasznú Szervezet,M35
+Masters OB,2025-03-02,male férfi 73 kg,Hraskó Martin,73.0,-86.0,86.0,91.0,-111.0,-111.0,111.0,91.0,111.0,202.0,37,Oroszlányi Szabadidő Egyesület,M35
+Masters OB,2025-03-02,male férfi 81 kg,Pusztai Szabolcs,78.5,75.0,78.0,81.0,102.0,105.0,108.0,81.0,108.0,189.0,36,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M35
+Masters OB,2025-03-02,male férfi 81 kg,Tóth Balázs,79.01,75.0,79.0,-81.0,95.0,103.0,108.0,79.0,108.0,187.0,38,BKV Előre Sport Club Közhasznú Szervezet,M35
+Masters OB,2025-03-02,male férfi 81 kg,Baranyai Tamás,77.8,70.0,75.0,-80.0,90.0,-95.0,95.0,75.0,95.0,170.0,37,Fehérvár Rugby Club Sportegyesület,M35
+Masters OB,2025-03-02,male férfi 89 kg,Szabó Mihály,88.4,88.0,93.0,96.0,115.0,120.0,126.0,96.0,126.0,222.0,36,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M35
+Masters OB,2025-03-02,male férfi 96 kg,Györkös Milán,93.8,60.0,65.0,70.0,89.0,95.0,-0.0,70.0,95.0,165.0,37,ZTE Súlyemelő Klub,M35
+Masters OB,2025-03-02,male férfi + 109 kg,Tremel Mihály Béla,110.1,95.0,100.0,105.0,125.0,130.0,135.0,105.0,135.0,240.0,37,Műegyetemi Atlétikai és Football Club,M35
+Masters OB,2025-03-02,male férfi 73 kg,Dr. Kerekes Milán,67.7,75.0,78.0,81.0,92.0,96.0,-100.0,81.0,96.0,177.0,40,Firmitas Súlyemelő Club,M40
+Masters OB,2025-03-02,male férfi 81 kg,Baranyai János,80.2,95.0,100.0,103.0,105.0,110.0,115.0,103.0,115.0,218.0,41,Baranyai Sportegyesület Tata,M40
+Masters OB,2025-03-02,male férfi 89 kg,Kiss Gábor,84.1,-65.0,65.0,-73.0,-80.0,80.0,85.0,65.0,85.0,150.0,43,Győri Atlétikai Club – II. kerület Dózsa,M40
+Masters OB,2025-03-02,male férfi 96 kg,Kaj Richárd,94.1,90.0,-95.0,96.0,-115.0,115.0,126.0,96.0,126.0,222.0,40,ZTE Súlyemelő Klub,M40
+Masters OB,2025-03-02,male férfi 96 kg,Dr. Simon Zoltán,94.2,90.0,97.0,101.0,115.0,120.0,-126.0,101.0,120.0,221.0,41,Kecskeméti Testedző Egyesület,M40
+Masters OB,2025-03-02,male férfi 96 kg,Reményi Gábor,94.5,70.0,75.0,80.0,90.0,100.0,-105.0,80.0,100.0,180.0,42,Gyömrő Városi Sport Klub,M40
+Masters OB,2025-03-02,male férfi 102 kg,Trényi Imre,100.2,94.0,97.0,100.0,113.0,116.0,120.0,100.0,120.0,220.0,44,Szegedi Lelkesedés SK,M40
+Masters OB,2025-03-02,male férfi 102 kg,Horváth Gergely,102.0,83.0,87.0,90.0,105.0,115.0,121.0,90.0,121.0,211.0,40,Firmitas Súlyemelő Club,M40
+Masters OB,2025-03-02,male férfi 109 kg,Dávid Zoltán,107.9,70.0,80.0,-85.0,100.0,110.0,-119.0,80.0,110.0,190.0,41,Baranyai Sportegyesület Tata,M40
+Masters OB,2025-03-02,male férfi 89 kg,Boros János Norbert,82.9,73.0,78.0,81.0,95.0,105.0,-108.0,81.0,105.0,186.0,47,Győri Atlétikai Club – II. kerület Dózsa,M45
+Masters OB,2025-03-02,male férfi 96 kg,Molnár Attila,93.2,80.0,90.0,-96.0,100.0,-110.0,110.0,90.0,110.0,200.0,45,Baranyai Sportegyesület Tata,M45
+Masters OB,2025-03-02,male férfi 96 kg,Skuba Zsolt,94.8,65.0,70.0,73.0,85.0,90.0,95.0,73.0,95.0,168.0,46,Tatabányai Sport Club,M45
+Masters OB,2025-03-02,male férfi 102 kg,Várady Zsolt,101.7,90.0,95.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,46,Firmitas Súlyemelő Club,M45
+Masters OB,2025-03-02,male férfi 102 kg,Tamtom Péter,102.0,-100.0,-100.0,-100.0,-0.0,-0.0,-0.0,0.0,0.0,0.0,49,Vállalkozók Sportegyesülete Kisbér,M45
+Masters OB,2025-03-02,male férfi 109 kg,Szabó Krisztián,105.6,80.0,86.0,91.0,115.0,125.0,135.0,91.0,135.0,226.0,48,BKV Előre Sport Club Közhasznú Szervezet,M45
+Masters OB,2025-03-02,male férfi + 109 kg,Mórocz Sándor,109.1,100.0,-105.0,-105.0,120.0,-0.0,-0.0,100.0,120.0,220.0,47,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,M45
+Masters OB,2025-03-02,male férfi 61 kg,Molnár Csaba,60.8,55.0,59.0,61.0,75.0,80.0,-0.0,61.0,80.0,141.0,51,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M50
+Masters OB,2025-03-02,male férfi 67 kg,Papp Péter,62.0,65.0,70.0,75.0,80.0,85.0,90.0,75.0,90.0,165.0,52,ZTE Súlyemelő Klub,M50
+Masters OB,2025-03-02,male férfi 73 kg,Gyallai Tibor,73.0,45.0,50.0,53.0,55.0,60.0,63.0,53.0,63.0,116.0,53,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M50
+Masters OB,2025-03-02,male férfi 81 kg,Nagy Tibor,80.3,60.0,67.0,-0.0,80.0,-0.0,-0.0,67.0,80.0,147.0,50,Gázláng Súlyemelő Egyesület,M50
+Masters OB,2025-03-02,male férfi 89 kg,Mikite György,88.6,67.0,75.0,-80.0,85.0,95.0,-98.0,75.0,95.0,170.0,51,Tatabányai Sport Club,M50
+Masters OB,2025-03-02,male férfi 96 kg,Nyíri László,89.6,85.0,88.0,-90.0,108.0,110.0,112.0,88.0,112.0,200.0,50,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M50
+Masters OB,2025-03-02,male férfi 96 kg,Hoffmann Károly,95.1,70.0,80.0,-85.0,90.0,100.0,-105.0,80.0,100.0,180.0,51,Kecskeméti Testedző Egyesület,M50
+Masters OB,2025-03-02,male férfi 102 kg,Bödei Károly,97.3,80.0,85.0,-90.0,100.0,104.0,-0.0,85.0,104.0,189.0,53,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M50
+Masters OB,2025-03-02,male férfi 102 kg,Szabó György István,99.9,78.0,80.0,82.0,95.0,99.0,102.0,82.0,102.0,184.0,50,Fehérvár Rugby Club Sportegyesület,M50
+Masters OB,2025-03-02,male férfi 109 kg,Kovács Csaba,105.7,85.0,-90.0,-90.0,115.0,125.0,131.0,85.0,131.0,216.0,50,Tatabányai Sport Club,M50
+Masters OB,2025-03-02,male férfi 81 kg,Nagy Noel Gábor,76.0,83.0,-88.0,90.0,100.0,109.0,121.0,90.0,121.0,211.0,55,Kecskeméti Testedző Egyesület,M55
+Masters OB,2025-03-02,male férfi 81 kg,Krassói Tibor,80.4,51.0,55.0,-60.0,70.0,74.0,76.0,55.0,76.0,131.0,59,Pécsi Súlyemelő Egyesület,M55
+Masters OB,2025-03-02,male férfi 89 kg,Kiss István Csaba,87.3,65.0,70.0,-0.0,75.0,83.0,-0.0,70.0,83.0,153.0,56,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M55
+Masters OB,2025-03-02,male férfi 96 kg,Komonyi Norbert György,91.0,87.0,92.0,97.0,108.0,115.0,-119.0,97.0,115.0,212.0,55,Győri Atlétikai Club – II. kerület Dózsa,M55
+Masters OB,2025-03-02,male férfi 96 kg,Király Ferenc,89.4,55.0,60.0,62.0,70.0,75.0,80.0,62.0,80.0,142.0,56,Körmend Impulzus Sport Egyesület,M55
+Masters OB,2025-03-02,male férfi 102 kg,Bakó Attila,99.8,90.0,-95.0,95.0,110.0,-118.0,-118.0,95.0,110.0,205.0,55,BKV Előre Sport Club Közhasznú Szervezet,M55
+Masters OB,2025-03-02,male férfi 109 kg,Egyed Jenő,108.1,65.0,-74.0,-74.0,90.0,100.0,103.0,65.0,103.0,168.0,59,Vállalkozók Sportegyesülete Kisbér,M55
+Masters OB,2025-03-02,male férfi 89 kg,Dr. Rosanics Péter,87.4,75.0,80.0,-0.0,95.0,100.0,-110.0,80.0,100.0,180.0,61,Szombathelyi MÁV Haladás Vasutas Sportegyesület,M60
+Masters OB,2025-03-02,male férfi 96 kg,Gacsádi Ferenc,93.1,70.0,80.0,85.0,90.0,-100.0,100.0,85.0,100.0,185.0,60,Testvériség-Újpalota SE,M60
+Masters OB,2025-03-02,male férfi 89 kg,Lombosi János,88.5,48.0,51.0,53.0,55.0,60.0,62.0,53.0,62.0,115.0,73,Vállalkozók Sportegyesülete Kisbér,M70
+Masters OB,2025-03-02,male férfi 102 kg,Dr. Muhoray Árpád,100.1,35.0,40.0,42.0,40.0,50.0,55.0,42.0,55.0,97.0,72,ZTE Súlyemelő Klub,M70
+Masters OB,2025-03-02,male férfi 81 kg,Török János,79.4,47.0,52.0,54.0,67.0,-72.0,72.0,54.0,72.0,126.0,81,Kecskeméti Testedző Egyesület,M80
+Masters OB,2025-03-02,female női 55 kg,Janics Tímea,54.9,50.0,53.0,55.0,60.0,63.0,65.0,55.0,65.0,120.0,37,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,W35
+Masters OB,2025-03-02,female női 59 kg,Mosonyi Marietta,56.8,48.0,-51.0,52.0,56.0,58.0,61.0,52.0,61.0,113.0,35,Baranyai Sportegyesület Tata,W35
+Masters OB,2025-03-02,female női 59 kg,Győrfi Ágnes,58.3,50.0,52.0,-53.0,58.0,-60.0,60.0,52.0,60.0,112.0,39,Kecskeméti Testedző Egyesület,W35
+Masters OB,2025-03-02,female női 64 kg,Csillag Anett,63.5,67.0,-71.0,71.0,88.0,92.0,96.0,71.0,96.0,167.0,36,BKV Előre Sport Club Közhasznú Szervezet,W35
+Masters OB,2025-03-02,female női 71 kg,Szűcs Júlia,67.0,38.0,-42.0,42.0,47.0,50.0,-53.0,42.0,50.0,92.0,37,Győri Atlétikai Club – II. kerület Dózsa,W35
+Masters OB,2025-03-02,female női 76 kg,Balog Orsolya,75.9,48.0,-50.0,-0.0,68.0,-70.0,-70.0,48.0,68.0,116.0,36,BKV Előre Sport Club Közhasznú Szervezet,W35
+Masters OB,2025-03-02,female női + 87 kg,Bazsó Bianka,92.5,52.0,56.0,60.0,80.0,85.0,88.0,60.0,88.0,148.0,37,Baranyai Sportegyesület Tata,W35
+Masters OB,2025-03-02,female női 59 kg,Kárai Bettina dr,58.5,50.0,54.0,56.0,62.0,66.0,-68.0,56.0,66.0,122.0,41,Gázláng Súlyemelő Egyesület,W40
+Masters OB,2025-03-02,female női 64 kg,Bognárné Tóth Ildikó,64.0,51.0,-54.0,-55.0,67.0,-71.0,-71.0,51.0,67.0,118.0,42,Gázláng Súlyemelő Egyesület,W40
+Masters OB,2025-03-02,female női 64 kg,Banyó Gabriella,63.7,-43.0,43.0,46.0,56.0,-62.0,62.0,46.0,62.0,108.0,44,Oroszlányi Szabadidő Egyesület,W40
+Masters OB,2025-03-02,female női 64 kg,Sári Marianna,61.8,30.0,35.0,-37.0,35.0,40.0,-45.0,35.0,40.0,75.0,44,Oroszlányi Szabadidő Egyesület,W40
+Masters OB,2025-03-02,female női 76 kg,Varjú Andrea,73.4,33.0,35.0,37.0,43.0,46.0,-50.0,37.0,46.0,83.0,43,BKV Előre Sport Club Közhasznú Szervezet,W40
+Masters OB,2025-03-02,female női 55 kg,Renner Ibolya,51.5,-33.0,33.0,35.0,45.0,48.0,50.0,35.0,50.0,85.0,47,BKV Előre Sport Club Közhasznú Szervezet,W45
+Masters OB,2025-03-02,female női + 87 kg,Bódis-Szabó Katinka,89.9,60.0,65.0,70.0,80.0,85.0,-90.0,70.0,85.0,155.0,47,Fehérvár Rugby Club Sportegyesület,W45
+Masters OB,2025-03-02,female női + 87 kg,Danicser Anita Melinda,93.8,47.0,50.0,-52.0,57.0,60.0,-62.0,50.0,60.0,110.0,46,ZTE Súlyemelő Klub,W45
+Masters OB,2025-03-02,female női 64 kg,Laczi Katalin,63.9,54.0,56.0,-58.0,-67.0,67.0,-70.0,56.0,67.0,123.0,50,Kecskeméti Testedző Egyesület,W50
+Masters OB,2025-03-02,female női 59 kg,Ronyecz Ákosné,57.6,29.0,32.0,34.0,43.0,47.0,51.0,34.0,51.0,85.0,55,Tatabányai Sport Club,W55

@@ -1,0 +1,35 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Ungdom 2005,2005-04-02,male,Mark Lessel Nielsen,65.6,82.5,87.5,90.5,110.0,115.5,117.5,90.5,117.5,208.0,17,IK 99
+DM Ungdom 2005,2005-04-02,male,Markus P Hansen,95.5,95.0,100.0,105.0,115.0,120.0,125.0,105.0,125.0,230.0,16,Bagsværd VK
+DM Ungdom 2005,2005-04-02,male,Mikkel Andersen,80.9,92.5,95.0,-100.0,112.5,117.5,-120.0,95.0,117.5,212.5,16,AK Viking
+DM Ungdom 2005,2005-04-02,male,Kennie Dahlmann,56.0,65.0,70.0,-75.5,87.5,-93.0,-93.0,70.0,87.5,157.5,16,Ringsted IF
+DM Ungdom 2005,2005-04-02,male,Nicolai Jørgensen,59.6,65.0,-70.0,70.0,87.5,92.5,-95.0,70.0,92.5,162.5,17,AK Atlas
+DM Ungdom 2005,2005-04-02,male,Jakob Ege Sørensen,81.1,70.0,75.0,80.0,100.0,105.0,110.0,80.0,110.0,190.0,16,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Lasse Lessel Larsen,55.3,50.0,55.0,60.0,70.0,75.0,-80.0,60.0,75.0,135.0,15,IK 99
+DM Ungdom 2005,2005-04-02,male,Thomas Christensen,67.2,60.0,65.0,-70.0,77.5,82.5,85.0,65.0,85.0,150.0,17,Bagsværd VK
+DM Ungdom 2005,2005-04-02,male,Paw Møller,88.5,80.0,-85.0,-85.0,90.0,-95.0,-95.0,80.0,90.0,170.0,14,Lillerød Vægtløfter Klub
+DM Ungdom 2005,2005-04-02,male,Kevin Simonsen,96.3,75.0,80.0,82.5,90.0,-95.0,-95.0,82.5,90.0,172.5,17,AK Viking
+DM Ungdom 2005,2005-04-02,male,Mark Lund Olesen,39.3,32.5,38.5,-40.0,-45.0,45.0,53.0,38.5,53.0,91.5,13,VK 49
+DM Ungdom 2005,2005-04-02,male,Nikolai Hansen,68.2,60.0,65.0,-67.5,70.0,-75.0,-75.0,65.0,70.0,135.0,14,AK Viking
+DM Ungdom 2005,2005-04-02,male,Simon Hansen,56.0,47.5,50.0,-52.5,-65.0,65.0,-70.0,50.0,65.0,115.0,16,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Rasmus Cramer,71.0,55.0,60.0,-62.5,67.5,70.0,72.5,60.0,72.5,132.5,14,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Karsten Bastberg,66.7,52.5,57.5,-60.0,67.5,70.0,-72.5,57.5,70.0,127.5,15,AK Viking
+DM Ungdom 2005,2005-04-02,male,Jonas Glad,56.3,45.0,50.0,-52.5,55.0,60.0,-62.5,50.0,60.0,110.0,14,AK Viking
+DM Ungdom 2005,2005-04-02,male,Jacob Hermann Olesen,77.7,50.0,52.5,55.0,70.0,75.0,77.5,55.0,77.5,132.5,16,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Matthias Down,62.6,45.0,-50.0,50.0,60.0,65.0,-67.5,50.0,65.0,115.0,16,AK Jyden
+DM Ungdom 2005,2005-04-02,male,Carsten Nyborg,94.9,60.0,65.0,67.5,70.0,75.0,-77.5,67.5,75.0,142.5,15,AK Jyden
+DM Ungdom 2005,2005-04-02,male,Nicolai Christiansen,71.0,45.0,50.0,-52.5,67.5,72.5,-77.5,50.0,72.5,122.5,15,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Dennis Pedersen,47.5,37.5,-42.5,-42.5,47.5,52.5,-55.0,37.5,52.5,90.0,14,AK Viking
+DM Ungdom 2005,2005-04-02,male,Ramin Alam,96.8,50.0,55.0,60.0,70.0,75.0,-80.0,60.0,75.0,135.0,14,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Stefan Lykke,55.5,35.0,-40.0,40.0,47.5,52.5,-55.0,40.0,52.5,92.5,14,Lillerød Vægtløfter Klub
+DM Ungdom 2005,2005-04-02,male,Nicolai Helsinghoff,63.5,32.5,37.5,42.5,50.0,55.0,57.5,42.5,57.5,100.0,14,VK 49
+DM Ungdom 2005,2005-04-02,male,Michael Nyborg,80.6,50.0,55.0,-57.5,57.5,-62.5,-62.5,55.0,57.5,112.5,13,AK Jyden
+DM Ungdom 2005,2005-04-02,male,Magnus Noisen,32.0,17.5,20.0,22.5,25.0,30.0,-32.5,22.5,30.0,52.5,10,AK Jyden
+DM Ungdom 2005,2005-04-02,male,Michael Poulsen,54.7,30.0,-35.0,35.0,40.0,45.0,47.5,35.0,47.5,82.5,15,AK Jyden
+DM Ungdom 2005,2005-04-02,male,Mads Bo Andersen,69.9,40.0,42.5,-45.0,52.5,55.0,-57.5,42.5,55.0,97.5,13,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Patrick Suckow Breum,35.8,17.5,20.0,22.5,27.5,30.0,32.5,22.5,32.5,55.0,12,AK Atlas
+DM Ungdom 2005,2005-04-02,male,Danni Hansen,37.0,15.0,-0.0,-0.0,20.0,22.5,25.0,15.0,25.0,40.0,10,AK Viking
+DM Ungdom 2005,2005-04-02,male,Magnus Heegaard,37.1,15.0,17.5,-20.0,20.0,22.5,-25.0,17.5,22.5,40.0,11,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Nicolaj Jensen,44.5,15.0,17.5,20.0,-22.5,22.5,25.0,20.0,25.0,45.0,10,Ålholm IF
+DM Ungdom 2005,2005-04-02,male,Nicolai Jensen,50.6,12.5,15.0,17.5,15.0,17.5,20.0,17.5,20.0,37.5,11,AK Atlas
+DM Ungdom 2005,2005-04-02,male,Christian Jensen,78.3,-95.0,-95.0,-95.0,112.5,117.5,-120.0,0.0,117.5,0.0,17,AK Jyden

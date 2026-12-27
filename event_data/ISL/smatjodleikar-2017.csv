@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Smáþjóðleikar,2017-04-23,female 63 kg,Björk Óðinsdóttir,62.98,75.0,80.0,-85.0,95.0,100.0,106.0,80.0,106.0,186.0,29,ICE,S
+Smáþjóðleikar,2017-04-23,female 69 kg,Sólveig Sigurðardóttir,64.35,-75.0,75.0,-80.0,98.0,103.0,107.0,75.0,107.0,182.0,22,ICE,U23
+Smáþjóðleikar,2017-04-23,male 77 kg,Einar Ingi Jónsson,71.47,-112.0,112.0,-118.0,142.0,-148.0,-148.0,112.0,142.0,254.0,21,ICE,U23
+Smáþjóðleikar,2017-04-23,male 94 kg,Guðmundur Högni Hilmarsson,93.88,128.0,134.0,-136.0,155.0,160.0,-166.0,134.0,160.0,294.0,21,ICE,U23
+Smáþjóðleikar,2017-04-23,male 94 kg,Bjarmi Hreinsson,92.74,118.0,128.0,-136.0,145.0,-153.0,-155.0,128.0,145.0,273.0,25,ICE,S

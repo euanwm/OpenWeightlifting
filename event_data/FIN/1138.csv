@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Helsingin kuukausikisat,2018-11-01,female 45,Holmila Emilia,43.0,23.0,0,0,30.0,0,0,23.0,30.0,53.0,13,Herakles,pk
+Helsingin kuukausikisat,2018-11-01,male 55,Mustonen Timo,35.0,23.0,0,0,34.0,0,0,23.0,34.0,57.0,11,Herakles,pk
+Helsingin kuukausikisat,2018-11-01,male 81,Marttila Sampsa,78.5,89.0,0,0,111.0,0,0,89.0,111.0,200.0,40,Herakles,jv
+Helsingin kuukausikisat,2018-11-01,male 81,Luojus Kari,78.0,70.0,0,0,100.0,0,0,70.0,100.0,170.0,40,HeTa,pk
+Helsingin kuukausikisat,2018-11-01,male 89,Minkkinen Ilpo,88.8,75.0,0,0,93.0,0,0,75.0,93.0,168.0,65,Bodonos,pk

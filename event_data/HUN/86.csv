@@ -1,0 +1,100 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Diákolimpia,2026-04-17,male férfi 48 kg,Kovács Martin,47.75,40.0,42.0,44.0,48.0,49.0,52.0,44.0,52.0,96.0,14,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 48 kg,Kiss Martin,46.15,36.0,38.0,40.0,43.0,46.0,48.0,40.0,48.0,88.0,14,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 48 kg,Csikós Milán,37.15,-31.0,31.0,33.0,34.0,37.0,40.0,33.0,40.0,73.0,13,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Serdülő
+Diákolimpia,2026-04-17,male férfi 56 kg,Parádi Kende Márk,55.95,55.0,58.0,60.0,65.0,68.0,70.0,60.0,70.0,130.0,14,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 56 kg,Lakatos Ádám,55.95,25.0,30.0,35.0,35.0,40.0,43.0,35.0,43.0,78.0,15,Baranyai Sportegyesület Tata,Serdülő
+Diákolimpia,2026-04-17,male férfi 60 kg,Hittér Tibor,57.25,39.0,42.0,-44.0,-48.0,48.0,51.0,42.0,51.0,93.0,14,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 65 kg,Kosnyider Gábor,64.55,48.0,52.0,-55.0,60.0,65.0,-68.0,52.0,65.0,117.0,14,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 65 kg,Csikós András Ádám,63.75,-30.0,30.0,33.0,40.0,43.0,-46.0,33.0,43.0,76.0,13,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 71 kg,Orsós Dominik,66.95,-70.0,70.0,78.0,85.0,95.0,-100.0,78.0,95.0,173.0,15,ZTE Súlyemelő Klub,Serdülő
+Diákolimpia,2026-04-17,male férfi 71 kg,Török Balázs,69.85,50.0,54.0,56.0,60.0,65.0,70.0,56.0,70.0,126.0,15,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 71 kg,Borz Balázs,69.35,51.0,53.0,55.0,62.0,66.0,69.0,55.0,69.0,124.0,15,Fehérvár Rugby Club Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 79 kg,Penczák Benjamin Adrián,71.85,46.0,50.0,54.0,65.0,-70.0,-70.0,54.0,65.0,119.0,13,ZTE Súlyemelő Klub,Serdülő
+Diákolimpia,2026-04-17,male férfi 79 kg,Trinfa Lóránd,71.35,48.0,51.0,-54.0,58.0,62.0,-64.0,51.0,62.0,113.0,15,Tatabányai Sport Club,Serdülő
+Diákolimpia,2026-04-17,male férfi 79 kg,Tollas Dominik,77.65,28.0,32.0,35.0,35.0,40.0,-45.0,35.0,40.0,75.0,14,Scarbantia Súlyemelő Egyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 88 kg,Póti Botond,87.95,60.0,65.0,-70.0,75.0,80.0,85.0,65.0,85.0,150.0,14,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 88 kg,Németh Rudolf,86.45,53.0,55.0,58.0,60.0,65.0,70.0,58.0,70.0,128.0,13,Oroszlányi Szabadidő Egyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi 88 kg,Tasnádi Dominik Acél,83.05,37.0,40.0,-43.0,45.0,50.0,-53.0,40.0,50.0,90.0,14,Testvériség-Újpalota SE,Serdülő
+Diákolimpia,2026-04-17,male férfi + 88 kg,Kis Botond,92.05,82.0,85.0,90.0,110.0,115.0,120.0,90.0,120.0,210.0,15,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Serdülő
+Diákolimpia,2026-04-17,male férfi + 88 kg,Janusek Marcell,96.75,70.0,75.0,78.0,90.0,95.0,100.0,78.0,100.0,178.0,15,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Diákolimpia,2026-04-17,male férfi + 88 kg,Mustos Tamás,99.85,65.0,70.0,-75.0,85.0,-93.0,-96.0,70.0,85.0,155.0,15,Ózdi Súlyemelő és Fitness Club,Serdülő
+Diákolimpia,2026-04-17,male férfi + 88 kg,Molnár Bálint Ákos,97.75,60.0,63.0,65.0,70.0,74.0,78.0,65.0,78.0,143.0,14,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Serdülő
+Diákolimpia,2026-04-17,male férfi + 88 kg,Juhász Máté,106.15,42.0,47.0,52.0,55.0,60.0,65.0,52.0,65.0,117.0,15,Ózdi Súlyemelő és Fitness Club,Serdülő
+Diákolimpia,2026-04-17,male férfi 56 kg,Lukács Szabolcs,54.45,63.0,66.0,68.0,83.0,-86.0,-86.0,68.0,83.0,151.0,16,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 60 kg,Újfalvi Martin,59.65,80.0,84.0,-89.0,88.0,-93.0,-0.0,84.0,88.0,172.0,17,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 60 kg,Piros-Neszádeli Gergely,57.65,40.0,45.0,48.0,60.0,65.0,70.0,48.0,70.0,118.0,16,Kazincbarcikai Városi Sport Egyesület,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 65 kg,Kocsi Gábor,62.55,70.0,75.0,77.0,95.0,102.0,107.0,77.0,107.0,184.0,16,Tamási Koppány Sportegyesület,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 65 kg,Borsos Áron Koppány,64.85,73.0,76.0,-79.0,87.0,93.0,-0.0,76.0,93.0,169.0,17,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 65 kg,Szénási Botond,62.65,65.0,70.0,74.0,78.0,-82.0,82.0,74.0,82.0,156.0,17,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 65 kg,Géró Csaba,61.35,54.0,59.0,62.0,75.0,80.0,-84.0,62.0,80.0,142.0,17,Szegedi Lelkesedés SK,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 71 kg,Lombosi Titusz,68.65,80.0,85.0,90.0,95.0,105.0,110.0,90.0,110.0,200.0,17,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 71 kg,György János István,67.15,60.0,65.0,70.0,80.0,-86.0,86.0,70.0,86.0,156.0,16,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 79 kg,Tamtom Áron,78.05,85.0,-90.0,-90.0,111.0,-116.0,-120.0,85.0,111.0,196.0,17,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 79 kg,Boros Barnabás,78.45,84.0,90.0,-92.0,-105.0,105.0,-110.0,90.0,105.0,195.0,17,Győri Atlétikai Club – II. kerület Dózsa,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 88 kg,Túri Tamás,86.75,74.0,79.0,-82.0,95.0,100.0,103.0,79.0,103.0,182.0,16,Szegedi Lelkesedés SK,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 88 kg,Szórád Zalán Zsolt,80.95,55.0,60.0,65.0,65.0,70.0,75.0,65.0,75.0,140.0,16,Tatabányai Sport Club,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 88 kg,Fábián András,86.35,50.0,55.0,-57.0,-57.0,57.0,65.0,55.0,65.0,120.0,16,Szerencs Város Sportegyesülete,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 88 kg,Kiss Bálint,84.25,48.0,51.0,-55.0,55.0,60.0,-65.0,51.0,60.0,111.0,16,Tatabányai Sport Club,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 94 kg,Mórocz Nándor,92.45,90.0,95.0,98.0,105.0,111.0,-115.0,98.0,111.0,209.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 94 kg,Lengyel Bálint,91.45,70.0,-75.0,75.0,90.0,95.0,-103.0,75.0,95.0,170.0,16,Ózdi Súlyemelő és Fitness Club,Ifjúsági
+Diákolimpia,2026-04-17,male férfi + 94 kg,Gulyás Milán Attila,94.15,120.0,-0.0,-0.0,150.0,-0.0,-0.0,120.0,150.0,270.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Diákolimpia,2026-04-17,male férfi + 94 kg,Azemi Kevin,109.85,-100.0,100.0,-105.0,120.0,130.0,-0.0,100.0,130.0,230.0,16,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Ifjúsági
+Diákolimpia,2026-04-17,male férfi + 94 kg,Czipa Dominik,113.85,40.0,45.0,47.0,50.0,55.0,60.0,47.0,60.0,107.0,16,Szerencs Város Sportegyesülete,Ifjúsági
+Diákolimpia,2026-04-17,male férfi 60 kg,Láng András Árpád,59.75,-63.0,63.0,67.0,83.0,-87.0,-87.0,67.0,83.0,150.0,18,Scarbantia Súlyemelő Egyesület,Junior
+Diákolimpia,2026-04-17,male férfi 60 kg,Mónus Márk,53.45,50.0,53.0,55.0,62.0,66.0,70.0,55.0,70.0,125.0,20,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi 65 kg,Fekécs Noel,60.75,-78.0,78.0,82.0,110.0,-118.0,120.0,82.0,120.0,202.0,18,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi 65 kg,Gál Dávid Miklós,64.95,75.0,85.0,-90.0,90.0,-107.0,-107.0,85.0,90.0,175.0,19,Tatabányai Sport Club,Junior
+Diákolimpia,2026-04-17,male férfi 71 kg,Fekécs Gergő,69.05,80.0,85.0,-90.0,105.0,118.0,-0.0,85.0,118.0,203.0,19,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi 71 kg,Czisztler Dániel,65.85,90.0,95.0,-98.0,-104.0,104.0,107.0,95.0,107.0,202.0,19,Scarbantia Súlyemelő Egyesület,Junior
+Diákolimpia,2026-04-17,male férfi 71 kg,Dani József Dávid,70.65,75.0,80.0,-83.0,100.0,-106.0,107.0,80.0,107.0,187.0,18,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi 71 kg,Káli Levente,68.95,63.0,66.0,68.0,75.0,80.0,83.0,68.0,83.0,151.0,18,BKV Előre Sport Club Közhasznú Szervezet,Junior
+Diákolimpia,2026-04-17,male férfi 71 kg,Virág Kázmér,67.15,55.0,60.0,-65.0,75.0,84.0,-92.0,60.0,84.0,144.0,18,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi 79 kg,Országh Botond,76.75,100.0,105.0,107.0,120.0,125.0,128.0,107.0,128.0,235.0,18,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Junior
+Diákolimpia,2026-04-17,male férfi 79 kg,Vas Ákos Imre,75.85,-71.0,71.0,76.0,90.0,96.0,-100.0,76.0,96.0,172.0,18,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi 79 kg,Morvai Zalán,72.15,65.0,70.0,-75.0,75.0,80.0,85.0,70.0,85.0,155.0,18,Szerencs Város Sportegyesülete,Junior
+Diákolimpia,2026-04-17,male férfi 79 kg,Ruszinkó Viktor,76.55,55.0,60.0,-65.0,70.0,-75.0,75.0,60.0,75.0,135.0,20,Ózdi Súlyemelő és Fitness Club,Junior
+Diákolimpia,2026-04-17,male férfi 79 kg,Kocsis Kristóf,71.05,40.0,43.0,-46.0,45.0,50.0,-55.0,43.0,50.0,93.0,18,Budafoki Küzdősport Egyesület,Junior
+Diákolimpia,2026-04-17,male férfi 88 kg,Kovács Tamás Bálint,87.95,101.0,107.0,110.0,130.0,140.0,-142.0,110.0,140.0,250.0,20,Pécsi Súlyemelő Egyesület,Junior
+Diákolimpia,2026-04-17,male férfi 88 kg,Rémai Vencel,87.15,75.0,80.0,-85.0,90.0,95.0,-100.0,80.0,95.0,175.0,20,Fehérvár Rugby Club Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi 94 kg,Borz Dániel,91.65,75.0,80.0,85.0,85.0,-90.0,-90.0,85.0,85.0,170.0,18,Fehérvár Rugby Club Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi 110 kg,Mikovics Barnabás,108.65,90.0,-100.0,-100.0,120.0,-130.0,-130.0,90.0,120.0,210.0,18,Nyíregyházi Vasutas Sport Club,Junior
+Diákolimpia,2026-04-17,male férfi 110 kg,Garai Balázs,106.25,50.0,55.0,60.0,70.0,75.0,80.0,60.0,80.0,140.0,19,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Diákolimpia,2026-04-17,male férfi + 110 kg,Horváth Márk,139.75,110.0,-120.0,-122.0,141.0,-150.0,-0.0,110.0,141.0,251.0,19,Pécsi Súlyemelő Egyesület,Junior
+Diákolimpia,2026-04-17,male férfi + 110 kg,Bódi Levente,147.35,90.0,100.0,105.0,120.0,130.0,140.0,105.0,140.0,245.0,19,Szerencs Város Sportegyesülete,Junior
+Diákolimpia,2026-04-17,male férfi + 110 kg,Gábor Bence,118.75,70.0,75.0,-80.0,95.0,100.0,-0.0,75.0,100.0,175.0,18,Testvériség-Újpalota SE,Junior
+Diákolimpia,2026-04-17,female női 40 kg,Lóránt Jázmin Regina,39.55,48.0,50.0,-0.0,60.0,63.0,-0.0,50.0,63.0,113.0,14,BKV Előre Sport Club Közhasznú Szervezet,Serdülő
+Diákolimpia,2026-04-17,female női 48 kg,Micskó Vanessza,47.15,21.0,-23.0,-23.0,25.0,27.0,28.0,21.0,28.0,49.0,15,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Diákolimpia,2026-04-17,female női 53 kg,Nagy Bianka,49.95,26.0,29.0,30.0,35.0,40.0,42.0,30.0,42.0,72.0,14,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Diákolimpia,2026-04-17,female női 58 kg,Burai Anna,56.85,38.0,40.0,43.0,49.0,52.0,54.0,43.0,54.0,97.0,13,Tatabányai Sport Club,Serdülő
+Diákolimpia,2026-04-17,female női 58 kg,Patai MIra,56.25,-36.0,36.0,38.0,42.0,45.0,-48.0,38.0,45.0,83.0,14,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Serdülő
+Diákolimpia,2026-04-17,female női 63 kg,Holczbauer Nóra,60.35,26.0,28.0,30.0,32.0,35.0,-37.0,30.0,35.0,65.0,15,Pécsi Súlyemelő Egyesület,Serdülő
+Diákolimpia,2026-04-17,female női 63 kg,Burján Georgina,62.95,21.0,23.0,25.0,30.0,33.0,35.0,25.0,35.0,60.0,13,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,female női 69 kg,Mózes Hanna,68.55,55.0,60.0,63.0,70.0,75.0,-80.0,63.0,75.0,138.0,14,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,female női 69 kg,Horváth Csenge,66.85,25.0,-30.0,-30.0,35.0,-39.0,39.0,25.0,39.0,64.0,15,ZTE Súlyemelő Klub,Serdülő
+Diákolimpia,2026-04-17,female női + 69 kg,Márkus Kinga,92.35,42.0,45.0,47.0,51.0,54.0,57.0,47.0,57.0,104.0,15,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Diákolimpia,2026-04-17,female női + 69 kg,Kis Luca,81.75,39.0,41.0,43.0,48.0,51.0,53.0,43.0,53.0,96.0,13,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Serdülő
+Diákolimpia,2026-04-17,female női + 69 kg,Horváth Léna,136.55,33.0,36.0,38.0,42.0,45.0,-48.0,38.0,45.0,83.0,15,Pécsi Súlyemelő Egyesület,Serdülő
+Diákolimpia,2026-04-17,female női + 69 kg,Szemcsó Zorka Liza,76.15,24.0,26.0,28.0,35.0,38.0,41.0,28.0,41.0,69.0,13,Tatabányai Sport Club,Serdülő
+Diákolimpia,2026-04-17,female női + 69 kg,Csomor Jázmin,106.95,-21.0,21.0,23.0,25.0,30.0,32.0,23.0,32.0,55.0,15,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Diákolimpia,2026-04-17,female női 44 kg,Szopkó Eszter,43.75,-33.0,33.0,36.0,42.0,-47.0,-47.0,36.0,42.0,78.0,16,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Diákolimpia,2026-04-17,female női 53 kg,Nagy Letícia,51.75,42.0,45.0,48.0,57.0,60.0,-63.0,48.0,60.0,108.0,17,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Diákolimpia,2026-04-17,female női 58 kg,Kertész Fanni,54.05,28.0,31.0,35.0,44.0,48.0,-51.0,35.0,48.0,83.0,16,ZTE Súlyemelő Klub,Ifjúsági
+Diákolimpia,2026-04-17,female női 63 kg,Török Fanni,62.55,60.0,-63.0,-63.0,71.0,-76.0,-76.0,60.0,71.0,131.0,16,Fehérvár Rugby Club Sportegyesület,Ifjúsági
+Diákolimpia,2026-04-17,female női 63 kg,Rives-Abreu Linda,61.25,55.0,-58.0,60.0,65.0,-70.0,-0.0,60.0,65.0,125.0,17,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Ifjúsági
+Diákolimpia,2026-04-17,female női 63 kg,Bandi Synthya Anikó,62.85,35.0,42.0,-45.0,45.0,52.0,55.0,42.0,55.0,97.0,17,Budafoki Küzdősport Egyesület,Ifjúsági
+Diákolimpia,2026-04-17,female női 77 kg,Karasszon Luca,70.35,71.0,-75.0,76.0,83.0,86.0,90.0,76.0,90.0,166.0,17,Gázláng Súlyemelő Egyesület,Ifjúsági
+Diákolimpia,2026-04-17,female női 77 kg,Bakos Nóra Evelin,76.25,37.0,40.0,42.0,45.0,48.0,51.0,42.0,51.0,93.0,16,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Ifjúsági
+Diákolimpia,2026-04-17,female női + 77 kg,Gégény Anna Léna,113.85,57.0,61.0,64.0,77.0,83.0,84.0,64.0,84.0,148.0,17,Szerencs Város Sportegyesülete,Ifjúsági
+Diákolimpia,2026-04-17,female női + 77 kg,Gömze Diána,114.35,35.0,40.0,44.0,45.0,52.0,58.0,44.0,58.0,102.0,16,Abaújszántói Városi Sportegyesület,Ifjúsági
+Diákolimpia,2026-04-17,female női + 77 kg,Nagy Korina,124.05,62.0,65.0,-67.0,-83.0,-83.0,-83.0,65.0,0.0,0.0,17,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Diákolimpia,2026-04-17,female női 53 kg,Danics Boglárka,52.65,38.0,-40.0,40.0,48.0,50.0,52.0,40.0,52.0,92.0,19,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Diákolimpia,2026-04-17,female női 53 kg,Tasi Sára,52.25,33.0,38.0,41.0,43.0,48.0,-51.0,41.0,48.0,89.0,19,BKV Előre Sport Club Közhasznú Szervezet,Junior
+Diákolimpia,2026-04-17,female női 58 kg,Lukács Boglárka,56.75,53.0,55.0,58.0,71.0,74.0,-76.0,58.0,74.0,132.0,20,Körmend Impulzus Sport Egyesület,Junior
+Diákolimpia,2026-04-17,female női 58 kg,Varga Hanga,55.85,55.0,59.0,61.0,67.0,-71.0,-71.0,61.0,67.0,128.0,18,BKV Előre Sport Club Közhasznú Szervezet,Junior
+Diákolimpia,2026-04-17,female női 63 kg,Varga Mira,62.05,68.0,73.0,-76.0,93.0,98.0,100.0,73.0,100.0,173.0,19,Szegedi Lelkesedés SK,Junior
+Diákolimpia,2026-04-17,female női 69 kg,Horváth Luca,63.65,35.0,40.0,-45.0,50.0,56.0,62.0,40.0,62.0,102.0,19,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Diákolimpia,2026-04-17,female női 77 kg,Vitályos Orsolya,69.65,36.0,40.0,43.0,46.0,50.0,55.0,43.0,55.0,98.0,19,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Diákolimpia,2026-04-17,female női 86 kg,Szabadi Luca,85.75,50.0,53.0,55.0,73.0,-77.0,77.0,55.0,77.0,132.0,18,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Diákolimpia,2026-04-17,female női + 86 kg,Mórocz Noémi,95.95,60.0,64.0,70.0,70.0,75.0,-80.0,70.0,75.0,145.0,19,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Diákolimpia,2026-04-17,female női + 86 kg,László Karolina,90.45,25.0,-30.0,-30.0,30.0,33.0,35.0,25.0,35.0,60.0,19,Budafoki Küzdősport Egyesület,Junior

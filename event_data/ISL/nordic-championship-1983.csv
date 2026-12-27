@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship,1983-05-28,male 52 kg,Kristinn Bjarnason,52.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,19,ICE,U20
+Nordic Championship,1983-05-28,male 56 kg,Þorkell Þórisson,56.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,20,ICE,U20
+Nordic Championship,1983-05-28,male 67.5 kg,Daníel Olsen,67.45,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,25,ICE,S
+Nordic Championship,1983-05-28,male 75 kg,Haraldur Óskar Ólafsson,74.2,130.0,0.0,0.0,162.5,0.0,0.0,130.0,162.5,292.5,21,ICE,U23
+Nordic Championship,1983-05-28,male 82.5 kg,Ólafur Ólafsson,81.8,95.0,0.0,0.0,145.0,0.0,0.0,95.0,145.0,240.0,0,ICE,
+Nordic Championship,1983-05-28,male 90 kg,Baldur Borgþórsson,87.0,147.5,0.0,0.0,170.0,0.0,0.0,147.5,170.0,317.5,20,ICE,U20
+Nordic Championship,1983-05-28,male 90 kg,Guðmundur Sigurðsson,88.4,135.0,0.0,0.0,180.0,0.0,0.0,135.0,180.0,315.0,37,ICE,M35
+Nordic Championship,1983-05-28,male 110 kg,Birgir Þór Borgþórsson,100.5,140.0,0.0,0.0,180.0,0.0,0.0,140.0,180.0,320.0,25,ICE,S
+Nordic Championship,1983-05-28,male 110 kg,Agnar Már Jónsson,100.1,90.0,0.0,0.0,130.0,0.0,0.0,90.0,130.0,220.0,17,ICE,U17
+Nordic Championship,1983-05-28,male 110+ kg,Ingvar Jóel Ingvarsson,110.3,135.0,0.0,0.0,180.0,0.0,0.0,135.0,180.0,315.0,20,ICE,U20

@@ -1,3 +1,3 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2025-07-18,male - Senior Menn,Even Herlin Walaker,71,45,55,66,60,70,0,66,70,136
-Tønsberg-Kam. Seriestevne,2025-07-18,male - Veteran Menn over 85,Per Marstad,110,17,0,0,19,20,0,17,20,37
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2025-07-18,male - Senior Menn 71kg,Even Herlin Walaker,0,45,55,66,60,70,0,66,70,136,0,Tønsberg-Kam.,Senior Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2025-07-18,male - Veteran Menn over 85 110kg,Per Marstad,0,17,0,0,19,20,0,17,20,37,0,Tønsberg-Kam.,Veteran Menn over 85,Tønsberg

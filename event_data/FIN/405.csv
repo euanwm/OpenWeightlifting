@@ -1,0 +1,13 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Pk-/jv-kilpailut,2015-04-24,female 48,Savolainen Iiris,21.7,9.0,0,0,11.0,0,0,9.0,11.0,20.0,9,LeKi,jv
+Pk-/jv-kilpailut,2015-04-24,female 63,Johansson Saana,58.75,47.0,0,0,60.0,0,0,47.0,60.0,107.0,16,TP,pk
+Pk-/jv-kilpailut,2015-04-24,female 63,Pääkkö Anne,62.2,35.0,0,0,51.0,0,0,35.0,51.0,86.0,25,TP,pk
+Pk-/jv-kilpailut,2015-04-24,female 69,Gleisner Emma,65.8,46.0,0,0,50.0,0,0,46.0,50.0,96.0,18,LeKi,jv
+Pk-/jv-kilpailut,2015-04-24,female 75+,Häkli Maria,84.35,33.0,0,0,44.0,0,0,33.0,44.0,77.0,33,LeKi,jv
+Pk-/jv-kilpailut,2015-04-25,female 75+,Pirttijoki Pia,79.45,33.0,0,0,41.0,0,0,33.0,41.0,74.0,31,TP,pk
+Pk-/jv-kilpailut,2015-04-24,male 56,Mamia Harri,55.15,36.0,0,0,47.0,0,0,36.0,47.0,83.0,14,LeKi,jv
+Pk-/jv-kilpailut,2015-04-24,male 56,Häkli Artturi,37.4,30.0,0,0,42.0,0,0,30.0,42.0,72.0,11,LeKi,jv
+Pk-/jv-kilpailut,2015-04-24,male 56,Saari Svantte,42.2,26.0,0,0,33.0,0,0,26.0,33.0,59.0,13,TaSi,pk
+Pk-/jv-kilpailut,2015-04-24,male 56,Savolainen Iiro,43.8,13.0,0,0,15.0,0,0,13.0,15.0,28.0,12,LeKi,jv
+Pk-/jv-kilpailut,2015-04-24,male 85,Helin Markus,80.7,28.0,0,0,35.0,0,0,28.0,35.0,63.0,13,TaSi,pk
+Pk-/jv-kilpailut,2015-04-24,male 105+,Aho Roope,149.05,85.0,0,0,110.0,0,0,85.0,110.0,195.0,22,LeKi,pk

@@ -1,0 +1,26 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC-CUP,1994-01-22,male,Henrik Herr,91.0,130.0,0.0,0.0,155.0,0.0,0.0,130.0,155.0,285.0,28,AK Viking
+CWC-CUP,1994-01-22,male,Peter K. Nielsen,95.0,130.0,0.0,0.0,155.0,0.0,0.0,130.0,155.0,285.0,33,Roskilde AK
+CWC-CUP,1994-01-22,male,Henrik Nobel,92.0,125.0,0.0,0.0,155.0,0.0,0.0,125.0,155.0,280.0,20,AK Gotha
+CWC-CUP,1994-01-22,male,Bo Hegnsborg,84.0,110.0,0.0,0.0,130.0,0.0,0.0,110.0,130.0,240.0,18,AK Viking
+CWC-CUP,1994-01-22,male,Peter Pfeiffer,92.0,112.5,0.0,0.0,137.5,0.0,0.0,112.5,137.5,250.0,22,IK 99
+CWC-CUP,1994-01-22,male,Nils Erlandsen,120.0,120.0,0.0,0.0,150.0,0.0,0.0,120.0,150.0,270.0,23,Ringsted IF
+CWC-CUP,1994-01-22,male,Henrik Kaus,91.0,110.0,0.0,0.0,135.0,0.0,0.0,110.0,135.0,245.0,18,AK Viking
+CWC-CUP,1994-01-22,male,Carsten Poder,54.0,70.0,0.0,0.0,75.0,0.0,0.0,70.0,75.0,145.0,41,AK Viking
+CWC-CUP,1994-01-22,male,Esben Madsen,72.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,25,AK Dan
+CWC-CUP,1994-01-22,male,Søren Poder,46.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,13,AK Viking
+CWC-CUP,1994-01-22,male,Franklin H. Jessen,71.0,70.0,0.0,0.0,100.0,0.0,0.0,70.0,100.0,170.0,31,VK Ares
+CWC-CUP,1994-01-22,male,Kenneth Larsen,80.0,77.5,0.0,0.0,100.0,0.0,0.0,77.5,100.0,177.5,22,Roskilde AK
+CWC-CUP,1994-01-22,male,Bo Nielsen,85.0,82.5,0.0,0.0,100.0,0.0,0.0,82.5,100.0,182.5,27,VK Ares
+CWC-CUP,1994-01-22,male,Kim Tuukkaja,90.0,80.0,0.0,0.0,102.5,0.0,0.0,80.0,102.5,182.5,25,AK Viking
+CWC-CUP,1994-01-22,male,Johnny Kaas Sørensen,93.0,77.5,0.0,0.0,107.5,0.0,0.0,77.5,107.5,185.0,29,VK Ares
+CWC-CUP,1994-01-22,female,Rikke Moosdorf,61.0,70.0,0.0,0.0,87.5,0.0,0.0,70.0,87.5,157.5,29,AK Jyden
+CWC-CUP,1994-01-22,female,Dorthe Marie Giessing,58.0,52.5,0.0,0.0,75.0,0.0,0.0,52.5,75.0,127.5,27,AK Jyden
+CWC-CUP,1994-01-22,female,Birgitte Olsen,75.0,60.0,0.0,0.0,85.0,0.0,0.0,60.0,85.0,145.0,27,Roskilde AK
+CWC-CUP,1994-01-22,female,Annitta Henriksen,63.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,26,AK Heros
+CWC-CUP,1994-01-22,female,Leena Tuukkaja,66.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,26,AK Viking
+CWC-CUP,1994-01-22,female,Maj Hansen,62.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,17,AK Viking
+CWC-CUP,1994-01-22,female,Lene Spangsmann Madsen,68.0,47.5,0.0,0.0,60.0,0.0,0.0,47.5,60.0,107.5,21,AK Jyden
+CWC-CUP,1994-01-22,female,Tulle Krøyer,77.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,19,AK Jyden
+CWC-CUP,1994-01-22,female,Kisser Lehnert,68.0,42.5,0.0,0.0,57.5,0.0,0.0,42.5,57.5,100.0,27,Roskilde AK
+CWC-CUP,1994-01-22,female,Berith Nielsen,58.0,40.0,0.0,0.0,45.0,0.0,0.0,40.0,45.0,85.0,25,AK Jyden

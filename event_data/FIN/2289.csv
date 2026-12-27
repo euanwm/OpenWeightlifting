@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset (JoPuPo),2023-05-07,female 49,Multanen Hanna,49.0,50.0,0,0,54.0,0,0,50.0,54.0,104.0,42,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,female 49,Sääksjärvi Sanna,48.9,46.0,0,0,56.0,0,0,46.0,56.0,102.0,33,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,female 55,Heikkinen Eveliina,53.1,48.0,0,0,59.0,0,0,48.0,59.0,107.0,27,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,female 59,Kirkanen Anette,56.05,75.0,0,0,90.0,0,0,75.0,90.0,165.0,23,RoRe,ks
+Kansalliset (JoPuPo),2023-05-07,female 71,Lehtonen Aksana,71.0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,23,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,female 81,Loppukaarre Inka,76.3,50.0,0,0,70.0,0,0,50.0,70.0,120.0,32,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,female 87,Kinnunen Eve,81.65,55.0,0,0,70.0,0,0,55.0,70.0,125.0,23,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,male 61,Pölönen Vilho,59.3,36.0,0,0,44.0,0,0,36.0,44.0,80.0,13,JoPuPo,jv
+Kansalliset (JoPuPo),2023-05-07,male 81,Tikka Ville,77.6,75.0,0,0,93.0,0,0,75.0,93.0,168.0,24,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,male 81,Kuosmanen Arto,75.4,60.0,0,0,75.0,0,0,60.0,75.0,135.0,58,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,male 81,Ruotsalainen Toivo,78.6,48.0,0,0,67.0,0,0,48.0,67.0,115.0,79,KuKi,ks
+Kansalliset (JoPuPo),2023-05-07,male 89,Hartikainen Iiro,86.3,119.0,0,0,141.0,0,0,119.0,141.0,260.0,45,JoPuPo,ks
+Kansalliset (JoPuPo),2023-05-07,male 89,Turunen Antti,88.6,100.0,0,0,125.0,0,0,100.0,125.0,225.0,34,JoPuPo,jv
+Kansalliset (JoPuPo),2023-05-07,male 89,Lappalainen Mika,83.9,70.0,0,0,90.0,0,0,70.0,90.0,160.0,51,JoPuPo,ks

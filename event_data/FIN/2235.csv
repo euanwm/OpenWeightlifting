@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnalliset kilpailut (KaKa),2023-03-04,female 49,Antila Elsi,48.0,23.0,0,0,33.0,0,0,23.0,33.0,56.0,14,KaKa,jv
+Piirikunnalliset kilpailut (KaKa),2023-03-04,female 59,Antila Veera,56.3,30.0,0,0,38.0,0,0,30.0,38.0,68.0,16,KaKa,jv
+Piirikunnalliset kilpailut (KaKa),2023-03-04,male 73,Samppala Hannu,71.5,60.0,0,0,75.0,0,0,60.0,75.0,135.0,63,KaKa,pk
+Piirikunnalliset kilpailut (KaKa),2023-03-04,male 89,Purola Taisto,81.8,40.0,0,0,54.0,0,0,40.0,54.0,94.0,79,KPK,pk

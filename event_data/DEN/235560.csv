@@ -1,0 +1,20 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM BEGYNDER,2003-04-12,male,Morten Henge,70.0,57.5,0.0,0.0,82.5,0.0,0.0,57.5,82.5,140.0,18,AK Frem
+JM BEGYNDER,2003-04-12,male,Nicolai Grue Nymark,71.0,62.5,0.0,0.0,77.5,0.0,0.0,62.5,77.5,140.0,14,AK Jyden
+JM BEGYNDER,2003-04-12,male,Lasse Slaikjer,66.0,60.0,0.0,0.0,72.5,0.0,0.0,60.0,72.5,132.5,16,AK Jyden
+JM BEGYNDER,2003-04-12,male,Jacob Jensen,60.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,15,AK Jyden
+JM BEGYNDER,2003-04-12,male,Gunnar Jensen,71.0,47.5,0.0,0.0,67.5,0.0,0.0,47.5,67.5,115.0,15,VK 49
+JM BEGYNDER,2003-04-12,male,Mark Lund Olesen,34.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,11,VK 49
+JM BEGYNDER,2003-04-12,male,Mike Andersen,90.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,19,AK Heros
+JM BEGYNDER,2003-04-12,male,Pauli Hoffland,67.0,27.5,0.0,0.0,52.5,0.0,0.0,27.5,52.5,80.0,2002,VK 49
+JM BEGYNDER,2003-04-12,male,Carsten Nyborg,68.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,13,AK Jyden
+JM BEGYNDER,2003-04-12,male,Marck Madsen,62.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,11,VK 49
+JM BEGYNDER,2003-04-12,male,Michael Nyborg,76.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,11,AK Jyden
+JM BEGYNDER,2003-04-12,male,Christoffer Bachmann,56.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,12,VK 49
+JM BEGYNDER,2003-04-12,male,Lasse Rachlitz,44.0,15.0,0.0,0.0,15.0,0.0,0.0,15.0,15.0,30.0,2002,VK 49
+JM BEGYNDER,2003-04-12,female,Tina Hansen,72.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,30,AK Jyden
+JM BEGYNDER,2003-04-12,female,Mia Ørvad Jensen,49.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,23,AK Jyden
+JM BEGYNDER,2003-04-12,female,Mona Al-Haj,61.0,42.5,0.0,0.0,47.5,0.0,0.0,42.5,47.5,90.0,23,AK Jyden
+JM BEGYNDER,2003-04-12,female,Merethe Alexandersen,65.0,37.5,0.0,0.0,45.0,0.0,0.0,37.5,45.0,82.5,34,AK Jyden
+JM BEGYNDER,2003-04-12,female,Mette Bus,57.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,21,AK Jyden
+JM BEGYNDER,2003-04-12,female,Ramona Wolther,98.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,24,VK Herkules

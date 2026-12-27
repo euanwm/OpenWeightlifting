@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,2021-03-20,female 59 kg,Heiðrún Stella Þorvaldsdóttir,57.1,65.0,70.0,73.0,78.0,80.0,85.0,73.0,85.0,158.0,28,HEN,S
+Íslandsmeistaramót,2021-03-20,female 59 kg,Heiða Mist Kristjánsdóttir,58.75,44.0,47.0,50.0,52.0,55.0,58.0,50.0,58.0,108.0,24,LFK,S
+Íslandsmeistaramót,2021-03-20,female 64 kg,Amalía Ósk Sigurðardóttir,62.05,70.0,74.0,-78.0,95.0,-100.0,100.0,74.0,100.0,174.0,24,LFM,S
+Íslandsmeistaramót,2021-03-20,female 64 kg,Íris Rut Jónsdóttir,60.65,66.0,69.0,71.0,88.0,91.0,-95.0,71.0,91.0,162.0,30,MAS,S
+Íslandsmeistaramót,2021-03-20,female 64 kg,Steinunn Anna Svansdóttir,61.1,63.0,67.0,70.0,78.0,83.0,-90.0,70.0,83.0,153.0,23,LFK,U23
+Íslandsmeistaramót,2021-03-20,female 64 kg,Svandís Viðja Víðisdóttir,63.2,62.0,65.0,-68.0,78.0,82.0,-85.0,65.0,82.0,147.0,23,UFS,U23
+Íslandsmeistaramót,2021-03-20,female 64 kg,Hrafnhildur Finnbogadóttir,63.5,61.0,-65.0,-65.0,-75.0,75.0,78.0,61.0,78.0,139.0,21,LFG,U23
+Íslandsmeistaramót,2021-03-20,female 64 kg,Tinna María Stefnisdóttir,64.0,50.0,-55.0,55.0,65.0,-70.0,-70.0,55.0,65.0,120.0,16,LFR,U17
+Íslandsmeistaramót,2021-03-20,female 71 kg,Eygló Fanndal Sturludóttir,68.5,75.0,80.0,83.0,98.0,102.0,105.0,83.0,105.0,188.0,20,LFK,U20
+Íslandsmeistaramót,2021-03-20,female 71 kg,Hrund Scheving,69.95,72.0,75.0,78.0,92.0,95.0,-98.0,78.0,95.0,173.0,43,LFK,M40
+Íslandsmeistaramót,2021-03-20,female 71 kg,Helena Pétursdóttir,68.35,71.0,-74.0,76.0,91.0,96.0,-100.0,76.0,96.0,172.0,25,HEN,S
+Íslandsmeistaramót,2021-03-20,female 71 kg,Alma Hrönn Káradóttir,68.0,70.0,74.0,-78.0,90.0,95.0,-100.0,74.0,95.0,169.0,37,LFK,M35
+Íslandsmeistaramót,2021-03-20,female 71 kg,Viktoría Rós Guðmundsdóttir,69.0,-68.0,68.0,72.0,88.0,92.0,-95.0,72.0,92.0,164.0,30,UFS,S
+Íslandsmeistaramót,2021-03-20,female 71 kg,Kristín Dóra Sigurðardóttir,69.9,67.0,-71.0,-71.0,80.0,85.0,-88.0,67.0,85.0,152.0,20,LFM,U20
+Íslandsmeistaramót,2021-03-20,female 71 kg,Margrét Þórhildur Jóhannsdóttir,64.75,61.0,64.0,-67.0,75.0,78.0,81.0,64.0,81.0,145.0,24,LFK,S
+Íslandsmeistaramót,2021-03-20,female 71 kg,Tinna Marín Sigurðardóttir,65.85,50.0,55.0,60.0,70.0,76.0,81.0,60.0,81.0,141.0,21,LFR,U23
+Íslandsmeistaramót,2021-03-20,female 71 kg,Auður Arna Eyþórsdóttir,68.65,53.0,58.0,61.0,73.0,77.0,-80.0,61.0,77.0,138.0,23,LFG,U23
+Íslandsmeistaramót,2021-03-20,female 71 kg,Sólveig Þórðardóttir,67.0,-52.0,53.0,56.0,60.0,64.0,-66.0,56.0,64.0,120.0,17,LFR,U17
+Íslandsmeistaramót,2021-03-20,female 71 kg,Þórhildur Kristbjörnsdóttir,65.6,45.0,48.0,50.0,62.0,66.0,-71.0,50.0,66.0,116.0,20,LFR,U20
+Íslandsmeistaramót,2021-03-20,female 71 kg,Hildur Guðbjarnadóttir,66.45,45.0,47.0,51.0,55.0,60.0,-64.0,51.0,60.0,111.0,17,LFR,U17
+Íslandsmeistaramót,2021-03-20,female 71 kg,Valdís María Sigurðardóttir,64.25,40.0,42.0,45.0,-54.0,54.0,-58.0,45.0,54.0,99.0,17,LFR,U17
+Íslandsmeistaramót,2021-03-20,female 76 kg,Elín Birna Hallgrímsdóttir,73.55,63.0,66.0,71.0,78.0,82.0,88.0,71.0,88.0,159.0,21,LFR,U23
+Íslandsmeistaramót,2021-03-20,female 76 kg,Guðbjörg Valdimarsdóttir,74.0,-65.0,67.0,71.0,85.0,-90.0,-90.0,71.0,85.0,156.0,25,HEN,S
+Íslandsmeistaramót,2021-03-20,female 76 kg,Guðný Björk Stefánsdóttir,73.7,-60.0,63.0,65.0,65.0,-70.0,75.0,65.0,75.0,140.0,20,LFG,U20
+Íslandsmeistaramót,2021-03-20,female 76 kg,Erna Héðinsdóttir,75.25,55.0,60.0,-63.0,68.0,73.0,-78.0,60.0,73.0,133.0,45,LFR,M45
+Íslandsmeistaramót,2021-03-20,female 81 kg,Anna Elísabet Stark,80.1,-64.0,64.0,69.0,83.0,85.0,-88.0,69.0,85.0,154.0,22,LFK,U23
+Íslandsmeistaramót,2021-03-20,female 87 kg,Valdís Bjarnadóttir,81.9,65.0,68.0,72.0,-88.0,90.0,95.0,72.0,95.0,167.0,27,LFR,S
+Íslandsmeistaramót,2021-03-20,female 87 kg,Anna Guðrún Halldórsdóttir,81.95,50.0,53.0,55.0,68.0,71.0,74.0,55.0,74.0,129.0,52,HEN,M50
+Íslandsmeistaramót,2021-03-20,female 87 kg,Unnur Sjöfn Jónasdóttir,84.85,42.0,46.0,50.0,63.0,-68.0,-70.0,50.0,63.0,113.0,17,LFG,U17
+Íslandsmeistaramót,2021-03-20,female 87+ kg,Indíana Lind Gylfadóttir,91.25,-70.0,71.0,74.0,82.0,-86.0,88.0,74.0,88.0,162.0,21,LFG,U23
+Íslandsmeistaramót,2021-03-20,male 73 kg,Einar Ingi Jónsson,73.0,105.0,109.0,-113.0,135.0,140.0,0.0,109.0,140.0,249.0,25,LFR,S
+Íslandsmeistaramót,2021-03-20,male 73 kg,Bjarki Breiðfjörð,71.3,91.0,-96.0,-96.0,100.0,-105.0,-105.0,91.0,100.0,191.0,18,UFS,U20
+Íslandsmeistaramót,2021-03-20,male 81 kg,Brynjar Logi Halldórsson,80.15,110.0,-115.0,-115.0,125.0,130.0,136.0,110.0,136.0,246.0,19,LFR,U20
+Íslandsmeistaramót,2021-03-20,male 81 kg,Árni Rúnar Baldursson,74.45,105.0,110.0,-115.0,-135.0,135.0,-137.0,110.0,135.0,245.0,26,LFR,S
+Íslandsmeistaramót,2021-03-20,male 81 kg,Birkir Örn Jónsson,80.6,-115.0,-117.0,-117.0,0.0,0.0,0.0,0.0,0.0,0.0,26,LFG,S
+Íslandsmeistaramót,2021-03-20,male 89 kg,Jóhann Valur Jónsson,83.5,90.0,95.0,-100.0,100.0,107.0,110.0,95.0,110.0,205.0,19,LFG,U20
+Íslandsmeistaramót,2021-03-20,male 89 kg,Jóel Kristjánsson,88.95,90.0,-95.0,-98.0,110.0,-115.0,-120.0,90.0,110.0,200.0,19,LFR,U20
+Íslandsmeistaramót,2021-03-20,male 102 kg,Bernharð Anton Jónsson,100.0,85.0,-92.0,-92.0,95.0,102.0,-110.0,85.0,102.0,187.0,25,ARM,S

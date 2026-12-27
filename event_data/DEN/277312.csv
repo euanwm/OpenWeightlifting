@@ -1,0 +1,60 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM ungdom 2026,2026-01-31,male -39kg,Elias Riis,38.45,22.0,-24.0,-24.0,27.0,30.0,32.0,22.0,32.0,54.0,10,Alfa Omega
+DM ungdom 2026,2026-01-31,male -39kg,Sigurd Vigsø Gade,34.45,-18.0,18.0,-21.0,21.0,23.0,26.0,18.0,26.0,44.0,10,Århus Crossfit Vægtløftning
+DM ungdom 2026,2026-01-31,male -39kg,Sejr Arent,27.45,14.0,-16.0,16.0,20.0,-23.0,23.0,16.0,23.0,39.0,8,Alfa Omega
+DM ungdom 2026,2026-01-31,male -39kg,Frederik Zeibell Severinsen,36.65,14.0,-16.0,16.0,18.0,21.0,-23.0,16.0,21.0,37.0,9,AK Viking
+DM ungdom 2026,2026-01-31,male -39kg,Felix Folmann Finne,32.65,14.0,16.0,-18.0,18.0,19.0,20.0,16.0,20.0,36.0,9,AK Dan
+DM ungdom 2026,2026-01-31,male -39kg,Konrad Fosbo,28.75,8.0,10.0,11.0,10.0,12.0,-15.0,11.0,12.0,23.0,7,Alfa Omega
+DM ungdom 2026,2026-01-31,male -39kg,Opie Green,30.75,-8.0,8.0,-10.0,10.0,12.0,-15.0,8.0,12.0,20.0,8,Alfa Omega
+DM ungdom 2026,2026-01-31,male -44kg,Thor Jensen,41.55,25.0,28.0,33.0,35.0,39.0,42.0,33.0,42.0,75.0,11,Ålholm IF
+DM ungdom 2026,2026-01-31,male -44kg,Arthur Francker,42.95,12.0,14.0,16.0,15.0,20.0,23.0,16.0,23.0,39.0,11,VK Esbern Snare
+DM ungdom 2026,2026-01-31,male -50kg,Andreas Bojsen,45.45,27.0,30.0,32.0,37.0,40.0,-42.0,32.0,40.0,72.0,13,VK 49
+DM ungdom 2026,2026-01-31,male -50kg,Jordan Arnaud Prehn,45.25,-25.0,25.0,-30.0,31.0,33.0,35.0,25.0,35.0,60.0,11,Alfa Omega
+DM ungdom 2026,2026-01-31,male -56kg,Aksel Vigsø Gade,53.85,40.0,43.0,45.0,50.0,53.0,-55.0,45.0,53.0,98.0,14,Århus Crossfit Vægtløftning
+DM ungdom 2026,2026-01-31,male -56kg,Hugo Møller Andersen,52.85,25.0,27.0,28.0,35.0,37.0,39.0,28.0,39.0,67.0,14,IK 99
+DM ungdom 2026,2026-01-31,male -56kg,Elias Høier Albrechtsen,51.45,21.0,24.0,26.0,27.0,29.0,32.0,26.0,32.0,58.0,10,AK Viking
+DM ungdom 2026,2026-01-31,male -56kg,Hjalmer Homann,52.75,21.0,24.0,-26.0,27.0,30.0,34.0,24.0,34.0,58.0,12,AK Viking
+DM ungdom 2026,2026-01-31,male -56kg,Nicolai Lindvig Nielsen,55.25,17.0,20.0,-25.0,-20.0,20.0,25.0,20.0,25.0,45.0,13,AK Heros
+DM ungdom 2026,2026-01-31,male -60kg,Calvin Nielsen,57.15,36.0,38.0,40.0,44.0,47.0,-50.0,40.0,47.0,87.0,13,AK Viking
+DM ungdom 2026,2026-01-31,male -71kg,Malthe Gehlert Povlsen,68.75,67.0,70.0,-72.0,81.0,84.0,-86.0,70.0,84.0,154.0,16,AK Jyden
+DM ungdom 2026,2026-01-31,male -79kg,Jens Ole Frederiksen,75.05,63.0,67.0,-70.0,80.0,85.0,90.0,67.0,90.0,157.0,15,Bagsværd VK
+DM ungdom 2026,2026-01-31,male -79kg,Frederik Francker,76.75,55.0,-60.0,60.0,-70.0,70.0,-75.0,60.0,70.0,130.0,15,VK Esbern Snare
+DM ungdom 2026,2026-01-31,male -88kg,Emil Damgaard Lauridsen,85.55,54.0,59.0,-63.0,70.0,75.0,78.0,59.0,78.0,137.0,15,AK Heros
+DM ungdom 2026,2026-01-31,male -88kg,Hannibal Rørbøl,85.05,55.0,59.0,-62.0,70.0,-74.0,77.0,59.0,77.0,136.0,16,Bagsværd VK
+DM ungdom 2026,2026-01-31,male -94kg,Morten Hyldahl Nissen,89.85,95.0,99.0,-102.0,110.0,116.0,-121.0,99.0,116.0,215.0,15,Svendborg Atlet Club
+DM ungdom 2026,2026-01-31,male -94kg,Kristian Witthøft,89.05,65.0,70.0,75.0,80.0,90.0,95.0,75.0,95.0,170.0,16,VK Esbern Snare
+DM ungdom 2026,2026-01-31,male +94kg,Wilhelm Niels Juel Hansen,94.75,50.0,55.0,-60.0,65.0,70.0,76.0,55.0,76.0,131.0,16,Svendborg Atlet Club
+DM ungdom 2026,2026-01-31,female -35kg,Nova Gry Simonsen,34.35,-23.0,23.0,24.0,30.0,32.0,35.0,24.0,35.0,59.0,9,AK Viking
+DM ungdom 2026,2026-01-31,female -35kg,Asta Fuglsang,33.15,21.0,23.0,-24.0,29.0,31.0,-32.0,23.0,31.0,54.0,11,AK Viking
+DM ungdom 2026,2026-01-31,female -35kg,Emma Stelvig,34.85,14.0,-17.0,-17.0,20.0,-23.0,25.0,14.0,25.0,39.0,10,AK Heros
+DM ungdom 2026,2026-01-31,female -35kg,Astha Wildebrandt,31.95,14.0,16.0,17.0,19.0,21.0,-23.0,17.0,21.0,38.0,11,AK Viking
+DM ungdom 2026,2026-01-31,female -35kg,Alba Babore Skyhøj,26.05,13.0,-15.0,-15.0,16.0,18.0,20.0,13.0,20.0,33.0,9,Alfa Omega
+DM ungdom 2026,2026-01-31,female -35kg,Mila Babore Skyhøj,26.85,13.0,15.0,-16.0,16.0,18.0,-20.0,15.0,18.0,33.0,9,Alfa Omega
+DM ungdom 2026,2026-01-31,female -35kg,Nyima Vejrup-Andersen,30.75,12.0,-13.0,13.0,16.0,18.0,-20.0,13.0,18.0,31.0,9,AK Viking
+DM ungdom 2026,2026-01-31,female -35kg,Merle Hansen,27.85,11.0,12.0,13.0,13.0,15.0,17.0,13.0,17.0,30.0,10,AK Viking
+DM ungdom 2026,2026-01-31,female -35kg,Carla Viola Mark Johansen,31.45,10.0,11.0,12.0,-12.0,13.0,16.0,12.0,16.0,28.0,8,AK Viking
+DM ungdom 2026,2026-01-31,female -35kg,Nanna Vangaa Larsen,33.85,10.0,11.0,12.0,12.0,14.0,16.0,12.0,16.0,28.0,8,AK Viking
+DM ungdom 2026,2026-01-31,female -40kg,Nora Larsen,36.25,23.0,26.0,28.0,33.0,35.0,38.0,28.0,38.0,66.0,11,AK Dan
+DM ungdom 2026,2026-01-31,female -40kg,Agnete Nissen,39.05,24.0,26.0,28.0,32.0,35.0,-37.0,28.0,35.0,63.0,11,AK Viking
+DM ungdom 2026,2026-01-31,female -40kg,Isabella Hinke Bare,38.05,22.0,-24.0,-24.0,28.0,30.0,32.0,22.0,32.0,54.0,10,AK Viking
+DM ungdom 2026,2026-01-31,female -40kg,Gabriella Valentina Sørensen,37.95,22.0,-24.0,-24.0,28.0,30.0,-32.0,22.0,30.0,52.0,10,AK Viking
+DM ungdom 2026,2026-01-31,female -40kg,Asta Stelvig,39.15,12.0,-14.0,14.0,-16.0,16.0,-20.0,14.0,16.0,30.0,14,AK Heros
+DM ungdom 2026,2026-01-31,female -40kg,Asta Bay Jensen,36.25,13.0,14.0,-15.0,14.0,15.0,-16.0,14.0,15.0,29.0,10,Alfa Omega
+DM ungdom 2026,2026-01-31,female -44kg,Sofie Vigsø Hallal,42.85,26.0,28.0,-30.0,36.0,39.0,41.0,28.0,41.0,69.0,12,Århus Crossfit Vægtløftning
+DM ungdom 2026,2026-01-31,female -44kg,Mallie Eggeling Jensen,40.65,19.0,21.0,-23.0,22.0,26.0,28.0,21.0,28.0,49.0,10,AK Viking
+DM ungdom 2026,2026-01-31,female -44kg,Ea Rosborg,40.15,18.0,21.0,-24.0,22.0,25.0,27.0,21.0,27.0,48.0,20,Århus Atlet Klub
+DM ungdom 2026,2026-01-31,female -44kg,Sebah Abdu Ahmed,40.75,14.0,16.0,-18.0,17.0,19.0,-20.0,16.0,19.0,35.0,11,AK Viking
+DM ungdom 2026,2026-01-31,female -48kg,Ida Marie Bjørnstrup,45.55,47.0,50.0,-53.0,57.0,61.0,63.0,50.0,63.0,113.0,14,Ålholm IF
+DM ungdom 2026,2026-01-31,female -48kg,Lotus Bløndal Skovgaard,45.85,16.0,18.0,20.0,20.0,22.0,24.0,20.0,24.0,44.0,8,AK Viking
+DM ungdom 2026,2026-01-31,female -53kg,Alberte Saugmann Schmidt,51.95,53.0,55.0,-57.0,72.0,74.0,-75.0,55.0,74.0,129.0,15,AK Viking
+DM ungdom 2026,2026-01-31,female -53kg,Eleanor Nørløv,49.05,26.0,28.0,30.0,33.0,36.0,38.0,30.0,38.0,68.0,11,AK Viking
+DM ungdom 2026,2026-01-31,female -53kg,Ea Folmann Finne,48.35,21.0,23.0,26.0,28.0,32.0,36.0,26.0,36.0,62.0,11,AK Dan
+DM ungdom 2026,2026-01-31,female -53kg,Alva Augusta Bloch,51.35,18.0,-21.0,-23.0,20.0,22.0,24.0,18.0,24.0,42.0,10,AK Viking
+DM ungdom 2026,2026-01-31,female -53kg,Malou Stendal Bruun,48.05,11.0,13.0,-15.0,12.0,14.0,16.0,13.0,16.0,29.0,9,Alfa Omega
+DM ungdom 2026,2026-01-31,female -58kg,Smilla Dines Nørgaard,54.95,57.0,60.0,-62.0,70.0,73.0,-75.0,60.0,73.0,133.0,13,AK Viking
+DM ungdom 2026,2026-01-31,female -58kg,Erika Holmsteen,56.35,27.0,29.0,31.0,33.0,36.0,38.0,31.0,38.0,69.0,11,AK Viking
+DM ungdom 2026,2026-01-31,female -63kg,Edith Ilsøe Simmelkjær,62.65,44.0,48.0,-50.0,64.0,68.0,-70.0,48.0,68.0,116.0,14,Bagsværd VK
+DM ungdom 2026,2026-01-31,female -69kg,Rikke Christiani,68.35,67.0,-70.0,-70.0,75.0,80.0,-85.0,67.0,80.0,147.0,16,IK 99
+DM ungdom 2026,2026-01-31,female -69kg,Ellen Schroll,65.65,-44.0,44.0,47.0,53.0,57.0,-60.0,47.0,57.0,104.0,15,Århus Crossfit Vægtløftning
+DM ungdom 2026,2026-01-31,female -69kg,Sille Nordal,63.85,30.0,34.0,37.0,40.0,44.0,-48.0,37.0,44.0,81.0,11,AK Dan
+DM ungdom 2026,2026-01-31,female -77kg,Katrine Foged Lauritzen,72.75,44.0,47.0,50.0,45.0,48.0,51.0,50.0,51.0,101.0,15,Århus Crossfit Vægtløftning

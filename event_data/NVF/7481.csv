@@ -1,13 +1,41 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Junior Kvinner,Linn Christina Larssen,77,62,65,67,80,84,-87,67,84,151
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner,Eva Kristin Erikson,86,63,66,68,-80,80,84,68,84,152
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Ungdom Kvinner,Emine Tefre Grønnevik,48,43,45,47,53,57,-59,47,57,104
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Veteran Kvinner over 45,Ingeborg Endresen,999,58,-62,-62,75,80,84,58,84,142
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Junior Kvinner,Trine Endestad Hellevang,77,70,74,76,90,93,-95,76,93,169
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner,Caroline Røsbø,77,63,-66,66,85,89,-92,66,89,155
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Veteran Kvinner over 35,Kine Krøs,58,-55,-55,55,73,76,-78,55,76,131
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Veteran Kvinner over 40,Heidrun S. Sigurdardottir,86,-68,68,70,88,91,93,70,93,163
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner,Sara Broe Østvold,63,63,-65,-65,75,78,80,63,80,143
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner,Lilly Småland,77,63,66,69,88,91,-93,69,91,160
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner,Tine Rognaldsen Pedersen,77,75,79,82,100,104,108,82,108,190
-Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner,Veslemøy Kollstad,77,80,84,-87,100,105,110,84,110,194
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Junior Kvinner 77kg,Linn Christina Larssen,0,62,65,67,80,84,-87,67,84,151,0,Larvik AK,Junior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 86kg,Eva Kristin Erikson,0,63,66,68,-80,80,84,68,84,152,0,Spydeberg Atletene,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Ungdom Kvinner 48kg,Emine Tefre Grønnevik,0,43,45,47,53,57,-59,47,57,104,0,Tambarskjelvar IL,Ungdom Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Veteran Kvinner over 45 +86kg,Ingeborg Endresen,0,58,-62,-62,75,80,84,58,84,142,0,AK Bjørgvin,Veteran Kvinner over 45,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Junior Kvinner 77kg,Trine Endestad Hellevang,0,70,74,76,90,93,-95,76,93,169,0,Tambarskjelvar IL,Junior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 77kg,Caroline Røsbø,0,63,-66,66,85,89,-92,66,89,155,0,AK Bjørgvin,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Veteran Kvinner over 35 58kg,Kine Krøs,0,-55,-55,55,73,76,-78,55,76,131,0,Spydeberg Atletene,Veteran Kvinner over 35,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Veteran Kvinner over 40 86kg,Heidrun S. Sigurdardottir,0,-68,68,70,88,91,93,70,93,163,0,Larvik AK,Veteran Kvinner over 40,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 63kg,Sara Broe Østvold,0,63,-65,-65,75,78,80,63,80,143,0,Spydeberg Atletene,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 77kg,Lilly Småland,0,63,66,69,88,91,-93,69,91,160,0,AK Bjørgvin,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 77kg,Tine Rognaldsen Pedersen,0,75,79,82,100,104,108,82,108,190,0,Tambarskjelvar IL,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 77kg,Veslemøy Kollstad,0,80,84,-87,100,105,110,84,110,194,0,Larvik AK,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 77kg,Karoline Aadne,0,75,-78,-78,97,-100,-100,75,97,172,0,Larvik AK,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 86kg,Lone Kalland,0,80,84,86,105,110,-115,86,110,196,0,Tambarskjelvar IL,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Veteran Kvinner over 35 69kg,Iselin Hatlenes,0,69,-72,72,80,83,-85,72,83,155,0,AK Bjørgvin,Veteran Kvinner over 35,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Veteran Kvinner over 40 77kg,Linda Espenes,0,73,77,-81,85,90,-93,77,90,167,0,Spydeberg Atletene,Veteran Kvinner over 40,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Junior Kvinner 86kg,Mathilde Loy Enger,0,-70,70,74,91,95,-98,74,95,169,0,AK Bjørgvin,Junior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 58kg,Rebekka Tao Jacobsen,0,76,78,80,100,103,105,80,105,185,0,Larvik AK,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 69kg,Marit Årdalsbakke,0,80,84,87,100,-106,-108,87,100,187,0,Tambarskjelvar IL,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,female - Senior Kvinner 77kg,Tinna Henriette Ringsaker,0,74,-77,-77,90,95,99,74,99,173,0,Spydeberg Atletene,Senior Kvinner,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Junior Menn 79kg,Aksel Lykkebø Svorstøl,0,90,-95,-95,110,115,120,90,120,210,0,Tambarskjelvar IL,Junior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 94kg,Jakob Bergander,0,95,100,-103,120,125,-128,100,125,225,0,Spydeberg Atletene,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 110kg,Mikal Akseth,0,117,120,-123,145,-150,-150,120,145,265,0,Hitra VK,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Ungdom Menn 94kg,Nikolai K. Aadland,0,110,-115,-115,137,141,144,110,144,254,0,AK Bjørgvin,Ungdom Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 65kg,Kim Alexander Kvernø,0,93,-95,95,115,118,121,95,121,216,0,Hitra VK,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 88kg,Jonas Grønstad,0,-105,105,110,127,133,-137,110,133,243,0,Spydeberg Atletene,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 88kg,Bent André Midtbø,0,107,-111,-111,135,140,145,107,145,252,0,AK Bjørgvin,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 110kg,Sindre Rørstadbotnen,0,117,122,-125,150,156,-160,122,156,278,0,Tambarskjelvar IL,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Junior Menn 88kg,Alvolai Myrvang Røyseth,0,114,117,119,140,-145,145,119,145,264,0,Tambarskjelvar IL,Junior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Junior Menn 94kg,Teo Martinus Mork-Tøvik,0,117,120,-123,145,150,153,120,153,273,0,Hitra VK,Junior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 88kg,Markus Gulliksen,0,-100,100,-105,130,-135,135,100,135,235,0,Spydeberg Atletene,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn +110kg,Arnes Hrnjic,0,114,119,-123,150,-155,156,119,156,275,0,AK Bjørgvin,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 79kg,Remy Heggvik Aune,0,113,115,119,153,157,165,119,165,284,0,Hitra VK,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 88kg,Kristen Røyseth,0,110,-113,-113,-140,-140,-140,110,0.0,0.0,0,Tambarskjelvar IL,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 88kg,Adrian Henneli,0,122,126,131,150,-154,-154,131,150,281,0,AK Bjørgvin,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn 94kg,Julius Ellertsson,0,120,124,126,147,152,-155,126,152,278,0,Spydeberg Atletene,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Junior Menn 79kg,Rasmus Heggvik Aune,0,-106,106,-109,142,-149,-152,106,142,248,0,Hitra VK,Junior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn +110kg,Ragnar G. Holme,0,167,172,-176,200,210,0,172,210,382,0,Tambarskjelvar IL,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn +110kg,Sindre K. Nesheim,0,115,120,123,-158,158,-171,123,158,281,0,AK Bjørgvin,Senior Menn,Spydeberg
+Spydeberg Atletene Norgesmesterskap Lag,2025-12-06,male - Senior Menn +110kg,Jørgen Kjellevand,0,120,125,0,150,0,0,125,150,275,0,Spydeberg Atletene,Senior Menn,Spydeberg

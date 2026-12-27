@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2025-02-08,male - Ungdom Menn,Benjamin Mæland,89,21,23,25,-27,-29,29,25,29,54
-Vigrestad IK Seriestevne,2025-02-08,female - Ungdom Kvinner,Eline Høien,64,57,-60,60,-71,-71,71,60,71,131
-Vigrestad IK Seriestevne,2025-02-08,male - Ungdom Menn,Kristian Ege,73,50,55,-60,60,65,-70,55,65,120
-Vigrestad IK Seriestevne,2025-02-08,male - Ungdom Menn,Nawat Mangmee,73,50,55,-60,70,73,-80,55,73,128
-Vigrestad IK Seriestevne,2025-02-08,male - Veteran Menn over 45,Ronny Matnisdal,81,110,120,-123,125,130,135,120,135,255
-Vigrestad IK Seriestevne,2025-02-08,male - Ungdom Menn,Sondre Friestad,96,55,-60,60,-75,75,-81,60,75,135
-Vigrestad IK Seriestevne,2025-02-08,female - Veteran Kvinner over 45,Larisa Izumrudova,76,40,43,45,55,58,61,45,61,106
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2023-04-30,male - Ungdom Menn 89kg,Benjamin Mæland,0,21,23,25,-27,-29,29,25,29,54,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-04-30,female - Ungdom Kvinner 64kg,Eline Høien,0,57,-60,60,-71,-71,71,60,71,131,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-04-30,male - Ungdom Menn 73kg,Kristian Ege,0,50,55,-60,60,65,-70,55,65,120,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-04-30,male - Ungdom Menn 73kg,Nawat Mangmee,0,50,55,-60,70,73,-80,55,73,128,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-04-30,male - Ungdom Menn 96kg,Sondre Friestad,0,55,-60,60,-75,75,-81,60,75,135,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-04-30,female - Veteran Kvinner over 45 76kg,Larisa Izumrudova,0,40,43,45,55,58,61,45,61,106,0,Vigrestad IK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-04-30,male - Veteran Menn over 45 81kg,Ronny Matnisdal,0,110,120,-123,125,130,135,120,135,255,0,Vigrestad IK,Veteran Menn over 45,Vigrestadhallen

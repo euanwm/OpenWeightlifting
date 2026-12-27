@@ -1,0 +1,26 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 1 2020 Örebro,2020-02-08,male,Albin ERIKSSON,88.09,107.0,110.0,113.0,142.0,146.0,150.0,113.0,150.0,263.0,23,Örebro KK
+serie 1 2020 Örebro,2020-02-08,male,Anton ERIKSSON,119.0,115.0,122.0,128.0,140.0,146.0,152.0,128.0,152.0,280.0,25,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,male,Linus HAGSTRÖM,70.17,97.0,-101.0,-101.0,121.0,126.0,-131.0,97.0,126.0,223.0,27,Örebro KK
+serie 1 2020 Örebro,2020-02-08,male,Martin HOLM,94.87,110.0,-115.0,-120.0,-135.0,135.0,140.0,110.0,140.0,250.0,30,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,male,Fredrik HINDORF,79.91,95.0,-101.0,101.0,118.0,123.0,127.0,101.0,127.0,228.0,30,Örebro KK
+serie 1 2020 Örebro,2020-02-08,male,Tobias LINDSTRÖM,88.65,95.0,-103.0,106.0,120.0,125.0,-133.0,106.0,125.0,231.0,25,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,male,Nicklas MÅRTENSSON,128.9,100.0,104.0,-106.0,120.0,125.0,127.0,104.0,127.0,231.0,38,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,male,Tomas RUDBERG,88.3,82.0,86.0,-90.0,105.0,110.0,115.0,86.0,115.0,201.0,60,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,male,Erik NILSSON,160.61,-95.0,95.0,-100.0,120.0,130.0,-135.0,95.0,130.0,225.0,42,Örebro KK
+serie 1 2020 Örebro,2020-02-08,male,Melker ROSLUND,64.98,62.0,66.0,-67.0,80.0,84.0,86.0,66.0,86.0,152.0,15,Mariestads AIF
+serie 1 2020 Örebro,2020-02-08,male,Najee MANISHI,92.85,70.0,75.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,20,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,male,Carl-emil PERSSON,95.45,75.0,78.0,80.0,95.0,98.0,100.0,80.0,100.0,180.0,24,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,male,Alexander OTTERBECK,83.83,-75.0,75.0,-83.0,88.0,93.0,-100.0,75.0,93.0,168.0,27,Örebro KK
+serie 1 2020 Örebro,2020-02-08,male,Theodor HAARLEM,122.82,80.0,-85.0,85.0,90.0,95.0,100.0,85.0,100.0,185.0,43,Örebro KK
+serie 1 2020 Örebro,2020-02-08,male,Olle JERNBERG LINDEGREN,78.1,55.0,57.0,59.0,70.0,75.0,77.0,59.0,77.0,136.0,15,Mariestads AIF
+serie 1 2020 Örebro,2020-02-08,male,Patrik IVARSSON,103.3,-60.0,60.0,65.0,75.0,80.0,85.0,65.0,85.0,150.0,25,Örebro KK
+serie 1 2020 Örebro,2020-02-08,female,Kristin MEHLE,58.37,66.0,69.0,-73.0,84.0,87.0,-90.0,69.0,87.0,156.0,30,Örebro KK
+serie 1 2020 Örebro,2020-02-08,female,Cornelia HERLIN SAMIE,65.76,68.0,71.0,73.0,84.0,-87.0,-87.0,73.0,84.0,157.0,24,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,female,Lina MATÉRNE,74.55,65.0,68.0,71.0,83.0,87.0,-90.0,71.0,87.0,158.0,24,Örebro KK
+serie 1 2020 Örebro,2020-02-08,female,Amanda SCHERDIN,76.62,64.0,67.0,-69.0,80.0,83.0,85.0,67.0,85.0,152.0,27,Örebro KK
+serie 1 2020 Örebro,2020-02-08,female,Wilma EKBLAD,76.56,56.0,59.0,61.0,74.0,77.0,81.0,61.0,81.0,142.0,21,Örebro KK
+serie 1 2020 Örebro,2020-02-08,female,Linnea WIIK,60.52,50.0,-55.0,-55.0,60.0,65.0,67.0,50.0,67.0,117.0,26,Karlstads AK
+serie 1 2020 Örebro,2020-02-08,female,Hanna SVENBORGER,55.74,46.0,49.0,51.0,50.0,54.0,56.0,51.0,56.0,107.0,16,Mariestads AIF
+serie 1 2020 Örebro,2020-02-08,female,Amanda LJUNGGREN,44.37,28.0,30.0,33.0,33.0,36.0,39.0,33.0,39.0,72.0,10,Örebro KK
+serie 1 2020 Örebro,2020-02-08,female,Lovisa BENNETOFT,86.5,30.0,35.0,40.0,35.0,40.0,45.0,40.0,45.0,85.0,31,Karlstads AK

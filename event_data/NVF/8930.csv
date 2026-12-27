@@ -1,8 +1,58 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner,Rebekka Tao Jacobsen,58,78,80,81,103,106,-109,81,106,187
-Hitra VK Norgesmesterskap Senior,2026-02-28,female - Veteran Kvinner over 35,Karoline Merli,63,-63,63,66,75,78,81,66,81,147
-Hitra VK Norgesmesterskap Senior,2026-02-28,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,63,61,64,66,79,-82,82,66,82,148
-Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner,Martina Elise Gregersen,63,60,-64,64,75,-80,80,64,80,144
-Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner,Ragnhild Haug Lillegård,63,-71,71,76,85,90,-95,76,90,166
-Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner,Serine Pedersen,63,60,63,65,80,83,85,65,85,150
-Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner,Andrine Sandved Hestenes,63,-80,-80,-80,-98,0,0,0.0,0.0,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 63kg,Ragnhild Haug Lillegård,0,-71,71,76,85,90,-95,76,90,166,0,Oslo AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 58kg,Rebekka Tao Jacobsen,0,78,80,81,103,106,-109,81,106,187,0,Larvik AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 63kg,Serine Pedersen,0,60,63,65,80,83,85,65,85,150,0,Oslo AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 63kg,Andrine Sandved Hestenes,0,-80,-80,-80,-98,0,0,0.0,0.0,0.0,0,Leangen AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Ungdom Kvinner 63kg,Sandra Viktoria N. Amundsen,0,61,64,66,79,-82,82,66,82,148,0,AK Bjørgvin,Ungdom Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Veteran Kvinner over 35 63kg,Karoline Merli,0,-63,63,66,75,78,81,66,81,147,0,Oslo AK,Veteran Kvinner over 35,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 63kg,Martina Elise Gregersen,0,60,-64,64,75,-80,80,64,80,144,0,Grenland AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 79kg,Rasmus Heggvik Aune,0,105,109,111,145,150,-155,111,150,261,0,Hitra VK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Junior Menn 79kg,Aksel Lykkebø Svorstøl,0,-101,101,-105,120,125,130,101,130,231,0,Tambarskjelvar IL,Junior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 79kg,Remy Heggvik Aune,0,115,-120,120,155,162,-170,120,162,282,0,Hitra VK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 71kg,Stefan Rønnevik,0,110,-120,120,140,-150,-153,120,140,260,0,Tysvær VK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 79kg,Andreas Klinkenberg,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Stavanger AK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 65kg,Kim Alexander Kvernø,0,93,96,-100,115,120,125,96,125,221,0,Hitra VK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 79kg,Vegard Vikane,0,-115,115,-118,125,-130,-130,115,125,240,0,Leangen AK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Veteran Kvinner over 35 69kg,Iselin Hatlenes,0,73,75,-76,86,89,-91,75,89,164,0,AK Bjørgvin,Veteran Kvinner over 35,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 69kg,Julia Jordanger Loen,0,84,87,90,105,110,113,90,113,203,0,Breimsbygda IL,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 69kg,Caroline Røsbø,0,65,67,-69,-87,87,89,67,89,156,0,AK Bjørgvin,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 69kg,Ina-Kristin Aasvang,0,68,70,-71,89,92,-96,70,92,162,0,Spydeberg Atletene,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 69kg,Frida Baade,0,64,67,-70,82,-85,-86,67,82,149,0,Oslo AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 69kg,Siren Tjensvoll Kverme,0,65,69,73,83,87,92,73,92,165,0,Stavanger AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 69kg,Maria Johnsen Tilset,0,60,63,66,80,85,-90,66,85,151,0,Leangen AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 69kg,Katherine Wang,0,-68,-70,70,87,90,-93,70,90,160,0,Christiania AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 69kg,Ylva Jacobine Taug,0,70,72,75,93,101,105,75,105,180,0,Aasgård FVK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 88kg,Adrian Henneli,0,110,115,120,120,-140,-141,120,120,240,0,AK Bjørgvin,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 88kg,Kristen Røyseth,0,108,-112,-113,135,-140,0,108,135,243,0,Tambarskjelvar IL,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Junior Menn 88kg,Alvolai Myrvang Røyseth,0,121,124,126,147,-152,-152,126,147,273,0,Tambarskjelvar IL,Junior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 88kg,Bent André Midtbø,0,107,111,-115,141,-147,-155,111,141,252,0,AK Bjørgvin,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 88kg,Andreas Fernando Engebretsen,0,98,100,106,132,136,-141,106,136,242,0,Leangen AK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 88kg,Ted Johansen,0,120,-125,-126,140,145,-150,120,145,265,0,Spydeberg Atletene,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,male - Senior Menn 88kg,Sigurd Haug Korsvoll,0,125,-130,132,158,163,168,132,168,300,0,Hitra VK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 77kg,Tine Rognaldsen Pedersen,0,81,84,87,108,111,-113,87,111,198,0,Tambarskjelvar IL,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 77kg,Lea Berle Horne,0,80,82,84,103,105,0,84,105,189,0,Tromsø AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 77kg,Lilly Småland,0,71,74,77,92,95,-100,77,95,172,0,AK Bjørgvin,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 77kg,Laila Therese K. Bjørnarheim,0,75,78,80,95,98,100,80,100,180,0,AK Bjørgvin,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 77kg,Pernille Kristoffersen,0,70,75,-78,90,95,-98,75,95,170,0,Leangen AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 77kg,Thea Fagerholt,0,70,74,77,-87,87,90,77,90,167,0,Nidelv IL,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 77kg,Nina Therese Hammer,0,72,75,78,95,98,102,78,102,180,0,Leangen AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-02-28,female - Senior Kvinner 77kg,Karoline Aadne,0,76,78,-80,94,-97,-97,78,94,172,0,Larvik AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,female - Senior Kvinner +86kg,Lone Kalland,0,78,80,-82,100,-105,-114,80,100,180,0,Tambarskjelvar IL,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,female - Senior Kvinner +86kg,Solfrid Koanda,0,105,110,115,130,0,0,115,130,245,0,Larvik AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,female - Junior Kvinner 86kg,Hedda Øverli,0,82,85,88,105,110,-115,88,110,198,0,Tromsø AK,Junior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,female - Senior Kvinner +86kg,Anette F. Høyland,0,75,80,85,98,104,108,85,108,193,0,Nidelv IL,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,female - Senior Kvinner 86kg,Julie Grini Holthe,0,80,-83,-85,95,100,-105,80,100,180,0,Leangen AK,Senior Kvinner,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Junior Menn 94kg,Nikolai K. Aadland,0,-116,116,-120,148,154,-160,116,154,270,0,AK Bjørgvin,Junior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn 94kg,Ragnar Dreier,0,-110,110,116,137,-144,-146,116,137,253,0,Nidelv IL,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn 94kg,Roy Sømme Ommedal,0,115,120,123,152,-156,-158,123,152,275,0,Vigrestad IK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Junior Menn 94kg,Teo Martinus Mork-Tøvik,0,117,121,124,152,156,162,124,162,286,0,Hitra VK,Junior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn 94kg,Sindre Rød Torsteinsen,0,100,-107,-108,130,-135,135,100,135,235,0,Tysvær VK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Veteran Menn over 35 94kg,Daryll John-Charles,0,125,-128,128,150,-155,157,128,157,285,0,Spydeberg Atletene,Veteran Menn over 35,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn 110kg,Jørgen Kjellevand,0,135,140,-143,162,167,-171,140,167,307,0,Spydeberg Atletene,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Veteran Menn over 50 110kg,Børge Aadland,0,90,0,0,115,125,0,90,125,215,0,AK Bjørgvin,Veteran Menn over 50,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn 110kg,Sindre K. Nesheim,0,130,-135,135,165,173,-184,135,173,308,0,AK Bjørgvin,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn 110kg,Erlend Raastad,0,112,-116,117,146,155,-162,117,155,272,0,Grenland AK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn +110kg,Ragnar G. Holme,0,165,170,-175,192,200,205,170,205,375,0,Tambarskjelvar IL,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Veteran Menn over 35 110kg,Dennis Åkre Danielsen,0,107,111,-114,-146,-146,146,111,146,257,0,Grenland AK,Veteran Menn over 35,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn 110kg,Mikal Akseth,0,112,116,-119,140,145,-148,116,145,261,0,Hitra VK,Senior Menn,Fillan
+Hitra VK Norgesmesterskap Senior,2026-03-01,male - Senior Menn +110kg,Arnes Hrnjic,0,105,-113,-115,140,145,-150,105,145,250,0,AK Bjørgvin,Senior Menn,Fillan

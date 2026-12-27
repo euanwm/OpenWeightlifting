@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Veteran SM 2023 Bergsjö,2023-10-14,male 35-39år  -81kg,Andreas OLSEN,73.5,68.0,73.0,77.0,93.0,98.0,-103.0,77.0,98.0,175.0,38,Östersunds AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 35-39år  -102kg,Jesper OKKO,99.8,95.0,106.0,-111.0,-125.0,125.0,-133.0,106.0,125.0,231.0,34,Spårvägens TLK
+Veteran SM 2023 Bergsjö,2023-10-14,male 40-44år  -67kg,Fredrik SVENSSON,67.0,85.0,90.0,-93.0,100.0,105.0,0.0,90.0,105.0,195.0,43,Visby AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 40-44år  -81kg,Jonathan NILSSON,79.2,-95.0,-98.0,98.0,110.0,-117.0,122.0,98.0,122.0,220.0,44,Bergsjö AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 40-44år  -81kg,Magnus SCHÖN,77.5,-92.0,93.0,97.0,104.0,108.0,-111.0,97.0,108.0,205.0,43,Kalmar AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 40-44år  -89kg,Christian LILJA,88.6,100.0,-105.0,106.0,125.0,130.0,-135.0,106.0,130.0,236.0,41,Fyshuset klubb Gefle
+Veteran SM 2023 Bergsjö,2023-10-14,male 40-44år  -96kg,Adam MOHAMMADI,92.6,102.0,106.0,-108.0,125.0,130.0,-132.0,106.0,130.0,236.0,43,Spårvägens TLK
+Veteran SM 2023 Bergsjö,2023-10-14,male 40-44år  -96kg,Roger BOLANDER,91.5,80.0,85.0,89.0,110.0,-115.0,115.0,89.0,115.0,204.0,44,Bergsjö AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 40-44år  -96kg,Andreas LINDHOLM,94.8,-85.0,88.0,-93.0,105.0,109.0,-113.0,88.0,109.0,197.0,41,Sandvikens AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 40-44år  -109kg,Oskar HANSSON,102.7,110.0,115.0,118.0,140.0,150.0,-160.0,118.0,150.0,268.0,41,Visby AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 45-49år  -89kg,Benny PERSSON,86.7,-95.0,95.0,100.0,120.0,130.0,133.0,100.0,133.0,233.0,46,Sörby BoIS
+Veteran SM 2023 Bergsjö,2023-10-14,male 45-49år  -89kg,Robert KRONBERG,88.8,-102.0,-102.0,-102.0,0.0,0.0,0.0,0.0,0.0,0.0,47,Mossebergs AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 45-49år  -96kg,Fredrik HOLMQVIST,90.9,-65.0,65.0,-70.0,-90.0,90.0,-95.0,65.0,90.0,155.0,47,Fyshuset klubb Gefle
+Veteran SM 2023 Bergsjö,2023-10-14,male 45-49år  -109kg,Johnny SUNDSTRÖM,105.8,-95.0,96.0,100.0,125.0,130.0,135.0,100.0,135.0,235.0,46,Bergsjö AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 50-54år  -81kg,Anders HÖRNDAHL,74.3,71.0,75.0,-78.0,-80.0,80.0,-84.0,75.0,80.0,155.0,50,Stockholms AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 50-54år  -81kg,Lars-johan HÖGDAHL,79.3,87.0,-92.0,92.0,-100.0,-102.0,-102.0,92.0,0.0,0.0,49,Bergsjö AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 50-54år  -96kg,Tobias WIKLUND,90.9,-85.0,-90.0,-90.0,100.0,105.0,113.0,0.0,113.0,0.0,50,Sundsvalls AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 50-54år  +109kg,Tomas KARLSSON,137.2,90.0,97.0,-104.0,115.0,120.0,125.0,97.0,125.0,222.0,50,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,male 50-54år  +109kg,Christian SKYMAN,117.9,70.0,74.0,78.0,90.0,97.0,103.0,78.0,103.0,181.0,51,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,male 55-59år  -73kg,Björn NILSSON,72.6,-52.0,-52.0,53.0,60.0,0.0,0.0,53.0,60.0,113.0,57,Väsby AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 60-64år  -67kg,Raimo KORTELAINEN,66.5,67.0,71.0,73.0,86.0,89.0,91.0,73.0,91.0,164.0,61,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,male 60-64år  -73kg,Toni JOHANSSON,71.8,-70.0,75.0,-78.0,90.0,95.0,-98.0,75.0,95.0,170.0,63,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,male 60-64år  -73kg,Jari TORIKKA,72.5,67.0,73.0,-76.0,85.0,-93.0,0.0,73.0,85.0,158.0,63,Olofströms FK
+Veteran SM 2023 Bergsjö,2023-10-14,male 60-64år  -81kg,Jorma KORTELAINEN,76.6,53.0,-58.0,58.0,-74.0,74.0,-78.0,58.0,74.0,132.0,63,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,male 60-64år  -96kg,Klas ÅBERG,93.0,75.0,-79.0,80.0,-96.0,97.0,-102.0,80.0,97.0,177.0,61,Fyshuset klubb Gefle
+Veteran SM 2023 Bergsjö,2023-10-14,male 65-69år  -81kg,Hannu VIRKKUNEN,80.6,67.0,72.0,-75.0,88.0,-92.0,92.0,72.0,92.0,164.0,65,Sandvikens AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 65-69år  -81kg,Peter WAHLGREN,74.2,55.0,60.0,-65.0,70.0,74.0,-77.0,60.0,74.0,134.0,68,Stockholms AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 70-74år  -73kg,Ronald SANDERBERG,71.8,55.0,60.0,63.0,70.0,74.0,-77.0,63.0,74.0,137.0,72,Sörby BoIS
+Veteran SM 2023 Bergsjö,2023-10-14,male 70-74år  -81kg,Jarmo JÄRVINEN,80.8,55.0,-60.0,60.0,70.0,75.0,78.0,60.0,78.0,138.0,70,Södertälje AK
+Veteran SM 2023 Bergsjö,2023-10-14,male 70-74år  -96kg,Anders MATTSON,93.3,45.0,50.0,55.0,60.0,65.0,-70.0,55.0,65.0,120.0,72,Malmö LK
+Veteran SM 2023 Bergsjö,2023-10-14,male 75-79år  -81kg,Hans MAGNUSSON,77.6,33.0,35.0,-37.0,48.0,51.0,-53.0,35.0,51.0,86.0,78,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,male 80-84år  -81kg,Per FORSLUND,81.0,35.0,38.0,-41.0,45.0,48.0,-51.0,38.0,48.0,86.0,80,Väsby AK
+Veteran SM 2023 Bergsjö,2023-10-14,female 35-39år  -59kg,Fanny ANDERSSON,57.9,50.0,-54.0,-55.0,65.0,68.0,-70.0,50.0,68.0,118.0,36,Visby AK
+Veteran SM 2023 Bergsjö,2023-10-14,female 35-39år  -64kg,Charlotte JERNBOM,63.2,55.0,58.0,63.0,75.0,80.0,82.0,63.0,82.0,145.0,38,Skara AK
+Veteran SM 2023 Bergsjö,2023-10-14,female 35-39år  -64kg,Sara LAGERHOLM,63.1,-60.0,62.0,64.0,77.0,-80.0,-80.0,64.0,77.0,141.0,38,Sandvikens AK
+Veteran SM 2023 Bergsjö,2023-10-14,female 35-39år  -64kg,Margareta HAMMER,63.7,56.0,60.0,63.0,77.0,80.0,-82.0,63.0,80.0,143.0,36,Sörby BoIS
+Veteran SM 2023 Bergsjö,2023-10-14,female 35-39år  -71kg,Dajana BÖRJESSON,65.3,58.0,61.0,63.0,75.0,-79.0,80.0,63.0,80.0,143.0,38,Sörby BoIS
+Veteran SM 2023 Bergsjö,2023-10-14,female 35-39år  -76kg,Hanna JANSSON,73.9,60.0,-64.0,64.0,70.0,75.0,80.0,64.0,80.0,144.0,35,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,female 35-39år  -87kg,Lisa NYQVIST,84.4,56.0,59.0,-62.0,67.0,70.0,73.0,59.0,73.0,132.0,38,Become an Athlete SS
+Veteran SM 2023 Bergsjö,2023-10-14,female 40-44år  -64kg,Helena PLÜSS,62.0,65.0,69.0,70.0,79.0,83.0,-85.0,70.0,83.0,153.0,40,Stockholms AK
+Veteran SM 2023 Bergsjö,2023-10-14,female 40-44år  -76kg,Emina GOPO CLAESSON,73.0,60.0,63.0,66.0,80.0,84.0,-87.0,66.0,84.0,150.0,44,Kungälvs AK
+Veteran SM 2023 Bergsjö,2023-10-14,female 40-44år  -76kg,Lena BLOMQVIST,75.0,55.0,58.0,61.0,68.0,71.0,-75.0,61.0,71.0,132.0,43,Norrköpings AK
+Veteran SM 2023 Bergsjö,2023-10-14,female 45-49år  -71kg,Alexandra ARONSSON,64.7,50.0,53.0,56.0,70.0,75.0,-80.0,56.0,75.0,131.0,47,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,female 50-54år  -64kg,Karin NYLÉN,63.8,60.0,64.0,68.0,75.0,-80.0,80.0,68.0,80.0,148.0,50,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,female 50-54år  -64kg,Marie ERIKSSON,63.7,-53.0,53.0,55.0,67.0,70.0,-72.0,55.0,70.0,125.0,52,HAK Greppet
+Veteran SM 2023 Bergsjö,2023-10-14,female 50-54år  -76kg,Lina PETRELL,72.3,50.0,-53.0,53.0,60.0,64.0,-66.0,53.0,64.0,117.0,50,Vallentuna TK
+Veteran SM 2023 Bergsjö,2023-10-14,female 55-59år  -64kg,Eva KRÖNLEIN,63.0,53.0,56.0,59.0,-70.0,70.0,-74.0,59.0,70.0,129.0,57,Mockfjärds AK
+Veteran SM 2023 Bergsjö,2023-10-14,female 60-64år  -71kg,Anette NORDGREN,68.7,-30.0,30.0,33.0,40.0,-43.0,43.0,33.0,43.0,76.0,60,Härryda KK

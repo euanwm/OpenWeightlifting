@@ -1,0 +1,45 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Øst 2015,2015-11-07,male -62kg,Jack Xu,61.8,80.0,-84.0,84.0,100.0,105.0,-111.0,84.0,105.0,189.0,24,Napoleon Complex Barbell Club
+Øst 2015,2015-11-07,male -69kg,Mathias Strøm,67.4,98.0,103.0,-107.0,123.0,127.0,131.0,103.0,131.0,234.0,25,IK 99
+Øst 2015,2015-11-07,male -69kg,Oskar Toldam Schneider,66.9,77.0,-82.0,82.0,102.0,-107.0,-108.0,82.0,102.0,184.0,17,Roskilde AK
+Øst 2015,2015-11-07,male -77kg,Tim Kring,75.4,-129.0,129.0,-133.0,154.0,-160.0,-0.0,129.0,154.0,283.0,25,IK 99
+Øst 2015,2015-11-07,male -77kg,Nikolaj Hentze,76.3,78.0,81.0,-83.0,100.0,104.0,107.0,81.0,107.0,188.0,22,Bagsværd VK
+Øst 2015,2015-11-07,male -77kg,Frederik Holm Christensen,71.0,73.0,78.0,-83.0,99.0,105.0,-110.0,78.0,105.0,183.0,21,IK 99
+Øst 2015,2015-11-07,male -77kg,Lasse Andersen,70.9,70.0,75.0,-80.0,-100.0,102.0,-105.0,75.0,102.0,177.0,31,AK Viking
+Øst 2015,2015-11-07,male -85kg,Jonas Smidt,82.7,90.0,92.0,-94.0,115.0,-120.0,-120.0,92.0,115.0,207.0,21,Ringsted IF
+Øst 2015,2015-11-07,male -85kg,Andreas Høiberg Rasmussen,78.3,80.0,84.0,-88.0,107.0,114.0,118.0,84.0,118.0,202.0,28,Napoleon Complex Barbell Club
+Øst 2015,2015-11-07,male -85kg,Lasse Boelck Paulsen,84.2,-80.0,80.0,-85.0,107.0,112.0,116.0,80.0,116.0,196.0,21,Bagsværd VK
+Øst 2015,2015-11-07,male -85kg,Peter Ritter-Brenting,83.5,70.0,75.0,79.0,95.0,101.0,-106.0,79.0,101.0,180.0,28,HG Vægtløftning/Styrkeløft
+Øst 2015,2015-11-07,male -85kg,Natthawut Buasai Mikkelsen,83.7,75.0,-80.0,80.0,93.0,98.0,-102.0,80.0,98.0,178.0,15,Bagsværd VK
+Øst 2015,2015-11-07,male -85kg,Gustav Mejlvang,80.6,65.0,70.0,-77.0,85.0,90.0,95.0,70.0,95.0,165.0,21,Athlete Nation
+Øst 2015,2015-11-07,male -94           kg,Simon Kastbjerg Darville,92.5,128.0,133.0,138.0,156.0,164.0,170.0,138.0,170.0,308.0,22,Bagsværd VK
+Øst 2015,2015-11-07,male -94           kg,Stefan Petersen,90.1,120.0,125.0,130.0,150.0,155.0,158.0,130.0,158.0,288.0,23,HG Vægtløftning/Styrkeløft
+Øst 2015,2015-11-07,male -94           kg,Mathias Nancke Nilsson,90.3,100.0,107.0,113.0,135.0,-140.0,-140.0,113.0,135.0,248.0,22,AK Viking
+Øst 2015,2015-11-07,male -94           kg,Joakim Ro-Poulsen,92.1,110.0,115.0,-121.0,130.0,-135.0,-135.0,115.0,130.0,245.0,27,Napoleon Complex Barbell Club
+Øst 2015,2015-11-07,male -94           kg,John Raaholdt,90.5,90.0,95.0,101.0,110.0,120.0,125.0,101.0,125.0,226.0,37,AK Viking
+Øst 2015,2015-11-07,male -94           kg,Jimmi Peter Henriksen,86.1,-90.0,-90.0,90.0,110.0,115.0,120.0,90.0,120.0,210.0,32,IK 99
+Øst 2015,2015-11-07,male -94           kg,Kasper Skovmann,91.7,85.0,90.0,-93.0,113.0,120.0,-123.0,90.0,120.0,210.0,25,IK 99
+Øst 2015,2015-11-07,male -94           kg,Jens Christian Kofoed,90.9,84.0,88.0,-92.0,100.0,105.0,107.0,88.0,107.0,195.0,29,Bagsværd VK
+Øst 2015,2015-11-07,male -94           kg,Victor Larsen,86.6,83.0,88.0,92.0,-100.0,100.0,103.0,92.0,103.0,195.0,22,Bagsværd VK
+Øst 2015,2015-11-07,male -94           kg,Lars Sørensen,92.2,70.0,75.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,28,Athlete Nation
+Øst 2015,2015-11-07,male -105          kg,Mikkel Andersen,103.2,140.0,145.0,-0.0,170.0,175.0,-0.0,145.0,175.0,320.0,26,AK Viking
+Øst 2015,2015-11-07,male -105          kg,Simon Hoeg,94.7,92.0,96.0,100.0,110.0,-115.0,117.0,100.0,117.0,217.0,30,AK Viking
+Øst 2015,2015-11-07,male -105          kg,Nicky Larsen,101.8,90.0,-93.0,-93.0,110.0,-112.0,-113.0,90.0,110.0,200.0,22,Ringsted IF
+Øst 2015,2015-11-07,male -105          kg,Niels N. Pleimert,102.6,75.0,-80.0,82.0,106.0,110.0,-0.0,82.0,110.0,192.0,32,AK Viking
+Øst 2015,2015-11-07,male -105          kg,Marc Kristensen,100.6,75.0,80.0,-87.0,95.0,100.0,107.0,80.0,107.0,187.0,25,Athlete Nation
+Øst 2015,2015-11-07,male +105kg,Patrick Schnipper,108.6,87.0,92.0,95.0,-110.0,110.0,114.0,95.0,114.0,209.0,27,IK 99
+Øst 2015,2015-11-07,female -53           kg,Christina Trier Ejstrup,52.9,64.0,66.0,68.0,80.0,84.0,86.0,68.0,86.0,154.0,30,AK Viking
+Øst 2015,2015-11-07,female -53           kg,Tina Himmelstrup Jensen,51.9,55.0,58.0,-60.0,69.0,73.0,75.0,58.0,75.0,133.0,32,IK 99
+Øst 2015,2015-11-07,female -53           kg,Betina Hansen,53.0,40.0,43.0,-46.0,57.0,-61.0,-61.0,43.0,57.0,100.0,31,Ringsted IF
+Øst 2015,2015-11-07,female -58           kg,Kristina Larsen,57.1,60.0,64.0,-67.0,-84.0,84.0,90.0,64.0,90.0,154.0,28,IK 99
+Øst 2015,2015-11-07,female -63           kg,Roxana Baghi,61.0,55.0,57.0,60.0,72.0,75.0,-78.0,60.0,75.0,135.0,26,Napoleon Complex Barbell Club
+Øst 2015,2015-11-07,female -63           kg,Josefine Maria Frandsen,58.5,50.0,-54.0,-55.0,60.0,63.0,-65.0,50.0,63.0,113.0,22,IK 99
+Øst 2015,2015-11-07,female -63           kg,Kamilla Brix,58.9,45.0,-46.0,-51.0,59.0,63.0,66.0,45.0,66.0,111.0,24,Bagsværd VK
+Øst 2015,2015-11-07,female -69           kg,Mette Fasmila Pedersen,69.0,68.0,-73.0,-73.0,80.0,-85.0,-85.0,68.0,80.0,148.0,22,AK Viking
+Øst 2015,2015-11-07,female -69           kg,Rikke Koreska Andersen,67.7,42.0,45.0,47.0,55.0,58.0,60.0,47.0,60.0,107.0,23,AK Viking
+Øst 2015,2015-11-07,female -69           kg,Caroline Gernsøe,65.4,-38.0,38.0,-41.0,45.0,50.0,-53.0,38.0,50.0,88.0,16,Bagsværd VK
+Øst 2015,2015-11-07,female -75           kg,Karina Hauge,69.8,73.0,76.0,-78.0,93.0,97.0,-100.0,76.0,97.0,173.0,27,IK 99
+Øst 2015,2015-11-07,female -75           kg,Pernille Kold Munch,69.6,45.0,50.0,-55.0,65.0,-70.0,-71.0,50.0,65.0,115.0,25,Athlete Nation
+Øst 2015,2015-11-07,female -75           kg,Monica Mazzoli,73.6,43.0,-46.0,-46.0,53.0,-56.0,58.0,43.0,58.0,101.0,24,AK Viking
+Øst 2015,2015-11-07,female +75kg,Anette Maria Christensen,88.6,65.0,70.0,-73.0,84.0,88.0,-91.0,70.0,88.0,158.0,31,Napoleon Complex Barbell Club
+Øst 2015,2015-11-07,female +75kg,Antesa Jensen,79.4,50.0,53.0,-56.0,62.0,66.0,-69.0,53.0,66.0,119.0,33,Napoleon Complex Barbell Club

@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Namsos VK Seriestevne,2023-02-23,male - Veteran Menn over 50,Bjørn Tore Wiik,89,80,85,-90,100,103,105,85,105,190
-Namsos VK Seriestevne,2023-02-23,male - Veteran Menn over 75,Leif Hepsø,109,50,55,-57,70,75,78,55,78,133
-Namsos VK Seriestevne,2023-02-23,male - Senior Menn,Marius Evensen Wågan,102,-85,-85,-90,115,122,-127,0.0,122,0.0
-Namsos VK Seriestevne,2023-02-23,male - Senior Menn,Patrik Hals,102,55,60,-62,70,75,-78,60,75,135
-Namsos VK Seriestevne,2023-02-23,male - Veteran Menn over 50,Per Olav Meosli,96,70,75,80,80,87,92,80,92,172
-Namsos VK Seriestevne,2023-02-23,male - Senior Menn,Vebjørn Lie Bergum,81,40,45,-48,-60,-63,-63,45,0.0,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Namsos VK Seriestevne,2023-02-23,male - Veteran Menn over 50 89kg,Bjørn Tore Wiik,0,80,85,-90,100,103,105,85,105,190,0,Namsos VK,Veteran Menn over 50,Namsoshallen
+Namsos VK Seriestevne,2023-02-23,male - Veteran Menn over 75 109kg,Leif Hepsø,0,50,55,-57,70,75,78,55,78,133,0,Namsos VK,Veteran Menn over 75,Namsoshallen
+Namsos VK Seriestevne,2023-02-23,male - Senior Menn 102kg,Marius Evensen Wågan,0,-85,-85,-90,115,122,-127,0.0,122,0.0,0,Namsos VK,Senior Menn,Namsoshallen
+Namsos VK Seriestevne,2023-02-23,male - Senior Menn 102kg,Patrik Hals,0,55,60,-62,70,75,-78,60,75,135,0,Namsos VK,Senior Menn,Namsoshallen
+Namsos VK Seriestevne,2023-02-23,male - Veteran Menn over 50 96kg,Per Olav Meosli,0,70,75,80,80,87,92,80,92,172,0,Namsos VK,Veteran Menn over 50,Namsoshallen
+Namsos VK Seriestevne,2023-02-23,male - Senior Menn 81kg,Vebjørn Lie Bergum,0,40,45,-48,-60,-63,-63,45,0.0,0.0,0,Namsos VK,Senior Menn,Namsoshallen

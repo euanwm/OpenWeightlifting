@@ -1,4 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2026-09-30,female - Veteran Kvinner over 40,Vibeke Aune,999,35,39,41,55,58,61,41,61,102
-Tromsø AK Seriestevne,2026-09-30,female - Veteran Kvinner over 40,Hannah Ming Siu Vickers,77,38,-41,41,54,57,60,41,60,101
-Tromsø AK Seriestevne,2026-09-30,female - Veteran Kvinner over 50,Ingvild Bratterud,999,47,50,53,65,69,72,53,72,125
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2026-09-30,female - Veteran Kvinner over 40 +86kg,Vibeke Aune,0,35,39,41,55,58,61,41,61,102,0,Tromsø AK,Veteran Kvinner over 40,Alfheim
+Tromsø AK Seriestevne,2026-09-30,female - Veteran Kvinner over 40 77kg,Hannah Ming Siu Vickers,0,38,-41,41,54,57,60,41,60,101,0,Tromsø AK,Veteran Kvinner over 40,Alfheim
+Tromsø AK Seriestevne,2026-09-30,female - Veteran Kvinner over 50 +86kg,Ingvild Bratterud,0,47,50,53,65,69,72,53,72,125,0,Tromsø AK,Veteran Kvinner over 50,Alfheim
+Tromsø AK Seriestevne,2026-09-30,male - Senior Menn 110kg,Aksel Olden Skognes,0,40,43,-45,48,52,55,43,55,98,0,Tromsø AK,Senior Menn,Alfheim
+Tromsø AK Seriestevne,2026-09-30,male - Senior Menn 85kg,Benjamin Andreassen,0,40,45,-50,50,54,58,45,58,103,0,Tromsø AK,Senior Menn,Alfheim

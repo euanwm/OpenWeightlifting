@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Jv-kilpailut,2015-04-25,female 48,Rontu Amanda,34.3,10.0,0,0,12.0,0,0,10.0,12.0,22.0,10,Bodonos,jv
+Jv-kilpailut,2015-04-25,female 69,Paavola Heta,64.45,35.0,0,0,45.0,0,0,35.0,45.0,80.0,15,Bodonos,jv
+Jv-kilpailut,2015-04-25,female 75,Mustonen Silja,71.85,30.0,0,0,40.0,0,0,30.0,40.0,70.0,27,Bodonos,jv
+Jv-kilpailut,2015-04-25,male 85,Nikula Kimmo,80.3,70.0,0,0,90.0,0,0,70.0,90.0,160.0,29,Bodonos,jv

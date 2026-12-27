@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Pk-/jv-kilpailut,2015-02-26,female 48,Kononen Iita,36.0,17.0,0,0,21.0,0,0,17.0,21.0,38.0,9,ÄH,pk
+Pk-/jv-kilpailut,2015-02-26,female 69,Leppänen Ida,65.3,50.0,0,0,70.0,0,0,50.0,70.0,120.0,26,n/a,jv
+Pk-/jv-kilpailut,2015-02-26,female 69,Hallikainen Vilma,68.1,46.0,0,0,67.0,0,0,46.0,67.0,113.0,22,n/a,jv
+Pk-/jv-kilpailut,2015-02-23,female 69,Tiusanen Anni,68.9,38.0,0,0,53.0,0,0,38.0,53.0,91.0,26,n/a,jv
+Pk-/jv-kilpailut,2015-02-26,female 75,Urpilainen Viivi,71.5,55.0,0,0,63.0,0,0,55.0,63.0,118.0,27,CFJKL,pk
+Pk-/jv-kilpailut,2015-02-26,male 62,Vartiainen Misha,60.0,57.0,0,0,75.0,0,0,57.0,75.0,132.0,30,n/a,jv
+Pk-/jv-kilpailut,2015-02-26,male 69,Vanhanen Ville,66.3,45.0,0,0,68.0,0,0,45.0,68.0,113.0,30,ViPa,jv
+Pk-/jv-kilpailut,2015-02-26,male 85,Hentunen Lauri,79.8,86.0,0,0,108.0,0,0,86.0,108.0,194.0,21,n/a,jv
+Pk-/jv-kilpailut,2015-02-26,male 94,Hirvinen Veli-Matti,92.0,80.0,0,0,105.0,0,0,80.0,105.0,185.0,34,CFJKL,jv
+Pk-/jv-kilpailut,2015-02-26,male 94,Rantanen Hannu,88.8,63.0,0,0,72.0,0,0,63.0,72.0,135.0,68,ViPa,pk
+Pk-/jv-kilpailut,2015-02-26,male 105+,Nissinen Tomi,137.2,101.0,0,0,146.0,0,0,101.0,146.0,247.0,40,KelVi,pk

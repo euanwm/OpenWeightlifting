@@ -1,10 +1,75 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 45,Robert Grønland,89,75,79,82,101,106,111,82,111,193
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 50,Roy Arne Bysveen,67,48,51,55,68,-72,-73,55,68,123
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 55,Tom Danielsen,81,-70,75,-78,90,95,97,75,97,172
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 55,Frode Thorsås,96,-70,70,-73,87,90,92,70,92,162
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 60,Atle Rønning Kauppinen,81,-82,82,84,107,112,-116,84,112,196
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 60,Bjørnar Olsen,81,90,-94,-94,108,111,-116,90,111,201
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 70,Johan Thonerud,96,45,47,50,56,62,65,50,65,115
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 80,Ole Kolbjørn Bjerkholt,102,40,45,48,55,60,62,48,62,110
-Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 85,Roald Bjerkholt,96,30,33,35,40,43,45,35,45,80
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 45 89kg,Robert Grønland,0,75,79,82,101,106,111,82,111,193,0,Elverum AK,Veteran Menn over 45,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 70 96kg,Johan Thonerud,0,45,47,50,56,62,65,50,65,115,0,Spydeberg Atletene,Veteran Menn over 70,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,90,-94,-94,108,111,-116,90,111,201,0,Grenland AK,Veteran Menn over 60,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 85 96kg,Roald Bjerkholt,0,30,33,35,40,43,45,35,45,80,0,Larvik AK,Veteran Menn over 85,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 55 96kg,Frode Thorsås,0,-70,70,-73,87,90,92,70,92,162,0,Larvik AK,Veteran Menn over 55,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 55 81kg,Tom Danielsen,0,-70,75,-78,90,95,97,75,97,172,0,Larvik AK,Veteran Menn over 55,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,48,51,55,68,-72,-73,55,68,123,0,T&IL National,Veteran Menn over 50,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 80 102kg,Ole Kolbjørn Bjerkholt,0,40,45,48,55,60,62,48,62,110,0,Larvik AK,Veteran Menn over 80,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Veteran Menn over 60 81kg,Atle Rønning Kauppinen,0,-82,82,84,107,112,-116,84,112,196,0,Grenland AK,Veteran Menn over 60,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Junior Menn 96kg,Ulrik Lie-Haugen,0,88,93,-95,115,120,-127,93,120,213,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Junior Menn 109kg,William A. Christiansen,0,90,95,0,110,115,121,95,121,216,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 89kg,Leonardo Bjerkholt Løvenfalck,0,48,52,55,58,62,65,55,65,120,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Junior Menn +109kg,Nikolai Tritter,0,100,-105,105,120,125,130,105,130,235,0,Tønsberg-Kam.,Junior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 73kg,Jørgen Bysveen,0,71,74,77,91,-97,97,77,97,174,0,T&IL National,Ungdom Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 55kg,Darian Aas,0,20,22,24,30,32,-34,24,32,56,0,T&IL National,Ungdom Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 49kg,Troy Aleksander Paulsen,0,15,17,-20,18,20,23,17,23,40,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 55kg,Jacob T. Sverdrup,0,44,47,-50,54,57,61,47,61,108,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Junior Menn 81kg,Emil Martin Harcourt,0,85,-90,-90,110,-115,-115,85,110,195,0,Tønsberg-Kam.,Junior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 67kg,Marius Lunde Karagiannis,0,60,62,64,68,72,76,64,76,140,0,T&IL National,Ungdom Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 67kg,Mikkel Lynum Refsdal,0,35,38,40,48,50,53,40,53,93,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,male - Ungdom Menn 81kg,John Martin Torres Eriksen,0,43,46,48,-57,57,-61,48,57,105,0,T&IL National,Ungdom Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 35 55kg,Kine Krøs,0,55,-58,-58,68,72,74,55,74,129,0,Spydeberg Atletene,Veteran Kvinner over 35,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 59kg,Ragnhild Haug Lillegård,0,68,71,75,88,92,95,75,95,170,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,72,74,76,90,95,98,76,98,174,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 64kg,Sara Broe Østvold,0,62,65,68,77,80,83,68,83,151,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 59kg,Serine Pedersen,0,63,66,68,-80,80,84,68,84,152,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 64kg,Kjersti Skarvang Olsen,0,57,61,-63,68,72,75,61,75,136,0,Grenland AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 64kg,Jørgine Neset,0,-54,54,-57,65,-68,68,54,68,122,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 59kg,Evelina Galaibo,0,56,-59,-59,75,-79,79,56,79,135,0,Christiania AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 64kg,Eliza Andersen,0,45,48,-50,53,56,58,48,58,106,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 59kg,Andrine Teigland,0,58,-60,0,-71,-71,-71,58,0.0,0.0,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 64kg,Martina Elise Gregersen,0,55,60,63,75,81,84,63,84,147,0,Grenland AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 64kg,Oda Wiig,0,60,63,65,78,81,85,65,85,150,0,Tønsberg-Kam.,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 76kg,Mille Østli Dekke,0,44,47,49,57,-62,63,49,63,112,0,Spydeberg Atletene,Ungdom Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 64kg,Elnaz Tajik,0,37,-40,-40,49,53,56,37,56,93,0,Tønsberg-Kam.,Junior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 71kg,Vipawdee Meemhodjob,0,-23,-23,23,25,30,35,23,35,58,0,Spydeberg Atletene,Ungdom Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 71kg,Arwen Olea Dagsland Ravneng,0,30,-32,33,41,44,-46,33,44,77,0,T&IL National,Ungdom Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 64kg,Melissa Magnes,0,40,43,44,54,58,-61,44,58,102,0,Spydeberg Atletene,Junior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Ungdom Kvinner 71kg,Julie Rahbeck Eriksen,0,44,47,50,51,54,56,50,56,106,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Junior Kvinner 59kg,Ingvild Holm,0,-44,44,47,54,58,62,47,62,109,0,Grenland AK,Junior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 71kg,Hanna Jørstad,0,58,61,63,75,78,80,63,80,143,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 71kg,Julie Kristine Brotangen,0,56,59,62,81,84,87,62,87,149,0,Lørenskog AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 71kg,Ina-Kristin Aasvang,0,65,-68,68,86,90,-94,68,90,158,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 76kg,Melissa Evja,0,-53,-53,53,-70,70,-73,53,70,123,0,Christiania AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 71kg,Karoline Aadne,0,75,78,-80,93,96,98,78,98,176,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 76kg,Katherine Wang,0,-61,62,65,81,-85,-85,65,81,146,0,Christiania AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 87kg,Eva Kristin Erikson,0,68,70,72,85,88,0,72,88,160,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 45 71kg,Hege E. Grønland,0,32,34,36,48,51,-54,36,51,87,0,Elverum AK,Veteran Kvinner over 45,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 35 76kg,Melissa Schanche,0,81,84,87,100,103,105,87,105,192,0,Spydeberg Atletene,Veteran Kvinner over 35,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner +87kg,Heidi Johansen,0,60,63,66,80,84,88,66,88,154,0,Tønsberg-Kam.,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 81kg,Fride Olsen Mork,0,65,70,-72,83,87,90,70,90,160,0,Grenland AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 81kg,Victoria Wille Waage,0,-66,66,68,85,88,-91,68,88,156,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 76kg,Sandra Daniella Aas,0,42,45,-47,58,62,-65,45,62,107,0,T&IL National,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 35 71kg,Karoline Merli,0,60,63,-65,70,74,78,63,78,141,0,Oslo AK,Veteran Kvinner over 35,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Senior Kvinner 87kg,Marthine Drange Nesland,0,68,-72,73,90,-93,94,73,94,167,0,Oslo AK,Senior Kvinner,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-18,female - Veteran Kvinner over 40 76kg,Bente Torill Solemsmo,0,27,30,33,47,50,53,33,53,86,0,Elverum AK,Veteran Kvinner over 40,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Veteran Menn over 40 96kg,Andreas Nordmo Skauen,0,75,80,-83,94,100,102,80,102,182,0,Oslo AK,Veteran Menn over 40,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Veteran Menn over 40 96kg,Pavel Petukhov,0,75,80,-84,90,95,101,80,101,181,0,Grenland AK,Veteran Menn over 40,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Veteran Menn over 35 102kg,Szymon Aleksander Korzeniowski,0,-68,-68,68,-88,88,92,68,92,160,0,Grenland AK,Veteran Menn over 35,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Veteran Menn over 35 81kg,Max Toan Dinh,0,80,83,85,100,105,108,85,108,193,0,Tønsberg-Kam.,Veteran Menn over 35,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Veteran Menn over 35 96kg,Robin Røed-Andresen,0,95,105,-112,140,146,-151,105,146,251,0,Grenland AK,Veteran Menn over 35,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Veteran Menn over 35 +109kg,John Anders Terland,0,100,-106,106,120,-127,-127,106,120,226,0,T&IL National,Veteran Menn over 35,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Veteran Menn over 45 102kg,Bjørn Henning Rundberget,0,65,69,75,85,92,96,75,96,171,0,Elverum AK,Veteran Menn over 45,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn +109kg,Jørgen Kjellevand,0,133,-138,142,160,168,176,142,176,318,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn 109kg,Steinar A. Aas,0,87,-90,91,-120,120,0,91,120,211,0,T&IL National,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Veteran Menn over 40 73kg,Mauricio Kjeldner,0,-85,-90,-90,110,0,0,0.0,110,0.0,0,Spydeberg Atletene,Veteran Menn over 40,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn 102kg,Daniel Rønquist Erichsen,0,120,126,131,150,-160,160,131,160,291,0,Grenland AK,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn +109kg,Tom-Erik Lysenstøen,0,86,-90,-90,105,110,-115,86,110,196,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn 89kg,Knut Bjering Strand,0,-90,90,100,105,110,-115,100,110,210,0,T&IL National,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn 109kg,Dennis Åkre Danielsen,0,107,-110,110,140,145,-147,110,145,255,0,Grenland AK,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn 67kg,Son Lam Pham,0,67,70,-76,85,90,95,70,95,165,0,Christiania AK,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn 96kg,Simen Leithe Tajet,0,-105,-110,-110,110,115,120,0.0,120,0.0,0,Oslo AK,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn 96kg,Øystein Bekkavik Pettersen,0,94,-101,102,126,133,-138,102,133,235,0,Christiania AK,Senior Menn,Stavernhallen
+Larvik AK Landsdelsmesterskap,2025-01-19,male - Senior Menn +109kg,Nikolas Hemer Martin,0,65,-80,-80,90,101,-110,65,101,166,0,Christiania AK,Senior Menn,Stavernhallen

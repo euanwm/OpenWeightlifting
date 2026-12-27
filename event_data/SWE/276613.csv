@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 2022 Helsingborg,2022-04-02,male -55kg,Amadeus SIVIUS,46.2,33.0,36.0,38.0,43.0,46.0,49.0,38.0,49.0,87.0,14,Klippans KK
+Serie 2 2022 Helsingborg,2022-04-02,male -55kg,Milo SIVIUS,36.4,24.0,26.0,27.0,30.0,33.0,35.0,27.0,35.0,62.0,12,Klippans KK
+Serie 2 2022 Helsingborg,2022-04-02,male -55kg,Otis NILSSON,54.9,22.0,25.0,28.0,28.0,30.0,32.0,28.0,32.0,60.0,10,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -61kg,Malte SANDBERG,58.6,-58.0,-58.0,58.0,68.0,74.0,-77.0,58.0,74.0,132.0,15,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -61kg,Linus LEANDERSSON,59.1,40.0,42.0,45.0,50.0,54.0,-0.0,45.0,54.0,99.0,14,Klippans KK
+Serie 2 2022 Helsingborg,2022-04-02,male -61kg,Tor PERSSON,57.8,28.0,-31.0,-31.0,34.0,37.0,40.0,28.0,40.0,68.0,12,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -67kg,Simon LANG,65.9,92.0,-95.0,-95.0,111.0,-115.0,117.0,92.0,117.0,209.0,15,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -73kg,Lucas AXELSSON,71.6,55.0,59.0,-62.0,65.0,70.0,-74.0,59.0,70.0,129.0,20,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -81kg,Victor AHLM,77.8,110.0,115.0,118.0,140.0,145.0,-151.0,118.0,145.0,263.0,25,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -81kg,Alexander LEYTON,79.2,95.0,100.0,-103.0,117.0,121.0,-126.0,100.0,121.0,221.0,17,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -81kg,Johan BARKENTIN,79.9,87.0,92.0,-96.0,112.0,117.0,-120.0,92.0,117.0,209.0,55,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -89kg,Thomas LUNDSTRÖM,87.4,115.0,120.0,125.0,135.0,142.0,-147.0,125.0,142.0,267.0,26,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -89kg,Robin ÅKESÄTER,83.4,95.0,100.0,103.0,127.0,132.0,137.0,103.0,137.0,240.0,29,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -89kg,Emil RINSE,82.7,88.0,95.0,-100.0,117.0,125.0,130.0,95.0,130.0,225.0,34,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -102kg,Robin RIDELL,99.0,120.0,127.0,-131.0,145.0,-155.0,-155.0,127.0,145.0,272.0,27,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male -109kg,Pierre ANDREASSON,107.5,97.0,102.0,107.0,120.0,125.0,130.0,107.0,130.0,237.0,35,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male +109kg,Hampus LITHÉN,142.2,-152.0,152.0,-158.0,195.0,-207.0,-207.0,152.0,195.0,347.0,29,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male +109kg,Andreas DYBERG,111.1,110.0,117.0,123.0,135.0,145.0,152.0,123.0,152.0,275.0,27,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,male +109kg,Henrik NORBERG,111.0,82.0,87.0,-90.0,105.0,-110.0,112.0,87.0,112.0,199.0,57,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,female -64kg,Wilma LILJA,63.6,64.0,67.0,70.0,74.0,77.0,80.0,70.0,80.0,150.0,22,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,female -64kg,Marie ERIKSSON,63.9,48.0,50.0,52.0,60.0,62.0,64.0,52.0,64.0,116.0,50,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,female -64kg,Elsa EICHHOLZER,62.7,46.0,48.0,50.0,56.0,59.0,61.0,50.0,61.0,111.0,13,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,female -64kg,Wilma PERSSON,63.1,-43.0,-43.0,45.0,54.0,57.0,-60.0,45.0,57.0,102.0,16,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,female -71kg,Ebba NILSSON,69.5,65.0,69.0,-73.0,76.0,-80.0,81.0,69.0,81.0,150.0,20,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,female -76kg,Annika RUNSTEN,75.5,42.0,-45.0,46.0,57.0,60.0,63.0,46.0,63.0,109.0,51,HAK Greppet
+Serie 2 2022 Helsingborg,2022-04-02,female -81kg,Sigridur JÓNSDÓTTIR,78.1,46.0,48.0,50.0,60.0,62.0,65.0,50.0,65.0,115.0,54,HAK Greppet

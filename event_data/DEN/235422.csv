@@ -1,0 +1,18 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KM BEGYNDER,2000-04-15,male,Mikkel Petersen,86.0,95.0,0.0,0.0,125.0,0.0,0.0,95.0,125.0,220.0,29,IK 99
+KM BEGYNDER,2000-04-15,male,Steen Sonne,88.0,72.5,0.0,0.0,97.5,0.0,0.0,72.5,97.5,170.0,37,AK Gotha
+KM BEGYNDER,2000-04-15,male,Kasper R. Andersen,72.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,16,AK Dan
+KM BEGYNDER,2000-04-15,male,Martin Olsen,74.0,65.0,0.0,0.0,82.5,0.0,0.0,65.0,82.5,147.5,27,AK Thor
+KM BEGYNDER,2000-04-15,male,Daniel Hansen,62.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,16,AK Viking
+KM BEGYNDER,2000-04-15,male,Lars Olsen,81.0,52.5,0.0,0.0,60.0,0.0,0.0,52.5,60.0,112.5,1999,AK Thor
+KM BEGYNDER,2000-04-15,male,Adel Krim Belhadji,89.0,40.0,0.0,0.0,65.0,0.0,0.0,40.0,65.0,105.0,35,AK Dan
+KM BEGYNDER,2000-04-15,male,Jerry Andersen,36.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,12,AK Viking
+KM BEGYNDER,2000-04-15,male,Dennis Pedersen,27.0,15.0,0.0,0.0,20.0,0.0,0.0,15.0,20.0,35.0,9,AK Viking
+KM BEGYNDER,2000-04-15,male,Sebastian Jensen,37.0,17.5,0.0,0.0,22.5,0.0,0.0,17.5,22.5,40.0,10,AK Viking
+KM BEGYNDER,2000-04-15,male,Ruben Haastrup,36.0,12.5,0.0,0.0,17.5,0.0,0.0,12.5,17.5,30.0,9,IK 99
+KM BEGYNDER,2000-04-15,male,Daniel Haastrup,59.0,17.5,0.0,0.0,22.5,0.0,0.0,17.5,22.5,40.0,11,IK 99
+KM BEGYNDER,2000-04-15,male,David Haastrup,70.0,20.0,0.0,0.0,22.5,0.0,0.0,20.0,22.5,42.5,13,IK 99
+KM BEGYNDER,2000-04-15,female,Trine Tersbøl,73.0,50.0,0.0,0.0,62.5,0.0,0.0,50.0,62.5,112.5,27,IK 99
+KM BEGYNDER,2000-04-15,female,Birgitte Bundgaard,57.0,42.5,0.0,0.0,50.0,0.0,0.0,42.5,50.0,92.5,33,VK Ares
+KM BEGYNDER,2000-04-15,female,Katja Kokholm,68.0,30.0,0.0,0.0,42.5,0.0,0.0,30.0,42.5,72.5,32,IK 99
+KM BEGYNDER,2000-04-15,female,Berit Hjort Bek,84.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,25,IK 99

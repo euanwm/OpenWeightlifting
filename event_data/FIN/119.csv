@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnalliset kilpailut,2012-03-31,male 56,Juntunen Veli-Matti,37.0,10.0,0,0,13.0,0,0,10.0,13.0,23.0,10,KuKi,pk
+Piirikunnalliset kilpailut,2012-03-31,male 62,Näsänen Eetu,56.4,43.0,0,0,55.0,0,0,43.0,55.0,98.0,16,KajKu,pk
+Piirikunnalliset kilpailut,2012-03-31,male 77,Heikkinen Reijo,71.8,91.0,0,0,109.0,0,0,91.0,109.0,200.0,50,KajKu,pk
+Piirikunnalliset kilpailut,2012-03-31,male 85,Pyykönen Raino,84.9,70.0,0,0,105.0,0,0,70.0,105.0,175.0,57,KajKu,pk
+Piirikunnalliset kilpailut,2012-03-31,male 94,Romppainen Pertti,90.7,85.0,0,0,110.0,0,0,85.0,110.0,195.0,53,KajKu,pk
+Piirikunnalliset kilpailut,2012-03-31,male 94,Korhonen Sami,89.9,80.0,0,0,100.0,0,0,80.0,100.0,180.0,23,KajKu,pk
+Piirikunnalliset kilpailut,2012-03-31,male 105,Heikkinen Teemu,97.7,80.0,0,0,104.0,0,0,80.0,104.0,184.0,30,KajKu,pk
+Piirikunnalliset kilpailut,2012-03-31,male 105,Kääriäinen Vaito,98.6,68.0,0,0,82.0,0,0,68.0,82.0,150.0,67,KuKi,pk
+Piirikunnalliset kilpailut,2012-03-31,male 105,Pitäjämäki Heikki,102.0,47.0,0,0,63.0,0,0,47.0,63.0,110.0,65,KuKi,pk

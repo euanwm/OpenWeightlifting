@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (LoVe),2023-02-25,female 76,Nissilä Riikka,73.5,45.0,0,0,45.0,0,0,45.0,45.0,90.0,39,LoVe,pk
+Piirikunnallinen kilpailu (LoVe),2023-02-25,male 73,Andersson Mauno,69.5,60.0,0,0,73.0,0,0,60.0,73.0,133.0,41,LoVe,pk
+Piirikunnallinen kilpailu (LoVe),2023-02-25,male 96,Jokela Jorma,92.5,80.0,0,0,100.0,0,0,80.0,100.0,180.0,59,LoVe,pk

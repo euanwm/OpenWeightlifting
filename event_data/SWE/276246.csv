@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2019 Jönköping,2019-08-31,male,Tommy FORS,95.6,105.0,110.0,115.0,135.0,142.0,-150.0,115.0,142.0,257.0,29,Jönköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Jesper EMILSSON,98.1,-107.0,107.0,-112.0,145.0,152.0,-158.0,107.0,152.0,259.0,29,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,male,Robin EVERITT,89.5,105.0,-110.0,-110.0,130.0,135.0,-140.0,105.0,135.0,240.0,30,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Andreas FRANSSON,90.9,70.0,75.0,80.0,120.0,130.0,140.0,80.0,140.0,220.0,29,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,male,Erik GRAHN LJUSBERG,101.4,95.0,103.0,109.0,120.0,-127.0,-0.0,109.0,120.0,229.0,42,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Patrik BERGGREN,88.2,93.0,98.0,-100.0,115.0,-122.0,-122.0,98.0,115.0,213.0,32,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Oskar HINNERSSON,85.6,90.0,95.0,-100.0,110.0,115.0,-120.0,95.0,115.0,210.0,23,Jönköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Pontus BERGVALL,111.0,-102.0,102.0,108.0,120.0,-127.0,-127.0,108.0,120.0,228.0,19,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Johannes NILSSON,95.9,90.0,95.0,-97.0,-120.0,120.0,-0.0,95.0,120.0,215.0,27,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Johan TAPPER,94.8,90.0,-95.0,-95.0,110.0,-115.0,115.0,90.0,115.0,205.0,27,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,male,Björn ANDERSSON,99.5,85.0,-90.0,90.0,110.0,-120.0,-120.0,90.0,110.0,200.0,52,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,male,Stefan HOLST,80.3,-77.0,-77.0,77.0,90.0,95.0,100.0,77.0,100.0,177.0,37,Jönköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Andreas BERGGREN,88.6,70.0,75.0,80.0,95.0,100.0,105.0,80.0,105.0,185.0,32,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Andy TOHA,57.3,55.0,60.0,-65.0,78.0,-82.0,82.0,60.0,82.0,142.0,18,Jönköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Magnus SCHÖN,79.3,75.0,80.0,85.0,80.0,-85.0,85.0,85.0,85.0,170.0,39,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,male,Noa FRANZÉN,63.5,55.0,60.0,64.0,78.0,84.0,-88.0,64.0,84.0,148.0,16,Jönköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,John BROLIN,83.3,65.0,70.0,73.0,75.0,82.0,-88.0,73.0,82.0,155.0,23,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,male,Hady MOOSAWY,64.5,52.0,55.0,-58.0,60.0,65.0,-70.0,55.0,65.0,120.0,20,Jönköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Svante RAGNARSSON,96.9,60.0,-65.0,65.0,80.0,-0.0,-0.0,65.0,80.0,145.0,71,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,male,Mohammad MUSAVI,80.5,45.0,50.0,53.0,60.0,-65.0,65.0,53.0,65.0,118.0,14,Jönköpings AK
+Serie 3 2019 Jönköping,2019-08-31,male,Bengt ALMGREN,93.2,35.0,-42.0,-42.0,-40.0,40.0,-45.0,35.0,40.0,75.0,80,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,female,Caroline SANDSJOE,68.9,65.0,70.0,-72.0,85.0,-90.0,-90.0,70.0,85.0,155.0,26,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,female,Lisa NYSTRÖM,60.4,57.0,60.0,63.0,70.0,74.0,77.0,63.0,77.0,140.0,29,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,female,Ebba BENGTSSON,83.4,65.0,71.0,-73.0,-82.0,82.0,85.0,71.0,85.0,156.0,19,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,female,Tyra HOLST,71.6,60.0,-65.0,65.0,73.0,77.0,80.0,65.0,80.0,145.0,18,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,female,Lisa NEIGART,60.7,57.0,-60.0,60.0,65.0,-70.0,-70.0,60.0,65.0,125.0,21,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,female,Emilia BRUSEMARK,56.4,53.0,-57.0,-57.0,60.0,65.0,-69.0,53.0,65.0,118.0,24,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,female,Alice GRÖNQUIST,71.1,-60.0,-60.0,60.0,-70.0,70.0,-73.0,60.0,70.0,130.0,20,Norrköpings AK
+Serie 3 2019 Jönköping,2019-08-31,female,Jenni SUNDIN,73.8,53.0,56.0,58.0,63.0,67.0,70.0,58.0,70.0,128.0,29,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,female,Josefin GUSTAFSSON,67.1,50.0,53.0,-54.0,59.0,-61.0,-62.0,53.0,59.0,112.0,29,Kalmar AK
+Serie 3 2019 Jönköping,2019-08-31,female,Ida MELIN SJÖ,60.6,42.0,-47.0,-50.0,55.0,58.0,62.0,42.0,62.0,104.0,14,Jönköpings AK
+Serie 3 2019 Jönköping,2019-08-31,female,Emelie SVENSSON,63.0,45.0,-50.0,-50.0,55.0,-58.0,58.0,45.0,58.0,103.0,18,Jönköpings AK

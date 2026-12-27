@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Nasjonalt stevne,2024-12-28,male - Junior Menn,Adrian Rosmæl Skauge,96,85,90,100,95,110,0,100,110,210
-Nidelv IL Nasjonalt stevne,2024-12-28,male - Ungdom Menn,Alexander Stormoen Bruun,61,45,47,-49,57,59,-61,47,59,106
-Nidelv IL Nasjonalt stevne,2024-12-28,male - Junior Menn,Eivind Balstad,81,55,60,68,75,80,85,68,85,153
-Nidelv IL Nasjonalt stevne,2024-12-28,male - Senior Menn,Elijah Nhat Hoang,81,72,77,80,91,97,102,80,102,182
-Nidelv IL Nasjonalt stevne,2024-12-28,male - Ungdom Menn,Sondre Elias Fredriksen,81,72,75,-78,88,92,-95,75,92,167
-Nidelv IL Nasjonalt stevne,2024-12-28,male - Junior Menn,William Hjelde Stormoen,102,102,106,-109,-132,132,-139,106,132,238
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Nasjonalt stevne,2024-12-28,male - Junior Menn 96kg,Adrian Rosmæl Skauge,0,85,90,100,95,110,0,100,110,210,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Nasjonalt stevne,2024-12-28,male - Ungdom Menn 61kg,Alexander Stormoen Bruun,0,45,47,-49,57,59,-61,47,59,106,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Nasjonalt stevne,2024-12-28,male - Junior Menn 102kg,William Hjelde Stormoen,0,102,106,-109,-132,132,-139,106,132,238,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Nasjonalt stevne,2024-12-28,male - Junior Menn 81kg,Eivind Balstad,0,55,60,68,75,80,85,68,85,153,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Nasjonalt stevne,2024-12-28,male - Senior Menn 81kg,Elijah Nhat Hoang,0,72,77,80,91,97,102,80,102,182,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Nasjonalt stevne,2024-12-28,male - Ungdom Menn 81kg,Sondre Elias Fredriksen,0,72,75,-78,88,92,-95,75,92,167,0,Nidelv IL,Ungdom Menn,Tempebanen

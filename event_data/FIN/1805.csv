@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnallinen kilpailu (SeSi),2021-09-30,female 59,Laitinen Pinja,58.0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,24,AK,jv
+Piirikunnallinen kilpailu (SeSi),2021-09-30,female 64,Sillanpää Sofia,61.2,60.0,0,0,74.0,0,0,60.0,74.0,134.0,22,AK,pk
+Piirikunnallinen kilpailu (SeSi),2021-09-30,female 76,Kunnari Teresa,75.9,60.0,0,0,78.0,0,0,60.0,78.0,138.0,24,AK,jv
+Piirikunnallinen kilpailu (SeSi),2021-09-30,male 109+,Nätynki Ari,114.8,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,RoRe,pk

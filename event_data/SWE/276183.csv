@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2019 Sundbyberg,2019-02-02,male,Erik MARTIN,120.3,135.0,140.0,145.0,160.0,170.0,-175.0,145.0,170.0,315.0,20,Upsala TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Eric SJÖDÉN,107.7,120.0,125.0,-132.0,160.0,170.0,-176.0,125.0,170.0,295.0,26,Upsala TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Lars STÅLBERG,101.4,115.0,120.0,125.0,140.0,150.0,160.0,125.0,160.0,285.0,26,Upsala TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Viktor HOVLID,126.5,113.0,118.0,123.0,147.0,152.0,-157.0,123.0,152.0,275.0,32,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Mikael LARSSON,101.4,100.0,110.0,115.0,130.0,140.0,-145.0,115.0,140.0,255.0,28,Upsala TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Elias HEJDENBERG,102.5,105.0,-110.0,110.0,-131.0,138.0,-145.0,110.0,138.0,248.0,23,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Patrik JÖNSSON,96.3,100.0,103.0,106.0,116.0,120.0,123.0,106.0,123.0,229.0,38,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Marcus WIGENBORG,76.0,85.0,89.0,92.0,108.0,112.0,-116.0,92.0,112.0,204.0,20,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Martin BENGTSSON,100.3,95.0,-100.0,100.0,115.0,120.0,125.0,100.0,125.0,225.0,27,Upsala TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Elias BLOMQVIST,88.1,80.0,85.0,90.0,100.0,106.0,111.0,90.0,111.0,201.0,18,Upsala TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Victor NORDMARK,92.1,85.0,90.0,93.0,103.0,107.0,-112.0,93.0,107.0,200.0,20,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Robin RAFIEE,102.9,80.0,85.0,90.0,100.0,107.0,115.0,90.0,115.0,205.0,23,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Björn GRANBERG,97.2,80.0,85.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,33,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Tom JOHANSSON,80.3,80.0,-85.0,-85.0,100.0,-102.0,-102.0,80.0,100.0,180.0,51,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Melker SANDQVIST,68.7,63.0,-67.0,67.0,83.0,-87.0,87.0,67.0,87.0,154.0,15,Upsala TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Robin LANTZ STOMILOVIC,81.9,65.0,70.0,73.0,90.0,-95.0,95.0,73.0,95.0,168.0,32,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Thomas NORLANDER,78.9,59.0,63.0,65.0,80.0,84.0,86.0,65.0,86.0,151.0,64,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Vilgot LUTZ,50.8,36.0,38.0,40.0,48.0,51.0,54.0,40.0,54.0,94.0,13,Fit4Life TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Viktor RAMIREZ,39.6,16.0,18.0,21.0,21.0,24.0,27.0,21.0,27.0,48.0,12,Fit4Life TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Tobias BROMAN,38.7,11.0,13.0,15.0,13.0,16.0,19.0,15.0,19.0,34.0,12,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,male,Santeri OKSANEN,56.6,15.0,18.0,21.0,18.0,22.0,-26.0,21.0,22.0,43.0,14,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Caroline LAGERBORG,46.1,40.0,43.0,45.0,55.0,58.0,60.0,45.0,60.0,105.0,33,Fit4Life TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Rebecca ÖBERG,61.9,50.0,53.0,56.0,60.0,63.0,66.0,56.0,66.0,122.0,22,Fit4Life TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Madeleine LYBERG,80.9,55.0,59.0,62.0,73.0,-77.0,77.0,62.0,77.0,139.0,31,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Emelie TILLEGÅRD,66.8,48.0,-51.0,51.0,68.0,71.0,73.0,51.0,73.0,124.0,43,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Erika BJÖRNSDOTTER,58.9,45.0,47.0,-51.0,60.0,64.0,-67.0,47.0,64.0,111.0,38,Fit4Life TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Joanne KADIR,54.8,35.0,40.0,-43.0,50.0,55.0,57.0,40.0,57.0,97.0,31,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Sarah HÅKANSSON,77.0,43.0,45.0,47.0,57.0,60.0,63.0,47.0,63.0,110.0,29,Fit4Life TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Emma RUNESPÅNG,56.0,-37.0,37.0,-40.0,40.0,45.0,-48.0,37.0,45.0,82.0,36,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Annika HÖVIK,85.6,35.0,39.0,42.0,50.0,55.0,60.0,42.0,60.0,102.0,37,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Catlin HÖGFELDT EBERDAL,74.3,30.0,-35.0,35.0,40.0,44.0,51.0,35.0,51.0,86.0,28,Sundbybergs TK
+Serie 1 2019 Sundbyberg,2019-02-02,female,Kajsa NORQVIST WIBERG,46.9,14.0,16.0,17.0,19.0,21.0,23.0,17.0,23.0,40.0,12,Fit4Life TK

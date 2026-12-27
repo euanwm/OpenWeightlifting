@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Elverum AK Seriestevne,2024-04-21,female - Veteran Kvinner over 45,Fay Mona Rasmussen,55,30,32,-34,35,37,40,32,40,72
-Elverum AK Seriestevne,2024-04-21,female - Veteran Kvinner over 45,Hege E. Grønland,71,32,35,-37,47,50,-54,35,50,85
-Elverum AK Seriestevne,2024-04-21,male - Veteran Menn over 35,Lars Hammeren,96,-80,80,85,95,100,-106,85,100,185
-Elverum AK Seriestevne,2024-04-21,male - Veteran Menn over 45,Robert Grønland,81,-77,77,80,101,106,-111,80,106,186
-Elverum AK Seriestevne,2024-04-21,male - Senior Menn,Robin Thorstensen,102,70,-82,85,90,102,112,85,112,197
-Elverum AK Seriestevne,2024-04-21,male - Senior Menn,Sigurd Wasa,89,85,95,-105,110,-120,120,95,120,215
-Elverum AK Seriestevne,2024-04-21,male - Veteran Menn over 45,Stig Arne Tronsgård,96,50,65,-70,80,90,-100,65,90,155
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Elverum AK Seriestevne,2024-04-21,female - Veteran Kvinner over 45 55kg,Fay Mona Rasmussen,0,30,32,-34,35,37,40,32,40,72,0,Elverum AK,Veteran Kvinner over 45,CrossFit Elverum
+Elverum AK Seriestevne,2024-04-21,female - Veteran Kvinner over 45 71kg,Hege E. Grønland,0,32,35,-37,47,50,-54,35,50,85,0,Elverum AK,Veteran Kvinner over 45,CrossFit Elverum
+Elverum AK Seriestevne,2024-04-21,male - Veteran Menn over 35 96kg,Lars Hammeren,0,-80,80,85,95,100,-106,85,100,185,0,Elverum AK,Veteran Menn over 35,CrossFit Elverum
+Elverum AK Seriestevne,2024-04-21,male - Senior Menn 102kg,Robin Thorstensen,0,70,-82,85,90,102,112,85,112,197,0,Elverum AK,Senior Menn,CrossFit Elverum
+Elverum AK Seriestevne,2024-04-21,male - Senior Menn 89kg,Sigurd Wasa,0,85,95,-105,110,-120,120,95,120,215,0,Elverum AK,Senior Menn,CrossFit Elverum
+Elverum AK Seriestevne,2024-04-21,male - Veteran Menn over 45 96kg,Stig Arne Tronsgård,0,50,65,-70,80,90,-100,65,90,155,0,Elverum AK,Veteran Menn over 45,CrossFit Elverum
+Elverum AK Seriestevne,2024-04-21,male - Veteran Menn over 45 81kg,Robert Grønland,0,-77,77,80,101,106,-111,80,106,186,0,Elverum AK,Veteran Menn over 45,CrossFit Elverum

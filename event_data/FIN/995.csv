@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+"Kalajoen Junkkarit, piirikunnalliset kilpailut",2018-03-19,male 56,Kyösti Juho,43.2,17.0,0,0,22.0,0,0,17.0,22.0,39.0,12,KJ,pk
+"Kalajoen Junkkarit, piirikunnalliset kilpailut",2018-03-19,male 62,Manderbacka Miro,56.1,40.0,0,0,52.0,0,0,40.0,52.0,92.0,13,KJ,pk
+"Kalajoen Junkkarit, piirikunnalliset kilpailut",2018-03-19,male 105,Jäppinen Niko,104.8,65.0,0,0,70.0,0,0,65.0,70.0,135.0,42,KJ,pk

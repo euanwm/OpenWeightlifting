@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 Trelleborg 2026,2026-02-01,male -60kg,Cesar STRÖM,44.89,23.0,28.0,33.0,32.0,37.0,44.0,33.0,44.0,77.0,14,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,male -60kg,Theo AX,41.81,17.0,19.0,21.0,24.0,28.0,30.0,21.0,30.0,51.0,9,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,male -60kg,Anakin LARSSON,32.87,16.0,19.0,20.0,22.0,-26.0,0.0,20.0,22.0,42.0,11,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,male -60kg,Olof HANSEN GUSTAVSSON,43.49,10.0,12.0,14.0,13.0,-16.0,16.0,14.0,16.0,30.0,9,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,male -71kg,Matteus PERSSON,66.63,59.0,62.0,64.0,69.0,73.0,76.0,64.0,76.0,140.0,14,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,male -71kg,Maximilian MARIANSKI RAMBERG,65.85,23.0,25.0,28.0,32.0,-34.0,-36.0,28.0,32.0,60.0,11,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,male -79kg,Samuel STENMARKER,71.59,85.0,90.0,93.0,105.0,110.0,-115.0,93.0,110.0,203.0,16,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,male -79kg,Viktor KIRKEGAARD SVALENBERG,77.53,70.0,75.0,-79.0,85.0,-90.0,-90.0,75.0,85.0,160.0,17,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,male -88kg,Eric SVENSSON,86.45,112.0,117.0,-123.0,128.0,-138.0,138.0,117.0,138.0,255.0,22,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,male -88kg,Mikko HELKOMAA,85.47,60.0,65.0,68.0,75.0,79.0,83.0,68.0,83.0,151.0,44,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,male -88kg,Gerry SVALENBERG,86.41,55.0,-60.0,-60.0,70.0,74.0,77.0,55.0,77.0,132.0,40,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,male -88kg,Nils VESTMAN,87.99,-25.0,25.0,-28.0,28.0,30.0,33.0,25.0,33.0,58.0,11,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,male -94kg,Alvin BROMAN,93.17,85.0,95.0,-105.0,110.0,120.0,-127.0,95.0,120.0,215.0,23,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,male -94kg,Fredrik HERTZBERG,91.91,48.0,52.0,56.0,65.0,70.0,74.0,56.0,74.0,130.0,52,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,male +110kg,Roshan ROMAN,127.01,70.0,74.0,78.0,95.0,105.0,111.0,78.0,111.0,189.0,26,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,male +110kg,Dick HJELMQVIST,110.37,50.0,55.0,58.0,70.0,75.0,-80.0,58.0,75.0,133.0,43,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,female -44kg,Sophie RÅDQVIST,40.71,14.0,16.0,18.0,17.0,19.0,21.0,18.0,21.0,39.0,8,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,female -44kg,Lovisa NILSSON,42.43,13.0,15.0,-17.0,16.0,-18.0,18.0,15.0,18.0,33.0,9,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,female -53kg,Cina RÅDQVIST,49.05,27.0,30.0,-32.0,35.0,-38.0,38.0,30.0,38.0,68.0,34,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,female -58kg,Thea HANSEN,57.01,15.0,17.0,-19.0,20.0,23.0,26.0,17.0,26.0,43.0,9,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,female -63kg,Agnes YJORD,60.93,37.0,40.0,43.0,47.0,50.0,53.0,43.0,53.0,96.0,16,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,female -63kg,Benji SVALENBERG,60.53,38.0,-41.0,-41.0,45.0,47.0,-50.0,38.0,47.0,85.0,15,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,female -69kg,Sara HELGESSON,65.21,65.0,69.0,-72.0,85.0,-89.0,-89.0,69.0,85.0,154.0,29,Landskrona AK
+Serie 1 Trelleborg 2026,2026-02-01,female -69kg,Ida NILSSON,68.17,50.0,-55.0,-55.0,70.0,75.0,80.0,50.0,80.0,130.0,36,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,female -69kg,Natalie KLEMM-GOFFE,67.67,40.0,44.0,47.0,-60.0,60.0,64.0,47.0,64.0,111.0,39,Trelleborgs ABK
+Serie 1 Trelleborg 2026,2026-02-01,female -77kg,Celine SINNO,74.07,-15.0,15.0,-18.0,25.0,-28.0,-28.0,15.0,25.0,40.0,14,Landskrona AK

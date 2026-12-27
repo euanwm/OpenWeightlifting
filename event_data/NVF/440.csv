@@ -1,8 +1,54 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Regionsmesterskap,2023-10-14,female - Junior Kvinner,Emma Vittring,81,35,38,41,45,48,51,41,51,92
-Tromsø AK Regionsmesterskap,2023-10-14,female - Junior Kvinner,Marthe A. Walseth,76,54,57,-60,70,-73,-73,57,70,127
-Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner,Ariela Giertsen Lind,40,12,15,-17,15,18,-20,15,18,33
-Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner,Hedda Øverli,996,56,-59,60,75,78,81,60,81,141
-Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner,Mathea Dyvik Kvaale,55,29,31,-33,40,42,-44,31,42,73
-Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner,Sigrid Johanne Røvik,64,29,-31,0,40,43,-45,29,43,72
-Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner,Vilma Kornelie Hetle,55,-40,40,43,50,52,-54,43,52,95
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Regionsmesterskap,2023-10-14,female - Junior Kvinner 76kg,Marthe A. Walseth,0,54,57,-60,70,-73,-73,57,70,127,0,Nidelv IL,Junior Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner +81kg,Hedda Øverli,0,56,-59,60,75,78,81,60,81,141,0,Tromsø AK,Ungdom Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Junior Kvinner 81kg,Emma Vittring,0,35,38,41,45,48,51,41,51,92,0,Tromsø AK,Junior Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 40kg,Ariela Giertsen Lind,0,12,15,-17,15,18,-20,15,18,33,0,Trondheim AK,Ungdom Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 55kg,Mathea Dyvik Kvaale,0,29,31,-33,40,42,-44,31,42,73,0,Hitra VK,Ungdom Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,29,-31,0,40,43,-45,29,43,72,0,Hitra VK,Ungdom Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Ungdom Kvinner 55kg,Vilma Kornelie Hetle,0,-40,40,43,50,52,-54,43,52,95,0,Trondheim AK,Ungdom Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Junior Menn 81kg,Rasmus Heggvik Aune,0,95,98,100,125,130,135,100,135,235,0,Hitra VK,Junior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 81kg,Ruben V. Bjerkan,0,85,90,-93,105,109,112,90,112,202,0,Nidelv IL,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 89kg,Adrian Rosmæl Skauge,0,94,-98,-98,108,-112,0,94,108,202,0,Nidelv IL,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 55kg,Roland Siska,0,38,42,45,57,-61,62,45,62,107,0,Hitra VK,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 61kg,Anders Lysø Sletvold,0,38,42,44,57,60,62,44,62,106,0,Hitra VK,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 55kg,Alexander Stormoen Bruun,0,25,26,28,33,-35,35,28,35,63,0,Nidelv IL,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 61kg,Christian Wedø,0,25,27,-29,35,38,40,27,40,67,0,Nidelv IL,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Junior Menn 102kg,William H. Stormoen,0,95,-99,-99,118,121,125,95,125,220,0,Nidelv IL,Junior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 81kg,Henrik F. Kjeldsberg,0,57,-61,62,67,-71,-72,62,67,129,0,Nidelv IL,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Junior Menn 89kg,Emil Sakarias Isaksen,0,75,80,84,-105,105,0,84,105,189,0,Aasgård FVK,Junior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 67kg,Tomack Sand,0,-70,71,74,94,98,-100,74,98,172,0,Hitra VK,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Ungdom Menn 73kg,Rene A. Rand Djupå,0,68,71,-73,-84,84,86,71,86,157,0,Hitra VK,Ungdom Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Senior Kvinner 81kg,Sarah Mari Sande,0,55,-57,58,72,74,76,58,76,134,0,Trondheim AK,Senior Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 71kg,Linda Axelsen Gamnes,0,55,60,63,75,80,85,63,85,148,0,Aasgård FVK,Veteran Kvinner over 40,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 71kg,Kristin Evensen,0,48,-50,51,68,70,-75,51,70,121,0,Aasgård FVK,Veteran Kvinner over 40,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 76kg,Hannah Ming Siu Vickers,0,30,32,34,41,43,45,34,45,79,0,Tromsø AK,Veteran Kvinner over 40,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 35 64kg,Susanne Eide,0,35,-36,-37,48,50,52,35,52,87,0,Trondheim AK,Veteran Kvinner over 35,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 35 81kg,Elisabeth Settem,0,59,62,65,75,78,81,65,81,146,0,Trondheim AK,Veteran Kvinner over 35,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 76kg,Gry Sunniva Olsen,0,45,48,50,63,68,73,50,73,123,0,Aasgård FVK,Veteran Kvinner over 40,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 64kg,Julie Benedicte Helmersen,0,38,40,-42,48,50,-53,40,50,90,0,Trondheim AK,Veteran Kvinner over 40,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 40 71kg,Cecilie Rabben,0,40,43,45,60,65,-70,45,65,110,0,Trondheim AK,Veteran Kvinner over 40,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 45 87kg,Ingvild Bratterud,0,47,50,54,63,-66,66,54,66,120,0,Tromsø AK,Veteran Kvinner over 45,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 50 59kg,Eva Bjørkeng,0,43,46,49,53,56,-60,49,56,105,0,Tromsø AK,Veteran Kvinner over 50,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 50 76kg,Lindis Heggvik Aune,0,26,29,31,35,39,-41,31,39,70,0,Hitra VK,Veteran Kvinner over 50,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Senior Kvinner 76kg,Line Svebak Berg,0,25,28,30,35,39,42,30,42,72,0,Hitra VK,Senior Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 55 +87kg,Lise Arnesen,0,27,30,35,-40,42,-46,35,42,77,0,Aasgård FVK,Veteran Kvinner over 55,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,female - Veteran Kvinner over 45 71kg,Caroline Moen,0,35,37,38,55,57,59,38,59,97,0,Trondheim AK,Veteran Kvinner over 45,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Veteran Menn over 50 96kg,Rune Støkken Lind,0,70,75,77,87,90,92,77,92,169,0,Trondheim AK,Veteran Menn over 50,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Veteran Menn over 50 89kg,Jonny Block,0,83,-88,88,102,-107,107,88,107,195,0,Nidelv IL,Veteran Menn over 50,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Veteran Menn over 50 67kg,Ståle Eriksen,0,75,-78,80,90,93,95,80,95,175,0,Alta AK,Veteran Menn over 50,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Veteran Menn over 35 89kg,Alexander Mendis,0,75,80,85,105,110,115,85,115,200,0,Aasgård FVK,Veteran Menn over 35,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Veteran Menn over 50 81kg,Christian Gulbrandsen,0,60,65,70,75,80,-85,70,80,150,0,Aasgård FVK,Veteran Menn over 50,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Veteran Menn over 50 81kg,Kjell Amundsen,0,47,-50,50,-65,65,-70,50,65,115,0,Aasgård FVK,Veteran Menn over 50,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-14,male - Veteran Menn over 35 96kg,Martin Petter Høydahl,0,-65,65,73,85,90,95,73,95,168,0,Aasgård FVK,Veteran Menn over 35,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,female - Senior Kvinner 87kg,Linda Johansen,0,49,-52,-54,58,62,64,49,64,113,0,Tromsø AK,Senior Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,female - Senior Kvinner 71kg,Viktoria Helene Strøm,0,35,40,-43,50,55,58,40,58,98,0,Aasgård FVK,Senior Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,female - Senior Kvinner 71kg,Maria Storteig,0,64,-67,67,85,88,-92,67,88,155,0,Aasgård FVK,Senior Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,female - Senior Kvinner 71kg,Ylva Jacobine Taug,0,55,57,60,75,-80,80,60,80,140,0,Aasgård FVK,Senior Kvinner,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,male - Senior Menn 67kg,Adrian Mendis,0,-90,92,-100,120,-130,-130,92,120,212,0,Aasgård FVK,Senior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,male - Senior Menn 89kg,Remy Heggvik Aune,0,105,110,-115,-148,148,-152,110,148,258,0,Hitra VK,Senior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,male - Senior Menn 96kg,Bjørn Moe,0,-95,-95,-95,120,130,135,0.0,135,0.0,0,Aasgård FVK,Senior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,male - Senior Menn 96kg,Thomas Nilsen,0,55,-58,-58,75,80,83,55,83,138,0,Tromsø AK,Senior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,male - Senior Menn 81kg,Marius Haranes,0,88,92,95,110,-115,115,95,115,210,0,Hitra VK,Senior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,male - Senior Menn 73kg,Tobias Brox Wiik,0,40,45,-50,58,63,67,45,67,112,0,Tromsø AK,Senior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,male - Senior Menn 89kg,Ivar Tverå,0,75,80,85,95,100,105,85,105,190,0,Aasgård FVK,Senior Menn,Tromsø
+Tromsø AK Regionsmesterskap,2023-10-15,male - Senior Menn 89kg,Jesper Abelsen Andreasen,0,-75,75,81,90,100,-110,81,100,181,0,Aasgård FVK,Senior Menn,Tromsø

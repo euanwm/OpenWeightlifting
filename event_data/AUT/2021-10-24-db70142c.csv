@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+Turnier um die goldene Rose,2021-10-24,male -55,Kornfeld Lias,33.7,14.0,0,0,14.0,0,0,14.0,14.0,28.0,8,Badener AC,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Maderegger Patrick,32.3,8.0,0,0,8.0,0,0,8.0,8.0,16.0,8,Union SV Lochen,OÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Hofer Benjamin,29.2,10.0,0,0,11.0,0,0,10.0,11.0,21.0,9,KSV Rum,T,no
+Turnier um die goldene Rose,2021-10-24,female -45,Waldmüller Marlene,36.1,18.0,0,0,22.0,0,0,18.0,22.0,40.0,9,HSV Langenlebarn-Kraftsport,NÖ,no
+Turnier um die goldene Rose,2021-10-24,female -45,Janauschek Rebecca,29.7,7.0,0,0,8.0,0,0,7.0,8.0,15.0,8,AKH Vösendorf,NÖ,no
+Turnier um die goldene Rose,2021-10-24,female -45,Hadek Sophie,27.1,7.0,0,0,9.0,0,0,7.0,9.0,16.0,9,AKH Vösendorf,NÖ,no
+Turnier um die goldene Rose,2021-10-24,female -45,Hadek Viktoria,31.1,7.0,0,0,9.0,0,0,7.0,9.0,16.0,8,AKH Vösendorf,NÖ,no
+Turnier um die goldene Rose,2021-10-24,female -45,Greiner Nadine,36.5,15.0,0,0,19.0,0,0,15.0,19.0,34.0,11,AC ASKÖ Feldkirchen,STM,no
+Turnier um die goldene Rose,2021-10-24,female -55,Voggenberger Barbara,53.7,16.0,0,0,18.0,0,0,16.0,18.0,34.0,11,Union SV Lochen,OÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Aigner Maximilian,43.0,27.0,0,0,33.0,0,0,27.0,33.0,60.0,10,KSV Rum,T,no
+Turnier um die goldene Rose,2021-10-24,male -55,Schiffermayer Timo,41.5,25.0,0,0,30.0,0,0,25.0,30.0,55.0,10,AC ASKÖ Feldkirchen,STM,no
+Turnier um die goldene Rose,2021-10-24,male -55,Seitinger Julien,34.0,17.0,0,0,20.0,0,0,17.0,20.0,37.0,10,HSV Langenlebarn-Kraftsport,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Novak Rafael,31.8,6.0,0,0,10.0,0,0,6.0,10.0,16.0,11,SSV SportMS Tulln,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Leikermoser Jonas,30.2,10.0,0,0,14.0,0,0,10.0,14.0,24.0,11,Union SV Lochen,OÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Linko Sebastian,32.9,9.0,0,0,11.0,0,0,9.0,11.0,20.0,11,SSV SportMS Tulln,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -61,Rous Roger,59.5,25.0,0,0,32.0,0,0,25.0,32.0,57.0,10,Badener AC,NÖ,no
+Turnier um die goldene Rose,2021-10-24,female -45,Petscher Jasmin,40.7,28.0,0,0,39.0,0,0,28.0,39.0,67.0,13,AKH Vösendorf,NÖ,no
+Turnier um die goldene Rose,2021-10-24,female -64,Grundner Leona,61.7,36.0,0,0,40.0,0,0,36.0,40.0,76.0,13,AK Union Öblarn,STM,no
+Turnier um die goldene Rose,2021-10-24,female -45,Maderegger Juliane,33.8,22.0,0,0,28.0,0,0,22.0,28.0,50.0,12,Union SV Lochen,OÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Stöckl Josef,44.6,30.0,0,0,38.0,0,0,30.0,38.0,68.0,13,KSV Rum,T,no
+Turnier um die goldene Rose,2021-10-24,male -55,Görner Erik,53.0,32.0,0,0,36.0,0,0,32.0,36.0,68.0,13,Badener AC,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Leikermoser Florian,33.2,17.0,0,0,20.0,0,0,17.0,20.0,37.0,13,Union SV Lochen,OÖ,no
+Turnier um die goldene Rose,2021-10-24,male -67,Danek Elias,62.6,22.0,0,0,26.0,0,0,22.0,26.0,48.0,12,SSV SportMS Tulln,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Baumann Paul,51.3,27.0,0,0,35.0,0,0,27.0,35.0,62.0,12,AK Union Öblarn,STM,no
+Turnier um die goldene Rose,2021-10-24,male -61,Janauschek Alexander,55.8,25.0,0,0,32.0,0,0,25.0,32.0,57.0,12,AKH Vösendorf,NÖ,no
+Turnier um die goldene Rose,2021-10-24,female -71,Pretscherer Isabella,70.0,25.0,0,0,33.0,0,0,25.0,33.0,58.0,14,AK Union Öblarn,STM,no
+Turnier um die goldene Rose,2021-10-24,male -61,Morina Hasan,58.1,67.0,0,0,86.0,0,0,67.0,86.0,153.0,14,AKH Vösendorf,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -81,Majer Paul,73.1,75.0,0,0,93.0,0,0,75.0,93.0,168.0,15,HSV Langenlebarn-Kraftsport,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Jöbstl Alexander,49.0,57.0,0,0,65.0,0,0,57.0,65.0,122.0,15,AC ASKÖ Feldkirchen,STM,no
+Turnier um die goldene Rose,2021-10-24,male -73,Husner Maximilian,69.1,62.0,0,0,75.0,0,0,62.0,75.0,137.0,14,HSV Langenlebarn-Kraftsport,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -81,Greiner Benjamin,78.0,53.0,0,0,56.0,0,0,53.0,56.0,109.0,14,AC ASKÖ Feldkirchen,STM,no
+Turnier um die goldene Rose,2021-10-24,male -89,Tolic Marijan,87.2,80.0,0,0,100.0,0,0,80.0,100.0,180.0,18,HSV Langenlebarn-Kraftsport,NÖ,no
+Turnier um die goldene Rose,2021-10-24,male -55,Morina Erdonit,52.6,54.0,0,0,67.0,0,0,54.0,67.0,121.0,16,AKH Vösendorf,NÖ,no

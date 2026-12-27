@@ -1,9 +1,28 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner,Camilla Bruås-Heum,997,55,58,62,70,-75,76,62,76,138
-Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner,Hilde Meinert Odland,71,50,54,60,65,72,76,60,76,136
-Bryggen AK Seriestevne,2023-03-11,female - Ungdom Kvinner,Ingrid Skag Skjefstad,40,17,20,-22,21,23,25,20,25,45
-Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner,Marie Strøm,71,38,-41,-41,40,45,50,38,50,88
-Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner,Sarah Hovden Øvsthus,55,64,67,70,83,87,90,70,90,160
-Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner,Sofie Solli Løseth,64,50,54,60,65,72,78,60,78,138
-Bryggen AK Seriestevne,2023-03-11,female - Veteran Kvinner over 40,Ingeborg Endresen,87,58,-64,-64,70,75,-80,58,75,133
-Bryggen AK Seriestevne,2023-03-11,female - Veteran Kvinner over 55,Margit Skjervheim,81,47,-50,-50,57,60,-63,47,60,107
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner +87kg,Camilla Bruås-Heum,0,55,58,62,70,-75,76,62,76,138,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 71kg,Hilde Meinert Odland,0,50,54,60,65,72,76,60,76,136,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,17,20,-22,21,23,25,20,25,45,0,AK Bjørgvin,Ungdom Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 71kg,Marie Strøm,0,38,-41,-41,40,45,50,38,50,88,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,64,67,70,83,87,90,70,90,160,0,AK Bjørgvin,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 64kg,Sofie Solli Løseth,0,50,54,60,65,72,78,60,78,138,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,58,-64,-64,70,75,-80,58,75,133,0,AK Bjørgvin,Veteran Kvinner over 40,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Veteran Kvinner over 55 81kg,Margit Skjervheim,0,47,-50,-50,57,60,-63,47,60,107,0,AK Bjørgvin,Veteran Kvinner over 55,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 87kg,Eline Fagerås,0,-33,36,40,40,45,50,40,50,90,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 81kg,Julie Birkeland,0,25,28,32,52,55,-58,32,55,87,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 76kg,Kaia Arnøy Høyheim,0,-46,50,54,60,65,70,54,70,124,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 76kg,Mathilde Kåsa,0,35,38,41,58,62,65,41,65,106,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 76kg,Oda Lundekvam,0,70,75,-80,95,-100,100,75,100,175,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner +87kg,Tora Roe,0,50,-53,53,60,63,-68,53,63,116,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Senior Kvinner 55kg,Vrinda Mantilla,0,-35,35,40,-55,55,-59,40,55,95,0,Bryggen AK,Senior Kvinner,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Veteran Kvinner over 50 64kg,Line Søfteland,0,35,40,-45,-55,55,57,40,57,97,0,AK Bjørgvin,Veteran Kvinner over 50,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,female - Veteran Kvinner over 45 71kg,Sigrid Skjøren,0,30,33,-36,-50,-50,50,33,50,83,0,Bryggen AK,Veteran Kvinner over 45,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Senior Menn 89kg,Aboud Arouda,0,75,82,87,107,115,-120,87,115,202,0,Bryggen AK,Senior Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Veteran Menn over 50 89kg,Endre Dolata Gundersen,0,65,70,-75,85,90,95,70,95,165,0,Bryggen AK,Veteran Menn over 50,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Veteran Menn over 45 102kg,Gard Hauge,0,82,87,92,107,112,117,92,117,209,0,Bryggen AK,Veteran Menn over 45,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Veteran Menn over 35 73kg,Karl Purcell,0,64,68,-71,83,-88,88,68,88,156,0,Bryggen AK,Veteran Menn over 35,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Veteran Menn over 50 89kg,Lars Jørgen Rygh,0,53,57,-60,-73,-73,73,57,73,130,0,Bryggen AK,Veteran Menn over 50,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Senior Menn 96kg,Robin Elgesem Vang,0,85,90,-100,110,115,118,90,118,208,0,Bryggen AK,Senior Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Veteran Menn over 45 102kg,Sigurd Vedøy,0,72,76,-78,-90,90,95,76,95,171,0,Bryggen AK,Veteran Menn over 45,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Senior Menn 81kg,Bendik Vagstad,0,-75,78,-82,90,95,-100,78,95,173,0,Bryggen AK,Senior Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Ungdom Menn 81kg,Nikolai K. Aadland,0,83,87,-93,105,-110,-115,87,105,192,0,AK Bjørgvin,Ungdom Menn,Crossfit Bryggen
+Bryggen AK Seriestevne,2023-03-11,male - Junior Menn 81kg,Rasmus Heggvik Aune,0,90,95,100,120,125,131,100,131,231,0,Hitra VK,Junior Menn,Crossfit Bryggen

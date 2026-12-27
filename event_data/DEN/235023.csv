@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DVF LIGA 1.OMG,1993-08-28,male,Ronni Bærentsen,70.0,105.0,0.0,0.0,140.0,0.0,0.0,105.0,140.0,245.0,18,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Niels Jacobsen,82.0,110.0,0.0,0.0,142.5,0.0,0.0,110.0,142.5,252.5,33,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Peter Banke,88.0,117.5,0.0,0.0,122.5,0.0,0.0,117.5,122.5,240.0,24,VK 49
+DVF LIGA 1.OMG,1993-08-28,male,Nasser M. Awad,70.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,26,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Kenneth Nielsen,77.0,90.0,0.0,0.0,125.0,0.0,0.0,90.0,125.0,215.0,17,AK Frem
+DVF LIGA 1.OMG,1993-08-28,male,Kim Thomsen,64.0,87.5,0.0,0.0,102.5,0.0,0.0,87.5,102.5,190.0,24,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Martin Thomsen,100.0,105.0,0.0,0.0,130.0,0.0,0.0,105.0,130.0,235.0,29,AK Heros
+DVF LIGA 1.OMG,1993-08-28,male,Jesper Jørgensen,69.0,87.5,0.0,0.0,105.0,0.0,0.0,87.5,105.0,192.5,16,AK Odin
+DVF LIGA 1.OMG,1993-08-28,male,Piet Dokkedal,76.0,85.0,0.0,0.0,117.5,0.0,0.0,85.0,117.5,202.5,24,VK 49
+DVF LIGA 1.OMG,1993-08-28,male,Allan Schmidt,71.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,29,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Lars Mortensen,63.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,18,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Bo Dokkedal,72.0,85.0,0.0,0.0,102.5,0.0,0.0,85.0,102.5,187.5,43,VK 49
+DVF LIGA 1.OMG,1993-08-28,male,Torben Storm,70.0,85.0,0.0,0.0,97.5,0.0,0.0,85.0,97.5,182.5,31,AK Frem
+DVF LIGA 1.OMG,1993-08-28,male,Daniel Dokkedal,65.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,18,VK 49
+DVF LIGA 1.OMG,1993-08-28,male,Jacob Jensen,69.0,70.0,0.0,0.0,100.0,0.0,0.0,70.0,100.0,170.0,14,VK 49
+DVF LIGA 1.OMG,1993-08-28,male,Jacob Mortensen,69.0,72.5,0.0,0.0,97.5,0.0,0.0,72.5,97.5,170.0,20,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Dennis Thomsen,60.0,67.5,0.0,0.0,85.0,0.0,0.0,67.5,85.0,152.5,18,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Ben Cato Jørgensen,71.0,72.5,0.0,0.0,95.0,0.0,0.0,72.5,95.0,167.5,26,VK 49
+DVF LIGA 1.OMG,1993-08-28,male,Finn Olsen,86.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,28,AK Heros
+DVF LIGA 1.OMG,1993-08-28,male,Jakob Bolther,59.0,62.5,0.0,0.0,82.5,0.0,0.0,62.5,82.5,145.0,17,AK Frem
+DVF LIGA 1.OMG,1993-08-28,male,Erik Rene Olsen,81.0,72.5,0.0,0.0,95.0,0.0,0.0,72.5,95.0,167.5,29,AK Heros
+DVF LIGA 1.OMG,1993-08-28,male,Benny Jensen,96.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,29,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Martin Mikkelsen,57.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,16,AK Frem
+DVF LIGA 1.OMG,1993-08-28,male,Dennis Østergård,66.0,62.5,0.0,0.0,72.5,0.0,0.0,62.5,72.5,135.0,16,AK Frem
+DVF LIGA 1.OMG,1993-08-28,male,Daniel Bærentsen,33.0,32.5,0.0,0.0,40.0,0.0,0.0,32.5,40.0,72.5,12,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Kenneth Hansen,53.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,13,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Benno Thomsen,69.0,40.0,0.0,0.0,67.5,0.0,0.0,40.0,67.5,107.5,16,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,male,Rasmus Kriegbaum,39.0,20.0,0.0,0.0,32.5,0.0,0.0,20.0,32.5,52.5,13,KLOKKERHOLM IF
+DVF LIGA 1.OMG,1993-08-28,female,Anja Bærentsen,54.0,52.5,0.0,0.0,62.5,0.0,0.0,52.5,62.5,115.0,14,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,female,Dorthe Marie Giessing,58.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,27,AK Jyden
+DVF LIGA 1.OMG,1993-08-28,female,Annitta Henriksen,64.0,42.5,0.0,0.0,62.5,0.0,0.0,42.5,62.5,105.0,26,AK Heros
+DVF LIGA 1.OMG,1993-08-28,female,Lone Klausen,58.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,20,AK Frem
+DVF LIGA 1.OMG,1993-08-28,female,Danielle Noppenao,64.0,32.5,0.0,0.0,47.5,0.0,0.0,32.5,47.5,80.0,21,AK Jyden

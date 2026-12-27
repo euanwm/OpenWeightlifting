@@ -1,7 +1,13 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Nasjonalt stevne,2025-12-29,female - Ungdom Kvinner,Emma Hundstuen,44,20,21,22,25,27,-29,22,27,49
-T&IL National Nasjonalt stevne,2025-12-29,female - Ungdom Kvinner,Arwen Olea Dagsland Ravneng,69,-35,36,-38,50,52,-54,36,52,88
-T&IL National Nasjonalt stevne,2025-12-29,female - Veteran Kvinner over 35,Anne Marie Dagsland Ravneng,999,27,30,32,37,40,42,32,42,74
-T&IL National Nasjonalt stevne,2025-12-29,female - Veteran Kvinner over 45,Gina Sofie Øby,63,25,29,31,35,40,42,31,42,73
-T&IL National Nasjonalt stevne,2025-12-29,female - Veteran Kvinner over 50,Else-Karin Aas,86,30,-32,32,40,-42,42,32,42,74
-T&IL National Nasjonalt stevne,2025-12-29,male - Ungdom Menn,Gustav Isachsen Marberg,56,25,28,-30,35,-36,38,28,38,66
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Nasjonalt stevne,2025-12-29,female - Ungdom Kvinner 44kg,Emma Hundstuen,0,20,21,22,25,27,-29,22,27,49,0,T&IL National,Ungdom Kvinner,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,female - Ungdom Kvinner 69kg,Arwen Olea Dagsland Ravneng,0,-35,36,-38,50,52,-54,36,52,88,0,T&IL National,Ungdom Kvinner,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,female - Veteran Kvinner over 35 +86kg,Anne Marie Dagsland Ravneng,0,27,30,32,37,40,42,32,42,74,0,T&IL National,Veteran Kvinner over 35,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,female - Veteran Kvinner over 45 63kg,Gina Sofie Øby,0,25,29,31,35,40,42,31,42,73,0,T&IL National,Veteran Kvinner over 45,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,female - Veteran Kvinner over 50 86kg,Else-Karin Aas,0,30,-32,32,40,-42,42,32,42,74,0,T&IL National,Veteran Kvinner over 50,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,male - Ungdom Menn 56kg,Gustav Isachsen Marberg,0,25,28,-30,35,-36,38,28,38,66,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,male - Ungdom Menn 60kg,Marius Lunde Karagiannis,0,65,67,-69,75,-79,79,67,79,146,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,male - Ungdom Menn 71kg,Jørgen Bysveen,0,70,77,83,80,90,100,83,100,183,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,male - Ungdom Menn 79kg,Julian Cao,0,65,68,70,86,90,-93,70,90,160,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,male - Senior Menn +110kg,Steinar A. Aas,0,88,-92,92,120,-125,125,92,125,217,0,T&IL National,Senior Menn,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,male - Veteran Menn over 50 79kg,Michael Dagsland Ravneng,0,25,-27,27,-30,-30,30,27,30,57,0,T&IL National,Veteran Menn over 50,Kulås alarmplass
+T&IL National Nasjonalt stevne,2025-12-29,male - Veteran Menn over 35 88kg,Erlend Nordrum,0,60,65,-70,80,-90,-90,65,80,145,0,T&IL National,Veteran Menn over 35,Kulås alarmplass

@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-04-13,male - Senior Menn,Erlend Kraggerud,102,75,0,0,105,0,0,75,105,180
-Spydeberg Atletene Seriestevne,2024-04-13,male - Veteran Menn over 35,Jonas Nord,89,90,95,-100,120,130,-140,95,130,225
-Spydeberg Atletene Seriestevne,2024-04-13,female - Senior Kvinner,Jørgine Neset,64,50,53,-55,65,70,-73,53,70,123
-Spydeberg Atletene Seriestevne,2024-04-13,female - Veteran Kvinner over 35,Kine Krøs,55,55,58,61,74,77,-80,61,77,138
-Spydeberg Atletene Seriestevne,2024-04-13,male - Senior Menn,Mikael Kristiansen,102,75,-80,80,-100,-100,-100,80,0.0,0.0
-Spydeberg Atletene Seriestevne,2024-04-13,male - Senior Menn,Tom-Erik Lysenstøen,109,80,83,84,100,102,-104,84,102,186
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-04-13,male - Senior Menn 102kg,Erlend Kraggerud,0,75,0,0,105,0,0,75,105,180,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-04-13,male - Veteran Menn over 35 89kg,Jonas Nord,0,90,95,-100,120,130,-140,95,130,225,0,Spydeberg Atletene,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-04-13,female - Senior Kvinner 64kg,Jørgine Neset,0,50,53,-55,65,70,-73,53,70,123,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-04-13,female - Veteran Kvinner over 35 55kg,Kine Krøs,0,55,58,61,74,77,-80,61,77,138,0,Spydeberg Atletene,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-04-13,male - Senior Menn 102kg,Mikael Kristiansen,0,75,-80,80,-100,-100,-100,80,0.0,0.0,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-04-13,male - Senior Menn 109kg,Tom-Erik Lysenstøen,0,80,83,84,100,102,-104,84,102,186,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

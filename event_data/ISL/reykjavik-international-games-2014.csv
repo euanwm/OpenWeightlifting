@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Reykjavik International Games,2014-01-25,female 58 kg,Sandra Instefjord Trædal,56.0,-58.0,58.0,60.0,73.0,76.0,79.0,60.0,79.0,139.0,22,TAM,U23
+Reykjavik International Games,2014-01-25,female 63 kg,Þuríður Erla Helgadóttir,60.0,70.0,-75.0,-75.0,87.0,90.0,93.0,70.0,93.0,163.0,23,ARM,U23
+Reykjavik International Games,2014-01-25,female 63 kg,Björk Óðinsdóttir,61.0,70.0,73.0,-75.0,85.0,90.0,-94.0,73.0,90.0,163.0,26,LFR,S
+Reykjavik International Games,2014-01-25,female 63 kg,Anna Hulda Ólafsdóttir,60.0,71.0,-76.0,-76.0,87.0,90.0,-93.0,71.0,90.0,161.0,29,LFR,S
+Reykjavik International Games,2014-01-25,female 69 kg,Annie Mist Þórisdóttir,67.25,-70.0,70.0,75.0,88.0,92.0,95.0,75.0,95.0,170.0,25,LFR,S
+Reykjavik International Games,2014-01-25,female 69 kg,Katrín Tanja Davíðsdóttir,67.0,74.0,78.0,-81.0,86.0,-89.0,-90.0,78.0,86.0,164.0,21,ARM,U23
+Reykjavik International Games,2014-01-25,female 69 kg,Ragnheiður Sara Sigmundsdóttir,68.0,62.0,67.0,71.0,85.0,-90.0,91.0,71.0,91.0,162.0,22,MAS,U23
+Reykjavik International Games,2014-01-25,female 69 kg,Birgit Rós Becker,67.95,60.0,-63.0,-63.0,80.0,-83.0,85.0,60.0,85.0,145.0,25,LFR,S
+Reykjavik International Games,2014-01-25,female 75 kg,Hildur Grétarsdóttir,73.2,62.0,65.0,-67.0,75.0,-80.0,80.0,65.0,80.0,145.0,29,LFG,S
+Reykjavik International Games,2014-01-25,female 75+ kg,Lilja Lind Helgadóttir,77.85,70.0,-76.0,80.0,88.0,93.0,96.0,80.0,96.0,176.0,18,LFG,U20
+Reykjavik International Games,2014-01-25,male 85 kg,Björgvin Karl Guðmundsson,80.0,104.0,108.0,112.0,132.0,-141.0,-141.0,112.0,132.0,244.0,22,LFR,U23
+Reykjavik International Games,2014-01-25,male 105 kg,Kristian Helleren,99.0,124.0,129.0,-131.0,150.0,-155.0,155.0,129.0,155.0,284.0,21,VIK,U23
+Reykjavik International Games,2014-01-25,male 105+ kg,Gísli Kristjánsson,113.85,145.0,-140.0,-140.0,165.0,170.0,-173.0,145.0,170.0,315.0,50,LFR,M50
+Reykjavik International Games,2014-01-25,male 105+ kg,Andri Gunnarsson,120.45,130.0,-135.0,-135.0,160.0,-170.0,-170.0,130.0,160.0,290.0,31,LFG,S
+Reykjavik International Games,2014-01-25,male 105+ kg,Jon Peter Ueland,116.6,120.0,125.0,-128.0,154.0,-160.0,-163.0,125.0,154.0,279.0,26,VIK,S
+Reykjavik International Games,2014-01-25,male 105+ kg,Árni Björn Kristjánsson,110.85,-115.0,115.0,120.0,-148.0,148.0,152.0,120.0,152.0,272.0,27,LFG,S

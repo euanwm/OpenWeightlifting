@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EM senior 2018,2018-03-26,male -69kg,Mathias Strøm,68.95,110.0,-115.0,-115.0,130.0,135.0,-141.0,110.0,135.0,245.0,28,IK 99
+EM senior 2018,2018-03-26,male -77kg,Tim Kring,76.6,137.0,141.0,-145.0,168.0,-172.0,-172.0,141.0,168.0,309.0,27,IK 99
+EM senior 2018,2018-03-26,male -77kg,Omed Alam,76.7,128.0,131.0,134.0,159.0,163.0,166.0,134.0,166.0,300.0,18,Ålholm IF
+EM senior 2018,2018-03-26,male -85kg,Tobias Spedtsberg,84.9,126.0,-131.0,133.0,156.0,161.0,-167.0,133.0,161.0,294.0,26,IK 99
+EM senior 2018,2018-03-26,male -94           kg,Simon Kastbjerg Darville,94.0,130.0,136.0,140.0,164.0,-170.0,176.0,140.0,176.0,316.0,24,Bagsværd VK
+EM senior 2018,2018-03-26,male -94           kg,Maciej Makinia,93.8,135.0,-140.0,140.0,165.0,-170.0,170.0,140.0,170.0,310.0,41,AK Atlas
+EM senior 2018,2018-03-26,male -105          kg,Mikkel Andersen,103.9,145.0,-150.0,-152.0,175.0,180.0,-183.0,145.0,180.0,325.0,29,AK Viking
+EM senior 2018,2018-03-26,male +105kg,Phillip Heiberg,172.6,140.0,146.0,-150.0,-175.0,175.0,-186.0,146.0,175.0,321.0,21,Ålholm IF
+EM senior 2018,2018-03-26,female -53           kg,Katrine Bruhn,52.98,71.0,-74.0,74.0,90.0,94.0,-96.0,74.0,94.0,168.0,26,AK Atlas
+EM senior 2018,2018-03-26,female -58           kg,Sandra Høgfeldt Jensen,56.4,70.0,-73.0,-73.0,84.0,-86.0,-88.0,70.0,84.0,154.0,24,AK Atlas
+EM senior 2018,2018-03-26,female -58           kg,Amalie Løvind,56.96,-74.0,-74.0,-76.0,93.0,-98.0,-101.0,0.0,93.0,0.0,23,Ålholm IF
+EM senior 2018,2018-03-26,female -63           kg,Amanda Novakowska Poulsen,61.3,72.0,75.0,-78.0,93.0,97.0,-101.0,75.0,97.0,172.0,25,AK Atlas
+EM senior 2018,2018-03-26,female -69           kg,Mette Fasmila Pedersen,68.5,79.0,82.0,-85.0,91.0,95.0,-98.0,82.0,95.0,177.0,25,Bagsværd VK
+EM senior 2018,2018-03-26,female +90kg,Louise Vennekilde,94.9,83.0,88.0,91.0,104.0,109.0,-112.0,91.0,109.0,200.0,32,AK Atlas

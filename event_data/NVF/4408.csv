@@ -1,12 +1,16 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn,Rune Vold,49,15,17,20,22,25,28,20,28,48
-Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner,Ane Voll,40,10,12,-14,14,16,17,12,17,29
-Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn,Elias K. Engelsvoll,49,11,13,14,12,14,16,14,16,30
-Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn,Theodor B. K. Mæland,49,10,13,15,17,20,-22,15,20,35
-Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn,Joar Skåre,55,11,13,15,-15,16,18,15,18,33
-Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner,Elma Voll,40,10,12,-14,14,16,18,12,18,30
-Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner,Klara H. Høyland,71,21,23,25,28,30,32,25,32,57
-Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn,Leander Lindmo,49,11,13,-15,12,13,14,13,14,27
-Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner,Malin Hansen Hole,55,19,20,22,-25,25,26,22,26,48
-Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner,Nora Viste Braadland,45,13,15,16,16,-19,21,16,21,37
-Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner,Live Sveinsvoll,45,-14,14,-16,16,18,21,14,21,35
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner 40kg,Ane Voll,0,10,12,-14,14,16,17,12,17,29,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner 40kg,Elma Voll,0,10,12,-14,14,16,18,12,18,30,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner 71kg,Klara H. Høyland,0,21,23,25,28,30,32,25,32,57,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner 55kg,Malin Hansen Hole,0,19,20,22,-25,25,26,22,26,48,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner 45kg,Nora Viste Braadland,0,13,15,16,16,-19,21,16,21,37,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner 45kg,Live Sveinsvoll,0,-14,14,-16,16,18,21,14,21,35,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn 49kg,Rune Vold,0,15,17,20,22,25,28,20,28,48,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn 49kg,Elias K. Engelsvoll,0,11,13,14,12,14,16,14,16,30,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn 49kg,Theodor B. K. Mæland,0,10,13,15,17,20,-22,15,20,35,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn 55kg,Joar Skåre,0,11,13,15,-15,16,18,15,18,33,0,Voll IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,male - Ungdom Menn 49kg,Leander Lindmo,0,11,13,-15,12,13,14,13,14,27,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,male - Veteran Menn over 65 89kg,Vidar Sæland,0,-69,70,72,89,93,96,72,96,168,0,Vigrestad IK,Veteran Menn over 65,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,male - Senior Menn +109kg,Hans Gunnar Kvadsheim,0,112,116,120,143,150,-155,120,150,270,0,Vigrestad IK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,female - Ungdom Kvinner 71kg,Eline Høien,0,61,64,-66,75,78,80,64,80,144,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2025-04-30,female - Veteran Kvinner over 40 76kg,Cecilie Waland,0,60,63,65,78,82,-85,65,82,147,0,Vigrestad IK,Veteran Kvinner over 40,Vigrestadhallen

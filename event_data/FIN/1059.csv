@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-kilpailut,2018-06-22,female 69,Saarman-Bartholdi Niina,68.4,50.0,0,0,73.0,0,0,50.0,73.0,123.0,41,Herakles,EM
+Masters EM-kilpailut,2018-06-22,female 75,Itäpelto Taru,74.1,54.0,0,0,72.0,0,0,54.0,72.0,126.0,41,LPN,EM
+Masters EM-kilpailut,2018-06-22,male 69,Niemi Heikki,68.3,0.0,0,0,0.0,0,0,0.0,0.0,0.0,38,KJ,EM
+Masters EM-kilpailut,2018-06-22,male 105+,Jokinen Rami J.,124.4,97.0,0,0,130.0,0,0,97.0,130.0,227.0,42,LeKi,EM

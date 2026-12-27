@@ -1,0 +1,57 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Jólamót LSÍ,2026-12-05,female 53 kg,Hafdís Huld Sigurðardóttir,52.75,40.0,44.0,46.0,50.0,55.0,57.0,46.0,57.0,103.0,38,HKL,M35
+Jólamót LSÍ,2026-12-05,female 61 kg,Freyja Björt Svavarsdóttir,60.4,60.0,63.0,66.0,80.0,87.0,91.0,66.0,91.0,157.0,21,HKL,U23
+Jólamót LSÍ,2026-12-05,female 61 kg,Vigdís Lilja Guðmundsdóttir,59.95,-69.0,71.0,-74.0,80.0,-83.0,85.0,71.0,85.0,156.0,25,LFK,S
+Jólamót LSÍ,2026-12-05,female 61 kg,Gísla Kristjánsdóttir,59.3,40.0,42.0,44.0,54.0,57.0,-60.0,44.0,57.0,101.0,45,LFK,M45
+Jólamót LSÍ,2026-12-05,female 69 kg,Hallfríður Anna Benediktsdóttir,68.7,82.0,85.0,88.0,90.0,94.0,-98.0,88.0,94.0,182.0,21,HKL,U23
+Jólamót LSÍ,2026-12-05,female 69 kg,Snædís Líf P. Dison,67.8,71.0,74.0,-77.0,95.0,98.0,-100.0,74.0,98.0,172.0,26,LFR,S
+Jólamót LSÍ,2026-12-05,female 69 kg,Sigurbjörg Eiríksdóttir,67.6,66.0,69.0,72.0,87.0,91.0,95.0,72.0,95.0,167.0,25,LFM,S
+Jólamót LSÍ,2026-12-05,female 69 kg,Áslaug Birna Bergsveinsdóttir,68.8,61.0,64.0,68.0,75.0,79.0,83.0,68.0,83.0,151.0,31,HKL,S
+Jólamót LSÍ,2026-12-05,female 69 kg,Erla Guðmundsdóttir,67.6,58.0,62.0,66.0,75.0,80.0,83.0,66.0,83.0,149.0,46,LFK,M45
+Jólamót LSÍ,2026-12-05,female 69 kg,Bryndís María Björnsdóttir,64.35,55.0,60.0,65.0,70.0,75.0,-83.0,65.0,75.0,140.0,39,LFK,M35
+Jólamót LSÍ,2026-12-05,female 69 kg,Margrét Helga Kristjánsdóttir,66.3,50.0,55.0,-60.0,75.0,80.0,-85.0,55.0,80.0,135.0,25,LFR,S
+Jólamót LSÍ,2026-12-05,female 69 kg,Esther Gunnarsdóttir,64.05,-40.0,44.0,46.0,60.0,65.0,-68.0,46.0,65.0,111.0,37,LFK,M35
+Jólamót LSÍ,2026-12-05,female 69 kg,Fríða Dröfn Ammendrup,67.45,43.0,45.0,-48.0,53.0,-57.0,57.0,45.0,57.0,102.0,50,LFK,M50
+Jólamót LSÍ,2026-12-05,female 69 kg,Íris Hrönn Magnúsdóttir,68.45,38.0,40.0,44.0,50.0,57.0,-61.0,44.0,57.0,101.0,41,LFK,M40
+Jólamót LSÍ,2026-12-05,female 69 kg,Anna Dóra Ágústsdóttir,68.8,35.0,38.0,-41.0,-51.0,-51.0,53.0,38.0,53.0,91.0,57,LFK,M55
+Jólamót LSÍ,2026-12-05,female 69 kg,Lára Björk Gunnlaugsdóttir,64.9,-58.0,-58.0,-60.0,70.0,72.0,-75.0,0.0,72.0,0.0,26,LFK,S
+Jólamót LSÍ,2026-12-05,female 69 kg,Jóhanna Jónasdóttir,65.1,25.0,-28.0,28.0,-30.0,-32.0,-32.0,28.0,0.0,0.0,36,LFK,M35
+Jólamót LSÍ,2026-12-05,female 77 kg,Guðný Björk Stefánsdóttir,74.1,90.0,93.0,-96.0,110.0,115.0,118.0,93.0,118.0,211.0,25,LFM,S
+Jólamót LSÍ,2026-12-05,female 77 kg,Valdís Brynjarsdóttir,76.9,80.0,83.0,-86.0,90.0,94.0,-98.0,83.0,94.0,177.0,22,LFR,U23
+Jólamót LSÍ,2026-12-05,female 77 kg,Eyvör Halla Jónsdóttir,70.4,60.0,63.0,67.0,75.0,80.0,85.0,67.0,85.0,152.0,27,LFR,S
+Jólamót LSÍ,2026-12-05,female 77 kg,Ingunn Lúðvíksdóttir,73.2,60.0,65.0,-70.0,-80.0,80.0,83.0,65.0,83.0,148.0,49,LFK,M45
+Jólamót LSÍ,2026-12-05,female 77 kg,Margrét Bára Þorkellsdóttir,71.85,55.0,-58.0,60.0,84.0,88.0,-90.0,60.0,88.0,148.0,43,LFK,M40
+Jólamót LSÍ,2026-12-05,female 77 kg,Íris Arnarsdóttir,70.6,-62.0,64.0,67.0,72.0,75.0,78.0,67.0,78.0,145.0,25,HKL,S
+Jólamót LSÍ,2026-12-05,female 77 kg,Sunna Thoroddsen Friðriksdóttir,73.65,48.0,51.0,-55.0,65.0,-69.0,70.0,51.0,70.0,121.0,22,HKL,U23
+Jólamót LSÍ,2026-12-05,female 77 kg,Sigríður Lína Viðarsdóttir,76.8,55.0,-58.0,-60.0,55.0,-65.0,65.0,55.0,65.0,120.0,38,LFK,M35
+Jólamót LSÍ,2026-12-05,female 77 kg,María Sif Óladóttir,73.7,-40.0,40.0,-47.0,55.0,58.0,63.0,40.0,63.0,103.0,33,LFK,S
+Jólamót LSÍ,2026-12-05,female 77 kg,Eva Rós Vilhjálmsdóttir,76.95,30.0,32.0,34.0,40.0,45.0,50.0,34.0,50.0,84.0,55,LFK,M55
+Jólamót LSÍ,2026-12-05,female 77 kg,Sunneva Svavarsdóttir,74.6,30.0,34.0,-37.0,40.0,43.0,46.0,34.0,46.0,80.0,35,LFK,M35
+Jólamót LSÍ,2026-12-05,female 77 kg,Guðrún Björg Elíasdóttir,73.45,30.0,32.0,34.0,-40.0,40.0,44.0,34.0,44.0,78.0,52,LFK,M50
+Jólamót LSÍ,2026-12-05,female 86 kg,Selma Gísladóttir,79.35,70.0,74.0,78.0,90.0,93.0,96.0,78.0,96.0,174.0,27,HKL,S
+Jólamót LSÍ,2026-12-05,female 86 kg,Auður Arna Eyþórsdóttir,85.75,65.0,-68.0,-70.0,79.0,82.0,85.0,65.0,85.0,150.0,28,STJ,S
+Jólamót LSÍ,2026-12-05,female 86 kg,Bjarnheiður Hauksdóttir,86.0,32.0,35.0,-37.0,45.0,50.0,55.0,35.0,55.0,90.0,46,LFK,M45
+Jólamót LSÍ,2026-12-05,female 86 kg,Kristín Ósk Ingvarsdóttir,85.9,32.0,-36.0,-36.0,40.0,43.0,-46.0,32.0,43.0,75.0,42,LFK,M40
+Jólamót LSÍ,2026-12-05,female 86 kg,Steinunn Sveinsdóttir,84.95,28.0,30.0,-33.0,30.0,35.0,-43.0,30.0,35.0,65.0,63,LFK,M60
+Jólamót LSÍ,2026-12-05,female 86+ kg,Ágústa Árnadóttir,105.5,40.0,-44.0,44.0,50.0,55.0,60.0,44.0,60.0,104.0,49,LFK,M45
+Jólamót LSÍ,2026-12-05,female 86+ kg,Harpa Björg Björnsdóttir,99.0,35.0,38.0,41.0,50.0,54.0,58.0,41.0,58.0,99.0,18,LFK,U20
+Jólamót LSÍ,2026-12-05,female 86+ kg,Þorgerður Elín Brynjólfsdóttir,120.3,35.0,40.0,-45.0,45.0,48.0,52.0,40.0,52.0,92.0,50,LFK,M50
+Jólamót LSÍ,2026-12-05,female 86+ kg,Harpa Maren Sigurgeirsdóttir,87.1,25.0,30.0,33.0,30.0,35.0,38.0,33.0,38.0,71.0,51,LFK,M50
+Jólamót LSÍ,2026-12-05,female 86+ kg,Máney Dögg Björvinsdóttir,91.55,-60.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,31,LFK,S
+Jólamót LSÍ,2026-12-05,male 70 kg,Kristinn Þór Hilmarsson,69.7,70.0,80.0,83.0,101.0,106.0,-111.0,83.0,106.0,189.0,19,HKL,U20
+Jólamót LSÍ,2026-12-05,male 70 kg,Tristan Bergmann Einarsson,66.25,-60.0,60.0,-64.0,-82.0,83.0,-87.0,60.0,83.0,143.0,15,LFR,U15
+Jólamót LSÍ,2026-12-05,male 70 kg,John Denver Rafael Florentino,68.8,-60.0,-60.0,62.0,75.0,-80.0,-82.0,62.0,75.0,137.0,29,STJ,S
+Jólamót LSÍ,2026-12-05,male 75 kg,Brynjar Örn Thorlacius Kristjánsson,74.35,70.0,77.0,81.0,100.0,105.0,110.0,81.0,110.0,191.0,29,LFK,S
+Jólamót LSÍ,2026-12-05,male 75 kg,Arnór Ásgeirsson,71.15,40.0,45.0,52.0,57.0,62.0,70.0,52.0,70.0,122.0,37,LFK,M35
+Jólamót LSÍ,2026-12-05,male 85 kg,Bjarki Breiðfjörð,81.95,116.0,122.0,127.0,141.0,146.0,-151.0,127.0,146.0,273.0,23,HKL,U23
+Jólamót LSÍ,2026-12-05,male 85 kg,Tindur Eliasen,84.75,117.0,-123.0,-123.0,-135.0,138.0,-145.0,117.0,138.0,255.0,21,LFR,U23
+Jólamót LSÍ,2026-12-05,male 85 kg,Bjartmar Þór Unnarsson,80.25,55.0,62.0,70.0,70.0,85.0,95.0,70.0,95.0,165.0,24,ÍA,S
+Jólamót LSÍ,2026-12-05,male 85 kg,Halldór Bjarni Stefánsson,78.25,65.0,69.0,72.0,85.0,-92.0,-95.0,72.0,85.0,157.0,29,STJ,S
+Jólamót LSÍ,2026-12-05,male 95 kg,Kristófer Logi Hauksson,85.65,103.0,-108.0,-110.0,126.0,132.0,-136.0,103.0,132.0,235.0,18,HKL,U20
+Jólamót LSÍ,2026-12-05,male 95 kg,Sveinbjörn Sveinbjörnsson,92.2,90.0,95.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,46,LFR,M45
+Jólamót LSÍ,2026-12-05,male 95 kg,Bergsteinn Arason,94.1,70.0,-75.0,-76.0,95.0,100.0,105.0,70.0,105.0,175.0,51,LFR,M50
+Jólamót LSÍ,2026-12-05,male 95 kg,Sigurður Ástgeirsson,94.55,60.0,65.0,-72.0,90.0,-100.0,102.0,65.0,102.0,167.0,44,HKL,M40
+Jólamót LSÍ,2026-12-05,male 110 kg,Þórbergur Ernir Hlynsson,106.65,135.0,140.0,-145.0,169.0,-170.0,-170.0,140.0,169.0,309.0,21,HKL,U23
+Jólamót LSÍ,2026-12-05,male 110 kg,Einar Karelsson,107.55,113.0,-118.0,118.0,142.0,146.0,-150.0,118.0,146.0,264.0,28,STJ,S
+Jólamót LSÍ,2026-12-05,male 110 kg,Guðjón Gauti Vignisson,102.8,105.0,110.0,115.0,125.0,130.0,135.0,115.0,135.0,250.0,17,ÍA,U17
+Jólamót LSÍ,2026-12-05,male 110 kg,Jóhannes Þór Ævarsson,102.83,70.0,74.0,-78.0,-100.0,100.0,105.0,74.0,105.0,179.0,53,LFK,M50

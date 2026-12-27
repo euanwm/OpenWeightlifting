@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 69,Barbara Lehmann,63.95,51,55,58,64,67,69,58,69,127
-2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 63,Döne Bonina,61.65,40,43,46,55,58,61,46,61,107
-2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 77,Angela Hug,69.65,38,40,-43,55,58,60,40,60,100
-2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 53,Alicia Potenza,50.15,30,-33,-33,43,-46,46,30,46,76
-2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 69,Kun-Hye Suh,66.65,35,37,-39,43,-45,45,37,45,82
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 69,Barbara Lehmann,63.95,51,55,58,64,67,69,58,69,127,34,KSC SOLOTHURN,1
+2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 63,Döne Bonina,61.65,40,43,46,55,58,61,46,61,107,48,WNW REINACH,2
+2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 77,Angela Hug,69.65,38,40,-43,55,58,60,40,60,100,26,PEANUT BWL BERN,3
+2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 53,Alicia Potenza,50.15,30,-33,-33,43,-46,46,30,46,76,18,WNW REINACH,4
+2025/26 - R - Z3 - 1 - L2F,2025-11-08,female F 69,Kun-Hye Suh,66.65,35,37,-39,43,-45,45,37,45,82,52,GHCBB BASEL,5

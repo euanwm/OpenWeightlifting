@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Oslo AK Seriestevne,2024-12-04,male - Veteran Menn over 40,Andreas Nordmo Skauen,96,73,77,80,93,97,100,80,100,180
-Oslo AK Seriestevne,2024-12-04,female - Veteran Kvinner over 35,Karoline Merli,71,-60,-60,-62,65,70,-74,0.0,70,0.0
-Oslo AK Seriestevne,2024-12-04,female - Senior Kvinner,Ragnhild Haug Lillegård,64,68,71,-73,87,90,0,71,90,161
-Oslo AK Seriestevne,2024-12-04,male - Senior Menn,Simen Leithe Tajet,96,90,95,100,110,120,0,100,120,220
-Oslo AK Seriestevne,2024-12-04,male - Senior Menn,Øystein Bekkavik Pettersen,96,-93,95,-102,125,130,-136,95,130,225
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Oslo AK Seriestevne,2024-12-04,male - Veteran Menn over 40 96kg,Andreas Nordmo Skauen,0,73,77,80,93,97,100,80,100,180,0,Oslo AK,Veteran Menn over 40,"Økern, Oslo"
+Oslo AK Seriestevne,2024-12-04,female - Veteran Kvinner over 35 71kg,Karoline Merli,0,-60,-60,-62,65,70,-74,0.0,70,0.0,0,Oslo AK,Veteran Kvinner over 35,"Økern, Oslo"
+Oslo AK Seriestevne,2024-12-04,female - Senior Kvinner 64kg,Ragnhild Haug Lillegård,0,68,71,-73,87,90,0,71,90,161,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2024-12-04,male - Senior Menn 96kg,Simen Leithe Tajet,0,90,95,100,110,120,0,100,120,220,0,Oslo AK,Senior Menn,"Økern, Oslo"
+Oslo AK Seriestevne,2024-12-04,male - Senior Menn 96kg,Øystein Bekkavik Pettersen,0,-93,95,-102,125,130,-136,95,130,225,0,Christiania AK,Senior Menn,"Økern, Oslo"

@@ -1,0 +1,21 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM BEGYNDER,1999-04-17,male,Paul Bengtsson,83.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,24,AK Heros
+JM BEGYNDER,1999-04-17,male,Kåre Ettrup,91.0,107.5,0.0,0.0,120.0,0.0,0.0,107.5,120.0,227.5,22,AK Jyden
+JM BEGYNDER,1999-04-17,male,Casper B. Nielsen,78.0,77.5,0.0,0.0,90.0,0.0,0.0,77.5,90.0,167.5,3,VK 49
+JM BEGYNDER,1999-04-17,male,Peter Jensen,59.0,50.0,0.0,0.0,72.5,0.0,0.0,50.0,72.5,122.5,15,AK Jyden
+JM BEGYNDER,1999-04-17,male,Michael Rasmussen,55.0,40.0,0.0,0.0,70.0,0.0,0.0,40.0,70.0,110.0,30,AK Heros
+JM BEGYNDER,1999-04-17,male,Rune Rasmussen,65.0,52.5,0.0,0.0,67.5,0.0,0.0,52.5,67.5,120.0,14,AK Frem
+JM BEGYNDER,1999-04-17,male,Thomas Toftdal,76.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,15,AK Frem
+JM BEGYNDER,1999-04-17,male,Jesper Granau,72.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,12,AK Frem
+JM BEGYNDER,1999-04-17,male,Stefan Down,49.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,14,AK Jyden
+JM BEGYNDER,1999-04-17,male,Lars Bojsen,37.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,11,VK 49
+JM BEGYNDER,1999-04-17,male,Kenneth Mogensen,39.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,12,KLOKKERHOLM IF
+JM BEGYNDER,1999-04-17,male,Henrik West Georgsen,73.0,40.0,0.0,0.0,60.0,0.0,0.0,40.0,60.0,100.0,13,KLOKKERHOLM IF
+JM BEGYNDER,1999-04-17,male,Søren Kristiansen,37.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,12,AK Frem
+JM BEGYNDER,1999-04-17,male,Rasmus Rothman Larsen,41.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,13,KLOKKERHOLM IF
+JM BEGYNDER,1999-04-17,male,Henrik Ferrari,57.0,35.0,0.0,0.0,40.0,0.0,0.0,35.0,40.0,75.0,14,VK 49
+JM BEGYNDER,1999-04-17,male,Søren Jacobsen,55.0,30.0,0.0,0.0,42.5,0.0,0.0,30.0,42.5,72.5,13,VK 49
+JM BEGYNDER,1999-04-17,male,Rasmus Samuelsen,76.0,42.5,0.0,0.0,45.0,0.0,0.0,42.5,45.0,87.5,13,AK Frem
+JM BEGYNDER,1999-04-17,male,Morten Boni Jensen,55.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,14,KLOKKERHOLM IF
+JM BEGYNDER,1999-04-17,female,Lisa Mortensen,68.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,17,AK Jyden
+JM BEGYNDER,1999-04-17,female,Melaeie Blank,45.0,20.0,0.0,0.0,25.0,0.0,0.0,20.0,25.0,45.0,10,VK 49

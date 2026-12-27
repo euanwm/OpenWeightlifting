@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Febrúarmót í Lyftingum,2008-02-17,male 69 kg,Hrannar Gudmundsson,68.0,70.0,75.0,80.0,100.0,-105.0,105.0,80.0,105.0,185.0,22,ARM,U23
+Febrúarmót í Lyftingum,2008-02-17,male 105 kg,Guðmundur Sigurðsson,98.5,92.0,97.0,-100.0,122.0,128.0,133.0,97.0,133.0,230.0,62,ARM,M60
+Febrúarmót í Lyftingum,2008-02-17,male 105 kg,Snorri Agnarsson,102.0,80.0,85.0,90.0,110.0,115.0,120.0,90.0,120.0,210.0,53,ARM,M50

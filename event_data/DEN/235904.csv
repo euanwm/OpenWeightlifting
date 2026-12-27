@@ -1,0 +1,472 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+World Masters 2014,2014-08-30,male,Vladimir Sushchak,135.5,152.0,160.0,-168.0,181.0,-194.0,-196.0,160.0,181.0,341.0,41,Andre
+World Masters 2014,2014-08-30,male,Igor Tomchenko,118.0,140.0,145.0,150.0,170.0,180.0,-191.0,150.0,180.0,330.0,44,Andre
+World Masters 2014,2014-08-30,male,Ronny Matnisdal,76.5,123.0,-128.0,-128.0,135.0,140.0,145.0,123.0,145.0,268.0,36,Andre
+World Masters 2014,2014-08-30,male,Alexandros Mouskafidis,76.7,110.0,117.0,-125.0,136.0,-145.0,145.0,117.0,145.0,262.0,40,Andre
+World Masters 2014,2014-08-30,male,Ryan Hudson,68.8,90.0,-100.0,100.0,-138.0,138.0,146.0,100.0,146.0,246.0,35,Andre
+World Masters 2014,2014-08-30,male,Rick Bucinell,123.0,-130.0,130.0,140.0,160.0,165.0,170.0,140.0,170.0,310.0,49,Andre
+World Masters 2014,2014-08-30,male,Friedrich Grauberger,82.3,110.0,115.0,-118.0,140.0,145.0,150.0,115.0,150.0,265.0,35,Andre
+World Masters 2014,2014-08-30,male,Vyacheslav Bryukhov,93.7,110.0,115.0,120.0,150.0,155.0,160.0,120.0,160.0,280.0,45,Andre
+World Masters 2014,2014-08-30,male,Maximilian Mormont,92.1,114.0,118.0,121.0,146.0,151.0,156.0,121.0,156.0,277.0,36,Andre
+World Masters 2014,2014-08-30,male,Armenak Takhmazian,74.7,105.0,115.0,-120.0,130.0,135.0,-145.0,115.0,135.0,250.0,42,IK 99
+World Masters 2014,2014-08-30,male,Jan Struve,93.3,117.0,-121.0,121.0,150.0,154.0,157.0,121.0,157.0,278.0,38,Andre
+World Masters 2014,2014-08-30,male,Robert Wachet,83.9,115.0,120.0,-123.0,135.0,140.0,145.0,120.0,145.0,265.0,36,Andre
+World Masters 2014,2014-08-30,male,Oleg Starikov,84.7,112.0,-116.0,118.0,137.0,-143.0,145.0,118.0,145.0,263.0,48,Andre
+World Masters 2014,2014-08-30,male,Sergio Mannironi,76.7,110.0,-115.0,115.0,135.0,-140.0,-146.0,115.0,135.0,250.0,47,Andre
+World Masters 2014,2014-08-30,male,Zoltan Kecskes,68.5,95.0,100.0,104.0,120.0,125.0,130.0,104.0,130.0,234.0,40,Andre
+World Masters 2014,2014-08-30,male,Viktor Galfinger,83.9,110.0,-115.0,115.0,140.0,145.0,-148.0,115.0,145.0,260.0,43,Andre
+World Masters 2014,2014-08-30,male,Robert Arroyo,83.9,113.0,-117.0,118.0,138.0,142.0,-144.0,118.0,142.0,260.0,46,Andre
+World Masters 2014,2014-08-30,male,Sergio Britva,92.5,120.0,-125.0,125.0,145.0,-150.0,-150.0,125.0,145.0,270.0,42,Andre
+World Masters 2014,2014-08-30,male,Børge Aadland,102.8,118.0,-121.0,-121.0,157.0,-163.0,163.0,118.0,163.0,281.0,38,Andre
+World Masters 2014,2014-08-30,male,Andrei Reviakin,82.6,111.0,116.0,-118.0,135.0,140.0,-145.0,116.0,140.0,256.0,42,Andre
+World Masters 2014,2014-08-30,male,Luca De Rossi,84.3,105.0,110.0,-113.0,142.0,147.0,-151.0,110.0,147.0,257.0,43,Andre
+World Masters 2014,2014-08-30,male,Carl Deasy,84.7,111.0,116.0,-118.0,140.0,-145.0,-147.0,116.0,140.0,256.0,41,Andre
+World Masters 2014,2014-08-30,male,Khodor Alaywan,76.5,105.0,110.0,113.0,125.0,130.0,-138.0,113.0,130.0,243.0,40,Andre
+World Masters 2014,2014-08-30,male,Ryan Bader,92.5,115.0,118.0,121.0,140.0,-145.0,145.0,121.0,145.0,266.0,40,Andre
+World Masters 2014,2014-08-30,male,Michael Winkelbauer,104.5,123.0,128.0,132.0,-145.0,-145.0,145.0,132.0,145.0,277.0,44,Andre
+World Masters 2014,2014-08-30,male,Juha Kukkonen,103.8,125.0,130.0,-135.0,145.0,-150.0,-150.0,130.0,145.0,275.0,38,Andre
+World Masters 2014,2014-08-30,male,Aliev Sultan,118.7,125.0,-130.0,-132.0,160.0,-170.0,-0.0,125.0,160.0,285.0,41,Andre
+World Masters 2014,2014-08-30,male,Stefan Ullmann,76.8,100.0,105.0,107.0,127.0,-132.0,132.0,107.0,132.0,239.0,44,Andre
+World Masters 2014,2014-08-30,male,Dio Deegenaars,91.9,105.0,110.0,113.0,135.0,145.0,-155.0,113.0,145.0,258.0,52,Andre
+World Masters 2014,2014-08-30,male,Endre Marton,84.3,110.0,-115.0,-117.0,137.0,-143.0,-143.0,110.0,137.0,247.0,43,Andre
+World Masters 2014,2014-08-30,male,Anthony Bader,83.6,105.0,-109.0,-109.0,135.0,141.0,-148.0,105.0,141.0,246.0,35,Andre
+World Masters 2014,2014-08-30,male,Christopher Sheppard,91.6,108.0,114.0,118.0,125.0,132.0,138.0,118.0,138.0,256.0,37,Andre
+World Masters 2014,2014-08-30,male,Erik Kuningas,115.3,-120.0,120.0,-127.0,150.0,-157.0,157.0,120.0,157.0,277.0,37,Andre
+World Masters 2014,2014-08-30,male,Antti Nirvanen,121.6,122.0,-127.0,-127.0,155.0,158.0,-161.0,122.0,158.0,280.0,35,Andre
+World Masters 2014,2014-08-30,male,Csaba Kovacs,93.5,103.0,108.0,110.0,135.0,-147.0,147.0,110.0,147.0,257.0,39,Andre
+World Masters 2014,2014-08-30,male,Ali El Emary,77.6,-105.0,105.0,-108.0,-130.0,130.0,-137.0,105.0,130.0,235.0,38,Andre
+World Masters 2014,2014-08-30,male,Ronni Bærentsen,76.5,100.0,105.0,-109.0,-128.0,128.0,-134.0,105.0,128.0,233.0,39,AK Jyden
+World Masters 2014,2014-08-30,male,Oliver Rosengart,104.5,120.0,-126.0,126.0,140.0,-0.0,-0.0,126.0,140.0,266.0,43,Andre
+World Masters 2014,2014-08-30,male,Dariusz Szymanski,92.5,110.0,112.0,115.0,135.0,139.0,-143.0,115.0,139.0,254.0,38,Andre
+World Masters 2014,2014-08-30,male,Michael Kraftl,83.2,103.0,108.0,112.0,130.0,-135.0,-135.0,112.0,130.0,242.0,35,Andre
+World Masters 2014,2014-08-30,male,Benny Persson,82.3,-100.0,100.0,-107.0,133.0,140.0,-146.0,100.0,140.0,240.0,37,Andre
+World Masters 2014,2014-08-30,male,Stefano Guidi,93.0,108.0,112.0,-115.0,141.0,-146.0,-151.0,112.0,141.0,253.0,39,Andre
+World Masters 2014,2014-08-30,male,Anthony Mayo,76.3,98.0,-101.0,-101.0,127.0,132.0,-140.0,98.0,132.0,230.0,35,Andre
+World Masters 2014,2014-08-30,male,Danny Sembach,82.9,102.0,106.0,108.0,125.0,132.0,-138.0,108.0,132.0,240.0,36,Andre
+World Masters 2014,2014-08-30,male,Tobias Viklund,93.5,105.0,110.0,115.0,130.0,138.0,-145.0,115.0,138.0,253.0,41,Andre
+World Masters 2014,2014-08-30,male,Jan Severinsen,83.6,108.0,112.0,-115.0,128.0,-133.0,-133.0,112.0,128.0,240.0,34,AK Jyden
+World Masters 2014,2014-08-30,male,Christophe Helena,92.3,-108.0,108.0,112.0,128.0,134.0,138.0,112.0,138.0,250.0,46,Andre
+World Masters 2014,2014-08-30,male,Jens Kabbe,93.8,-110.0,110.0,-115.0,135.0,-141.0,141.0,110.0,141.0,251.0,47,Andre
+World Masters 2014,2014-08-30,male,Roman Kerest,84.9,110.0,-114.0,-114.0,125.0,-130.0,130.0,110.0,130.0,240.0,40,Andre
+World Masters 2014,2014-08-30,male,Dan Rose,60.8,83.0,88.0,-92.0,103.0,105.0,109.0,88.0,109.0,197.0,38,Andre
+World Masters 2014,2014-08-30,male,Shane Shevcik,119.9,115.0,120.0,-125.0,145.0,151.0,-156.0,120.0,151.0,271.0,36,Andre
+World Masters 2014,2014-08-30,male,Alimagomed Iziev,102.6,110.0,115.0,118.0,135.0,-140.0,140.0,118.0,140.0,258.0,55,Andre
+World Masters 2014,2014-08-30,male,Stefan Georgiev,83.0,100.0,106.0,-109.0,125.0,130.0,-136.0,106.0,130.0,236.0,41,Andre
+World Masters 2014,2014-08-30,male,Peter Török,108.8,118.0,-125.0,-128.0,135.0,145.0,-150.0,118.0,145.0,263.0,40,Andre
+World Masters 2014,2014-08-30,male,Rabih Sayed Ahmad,93.4,108.0,-112.0,112.0,-135.0,135.0,-143.0,112.0,135.0,247.0,37,Andre
+World Masters 2014,2014-08-30,male,Erik Nilsson,166.3,116.0,-121.0,-121.0,160.0,165.0,-176.0,116.0,165.0,281.0,36,Andre
+World Masters 2014,2014-08-30,male,James Aftosmis,68.8,-92.0,92.0,96.0,-115.0,115.0,-126.0,96.0,115.0,211.0,41,Andre
+World Masters 2014,2014-08-30,male,René Rüdiger,68.4,90.0,-95.0,-95.0,110.0,120.0,-0.0,90.0,120.0,210.0,47,Andre
+World Masters 2014,2014-08-30,male,Geir Johansen,117.7,105.0,110.0,115.0,141.0,-149.0,149.0,115.0,149.0,264.0,43,Andre
+World Masters 2014,2014-08-30,male,Roman Bossauer,124.7,110.0,117.0,-122.0,140.0,150.0,-160.0,117.0,150.0,267.0,41,Andre
+World Masters 2014,2014-08-30,male,Jaanus Hiiemäe,93.9,106.0,-111.0,-111.0,130.0,138.0,-148.0,106.0,138.0,244.0,40,Andre
+World Masters 2014,2014-08-30,male,Aleksander Leonov,82.4,-105.0,105.0,-110.0,120.0,125.0,-131.0,105.0,125.0,230.0,45,Andre
+World Masters 2014,2014-08-30,male,Kostyantyn Platon,82.8,100.0,105.0,-108.0,120.0,125.0,-130.0,105.0,125.0,230.0,42,Andre
+World Masters 2014,2014-08-30,male,Russell McDonnell,103.1,108.0,-111.0,111.0,130.0,136.0,141.0,111.0,141.0,252.0,45,Andre
+World Masters 2014,2014-08-30,male,Josue Farfan,55.8,80.0,90.0,-93.0,90.0,-110.0,-110.0,90.0,90.0,180.0,45,Andre
+World Masters 2014,2014-08-30,male,Frank Schackmann,84.7,103.0,-107.0,107.0,120.0,125.0,-130.0,107.0,125.0,232.0,42,Andre
+World Masters 2014,2014-08-30,male,Kristian Høyland,76.5,100.0,-103.0,-103.0,115.0,120.0,-127.0,100.0,120.0,220.0,36,Andre
+World Masters 2014,2014-08-30,male,Jörg Scholze,83.5,103.0,-108.0,108.0,117.0,122.0,-125.0,108.0,122.0,230.0,35,Andre
+World Masters 2014,2014-08-30,male,Oskar Patasi,93.6,100.0,104.0,-106.0,128.0,133.0,138.0,104.0,138.0,242.0,54,Andre
+World Masters 2014,2014-08-30,male,Armando Miotti,93.0,101.0,106.0,-108.0,125.0,130.0,135.0,106.0,135.0,241.0,52,Andre
+World Masters 2014,2014-08-30,male,Ivan Dzul,76.2,94.0,98.0,-100.0,118.0,121.0,-125.0,98.0,121.0,219.0,51,Andre
+World Masters 2014,2014-08-30,male,Bruno Colin,76.9,95.0,-98.0,98.0,117.0,120.0,122.0,98.0,122.0,220.0,50,Andre
+World Masters 2014,2014-08-30,male,Jimmy Alard,109.2,110.0,115.0,-120.0,140.0,-150.0,-150.0,115.0,140.0,255.0,41,Andre
+World Masters 2014,2014-08-30,male,Geoffroy Guillaumet,84.5,100.0,105.0,-109.0,125.0,-137.0,-137.0,105.0,125.0,230.0,54,Andre
+World Masters 2014,2014-08-30,male,Gurdawar Dhesi,93.3,90.0,95.0,100.0,130.0,140.0,-153.0,100.0,140.0,240.0,55,Andre
+World Masters 2014,2014-08-30,male,Ryan Erasmus,61.4,82.0,85.0,-89.0,105.0,-109.0,-113.0,85.0,105.0,190.0,35,Andre
+World Masters 2014,2014-08-30,male,Samuli Pirkkiö,60.1,83.0,85.0,86.0,96.0,99.0,101.0,86.0,101.0,187.0,43,Andre
+World Masters 2014,2014-08-30,male,Peter Banke,86.3,102.0,-108.0,-108.0,123.0,-128.0,128.0,102.0,128.0,230.0,45,VK 49
+World Masters 2014,2014-08-30,male,Péter Rosanics,83.2,95.0,100.0,-104.0,120.0,126.0,-134.0,100.0,126.0,226.0,50,Andre
+World Masters 2014,2014-08-30,male,Francisco Garcia-Rodriguez,83.1,-100.0,100.0,105.0,110.0,120.0,-123.0,105.0,120.0,225.0,51,Andre
+World Masters 2014,2014-08-30,male,Hans Jørgensen,76.9,-95.0,-95.0,95.0,121.0,-126.0,-126.0,95.0,121.0,216.0,54,Ålholm IF
+World Masters 2014,2014-08-30,male,Alexander Bahmanyar,97.2,-102.0,-102.0,102.0,133.0,138.0,-150.0,102.0,138.0,240.0,48,Andre
+World Masters 2014,2014-08-30,male,Simon Johnsen,87.9,90.0,94.0,99.0,125.0,128.0,131.0,99.0,131.0,230.0,40,IK 99
+World Masters 2014,2014-08-30,male,Andrey Platonov,112.8,-112.0,112.0,-117.0,130.0,135.0,140.0,112.0,140.0,252.0,46,Andre
+World Masters 2014,2014-08-30,male,Jari Hirvonen,103.6,110.0,115.0,-118.0,123.0,130.0,-0.0,115.0,130.0,245.0,51,Andre
+World Masters 2014,2014-08-30,male,Franco Marcellino,67.9,84.0,-88.0,-90.0,115.0,-127.0,-127.0,84.0,115.0,199.0,43,Andre
+World Masters 2014,2014-08-30,male,Jan Schulze,90.2,-103.0,103.0,107.0,123.0,-127.0,-127.0,107.0,123.0,230.0,41,Andre
+World Masters 2014,2014-08-30,male,Choi In Won,79.3,85.0,93.0,-98.0,113.0,118.0,123.0,93.0,123.0,216.0,41,Andre
+World Masters 2014,2014-08-30,male,Alexander Meinhardt-Heib,93.4,100.0,104.0,-107.0,126.0,129.0,-133.0,104.0,129.0,233.0,42,Andre
+World Masters 2014,2014-08-30,male,Tobias Bai,91.8,95.0,101.0,105.0,126.0,-130.0,-131.0,105.0,126.0,231.0,35,AK Jyden
+World Masters 2014,2014-08-30,male,Ryszard Zyczowski,76.2,85.0,91.0,96.0,105.0,111.0,115.0,96.0,115.0,211.0,56,Andre
+World Masters 2014,2014-08-30,male,Sudhakar Jayant,61.6,85.0,-93.0,-93.0,100.0,-115.0,-0.0,85.0,100.0,185.0,46,Andre
+World Masters 2014,2014-08-30,male,David Rascle,57.7,75.0,-79.0,-79.0,97.0,101.0,-103.0,75.0,101.0,176.0,35,Andre
+World Masters 2014,2014-08-30,male,Terry Hadlow,83.4,-100.0,100.0,-109.0,115.0,120.0,-125.0,100.0,120.0,220.0,56,Andre
+World Masters 2014,2014-08-30,male,Joachim Lönnberg,102.9,105.0,110.0,-115.0,-130.0,-130.0,130.0,110.0,130.0,240.0,45,Andre
+World Masters 2014,2014-08-30,male,Holger Worm,76.7,95.0,-100.0,100.0,110.0,-116.0,-116.0,100.0,110.0,210.0,52,Andre
+World Masters 2014,2014-08-30,male,Ilpo Viitala,92.9,100.0,-106.0,-108.0,130.0,-132.0,-132.0,100.0,130.0,230.0,37,Andre
+World Masters 2014,2014-08-30,male,Allan Flittner,81.2,-95.0,95.0,-102.0,-117.0,-117.0,120.0,95.0,120.0,215.0,38,HG Vægtløftning/Styrkeløft
+World Masters 2014,2014-08-30,male,Jonny Sundström,103.3,100.0,102.0,-104.0,130.0,135.0,-140.0,102.0,135.0,237.0,37,Andre
+World Masters 2014,2014-08-30,male,Edvin Therani,75.1,-89.0,89.0,94.0,111.0,-118.0,-118.0,94.0,111.0,205.0,53,Andre
+World Masters 2014,2014-08-30,male,Konstantin Smolonogin,118.6,105.0,110.0,115.0,126.0,-131.0,131.0,115.0,131.0,246.0,50,Andre
+World Masters 2014,2014-08-30,male,Mark Beck,61.3,77.0,-80.0,-80.0,97.0,102.0,-111.0,77.0,102.0,179.0,43,Andre
+World Masters 2014,2014-08-30,male,Aivar Zarubin,104.3,105.0,-110.0,-111.0,120.0,130.0,-140.0,105.0,130.0,235.0,42,Andre
+World Masters 2014,2014-08-30,male,Dimitrij Siminejev,77.0,85.0,-90.0,-90.0,120.0,-127.0,-127.0,85.0,120.0,205.0,37,Andre
+World Masters 2014,2014-08-30,male,Magistris Cesare,93.8,100.0,105.0,-108.0,120.0,-125.0,-125.0,105.0,120.0,225.0,48,Andre
+World Masters 2014,2014-08-30,male,Shunichiro Yasui,75.7,84.0,89.0,95.0,103.0,108.0,-115.0,95.0,108.0,203.0,40,Andre
+World Masters 2014,2014-08-30,male,Joachim Rohland,68.2,76.0,81.0,-85.0,100.0,107.0,110.0,81.0,110.0,191.0,49,Andre
+World Masters 2014,2014-08-30,male,Frank Zähle,68.0,80.0,85.0,88.0,98.0,102.0,-105.0,88.0,102.0,190.0,43,Andre
+World Masters 2014,2014-08-30,male,Michael Branke,84.0,89.0,91.0,-94.0,115.0,120.0,122.0,91.0,122.0,213.0,48,Andre
+World Masters 2014,2014-08-30,male,Petter N. Saeterdal,93.7,90.0,100.0,103.0,115.0,120.0,-123.0,103.0,120.0,223.0,52,Andre
+World Masters 2014,2014-08-30,male,Alexander Grishchenko,93.5,-100.0,100.0,-105.0,122.0,-127.0,-127.0,100.0,122.0,222.0,46,Andre
+World Masters 2014,2014-08-30,male,Jonathan Prada Prada,75.4,85.0,-90.0,92.0,104.0,108.0,-111.0,92.0,108.0,200.0,39,Andre
+World Masters 2014,2014-08-30,male,Sándor Varga,68.5,80.0,84.0,-86.0,100.0,-105.0,105.0,84.0,105.0,189.0,50,Andre
+World Masters 2014,2014-08-30,male,Aleksei Voikov,83.1,88.0,-90.0,90.0,120.0,-125.0,-125.0,90.0,120.0,210.0,38,Andre
+World Masters 2014,2014-08-30,male,Bernard Roosebeke,67.6,80.0,83.0,-85.0,100.0,103.0,-106.0,83.0,103.0,186.0,50,Andre
+World Masters 2014,2014-08-30,male,Kevin Wright,91.4,95.0,-105.0,-107.0,-122.0,122.0,-134.0,95.0,122.0,217.0,38,Andre
+World Masters 2014,2014-08-30,male,Zbigniew Cabaj,91.5,90.0,94.0,97.0,115.0,118.0,120.0,97.0,120.0,217.0,59,Andre
+World Masters 2014,2014-08-30,male,Ralf Scott,92.6,93.0,96.0,-99.0,113.0,118.0,122.0,96.0,122.0,218.0,57,Andre
+World Masters 2014,2014-08-30,male,Torsten Richter,110.5,-106.0,106.0,-112.0,126.0,-131.0,-135.0,106.0,126.0,232.0,45,Andre
+World Masters 2014,2014-08-30,male,Graham Skinner,92.5,-97.0,97.0,-100.0,113.0,-118.0,120.0,97.0,120.0,217.0,57,Andre
+World Masters 2014,2014-08-30,male,Thierry Boussardon,87.2,93.0,-98.0,-103.0,113.0,118.0,-123.0,93.0,118.0,211.0,54,Andre
+World Masters 2014,2014-08-30,male,Nikolay Shanin,126.4,-112.0,-112.0,112.0,127.0,-0.0,-0.0,112.0,127.0,239.0,57,Andre
+World Masters 2014,2014-08-30,male,Jahn Mönig,92.0,95.0,100.0,-105.0,-115.0,115.0,-120.0,100.0,115.0,215.0,45,Andre
+World Masters 2014,2014-08-30,male,Marc Grosjean,55.4,67.0,69.0,71.0,84.0,88.0,-91.0,71.0,88.0,159.0,35,Andre
+World Masters 2014,2014-08-30,male,Per-Mikael Lundqvist,73.5,80.0,85.0,-88.0,103.0,-106.0,106.0,85.0,106.0,191.0,51,Andre
+World Masters 2014,2014-08-30,male,Eleftherios Tzougkarakis,93.0,91.0,97.0,100.0,-114.0,114.0,-120.0,100.0,114.0,214.0,56,Andre
+World Masters 2014,2014-08-30,male,Harry Barth,125.6,100.0,105.0,-107.0,125.0,130.0,-134.0,105.0,130.0,235.0,55,Andre
+World Masters 2014,2014-08-30,male,Jari Huuskonen,61.5,75.0,78.0,-80.0,-92.0,92.0,-98.0,78.0,92.0,170.0,48,Andre
+World Masters 2014,2014-08-30,male,Harald Herberg,68.4,77.0,81.0,84.0,93.0,96.0,98.0,84.0,98.0,182.0,59,Andre
+World Masters 2014,2014-08-30,male,Ralf Buschan,118.3,-97.0,97.0,101.0,125.0,-130.0,130.0,101.0,130.0,231.0,49,Andre
+World Masters 2014,2014-08-30,male,Jurij Karpov,84.5,88.0,93.0,-95.0,105.0,110.0,-112.0,93.0,110.0,203.0,46,Andre
+World Masters 2014,2014-08-30,male,Kazuto Mizutani,91.1,-95.0,95.0,-105.0,-115.0,115.0,-125.0,95.0,115.0,210.0,47,Andre
+World Masters 2014,2014-08-30,male,Jürgen Braun,147.2,-98.0,100.0,-103.0,133.0,139.0,-153.0,100.0,139.0,239.0,47,Andre
+World Masters 2014,2014-08-30,male,Raimo Kortelainen,61.5,-70.0,70.0,73.0,90.0,95.0,-98.0,73.0,95.0,168.0,53,Andre
+World Masters 2014,2014-08-30,male,Mario Machleit,82.8,88.0,-92.0,93.0,107.0,-111.0,-112.0,93.0,107.0,200.0,46,Andre
+World Masters 2014,2014-08-30,male,Herwig Limberger,94.4,92.0,-96.0,-96.0,112.0,116.0,120.0,92.0,120.0,212.0,45,Andre
+World Masters 2014,2014-08-30,male,Geir Hestmann,96.9,96.0,101.0,-103.0,110.0,-113.0,113.0,101.0,113.0,214.0,55,Andre
+World Masters 2014,2014-08-30,male,Ralf Schubert,76.3,82.0,84.0,-86.0,103.0,106.0,-108.0,84.0,106.0,190.0,50,Andre
+World Masters 2014,2014-08-30,male,Ruggiero Coco,116.0,95.0,-100.0,100.0,125.0,-132.0,-132.0,100.0,125.0,225.0,44,Andre
+World Masters 2014,2014-08-30,male,Salih Suvar,83.1,88.0,-92.0,-92.0,105.0,108.0,110.0,88.0,110.0,198.0,65,Andre
+World Masters 2014,2014-08-30,male,Paul Kosnik,75.7,-83.0,83.0,88.0,-100.0,100.0,-105.0,88.0,100.0,188.0,42,Andre
+World Masters 2014,2014-08-30,male,Alexander Koikov,130.3,91.0,97.0,101.0,120.0,126.0,129.0,101.0,129.0,230.0,54,Andre
+World Masters 2014,2014-08-30,male,Pekka Seppälä,75.6,80.0,85.0,87.0,95.0,100.0,-105.0,87.0,100.0,187.0,54,Andre
+World Masters 2014,2014-08-30,male,Roman Schinhan,104.8,95.0,100.0,-105.0,115.0,-123.0,-123.0,100.0,115.0,215.0,50,Andre
+World Masters 2014,2014-08-30,male,James Moore,92.6,85.0,90.0,-96.0,110.0,115.0,-118.0,90.0,115.0,205.0,52,Andre
+World Masters 2014,2014-08-30,male,Yoshinobu Makino,55.4,60.0,65.0,-70.0,83.0,-86.0,86.0,65.0,86.0,151.0,56,Andre
+World Masters 2014,2014-08-30,male,Dmitriy Kozemov,109.5,95.0,-100.0,-100.0,121.0,-143.0,-145.0,95.0,121.0,216.0,50,Andre
+World Masters 2014,2014-08-30,male,Danilo Linciano,54.7,57.0,62.0,64.0,80.0,83.0,85.0,64.0,85.0,149.0,40,Andre
+World Masters 2014,2014-08-30,male,Mykola Kozhan,68.6,75.0,80.0,-82.0,90.0,-94.0,94.0,80.0,94.0,174.0,62,Andre
+World Masters 2014,2014-08-30,male,Vladimir Trokhin,61.5,65.0,72.0,-75.0,85.0,90.0,-95.0,72.0,90.0,162.0,55,Andre
+World Masters 2014,2014-08-30,male,Alexander Kurnev,75.9,-76.0,76.0,-80.0,108.0,-112.0,-115.0,76.0,108.0,184.0,67,Andre
+World Masters 2014,2014-08-30,male,Bernt Petter Andersen,110.8,85.0,90.0,95.0,120.0,-0.0,-0.0,95.0,120.0,215.0,56,Andre
+World Masters 2014,2014-08-30,male,Pavel Kulikouski,83.4,85.0,-89.0,90.0,102.0,-106.0,-110.0,90.0,102.0,192.0,68,Andre
+World Masters 2014,2014-08-30,male,Geza Patrovics,61.8,63.0,67.0,70.0,84.0,88.0,91.0,70.0,91.0,161.0,60,Andre
+World Masters 2014,2014-08-30,male,Johann Anglberger,67.3,70.0,74.0,76.0,90.0,94.0,-98.0,76.0,94.0,170.0,63,Andre
+World Masters 2014,2014-08-30,male,Franz Pauly,76.5,-80.0,80.0,-88.0,98.0,103.0,-108.0,80.0,103.0,183.0,50,Andre
+World Masters 2014,2014-08-30,male,Yuji Seino,105.4,90.0,100.0,-105.0,110.0,-120.0,-120.0,100.0,110.0,210.0,50,Andre
+World Masters 2014,2014-08-30,male,Richard Hermann,98.7,90.0,94.0,96.0,-105.0,106.0,109.0,96.0,109.0,205.0,61,Andre
+World Masters 2014,2014-08-30,male,Endre Holczer,67.8,75.0,80.0,-84.0,85.0,-90.0,90.0,80.0,90.0,170.0,66,Andre
+World Masters 2014,2014-08-30,male,Marc Krettly,95.5,85.0,91.0,-96.0,111.0,-123.0,-123.0,91.0,111.0,202.0,58,Andre
+World Masters 2014,2014-08-30,male,Peter Petersen,95.6,91.0,95.0,97.0,105.0,-108.0,-108.0,97.0,105.0,202.0,56,HG Vægtløftning/Styrkeløft
+World Masters 2014,2014-08-30,male,Aleksey Khomenko,68.8,75.0,-80.0,-80.0,-95.0,95.0,-100.0,75.0,95.0,170.0,44,Andre
+World Masters 2014,2014-08-30,male,Chris Dariotis,90.4,75.0,-80.0,80.0,109.0,115.0,-127.0,80.0,115.0,195.0,65,Andre
+World Masters 2014,2014-08-30,male,Peter Cardona,67.8,70.0,72.0,-74.0,-91.0,92.0,95.0,72.0,95.0,167.0,50,Andre
+World Masters 2014,2014-08-30,male,Gennadiy Murachov,78.5,80.0,-85.0,85.0,91.0,96.0,-100.0,85.0,96.0,181.0,63,Andre
+World Masters 2014,2014-08-30,male,Harri Helin,61.5,68.0,-71.0,-71.0,88.0,-96.0,-101.0,68.0,88.0,156.0,50,Andre
+World Masters 2014,2014-08-30,male,Giovanni Podda,78.0,83.0,-86.0,-86.0,97.0,-100.0,-100.0,83.0,97.0,180.0,53,Andre
+World Masters 2014,2014-08-30,male,Hiroshi Sako,60.5,63.0,67.0,69.0,85.0,-89.0,-92.0,69.0,85.0,154.0,63,Andre
+World Masters 2014,2014-08-30,male,Amir Husnetdinov,83.6,72.0,77.0,82.0,98.0,104.0,-0.0,82.0,104.0,186.0,66,Andre
+World Masters 2014,2014-08-30,male,Etsuo Mitsuishi,83.7,85.0,90.0,-95.0,90.0,96.0,-103.0,90.0,96.0,186.0,65,Andre
+World Masters 2014,2014-08-30,male,Jean-Pierre Desbordes,69.0,68.0,73.0,-75.0,91.0,94.0,-96.0,73.0,94.0,167.0,54,Andre
+World Masters 2014,2014-08-30,male,Lkhagva Sharav,54.2,-60.0,60.0,-65.0,80.0,-87.0,-93.0,60.0,80.0,140.0,59,Andre
+World Masters 2014,2014-08-30,male,Michael Bakewell,60.8,-65.0,65.0,-71.0,77.0,82.0,87.0,65.0,87.0,152.0,51,Andre
+World Masters 2014,2014-08-30,male,Berlyn Wedgeworth,75.1,70.0,75.0,-80.0,98.0,-0.0,-0.0,75.0,98.0,173.0,64,Andre
+World Masters 2014,2014-08-30,male,Carlos Nascimento,74.4,65.0,-72.0,72.0,100.0,-108.0,-0.0,72.0,100.0,172.0,47,Andre
+World Masters 2014,2014-08-30,male,Satoru Watanabe,55.6,60.0,64.0,-66.0,78.0,-81.0,-81.0,64.0,78.0,142.0,63,Andre
+World Masters 2014,2014-08-30,male,Alain Belly,61.3,60.0,-66.0,66.0,75.0,86.0,-90.0,66.0,86.0,152.0,57,Andre
+World Masters 2014,2014-08-30,male,Achim Stöffler,91.0,75.0,80.0,83.0,98.0,103.0,106.0,83.0,106.0,189.0,64,Andre
+World Masters 2014,2014-08-30,male,Preben Krebs,104.4,85.0,88.0,-90.0,110.0,-118.0,-118.0,88.0,110.0,198.0,63,AK Jyden
+World Masters 2014,2014-08-30,male,Kent Olsson,74.6,-75.0,75.0,-80.0,95.0,-100.0,-103.0,75.0,95.0,170.0,51,Andre
+World Masters 2014,2014-08-30,male,Lennert Schultz,90.3,-86.0,86.0,-88.0,100.0,-104.0,-104.0,86.0,100.0,186.0,28,Ringsted IF
+World Masters 2014,2014-08-30,male,Yves Carignan,61.9,59.0,63.0,65.0,-81.0,81.0,85.0,65.0,85.0,150.0,61,Andre
+World Masters 2014,2014-08-30,male,John Case,94.1,-78.0,78.0,84.0,104.0,-110.0,-110.0,84.0,104.0,188.0,58,Andre
+World Masters 2014,2014-08-30,male,Anatoly Elchaninov,97.9,-85.0,85.0,-90.0,-105.0,105.0,-110.0,85.0,105.0,190.0,57,Andre
+World Masters 2014,2014-08-30,male,Xavier Cherigie,81.5,80.0,-85.0,-85.0,95.0,-100.0,-0.0,80.0,95.0,175.0,47,Andre
+World Masters 2014,2014-08-30,male,Kevin Rogers,90.2,75.0,80.0,-84.0,95.0,100.0,103.0,80.0,103.0,183.0,55,Andre
+World Masters 2014,2014-08-30,male,Boguslaw Dziki,75.9,68.0,71.0,72.0,93.0,-95.0,96.0,72.0,96.0,168.0,59,Andre
+World Masters 2014,2014-08-30,male,Jozef Ejsmont,112.3,-88.0,88.0,-91.0,-105.0,105.0,110.0,88.0,110.0,198.0,67,Andre
+World Masters 2014,2014-08-30,male,Iurii Lagunov,55.6,57.0,-60.0,-60.0,-80.0,80.0,-86.0,57.0,80.0,137.0,62,Andre
+World Masters 2014,2014-08-30,male,Robert Frederic,60.7,65.0,-70.0,-70.0,80.0,-90.0,-90.0,65.0,80.0,145.0,46,Andre
+World Masters 2014,2014-08-30,male,David Meltzer,103.3,81.0,84.0,-86.0,107.0,-111.0,-111.0,84.0,107.0,191.0,62,Andre
+World Masters 2014,2014-08-30,male,Zbigniew Makowski,71.6,66.0,69.0,71.0,87.0,-90.0,90.0,71.0,90.0,161.0,67,Andre
+World Masters 2014,2014-08-30,male,Leopold Höller,67.9,-70.0,70.0,-75.0,80.0,85.0,-90.0,70.0,85.0,155.0,66,Andre
+World Masters 2014,2014-08-30,male,Wieslaw Stec,110.7,84.0,-86.0,-86.0,107.0,110.0,-113.0,84.0,110.0,194.0,62,Andre
+World Masters 2014,2014-08-30,male,Anatoliy Lavrov,61.5,64.0,67.0,-69.0,78.0,-80.0,-81.0,67.0,78.0,145.0,61,Andre
+World Masters 2014,2014-08-30,male,Ali Choukeir,145.3,-85.0,85.0,-89.0,-120.0,120.0,-0.0,85.0,120.0,205.0,53,Andre
+World Masters 2014,2014-08-30,male,Evgeniy Sidorok,112.3,-85.0,85.0,-90.0,-109.0,-109.0,109.0,85.0,109.0,194.0,67,Andre
+World Masters 2014,2014-08-30,male,Jose Manuel Tilve,82.1,70.0,75.0,-80.0,91.0,96.0,-104.0,75.0,96.0,171.0,50,Andre
+World Masters 2014,2014-08-30,male,Roland Preißner,92.2,80.0,-85.0,-85.0,100.0,-105.0,-107.0,80.0,100.0,180.0,51,Andre
+World Masters 2014,2014-08-30,male,Sakhy Klyshbaev,100.3,80.0,-83.0,-83.0,106.0,-110.0,-110.0,80.0,106.0,186.0,61,Andre
+World Masters 2014,2014-08-30,male,Haruhiko Osawa,77.6,73.0,77.0,-80.0,85.0,88.0,-91.0,77.0,88.0,165.0,61,Andre
+World Masters 2014,2014-08-30,male,Viktor Maier,55.0,55.0,58.0,-61.0,65.0,71.0,74.0,58.0,74.0,132.0,66,Andre
+World Masters 2014,2014-08-30,male,Mauno Kenttälä,92.5,75.0,-78.0,78.0,95.0,99.0,101.0,78.0,101.0,179.0,64,Andre
+World Masters 2014,2014-08-30,male,Lincoln Brigham,73.8,70.0,-75.0,75.0,85.0,-88.0,-88.0,75.0,85.0,160.0,55,Andre
+World Masters 2014,2014-08-30,male,Nikolaos Galiatsatos,84.3,-75.0,76.0,-78.0,95.0,-104.0,-105.0,76.0,95.0,171.0,58,Andre
+World Masters 2014,2014-08-30,male,Peter Nathan,74.9,65.0,-68.0,68.0,-90.0,92.0,-100.0,68.0,92.0,160.0,62,Andre
+World Masters 2014,2014-08-30,male,Martti Pesu,96.9,74.0,77.0,80.0,95.0,100.0,-103.0,80.0,100.0,180.0,56,Andre
+World Masters 2014,2014-08-30,male,Kim Jensen,90.6,80.0,85.0,-88.0,90.0,-95.0,-95.0,85.0,90.0,175.0,50,Ålholm IF
+World Masters 2014,2014-08-30,male,Christian Bærensen,105.1,-85.0,85.0,90.0,95.0,-105.0,-105.0,90.0,95.0,185.0,66,AK Viking
+World Masters 2014,2014-08-30,male,Toshio Izumi,61.1,55.0,60.0,65.0,70.0,75.0,-86.0,65.0,75.0,140.0,65,Andre
+World Masters 2014,2014-08-30,male,Mitsuhiro Watanabe,80.5,77.0,-0.0,-0.0,88.0,-0.0,-0.0,77.0,88.0,165.0,51,Andre
+World Masters 2014,2014-08-30,male,Per Inge,76.2,70.0,-74.0,-75.0,-90.0,90.0,-94.0,70.0,90.0,160.0,57,Andre
+World Masters 2014,2014-08-30,male,Francis Gilles,74.8,-68.0,68.0,-72.0,90.0,-93.0,-93.0,68.0,90.0,158.0,58,Andre
+World Masters 2014,2014-08-30,male,Dawood Jamshidnejad,104.2,-75.0,75.0,-78.0,-108.0,108.0,-0.0,75.0,108.0,183.0,62,Andre
+World Masters 2014,2014-08-30,male,Ronald Sanderberg,68.7,66.0,70.0,-72.0,80.0,-85.0,-85.0,70.0,80.0,150.0,63,Andre
+World Masters 2014,2014-08-30,male,Heinrich Barth,101.2,-75.0,75.0,81.0,97.0,100.0,-104.0,81.0,100.0,181.0,56,Andre
+World Masters 2014,2014-08-30,male,Johan Thonerud,92.9,-75.0,75.0,77.0,95.0,98.0,-101.0,77.0,98.0,175.0,60,Andre
+World Masters 2014,2014-08-30,male,Svante Ragnarsson,100.5,75.0,-80.0,80.0,95.0,100.0,-102.0,80.0,100.0,180.0,66,Andre
+World Masters 2014,2014-08-30,male,Randy Reid,90.0,74.0,-78.0,78.0,94.0,-97.0,-97.0,78.0,94.0,172.0,60,Andre
+World Masters 2014,2014-08-30,male,Ulrich Dämmig,104.2,70.0,74.0,77.0,100.0,104.0,105.0,77.0,105.0,182.0,57,Andre
+World Masters 2014,2014-08-30,male,Vladimir Shishkin,55.5,54.0,-56.0,-56.0,70.0,73.0,75.0,54.0,75.0,129.0,63,Andre
+World Masters 2014,2014-08-30,male,Antonio Folegatti,83.2,72.0,-75.0,75.0,-90.0,90.0,-92.0,75.0,90.0,165.0,59,Andre
+World Masters 2014,2014-08-30,male,Susumu Maejima,52.2,50.0,53.0,55.0,67.0,-71.0,-72.0,55.0,67.0,122.0,60,Andre
+World Masters 2014,2014-08-30,male,Lars Högberg,84.1,65.0,-70.0,70.0,90.0,-95.0,95.0,70.0,95.0,165.0,64,Andre
+World Masters 2014,2014-08-30,male,Jörg Rast,86.9,71.0,76.0,-78.0,-91.0,91.0,-98.0,76.0,91.0,167.0,59,Andre
+World Masters 2014,2014-08-30,male,Erling Johansen,79.8,70.0,-75.0,-75.0,-90.0,90.0,-92.0,70.0,90.0,160.0,69,HG Vægtløftning/Styrkeløft
+World Masters 2014,2014-08-30,male,László Szepessy,90.9,70.0,-77.0,-77.0,90.0,100.0,-110.0,70.0,100.0,170.0,71,Andre
+World Masters 2014,2014-08-30,male,Walter Schüssler,95.4,70.0,73.0,76.0,90.0,94.0,97.0,76.0,97.0,173.0,71,Andre
+World Masters 2014,2014-08-30,male,Gary Karkuff,61.3,53.0,57.0,61.0,65.0,70.0,75.0,61.0,75.0,136.0,60,Andre
+World Masters 2014,2014-08-30,male,Joe Delago,75.9,67.0,70.0,72.0,78.0,81.0,83.0,72.0,83.0,155.0,61,Andre
+World Masters 2014,2014-08-30,male,Heikki Niemelä,75.4,62.0,66.0,-68.0,-88.0,88.0,-96.0,66.0,88.0,154.0,66,Andre
+World Masters 2014,2014-08-30,male,Barry Harden,91.1,70.0,75.0,80.0,88.0,-95.0,-95.0,80.0,88.0,168.0,54,Andre
+World Masters 2014,2014-08-30,male,Jan Hinrichsen,139.7,70.0,80.0,-85.0,110.0,-115.0,-115.0,80.0,110.0,190.0,61,Andre
+World Masters 2014,2014-08-30,male,Boris Arbatskiy,84.3,-72.0,72.0,-74.0,-90.0,90.0,-93.0,72.0,90.0,162.0,69,Andre
+World Masters 2014,2014-08-30,male,Mike Dipasquale,83.2,-70.0,-70.0,70.0,-90.0,90.0,-95.0,70.0,90.0,160.0,55,Andre
+World Masters 2014,2014-08-30,male,William Wallner,93.2,68.0,-73.0,73.0,90.0,95.0,-97.0,73.0,95.0,168.0,57,Andre
+World Masters 2014,2014-08-30,male,Stanislaw Kozlowski,84.0,70.0,-75.0,-0.0,85.0,90.0,-95.0,70.0,90.0,160.0,67,Andre
+World Masters 2014,2014-08-30,male,Patrick Atteridge,60.4,55.0,-60.0,-60.0,70.0,76.0,-95.0,55.0,76.0,131.0,62,Andre
+World Masters 2014,2014-08-30,male,Dominque Vaugin,80.3,-65.0,65.0,-70.0,85.0,90.0,-95.0,65.0,90.0,155.0,63,Andre
+World Masters 2014,2014-08-30,male,Miloslav Pech,89.4,63.0,68.0,-71.0,90.0,95.0,-104.0,68.0,95.0,163.0,61,Andre
+World Masters 2014,2014-08-30,male,Tom Hughs,93.4,-75.0,75.0,-80.0,91.0,-100.0,-100.0,75.0,91.0,166.0,65,Andre
+World Masters 2014,2014-08-30,male,Romas Matazinskas,68.5,-58.0,61.0,63.0,76.0,-78.0,78.0,63.0,78.0,141.0,70,Andre
+World Masters 2014,2014-08-30,male,Petr Shabaldin,83.6,65.0,-72.0,72.0,85.0,-90.0,-90.0,72.0,85.0,157.0,64,Andre
+World Masters 2014,2014-08-30,male,Inge Fälth,87.3,70.0,75.0,-78.0,85.0,-90.0,-90.0,75.0,85.0,160.0,66,Andre
+World Masters 2014,2014-08-30,male,Piotr Kowalewski,75.8,-61.0,61.0,64.0,80.0,85.0,-90.0,64.0,85.0,149.0,72,Andre
+World Masters 2014,2014-08-30,male,Albert Dumm,84.1,65.0,-68.0,-68.0,80.0,89.0,92.0,65.0,92.0,157.0,65,Andre
+World Masters 2014,2014-08-30,male,Ryo Kii,102.3,-75.0,-75.0,75.0,-95.0,-95.0,95.0,75.0,95.0,170.0,56,Andre
+World Masters 2014,2014-08-30,male,Mykhailo Wasyliw,67.8,55.0,-60.0,-60.0,75.0,77.0,84.0,55.0,84.0,139.0,70,Andre
+World Masters 2014,2014-08-30,male,Tore Bjørnsen,67.9,62.0,-64.0,64.0,-75.0,75.0,-78.0,64.0,75.0,139.0,70,Andre
+World Masters 2014,2014-08-30,male,Joseph Quinn,80.3,66.0,69.0,-71.0,79.0,83.0,-85.0,69.0,83.0,152.0,68,Andre
+World Masters 2014,2014-08-30,male,Janos Török,82.4,-65.0,65.0,-70.0,87.0,-93.0,-96.0,65.0,87.0,152.0,69,Andre
+World Masters 2014,2014-08-30,male,Yoichi Yamada,75.4,65.0,-70.0,-70.0,80.0,-88.0,-90.0,65.0,80.0,145.0,60,Andre
+World Masters 2014,2014-08-30,male,Lasse Törmikoski,68.5,58.0,60.0,62.0,69.0,-74.0,75.0,62.0,75.0,137.0,65,Andre
+World Masters 2014,2014-08-30,male,Jean-Paul Belmas,101.4,70.0,75.0,-80.0,90.0,-101.0,-106.0,75.0,90.0,165.0,65,Andre
+World Masters 2014,2014-08-30,male,Markku Walamies,82.5,63.0,-67.0,67.0,81.0,84.0,-86.0,67.0,84.0,151.0,62,Andre
+World Masters 2014,2014-08-30,male,Carl-Gunnar Nilsson,92.7,70.0,-74.0,-74.0,85.0,88.0,-90.0,70.0,88.0,158.0,64,Andre
+World Masters 2014,2014-08-30,male,Arpad Muhoray,100.9,70.0,-73.0,-73.0,85.0,90.0,93.0,70.0,93.0,163.0,61,Andre
+World Masters 2014,2014-08-30,male,Yukihiro Suzuki,54.9,-50.0,50.0,-57.0,55.0,60.0,65.0,50.0,65.0,115.0,67,Andre
+World Masters 2014,2014-08-30,male,Kozo Katsuragawa,68.0,55.0,60.0,63.0,-70.0,70.0,-77.0,63.0,70.0,133.0,76,Andre
+World Masters 2014,2014-08-30,male,Viktor Vishnyakov,88.1,62.0,67.0,-70.0,80.0,-85.0,85.0,67.0,85.0,152.0,76,Andre
+World Masters 2014,2014-08-30,male,Bruno Savodelli,92.6,60.0,65.0,70.0,80.0,85.0,-90.0,70.0,85.0,155.0,63,Andre
+World Masters 2014,2014-08-30,male,Stefan Jakobsson,91.8,62.0,66.0,68.0,80.0,86.0,-90.0,68.0,86.0,154.0,66,Andre
+World Masters 2014,2014-08-30,male,Jozef Lazou,80.7,55.0,62.0,65.0,70.0,80.0,-86.0,65.0,80.0,145.0,72,Andre
+World Masters 2014,2014-08-30,male,Jan Olav Nystrøm,105.4,72.0,-77.0,-77.0,85.0,90.0,-95.0,72.0,90.0,162.0,70,Andre
+World Masters 2014,2014-08-30,male,Alfred Wagner,75.8,60.0,-64.0,-64.0,-80.0,-80.0,80.0,60.0,80.0,140.0,70,Andre
+World Masters 2014,2014-08-30,male,Vaclovas Kleponis,68.4,55.0,58.0,-60.0,73.0,-76.0,-76.0,58.0,73.0,131.0,73,Andre
+World Masters 2014,2014-08-30,male,Peter Erkelenz,82.4,65.0,-70.0,-70.0,-80.0,80.0,-83.0,65.0,80.0,145.0,61,Andre
+World Masters 2014,2014-08-30,male,Yoshihisa Kodama,60.9,52.0,-56.0,56.0,-65.0,-65.0,65.0,56.0,65.0,121.0,63,Andre
+World Masters 2014,2014-08-30,male,Rolf Peter,82.7,60.0,-64.0,-64.0,80.0,83.0,85.0,60.0,85.0,145.0,75,Andre
+World Masters 2014,2014-08-30,male,Andrzej Borkiewicz,68.3,55.0,-60.0,62.0,-63.0,63.0,68.0,62.0,68.0,130.0,68,Andre
+World Masters 2014,2014-08-30,male,Vitali Tarasov,76.1,-58.0,58.0,60.0,-78.0,-78.0,78.0,60.0,78.0,138.0,74,Andre
+World Masters 2014,2014-08-30,male,Wolfgang Sadowski,94.2,-67.0,67.0,72.0,80.0,-85.0,-85.0,72.0,80.0,152.0,77,Andre
+World Masters 2014,2014-08-30,male,Dieter Untiedt,76.0,60.0,62.0,-64.0,70.0,-75.0,75.0,62.0,75.0,137.0,70,Andre
+World Masters 2014,2014-08-30,male,Doug Sinclair,75.3,50.0,55.0,-60.0,75.0,80.0,-85.0,55.0,80.0,135.0,71,Andre
+World Masters 2014,2014-08-30,male,Ronald Herfort,89.7,-62.0,62.0,65.0,82.0,-85.0,-85.0,65.0,82.0,147.0,65,Andre
+World Masters 2014,2014-08-30,male,Marcel Perron,75.8,60.0,-63.0,-63.0,-75.0,75.0,-80.0,60.0,75.0,135.0,80,Andre
+World Masters 2014,2014-08-30,male,Isao Ikeda,55.5,50.0,-53.0,-53.0,60.0,-65.0,-65.0,50.0,60.0,110.0,71,Andre
+World Masters 2014,2014-08-30,male,Hidetoshi Kawasaki,61.3,45.0,46.0,50.0,65.0,66.0,68.0,50.0,68.0,118.0,70,Andre
+World Masters 2014,2014-08-30,male,Josef Graf,93.5,62.0,64.0,-66.0,84.0,-87.0,-87.0,64.0,84.0,148.0,67,Andre
+World Masters 2014,2014-08-30,male,Bo Dokkedal,68.7,55.0,-58.0,-58.0,68.0,-71.0,71.0,55.0,71.0,126.0,65,VK 49
+World Masters 2014,2014-08-30,male,Pekka Salo,87.9,60.0,63.0,65.0,73.0,75.0,77.0,65.0,77.0,142.0,73,Andre
+World Masters 2014,2014-08-30,male,Walter Richard,76.3,-60.0,60.0,-64.0,-72.0,72.0,-75.0,60.0,72.0,132.0,70,Andre
+World Masters 2014,2014-08-30,male,Francois Ortiz,97.8,62.0,-66.0,66.0,82.0,-87.0,-87.0,66.0,82.0,148.0,75,Andre
+World Masters 2014,2014-08-30,male,Friedrich Steiner,82.1,50.0,55.0,57.0,75.0,80.0,-83.0,57.0,80.0,137.0,75,Andre
+World Masters 2014,2014-08-30,male,Kinya Konno,74.5,50.0,60.0,-65.0,65.0,-70.0,70.0,60.0,70.0,130.0,65,Andre
+World Masters 2014,2014-08-30,male,Alois Fasolin,75.3,50.0,53.0,-55.0,70.0,75.0,-81.0,53.0,75.0,128.0,75,Andre
+World Masters 2014,2014-08-30,male,Erik Lennett,72.6,50.0,55.0,-60.0,65.0,70.0,-75.0,55.0,70.0,125.0,64,Ringsted IF
+World Masters 2014,2014-08-30,male,Francois Vicente,55.8,48.0,51.0,-55.0,45.0,50.0,54.0,51.0,54.0,105.0,63,Andre
+World Masters 2014,2014-08-30,male,Erich Figge,104.8,61.0,-64.0,64.0,78.0,-82.0,82.0,64.0,82.0,146.0,70,Andre
+World Masters 2014,2014-08-30,male,Valeriy Terechko,121.3,-65.0,-65.0,65.0,-87.0,87.0,-0.0,65.0,87.0,152.0,64,Andre
+World Masters 2014,2014-08-30,male,Peter Kirchenbauer,80.4,55.0,-60.0,-60.0,70.0,75.0,-78.0,55.0,75.0,130.0,66,Andre
+World Masters 2014,2014-08-30,male,Horst Jooss,92.0,62.0,65.0,67.0,67.0,-71.0,71.0,67.0,71.0,138.0,74,Andre
+World Masters 2014,2014-08-30,male,Friedrich Faber,67.8,52.0,-55.0,55.0,-62.0,62.0,-65.0,55.0,62.0,117.0,74,Andre
+World Masters 2014,2014-08-30,male,Ole K. Bjerkholt,114.5,60.0,65.0,68.0,-80.0,80.0,-95.0,68.0,80.0,148.0,70,Andre
+World Masters 2014,2014-08-30,male,Wilhelm Quast,78.3,55.0,58.0,-60.0,65.0,68.0,-70.0,58.0,68.0,126.0,71,Andre
+World Masters 2014,2014-08-30,male,Juhani Oikarinen,68.0,45.0,47.0,49.0,64.0,-67.0,67.0,49.0,67.0,116.0,75,Andre
+World Masters 2014,2014-08-30,male,Siegried Rosengart,77.2,50.0,-54.0,54.0,63.0,-68.0,70.0,54.0,70.0,124.0,70,Andre
+World Masters 2014,2014-08-30,male,Krzysztof Korniowski,61.6,38.0,43.0,46.0,55.0,60.0,62.0,46.0,62.0,108.0,64,Andre
+World Masters 2014,2014-08-30,male,Teddy Kaplan,61.6,42.0,-45.0,45.0,60.0,63.0,-0.0,45.0,63.0,108.0,79,Andre
+World Masters 2014,2014-08-30,male,Heinz-Fredrich Kuhn,94.1,56.0,59.0,61.0,68.0,72.0,74.0,61.0,74.0,135.0,77,Andre
+World Masters 2014,2014-08-30,male,Erich Nalbach,87.3,-57.0,57.0,-60.0,73.0,-77.0,-77.0,57.0,73.0,130.0,74,Andre
+World Masters 2014,2014-08-30,male,Albinas-Vytautas Nauseda,54.4,-42.0,-42.0,42.0,52.0,-54.0,55.0,42.0,55.0,97.0,77,Andre
+World Masters 2014,2014-08-30,male,Akihiko Takeshita,71.8,53.0,-56.0,56.0,56.0,58.0,60.0,56.0,60.0,116.0,71,Andre
+World Masters 2014,2014-08-30,male,Preben Bejlegård Petersen,90.0,55.0,-60.0,-60.0,70.0,75.0,-80.0,55.0,75.0,130.0,74,Ringsted IF
+World Masters 2014,2014-08-30,male,Hideo Yamauchi,54.7,40.0,45.0,-51.0,40.0,51.0,-65.0,45.0,51.0,96.0,70,Andre
+World Masters 2014,2014-08-30,male,Lars Håkansson,92.9,53.0,-58.0,-58.0,74.0,78.0,-81.0,53.0,78.0,131.0,69,Andre
+World Masters 2014,2014-08-30,male,Kroum Veltchev,68.5,43.0,46.0,-47.0,-65.0,-65.0,65.0,46.0,65.0,111.0,79,Andre
+World Masters 2014,2014-08-30,male,Shuhei Iwasaki,61.3,38.0,43.0,-45.0,50.0,55.0,60.0,43.0,60.0,103.0,73,Andre
+World Masters 2014,2014-08-30,male,Andrzej Skrypij,61.7,45.0,-48.0,48.0,-55.0,55.0,-58.0,48.0,55.0,103.0,64,Andre
+World Masters 2014,2014-08-30,male,Bill Waugh,83.0,50.0,-53.0,53.0,-65.0,65.0,69.0,53.0,69.0,122.0,75,Andre
+World Masters 2014,2014-08-30,male,Takeshi Sekino,54.8,40.0,43.0,-45.0,50.0,-53.0,-55.0,43.0,50.0,93.0,74,Andre
+World Masters 2014,2014-08-30,male,Rene Hansen,90.9,-61.0,61.0,-62.0,-64.0,-64.0,64.0,61.0,64.0,125.0,70,AK Viking
+World Masters 2014,2014-08-30,male,Jim Ferguson,115.1,55.0,-58.0,58.0,70.0,75.0,-80.0,58.0,75.0,133.0,75,Andre
+World Masters 2014,2014-08-30,male,Russell Williams,82.5,53.0,-56.0,-56.0,63.0,-65.0,-65.0,53.0,63.0,116.0,73,Andre
+World Masters 2014,2014-08-30,male,Horst Nitschke,59.7,38.0,41.0,43.0,47.0,49.0,51.0,43.0,51.0,94.0,76,Andre
+World Masters 2014,2014-08-30,male,Antonin Kratky,111.15,55.0,-60.0,-60.0,-70.0,-70.0,70.0,55.0,70.0,125.0,68,Andre
+World Masters 2014,2014-08-30,male,Hiroshi Koga,70.7,42.0,47.0,-50.0,48.0,53.0,55.0,47.0,55.0,102.0,77,Andre
+World Masters 2014,2014-08-30,male,Karl-Heinz Fechter,49.4,-32.0,32.0,-34.0,43.0,45.0,-47.0,32.0,45.0,77.0,70,Andre
+World Masters 2014,2014-08-30,male,Yvan Larcy,67.8,-40.0,40.0,-45.0,53.0,56.0,-58.0,40.0,56.0,96.0,71,Andre
+World Masters 2014,2014-08-30,male,Ray Hübschmann,94.1,42.0,46.0,48.0,60.0,64.0,-70.0,48.0,64.0,112.0,69,Andre
+World Masters 2014,2014-08-30,male,Howard Cohen,66.1,-40.0,40.0,-42.0,50.0,52.0,-54.0,40.0,52.0,92.0,81,Andre
+World Masters 2014,2014-08-30,male,John McNiven,56.1,33.0,35.0,37.0,42.0,-45.0,45.0,37.0,45.0,82.0,78,Andre
+World Masters 2014,2014-08-30,male,Feliks Binkowski,67.7,-42.0,-43.0,43.0,-50.0,-50.0,50.0,43.0,50.0,93.0,77,Andre
+World Masters 2014,2014-08-30,male,Roald Bjerkholt,84.3,45.0,-48.0,48.0,-55.0,55.0,56.0,48.0,56.0,104.0,74,Andre
+World Masters 2014,2014-08-30,male,Yasumasa Omori,87.7,45.0,-48.0,-50.0,-60.0,60.0,-63.0,45.0,60.0,105.0,74,Andre
+World Masters 2014,2014-08-30,male,Yevgen Tamchi,58.7,-32.0,32.0,34.0,45.0,-49.0,49.0,34.0,49.0,83.0,79,Andre
+World Masters 2014,2014-08-30,male,Billy Caball,66.9,36.0,38.0,-40.0,46.0,50.0,52.0,38.0,52.0,90.0,72,Andre
+World Masters 2014,2014-08-30,male,Tsutomu Kobayashi,68.1,40.0,-42.0,-42.0,-50.0,-50.0,51.0,40.0,51.0,91.0,82,Andre
+World Masters 2014,2014-08-30,male,Yuriy Busygin,52.4,32.0,-35.0,35.0,35.0,-40.0,40.0,35.0,40.0,75.0,80,Andre
+World Masters 2014,2014-08-30,male,Vaclav Popilka,69.3,37.0,-41.0,42.0,42.0,47.0,-50.0,42.0,47.0,89.0,85,Andre
+World Masters 2014,2014-08-30,male,Erling Hansen,75.6,40.0,-42.0,-42.0,50.0,53.0,-54.0,40.0,53.0,93.0,75,VK Esbern Snare
+World Masters 2014,2014-08-30,male,Jaques Bretagne,58.0,32.0,34.0,-35.0,-43.0,43.0,-46.0,34.0,43.0,77.0,85,Andre
+World Masters 2014,2014-08-30,male,Rolf Skogström,83.7,40.0,-45.0,-45.0,50.0,-55.0,55.0,40.0,55.0,95.0,78,Andre
+World Masters 2014,2014-08-30,male,Vasiliy Zubov,61.3,30.0,-33.0,-33.0,45.0,48.0,-51.0,30.0,48.0,78.0,83,Andre
+World Masters 2014,2014-08-30,male,Lev Nikiforov,149.6,-52.0,52.0,-0.0,-56.0,56.0,-0.0,52.0,56.0,108.0,77,Andre
+World Masters 2014,2014-08-30,male,Eric Dolman,67.4,35.0,-40.0,-40.0,45.0,-50.0,-52.0,35.0,45.0,80.0,79,Andre
+World Masters 2014,2014-08-30,male,Joachim Mittmann,105.5,-43.0,43.0,-45.0,53.0,-55.0,-55.0,43.0,53.0,96.0,78,Andre
+World Masters 2014,2014-08-30,male,Ben Nowotny,55.9,30.0,-33.0,-33.0,37.0,-39.0,-39.0,30.0,37.0,67.0,75,Andre
+World Masters 2014,2014-08-30,male,Soshichi Shibasaka,66.9,-35.0,35.0,-38.0,38.0,-40.0,40.0,35.0,40.0,75.0,79,Andre
+World Masters 2014,2014-08-30,male,Yrjö Haatanen,54.9,-28.0,28.0,-30.0,35.0,-40.0,-40.0,28.0,35.0,63.0,81,Andre
+World Masters 2014,2014-08-30,male,Horst Johann,92.1,32.0,34.0,-36.0,43.0,47.0,50.0,34.0,50.0,84.0,81,Andre
+World Masters 2014,2014-08-30,male,Donald Walker,95.7,32.0,34.0,-35.0,45.0,48.0,50.0,34.0,50.0,84.0,82,Andre
+World Masters 2014,2014-08-30,male,Kurt Rosenberger,92.1,32.0,34.0,36.0,42.0,-44.0,-46.0,36.0,42.0,78.0,86,Andre
+World Masters 2014,2014-08-30,male,Heinz Rolf Schulz,82.7,30.0,33.0,-35.0,33.0,-37.0,37.0,33.0,37.0,70.0,82,Andre
+World Masters 2014,2014-08-30,male,Eduard Zhyhalka,65.0,30.0,-35.0,35.0,-40.0,-0.0,-0.0,35.0,0.0,0.0,80,Andre
+World Masters 2014,2014-08-30,male,Jan Borkowski,76.7,50.0,-55.0,-55.0,-70.0,-70.0,-70.0,50.0,0.0,0.0,78,Andre
+World Masters 2014,2014-08-30,male,Peter Vintersborg,89.0,60.0,-65.0,-65.0,0.0,-0.0,-0.0,60.0,0.0,0.0,73,HG Vægtløftning/Styrkeløft
+World Masters 2014,2014-08-30,male,Anton Magdolen,99.8,-90.0,-90.0,-90.0,0.0,-0.0,-0.0,0.0,0.0,0.0,67,Andre
+World Masters 2014,2014-08-30,male,Paul Lynas,61.2,-55.0,-55.0,-55.0,0.0,-0.0,-0.0,0.0,0.0,0.0,55,Andre
+World Masters 2014,2014-08-30,male,Ludwig Vogl,103.4,-65.0,-65.0,-65.0,0.0,-0.0,-0.0,0.0,0.0,0.0,60,Andre
+World Masters 2014,2014-08-30,male,Kalervo Nuutinen,55.9,50.0,52.0,53.0,-62.0,-62.0,-62.0,53.0,0.0,0.0,57,Andre
+World Masters 2014,2014-08-30,male,Urpo Korpelainen,61.3,64.0,67.0,-68.0,-78.0,-78.0,-78.0,67.0,0.0,0.0,60,Andre
+World Masters 2014,2014-08-30,male,Eric Battaglia,103.0,-88.0,-88.0,-91.0,0.0,-0.0,-0.0,0.0,0.0,0.0,52,Andre
+World Masters 2014,2014-08-30,male,Boris Didenko,76.2,57.0,-62.0,-62.0,-77.0,-77.0,-77.0,57.0,0.0,0.0,73,Andre
+World Masters 2014,2014-08-30,male,Kazimierz Forys,92.4,-80.0,-82.0,-84.0,0.0,-0.0,-0.0,0.0,0.0,0.0,69,Andre
+World Masters 2014,2014-08-30,male,Kaveh Riyahi Malayeri,104.0,-117.0,-117.0,-117.0,0.0,-0.0,-0.0,0.0,0.0,0.0,39,Andre
+World Masters 2014,2014-08-30,male,Ron Marco Nicol,76.9,-82.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,36,Andre
+World Masters 2014,2014-08-30,male,Nickholas Hall,76.7,-80.0,-80.0,-80.0,0.0,-0.0,-0.0,0.0,0.0,0.0,50,Andre
+World Masters 2014,2014-08-30,male,Stephane Le Viennesse,68.7,93.0,-97.0,-97.0,-114.0,-114.0,-114.0,93.0,0.0,0.0,39,Andre
+World Masters 2014,2014-08-30,male,Derek Stewart,59.2,-26.0,26.0,27.0,0.0,-0.0,-0.0,27.0,0.0,0.0,82,Andre
+World Masters 2014,2014-08-30,male,Hioshi Iwata,68.3,-70.0,-70.0,-70.0,0.0,-0.0,-0.0,0.0,0.0,0.0,61,Andre
+World Masters 2014,2014-08-30,male,Hidetoshi Kubota,68.4,95.0,-100.0,-100.0,-115.0,-115.0,-115.0,95.0,0.0,0.0,39,Andre
+World Masters 2014,2014-08-30,male,Aage Sletsjø,100.2,-50.0,-50.0,-50.0,0.0,-0.0,-0.0,0.0,0.0,0.0,76,Andre
+World Masters 2014,2014-08-30,male,Kare Sagmyr,68.4,-50.0,-50.0,-50.0,0.0,-0.0,-0.0,0.0,0.0,0.0,69,Andre
+World Masters 2014,2014-08-30,male,Tarha Maarouf,82.8,100.0,-105.0,-105.0,0.0,-0.0,-0.0,100.0,0.0,0.0,39,Andre
+World Masters 2014,2014-08-30,male,Chow Seng Ng,69.5,-51.0,-51.0,-51.0,0.0,-0.0,-0.0,0.0,0.0,0.0,78,Andre
+World Masters 2014,2014-08-30,male,Nikolay Kudlay,75.7,-60.0,-60.0,-60.0,0.0,-0.0,-0.0,0.0,0.0,0.0,69,Andre
+World Masters 2014,2014-08-30,male,Bengt Almgren,95.4,60.0,-65.0,-65.0,-75.0,-76.0,-76.0,60.0,0.0,0.0,74,Andre
+World Masters 2014,2014-08-30,male,Rudolf Kotlikov,55.3,-35.0,35.0,-40.0,-45.0,-45.0,-45.0,35.0,0.0,0.0,80,Andre
+World Masters 2014,2014-08-30,male,Tom Witherspoon,84.2,-49.0,-49.0,-49.0,0.0,-0.0,-0.0,0.0,0.0,0.0,65,Andre
+World Masters 2014,2014-08-30,male,Wajih El Bouni,61.7,75.0,80.0,83.0,-90.0,-90.0,-90.0,83.0,0.0,0.0,45,Andre
+World Masters 2014,2014-08-30,female,Annika Berntsson,68.4,75.0,-80.0,-80.0,90.0,93.0,98.0,75.0,98.0,173.0,37,Andre
+World Masters 2014,2014-08-30,female,Meshelle Mifsud,72.2,78.0,-82.0,82.0,-91.0,-96.0,96.0,82.0,96.0,178.0,41,Andre
+World Masters 2014,2014-08-30,female,Tina Scheuer,91.4,72.0,78.0,84.0,90.0,98.0,106.0,84.0,106.0,190.0,34,Andre
+World Masters 2014,2014-08-30,female,Brittany Riesenberg,61.7,69.0,-72.0,-72.0,82.0,85.0,87.0,69.0,87.0,156.0,35,Andre
+World Masters 2014,2014-08-30,female,Sarah Troelsen Krarup,59.8,65.0,-67.0,67.0,-80.0,80.0,84.0,67.0,84.0,151.0,35,IK 99
+World Masters 2014,2014-08-30,female,Josefa Caicedo,62.2,63.0,-67.0,-67.0,85.0,87.0,90.0,63.0,90.0,153.0,41,Andre
+World Masters 2014,2014-08-30,female,Nina Magomedova,55.1,63.0,-67.0,-67.0,78.0,-83.0,-83.0,63.0,78.0,141.0,44,Andre
+World Masters 2014,2014-08-30,female,Wendy Spies,52.4,62.0,-66.0,-66.0,-74.0,74.0,-76.0,62.0,74.0,136.0,39,Andre
+World Masters 2014,2014-08-30,female,Melissa Knourek,57.5,58.0,62.0,65.0,74.0,78.0,-81.0,65.0,78.0,143.0,36,Andre
+World Masters 2014,2014-08-30,female,Mette Brynjolf Jepsen,61.0,62.0,66.0,-68.0,77.0,81.0,-83.0,66.0,81.0,147.0,44,Bagsværd VK
+World Masters 2014,2014-08-30,female,Leeanna Lim,67.7,-65.0,-65.0,65.0,83.0,87.0,91.0,65.0,91.0,156.0,37,Andre
+World Masters 2014,2014-08-30,female,Marisol Esquilin,61.3,65.0,-68.0,-68.0,-81.0,81.0,-85.0,65.0,81.0,146.0,41,Andre
+World Masters 2014,2014-08-30,female,Cendrine Gamondes,55.7,55.0,60.0,63.0,68.0,72.0,-76.0,63.0,72.0,135.0,37,Andre
+World Masters 2014,2014-08-30,female,Andrea Seward,57.1,57.0,60.0,-62.0,-71.0,72.0,76.0,60.0,76.0,136.0,41,Andre
+World Masters 2014,2014-08-30,female,Maria Takacs,97.1,70.0,75.0,79.0,90.0,96.0,-100.0,79.0,96.0,175.0,48,Andre
+World Masters 2014,2014-08-30,female,Anna Martin,74.7,64.0,68.0,72.0,78.0,85.0,-90.0,72.0,85.0,157.0,34,Andre
+World Masters 2014,2014-08-30,female,Susanna Samuelsson,79.8,67.0,70.0,71.0,85.0,88.0,90.0,71.0,90.0,161.0,41,Andre
+World Masters 2014,2014-08-30,female,Tracy MacEachern,60.7,-64.0,-64.0,64.0,74.0,-78.0,-78.0,64.0,74.0,138.0,49,Andre
+World Masters 2014,2014-08-30,female,Nataliia Vyshnytska,53.2,50.0,53.0,55.0,70.0,-73.0,-74.0,55.0,70.0,125.0,37,Andre
+World Masters 2014,2014-08-30,female,Eija Mustasaari,61.5,-57.0,57.0,60.0,70.0,75.0,-78.0,60.0,75.0,135.0,36,Andre
+World Masters 2014,2014-08-30,female,Marjaana Vähäsantanen,57.9,58.0,61.0,-63.0,-67.0,67.0,-70.0,61.0,67.0,128.0,38,Andre
+World Masters 2014,2014-08-30,female,Veronica Carpenter G.,47.7,50.0,-53.0,-53.0,-60.0,60.0,-63.0,50.0,60.0,110.0,49,Andre
+World Masters 2014,2014-08-30,female,Samuela Oliva,43.4,-42.0,42.0,-45.0,53.0,57.0,58.0,42.0,58.0,100.0,37,Andre
+World Masters 2014,2014-08-30,female,Diana Loy,61.9,47.0,54.0,57.0,73.0,-78.0,-83.0,57.0,73.0,130.0,48,Andre
+World Masters 2014,2014-08-30,female,Claudine Yu Hing,52.5,-50.0,50.0,-55.0,-60.0,60.0,65.0,50.0,65.0,115.0,42,Andre
+World Masters 2014,2014-08-30,female,Jenny Palmqvist,69.1,-57.0,57.0,60.0,70.0,74.0,77.0,60.0,77.0,137.0,37,Andre
+World Masters 2014,2014-08-30,female,Vika De Georgi,57.1,55.0,56.0,-60.0,65.0,-72.0,-76.0,56.0,65.0,121.0,40,Andre
+World Masters 2014,2014-08-30,female,Birgitte Bundgaard,54.6,50.0,-53.0,53.0,60.0,-63.0,63.0,53.0,63.0,116.0,48,Ålholm IF
+World Masters 2014,2014-08-30,female,Annett Damme,63.7,52.0,54.0,56.0,68.0,71.0,-73.0,56.0,71.0,127.0,47,Andre
+World Masters 2014,2014-08-30,female,Maria Vitell,62.2,-60.0,-60.0,60.0,65.0,-69.0,-69.0,60.0,65.0,125.0,40,Andre
+World Masters 2014,2014-08-30,female,Ita Pantilat,55.6,48.0,-50.0,50.0,63.0,-66.0,66.0,50.0,66.0,116.0,62,Andre
+World Masters 2014,2014-08-30,female,Susana Mariela Perrone,74.5,58.0,62.0,-64.0,73.0,-78.0,-78.0,62.0,73.0,135.0,50,Andre
+World Masters 2014,2014-08-30,female,Manon Croteau,52.6,45.0,49.0,-51.0,60.0,-65.0,-65.0,49.0,60.0,109.0,49,Andre
+World Masters 2014,2014-08-30,female,Manuela Ferrari,74.7,58.0,61.0,63.0,68.0,71.0,-74.0,63.0,71.0,134.0,38,Andre
+World Masters 2014,2014-08-30,female,Ulrike Zehner,47.3,42.0,44.0,-46.0,53.0,55.0,-58.0,44.0,55.0,99.0,37,Andre
+World Masters 2014,2014-08-30,female,Elke Lohan,71.8,50.0,60.0,-64.0,70.0,-80.0,-80.0,60.0,70.0,130.0,45,Andre
+World Masters 2014,2014-08-30,female,Julie Clow,67.8,55.0,-58.0,-60.0,68.0,71.0,-73.0,55.0,71.0,126.0,39,Andre
+World Masters 2014,2014-08-30,female,Ronay Wolaver,68.9,57.0,-59.0,-60.0,-70.0,70.0,-73.0,57.0,70.0,127.0,47,Andre
+World Masters 2014,2014-08-30,female,Arin Dailey,94.4,60.0,-65.0,-65.0,-83.0,85.0,-91.0,60.0,85.0,145.0,37,Andre
+World Masters 2014,2014-08-30,female,Shellen Thomas,104.9,60.0,-64.0,-65.0,83.0,-88.0,88.0,60.0,88.0,148.0,44,Andre
+World Masters 2014,2014-08-30,female,Diane Suzanne Trebillcock,61.6,48.0,50.0,52.0,58.0,61.0,65.0,52.0,65.0,117.0,55,Andre
+World Masters 2014,2014-08-30,female,Denise Offermann,69.0,-53.0,54.0,-57.0,67.0,70.0,-73.0,54.0,70.0,124.0,49,Andre
+World Masters 2014,2014-08-30,female,Alessia Milesi,69.0,57.0,-60.0,-60.0,-65.0,65.0,-68.0,57.0,65.0,122.0,44,Andre
+World Masters 2014,2014-08-30,female,Maya Schrøder,66.2,48.0,51.0,53.0,63.0,66.0,-68.0,53.0,66.0,119.0,43,Ringsted IF
+World Masters 2014,2014-08-30,female,Sayuri Iwanaga,55.8,45.0,-48.0,-48.0,57.0,-61.0,61.0,45.0,61.0,106.0,51,Andre
+World Masters 2014,2014-08-30,female,Jennifer Banning,56.6,44.0,47.0,-50.0,57.0,60.0,-63.0,47.0,60.0,107.0,47,Andre
+World Masters 2014,2014-08-30,female,Line Søfteland,56.8,42.0,-45.0,46.0,56.0,61.0,-67.0,46.0,61.0,107.0,43,Andre
+World Masters 2014,2014-08-30,female,Ann Beatrice Høien,67.5,50.0,54.0,56.0,62.0,-67.0,-69.0,56.0,62.0,118.0,45,Andre
+World Masters 2014,2014-08-30,female,Sabina Eschemann,67.9,48.0,50.0,-52.0,65.0,-68.0,68.0,50.0,68.0,118.0,50,Andre
+World Masters 2014,2014-08-30,female,Beverly Pattison,51.4,34.0,37.0,40.0,52.0,55.0,58.0,40.0,58.0,98.0,51,Andre
+World Masters 2014,2014-08-30,female,Heide Schubert,61.8,45.0,47.0,49.0,57.0,60.0,62.0,49.0,62.0,111.0,47,Andre
+World Masters 2014,2014-08-30,female,Pirjo Palosaari,68.3,48.0,50.0,52.0,62.0,65.0,-68.0,52.0,65.0,117.0,44,Andre
+World Masters 2014,2014-08-30,female,Oyunchimeg Tserendorj,100.6,53.0,55.0,-58.0,77.0,82.0,-84.0,55.0,82.0,137.0,52,Andre
+World Masters 2014,2014-08-30,female,Gwen Chamberlin,73.6,58.0,-61.0,-61.0,-61.0,61.0,63.0,58.0,63.0,121.0,51,Andre
+World Masters 2014,2014-08-30,female,Marga Jørgensen,52.8,40.0,43.0,-45.0,50.0,53.0,55.0,43.0,55.0,98.0,59,Ringsted IF
+World Masters 2014,2014-08-30,female,Emanuela Alberti,56.1,35.0,40.0,-43.0,55.0,60.0,-67.0,40.0,60.0,100.0,42,Andre
+World Masters 2014,2014-08-30,female,Monika Pipke,47.5,37.0,39.0,-40.0,47.0,49.0,-50.0,39.0,49.0,88.0,53,Andre
+World Masters 2014,2014-08-30,female,Anastasia Aktypi,106.0,58.0,63.0,-66.0,70.0,-75.0,-75.0,63.0,70.0,133.0,46,Andre
+World Masters 2014,2014-08-30,female,Margaret Dariotis,66.4,40.0,43.0,45.0,60.0,63.0,-70.0,45.0,63.0,108.0,53,Andre
+World Masters 2014,2014-08-30,female,Laura Sims,97.0,53.0,-58.0,-60.0,68.0,72.0,-75.0,53.0,72.0,125.0,46,Andre
+World Masters 2014,2014-08-30,female,Yulia Beller Kostogorova,48.3,36.0,-38.0,38.0,46.0,-48.0,-48.0,38.0,46.0,84.0,38,Andre
+World Masters 2014,2014-08-30,female,Anne-Marie Grimal,73.5,40.0,44.0,-48.0,60.0,64.0,-68.0,44.0,64.0,108.0,47,Andre
+World Masters 2014,2014-08-30,female,Nefi Charalambous Darden,69.8,45.0,48.0,-51.0,57.0,-60.0,-63.0,48.0,57.0,105.0,36,Andre
+World Masters 2014,2014-08-30,female,Lina Petrell,62.5,42.0,45.0,-47.0,53.0,-59.0,-60.0,45.0,53.0,98.0,40,Andre
+World Masters 2014,2014-08-30,female,Pouline Gringer,73.3,43.0,-46.0,46.0,55.0,59.0,61.0,46.0,61.0,107.0,43,Ringsted IF
+World Masters 2014,2014-08-30,female,Amy Glockner,74.0,47.0,-52.0,-52.0,60.0,-65.0,-65.0,47.0,60.0,107.0,39,Andre
+World Masters 2014,2014-08-30,female,Grace Morrison,71.7,40.0,42.0,44.0,57.0,60.0,-63.0,44.0,60.0,104.0,60,Andre
+World Masters 2014,2014-08-30,female,Ramona Wolther,105.1,45.0,47.0,50.0,62.0,65.0,70.0,50.0,70.0,120.0,35,VK Herkules
+World Masters 2014,2014-08-30,female,Henriette Davidsen,74.6,40.0,44.0,47.0,57.0,-60.0,-60.0,47.0,57.0,104.0,46,Bagsværd VK
+World Masters 2014,2014-08-30,female,Friederike Pfeiffer,68.0,42.0,44.0,-46.0,54.0,-57.0,-0.0,44.0,54.0,98.0,62,Andre
+World Masters 2014,2014-08-30,female,Alea Fairchild,70.0,-39.0,-40.0,40.0,-56.0,56.0,59.0,40.0,59.0,99.0,50,Andre
+World Masters 2014,2014-08-30,female,Amanda Obel Rosendahl,61.7,32.0,34.0,36.0,50.0,56.0,-58.0,36.0,56.0,92.0,52,AK Viking
+World Masters 2014,2014-08-30,female,Suzanne Cox,61.1,38.0,40.0,-42.0,48.0,-50.0,51.0,40.0,51.0,91.0,53,Andre
+World Masters 2014,2014-08-30,female,Ulrike Lackus,63.2,38.0,40.0,42.0,45.0,-48.0,50.0,42.0,50.0,92.0,56,Andre
+World Masters 2014,2014-08-30,female,Magdalini Tsitsoula,68.2,40.0,42.0,-43.0,52.0,-54.0,54.0,42.0,54.0,96.0,62,Andre
+World Masters 2014,2014-08-30,female,Ellen Willis,59.1,36.0,39.0,-42.0,-49.0,49.0,-52.0,39.0,49.0,88.0,48,Andre
+World Masters 2014,2014-08-30,female,Mary Hyder,74.3,35.0,39.0,42.0,46.0,49.0,51.0,42.0,51.0,93.0,54,Andre
+World Masters 2014,2014-08-30,female,Dorthe Salin Lauridsen,106.2,41.0,45.0,47.0,-54.0,54.0,58.0,47.0,58.0,105.0,44,IK 99
+World Masters 2014,2014-08-30,female,Lucinda Moore-Fox,68.2,35.0,37.0,-38.0,47.0,50.0,-52.0,37.0,50.0,87.0,57,Andre
+World Masters 2014,2014-08-30,female,Leandra Miscamble,67.9,31.0,33.0,-35.0,48.0,50.0,-52.0,33.0,50.0,83.0,58,Andre
+World Masters 2014,2014-08-30,female,Barbara Hermann,73.3,35.0,37.0,38.0,46.0,48.0,-51.0,38.0,48.0,86.0,59,Andre
+World Masters 2014,2014-08-30,female,Lene Dorit Larsen,62.2,30.0,32.0,-34.0,40.0,43.0,46.0,32.0,46.0,78.0,59,Ringsted IF
+World Masters 2014,2014-08-30,female,Vera Dolzhenkova,63.8,32.0,34.0,-36.0,42.0,45.0,-50.0,34.0,45.0,79.0,65,Andre
+World Masters 2014,2014-08-30,female,Marjo Rönkkö,74.7,33.0,35.0,-36.0,50.0,-55.0,-55.0,35.0,50.0,85.0,44,Andre
+World Masters 2014,2014-08-30,female,Terttu Huuskonen,54.9,28.0,29.0,30.0,38.0,40.0,-42.0,30.0,40.0,70.0,69,Andre
+World Masters 2014,2014-08-30,female,Julie Davis,51.9,-26.0,26.0,-27.0,39.0,40.0,-41.0,26.0,40.0,66.0,62,Andre
+World Masters 2014,2014-08-30,female,Maija Sankamo,52.1,26.0,28.0,-29.0,34.0,37.0,38.0,28.0,38.0,66.0,58,Andre
+World Masters 2014,2014-08-30,female,Judy Quinn,71.5,32.0,34.0,35.0,41.0,43.0,-44.0,35.0,43.0,78.0,66,Andre
+World Masters 2014,2014-08-30,female,Claire Cameron,90.0,35.0,36.0,37.0,46.0,48.0,-50.0,37.0,48.0,85.0,55,Andre
+World Masters 2014,2014-08-30,female,Trisha Forbes,68.7,31.0,33.0,-35.0,41.0,-45.0,-45.0,33.0,41.0,74.0,52,Andre
+World Masters 2014,2014-08-30,female,Lesley Moyle,59.7,26.0,-27.0,27.0,38.0,40.0,-42.0,27.0,40.0,67.0,68,Andre
+World Masters 2014,2014-08-30,female,Gwendolyn Leick,52.1,24.0,25.0,-26.0,32.0,34.0,-36.0,25.0,34.0,59.0,63,Andre
+World Masters 2014,2014-08-30,female,Nataliya Zubehina,93.0,-35.0,-35.0,35.0,-44.0,44.0,-50.0,35.0,44.0,79.0,63,Andre
+World Masters 2014,2014-08-30,female,Dagmar McSwain,55.3,25.0,-27.0,-27.0,32.0,34.0,-36.0,25.0,34.0,59.0,70,Andre
+World Masters 2014,2014-08-30,female,Lynn Dolman,67.4,25.0,-27.0,27.0,32.0,33.0,-34.0,27.0,33.0,60.0,66,Andre
+World Masters 2014,2014-08-30,female,Colleen Duplock,56.9,24.0,25.0,-26.0,-34.0,-36.0,-37.0,25.0,0.0,0.0,60,Andre
+World Masters 2014,2014-08-30,female,Aimee Behrens,66.0,-46.0,-46.0,-46.0,0.0,-0.0,-0.0,0.0,0.0,0.0,51,Andre
+World Masters 2014,2014-08-30,female,Margaret Franklin,47.2,-32.0,32.0,-34.0,-40.0,-40.0,-40.0,32.0,0.0,0.0,54,Andre
+World Masters 2014,2014-08-30,female,Kecia Aldridge,52.0,44.0,-47.0,-47.0,-55.0,-55.0,-55.0,44.0,0.0,0.0,42,Andre
+World Masters 2014,2014-08-30,female,Joanne McManus,52.0,-51.0,-51.0,-51.0,0.0,-0.0,-0.0,0.0,0.0,0.0,48,Andre

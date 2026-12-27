@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2024-06-06,female - Ungdom Kvinner,Arwen Olea D. Ravneng,64,20,23,-25,26,28,30,23,30,53
-T&IL National Seriestevne,2024-06-06,male - Ungdom Menn,Darian D. Amundsen,49,12,14,16,21,23,25,16,25,41
-T&IL National Seriestevne,2024-06-06,female - Ungdom Kvinner,Luna Wangberg Møgster,55,15,17,20,22,25,-27,20,25,45
-T&IL National Seriestevne,2024-06-06,male - Senior Menn,Steinar A. Aas,999,82,86,90,-118,-118,120,90,120,210
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2024-06-06,female - Ungdom Kvinner 64kg,Arwen Olea D. Ravneng,0,20,23,-25,26,28,30,23,30,53,0,T&IL National,Ungdom Kvinner,Kulås Alarmplass
+T&IL National Seriestevne,2024-06-06,female - Ungdom Kvinner 55kg,Luna Wangberg Møgster,0,15,17,20,22,25,-27,20,25,45,0,T&IL National,Ungdom Kvinner,Kulås Alarmplass
+T&IL National Seriestevne,2024-06-06,male - Senior Menn +109kg,Steinar A. Aas,0,82,86,90,-118,-118,120,90,120,210,0,T&IL National,Senior Menn,Kulås Alarmplass
+T&IL National Seriestevne,2024-06-06,male - Ungdom Menn 49kg,Darian D. Amundsen,0,12,14,16,21,23,25,16,25,41,0,T&IL National,Ungdom Menn,Kulås Alarmplass

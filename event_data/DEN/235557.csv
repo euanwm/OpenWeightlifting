@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM VETERAN,2003-03-22,male,Sonny Hartmann,71.0,95.0,0.0,0.0,125.0,0.0,0.0,95.0,125.0,220.0,34,AK Odin
+JM VETERAN,2003-03-22,male,Claus Mikkelsen,89.0,105.0,0.0,0.0,125.0,0.0,0.0,105.0,125.0,230.0,35,VK Herkules
+JM VETERAN,2003-03-22,male,Preben Krebs,96.0,97.5,0.0,0.0,132.5,0.0,0.0,97.5,132.5,230.0,52,AK Jyden
+JM VETERAN,2003-03-22,male,Jens Peter Larsen,97.0,105.0,0.0,0.0,117.5,0.0,0.0,105.0,117.5,222.5,37,AK Heros
+JM VETERAN,2003-03-22,male,Jabbar Yazdani,85.0,87.5,0.0,0.0,107.5,0.0,0.0,87.5,107.5,195.0,41,AK Odin
+JM VETERAN,2003-03-22,male,Allan Bruun,99.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,42,VK Herkules
+JM VETERAN,2003-03-22,male,Steen Krogh Noisen,81.0,82.5,0.0,0.0,97.5,0.0,0.0,82.5,97.5,180.0,48,AK Jyden
+JM VETERAN,2003-03-22,male,Bo Dokkedal,73.0,72.5,0.0,0.0,95.0,0.0,0.0,72.5,95.0,167.5,53,VK 49
+JM VETERAN,2003-03-22,male,Jan Hartmann,91.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,42,AK Odin
+JM VETERAN,2003-03-22,male,Flemming Hedegård,67.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,51,AK Odin
+JM VETERAN,2003-03-22,male,Preben Jensen,80.0,62.5,0.0,0.0,77.5,0.0,0.0,62.5,77.5,140.0,45,VK 49
+JM VETERAN,2003-03-22,male,Henry Myrvang,94.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,64,VK Herkules
+JM VETERAN,2003-03-22,male,Roy Kerol,68.0,52.5,0.0,0.0,55.0,0.0,0.0,52.5,55.0,107.5,72,AK Jyden
+JM VETERAN,2003-03-22,male,Reo Sindberg Pedersen,71.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,71,VK Herkules

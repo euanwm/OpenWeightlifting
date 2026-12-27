@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+INT. 5-KAMP,2001-07-13,male -62kg,Svend Pedersen,58.0,75.0,0.0,0.0,92.5,0.0,0.0,75.0,92.5,167.5,17,Ålholm IF
+INT. 5-KAMP,2001-07-13,male -62kg,Henrik Jensen,60.0,62.5,0.0,0.0,80.0,0.0,0.0,62.5,80.0,142.5,17,Ålholm IF
+INT. 5-KAMP,2001-07-13,male -69kg,Alex Engell Thomsen,69.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,18,HG Vægtløftning/Styrkeløft
+INT. 5-KAMP,2001-07-13,male -77kg,Magnus Rasmussen,72.0,80.0,0.0,0.0,90.0,0.0,0.0,80.0,90.0,170.0,16,HG Vægtløftning/Styrkeløft
+INT. 5-KAMP,2001-07-13,male -85kg,Jesper Bojsen,82.0,102.5,0.0,0.0,125.0,0.0,0.0,102.5,125.0,227.5,17,VK 49

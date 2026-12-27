@@ -1,5 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Oslo AK Seriestevne,2025-03-27,female - Senior Kvinner,Serine Pedersen,64,60,63,-65,78,80,-83,63,80,143
-Oslo AK Seriestevne,2025-03-27,female - Senior Kvinner,Frida Baade,64,62,65,-67,82,-84,-84,65,82,147
-Oslo AK Seriestevne,2025-03-27,female - Senior Kvinner,Victoria Wille Waage,81,60,63,67,-83,-83,83,67,83,150
-Oslo AK Seriestevne,2025-03-27,male - Veteran Menn over 55,Lars-Thomas Grønlien,96,70,75,-80,90,95,-100,75,95,170
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Oslo AK Seriestevne,2025-03-27,female - Senior Kvinner 64kg,Serine Pedersen,0,60,63,-65,78,80,-83,63,80,143,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2025-03-27,female - Senior Kvinner 64kg,Frida Baade,0,62,65,-67,82,-84,-84,65,82,147,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2025-03-27,female - Senior Kvinner 81kg,Victoria Wille Waage,0,60,63,67,-83,-83,83,67,83,150,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2025-03-27,male - Veteran Menn over 55 96kg,Lars-Thomas Grønlien,0,70,75,-80,90,95,-100,75,95,170,0,Oslo AK,Veteran Menn over 55,"Økern, Oslo"
+Oslo AK Seriestevne,2025-03-27,male - Veteran Menn over 50 102kg,Cornelius Wiedswang,0,45,50,55,65,68,70,55,70,125,0,Oslo AK,Veteran Menn over 50,"Økern, Oslo"
+Oslo AK Seriestevne,2025-03-27,male - Veteran Menn over 65 102kg,Pål Andersen,0,35,40,45,50,55,-60,45,55,100,0,Oslo AK,Veteran Menn over 65,"Økern, Oslo"
+Oslo AK Seriestevne,2025-03-27,male - Veteran Menn over 40 96kg,Andreas Nordmo Skauen,0,72,75,78,90,95,100,78,100,178,0,Oslo AK,Veteran Menn over 40,"Økern, Oslo"

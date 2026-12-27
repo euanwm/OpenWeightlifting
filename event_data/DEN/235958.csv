@@ -1,0 +1,98 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B-DM 2016,2016-04-16,male -56kg,Roman Kocharyan,51.8,40.0,43.0,-45.0,55.0,60.0,63.0,43.0,63.0,106.0,14,Svendborg Atlet Club
+B-DM 2016,2016-04-16,male -62kg,Kohei Sugyiama,59.1,48.0,-52.0,52.0,63.0,67.0,73.0,52.0,73.0,125.0,21,Sportshøjskolen
+B-DM 2016,2016-04-16,male -62kg,Virab Kostanyan,56.6,45.0,50.0,-53.0,60.0,65.0,68.0,50.0,68.0,118.0,16,Svendborg Atlet Club
+B-DM 2016,2016-04-16,male -69kg,Mathias Bødker Kjølsen,67.0,75.0,-80.0,80.0,95.0,103.0,-110.0,80.0,103.0,183.0,25,Løfteriet Vægtløftning
+B-DM 2016,2016-04-16,male -69kg,Viggo Bach Hillard,66.8,45.0,50.0,55.0,57.0,62.0,-67.0,55.0,62.0,117.0,18,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,male -69kg,Janus O Hansen,68.9,45.0,-50.0,-50.0,55.0,-58.0,58.0,45.0,58.0,103.0,16,Freja VF
+B-DM 2016,2016-04-16,male -77kg,Lasse Møller,77.0,95.0,100.0,-105.0,-120.0,120.0,-120.0,100.0,120.0,220.0,25,Svendborg Atlet Club
+B-DM 2016,2016-04-16,male -77kg,Henrik Vollesen Sørensen,74.6,85.0,89.0,94.0,110.0,117.0,122.0,94.0,122.0,216.0,25,Napoleon Complex Barbell Club
+B-DM 2016,2016-04-16,male -77kg,Christopher Holm Larsen,76.1,78.0,84.0,-90.0,105.0,111.0,-116.0,84.0,111.0,195.0,22,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,male -77kg,Christian Pedersen,76.0,70.0,75.0,80.0,93.0,96.0,100.0,80.0,100.0,180.0,24,AK Thor
+B-DM 2016,2016-04-16,male -77kg,Andreas Specht Skov,75.0,77.0,-82.0,-82.0,96.0,100.0,-106.0,77.0,100.0,177.0,24,AK Gotha
+B-DM 2016,2016-04-16,male -77kg,Magnus Thyssen Klintorp,74.9,-72.0,72.0,75.0,96.0,-99.0,99.0,75.0,99.0,174.0,17,AK Gotha
+B-DM 2016,2016-04-16,male -77kg,Hannibal Sterli,76.6,45.0,-50.0,50.0,-65.0,65.0,70.0,50.0,70.0,120.0,17,Freja VF
+B-DM 2016,2016-04-16,male -77kg,Ricky Mortensen,73.0,50.0,52.0,54.0,57.0,60.0,65.0,54.0,65.0,119.0,18,Freja VF
+B-DM 2016,2016-04-16,male -77kg,Christian Evald,73.1,-40.0,40.0,-45.0,50.0,-55.0,-55.0,40.0,50.0,90.0,17,Freja VF
+B-DM 2016,2016-04-16,male -77kg,Suleman Arshad,75.1,-88.0,-88.0,-88.0,103.0,108.0,113.0,0.0,113.0,0.0,25,AK Atlas
+B-DM 2016,2016-04-16,male -85kg,Anders Holm Meiltoft,83.4,110.0,-115.0,-116.0,130.0,-136.0,138.0,110.0,138.0,248.0,23,Sportshøjskolen
+B-DM 2016,2016-04-16,male -85kg,Tobias Spedtsberg,83.3,100.0,106.0,115.0,130.0,-137.0,-140.0,115.0,130.0,245.0,24,Løfteriet Vægtløftning
+B-DM 2016,2016-04-16,male -85kg,Emil Matthews,82.0,100.0,105.0,-108.0,125.0,135.0,-141.0,105.0,135.0,240.0,22,AK Atlas
+B-DM 2016,2016-04-16,male -85kg,John Raaholdt,84.0,90.0,-95.0,97.0,112.0,117.0,-122.0,97.0,117.0,214.0,38,AK Viking
+B-DM 2016,2016-04-16,male -85kg,Jonas Frich Pedersen,84.9,85.0,90.0,-96.0,110.0,120.0,-130.0,90.0,120.0,210.0,26,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,male -85kg,Kristian Hans Behrenthz Frederiksen,83.8,87.0,92.0,-96.0,111.0,117.0,-120.0,92.0,117.0,209.0,23,AK Jyden
+B-DM 2016,2016-04-16,male -85kg,Ioan Lazar,83.3,86.0,91.0,95.0,-107.0,107.0,113.0,95.0,113.0,208.0,40,AK Gotha
+B-DM 2016,2016-04-16,male -85kg,Nicklas Hemmingsen,83.5,85.0,-88.0,-88.0,105.0,110.0,-115.0,85.0,110.0,195.0,23,Napoleon Complex Barbell Club
+B-DM 2016,2016-04-16,male -85kg,Vit Chaura,83.3,70.0,75.0,81.0,100.0,106.0,-111.0,81.0,106.0,187.0,25,VK Herkules
+B-DM 2016,2016-04-16,male -85kg,Svante Tobias Plenborg,79.5,80.0,85.0,-88.0,95.0,100.0,-105.0,85.0,100.0,185.0,27,Svendborg Atlet Club
+B-DM 2016,2016-04-16,male -85kg,Peter Ritter,82.7,75.0,-82.0,-82.0,95.0,-102.0,102.0,75.0,102.0,177.0,29,HG Vægtløftning/Styrkeløft
+B-DM 2016,2016-04-16,male -85kg,Søren hansen,83.1,65.0,75.0,-81.0,90.0,100.0,-104.0,75.0,100.0,175.0,26,Zielkes Fitnessklub
+B-DM 2016,2016-04-16,male -85kg,Mikkel Parkhøj,80.8,80.0,-85.0,-0.0,94.0,-0.0,-0.0,80.0,94.0,174.0,19,Bagsværd VK
+B-DM 2016,2016-04-16,male -85kg,Glen Douglas-Pedersen,83.7,70.0,76.0,-81.0,90.0,95.0,-101.0,76.0,95.0,171.0,27,Napoleon Complex Barbell Club
+B-DM 2016,2016-04-16,male -85kg,Louis Lech Nissen,84.5,60.0,-67.0,67.0,85.0,93.0,-100.0,67.0,93.0,160.0,22,Bagsværd VK
+B-DM 2016,2016-04-16,male -85kg,Lucas Bertelsen,85.0,65.0,69.0,-73.0,85.0,88.0,-91.0,69.0,88.0,157.0,32,Århus Atlet Klub
+B-DM 2016,2016-04-16,male -85kg,Nikolaj Larsen,82.9,-55.0,60.0,-67.0,85.0,90.0,-93.0,60.0,90.0,150.0,21,Århus Atlet Klub
+B-DM 2016,2016-04-16,male -85kg,Steffend Nielsen,83.8,-63.0,63.0,68.0,80.0,-85.0,-90.0,68.0,80.0,148.0,25,VK Kono
+B-DM 2016,2016-04-16,male -85kg,Kevin Høyer,81.9,53.0,58.0,61.0,65.0,70.0,80.0,61.0,80.0,141.0,19,Sportshøjskolen
+B-DM 2016,2016-04-16,male -85kg,Casper Pedersen,80.0,54.0,56.0,60.0,68.0,75.0,80.0,60.0,80.0,140.0,16,Freja VF
+B-DM 2016,2016-04-16,male -94           kg,Frederik Stridsen,92.3,-111.0,-111.0,111.0,135.0,145.0,-150.0,111.0,145.0,256.0,17,AK Atlas
+B-DM 2016,2016-04-16,male -94           kg,Henrik Breddam,93.3,97.0,101.0,-106.0,120.0,125.0,-135.0,101.0,125.0,226.0,25,Napoleon Complex Barbell Club
+B-DM 2016,2016-04-16,male -94           kg,Ole Lykke Thomsen,89.9,95.0,-100.0,100.0,110.0,117.0,-122.0,100.0,117.0,217.0,18,Bagsværd VK
+B-DM 2016,2016-04-16,male -94           kg,Kim Frostholm,89.9,87.0,91.0,95.0,116.0,-120.0,122.0,95.0,122.0,217.0,28,Roskilde AK
+B-DM 2016,2016-04-16,male -94           kg,Mathias Klitskov,87.7,104.0,-110.0,-111.0,111.0,-120.0,-120.0,104.0,111.0,215.0,23,Sportshøjskolen
+B-DM 2016,2016-04-16,male -94           kg,Mikkel Krogh Sørensen,92.3,-90.0,90.0,-100.0,110.0,116.0,121.0,90.0,121.0,211.0,28,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,male -94           kg,Claus Skallerup,89.7,-91.0,91.0,96.0,110.0,-116.0,-117.0,96.0,110.0,206.0,26,AK Jyden
+B-DM 2016,2016-04-16,male -94           kg,Lasse Jespersen,93.7,85.0,90.0,-95.0,102.0,107.0,-111.0,90.0,107.0,197.0,22,Sportshøjskolen
+B-DM 2016,2016-04-16,male -94           kg,Victor Hansen,86.1,-70.0,-70.0,71.0,-100.0,102.0,-105.0,71.0,102.0,173.0,22,Århus Atlet Klub
+B-DM 2016,2016-04-16,male -94           kg,Jacob Haurum,92.9,70.0,-75.0,78.0,90.0,95.0,-100.0,78.0,95.0,173.0,28,VK Esbern Snare
+B-DM 2016,2016-04-16,male -94           kg,Simon Zepernick,90.3,-64.0,64.0,69.0,80.0,85.0,90.0,69.0,90.0,159.0,23,Sportshøjskolen
+B-DM 2016,2016-04-16,male -94           kg,Morten Toft Vester,93.0,62.0,66.0,70.0,-80.0,-80.0,80.0,70.0,80.0,150.0,23,Sportshøjskolen
+B-DM 2016,2016-04-16,male -94           kg,Magnus Brandt,90.9,-100.0,115.0,120.0,-140.0,-140.0,-140.0,120.0,0.0,0.0,19,Svendborg Atlet Club
+B-DM 2016,2016-04-16,male -105          kg,Jonas Guldbæk,97.5,105.0,-109.0,-110.0,130.0,-135.0,136.0,105.0,136.0,241.0,31,AK Jyden
+B-DM 2016,2016-04-16,male -105          kg,Rasmus Horslev,96.7,95.0,100.0,104.0,125.0,129.0,-136.0,104.0,129.0,233.0,24,Sportshøjskolen
+B-DM 2016,2016-04-16,male -105          kg,Stefan Hovaldt,101.4,102.0,107.0,-110.0,121.0,126.0,-130.0,107.0,126.0,233.0,24,AK Jyden
+B-DM 2016,2016-04-16,male -105          kg,Mads Mogensen,103.4,95.0,98.0,-102.0,121.0,-126.0,128.0,98.0,128.0,226.0,24,AK Viking
+B-DM 2016,2016-04-16,male -105          kg,Lasse Bæk Krag,101.2,90.0,96.0,-101.0,115.0,-124.0,-126.0,96.0,115.0,211.0,26,Århus Atlet Klub
+B-DM 2016,2016-04-16,male -105          kg,Tobias Melton Axelsen,103.0,80.0,-85.0,85.0,115.0,122.0,-127.0,85.0,122.0,207.0,26,AK Atlas
+B-DM 2016,2016-04-16,male -105          kg,Jeppe Petersen,95.8,80.0,85.0,-90.0,110.0,120.0,-125.0,85.0,120.0,205.0,21,Svendborg Atlet Club
+B-DM 2016,2016-04-16,male -105          kg,Asger Nymann Nielsen,103.0,78.0,-83.0,-83.0,-95.0,95.0,100.0,78.0,100.0,178.0,29,AK Gotha
+B-DM 2016,2016-04-16,male -105          kg,Rasmus Ølholm,96.8,55.0,61.0,65.0,70.0,77.0,82.0,65.0,82.0,147.0,21,Sportshøjskolen
+B-DM 2016,2016-04-16,male +105kg,Kim Huynh,108.1,101.0,106.0,-110.0,126.0,130.0,-134.0,106.0,130.0,236.0,33,AK Jyden
+B-DM 2016,2016-04-16,male +105kg,Elias Meskouk Mathiesen,157.7,100.0,-110.0,-110.0,-120.0,125.0,136.0,100.0,136.0,236.0,26,Bagsværd VK
+B-DM 2016,2016-04-16,male +105kg,Dimitriy Melnikov,116.7,85.0,93.0,-100.0,105.0,112.0,-120.0,93.0,112.0,205.0,31,VK 49
+B-DM 2016,2016-04-16,male +105kg,John Allan,117.1,68.0,72.0,76.0,86.0,-92.0,95.0,76.0,95.0,171.0,32,Sportshøjskolen
+B-DM 2016,2016-04-16,male +105kg,Martin Aksel Jensen,109.2,64.0,68.0,72.0,-84.0,86.0,92.0,72.0,92.0,164.0,30,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,male +105kg,Daniel Firgaard Simonsen,115.0,48.0,52.0,56.0,65.0,70.0,75.0,56.0,75.0,131.0,22,Sportshøjskolen
+B-DM 2016,2016-04-16,female -53kg,Charlotte Balle,51.8,52.0,-55.0,55.0,68.0,72.0,-74.0,55.0,72.0,127.0,23,AK Jyden
+B-DM 2016,2016-04-16,female -53kg,Mille Celina Søgaard,52.8,51.0,-54.0,-54.0,-71.0,71.0,74.0,51.0,74.0,125.0,22,Bagsværd VK
+B-DM 2016,2016-04-16,female -53kg,Rikke Jakobsen,50.2,-49.0,49.0,-51.0,56.0,58.0,-60.0,49.0,58.0,107.0,41,Ålholm IF
+B-DM 2016,2016-04-16,female -53kg,Vibeke Carlsen,52.0,39.0,42.0,-45.0,53.0,57.0,59.0,42.0,59.0,101.0,29,VK 49
+B-DM 2016,2016-04-16,female -53kg,Maja Fjeldsøe Tønnesen,52.9,36.0,40.0,44.0,48.0,54.0,-56.0,44.0,54.0,98.0,24,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,female -53kg,Mie T Hansen,50.0,22.0,-26.0,26.0,-35.0,35.0,37.0,26.0,37.0,63.0,16,Freja VF
+B-DM 2016,2016-04-16,female -58kg,Hanna Andersen,57.6,-57.0,57.0,61.0,68.0,-71.0,-71.0,61.0,68.0,129.0,24,AK Jyden
+B-DM 2016,2016-04-16,female -58kg,Josephine Bunch Jensen,57.6,-43.0,43.0,47.0,61.0,-65.0,65.0,47.0,65.0,112.0,21,Sportshøjskolen
+B-DM 2016,2016-04-16,female -58kg,Betina Hansen,54.3,42.0,-45.0,-45.0,59.0,-61.0,61.0,42.0,61.0,103.0,32,Ringsted IF
+B-DM 2016,2016-04-16,female -58kg,Lisa Lindhof,58.0,35.0,-39.0,40.0,50.0,55.0,60.0,40.0,60.0,100.0,21,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,female -58kg,Anne Mørch,57.2,40.0,-43.0,-43.0,52.0,-55.0,-55.0,40.0,52.0,92.0,24,AK Jyden
+B-DM 2016,2016-04-16,female -63kg,Amanda Novakowska Poulsen,60.6,50.0,54.0,57.0,73.0,78.0,82.0,57.0,82.0,139.0,23,AK Atlas
+B-DM 2016,2016-04-16,female -63kg,Vicki Lyager Jensen,61.6,-58.0,48.0,-53.0,63.0,67.0,71.0,48.0,71.0,119.0,32,VK Heden
+B-DM 2016,2016-04-16,female -63kg,Tasha Mac Brayd,62.5,49.0,54.0,58.0,57.0,-61.0,61.0,58.0,61.0,119.0,23,VK Heden
+B-DM 2016,2016-04-16,female -63kg,Janany Jeyasingam,61.3,45.0,-50.0,-50.0,-63.0,66.0,-70.0,45.0,66.0,111.0,29,AK Gotha
+B-DM 2016,2016-04-16,female -63kg,Ida Klareskov,63.0,40.0,-45.0,45.0,50.0,54.0,-57.0,45.0,54.0,99.0,20,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,female -63kg,Christina Lillelund,61.6,35.0,37.0,-38.0,55.0,57.0,-59.0,37.0,57.0,94.0,43,AK Jyden
+B-DM 2016,2016-04-16,female -69kg,Karina Fuhr,67.1,58.0,60.0,63.0,70.0,73.0,-75.0,63.0,73.0,136.0,40,Weightlifting by the Mill
+B-DM 2016,2016-04-16,female -69kg,Thuy My Vu,66.8,45.0,-50.0,51.0,57.0,60.0,64.0,51.0,64.0,115.0,27,Århus Crossfit Vægtløftning
+B-DM 2016,2016-04-16,female -69kg,Martine Binder,69.0,43.0,47.0,-50.0,60.0,-66.0,66.0,47.0,66.0,113.0,25,AK Jyden
+B-DM 2016,2016-04-16,female -69kg,Sofie Amalie Møller Laugesen,64.3,43.0,47.0,-50.0,55.0,58.0,61.0,47.0,61.0,108.0,23,AK Jyden
+B-DM 2016,2016-04-16,female -69kg,Elisa Kofod Mogensen,64.9,38.0,41.0,44.0,57.0,61.0,-65.0,44.0,61.0,105.0,30,VK Heden
+B-DM 2016,2016-04-16,female -69kg,Stine Bendix Hansen,66.7,-42.0,-42.0,42.0,-60.0,60.0,63.0,42.0,63.0,105.0,25,AK Atlas
+B-DM 2016,2016-04-16,female -69kg,Charlotte L. Rasmussen,65.6,35.0,38.0,41.0,47.0,-50.0,-51.0,41.0,47.0,88.0,23,AK Atlas
+B-DM 2016,2016-04-16,female -69kg,Signe Løgstrup Nordahl Jensen,67.6,-35.0,35.0,-40.0,-45.0,48.0,-52.0,35.0,48.0,83.0,25,Århus Atlet Klub
+B-DM 2016,2016-04-16,female -69kg,Mette Majgaard Pedersen,68.8,35.0,-39.0,-40.0,35.0,-37.0,37.0,35.0,37.0,72.0,20,Sportshøjskolen
+B-DM 2016,2016-04-16,female -75kg,Jinjira S Rasmussen,74.7,72.0,75.0,-78.0,83.0,87.0,90.0,75.0,90.0,165.0,24,Sportshøjskolen
+B-DM 2016,2016-04-16,female -75kg,Christina Lund,70.6,45.0,48.0,52.0,61.0,65.0,-68.0,52.0,65.0,117.0,22,Århus Atlet Klub
+B-DM 2016,2016-04-16,female -75kg,Lærke Sofie Glamann,72.2,-50.0,-50.0,50.0,62.0,65.0,-68.0,50.0,65.0,115.0,26,AK Jyden
+B-DM 2016,2016-04-16,female -75kg,Maddalena Tovazzi,72.3,45.0,47.0,-50.0,57.0,60.0,62.0,47.0,62.0,109.0,28,Napoleon Complex Barbell Club
+B-DM 2016,2016-04-16,female +75kg,Louise Buchwald Jensen,79.6,64.0,68.0,72.0,78.0,82.0,87.0,72.0,87.0,159.0,21,Sportshøjskolen
+B-DM 2016,2016-04-16,female +75kg,Regitze Madsen,75.3,50.0,54.0,-58.0,72.0,77.0,-79.0,54.0,77.0,131.0,22,AK Jyden
+B-DM 2016,2016-04-16,female +75kg,Maria Sparrevath,81.9,34.0,38.0,-41.0,48.0,52.0,57.0,38.0,57.0,95.0,35,Århus Atlet Klub

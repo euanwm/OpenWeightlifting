@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM OPEN,1995-04-29,male,Jacob Jensen,83.0,97.5,0.0,0.0,120.0,0.0,0.0,97.5,120.0,217.5,16,VK 49
+JM OPEN,1995-04-29,male,Jan Severinsen,70.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,15,AK Frem
+JM OPEN,1995-04-29,male,Mikkel Henriksen,59.0,60.0,0.0,0.0,85.0,0.0,0.0,60.0,85.0,145.0,14,AK Frem
+JM OPEN,1995-04-29,male,Morten Jacobsen,77.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,17,AK Gotha
+JM OPEN,1995-04-29,male,David Troelsen,74.0,67.5,0.0,0.0,92.5,0.0,0.0,67.5,92.5,160.0,17,AK Gotha
+JM OPEN,1995-04-29,male,Allan Grauengaard,67.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,17,AK Atlas
+JM OPEN,1995-04-29,male,Kenneth Hansen,66.0,67.5,0.0,0.0,75.0,0.0,0.0,67.5,75.0,142.5,15,AK Jyden
+JM OPEN,1995-04-29,male,Steffen Sejer Hansen,104.0,80.0,0.0,0.0,97.5,0.0,0.0,80.0,97.5,177.5,16,VK Esbern Snare
+JM OPEN,1995-04-29,male,Micki Grandt,66.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,16,Ålholm IF
+JM OPEN,1995-04-29,male,Jacob Klarup,44.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,15,IK 99
+JM OPEN,1995-04-29,male,Peter Hundebøl,72.0,57.5,0.0,0.0,70.0,0.0,0.0,57.5,70.0,127.5,14,VK 49
+JM OPEN,1995-04-29,male,Thomas Nyborg,69.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,15,VK 49
+JM OPEN,1995-04-29,male,Martin Baltzer Hansen,57.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,14,Ålholm IF
+JM OPEN,1995-04-29,male,Rasmus Kriegbaum,55.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,14,KLOKKERHOLM IF
+JM OPEN,1995-04-29,male,Michael Buth Rasmussen,59.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,13,AK Jyden
+JM OPEN,1995-04-29,male,Hong Ngugen,88.0,52.5,0.0,0.0,75.0,0.0,0.0,52.5,75.0,127.5,17,AK Atlas
+JM OPEN,1995-04-29,male,Brian Severinsen,40.0,32.5,0.0,0.0,40.0,0.0,0.0,32.5,40.0,72.5,11,AK Frem
+JM OPEN,1995-04-29,male,Henrik Jensen,30.0,25.0,0.0,0.0,27.5,0.0,0.0,25.0,27.5,52.5,10,Ålholm IF
+JM OPEN,1995-04-29,male,Svend Pedersen,34.0,27.5,0.0,0.0,32.5,0.0,0.0,27.5,32.5,60.0,11,Ålholm IF
+JM OPEN,1995-04-29,male,Kristian Sjøstrøm,41.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,14,Ålholm IF
+JM OPEN,1995-04-29,male,Peter Knudsen,55.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,13,VK 49
+JM OPEN,1995-04-29,male,Kim Christensen,62.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,15,AK Frem
+JM OPEN,1995-04-29,male,Simon Malvig,68.0,40.0,0.0,0.0,52.5,0.0,0.0,40.0,52.5,92.5,15,AK Atlas
+JM OPEN,1995-04-29,male,Anders Knudsen,40.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,12,VK 49
+JM OPEN,1995-04-29,male,Thomas Smücker,41.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,11,AK Frem
+JM OPEN,1995-04-29,male,Simon Bertelsen,68.0,35.0,0.0,0.0,50.0,0.0,0.0,35.0,50.0,85.0,1994,AK Frem
+JM OPEN,1995-04-29,male,Jesper Brandt,59.0,37.5,0.0,0.0,35.0,0.0,0.0,37.5,35.0,72.5,14,VK 49
+JM OPEN,1995-04-29,male,Dennis Christensen,42.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,12,AK Frem
+JM OPEN,1995-04-29,male,Thomas Hundebøl,53.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,12,VK 49
+JM OPEN,1995-04-29,male,Tobias R. Poulsen,57.0,25.0,0.0,0.0,37.5,0.0,0.0,25.0,37.5,62.5,15,AK Frem
+JM OPEN,1995-04-29,male,Dennis Konstmann,39.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,10,VK 49
+JM OPEN,1995-04-29,male,Lars Damgaard,36.0,15.0,0.0,0.0,22.5,0.0,0.0,15.0,22.5,37.5,11,AK Atlas
+JM OPEN,1995-04-29,male,Michael Nyby,46.0,17.5,0.0,0.0,27.5,0.0,0.0,17.5,27.5,45.0,12,AK Atlas
+JM OPEN,1995-04-29,male,Jimmi Peter Henriksen,44.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,11,AK Atlas
+JM OPEN,1995-04-29,male,Niki Sjøtt,40.0,12.5,0.0,0.0,22.5,0.0,0.0,12.5,22.5,35.0,12,AK Atlas
+JM OPEN,1995-04-29,female,Anja Bærentsen,55.0,52.5,0.0,0.0,60.0,0.0,0.0,52.5,60.0,112.5,16,AK Jyden
+JM OPEN,1995-04-29,female,Astrid Kriegbaum,28.0,12.5,0.0,0.0,17.5,0.0,0.0,12.5,17.5,30.0,10,KLOKKERHOLM IF
+JM OPEN,1995-04-29,female,Trine Nielsen,52.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,16,AK Frem

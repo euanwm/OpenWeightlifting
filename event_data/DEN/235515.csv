@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JVF BEGYNDER,2002-04-20,male,Tommi Jørgensen,82.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,42,AK Jyden
+JVF BEGYNDER,2002-04-20,male,Nicolai Grue Nymark,53.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,13,AK Jyden
+JVF BEGYNDER,2002-04-20,male,Gunnar Jensen,61.0,37.5,0.0,0.0,55.0,0.0,0.0,37.5,55.0,92.5,14,VK 49
+JVF BEGYNDER,2002-04-20,male,Mike Lund Olesen,43.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,14,VK 49
+JVF BEGYNDER,2002-04-20,male,Mark Lund Olesen,32.0,17.5,0.0,0.0,30.0,0.0,0.0,17.5,30.0,47.5,10,VK 49
+JVF BEGYNDER,2002-04-20,male,Bjørn Peters,56.0,30.0,0.0,0.0,45.0,0.0,0.0,30.0,45.0,75.0,13,AK Jyden
+JVF BEGYNDER,2002-04-20,male,Matthias Down,45.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,13,AK Jyden
+JVF BEGYNDER,2002-04-20,male,Christoffer Bachmann,48.0,17.5,0.0,0.0,27.5,0.0,0.0,17.5,27.5,45.0,11,VK 49
+JVF BEGYNDER,2002-04-20,male,Marck Madsen,61.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,10,VK 49
+JVF BEGYNDER,2002-04-20,female,Anja Bærentsen,64.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,23,AK Jyden
+JVF BEGYNDER,2002-04-20,female,Tina Hansen,69.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,29,AK Jyden

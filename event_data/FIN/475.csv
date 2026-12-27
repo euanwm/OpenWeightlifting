@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Porin jv-kilpailut,2015-10-25,male 77,Karhula Rami,76.6,60.0,0,0,90.0,0,0,60.0,90.0,150.0,34,PuKa,jv
+Porin jv-kilpailut,2015-10-25,male 85,Leino Riku,85.0,77.0,0,0,104.0,0,0,77.0,104.0,181.0,28,PuKa,jv
+Porin jv-kilpailut,2015-10-25,male 85,Kangasniemi Riku,79.0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,17,PuKa,jv

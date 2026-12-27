@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Jv-kilpailut Herakles,2017-03-30,female 58,Väisänen Sanna,55.6,32.0,0,0,43.0,0,0,32.0,43.0,75.0,33,TPK,jv
+Jv-kilpailut Herakles,2017-03-30,female 63,Pohjaniemi Laura,62.9,41.0,0,0,55.0,0,0,41.0,55.0,96.0,32,Herakles,jv
+Jv-kilpailut Herakles,2017-03-30,female 63,Petäjäsuo Jenna,60.2,35.0,0,0,55.0,0,0,35.0,55.0,90.0,23,Herakles,jv
+Jv-kilpailut Herakles,2017-03-30,female 69,Liukkonen Tiia,68.5,45.0,0,0,67.0,0,0,45.0,67.0,112.0,37,Herakles,jv
+Jv-kilpailut Herakles,2017-03-30,female 69,Juppo Mona,64.1,43.0,0,0,67.0,0,0,43.0,67.0,110.0,0,Herakles,jv
+Jv-kilpailut Herakles,2017-03-30,female 69,Rytkönen Ida,64.1,41.0,0,0,58.0,0,0,41.0,58.0,99.0,23,Herakles,jv
+Jv-kilpailut Herakles,2017-03-30,male 77,Tulisalmi Juho,74.6,65.0,0,0,80.0,0,0,65.0,80.0,145.0,23,Herakles,jv
+Jv-kilpailut Herakles,2017-03-30,male 77,Pollari Antti,73.7,50.0,0,0,65.0,0,0,50.0,65.0,115.0,36,Herakles,jv
+Jv-kilpailut Herakles,2017-03-30,male 85,Ström Theo,84.0,80.0,0,0,105.0,0,0,80.0,105.0,185.0,38,Herakles,jv

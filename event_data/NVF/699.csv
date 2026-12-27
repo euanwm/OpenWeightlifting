@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2024-07-26,female - Senior Kvinner,Heidi Johansen,997,62,-65,65,83,85,88,65,88,153
-Tønsberg-Kam. Seriestevne,2024-07-26,male - Veteran Menn over 50,Leiv Jørund Myhre,89,40,45,0,70,75,0,45,75,120
-Tønsberg-Kam. Seriestevne,2024-07-26,male - Ungdom Menn,Oliver Mitseim-Haugan,81,75,80,83,90,100,105,83,105,188
-Tønsberg-Kam. Seriestevne,2024-07-26,male - Veteran Menn over 80,Per Marstad,102,15,16,17,20,22,23,17,23,40
-Tønsberg-Kam. Seriestevne,2024-07-26,male - Ungdom Menn,René Myhre,73,50,0,0,100,-105,0,50,100,150
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2024-07-26,female - Senior Kvinner +87kg,Heidi Johansen,0,62,-65,65,83,85,88,65,88,153,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-07-26,male - Veteran Menn over 50 89kg,Leiv Jørund Myhre,0,40,45,0,70,75,0,45,75,120,0,Tønsberg-Kam.,Veteran Menn over 50,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-07-26,male - Veteran Menn over 80 102kg,Per Marstad,0,15,16,17,20,22,23,17,23,40,0,Tønsberg-Kam.,Veteran Menn over 80,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-07-26,male - Ungdom Menn 73kg,René Myhre,0,50,0,0,100,-105,0,50,100,150,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2024-07-26,male - Ungdom Menn 81kg,Oliver Mitseim-Haugan,0,75,80,83,90,100,105,83,105,188,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg

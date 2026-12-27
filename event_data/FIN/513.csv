@@ -1,0 +1,7 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Lohtajan pk-kilpailut,2015-12-27,male 62,Suomala Tomi,60.3,53.0,0,0,71.0,0,0,53.0,71.0,124.0,15,PPK,pk
+Lohtajan pk-kilpailut,2015-12-27,male 69,Lemström Jarmo,68.5,68.0,0,0,86.0,0,0,68.0,86.0,154.0,55,LoVe,pk
+Lohtajan pk-kilpailut,2015-12-27,male 77,Karhula  Hannu,72.2,55.0,0,0,65.0,0,0,55.0,65.0,120.0,56,RK,pk
+Lohtajan pk-kilpailut,2015-12-27,male 85,Vuoppola Arttu,78.5,100.0,0,0,120.0,0,0,100.0,120.0,220.0,21,RoRe,pk
+Lohtajan pk-kilpailut,2015-12-27,male 85,Roukala Rene,82.0,0.0,0,0,130.0,0,0,0.0,130.0,0.0,17,RK,pk
+Lohtajan pk-kilpailut,2015-12-27,male 105,Hakkarainen Petri,98.0,90.0,0,0,120.0,0,0,90.0,120.0,210.0,39,LoVe,pk

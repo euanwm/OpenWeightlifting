@@ -1,0 +1,51 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+ASKÖ LEM NÖ 2020,2020-01-18,male -55,Heiss Leon,52.2,27.0,0,0,39.0,0,0,27.0,39.0,66.0,11,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -61,Ajjan Alhadid Nadim,60.2,30.0,0,0,41.0,0,0,30.0,41.0,71.0,11,SC Harland,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -55,Morina Hasan,48.5,51.0,0,0,59.0,0,0,51.0,59.0,110.0,13,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -67,Oberparleiter Ben Luca,61.1,38.0,0,0,47.0,0,0,38.0,47.0,85.0,13,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -45,Petscher Jasmin,29.7,21.0,0,0,30.0,0,0,21.0,30.0,51.0,12,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -45,Hye Emma,41.8,20.0,0,0,27.0,0,0,20.0,27.0,47.0,13,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -49,Steidl Anja,47.1,42.0,0,0,60.0,0,0,42.0,60.0,102.0,17,SC Harland,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -59,Rektenwald Viola,58.9,68.0,0,0,88.0,0,0,68.0,88.0,156.0,23,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -59,Nagl Sandra,58.1,36.0,0,0,47.0,0,0,36.0,47.0,83.0,28,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -64,"Pretterklieber Bettina, Dr.",63.1,0.0,0,0,53.0,0,0,0.0,53.0,0.0,42,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -64,Kasbarian Petra,60.5,44.0,0,0,50.0,0,0,44.0,50.0,94.0,33,FAC Gitti-City,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -64,Grabenschweiger Isabella,62.5,58.0,0,0,70.0,0,0,58.0,70.0,128.0,24,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -64,Zelaya Claraso Rocio,63.8,63.0,0,0,78.0,0,0,63.0,78.0,141.0,17,SC Harland,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -71,Schulz Carina,67.6,39.0,0,0,51.0,0,0,39.0,51.0,90.0,34,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -71,Gasiorova Hana,68.1,60.0,0,0,75.0,0,0,60.0,75.0,135.0,27,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -71,Kousek Elisabeth,67.1,53.0,0,0,64.0,0,0,53.0,64.0,117.0,29,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -71,Wodak Nina,64.8,38.0,0,0,50.0,0,0,38.0,50.0,88.0,17,SVS OMV Schwechat,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -71,Weinstock Corinna,65.6,51.0,0,0,67.0,0,0,51.0,67.0,118.0,22,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -71,Grimm Tina,68.1,35.0,0,0,54.0,0,0,35.0,54.0,89.0,36,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -76,Steinbrecher Sonja,74.4,40.0,0,0,51.0,0,0,40.0,51.0,91.0,51,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -81,Bohusch Karin,78.9,42.0,0,0,53.0,0,0,42.0,53.0,95.0,61,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,female -87,Elgert Christiane,81.4,51.0,0,0,66.0,0,0,51.0,66.0,117.0,30,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -55,Morina Erdonit,44.1,41.0,0,0,50.0,0,0,41.0,50.0,91.0,15,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -55,Sadat Sayed Hilal,51.0,50.0,0,0,60.0,0,0,50.0,60.0,110.0,15,SC Harland,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -67,Bohatschek Kurt,62.6,38.0,0,0,44.0,0,0,38.0,44.0,82.0,85,STK Breitenfurt,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -73,Oberparleiter Nicolas,71.7,45.0,0,0,58.0,0,0,45.0,58.0,103.0,15,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -73,Gril Nicolas-Noah,70.4,80.0,0,0,100.0,0,0,80.0,100.0,180.0,20,SC Harland,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -81,Malkowsky Mario,80.8,96.0,0,0,120.0,0,0,96.0,120.0,216.0,27,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -81,Najemnik Matthias,76.9,80.0,0,0,100.0,0,0,80.0,100.0,180.0,48,SVS OMV Schwechat,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -81,Grielenberger Erik,78.1,100.0,0,0,135.0,0,0,100.0,135.0,235.0,20,SC Harland,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -96,Fellner Felix,93.4,71.0,0,0,81.0,0,0,71.0,81.0,152.0,36,FAC Gitti-City,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -96,"Klenkhart Günther, Ing.",92.7,65.0,0,0,85.0,0,0,65.0,85.0,150.0,55,SVS OMV Schwechat,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -102,Steger Klaus,99.6,112.0,0,0,130.0,0,0,112.0,130.0,242.0,29,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -102,Fischer Thomas,101.2,70.0,0,0,90.0,0,0,70.0,90.0,160.0,48,SVS OMV Schwechat,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -102,Schrall Tobias,99.1,70.0,0,0,95.0,0,0,70.0,95.0,165.0,17,SVS OMV Schwechat,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -102,Suchard Mario,97.6,80.0,0,0,96.0,0,0,80.0,96.0,176.0,49,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -102,Dvorak Richard,101.8,90.0,0,0,100.0,0,0,90.0,100.0,190.0,45,STK Breitenfurt,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -109,Lackner Hubert,106.4,75.0,0,0,85.0,0,0,75.0,85.0,160.0,59,SVS OMV Schwechat,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -109,Secka Mario,106.3,140.0,0,0,160.0,0,0,140.0,160.0,300.0,22,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -109,Kellner Thomas,103.4,71.0,0,0,87.0,0,0,71.0,87.0,158.0,46,STK Breitenfurt,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -109,Poucherk Maximilian,107.8,40.0,0,0,55.0,0,0,40.0,55.0,95.0,73,STK Breitenfurt,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male +109,Dunay Wolfgang,109.6,120.0,0,0,155.0,0,0,120.0,155.0,275.0,38,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male +109,Unger Hannes,111.1,100.0,0,0,120.0,0,0,100.0,120.0,220.0,34,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -89,Legel Christoph,87.4,101.0,0,0,127.0,0,0,101.0,127.0,228.0,29,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -89,Orth Pavol,82.4,100.0,0,0,126.0,0,0,100.0,126.0,226.0,31,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -89,Reiter Georg,85.9,108.0,0,0,128.0,0,0,108.0,128.0,236.0,27,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -89,Diabl Bernhard,85.2,77.0,0,0,92.0,0,0,77.0,92.0,169.0,41,ASKÖ AK Traiskirchen,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -89,Steger Tobias,86.3,95.0,0,0,120.0,0,0,95.0,120.0,215.0,21,AKH Vösendorf,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -89,Figl Peter,82.3,93.0,0,0,117.0,0,0,93.0,117.0,210.0,36,SC Harland,NÖ,no
+ASKÖ LEM NÖ 2020,2020-01-18,male -89,Kulunschic Gerhard,87.5,75.0,0,0,100.0,0,0,75.0,100.0,175.0,35,ASKÖ AK Traiskirchen,NÖ,no

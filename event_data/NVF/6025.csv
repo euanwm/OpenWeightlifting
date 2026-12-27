@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2025-08-28,female - Veteran Kvinner over 35,Iselin Brogeland,63,68,71,-73,86,89,92,71,92,163
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2025-08-28,female - Veteran Kvinner over 35 63kg,Iselin Brogeland,0,68,71,-73,86,89,92,71,92,163,0,Stavanger AK,Veteran Kvinner over 35,Siddishallen

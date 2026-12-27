@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Seriestevne,2025-02-26,female - Senior Kvinner,Hanna Sletvold,71,54,57,60,70,-75,75,60,75,135
-Nidelv IL Seriestevne,2025-02-26,female - Veteran Kvinner over 35,Elisabeth Settem,76,54,57,60,72,76,80,60,80,140
-Nidelv IL Seriestevne,2025-02-26,female - Veteran Kvinner over 45,Lill-Beate Søttar Unhjem,76,35,36,37,42,45,47,37,47,84
-Nidelv IL Seriestevne,2025-02-26,male - Ungdom Menn,Naser Mohammed,55,25,29,-31,35,38,-40,29,38,67
-Nidelv IL Seriestevne,2025-02-26,male - Veteran Menn over 65,Trond Kvilhaug,81,50,-55,55,60,65,-70,55,65,120
-Nidelv IL Seriestevne,2025-02-26,male - Junior Menn,Adrian Rosmæl Skauge,96,87,93,97,110,117,122,97,122,219
-Nidelv IL Seriestevne,2025-02-26,male - Senior Menn,Ragnar Dreier,96,95,0,0,115,120,0,95,120,215
-Nidelv IL Seriestevne,2025-02-26,male - Veteran Menn over 60,Iver Klingenberg,102,50,55,-58,70,-73,0,55,70,125
-Nidelv IL Seriestevne,2025-02-26,male - Veteran Menn over 80,Jan Olav Nystrøm,109,45,-48,-48,60,63,65,45,65,110
-Nidelv IL Seriestevne,2025-02-26,male - Veteran Menn over 35,Jørgen Johnsen,109,65,70,75,85,95,105,75,105,180
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Seriestevne,2025-02-26,female - Senior Kvinner 71kg,Hanna Sletvold,0,54,57,60,70,-75,75,60,75,135,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,female - Veteran Kvinner over 35 76kg,Elisabeth Settem,0,54,57,60,72,76,80,60,80,140,0,Trondheim AK,Veteran Kvinner over 35,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,female - Veteran Kvinner over 45 76kg,Lill-Beate Søttar Unhjem,0,35,36,37,42,45,47,37,47,84,0,Nidelv IL,Veteran Kvinner over 45,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,male - Junior Menn 96kg,Adrian Rosmæl Skauge,0,87,93,97,110,117,122,97,122,219,0,Nidelv IL,Junior Menn,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,male - Senior Menn 96kg,Ragnar Dreier,0,95,0,0,115,120,0,95,120,215,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,male - Veteran Menn over 60 102kg,Iver Klingenberg,0,50,55,-58,70,-73,0,55,70,125,0,Nidelv IL,Veteran Menn over 60,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,male - Veteran Menn over 80 109kg,Jan Olav Nystrøm,0,45,-48,-48,60,63,65,45,65,110,0,Trondheim AK,Veteran Menn over 80,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,male - Veteran Menn over 35 109kg,Jørgen Johnsen,0,65,70,75,85,95,105,75,105,180,0,Nidelv IL,Veteran Menn over 35,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,male - Veteran Menn over 65 81kg,Trond Kvilhaug,0,50,-55,55,60,65,-70,55,65,120,0,Nidelv IL,Veteran Menn over 65,Tempebanen
+Nidelv IL Seriestevne,2025-02-26,male - Ungdom Menn 55kg,Naser Mohammed,0,25,29,-31,35,38,-40,29,38,67,0,Nidelv IL,Ungdom Menn,Tempebanen

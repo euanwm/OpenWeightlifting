@@ -1,4 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2025-11-09,female - Veteran Kvinner over 40,Ragnhild Størseth Hakkebo,999,25,28,31,48,52,-55,31,52,83
-Tromsø AK Seriestevne,2025-11-09,female - Veteran Kvinner over 45,Ingvild Bratterud,999,45,48,-54,58,61,65,48,65,113
-Tromsø AK Seriestevne,2025-11-09,female - Senior Kvinner,Linda Johansen,999,40,43,-46,50,53,56,43,56,99
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2025-11-09,female - Veteran Kvinner over 40 +86kg,Ragnhild Størseth Hakkebo,0,25,28,31,48,52,-55,31,52,83,0,Tromsø AK,Veteran Kvinner over 40,Klubblokale
+Tromsø AK Seriestevne,2025-11-09,female - Veteran Kvinner over 45 +86kg,Ingvild Bratterud,0,45,48,-54,58,61,65,48,65,113,0,Tromsø AK,Veteran Kvinner over 45,Klubblokale
+Tromsø AK Seriestevne,2025-11-09,female - Senior Kvinner +86kg,Linda Johansen,0,40,43,-46,50,53,56,43,56,99,0,Tromsø AK,Senior Kvinner,Klubblokale
+Tromsø AK Seriestevne,2025-11-09,female - Senior Kvinner +86kg,Lindsey Martinsen,0,40,43,45,55,58,60,45,60,105,0,Tromsø AK,Senior Kvinner,Klubblokale
+Tromsø AK Seriestevne,2025-11-09,male - Senior Menn 94kg,Thomas Nilsen,0,70,74,77,92,98,101,77,101,178,0,Tromsø AK,Senior Menn,Klubblokale
+Tromsø AK Seriestevne,2025-11-09,male - Senior Menn 110kg,Henrik Hasfjord,0,70,73,-80,-85,-85,85,73,85,158,0,Tromsø AK,Senior Menn,Klubblokale

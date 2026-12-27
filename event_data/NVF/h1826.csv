@@ -1,0 +1,40 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M4 77kg,Vidar Sæland,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Vigrestad IK,Veteran Menn M4,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M1 94kg,Jarle Hammersvik,0,115.0,0,0,145.0,0,0,115.0,145.0,260.0,0,Haugesund VK,Veteran Menn M1,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M3 105kg,Tor Steinar Herikstad,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Vigrestad IK,Veteran Menn M3,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M1 +105kg,Per Olav Dagsland,0,121.0,0,0,151.0,0,0,121.0,151.0,272.0,0,Haugesund VK,Veteran Menn M1,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M1 +105kg,Børge Aadland,0,115.0,0,0,0,0,0,115.0,0.0,0.0,0,AK Bjørgvin,Veteran Menn M1,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M2 +105kg,Dag Rønnevik,0,97.0,0,0,130.0,0,0,97.0,130.0,227.0,0,Tysvær VK,Veteran Menn M2,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M4 +105kg,Per Ola Dalsbø,0,91.0,0,0,118.0,0,0,91.0,118.0,209.0,0,AK Bjørgvin,Veteran Menn M4,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M8 +105kg,Kåre Sømme,0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,0,Haugesund VK,Veteran Menn M8,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 50kg,Marvin Arntsen,0,43.0,0,0,54.0,0,0,43.0,54.0,97.0,0,Vigrestad IK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 50kg,Eskil Andersen,0,28.0,0,0,37.0,0,0,28.0,37.0,65.0,0,Stavanger VK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 62kg,Joakim Snildal,0,33.0,0,0,44.0,0,0,33.0,44.0,77.0,0,Tambarskjelvar IL,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 62kg,Aleksander Aniksdal,0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,0,Vigrestad IK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 62kg,Ole Morten Hetland,0,47.0,0,0,60.0,0,0,47.0,60.0,107.0,0,Vigrestad IK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 62kg,Steffen Vold,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,Vigrestad IK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 69kg,Jantsen Øverås,0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,Tambarskjelvar IL,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 69kg,Joachim Heier,0,35.0,0,0,48.0,0,0,35.0,48.0,83.0,0,Flaktveit IK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 77kg,Jon Nerdal,0,50.0,0,0,75.0,0,0,50.0,75.0,125.0,0,AK Bjørgvin,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 77kg,Leif Johan Kvamstad,0,60.0,0,0,72.0,0,0,60.0,72.0,132.0,0,Stavanger VK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 85kg,Tore Gjøringbø,0,87.0,0,0,108.0,0,0,87.0,108.0,195.0,0,Tambarskjelvar IL,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn 94kg,Sander G. Idsal,0,72.0,0,0,91.0,0,0,72.0,91.0,163.0,0,Stavanger VK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Ungdom Menn +94kg,Andreas Fosse Meling,0,85.0,0,0,112.0,0,0,85.0,112.0,197.0,0,Stavanger VK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,female - Ungdom Kvinner 48kg,Marthe Dagsland,0,35.0,0,0,41.0,0,0,35.0,41.0,76.0,0,Haugesund VK,Ungdom Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,female - Junior Kvinner 58kg,Sunniva Bruland,0,46.0,0,0,55.0,0,0,46.0,55.0,101.0,0,Tambarskjelvar IL,Junior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,female - Ungdom Kvinner 58kg,Maria Lavelle,0,47.0,0,0,62.0,0,0,47.0,62.0,109.0,0,Haugesund VK,Ungdom Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,female - Ungdom Kvinner 69kg,Linn Therese Dagsland,0,57.0,0,0,67.0,0,0,57.0,67.0,124.0,0,Haugesund VK,Ungdom Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,female - Ungdom Kvinner 69kg,Signe Kristoffersen,0,35.0,0,0,43.0,0,0,35.0,43.0,78.0,0,Stavanger VK,Ungdom Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,female - Junior Kvinner 69kg,Margrete Jonstad,0,52.0,0,0,68.0,0,0,52.0,68.0,120.0,0,Tambarskjelvar IL,Junior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,female - Junior Kvinner +75kg,Marie Nagell Alne,0,27.0,0,0,35.0,0,0,27.0,35.0,62.0,0,Tysvær VK,Junior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,female - Veteran Kvinner K2 75kg,Ann Beatrice Høien,0,68.0,0,0,78.0,0,0,68.0,78.0,146.0,0,Vigrestad IK,Veteran Kvinner K2,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Junior Menn 56kg,Thomas Eide,0,74.0,0,0,90.0,0,0,74.0,90.0,164.0,0,Stavanger VK,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Senior Menn 62kg,Christian Schawland,0,49.0,0,0,65.0,0,0,49.0,65.0,114.0,0,Stavanger VK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Senior Menn 69kg,Petter Schawland,0,75.0,0,0,90.0,0,0,75.0,90.0,165.0,0,Stavanger VK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Junior Menn 69kg,Espen Ellefsen,0,52.0,0,0,75.0,0,0,52.0,75.0,127.0,0,Haugesund VK,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Senior Menn 77kg,Aleksander Tkachenko,0,120.0,0,0,145.0,0,0,120.0,145.0,265.0,0,Vigrestad IK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Senior Menn 77kg,Ronny Matnisdal,0,125.0,0,0,146.0,0,0,125.0,146.0,271.0,0,Vigrestad IK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Senior Menn 77kg,Steinar Kvame,0,115.0,0,0,135.0,0,0,115.0,135.0,250.0,0,Tambarskjelvar IL,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Junior Menn 94kg,Ole Martin Larsen,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Tambarskjelvar IL,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Veteran Menn M1 +105kg,Daniel Korhonen,0,106.0,0,0,0,0,0,106.0,0.0,0.0,0,Stavanger VK,Veteran Menn M1,Tysvær
+Tysvær VK Vestlandsmesterskapet,2011-01-22,male - Senior Menn +105kg,Daniel Holstad,0,105.0,0,0,127.0,0,0,105.0,127.0,232.0,0,Tambarskjelvar IL,Senior Menn,Tysvær

@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2026-07-16,male - Ungdom Menn,Pål-Steinar Pedersen Kure,71,-26,26,-28,40,-43,43,26,43,69
-T&IL National Seriestevne,2026-07-16,male - Senior Menn,Sondre Davidsen,88,60,70,75,90,-102,-105,75,90,165
-T&IL National Seriestevne,2026-07-16,male - Veteran Menn over 35,John Anders Terland,999,100,-110,0,120,-130,-130,100,120,220
-T&IL National Seriestevne,2026-07-16,female - Veteran Kvinner over 55,Else-Karin Aas,86,30,32,34,42,-44,44,34,44,78
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2026-07-16,male - Ungdom Menn 71kg,Pål-Steinar Pedersen Kure,0,-26,26,-28,40,-43,43,26,43,69,0,T&IL National,Ungdom Menn,Kulås alarmplass
+T&IL National Seriestevne,2026-07-16,male - Senior Menn 88kg,Sondre Davidsen,0,60,70,75,90,-102,-105,75,90,165,0,T&IL National,Senior Menn,Kulås alarmplass
+T&IL National Seriestevne,2026-07-16,male - Veteran Menn over 35 +110kg,John Anders Terland,0,100,-110,0,120,-130,-130,100,120,220,0,T&IL National,Veteran Menn over 35,Kulås alarmplass
+T&IL National Seriestevne,2026-07-16,female - Veteran Kvinner over 55 86kg,Else-Karin Aas,0,30,32,34,42,-44,44,34,44,78,0,T&IL National,Veteran Kvinner over 55,Kulås alarmplass

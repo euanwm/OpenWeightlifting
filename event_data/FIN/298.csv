@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset,2014-05-18,female 53,Multanen Hanna,52.75,54.0,0,0,60.0,0,0,54.0,60.0,114.0,33,JoPuPo,ks
+Kansalliset,2014-05-24,male 62,Korpelainen Urpo,61.9,67.0,0,0,77.0,0,0,67.0,77.0,144.0,60,JoPuPo,ks
+Kansalliset,2014-05-24,male 94,Hartikainen Iiro,88.7,120.0,0,0,140.0,0,0,120.0,140.0,260.0,36,JoPuPo,ks
+Kansalliset,2014-05-24,male 94,Aro Ville,91.2,80.0,0,0,100.0,0,0,80.0,100.0,180.0,23,OAK,ks

@@ -1,0 +1,8 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+TRIANGELMATCH,1993-05-01,male,Thomas Rosenfeldt,82.0,105.0,0.0,0.0,140.0,0.0,0.0,105.0,140.0,245.0,17,IK 99
+TRIANGELMATCH,1993-05-01,male,Henrik Nobel,91.0,115.0,0.0,0.0,140.0,0.0,0.0,115.0,140.0,255.0,19,AK Gotha
+TRIANGELMATCH,1993-05-01,male,Bo Hegnsborg,80.0,100.0,0.0,0.0,115.0,0.0,0.0,100.0,115.0,215.0,18,AK Viking
+TRIANGELMATCH,1993-05-01,male,Henrik Kaus,87.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,17,AK Viking
+TRIANGELMATCH,1993-05-01,male,Esben Madsen,70.0,72.5,0.0,0.0,95.0,0.0,0.0,72.5,95.0,167.5,24,AK Dan
+TRIANGELMATCH,1993-05-01,male,Søren Poder,46.0,47.5,0.0,0.0,55.0,0.0,0.0,47.5,55.0,102.5,12,AK Viking
+TRIANGELMATCH,1993-05-01,male,Thomas Nielsen,84.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,16,AK Gotha

@@ -1,12 +1,32 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Ungdom Menn,Darian Aas,56,23,25,26,32,34,36,26,36,62
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Ungdom Menn,Marius Lunde Karagiannis,65,64,66,-68,-76,-76,76,66,76,142
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Ungdom Menn,Jørgen Bysveen,71,83,86,89,105,110,115,89,115,204
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Ungdom Menn,John Martin Torres Eriksen,79,48,51,-54,63,-67,-67,51,63,114
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Ungdom Menn,Benjamin Tmava,999,45,50,53,60,70,75,53,75,128
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Veteran Menn over 35,Robin Røed-Andresen,94,105,110,114,138,145,-150,114,145,259
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Veteran Menn over 35,Szymon Aleksander Korzeniowski,110,81,86,-90,103,-109,110,86,110,196
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Veteran Menn over 35,Kim Eirik Tollefsen,999,140,145,-150,180,185,0,145,185,330
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Veteran Menn over 35,John Anders Terland,999,100,-106,-107,110,115,120,100,120,220
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Veteran Menn over 50,Roy Arne Bysveen,71,48,52,56,68,72,74,56,74,130
-Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Veteran Menn over 70,Johan Thonerud,94,45,47,49,65,69,72,49,72,121
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Ungdom Menn 56kg,Darian Aas,0,23,25,26,32,34,36,26,36,62,0,T&IL National,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Ungdom Menn 65kg,Marius Lunde Karagiannis,0,64,66,-68,-76,-76,76,66,76,142,0,T&IL National,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Ungdom Menn 71kg,Jørgen Bysveen,0,83,86,89,105,110,115,89,115,204,0,T&IL National,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Ungdom Menn 79kg,John Martin Torres Eriksen,0,48,51,-54,63,-67,-67,51,63,114,0,T&IL National,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Ungdom Menn +94kg,Benjamin Tmava,0,45,50,53,60,70,75,53,75,128,0,T&IL National,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Veteran Menn over 35 94kg,Robin Røed-Andresen,0,105,110,114,138,145,-150,114,145,259,0,Grenland AK,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Veteran Menn over 35 110kg,Szymon Aleksander Korzeniowski,0,81,86,-90,103,-109,110,86,110,196,0,Grenland AK,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Veteran Menn over 35 +110kg,Kim Eirik Tollefsen,0,140,145,-150,180,185,0,145,185,330,0,Tønsberg-Kam.,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Veteran Menn over 35 +110kg,John Anders Terland,0,100,-106,-107,110,115,120,100,120,220,0,T&IL National,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Veteran Menn over 50 71kg,Roy Arne Bysveen,0,48,52,56,68,72,74,56,74,130,0,T&IL National,Veteran Menn over 50,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-26,male - Veteran Menn over 70 94kg,Johan Thonerud,0,45,47,49,65,69,72,49,72,121,0,Spydeberg Atletene,Veteran Menn over 70,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 69kg,Arwen Olea Dagsland Ravneng,0,32,34,36,43,46,48,36,48,84,0,T&IL National,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 77kg,Vipawdee Meemhodjob,0,30,33,36,40,43,46,36,46,82,0,Spydeberg Atletene,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Junior Kvinner 63kg,Melissa Magnes,0,45,48,-51,62,66,68,48,68,116,0,Spydeberg Atletene,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Junior Kvinner 63kg,Elnaz Tajik,0,43,45,-46,55,58,-60,45,58,103,0,Tønsberg-Kam.,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 69kg,Mille Østli Dekke,0,43,46,-49,58,62,-65,46,62,108,0,Spydeberg Atletene,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Veteran Kvinner over 35 58kg,Kine Krøs,0,54,57,-63,73,77,-81,57,77,134,0,Spydeberg Atletene,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Junior Menn 88kg,Emil Martin Harcourt,0,-95,95,-100,115,-120,-123,95,115,210,0,Tønsberg-Kam.,Junior Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Junior Menn 110kg,Yuri Petukhov,0,55,60,63,65,70,75,63,75,138,0,Grenland AK,Junior Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Senior Menn 94kg,Ted Johansen,0,120,-125,-130,140,-146,-147,120,140,260,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Senior Menn 110kg,Daniel Rønquist Erichsen,0,-120,120,128,150,155,160,128,160,288,0,Grenland AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Senior Menn 110kg,Erlend Raastad,0,105,-112,112,120,135,-145,112,135,247,0,Grenland AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,male - Veteran Menn over 35 110kg,Daryll John-Charles,0,125,-130,130,160,-167,-167,130,160,290,0,Spydeberg Atletene,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Senior Kvinner 58kg,Rebekka Tao Jacobsen,0,73,76,78,80,85,90,78,90,168,0,Larvik AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Senior Kvinner 63kg,Serine Pedersen,0,60,63,65,75,78,81,65,81,146,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Senior Kvinner 69kg,Ina-Kristin Aasvang,0,68,70,72,90,93,-95,72,93,165,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Senior Kvinner 69kg,Katherine Wang,0,67,-70,-70,86,-89,90,67,90,157,0,Christiania AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Senior Kvinner 69kg,Kjersti Skarvang Olsen,0,50,55,-60,62,66,70,55,70,125,0,Grenland AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Senior Kvinner 77kg,Lisbet Mølmann Lervik,0,62,65,68,75,79,81,68,81,149,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Senior Kvinner 77kg,Tinna Henriette Ringsaker,0,75,78,80,94,97,100,80,100,180,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Regionsmesterskap,2025-06-21,female - Veteran Kvinner over 40 77kg,Linda Espenes,0,75,-78,-78,85,90,95,75,95,170,0,Spydeberg Atletene,Veteran Kvinner over 40,Spydeberghallen

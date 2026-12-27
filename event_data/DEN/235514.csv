@@ -1,0 +1,20 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KVF BEGYNDER,2002-04-20,male,Atif Mirza,80.0,72.5,0.0,0.0,100.0,0.0,0.0,72.5,100.0,172.5,19,AK Gotha
+KVF BEGYNDER,2002-04-20,male,Michael Andersen,63.0,45.0,0.0,0.0,67.5,0.0,0.0,45.0,67.5,112.5,14,AK Viking
+KVF BEGYNDER,2002-04-20,male,Mark Lessel Nielsen,50.0,40.0,0.0,0.0,52.5,0.0,0.0,40.0,52.5,92.5,14,IK 99
+KVF BEGYNDER,2002-04-20,male,Kevin Simonsen,76.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,14,AK Viking
+KVF BEGYNDER,2002-04-20,male,Jerry Andersen,50.0,32.5,0.0,0.0,47.5,0.0,0.0,32.5,47.5,80.0,14,AK Viking
+KVF BEGYNDER,2002-04-20,male,Casper Rønhof,85.0,55.0,0.0,0.0,57.5,0.0,0.0,55.0,57.5,112.5,12,AK Viking
+KVF BEGYNDER,2002-04-20,male,Lasse Lessel Larsen,38.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,12,IK 99
+KVF BEGYNDER,2002-04-20,male,Martin Nielsen,68.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,15,AK Viking
+KVF BEGYNDER,2002-04-20,male,Daniel Metzler,55.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,12,AK Viking
+KVF BEGYNDER,2002-04-20,male,James Kitema,60.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,15,AK Viking
+KVF BEGYNDER,2002-04-20,male,Thomas Haile,70.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,14,AK Viking
+KVF BEGYNDER,2002-04-20,male,Dan Berger Henriksen,61.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,14,AK Viking
+KVF BEGYNDER,2002-04-20,male,Troels Hundahl,53.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,15,AK Dan
+KVF BEGYNDER,2002-04-20,male,Patrik Andreasen,73.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,13,AK Viking
+KVF BEGYNDER,2002-04-20,male,Jesper Bo Kristensen,53.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,14,AK Dan
+KVF BEGYNDER,2002-04-20,male,Joseph Wonge,80.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,13,IK 99
+KVF BEGYNDER,2002-04-20,male,Antonio Olivera,60.0,0.0,0.0,0.0,37.5,0.0,0.0,0.0,37.5,0.0,14,IK 99
+KVF BEGYNDER,2002-04-20,female,Susan Mahler,73.0,35.0,0.0,0.0,50.0,0.0,0.0,35.0,50.0,85.0,31,IK 99
+KVF BEGYNDER,2002-04-20,female,Dorthe Salin Lauridsen,108.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,32,IK 99

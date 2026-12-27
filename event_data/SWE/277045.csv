@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 4 2024 Olofström,2024-10-12,male -55kg,Alvar KARLSSON,45.9,13.0,14.0,-15.0,16.0,17.0,19.0,14.0,19.0,33.0,10,Olofströms FK
+serie 4 2024 Olofström,2024-10-12,male -61kg,Izack KOSKELA,56.8,50.0,53.0,56.0,60.0,64.0,68.0,56.0,68.0,124.0,14,Olofströms FK
+serie 4 2024 Olofström,2024-10-12,male -61kg,Alfred FREDRIKSSON,55.3,25.0,30.0,-32.0,30.0,35.0,38.0,30.0,38.0,68.0,12,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,male -67kg,Caspian RASMUSSEN,63.65,-60.0,60.0,63.0,73.0,76.0,-80.0,63.0,76.0,139.0,14,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,male -73kg,Edvin AXELSSON,67.95,32.0,35.0,37.0,44.0,47.0,50.0,37.0,50.0,87.0,13,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,male -81kg,Milton REHN,75.3,-48.0,-48.0,48.0,64.0,-67.0,67.0,48.0,67.0,115.0,14,Olofströms FK
+serie 4 2024 Olofström,2024-10-12,male -89kg,Johannes WILHEMSSON,88.2,90.0,95.0,101.0,110.0,120.0,-127.0,101.0,120.0,221.0,29,Växjö AK
+serie 4 2024 Olofström,2024-10-12,male -89kg,Andreas JOHANESSON,86.8,76.0,80.0,-84.0,101.0,106.0,110.0,80.0,110.0,190.0,27,Växjö AK
+serie 4 2024 Olofström,2024-10-12,male -89kg,Ville STYRLIND,82.9,70.0,75.0,-80.0,90.0,95.0,-100.0,75.0,95.0,170.0,22,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,male -96kg,Per KARLSSON,91.4,65.0,70.0,75.0,85.0,90.0,-95.0,75.0,90.0,165.0,25,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,male -109kg,Elias AXELSSON,104.85,90.0,95.0,-100.0,100.0,105.0,110.0,95.0,110.0,205.0,20,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,male -109kg,Bastian SELANDER LARSSON,104.8,62.0,64.0,66.0,88.0,-91.0,91.0,66.0,91.0,157.0,14,Olofströms FK
+serie 4 2024 Olofström,2024-10-12,male +109kg,Elvis PERSSON,120.3,103.0,107.0,-112.0,135.0,140.0,145.0,107.0,145.0,252.0,18,Olofströms FK
+serie 4 2024 Olofström,2024-10-12,female -45kg,Mirabelle RASMUSSEN,43.85,18.0,22.0,25.0,25.0,28.0,30.0,25.0,30.0,55.0,13,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,female -45kg,Wintra RASMUSSEN,41.0,10.0,12.0,-15.0,14.0,16.0,18.0,12.0,18.0,30.0,11,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,female -55kg,Wilma ENARSSON,51.35,12.0,14.0,-15.0,15.0,-18.0,-18.0,14.0,15.0,29.0,10,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,female -59kg,Nomi LUNDIN,57.0,20.0,23.0,-28.0,25.0,29.0,32.0,23.0,32.0,55.0,11,Växjö AK
+serie 4 2024 Olofström,2024-10-12,female -59kg,Maya ANDERSSON,58.45,15.0,-18.0,-18.0,20.0,23.0,-26.0,15.0,23.0,38.0,10,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,female -64kg,Sara LUNDGREN,61.15,-59.0,60.0,-63.0,70.0,74.0,78.0,60.0,78.0,138.0,28,Växjö AK
+serie 4 2024 Olofström,2024-10-12,female -64kg,Linn JANSSON,59.6,42.0,44.0,46.0,55.0,58.0,61.0,46.0,61.0,107.0,32,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,female -64kg,Jennie SUNDIN,62.3,39.0,41.0,43.0,52.0,55.0,-58.0,43.0,55.0,98.0,40,Växjö AK
+serie 4 2024 Olofström,2024-10-12,female -71kg,Matilda MATTSSON,68.8,-45.0,-47.0,47.0,55.0,58.0,-60.0,47.0,58.0,105.0,25,Olofströms FK
+serie 4 2024 Olofström,2024-10-12,female -76kg,Matilda MADRUSAN,73.7,60.0,-62.0,-62.0,0.0,0.0,0.0,60.0,0.0,0.0,22,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,female -81kg,Emmie OLSSON,80.75,54.0,-57.0,58.0,64.0,67.0,-70.0,58.0,67.0,125.0,20,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,female -87kg,Josefine HASSESSON,81.25,63.0,66.0,70.0,83.0,86.0,90.0,70.0,90.0,160.0,35,Ronneby AK
+serie 4 2024 Olofström,2024-10-12,female +87kg,Elina BÖRJESSON,101.05,-73.0,73.0,-77.0,95.0,100.0,-105.0,73.0,100.0,173.0,21,Ronneby AK

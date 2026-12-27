@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship,1974-04-27,male 75 kg,Skúli Óskarsson,75.0,110.0,0.0,0.0,135.0,0.0,0.0,110.0,135.0,245.0,26,ICE,S
+Nordic Championship,1974-04-27,male 90 kg,Guðmundur Sigurðsson,90.0,140.0,0.0,0.0,180.0,0.0,0.0,140.0,180.0,320.0,28,ICE,S
+Nordic Championship,1974-04-27,male 110 kg,Óskar Sigurpálsson,110.0,130.0,0.0,0.0,180.0,0.0,0.0,130.0,180.0,310.0,29,ICE,S
+Nordic Championship,1974-04-27,male 110 kg,Gústaf Agnarsson,110.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22,ICE,U23

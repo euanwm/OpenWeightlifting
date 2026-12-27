@@ -1,0 +1,46 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Väsby Open,2019-05-12,male -55kg,David RANGER,52.8,-52.0,-52.0,52.0,-74.0,-78.0,-78.0,52.0,0.0,0.0,29,Fit4Life TK
+Väsby Open,2019-05-12,male -61kg,Kalle LINDHOLM,60.4,58.0,61.0,64.0,65.0,69.0,72.0,64.0,72.0,136.0,19,Spårvägens TLK
+Väsby Open,2019-05-12,male -67kg,Emanuel PIERONG,66.2,84.0,88.0,-91.0,110.0,115.0,118.0,88.0,118.0,206.0,34,Sigtuna AK
+Väsby Open,2019-05-12,male -67kg,Jesse SHI,63.3,-85.0,85.0,90.0,105.0,110.0,-115.0,90.0,110.0,200.0,25,Sundbybergs TK
+Väsby Open,2019-05-12,male -73kg,Olof SVENSSON,72.2,-71.0,-71.0,71.0,91.0,96.0,-101.0,71.0,96.0,167.0,34,Södra TK
+Väsby Open,2019-05-12,male -73kg,Peter WAHLGREN,71.2,65.0,-68.0,-71.0,85.0,88.0,-91.0,65.0,88.0,153.0,63,Stockholms AK
+Väsby Open,2019-05-12,male -81kg,Joel LAGERBERG,80.1,-96.0,98.0,-105.0,130.0,-137.0,-142.0,98.0,130.0,228.0,30,Karlstads AK
+Väsby Open,2019-05-12,male -81kg,Anton ASTRÉN,80.6,93.0,-97.0,-97.0,125.0,-130.0,-130.0,93.0,125.0,218.0,24,Stockholms AK
+Väsby Open,2019-05-12,male -81kg,Isak BERG,77.9,94.0,97.0,100.0,105.0,110.0,-115.0,100.0,110.0,210.0,27,Stockholms AK
+Väsby Open,2019-05-12,male -81kg,Daniel ERIKSSON,74.6,55.0,-60.0,60.0,-90.0,90.0,-95.0,60.0,90.0,150.0,29,Södra TK
+Väsby Open,2019-05-12,male -89kg,Gustav FRÖDEBERG,84.6,85.0,91.0,94.0,115.0,122.0,-125.0,94.0,122.0,216.0,21,Väsby AK
+Väsby Open,2019-05-12,male -89kg,Andreas SCHNEIDER WIRÉN,87.4,80.0,-82.0,82.0,92.0,95.0,-98.0,82.0,95.0,177.0,42,Stockholms AK
+Väsby Open,2019-05-12,male -89kg,Mats WILEEN HULTMAN,87.5,71.0,-75.0,-76.0,-95.0,96.0,-98.0,71.0,96.0,167.0,55,Nordic AK
+Väsby Open,2019-05-12,male -89kg,Fredrik MALMQVIST,87.9,65.0,71.0,-75.0,-90.0,-95.0,-95.0,71.0,0.0,0.0,40,Södra TK
+Väsby Open,2019-05-12,male -96kg,Henrik DAGMALM,95.2,-78.0,82.0,-86.0,-95.0,97.0,-101.0,82.0,97.0,179.0,45,Nordic AK
+Väsby Open,2019-05-12,male -96kg,Jonas IN DE BETOU,94.3,55.0,60.0,-65.0,80.0,85.0,90.0,60.0,90.0,150.0,33,Södra TK
+Väsby Open,2019-05-12,male -96kg,Alexander ANTFOLK,91.8,-116.0,120.0,-122.0,-138.0,-145.0,-145.0,120.0,0.0,0.0,20,AK Nilas
+Väsby Open,2019-05-12,male +109kg,Erik NILSSON,166.6,-110.0,110.0,-118.0,140.0,-143.0,146.0,110.0,146.0,256.0,41,Örebro KK
+Väsby Open,2019-05-12,female -49  kg,Caroline LAGERBORG,46.1,42.0,45.0,-47.0,57.0,60.0,-62.0,45.0,60.0,105.0,33,Fit4Life TK
+Väsby Open,2019-05-12,female -49  kg,Anna TAHMASEBI,48.8,-40.0,-40.0,-40.0,-50.0,-50.0,-50.0,0.0,0.0,0.0,30,Vanheim AK
+Väsby Open,2019-05-12,female -55kg,Gorica KANKARAS-SMAILOVIC,54.0,-60.0,-60.0,60.0,80.0,85.0,-90.0,60.0,85.0,145.0,38,Karlstads AK
+Väsby Open,2019-05-12,female -55kg,Sophia HUZELIUS,54.0,50.0,54.0,57.0,68.0,-73.0,73.0,57.0,73.0,130.0,27,Nordic AK
+Väsby Open,2019-05-12,female -55kg,Dio RATSAMI,53.5,57.0,-60.0,-60.0,68.0,-71.0,-71.0,57.0,68.0,125.0,20,AK Nilas
+Väsby Open,2019-05-12,female -55kg,Malin FAHLANDER,52.8,51.0,54.0,-56.0,58.0,-61.0,-62.0,54.0,58.0,112.0,30,Become an Athlete SS
+Väsby Open,2019-05-12,female -55kg,Joanne KADIR,54.3,35.0,40.0,45.0,50.0,55.0,-60.0,45.0,55.0,100.0,32,Sundbybergs TK
+Väsby Open,2019-05-12,female -59kg,Jessica BORGSTRÖM,56.5,70.0,-74.0,-74.0,82.0,-86.0,-88.0,70.0,82.0,152.0,27,Stockholms AK
+Väsby Open,2019-05-12,female -59kg,Emma WINELL,58.1,60.0,-63.0,-63.0,73.0,77.0,-80.0,60.0,77.0,137.0,23,Become an Athlete SS
+Väsby Open,2019-05-12,female -59kg,Linnea WIIK,58.8,60.0,-63.0,-63.0,70.0,-73.0,73.0,60.0,73.0,133.0,25,Karlstads AK
+Väsby Open,2019-05-12,female -59kg,Mikaela KELLNER,57.2,-50.0,50.0,-53.0,70.0,73.0,76.0,50.0,76.0,126.0,41,Nordic AK
+Väsby Open,2019-05-12,female -59kg,Emilia BRUSEMARK,58.6,52.0,55.0,-58.0,65.0,70.0,-73.0,55.0,70.0,125.0,23,Norrköpings AK
+Väsby Open,2019-05-12,female -64kg,Alva CEDERHOLM,64.0,65.0,68.0,70.0,80.0,83.0,85.0,70.0,85.0,155.0,19,Bifrost AK
+Väsby Open,2019-05-12,female -64kg,Maria LILJEQVIST,60.6,50.0,53.0,-56.0,70.0,73.0,-76.0,53.0,73.0,126.0,41,IK Birka
+Väsby Open,2019-05-12,female -64kg,Lise PEDERSEN,63.5,52.0,-55.0,55.0,70.0,-74.0,-74.0,55.0,70.0,125.0,39,IK Birka
+Väsby Open,2019-05-12,female -64kg,Sara ELFSTRAND,63.0,47.0,51.0,-54.0,-61.0,61.0,-63.0,51.0,61.0,112.0,28,IK Birka
+Väsby Open,2019-05-12,female -64kg,Josefin SASSE,62.7,-45.0,45.0,47.0,57.0,-60.0,-60.0,47.0,57.0,104.0,25,IK Birka
+Väsby Open,2019-05-12,female -64kg,Mariell BRINCH,62.2,38.0,-43.0,43.0,45.0,50.0,54.0,43.0,54.0,97.0,28,Södra TK
+Väsby Open,2019-05-12,female -71kg,Wilma ANTFOLK,66.2,-70.0,-70.0,70.0,88.0,-93.0,-93.0,70.0,88.0,158.0,18,AK Nilas
+Väsby Open,2019-05-12,female -71kg,Carola HANSEN,69.3,43.0,45.0,-47.0,57.0,59.0,-61.0,45.0,59.0,104.0,55,Nordic AK
+Väsby Open,2019-05-12,female -71kg,Caroline SANDSJOE,69.3,-65.0,-70.0,-70.0,0.0,-0.0,-0.0,0.0,0.0,0.0,26,Norrköpings AK
+Väsby Open,2019-05-12,female -76kg,Sarah HÅKANSSON,74.1,52.0,55.0,58.0,60.0,63.0,-66.0,58.0,63.0,121.0,29,Fit4Life TK
+Väsby Open,2019-05-12,female -76kg,Maria AXNÉR,73.1,44.0,46.0,48.0,-56.0,56.0,-58.0,48.0,56.0,104.0,41,Nordic AK
+Väsby Open,2019-05-12,female -81kg,Rebecca BLOMSTRAND,78.2,-47.0,48.0,-50.0,70.0,-75.0,-75.0,48.0,70.0,118.0,29,Become an Athlete SS
+Väsby Open,2019-05-12,female -81kg,Lisa NYQVIST,78.3,52.0,-55.0,-55.0,65.0,-68.0,-68.0,52.0,65.0,117.0,33,Become an Athlete SS
+Väsby Open,2019-05-12,female -87kg,Katarina BOMAN,84.7,-64.0,65.0,69.0,83.0,-87.0,-87.0,69.0,83.0,152.0,45,Upsala TK
+Väsby Open,2019-05-12,female -87kg,Lisa JOHANSSON,84.8,31.0,33.0,36.0,43.0,46.0,-50.0,36.0,46.0,82.0,47,IK Birka

@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Jysk 5-kamp,2011-09-03,male -56kg,Daniel Kristensen,47.0,-56.0,-56.0,56.0,-67.0,-67.0,67.0,56.0,67.0,123.0,14,Forum
+Jysk 5-kamp,2011-09-03,male -56kg,Kasper Bredahl,55.6,-45.0,-45.0,45.0,-57.0,-57.0,57.0,45.0,57.0,102.0,15,VK 49
+Jysk 5-kamp,2011-09-03,male -56kg,Mark Schmidt,40.3,-39.0,-39.0,39.0,-51.0,-51.0,51.0,39.0,51.0,90.0,12,Forum
+Jysk 5-kamp,2011-09-03,male -56kg,Mikkel Hallund Christensen,47.0,-36.0,-36.0,36.0,-46.0,-46.0,46.0,36.0,46.0,82.0,11,AK Jyden
+Jysk 5-kamp,2011-09-03,male -56kg,William Pedersen,38.1,-25.0,-25.0,25.0,-39.0,-39.0,39.0,25.0,39.0,64.0,11,Forum
+Jysk 5-kamp,2011-09-03,male -56kg,Magnus Pedersen,55.3,-27.0,-27.0,27.0,-35.0,-35.0,35.0,27.0,35.0,62.0,11,AK Jyden
+Jysk 5-kamp,2011-09-03,male -56kg,Casper Dokkedal,38.5,-20.0,-20.0,20.0,-30.0,-30.0,30.0,20.0,30.0,50.0,12,VK 49
+Jysk 5-kamp,2011-09-03,male -69kg,Marc Elsted,65.1,-33.0,-33.0,33.0,-50.0,-50.0,50.0,33.0,50.0,83.0,15,VK 49
+Jysk 5-kamp,2011-09-03,male -77kg,Nicklas Jørgensen,69.2,-65.0,-65.0,65.0,-95.0,-95.0,95.0,65.0,95.0,160.0,21,AK Jyden

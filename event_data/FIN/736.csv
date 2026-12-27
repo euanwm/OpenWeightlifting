@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,female 48,Hollmérus Elisabet,38.4,27.0,0,0,35.0,0,0,27.0,35.0,62.0,12,TaSi,jv
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,female 48,Karimo Katariina,44.2,17.0,0,0,21.0,0,0,17.0,21.0,38.0,14,TP,jv
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,female 48,Karimo Maria,34.5,15.0,0,0,21.0,0,0,15.0,21.0,36.0,13,TP,jv
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,female 63,Mustajärvi Jenni,61.7,48.0,0,0,70.0,0,0,48.0,70.0,118.0,17,TP,pk
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,female 69,Holappa Tuula,65.6,45.0,0,0,66.0,0,0,45.0,66.0,111.0,39,TP,jv
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 56,Tähkä Tuukka,51.7,35.0,0,0,46.0,0,0,35.0,46.0,81.0,17,TP,jv
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 56,Hollmérus Jean,34.1,18.0,0,0,27.0,0,0,18.0,27.0,45.0,9,TaSi,jv
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 69,Holappa Joel,67.4,75.0,0,0,90.0,0,0,75.0,90.0,165.0,18,TP,pk
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 69,Peräinen Juho,66.1,38.0,0,0,48.0,0,0,38.0,48.0,86.0,16,TP,pk
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 69,Sipilä Evert,65.0,28.0,0,0,42.0,0,0,28.0,42.0,70.0,10,TP,jv
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 77,Lahtinen Tuukka,71.5,75.0,0,0,90.0,0,0,75.0,90.0,165.0,18,TP,pk
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 94,Brunou Mikko,91.8,97.0,0,0,123.0,0,0,97.0,123.0,220.0,20,TP,pk
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 94,Korpela Markus,90.4,80.0,0,0,100.0,0,0,80.0,100.0,180.0,19,TP,pk
+Tampereen Pyrinnön piirikunnalliset,2017-03-16,male 105,Onnela Janne,96.5,120.0,0,0,148.0,0,0,120.0,148.0,268.0,21,TP,pk

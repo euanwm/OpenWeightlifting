@@ -1,3 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2024-02-17,female - Veteran Kvinner over 40,Hannah Ming Siu Vickers,76,36,38,40,-45,45,-48,40,45,85
-Tromsø AK Seriestevne,2024-02-17,female - Veteran Kvinner over 45,Maria Israelsson,997,43,45,48,53,-55,56,48,56,104
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2024-02-17,female - Veteran Kvinner over 40 76kg,Hannah Ming Siu Vickers,0,36,38,40,-45,45,-48,40,45,85,0,Tromsø AK,Veteran Kvinner over 40,Alfheim klubblokalet
+Tromsø AK Seriestevne,2024-02-17,female - Veteran Kvinner over 45 +87kg,Maria Israelsson,0,43,45,48,53,-55,56,48,56,104,0,Tromsø AK,Veteran Kvinner over 45,Alfheim klubblokalet
+Tromsø AK Seriestevne,2024-02-17,female - Veteran Kvinner over 45 +87kg,Ingvild Bratterud,0,47,52,-55,68,-72,-73,52,68,120,0,Tromsø AK,Veteran Kvinner over 45,Alfheim klubblokalet
+Tromsø AK Seriestevne,2024-02-17,female - Veteran Kvinner over 55 59kg,Eva Bjørkeng,0,-44,44,-47,54,57,-60,44,57,101,0,Tromsø AK,Veteran Kvinner over 55,Alfheim klubblokalet
+Tromsø AK Seriestevne,2024-02-17,male - Senior Menn 96kg,Thomas Nilsen,0,-55,55,58,70,-75,78,58,78,136,0,Tromsø AK,Senior Menn,Alfheim klubblokalet

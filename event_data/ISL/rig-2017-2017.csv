@@ -1,0 +1,18 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+RIG,2017-01-29,female 53 kg,Birna Blöndal Sveinsdóttir,52.55,60.0,63.0,66.0,75.0,77.0,80.0,66.0,80.0,146.0,30,KFA,S
+RIG,2017-01-29,female 63 kg,Þuríður Erla Helgadóttir,60.4,75.0,80.0,-83.0,98.0,103.0,-106.0,80.0,103.0,183.0,26,ARM,S
+RIG,2017-01-29,female 63 kg,Jenni Puputti,59.7,78.0,82.0,-84.0,-93.0,93.0,-97.0,82.0,93.0,175.0,32,FIN,S
+RIG,2017-01-29,female 63 kg,Sólveig Sigurðardóttir,62.8,75.0,-80.0,-80.0,100.0,-106.0,-106.0,75.0,100.0,175.0,22,LFR,U23
+RIG,2017-01-29,female 63 kg,Aníta Líf Aradóttir,62.5,-75.0,75.0,-78.0,95.0,-100.0,-100.0,75.0,95.0,170.0,29,LFR,S
+RIG,2017-01-29,female 63 kg,Katrín Vilhjálmsdóttir,61.0,-63.0,-65.0,66.0,85.0,-88.0,-90.0,66.0,85.0,151.0,31,KFA,S
+RIG,2017-01-29,female 63 kg,Katla Björk Ketilsdóttir,60.4,65.0,-68.0,70.0,80.0,-83.0,-84.0,70.0,80.0,150.0,17,MAS,U17
+RIG,2017-01-29,female 69 kg,Ragnheiður Sara Sigmundsdóttir,68.9,84.0,88.0,91.0,105.0,-110.0,110.0,91.0,110.0,201.0,25,MAS,S
+RIG,2017-01-29,male 77 kg,Davíð Björnsson,76.7,105.0,109.0,-113.0,-130.0,-130.0,130.0,109.0,130.0,239.0,22,ARM,U23
+RIG,2017-01-29,male 77 kg,Einar Ingi Jónsson,70.0,-110.0,-110.0,-110.0,0.0,0.0,0.0,0.0,0.0,0.0,21,LFR,U23
+RIG,2017-01-29,male 85 kg,Björgvin Karl Guðmundsson,84.65,115.0,120.0,128.0,140.0,151.0,157.0,128.0,157.0,285.0,25,HEN,S
+RIG,2017-01-29,male 85 kg,Jere Johansson,81.1,117.0,121.0,124.0,145.0,-150.0,153.0,124.0,153.0,277.0,30,FIN,S
+RIG,2017-01-29,male 85 kg,Daníel Róbertsson,79.95,-115.0,115.0,120.0,135.0,-140.0,-140.0,120.0,135.0,255.0,26,ARM,S
+RIG,2017-01-29,male 94 kg,Jakob Daníel Magnússon,87.2,110.0,115.0,122.0,-140.0,140.0,-145.0,122.0,140.0,262.0,29,LFH,S
+RIG,2017-01-29,male 94 kg,Árni Freyr Bjarnason,91.86,107.0,112.0,117.0,139.0,0.0,0.0,117.0,139.0,256.0,29,ARM,S
+RIG,2017-01-29,male 105 kg,Stefan Agren,104.95,151.0,-157.0,-157.0,-192.0,-192.0,-192.0,151.0,0.0,0.0,29,SWE,S
+RIG,2017-01-29,male 105+ kg,Ingólfur Þór Ævarsson,108.45,125.0,-128.0,-128.0,155.0,164.0,-169.0,125.0,164.0,289.0,26,KFA,S

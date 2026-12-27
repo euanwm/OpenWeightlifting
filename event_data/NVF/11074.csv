@@ -1,12 +1,22 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Klubbmesterskap,2026-06-24,male - Veteran Menn over 55,Jøran Herfjord,110,-90,90,93,109,113,116,93,116,209
-Hitra VK Klubbmesterskap,2026-06-24,female - Senior Kvinner,Katla Ketilsdottir,63,75,80,85,90,95,100,85,100,185
-Hitra VK Klubbmesterskap,2026-06-24,female - Senior Kvinner,Julia Jordanger Loen,77,83,86,88,105,110,112,88,112,200
-Hitra VK Klubbmesterskap,2026-06-24,female - Ungdom Kvinner,Natali Siska,44,27,30,32,39,42,-44,32,42,74
-Hitra VK Klubbmesterskap,2026-06-24,female - Ungdom Kvinner,Solveig Olsen,53,38,40,42,50,53,55,42,55,97
-Hitra VK Klubbmesterskap,2026-06-24,female - Ungdom Kvinner,Sigrid Johanne Røvik,69,48,50,52,54,0,0,52,54,106
-Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn,Alfred Børø,56,15,17,19,19,22,24,19,24,43
-Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn,Lukas Buss,56,19,21,23,23,25,28,23,28,51
-Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn,Brage Aurheim,60,21,-24,24,31,34,36,24,36,60
-Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn,Theo Blåsberg Bjørstad,71,22,-24,24,28,31,33,24,33,57
-Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn,Adam Abou Hassan,79,16,19,22,20,23,27,22,27,49
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Klubbmesterskap,2026-06-24,male - Veteran Menn over 55 110kg,Jøran Herfjord,0,-90,90,93,109,113,116,93,116,209,0,Hitra VK,Veteran Menn over 55,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,female - Senior Kvinner 63kg,Katla Ketilsdottir,0,75,80,85,90,95,100,85,100,185,0,Hitra VK,Senior Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,female - Senior Kvinner 77kg,Julia Jordanger Loen,0,83,86,88,105,110,112,88,112,200,0,Breimsbygda IL,Senior Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,female - Ungdom Kvinner 44kg,Natali Siska,0,27,30,32,39,42,-44,32,42,74,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,female - Ungdom Kvinner 53kg,Solveig Olsen,0,38,40,42,50,53,55,42,55,97,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,female - Ungdom Kvinner 69kg,Sigrid Johanne Røvik,0,48,50,52,54,0,0,52,54,106,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn 56kg,Alfred Børø,0,15,17,19,19,22,24,19,24,43,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn 56kg,Lukas Buss,0,19,21,23,23,25,28,23,28,51,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn 60kg,Brage Aurheim,0,21,-24,24,31,34,36,24,36,60,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn 71kg,Theo Blåsberg Bjørstad,0,22,-24,24,28,31,33,24,33,57,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn 79kg,Adam Abou Hassan,0,16,19,22,20,23,27,22,27,49,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Junior Menn 71kg,Anders Lysø Sletvold,0,59,61,63,78,81,83,63,83,146,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Junior Menn 79kg,Tomack Sand,0,90,94,-98,118,123,-130,94,123,217,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Junior Menn 88kg,Yosef Abou Hassan,0,-65,65,68,85,-90,-90,68,85,153,0,Hitra VK,Junior Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Senior Menn 65kg,Kim Alexander Kvernø,0,90,95,100,115,120,-125,100,120,220,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Senior Menn 79kg,Remy Heggvik Aune,0,105,110,115,145,150,155,115,155,270,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Senior Menn 88kg,Ingimar Jönsson,0,108,-114,120,141,153,-158,120,153,273,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Senior Menn 110kg,Mikal Akseth,0,110,115,-120,130,-135,135,115,135,250,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn 65kg,Emil Røvik,0,-62,62,-66,75,78,-81,62,78,140,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn 79kg,Sindre Lysø Sletvold,0,52,-54,-54,69,72,-74,52,72,124,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2026-06-24,male - Ungdom Menn 88kg,Martin Christoffer Nordgård,0,59,61,-64,-80,80,83,61,83,144,0,Hitra VK,Ungdom Menn,Sandstad

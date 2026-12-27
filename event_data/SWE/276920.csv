@@ -1,0 +1,45 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2024 Kalmar,2024-01-27,male -55kg,Love MODIG,37.4,17.0,-20.0,-20.0,25.0,30.0,33.0,17.0,33.0,50.0,12,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -61kg,Viggo TANNERSTEDT,55.95,35.0,38.0,-41.0,48.0,51.0,55.0,38.0,55.0,93.0,14,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -67kg,Fredrik LJUNGDAHL,63.4,65.0,-69.0,-69.0,87.0,90.0,92.0,65.0,92.0,157.0,31,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,male -73kg,Roy ANDERSSON,72.6,55.0,60.0,-65.0,-75.0,80.0,85.0,60.0,85.0,145.0,52,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,male -73kg,André PETERSSON,68.7,40.0,-43.0,-43.0,45.0,-48.0,48.0,40.0,48.0,88.0,14,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -81kg,Martin BERGSTRÖM,80.2,90.0,95.0,100.0,115.0,120.0,-125.0,100.0,120.0,220.0,31,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -81kg,Magnus SCHÖN,78.65,88.0,91.0,-94.0,103.0,105.0,108.0,91.0,108.0,199.0,44,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -81kg,Henrik ANDERSSON,80.45,65.0,68.0,72.0,75.0,80.0,85.0,72.0,85.0,157.0,45,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,male -81kg,Oskar ERKKI,73.75,55.0,60.0,65.0,65.0,70.0,-75.0,65.0,70.0,135.0,16,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -89kg,Ted OLSSON GUNHAMN,86.55,100.0,105.0,-108.0,130.0,-135.0,-135.0,105.0,130.0,235.0,30,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -89kg,Daniel PERSSON,81.1,-70.0,70.0,-75.0,90.0,95.0,-100.0,70.0,95.0,165.0,35,Ronneby AK
+Serie 1 2024 Kalmar,2024-01-27,male -89kg,Sebastian SANDELL,83.5,65.0,70.0,-75.0,75.0,80.0,85.0,70.0,85.0,155.0,30,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,male -89kg,Hugo JENSEN,86.2,38.0,-40.0,40.0,48.0,50.0,55.0,40.0,55.0,95.0,15,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -96kg,Jesper EMILSSON,95.7,95.0,-100.0,100.0,135.0,140.0,145.0,100.0,145.0,245.0,33,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -96kg,Johannes WILHEMSSON,91.3,90.0,95.0,100.0,115.0,121.0,126.0,100.0,126.0,226.0,29,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,male -96kg,Jerker KARLSSON,95.2,90.0,95.0,100.0,120.0,125.0,-130.0,100.0,125.0,225.0,44,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,male -96kg,Thony RAGNARSSON,90.3,76.0,-80.0,80.0,97.0,-102.0,102.0,80.0,102.0,182.0,55,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -96kg,Anders PETERSÉN,90.15,65.0,70.0,75.0,90.0,95.0,-100.0,75.0,95.0,170.0,53,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -96kg,Thomas LUNDH,92.1,45.0,50.0,-55.0,70.0,75.0,80.0,50.0,80.0,130.0,65,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,male -102kg,Andreas FRANSSON,100.65,105.0,112.0,117.0,145.0,152.0,158.0,117.0,158.0,275.0,33,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -102kg,Filip RUDBRATT,97.95,95.0,100.0,105.0,125.0,130.0,-135.0,105.0,130.0,235.0,29,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male -102kg,Uldis LUNDIN,101.15,90.0,95.0,100.0,120.0,-125.0,-125.0,100.0,120.0,220.0,42,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,male -102kg,Tommie LUNDSTEDT,99.75,35.0,-38.0,38.0,40.0,45.0,-48.0,38.0,45.0,83.0,75,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,male -109kg,Johan TAPPER,102.35,97.0,102.0,-106.0,115.0,120.0,125.0,102.0,125.0,227.0,32,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,male +109kg,Emil ANDERSSON,124.85,100.0,-105.0,105.0,120.0,126.0,-131.0,105.0,126.0,231.0,25,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -55kg,Emma VO,52.35,35.0,39.0,-41.0,53.0,56.0,60.0,39.0,60.0,99.0,16,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,female -59kg,Chanica NORD,56.95,45.0,48.0,50.0,63.0,-66.0,67.0,50.0,67.0,117.0,47,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,female -59kg,Tuwa FRENNESSON,56.75,-40.0,40.0,-43.0,43.0,-46.0,-46.0,40.0,43.0,83.0,16,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -59kg,Nomi LUNDIN,55.45,18.0,20.0,22.0,20.0,25.0,28.0,22.0,28.0,50.0,11,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,female -64kg,Moa HENRIKSSON,62.2,-77.0,77.0,-80.0,95.0,98.0,101.0,77.0,101.0,178.0,25,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -64kg,Katarina VUORENSYRJÄ EMILSSON,59.05,70.0,74.0,-77.0,82.0,86.0,-88.0,74.0,86.0,160.0,29,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -64kg,Lisa NYSTRÖM,63.0,62.0,65.0,-68.0,73.0,77.0,80.0,65.0,80.0,145.0,34,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -64kg,Sara LUNDGREN,59.75,54.0,57.0,60.0,70.0,73.0,76.0,60.0,76.0,136.0,27,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,female -71kg,Alva NELDEMYR,64.65,65.0,68.0,71.0,85.0,90.0,94.0,71.0,94.0,165.0,23,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -71kg,Emmie ÅKESSON,68.25,61.0,64.0,67.0,80.0,84.0,88.0,67.0,88.0,155.0,26,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -71kg,Emma WENNERSTRÖM,68.3,57.0,61.0,65.0,72.0,78.0,-83.0,65.0,78.0,143.0,29,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -71kg,Josefin GUSTAFSSON,66.0,50.0,53.0,-55.0,62.0,-65.0,65.0,53.0,65.0,118.0,34,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female -71kg,Stina KARLSSON,64.5,20.0,22.0,-25.0,25.0,30.0,32.0,22.0,32.0,54.0,17,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,female -76kg,Hanna GLAD,74.5,55.0,58.0,61.0,75.0,80.0,83.0,61.0,83.0,144.0,30,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,female -76kg,Annie MALM,73.9,54.0,58.0,-62.0,66.0,69.0,-72.0,58.0,69.0,127.0,31,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,female -81kg,Julia THOR,80.55,35.0,38.0,42.0,42.0,46.0,50.0,42.0,50.0,92.0,28,Växjö AK
+Serie 1 2024 Kalmar,2024-01-27,female -87kg,Moa PETERSÉN,84.0,60.0,63.0,67.0,75.0,80.0,85.0,67.0,85.0,152.0,24,Kalmar AK
+Serie 1 2024 Kalmar,2024-01-27,female +87kg,Elisa BENNEKOV,106.25,50.0,53.0,-56.0,57.0,-61.0,61.0,53.0,61.0,114.0,23,Värnamo AK
+Serie 1 2024 Kalmar,2024-01-27,female +87kg,Erica LEJON,89.25,40.0,43.0,-45.0,48.0,-51.0,53.0,43.0,53.0,96.0,16,Kalmar AK

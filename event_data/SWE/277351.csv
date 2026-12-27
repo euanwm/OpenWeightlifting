@@ -1,0 +1,46 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 Göteborg 2026,2026-02-28,male -60kg,Sahand SHOKOHI,59.95,63.0,-66.0,66.0,-80.0,-83.0,-83.0,66.0,0.0,0.0,31,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,male -79kg,Noah VIKLUND,76.85,90.0,-95.0,-95.0,105.0,110.0,-114.0,90.0,110.0,200.0,23,Falu AK
+Serie 2 Göteborg 2026,2026-02-28,male -88kg,David BÖRJESSON,87.95,120.0,125.0,-130.0,145.0,155.0,-160.0,125.0,155.0,280.0,32,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,male -88kg,Kim CARLSSON,83.65,111.0,115.0,-120.0,141.0,145.0,150.0,115.0,150.0,265.0,31,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,male -88kg,Ceasar THORP,86.85,-92.0,95.0,98.0,105.0,-110.0,-110.0,98.0,105.0,203.0,19,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,male -88kg,Joel HILDINGSSON,86.15,-83.0,-85.0,85.0,-112.0,-112.0,112.0,85.0,112.0,197.0,26,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,male -88kg,Andreas ODÉN,81.65,70.0,75.0,78.0,90.0,93.0,96.0,78.0,96.0,174.0,44,Atletakademin TK
+Serie 2 Göteborg 2026,2026-02-28,male -94kg,Tobias HELSING,89.65,108.0,114.0,-120.0,135.0,140.0,145.0,114.0,145.0,259.0,25,Atletakademin TK
+Serie 2 Göteborg 2026,2026-02-28,male -94kg,Olof GRETER,89.35,106.0,110.0,-119.0,126.0,134.0,140.0,110.0,140.0,250.0,23,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,male -94kg,Christian HARTMAN,89.75,97.0,105.0,112.0,125.0,131.0,136.0,112.0,136.0,248.0,29,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,male -94kg,Charlie KARLSSON,89.25,106.0,-110.0,-110.0,125.0,130.0,135.0,106.0,135.0,241.0,33,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,male -94kg,Felix HILLE-DAHL,90.45,87.0,91.0,95.0,115.0,122.0,128.0,95.0,128.0,223.0,28,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,male -94kg,Zaid MORALES MARTINEZ,91.45,80.0,85.0,-88.0,-105.0,105.0,-110.0,85.0,105.0,190.0,35,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,male -110kg,Christopher VILAGI,97.35,130.0,137.0,141.0,160.0,166.0,171.0,141.0,171.0,312.0,30,Falu AK
+Serie 2 Göteborg 2026,2026-02-28,male -110kg,Klas EKBERG,107.45,122.0,128.0,133.0,152.0,158.0,163.0,133.0,163.0,296.0,29,Falu AK
+Serie 2 Göteborg 2026,2026-02-28,male -110kg,Ivar OLSSON,97.95,120.0,-125.0,-125.0,150.0,155.0,160.0,120.0,160.0,280.0,32,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,male -110kg,Erik EKLUND,108.95,115.0,-120.0,120.0,132.0,139.0,146.0,120.0,146.0,266.0,33,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,male -110kg,Anton WIBERG,96.85,100.0,105.0,109.0,123.0,127.0,131.0,109.0,131.0,240.0,29,Falu AK
+Serie 2 Göteborg 2026,2026-02-28,male -110kg,Shian AMEDI,109.05,105.0,110.0,-115.0,125.0,-130.0,0.0,110.0,125.0,235.0,31,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,male +110kg,Joen VIKINGSSON SJÖBLOM,113.85,160.0,165.0,170.0,195.0,203.0,207.0,170.0,207.0,377.0,22,C4 KS
+Serie 2 Göteborg 2026,2026-02-28,male +110kg,Hugo OTTOSSON,110.85,-155.0,155.0,-161.0,190.0,200.0,-207.0,155.0,200.0,355.0,24,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,male +110kg,Victor SUNDH,110.45,145.0,150.0,-154.0,185.0,194.0,201.0,150.0,201.0,351.0,22,Falu AK
+Serie 2 Göteborg 2026,2026-02-28,male +110kg,Mikael LENNEFORS,123.65,-120.0,-120.0,-120.0,140.0,-150.0,-150.0,0.0,140.0,0.0,31,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,female -58kg,Giada VENTURINI,57.75,53.0,56.0,60.0,70.0,75.0,-80.0,60.0,75.0,135.0,30,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -58kg,Maria POLUKAROVA,54.55,41.0,-43.0,43.0,57.0,60.0,62.0,43.0,62.0,105.0,33,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,female -58kg,Millicent JOHANNESSON WINTERQVIST,53.95,38.0,40.0,42.0,50.0,-52.0,-53.0,42.0,50.0,92.0,19,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -63kg,Fanny HEDBERG,61.35,-63.0,-65.0,-65.0,70.0,75.0,80.0,0.0,80.0,0.0,40,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,female -69kg,Anna SJÖKVIST,66.35,70.0,75.0,80.0,90.0,96.0,102.0,80.0,102.0,182.0,28,KK ELEIKO
+Serie 2 Göteborg 2026,2026-02-28,female -69kg,Tilde MUHRMAN,64.35,65.0,68.0,71.0,85.0,90.0,95.0,71.0,95.0,166.0,21,Falu AK
+Serie 2 Göteborg 2026,2026-02-28,female -69kg,Tyra JOHANSSON,64.25,55.0,60.0,64.0,55.0,60.0,66.0,64.0,66.0,130.0,24,KK ELEIKO
+Serie 2 Göteborg 2026,2026-02-28,female -69kg,Ebba TINGSTRÖM,64.95,45.0,48.0,50.0,65.0,69.0,73.0,50.0,73.0,123.0,29,KK ELEIKO
+Serie 2 Göteborg 2026,2026-02-28,female -69kg,Tove LINDGREN,64.85,43.0,48.0,-53.0,59.0,65.0,69.0,48.0,69.0,117.0,22,Atletakademin TK
+Serie 2 Göteborg 2026,2026-02-28,female -69kg,Molly DEWRANG,64.35,45.0,48.0,51.0,53.0,57.0,62.0,51.0,62.0,113.0,17,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -69kg,Felicia ELLYSDOTTER,63.95,40.0,43.0,-47.0,55.0,60.0,-64.0,43.0,60.0,103.0,28,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,female -77kg,Alva CEDERHOLM,73.45,80.0,-84.0,84.0,100.0,105.0,108.0,84.0,108.0,192.0,26,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -77kg,Anna BUCHWALD,75.55,73.0,77.0,80.0,90.0,95.0,-101.0,80.0,95.0,175.0,27,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -77kg,Erika GREEN,70.45,65.0,-68.0,70.0,85.0,90.0,95.0,70.0,95.0,165.0,32,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -77kg,Alexandra VATANT,72.55,57.0,-59.0,59.0,-74.0,74.0,76.0,59.0,76.0,135.0,38,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -77kg,Marielle SCHÖN,73.75,56.0,59.0,-61.0,72.0,75.0,-77.0,59.0,75.0,134.0,43,Crossfit Gothernburg
+Serie 2 Göteborg 2026,2026-02-28,female -77kg,Hanna WIDLUND,72.75,50.0,53.0,56.0,65.0,70.0,73.0,56.0,73.0,129.0,37,KK ELEIKO
+Serie 2 Göteborg 2026,2026-02-28,female -77kg,Meja DEWRANG,69.45,42.0,45.0,49.0,53.0,56.0,60.0,49.0,60.0,109.0,19,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -86kg,Ásdís HJÁLMSDÓTTIR ANNERUD,82.05,76.0,-80.0,81.0,100.0,104.0,107.0,81.0,107.0,188.0,40,Vagnhallen AK
+Serie 2 Göteborg 2026,2026-02-28,female -86kg,Caroline GERTMO,79.65,45.0,48.0,-50.0,67.0,70.0,73.0,48.0,73.0,121.0,45,Nordic AK
+Serie 2 Göteborg 2026,2026-02-28,female +86kg,Madeleine HULTÉN,95.15,79.0,-82.0,-83.0,102.0,107.0,110.0,79.0,110.0,189.0,27,Fysiken AK
+Serie 2 Göteborg 2026,2026-02-28,female +86kg,Alexandra HALDORSEN,109.45,58.0,-61.0,-62.0,79.0,83.0,-88.0,58.0,83.0,141.0,36,Vagnhallen AK

@@ -1,0 +1,8 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+INT.TOURNAMENT,1998-09-12,male,Armenak Takhmazian,68.0,130.0,0.0,0.0,150.0,0.0,0.0,130.0,150.0,280.0,26,VK Kono
+INT.TOURNAMENT,1998-09-12,male,Thomas Rosenfeldt,93.0,122.5,0.0,0.0,160.0,0.0,0.0,122.5,160.0,282.5,22,IK 99
+INT.TOURNAMENT,1998-09-12,male,Jesper Jørgensen,79.0,117.5,0.0,0.0,142.5,0.0,0.0,117.5,142.5,260.0,21,AK Jyden
+INT.TOURNAMENT,1998-09-12,male,Sonny Hartmann,62.0,0.0,0.0,0.0,125.0,0.0,0.0,0.0,125.0,0.0,30,AK Odin
+INT.TOURNAMENT,1998-09-12,female,Lisbeth Østergaard,52.0,62.5,0.0,0.0,72.5,0.0,0.0,62.5,72.5,135.0,24,AK Jyden
+INT.TOURNAMENT,1998-09-12,female,Tina Beiter,68.0,67.5,0.0,0.0,92.5,0.0,0.0,67.5,92.5,160.0,29,IK 99
+INT.TOURNAMENT,1998-09-12,female,Mette Brynjolf Jepsen,62.0,57.5,0.0,0.0,72.5,0.0,0.0,57.5,72.5,130.0,28,IK 99

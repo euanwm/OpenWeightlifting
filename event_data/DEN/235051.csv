@@ -1,0 +1,30 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JM-BEGYNDER,1994-04-29,male,Finn Olsen,92.0,102.5,0.0,0.0,125.0,0.0,0.0,102.5,125.0,227.5,28,AK Heros
+JM-BEGYNDER,1994-04-29,male,Tom O. Jensen,99.0,92.5,0.0,0.0,127.5,0.0,0.0,92.5,127.5,220.0,34,VK 49
+JM-BEGYNDER,1994-04-29,male,Jacob Jensen,72.0,82.5,0.0,0.0,105.0,0.0,0.0,82.5,105.0,187.5,15,VK 49
+JM-BEGYNDER,1994-04-29,male,Ben Cato Jørgensen,69.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,26,VK 49
+JM-BEGYNDER,1994-04-29,male,Jan Severinsen,58.0,65.0,0.0,0.0,90.0,0.0,0.0,65.0,90.0,155.0,14,AK Frem
+JM-BEGYNDER,1994-04-29,male,Benny Jensen,100.0,92.5,0.0,0.0,105.0,0.0,0.0,92.5,105.0,197.5,29,AK Jyden
+JM-BEGYNDER,1994-04-29,male,Dennis Hoffmann,73.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,17,AK Odin
+JM-BEGYNDER,1994-04-29,male,Dennis Østergård,68.0,75.0,0.0,0.0,80.0,0.0,0.0,75.0,80.0,155.0,16,AK Frem
+JM-BEGYNDER,1994-04-29,male,Claus Kappel,79.0,70.0,0.0,0.0,92.5,0.0,0.0,70.0,92.5,162.5,27,VK 49
+JM-BEGYNDER,1994-04-29,male,Peter Pedersen,69.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,16,AK Jyden
+JM-BEGYNDER,1994-04-29,male,Kenneth Hansen,58.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,14,AK Jyden
+JM-BEGYNDER,1994-04-29,male,Michael Pedersen,104.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,27,AK Jyden
+JM-BEGYNDER,1994-04-29,male,Daniel Bærentsen,36.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,12,AK Jyden
+JM-BEGYNDER,1994-04-29,male,Søren Gandrup,64.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,14,AK Frem
+JM-BEGYNDER,1994-04-29,male,Benno Thomsen,73.0,60.0,0.0,0.0,77.5,0.0,0.0,60.0,77.5,137.5,17,AK Jyden
+JM-BEGYNDER,1994-04-29,male,Flemming Jakobsen,47.0,42.5,0.0,0.0,50.0,0.0,0.0,42.5,50.0,92.5,14,AK Frem
+JM-BEGYNDER,1994-04-29,male,Per Bach Pedersen,76.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,22,VK 49
+JM-BEGYNDER,1994-04-29,male,Mikkel Henriksen,53.0,35.0,0.0,0.0,50.0,0.0,0.0,35.0,50.0,85.0,13,AK Frem
+JM-BEGYNDER,1994-04-29,male,Thomas Nyborg,58.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,14,AK Frem
+JM-BEGYNDER,1994-04-29,male,Kasper Kannik,43.0,30.0,0.0,0.0,32.5,0.0,0.0,30.0,32.5,62.5,11,AK Jyden
+JM-BEGYNDER,1994-04-29,male,Brian Severinsen,36.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,10,AK Frem
+JM-BEGYNDER,1994-04-29,male,Peter Knudsen,47.0,20.0,0.0,0.0,32.5,0.0,0.0,20.0,32.5,52.5,12,VK 49
+JM-BEGYNDER,1994-04-29,male,Jesper Gadegård,37.0,17.5,0.0,0.0,20.0,0.0,0.0,17.5,20.0,37.5,10,VK 49
+JM-BEGYNDER,1994-04-29,male,Christian Birkebæk,46.0,17.5,0.0,0.0,20.0,0.0,0.0,17.5,20.0,37.5,10,VK 49
+JM-BEGYNDER,1994-04-29,male,Jakob Bolther,59.0,72.5,0.0,0.0,0.0,0.0,0.0,72.5,0.0,0.0,18,AK Frem
+JM-BEGYNDER,1994-04-29,female,Lene Spangsmann Madsen,70.0,55.5,0.0,0.0,70.5,0.0,0.0,55.5,70.5,126.0,21,AK Jyden
+JM-BEGYNDER,1994-04-29,female,Tulle Krøyer,74.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,19,AK Jyden
+JM-BEGYNDER,1994-04-29,female,Annitta Henriksen,64.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,27,AK Heros
+JM-BEGYNDER,1994-04-29,female,Helle Larsen,56.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,25,AK Jyden

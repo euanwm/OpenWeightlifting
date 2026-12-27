@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 45kg,Fred Ove Østhus,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,Tysvær VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 45kg,Tor Arne Faafeng,0,32.5,0,0,45.0,0,0,32.5,45.0,77.5,0,Stavanger VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 45kg,Remi Håland,0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,0,Tysvær VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 45kg,Svein-Ove Valdersnes Hamre,0,17.5,0,0,27.5,0,0,17.5,27.5,45.0,0,AK Bjørgvin,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 50kg,Tom André Nevland,0,47.5,0,0,65.0,0,0,47.5,65.0,112.5,0,Stavanger VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 50kg,Svein Vold,0,27.5,0,0,37.5,0,0,27.5,37.5,65.0,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 56kg,Morten Kolstø,0,67.5,0,0,87.5,0,0,67.5,87.5,155.0,0,Stavanger VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 56kg,Åsmund Sveinsvoll,0,67.5,0,0,80.0,0,0,67.5,80.0,147.5,0,Voll IL,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 56kg,Tor-Ole Dahlø,0,50.0,0,0,62.5,0,0,50.0,62.5,112.5,0,Hitra VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 56kg,John Olsen,0,42.5,0,0,60.0,0,0,42.5,60.0,102.5,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 62kg,Jostein Frøyd,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Larvik AK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 62kg,Duoc van Duong,0,60.0,0,0,77.5,0,0,60.0,77.5,137.5,0,Larvik AK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 62kg,Øyvind Bertelsen,0,60.0,0,0,72.5,0,0,60.0,72.5,132.5,0,Tysvær VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 62kg,Raymond Herredsvela,0,50.0,0,0,67.5,0,0,50.0,67.5,117.5,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 62kg,Daniel Nedrevåge,0,42.5,0,0,55.0,0,0,42.5,55.0,97.5,0,Tønsberg-Kam.,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 69kg,Håvard Mattingsdal,0,85.0,0,0,107.5,0,0,85.0,107.5,192.5,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 69kg,Arild Valdersnes Hamre,0,72.5,0,0,95.0,0,0,72.5,95.0,167.5,0,AK Bjørgvin,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 69kg,Tormod B. Skar,0,57.5,0,0,77.5,0,0,57.5,77.5,135.0,0,Tønsberg-Kam.,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 77kg,Morten Gjersvik,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 77kg,Are Kiel,0,82.5,0,0,100.0,0,0,82.5,100.0,182.5,0,Nidelv IL,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 77kg,Asgeir Sandstad,0,77.5,0,0,92.5,0,0,77.5,92.5,170.0,0,Hitra VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 77kg,Ørjan Stubhaug,0,55.0,0,0,72.5,0,0,55.0,72.5,127.5,0,Tambarskjelvar IL,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 77kg,Tormod Lie,0,55.0,0,0,72.5,0,0,55.0,72.5,127.5,0,Haugesund VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 77kg,Lars Dehli,0,47.5,0,0,72.5,0,0,47.5,72.5,120.0,0,Tønsberg-Kam.,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 77kg,Ronny Mæland,0,50.0,0,0,65.0,0,0,50.0,65.0,115.0,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 85kg,Jim Ruben Kristoffersen,0,82.5,0,0,100.0,0,0,82.5,100.0,182.5,0,Tønsberg-Kam.,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 85kg,Bjørn Jensen,0,72.5,0,0,85.0,0,0,72.5,85.0,157.5,0,Hitra VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 85kg,Stian Skeiseid,0,65.0,0,0,85.0,0,0,65.0,85.0,150.0,0,Haugesund VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 85kg,Øyvind Aase,0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 85kg,Roger Haver,0,42.5,0,0,65.0,0,0,42.5,65.0,107.5,0,Vigrestad IK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn 85kg,Thomas Solheim,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Tambarskjelvar IL,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Ungdom Menn +85kg,Jan Inge Hammer,0,70.0,0,0,100.0,0,0,70.0,100.0,170.0,0,Tysvær VK,Ungdom Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Junior Menn 77kg,Per Hordnes,0,92.5,0,0,112.5,0,0,92.5,112.5,205.0,0,AK Bjørgvin,Junior Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Junior Menn 85kg,Lars Vegard Jahnsen,0,100.0,0,0,117.5,0,0,100.0,117.5,217.5,0,Tønsberg-Kam.,Junior Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Junior Menn 85kg,Øyvind Holth Johansen,0,67.5,0,0,87.5,0,0,67.5,87.5,155.0,0,Tønsberg-Kam.,Junior Menn,Stavanger
+Stavanger VK NM Ungdom,1999-04-24,male - Junior Menn 94kg,Kim-Rune Edvardsen,0,110.0,0,0,137.5,0,0,110.0,137.5,247.5,0,AK Bjørgvin,Junior Menn,Stavanger

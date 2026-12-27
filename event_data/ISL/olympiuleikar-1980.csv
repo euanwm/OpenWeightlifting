@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Ólympíuleikar,1980-01-01,male 82.5 kg,Þorsteinn Leifsson,77.9,125.0,0.0,0.0,0.0,0.0,0.0,125.0,0.0,0.0,19,ICE,U20
+Ólympíuleikar,1980-01-01,male 90 kg,Guðmundur Helgi Helgason,86.25,135.0,0.0,0.0,160.0,0.0,0.0,135.0,160.0,295.0,19,ICE,U20
+Ólympíuleikar,1980-01-01,male 100 kg,Birgir Þór Borgþórsson,95.95,147.5,0.0,0.0,182.5,0.0,0.0,147.5,182.5,330.0,22,ICE,U23

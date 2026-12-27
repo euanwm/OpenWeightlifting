@@ -1,7 +1,44 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Ariela Giertsen Lind,45,15,17,19,17,20,22,19,22,41
-Hitra VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner,Emma Vittring,76,67,-70,70,88,92,95,70,95,165
-Hitra VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Hedda Øverli,996,55,58,60,74,77,80,60,80,140
-Hitra VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner,Marte Walseth,76,53,57,-60,65,70,-73,57,70,127
-Hitra VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner,Ronja Lenvik,59,68,-71,-71,84,-88,-88,68,84,152
-Hitra VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Vilma Kornelie Hetle,55,32,34,-36,41,43,45,34,45,79
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 76kg,Marte Walseth,0,53,57,-60,65,70,-73,57,70,127,0,Nidelv IL,Junior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 59kg,Ronja Lenvik,0,68,-71,-71,84,-88,-88,68,84,152,0,Hitra VK,Junior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner +81kg,Hedda Øverli,0,55,58,60,74,77,80,60,80,140,0,Tromsø AK,Ungdom Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 76kg,Emma Vittring,0,67,-70,70,88,92,95,70,95,165,0,Tromsø AK,Junior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 45kg,Ariela Giertsen Lind,0,15,17,19,17,20,22,19,22,41,0,Trondheim AK,Ungdom Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 55kg,Vilma Kornelie Hetle,0,32,34,-36,41,43,45,34,45,79,0,Trondheim AK,Ungdom Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Sondre Fredriksen,0,38,40,42,52,54,56,42,56,98,0,Nidelv IL,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 49kg,Roland Siska,0,30,33,-35,40,45,48,33,48,81,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 55kg,Alexander Stormoen Bruun,0,15,18,20,17,-20,20,20,20,40,0,Nidelv IL,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 55kg,Christian Wedø,0,-20,20,-22,25,27,30,20,30,50,0,Nidelv IL,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Jesper Øvermo Johansen,0,26,-27,27,26,28,31,27,31,58,0,Nidelv IL,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 67kg,Tomack Sand,0,65,-69,-69,85,90,-94,65,90,155,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Rene Djupå,0,64,67,-70,73,76,78,67,78,145,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 81kg,Ruben Bjerkan,0,68,72,76,93,97,100,76,100,176,0,Nidelv IL,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 89kg,Adrian Skauge,0,85,89,-92,98,103,-107,89,103,192,0,Nidelv IL,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Junior Menn 102kg,William Stormoen,0,-87,-87,87,-105,107,110,87,110,197,0,Nidelv IL,Junior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 81kg,Emilian V Roulet-Dubonet,0,65,68,70,82,85,87,70,87,157,0,Nidelv IL,Ungdom Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 49kg,Kristina Aas,0,27,29,31,38,42,44,31,44,75,0,Tromsø AK,Senior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 87kg,Lindsey Martinsen,0,44,47,50,60,64,67,50,67,117,0,Tromsø AK,Senior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 81kg,Sarah Mari Sande,0,58,60,-62,-73,73,-76,60,73,133,0,Trondheim AK,Senior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner +87kg,Linda Johansen,0,-48,48,51,57,60,63,51,63,114,0,Tromsø AK,Senior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 71kg,Maria Storteig,0,65,67,-70,85,90,-92,67,90,157,0,Aasgård FVK,Senior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 64kg,Sol Anette Waaler,0,-85,85,87,103,105,-107,87,105,192,0,Trondheim AK,Senior Kvinner,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 45 87kg,Maria Israelsson,0,41,44,46,48,51,53,46,53,99,0,Tromsø AK,Veteran Kvinner over 45,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 45 87kg,Ingvild Bratterud,0,48,50,53,60,64,67,53,67,120,0,Tromsø AK,Veteran Kvinner over 45,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 40 87kg,Vibeke Aune,0,27,30,-35,40,45,50,30,50,80,0,Tromsø AK,Veteran Kvinner over 40,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 45 71kg,Caroline Moen,0,35,37,-38,52,-54,55,37,55,92,0,Trondheim AK,Veteran Kvinner over 45,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 35 71kg,Susanne Eide,0,33,-35,-35,43,45,47,33,47,80,0,Trondheim AK,Veteran Kvinner over 35,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 35 81kg,Elisabeth Settem,0,54,57,60,72,74,76,60,76,136,0,Trondheim AK,Veteran Kvinner over 35,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 73kg,Adrian Mendis,0,85,-90,90,115,-120,120,90,120,210,0,Aasgård FVK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 73kg,Elijah Nhat Hoang,0,80,85,90,100,105,-110,90,105,195,0,Nidelv IL,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 73kg,Marius Haranes,0,90,-93,-94,-112,-112,-112,90,0.0,0.0,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 81kg,Bengt William Bokn,0,70,74,-77,100,-103,-103,74,100,174,0,Trondheim AK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 81kg,Andreas Fernando Engebretsen,0,88,91,94,118,122,126,94,126,220,0,Trondheim AK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 81kg,Mats Hofstad,0,110,115,120,121,130,0,120,130,250,0,Trondheim AK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 50 96kg,Rune Støkken Lind,0,70,75,80,86,90,94,80,94,174,0,Trondheim AK,Veteran Menn over 50,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 89kg,Remy Heggvik Aune,0,111,116,-118,150,155,-158,116,155,271,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,90,95,-102,110,118,122,95,122,217,0,Hitra VK,Veteran Menn over 55,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 96kg,Bjørn Moe,0,100,-105,105,130,-135,-135,105,130,235,0,Aasgård FVK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 75 96kg,Reidar Vårvik,0,40,45,50,55,60,-65,50,60,110,0,Trondheim AK,Veteran Menn over 75,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 109kg,Mikal Akseth,0,-120,123,-128,-160,-160,-160,123,0.0,0.0,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 89kg,Torbjørn Øverås,0,95,100,-105,120,-125,125,100,125,225,0,Trondheim AK,Senior Menn,Sandstad
+Hitra VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 89kg,Sigurd Haug Korsvoll,0,110,117,120,145,-153,-155,120,145,265,0,Trondheim AK,Senior Menn,Sandstad

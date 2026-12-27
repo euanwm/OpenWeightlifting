@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 50,Bjørn Tore Wiik,96,-80,80,-88,98,103,-107,80,103,183
-Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 80,Leif Hepsø,109,53,57,-59,73,-77,77,57,77,134
-Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 45,Olav Roger Laugen,81,47,50,54,60,65,67,54,67,121
-Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 55,Robert Finnanger,81,55,-60,-60,73,-76,76,55,76,131
-Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 75,William Wågan,81,30,35,-36,35,40,42,35,42,77
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 50 96kg,Bjørn Tore Wiik,0,-80,80,-88,98,103,-107,80,103,183,0,Namsos VK,Veteran Menn over 50,Namsoshallen
+Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 80 109kg,Leif Hepsø,0,53,57,-59,73,-77,77,57,77,134,0,Namsos VK,Veteran Menn over 80,Namsoshallen
+Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 45 81kg,Olav Roger Laugen,0,47,50,54,60,65,67,54,67,121,0,Namsos VK,Veteran Menn over 45,Namsoshallen
+Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 55 81kg,Robert Finnanger,0,55,-60,-60,73,-76,76,55,76,131,0,Namsos VK,Veteran Menn over 55,Namsoshallen
+Namsos VK Seriestevne,2024-03-21,male - Veteran Menn over 75 81kg,William Wågan,0,30,35,-36,35,40,42,35,42,77,0,Namsos VK,Veteran Menn over 75,Namsoshallen

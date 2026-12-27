@@ -1,0 +1,51 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Konos julestævne,2019-11-30,male,Christian Deichgraeber,88.2,117.0,-124.0,127.0,140.0,-146.0,151.0,127.0,151.0,278.0,26,VK Kono
+Konos julestævne,2019-11-30,male,Johannes Birk Poulsen,101.2,-120.0,125.0,-131.0,-150.0,151.0,-160.0,125.0,151.0,276.0,21,Århus Atlet Klub
+Konos julestævne,2019-11-30,male,Kristian Hans Behrenthz Frederiksen,96.2,111.0,116.0,-121.0,140.0,145.0,-150.0,116.0,145.0,261.0,26,AK Jyden
+Konos julestævne,2019-11-30,male,Andreas Lindhardt Mogensen,89.0,100.0,105.0,110.0,-135.0,135.0,140.0,110.0,140.0,250.0,21,Sportshøjskolen
+Konos julestævne,2019-11-30,male,Mathias Feraran Agersø,95.8,115.0,-123.0,-126.0,135.0,-141.0,-146.0,115.0,135.0,250.0,24,Århus Atlet Klub
+Konos julestævne,2019-11-30,male,Marcus Traber,79.6,80.0,85.0,-90.0,105.0,115.0,119.0,85.0,119.0,204.0,18,VK Esbern Snare
+Konos julestævne,2019-11-30,male,Niklas Enevoldsen,93.8,90.0,-95.0,100.0,108.0,-115.0,120.0,100.0,120.0,220.0,18,Svendborg Atlet Club
+Konos julestævne,2019-11-30,male,Daniel Aagaard Rasmussen,78.1,85.0,90.0,-94.0,105.0,111.0,-116.0,90.0,111.0,201.0,33,Århus Atlet Klub
+Konos julestævne,2019-11-30,male,Kristian Juul,79.9,80.0,86.0,91.0,107.0,112.0,-118.0,91.0,112.0,203.0,29,VK Kono
+Konos julestævne,2019-11-30,male,Simon Zepernick,95.2,95.0,100.0,-103.0,115.0,-120.0,-120.0,100.0,115.0,215.0,26,AK Jyden
+Konos julestævne,2019-11-30,male,Jakob Bernstein,75.9,75.0,81.0,-85.0,102.0,110.0,-115.0,81.0,110.0,191.0,21,Sportshøjskolen
+Konos julestævne,2019-11-30,male,Rasmus Knudsen,80.8,-84.0,84.0,-90.0,110.0,-115.0,-0.0,84.0,110.0,194.0,22,AK Heros
+Konos julestævne,2019-11-30,male,Mads Munck,80.1,75.0,80.0,85.0,100.0,105.0,-111.0,85.0,105.0,190.0,25,VK Kono
+Konos julestævne,2019-11-30,male,Thinh Tran,77.1,80.0,85.0,-90.0,100.0,-105.0,-110.0,85.0,100.0,185.0,27,VK Kono
+Konos julestævne,2019-11-30,male,Mathias Kjeldsen,78.1,75.0,80.0,-85.0,95.0,101.0,106.0,80.0,106.0,186.0,27,VK Kono
+Konos julestævne,2019-11-30,male,Mads Madsen,115.2,-85.0,90.0,95.0,110.0,120.0,-131.0,95.0,120.0,215.0,25,VK Kono
+Konos julestævne,2019-11-30,male,August Smidt,79.0,80.0,85.0,-90.0,95.0,100.0,-105.0,85.0,100.0,185.0,19,VK Esbern Snare
+Konos julestævne,2019-11-30,male,Peter Banke,89.6,75.0,85.0,-91.0,96.0,-106.0,-108.0,85.0,96.0,181.0,50,VK 49
+Konos julestævne,2019-11-30,male,Peter Lauridsen,72.7,60.0,65.0,70.0,85.0,92.0,-96.0,70.0,92.0,162.0,27,Sportshøjskolen
+Konos julestævne,2019-11-30,male,Nikolaj Lerche,56.5,50.0,55.0,57.0,70.0,75.0,-80.0,57.0,75.0,132.0,14,Svendborg Atlet Club
+Konos julestævne,2019-11-30,male,Anders Søby,95.3,65.0,70.0,75.0,-90.0,95.0,100.0,75.0,100.0,175.0,29,VK Kono
+Konos julestævne,2019-11-30,male,Velid Besirevic,86.6,65.0,70.0,-75.0,92.0,95.0,97.0,70.0,97.0,167.0,18,Svendborg Atlet Club
+Konos julestævne,2019-11-30,male,Johan Berdischewsky,71.5,55.0,-60.0,63.0,-75.0,80.0,-85.0,63.0,80.0,143.0,19,Svendborg Atlet Club
+Konos julestævne,2019-11-30,male,Tobias Dige Heiberg,100.2,70.0,77.0,-81.0,90.0,-97.0,-97.0,77.0,90.0,167.0,43,AK Atlas
+Konos julestævne,2019-11-30,male,Ali Besirevic,79.6,62.0,65.0,-70.0,75.0,80.0,83.0,65.0,83.0,148.0,18,Svendborg Atlet Club
+Konos julestævne,2019-11-30,male,Magnus Olesen,55.9,40.0,45.0,50.0,50.0,55.0,-65.0,50.0,55.0,105.0,14,Svendborg Atlet Club
+Konos julestævne,2019-11-30,male,Anders Frodo Mikkelsen,86.7,-85.0,-89.0,-89.0,105.0,-113.0,-0.0,0.0,105.0,0.0,36,Århus Atlet Klub
+Konos julestævne,2019-11-30,female,Louise Vennekilde,88.3,93.0,97.0,101.0,115.0,119.0,-123.0,101.0,119.0,220.0,33,AK Atlas
+Konos julestævne,2019-11-30,female,Sandra Høgfeldt Jensen,55.1,-70.0,70.0,-73.0,85.0,90.0,-94.0,70.0,90.0,160.0,25,AK Atlas
+Konos julestævne,2019-11-30,female,Laura Vest Tolstrup,70.9,-76.0,76.0,-81.0,100.0,105.0,-108.0,76.0,105.0,181.0,22,Århus Atlet Klub
+Konos julestævne,2019-11-30,female,Line Ravn Gude,70.3,76.0,79.0,82.0,97.0,-102.0,-102.0,82.0,97.0,179.0,21,Århus Atlet Klub
+Konos julestævne,2019-11-30,female,Mari Bech,58.2,63.0,67.0,-71.0,75.0,79.0,82.0,67.0,82.0,149.0,30,Ålholm IF
+Konos julestævne,2019-11-30,female,Camilla Hove Sørensen,62.3,64.0,67.0,70.0,79.0,82.0,85.0,70.0,85.0,155.0,22,Ålholm IF
+Konos julestævne,2019-11-30,female,Maya Marquard Nielsen,72.6,75.0,78.0,-81.0,86.0,-90.0,-90.0,78.0,86.0,164.0,22,Århus Atlet Klub
+Konos julestævne,2019-11-30,female,Maiken Buch Christensen,72.0,68.0,-72.0,-74.0,90.0,94.0,-97.0,68.0,94.0,162.0,21,AK Atlas
+Konos julestævne,2019-11-30,female,Olga Fidor,67.7,60.0,64.0,66.0,80.0,84.0,87.0,66.0,87.0,153.0,21,AK Atlas
+Konos julestævne,2019-11-30,female,Lærke Sofie Glamann,72.3,63.0,66.0,-69.0,78.0,81.0,-83.0,66.0,81.0,147.0,30,AK Jyden
+Konos julestævne,2019-11-30,female,Caroline Barslund,70.6,58.0,61.0,-64.0,-82.0,82.0,-85.0,61.0,82.0,143.0,26,AK Jyden
+Konos julestævne,2019-11-30,female,Victoria Gjørtsvang,84.8,60.0,64.0,68.0,-82.0,82.0,87.0,68.0,87.0,155.0,18,Århus Atlet Klub
+Konos julestævne,2019-11-30,female,Pernille Cirkeline Gyrup,65.2,52.0,56.0,60.0,60.0,65.0,70.0,60.0,70.0,130.0,21,Løfteriet Vægtløftning
+Konos julestævne,2019-11-30,female,Lenny Crisostomo Thusholt,58.2,-55.0,55.0,-57.0,65.0,-70.0,-70.0,55.0,65.0,120.0,31,VK Kono
+Konos julestævne,2019-11-30,female,Lærke Busk Christensen,63.6,45.0,50.0,53.0,65.0,70.0,-73.0,53.0,70.0,123.0,23,AK Heros
+Konos julestævne,2019-11-30,female,Sophie Lerche,36.4,29.0,30.0,31.0,39.0,41.0,43.0,31.0,43.0,74.0,12,Svendborg Atlet Club
+Konos julestævne,2019-11-30,female,Anne Jungersen,53.0,-40.0,40.0,-42.0,-50.0,50.0,55.0,40.0,55.0,95.0,20,Sportshøjskolen
+Konos julestævne,2019-11-30,female,Christina Paulsen,69.0,43.0,46.0,49.0,53.0,-57.0,59.0,49.0,59.0,108.0,28,Løfteriet Vægtløftning
+Konos julestævne,2019-11-30,female,Julie Wensien Andersen,74.3,45.0,50.0,55.0,50.0,54.0,57.0,55.0,57.0,112.0,26,VK Kono
+Konos julestævne,2019-11-30,female,Tina Strassenburg Johannsen,74.2,36.0,38.0,40.0,48.0,52.0,-55.0,40.0,52.0,92.0,27,Løfteriet Vægtløftning
+Konos julestævne,2019-11-30,female,Julie Lasmann,54.6,-30.0,-30.0,30.0,39.0,41.0,43.0,30.0,43.0,73.0,21,Svendborg Atlet Club
+Konos julestævne,2019-11-30,female,Lise Dokkedahl Christensen,82.6,38.0,40.0,-43.0,49.0,52.0,-55.0,40.0,52.0,92.0,27,VK Kono
+Konos julestævne,2019-11-30,female,Mette Frammer Kristensen,73.2,35.0,-38.0,39.0,45.0,-48.0,-51.0,39.0,45.0,84.0,39,Løfteriet Vægtløftning

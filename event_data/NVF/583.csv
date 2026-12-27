@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-02-17,male - Senior Menn,Erlend Kraggerud,102,75,80,0,100,0,0,80,100,180
-Spydeberg Atletene Seriestevne,2024-02-17,male - Veteran Menn over 70,Johan Thonerud,96,60,0,0,74,0,0,60,74,134
-Spydeberg Atletene Seriestevne,2024-02-17,female - Ungdom Kvinner,Julie Erdal Dingstad,59,44,47,50,58,62,66,50,66,116
-Spydeberg Atletene Seriestevne,2024-02-17,female - Veteran Kvinner over 35,Karoline Merli,71,60,63,-66,70,-75,-76,63,70,133
-Spydeberg Atletene Seriestevne,2024-02-17,female - Junior Kvinner,Maria-Isabel Velasquez Lie,997,60,63,66,75,80,-85,66,80,146
-Spydeberg Atletene Seriestevne,2024-02-17,male - Senior Menn,Mikael Kristiansen,102,-50,50,55,70,75,-80,55,75,130
-Spydeberg Atletene Seriestevne,2024-02-17,male - Senior Menn,Reza Benorouz,96,115,-120,-120,140,145,150,115,150,265
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-02-17,male - Senior Menn 102kg,Erlend Kraggerud,0,75,80,0,100,0,0,80,100,180,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-17,male - Veteran Menn over 70 96kg,Johan Thonerud,0,60,0,0,74,0,0,60,74,134,0,Spydeberg Atletene,Veteran Menn over 70,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-17,female - Ungdom Kvinner 59kg,Julie Erdal Dingstad,0,44,47,50,58,62,66,50,66,116,0,Spydeberg Atletene,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-17,female - Veteran Kvinner over 35 71kg,Karoline Merli,0,60,63,-66,70,-75,-76,63,70,133,0,Oslo AK,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-17,female - Junior Kvinner +87kg,Maria-Isabel Velasquez Lie,0,60,63,66,75,80,-85,66,80,146,0,Spydeberg Atletene,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-17,male - Senior Menn 102kg,Mikael Kristiansen,0,-50,50,55,70,75,-80,55,75,130,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-17,male - Senior Menn 96kg,Reza Benorouz,0,115,-120,-120,140,145,150,115,150,265,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

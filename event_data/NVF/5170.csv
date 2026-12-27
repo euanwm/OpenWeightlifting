@@ -1,10 +1,29 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Voll IL Regionsmesterskap,2025-06-21,male - Junior Menn,Stefan Rønnevik,79,115,120,-125,135,140,-152,120,140,260
-Voll IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 45,Vidar Leithe Sandvik,88,50,-55,-55,60,65,66,50,66,116
-Voll IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 35,Helge Eikeskog,88,85,90,-93,110,-117,-120,90,110,200
-Voll IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 45,Yngve Sundt,88,70,75,-80,90,95,-105,75,95,170
-Voll IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 55,Jan Gunnar Reke,88,-55,55,-58,75,-78,78,55,78,133
-Voll IL Regionsmesterskap,2025-06-21,male - Senior Menn,Sindre Rød Torsteinsen,110,90,98,-102,125,131,133,98,133,231
-Voll IL Regionsmesterskap,2025-06-21,male - Senior Menn,Alexander Eide,110,120,127,-128,145,152,-154,127,152,279
-Voll IL Regionsmesterskap,2025-06-21,male - Senior Menn,Tord Gravdal,110,100,104,107,130,138,142,107,142,249
-Voll IL Regionsmesterskap,2025-06-21,male - Senior Menn,Hans Gunnar Kvadsheim,999,115,120,-126,145,155,-160,120,155,275
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Voll IL Regionsmesterskap,2025-06-21,male - Junior Menn 79kg,Stefan Rønnevik,0,115,120,-125,135,140,-152,120,140,260,0,Tysvær VK,Junior Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 45 88kg,Vidar Leithe Sandvik,0,50,-55,-55,60,65,66,50,66,116,0,Tysvær VK,Veteran Menn over 45,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 35 88kg,Helge Eikeskog,0,85,90,-93,110,-117,-120,90,110,200,0,Tysvær VK,Veteran Menn over 35,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 45 88kg,Yngve Sundt,0,70,75,-80,90,95,-105,75,95,170,0,Stavanger AK,Veteran Menn over 45,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 55 88kg,Jan Gunnar Reke,0,-55,55,-58,75,-78,78,55,78,133,0,Stavanger AK,Veteran Menn over 55,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Senior Menn 110kg,Sindre Rød Torsteinsen,0,90,98,-102,125,131,133,98,133,231,0,Tysvær VK,Senior Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Senior Menn 110kg,Alexander Eide,0,120,127,-128,145,152,-154,127,152,279,0,Haugesund VK,Senior Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Senior Menn 110kg,Tord Gravdal,0,100,104,107,130,138,142,107,142,249,0,Vigrestad IK,Senior Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Senior Menn +110kg,Hans Gunnar Kvadsheim,0,115,120,-126,145,155,-160,120,155,275,0,Vigrestad IK,Senior Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 44kg,Regine Hansen Hole,0,15,18,20,21,24,-26,20,24,44,0,Voll IL,Ungdom Kvinner,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 53kg,Malin Hansen Hole,0,22,-25,25,31,34,-37,25,34,59,0,Voll IL,Ungdom Kvinner,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 63kg,Martine Nordal Hetland,0,28,30,-33,-37,-37,37,30,37,67,0,Tysvær VK,Ungdom Kvinner,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 69kg,Klara H. Høyland,0,22,25,27,31,34,36,27,36,63,0,Vigrestad IK,Ungdom Kvinner,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Elias K. Engelsvoll,0,-15,15,-18,17,19,20,15,20,35,0,Vigrestad IK,Ungdom Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Rune Vold,0,19,23,25,26,30,-32,25,30,55,0,Vigrestad IK,Ungdom Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Tristan Nicolai Hjelmervik,0,15,-18,18,28,31,-35,18,31,49,0,Voll IL,Ungdom Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Joar Skåre,0,12,15,18,17,-21,21,18,21,39,0,Voll IL,Ungdom Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Johan Sønderland,0,17,22,-26,23,28,30,22,30,52,0,Tysvær VK,Ungdom Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Thomas Kongsvik Vihovde,0,30,33,34,37,41,42,34,42,76,0,Haugesund VK,Ungdom Menn,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Veteran Kvinner over 40 63kg,Nhu Tran,0,50,53,56,70,-74,-74,56,70,126,0,Stavanger AK,Veteran Kvinner over 40,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Senior Kvinner 63kg,Andrine Hveding,0,48,52,57,68,74,77,57,77,134,0,Tysvær VK,Senior Kvinner,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 63kg,Lea Berge Jensen,0,50,56,58,60,70,-72,58,70,128,0,Vigrestad IK,Ungdom Kvinner,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 69kg,Ingeborg Liland,0,55,-59,59,70,76,-78,59,76,135,0,Vigrestad IK,Ungdom Kvinner,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Veteran Kvinner over 45 69kg,Turid Nese Opsanger,0,15,19,21,20,23,26,21,26,47,0,Voll IL,Veteran Kvinner over 45,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Veteran Kvinner over 40 77kg,Cecilie Waland,0,50,56,60,70,-77,78,60,78,138,0,Vigrestad IK,Veteran Kvinner over 40,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Veteran Kvinner over 50 77kg,Monika Zakrzewska,0,38,43,-46,55,62,65,43,65,108,0,Tysvær VK,Veteran Kvinner over 50,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Veteran Kvinner over 45 86kg,Christine Berge Christiansen,0,37,40,-43,48,-53,-53,40,48,88,0,Tysvær VK,Veteran Kvinner over 45,Voll
+Voll IL Regionsmesterskap,2025-06-21,female - Veteran Kvinner over 45 +86kg,Linda Leithe Sandvik,0,35,39,-42,40,45,50,39,50,89,0,Tysvær VK,Veteran Kvinner over 45,Voll

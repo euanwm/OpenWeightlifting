@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM JUNIOR,1995-03-11,male,Dennis Thomsen,63.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,19,AK Jyden
+DM JUNIOR,1995-03-11,male,Christian Clausen,63.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,19,HG Vægtløftning/Styrkeløft
+DM JUNIOR,1995-03-11,male,Søren Poder,58.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,14,AK Viking
+DM JUNIOR,1995-03-11,male,Mikkel Henriksen,58.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,14,AK Frem
+DM JUNIOR,1995-03-11,male,Kenneth Hansen,63.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,15,AK Jyden
+DM JUNIOR,1995-03-11,male,Flemming Jakobsen,57.0,57.5,0.0,0.0,62.5,0.0,0.0,57.5,62.5,120.0,15,AK Frem
+DM JUNIOR,1995-03-11,male,Rasmus Kriegbaum,54.0,40.0,0.0,0.0,60.0,0.0,0.0,40.0,60.0,100.0,14,KLOKKERHOLM IF
+DM JUNIOR,1995-03-11,male,Peder Jensen,55.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,19,Ålholm IF
+DM JUNIOR,1995-03-11,male,Brian Severinsen,40.0,32.5,0.0,0.0,40.0,0.0,0.0,32.5,40.0,72.5,11,AK Frem
+DM JUNIOR,1995-03-11,male,Martin Baltzer Hansen,55.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,14,Ålholm IF
+DM JUNIOR,1995-03-11,male,Michael Buth Rasmussen,57.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,13,AK Jyden
+DM JUNIOR,1995-03-11,male,Jacob Klarup,49.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,14,IK 99
+DM JUNIOR,1995-03-11,male,Svend Pedersen,33.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,11,Ålholm IF
+DM JUNIOR,1995-03-11,male,Henrik Jensen,30.0,20.0,0.0,0.0,30.0,0.0,0.0,20.0,30.0,50.0,10,Ålholm IF
+DM JUNIOR,1995-03-11,male,Kristian Sjøstrøm,43.0,30.0,0.0,0.0,42.5,0.0,0.0,30.0,42.5,72.5,14,Ålholm IF
+DM JUNIOR,1995-03-11,male,Peter Knudsen,54.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,13,VK 49
+DM JUNIOR,1995-03-11,male,Jens Larsen,64.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,14,Ringsted IF
+DM JUNIOR,1995-03-11,male,Jesper Brandt,57.0,35.0,0.0,0.0,40.0,0.0,0.0,35.0,40.0,75.0,14,VK 49

@@ -1,0 +1,35 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót Unglinga,2014-08-31,female 63 kg,Sólveig Sigurðardóttir,62.0,53.0,57.0,61.0,68.0,-72.0,75.0,61.0,75.0,136.0,19,LFG,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 69 kg,Freyja Mist Ólafsdóttir,68.85,60.0,65.0,-70.0,75.0,80.0,-85.0,65.0,80.0,145.0,18,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 75 kg,Lilja Lind Helgadóttir,74.8,75.0,-80.0,-83.0,90.0,96.0,-102.0,75.0,96.0,171.0,18,LFG,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 75 kg,Auður Ása Maríasdóttir,71.8,55.0,58.0,-62.0,70.0,74.0,77.0,58.0,77.0,135.0,20,LFG,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 69+ kg,Fríða Björk Einarsdóttir,81.9,45.0,50.0,56.0,60.0,65.0,-70.0,56.0,65.0,121.0,16,KFA,U17
+Íslandsmeistaramót Unglinga,2014-08-31,female 69+ kg,Íris Hrönn Garðarsdóttir,80.45,30.0,40.0,45.0,50.0,60.0,-65.0,45.0,60.0,105.0,17,KFA,U17
+Íslandsmeistaramót Unglinga,2014-08-31,female 69+ kg,Elíngunnur Anna Sigurðardóttir,124.55,30.0,35.0,40.0,30.0,40.0,50.0,40.0,50.0,90.0,17,KFA,U17
+Íslandsmeistaramót Unglinga,2014-08-31,male 69 kg,Magni Hjaltason,66.0,30.0,35.0,-40.0,30.0,35.0,-40.0,35.0,35.0,70.0,13,KFA,U15
+Íslandsmeistaramót Unglinga,2014-08-31,male 77 kg,Snorri Björnsson,77.0,80.0,84.0,87.0,100.0,105.0,111.0,87.0,111.0,198.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 85 kg,Högni Hjálmtýr Kristjánsson,83.65,93.0,101.0,105.0,122.0,-127.0,128.0,105.0,128.0,233.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 85 kg,Guðmundur Högni Hilmarsson,83.95,100.0,-105.0,106.0,126.0,-130.0,-130.0,106.0,126.0,232.0,18,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 85 kg,Hinrik Ingi Óskarsson,83.5,-100.0,-104.0,-107.0,0.0,0.0,0.0,0.0,0.0,0.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 94 kg,Jón Elí Rúnarsson,90.9,-94.0,97.0,102.0,120.0,-127.0,127.0,102.0,127.0,229.0,19,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 94 kg,Stefán Ingi Jóhannesson,91.55,100.0,105.0,-110.0,115.0,-120.0,-126.0,105.0,115.0,220.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 94 kg,Vignir Valgeirsson,86.4,77.0,82.0,87.0,105.0,110.0,-115.0,87.0,110.0,197.0,20,LFG,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 105 kg,Hilmar Örn Jónsson,101.5,106.0,110.0,115.0,120.0,132.0,140.0,115.0,140.0,255.0,18,FH,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 105+ kg,Stefán Velemir,105.5,101.0,106.0,111.0,128.0,-132.0,-132.0,111.0,128.0,239.0,20,FH,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 63 kg,Sólveig Sigurðardóttir,62.0,53.0,57.0,61.0,68.0,-72.0,75.0,61.0,75.0,136.0,19,LFG,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 69 kg,Freyja Mist Ólafsdóttir,68.85,60.0,65.0,-70.0,75.0,80.0,-85.0,65.0,80.0,145.0,18,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 75 kg,Lilja Lind Helgadóttir,74.8,75.0,-80.0,-83.0,90.0,96.0,-102.0,75.0,96.0,171.0,18,LFG,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 75 kg,Auður Ása Maríasdóttir,71.8,55.0,58.0,-62.0,70.0,74.0,77.0,58.0,77.0,135.0,20,LFG,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 77 kg,Snorri Björnsson,77.0,80.0,84.0,87.0,100.0,105.0,111.0,87.0,111.0,198.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 85 kg,Högni Hjálmtýr Kristjánsson,83.65,93.0,101.0,105.0,122.0,-127.0,128.0,105.0,128.0,233.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 85 kg,Guðmundur Högni Hilmarsson,83.95,100.0,-105.0,106.0,126.0,-130.0,-130.0,106.0,126.0,232.0,18,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 85 kg,Hinrik Ingi Óskarsson,83.5,-100.0,-104.0,-107.0,0.0,0.0,0.0,0.0,0.0,0.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 94 kg,Jón Elí Rúnarsson,90.9,-94.0,97.0,102.0,120.0,-127.0,127.0,102.0,127.0,229.0,19,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 94 kg,Stefán Ingi Jóhannesson,91.55,100.0,105.0,-110.0,115.0,-120.0,-126.0,105.0,115.0,220.0,20,LFR,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 94 kg,Vignir Valgeirsson,86.4,77.0,82.0,87.0,105.0,110.0,-115.0,87.0,110.0,197.0,20,LFG,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 105 kg,Hilmar Örn Jónsson,101.5,106.0,110.0,115.0,120.0,132.0,140.0,115.0,140.0,255.0,18,FH,U20
+Íslandsmeistaramót Unglinga,2014-08-31,male 105+ kg,Stefán Velemir,105.5,101.0,106.0,111.0,128.0,-132.0,-132.0,111.0,128.0,239.0,20,FH,U20
+Íslandsmeistaramót Unglinga,2014-08-31,female 69+ kg,Fríða Björk Einarsdóttir,81.9,45.0,50.0,56.0,60.0,65.0,-70.0,56.0,65.0,121.0,16,KFA,U17
+Íslandsmeistaramót Unglinga,2014-08-31,female 69+ kg,Íris Hrönn Garðarsdóttir,80.45,30.0,40.0,45.0,50.0,60.0,-65.0,45.0,60.0,105.0,17,KFA,U17
+Íslandsmeistaramót Unglinga,2014-08-31,female 69+ kg,Elíngunnur Anna Sigurðardóttir,124.55,30.0,35.0,40.0,30.0,40.0,50.0,40.0,50.0,90.0,17,KFA,U17
+Íslandsmeistaramót Unglinga,2014-08-31,male 69 kg,Magni Hjaltason,66.0,30.0,35.0,-40.0,30.0,35.0,-40.0,35.0,35.0,70.0,13,KFA,U15

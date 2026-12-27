@@ -19,7 +19,7 @@ jobs:
 
       - name: Move event_data
         run: |
-          cp -r event_data/ backend/
+          make copy_event_data
 
       - name: Linting Backend
         uses: golangci/golangci-lint-action@v9

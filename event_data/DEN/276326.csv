@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Ladies open,2020-01-04,female -55kg,Diana Brogaard,54.1,50.0,53.0,55.0,60.0,-63.0,64.0,55.0,64.0,119.0,24,Århus Atlet Klub
+Ladies open,2020-01-04,female -59kg,Mari Bech,58.2,65.0,69.0,72.0,78.0,81.0,-84.0,72.0,81.0,153.0,30,Ålholm IF
+Ladies open,2020-01-04,female -59kg,Lenny Crisostomo Thusholt,58.3,53.0,56.0,59.0,-65.0,65.0,-70.0,59.0,65.0,124.0,31,VK Kono
+Ladies open,2020-01-04,female -59kg,Anna Høj Nielsen,57.6,45.0,48.0,51.0,61.0,64.0,67.0,51.0,67.0,118.0,24,WL 8600
+Ladies open,2020-01-04,female -59kg,Maja Fjeldsøe Tønnesen,58.1,48.0,52.0,-55.0,60.0,63.0,-67.0,52.0,63.0,115.0,28,Århus Atlet Klub
+Ladies open,2020-01-04,female -59kg,Pauline Stenbak Jørgensen,58.4,42.0,-46.0,47.0,53.0,56.0,59.0,47.0,59.0,106.0,25,IK 99
+Ladies open,2020-01-04,female -59kg,Biance Mia Andersen,56.7,35.0,38.0,40.0,45.0,-48.0,48.0,40.0,48.0,88.0,30,AK Atlas
+Ladies open,2020-01-04,female -64kg,Amanda Manfeld Groves,63.1,60.0,64.0,67.0,75.0,79.0,82.0,67.0,82.0,149.0,28,Bagsværd VK
+Ladies open,2020-01-04,female -64kg,Sofie Amalie Møller Laugesen,63.8,65.0,69.0,72.0,-73.0,73.0,76.0,72.0,76.0,148.0,27,Århus Atlet Klub
+Ladies open,2020-01-04,female -64kg,Lærke Busk Christensen,63.7,50.0,55.0,57.0,70.0,74.0,-77.0,57.0,74.0,131.0,23,AK Heros
+Ladies open,2020-01-04,female -64kg,Natascha Toft Simonsen,59.8,54.0,-57.0,58.0,63.0,67.0,71.0,58.0,71.0,129.0,26,Bagsværd VK
+Ladies open,2020-01-04,female -64kg,Sarah Stokvad,59.4,-42.0,42.0,44.0,55.0,59.0,-61.0,44.0,59.0,103.0,20,Århus Styrke og Vægtløfter klub
+Ladies open,2020-01-04,female -64kg,Channe Hviid,62.3,25.0,28.0,34.0,40.0,44.0,48.0,34.0,48.0,82.0,25,VK Kono
+Ladies open,2020-01-04,female -64kg,Alberte Norlyk,60.0,30.0,33.0,-36.0,40.0,44.0,-48.0,33.0,44.0,77.0,17,Århus Atlet Klub
+Ladies open,2020-01-04,female -71kg,Line Ravn Gude,70.7,78.0,81.0,-84.0,100.0,104.0,107.0,81.0,107.0,188.0,21,Århus Atlet Klub
+Ladies open,2020-01-04,female -71kg,Laura Vest Tolstrup,70.2,79.0,83.0,-85.0,-101.0,102.0,-106.0,83.0,102.0,185.0,22,Århus Atlet Klub
+Ladies open,2020-01-04,female -71kg,Nanna Lønstrup Vigild,69.2,75.0,-79.0,-80.0,90.0,94.0,96.0,75.0,96.0,171.0,25,AK Atlas
+Ladies open,2020-01-04,female -71kg,Maiken Buch Christensen,70.9,70.0,-74.0,-74.0,90.0,-95.0,-95.0,70.0,90.0,160.0,21,AK Atlas
+Ladies open,2020-01-04,female -71kg,Olga Fidor,68.0,55.0,59.0,62.0,75.0,80.0,-84.0,62.0,80.0,142.0,21,AK Atlas
+Ladies open,2020-01-04,female -71kg,Emilie Vieth Kongsgaard,64.4,54.0,57.0,60.0,68.0,72.0,-75.0,60.0,72.0,132.0,23,AK Gotha
+Ladies open,2020-01-04,female -71kg,Pernille Cirkeline Gyrup,67.1,-54.0,58.0,-62.0,65.0,70.0,-73.0,58.0,70.0,128.0,21,Løfteriet Vægtløftning
+Ladies open,2020-01-04,female -71kg,Sofia Schneider,65.7,43.0,45.0,47.0,-53.0,53.0,55.0,47.0,55.0,102.0,21,AK Atlas
+Ladies open,2020-01-04,female -71kg,Maiken Kristensen,69.3,33.0,36.0,-40.0,37.0,-39.0,39.0,36.0,39.0,75.0,22,Holstebro styrkesport
+Ladies open,2020-01-04,female -76kg,Anna Kristina Niclasen,71.4,-70.0,70.0,75.0,91.0,96.0,100.0,75.0,100.0,175.0,32,AK Gotha
+Ladies open,2020-01-04,female -76kg,Maya Marquard Nielsen,73.1,78.0,81.0,-83.0,88.0,-92.0,-92.0,81.0,88.0,169.0,22,Århus Atlet Klub
+Ladies open,2020-01-04,female -76kg,Mette Fasmila Pedersen,72.8,70.0,73.0,76.0,84.0,87.0,90.0,76.0,90.0,166.0,26,Bagsværd VK
+Ladies open,2020-01-04,female -76kg,Veronika Storm,74.8,67.0,71.0,74.0,85.0,-90.0,-91.0,74.0,85.0,159.0,21,AK Atlas
+Ladies open,2020-01-04,female -76kg,Clara Boch-Jakobsen,75.9,66.0,70.0,-73.0,76.0,80.0,-82.0,70.0,80.0,150.0,21,IK 99
+Ladies open,2020-01-04,female -76kg,Jorunn Debess,71.7,55.0,58.0,60.0,70.0,-74.0,74.0,60.0,74.0,134.0,26,AK Viking
+Ladies open,2020-01-04,female -76kg,Nicoline Madsen,74.4,53.0,-56.0,56.0,60.0,66.0,-70.0,56.0,66.0,122.0,21,AK Atlas
+Ladies open,2020-01-04,female -76kg,Frederikke Bjerg,73.0,48.0,51.0,54.0,55.0,-59.0,-60.0,54.0,55.0,109.0,21,Roskilde AK
+Ladies open,2020-01-04,female -76kg,Sara Marthedal Jørgensen,72.7,43.0,45.0,47.0,55.0,60.0,-63.0,47.0,60.0,107.0,26,AK Atlas
+Ladies open,2020-01-04,female -76kg,Mette Marthedal Jørgensen,73.8,35.0,38.0,-40.0,55.0,-60.0,60.0,38.0,60.0,98.0,29,AK Atlas
+Ladies open,2020-01-04,female -76kg,Emma Sofie V Karlsen,74.4,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,22,AK Atlas
+Ladies open,2020-01-04,female -81kg,Laura Krohn,78.8,65.0,69.0,-72.0,74.0,78.0,81.0,69.0,81.0,150.0,29,AK Thor
+Ladies open,2020-01-04,female -81kg,Julie Wensien Andersen,79.1,48.0,51.0,-55.0,55.0,-58.0,-58.0,51.0,55.0,106.0,26,VK Kono
+Ladies open,2020-01-04,female -87kg,Victoria Gjørtsvang,85.2,63.0,-67.0,-70.0,85.0,88.0,-91.0,63.0,88.0,151.0,19,Århus Atlet Klub
+Ladies open,2020-01-04,female +87kg,Sarah Stilling Lahn,110.4,-62.0,62.0,65.0,78.0,-82.0,-84.0,65.0,78.0,143.0,18,Århus Atlet Klub

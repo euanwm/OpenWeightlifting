@@ -1,3 +1,3 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Christiania AK Seriestevne,2024-01-14,female - Senior Kvinner,Evelina Galaibo,59,56,-59,60,-74,-75,-75,60,0.0,0.0
-Christiania AK Seriestevne,2024-01-14,male - Veteran Menn over 35,Mauricio Kjeldner,73,-80,-85,85,105,-110,115,85,115,200
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Christiania AK Seriestevne,2024-01-14,female - Senior Kvinner 59kg,Evelina Galaibo,0,56,-59,60,-74,-75,-75,60,0.0,0.0,0,Christiania AK,Senior Kvinner,"Christiania AK, Idrettens Hus Nordbyen"
+Christiania AK Seriestevne,2024-01-14,male - Veteran Menn over 35 73kg,Mauricio Kjeldner,0,-80,-85,85,105,-110,115,85,115,200,0,Christiania AK,Veteran Menn over 35,"Christiania AK, Idrettens Hus Nordbyen"

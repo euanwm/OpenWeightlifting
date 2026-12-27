@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2024-05-29,male - Senior Menn,Daniel Long,67,45,49,52,60,65,-70,52,65,117
-Trondheim AK Seriestevne,2024-05-29,male - Ungdom Menn,Hauk Gulbrandsen,61,35,38,42,0,0,0,42,0.0,0.0
-Trondheim AK Seriestevne,2024-05-29,male - Veteran Menn over 80,Jan Olav Nystrøm,109,43,-45,45,60,64,65,45,65,110
-Trondheim AK Seriestevne,2024-05-29,male - Veteran Menn over 50,Jonny Block,89,82,87,90,102,107,-110,90,107,197
-Trondheim AK Seriestevne,2024-05-29,male - Senior Menn,Lukas Baldauf,96,-90,90,-96,110,115,-120,90,115,205
-Trondheim AK Seriestevne,2024-05-29,male - Veteran Menn over 35,Magnus German Hove,89,87,95,103,-120,-125,-125,103,0.0,0.0
-Trondheim AK Seriestevne,2024-05-29,male - Ungdom Menn,Marlon Gulbrandsen,49,20,23,-25,0,0,0,23,0.0,0.0
-Trondheim AK Seriestevne,2024-05-29,female - Senior Kvinner,Sarah Mari Sande,81,-58,58,60,76,80,-82,60,80,140
-Trondheim AK Seriestevne,2024-05-29,male - Senior Menn,Torbjørn Øverås,89,103,106,-108,123,-128,-128,106,123,229
-Trondheim AK Seriestevne,2024-05-29,female - Ungdom Kvinner,Vilma Kornelie Hetle,59,-44,44,47,54,57,-60,47,57,104
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2024-05-29,male - Senior Menn 67kg,Daniel Long,0,45,49,52,60,65,-70,52,65,117,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,male - Ungdom Menn 61kg,Hauk Gulbrandsen,0,35,38,42,0,0,0,42,0.0,0.0,0,Trondheim AK,Ungdom Menn,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,male - Veteran Menn over 80 109kg,Jan Olav Nystrøm,0,43,-45,45,60,64,65,45,65,110,0,Trondheim AK,Veteran Menn over 80,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,male - Veteran Menn over 50 89kg,Jonny Block,0,82,87,90,102,107,-110,90,107,197,0,Nidelv IL,Veteran Menn over 50,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,male - Senior Menn 96kg,Lukas Baldauf,0,-90,90,-96,110,115,-120,90,115,205,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,male - Veteran Menn over 35 89kg,Magnus German Hove,0,87,95,103,-120,-125,-125,103,0.0,0.0,0,Trondheim AK,Veteran Menn over 35,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,female - Senior Kvinner 81kg,Sarah Mari Sande,0,-58,58,60,76,80,-82,60,80,140,0,Trondheim AK,Senior Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,male - Senior Menn 89kg,Torbjørn Øverås,0,103,106,-108,123,-128,-128,106,123,229,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,female - Ungdom Kvinner 59kg,Vilma Kornelie Hetle,0,-44,44,47,54,57,-60,47,57,104,0,Trondheim AK,Ungdom Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2024-05-29,male - Ungdom Menn 49kg,Marlon Gulbrandsen,0,20,23,-25,0,0,0,23,0.0,0.0,0,Trondheim AK,Ungdom Menn,Lademoen skole

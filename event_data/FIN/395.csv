@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kuhmon piirikunnalliset,2015-03-28,male 69,Heikkinen Reijo,69.0,88.0,0,0,103.0,0,0,88.0,103.0,191.0,53,KajKu,pk
+Kuhmon piirikunnalliset,2015-03-28,male 94,Ronkainen Petri,94.0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,ViPa,pk
+Kuhmon piirikunnalliset,2015-03-28,male 94,Romppainen Pertti,92.0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,56,KajKu,pk
+Kuhmon piirikunnalliset,2015-03-28,male 105,Kääriäinen Vaito,105.0,61.0,0,0,81.0,0,0,61.0,81.0,142.0,70,KuKi,pk

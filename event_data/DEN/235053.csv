@@ -1,0 +1,7 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+TRIANGELMATCH,1994-04-30,male,Henrik Kaus,95.0,110.0,0.0,0.0,140.0,0.0,0.0,110.0,140.0,250.0,18,AK Viking
+TRIANGELMATCH,1994-04-30,male,Bo Hegnsborg,80.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,19,AK Viking
+TRIANGELMATCH,1994-04-30,male,Søren Poder,50.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,13,AK Viking
+TRIANGELMATCH,1994-04-30,male,Thomas Christoffersen,63.0,67.5,0.0,0.0,75.0,0.0,0.0,67.5,75.0,142.5,16,AK Viking
+TRIANGELMATCH,1994-04-30,male,David Troelsen,75.0,55.0,0.0,0.0,77.5,0.0,0.0,55.0,77.5,132.5,16,AK Gotha
+TRIANGELMATCH,1994-04-30,male,Rene Jensen,63.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,17,AK Viking

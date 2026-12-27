@@ -1,0 +1,41 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM hold 2021,2021-05-29,male,Omed Alam,84.9,135.0,140.0,143.0,167.0,172.0,175.0,143.0,175.0,318.0,22,IK 99
+DM hold 2021,2021-05-29,male,Anders Holm Meiltoft,90.5,130.0,135.0,140.0,160.0,165.0,170.0,140.0,170.0,310.0,29,Århus Atlet Klub
+DM hold 2021,2021-05-29,male,Tobias Spedtsberg,93.4,130.0,136.0,-140.0,162.0,167.0,171.0,136.0,171.0,307.0,29,IK 99
+DM hold 2021,2021-05-29,male,Jacob Alexander Panayotis Diakovasilis,101.3,137.0,-142.0,142.0,-175.0,175.0,-182.0,142.0,175.0,317.0,24,Århus Atlet Klub
+DM hold 2021,2021-05-29,male,Thomas Kronborg Larsen,115.1,135.0,140.0,145.0,165.0,170.0,175.0,145.0,175.0,320.0,31,Sportshøjskolen
+DM hold 2021,2021-05-29,male,Sebastian Agersø,88.9,118.0,125.0,-130.0,138.0,145.0,150.0,125.0,150.0,275.0,23,Bagsværd VK
+DM hold 2021,2021-05-29,male,Mathias Feraran Agersø,101.4,125.0,130.0,-135.0,-150.0,150.0,-157.0,130.0,150.0,280.0,25,Århus Atlet Klub
+DM hold 2021,2021-05-29,male,Marco Pedersen,81.3,110.0,-114.0,-115.0,135.0,140.0,-145.0,110.0,140.0,250.0,21,IK 99
+DM hold 2021,2021-05-29,male,Martin Phuc Tran,84.2,105.0,110.0,115.0,130.0,135.0,-140.0,115.0,135.0,250.0,25,Sportshøjskolen
+DM hold 2021,2021-05-29,male,Johannes Birk Poulsen,105.7,117.0,122.0,-127.0,147.0,-152.0,-155.0,122.0,147.0,269.0,23,Århus Atlet Klub
+DM hold 2021,2021-05-29,male,Magnus Roed Ostermann,77.9,100.0,105.0,-110.0,120.0,125.0,-130.0,105.0,125.0,230.0,23,IK 99
+DM hold 2021,2021-05-29,male,Jack Xu,68.5,82.0,86.0,90.0,110.0,114.0,118.0,90.0,118.0,208.0,30,Bagsværd VK
+DM hold 2021,2021-05-29,male,Mathias Klitskov,104.5,115.0,120.0,-125.0,130.0,-136.0,-136.0,120.0,130.0,250.0,28,Sportshøjskolen
+DM hold 2021,2021-05-29,male,Mathias Kjeldsen,92.5,100.0,105.0,110.0,123.0,-128.0,-128.0,110.0,123.0,233.0,28,Bagsværd VK
+DM hold 2021,2021-05-29,male,Søren Larsen,97.8,80.0,90.0,95.0,-110.0,110.0,120.0,95.0,120.0,215.0,33,Sportshøjskolen
+DM hold 2021,2021-05-29,male,Waqas Farooqui,84.5,85.0,88.0,-89.0,105.0,110.0,-115.0,88.0,110.0,198.0,31,Bagsværd VK
+DM hold 2021,2021-05-29,female,Amanda Novakowska Poulsen,61.8,84.0,87.0,-90.0,103.0,106.0,109.0,87.0,109.0,196.0,28,IK 99
+DM hold 2021,2021-05-29,female,Katrine Bruhn,54.6,75.0,-79.0,-80.0,98.0,101.0,104.0,75.0,104.0,179.0,29,AK Atlas
+DM hold 2021,2021-05-29,female,Sandra Høgfeldt Jensen,51.6,72.0,75.0,78.0,86.0,90.0,92.0,78.0,92.0,170.0,27,AK Atlas
+DM hold 2021,2021-05-29,female,Louise Vennekilde,86.8,94.0,98.0,102.0,110.0,117.0,-122.0,102.0,117.0,219.0,35,AK Atlas
+DM hold 2021,2021-05-29,female,Line Ravn Gude,70.7,82.0,86.0,89.0,102.0,107.0,-111.0,89.0,107.0,196.0,23,Århus Atlet Klub
+DM hold 2021,2021-05-29,female,Laura Vest Tolstrup,70.8,82.0,-86.0,-86.0,104.0,108.0,112.0,82.0,112.0,194.0,23,Århus Atlet Klub
+DM hold 2021,2021-05-29,female,Helena Isabell Zoffmann Rønnebæk,62.4,73.0,76.0,80.0,96.0,-100.0,100.0,80.0,100.0,180.0,24,IK 99
+DM hold 2021,2021-05-29,female,Clara Jul Andreasen,75.2,84.0,87.0,90.0,-100.0,100.0,105.0,90.0,105.0,195.0,23,IK 99
+DM hold 2021,2021-05-29,female,Maiken Buch Christensen,73.2,81.0,85.0,-88.0,100.0,-105.0,106.0,85.0,106.0,191.0,22,Sportshøjskolen
+DM hold 2021,2021-05-29,female,Mille Celina Søgaard,60.4,73.0,-76.0,76.0,-95.0,95.0,-100.0,76.0,95.0,171.0,27,IK 99
+DM hold 2021,2021-05-29,female,Emilia Wodzka,62.9,70.0,74.0,78.0,87.0,92.0,95.0,78.0,95.0,173.0,26,Bagsværd VK
+DM hold 2021,2021-05-29,female,Mette Fasmila Pedersen,73.8,81.0,85.0,-87.0,95.0,100.0,-103.0,85.0,100.0,185.0,28,Bagsværd VK
+DM hold 2021,2021-05-29,female,Maya Marquard Nielsen,71.8,80.0,83.0,85.0,95.0,-99.0,-100.0,85.0,95.0,180.0,23,Århus Atlet Klub
+DM hold 2021,2021-05-29,female,Anna Kristina Niclasen,65.5,70.0,-73.0,73.0,90.0,94.0,97.0,73.0,97.0,170.0,33,AK Atlas
+DM hold 2021,2021-05-29,female,Natascha Toft Simonsen,58.4,65.0,-68.0,-68.0,82.0,-85.0,86.0,65.0,86.0,151.0,28,Bagsværd VK
+DM hold 2021,2021-05-29,female,Jessie Sarah Larsen,66.8,69.0,72.0,-75.0,87.0,91.0,-94.0,72.0,91.0,163.0,22,Ålholm IF
+DM hold 2021,2021-05-29,female,Jasmin Agertoft,63.6,67.0,72.0,-74.0,80.0,84.0,-90.0,72.0,84.0,156.0,19,Bagsværd VK
+DM hold 2021,2021-05-29,female,Fie Cecilie Holmberg Hansen,70.8,68.0,71.0,-73.0,88.0,91.0,94.0,71.0,94.0,165.0,26,Sportshøjskolen
+DM hold 2021,2021-05-29,female,Sofie Amalie Møller Laugesen,64.4,-70.0,70.0,73.0,-79.0,79.0,82.0,73.0,82.0,155.0,28,Århus Atlet Klub
+DM hold 2021,2021-05-29,female,Line Leth Nielsen,72.7,70.0,73.0,-76.0,80.0,83.0,-0.0,73.0,83.0,156.0,29,Sportshøjskolen
+DM hold 2021,2021-05-29,female,Anne Sofie Nielsen,63.6,53.0,57.0,-60.0,-74.0,74.0,78.0,57.0,78.0,135.0,22,Ålholm IF
+DM hold 2021,2021-05-29,female,Rikke Jakobsen,48.6,45.0,48.0,51.0,55.0,60.0,-63.0,51.0,60.0,111.0,46,Ålholm IF
+DM hold 2021,2021-05-29,female,Maja Bjørn,69.4,53.0,57.0,61.0,70.0,74.0,77.0,61.0,77.0,138.0,15,Ålholm IF
+DM hold 2021,2021-05-29,female,Pia Melin Mortensen,58.3,54.0,-57.0,-58.0,65.0,68.0,-70.0,54.0,68.0,122.0,33,Ålholm IF

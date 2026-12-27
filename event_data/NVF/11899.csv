@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Klubbmesterskap,2026-09-13,female - Ungdom Kvinner,Emine Tefre Grønnevik,49,42,45,47,58,62,64,47,64,111
-Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Ungdom Menn,Andreas Kvame,75,75,80,82,90,-95,97,82,97,179
-Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Ungdom Menn,Matias Søgnebotnen Herstad,60,47,50,52,65,-68,68,52,68,120
-Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Ungdom Menn,Lyder Slagstad Aamot,85,-75,75,-80,-95,95,100,75,100,175
-Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Junior Menn,Olai Slagstad Aamot,85,95,98,100,125,127,-130,100,127,227
-Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Ungdom Menn,Sigurd Kvame,65,42,44,46,55,58,-60,46,58,104
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Klubbmesterskap,2026-09-13,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,42,45,47,58,62,64,47,64,111,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Ungdom Menn 75kg,Andreas Kvame,0,75,80,82,90,-95,97,82,97,179,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Ungdom Menn 60kg,Matias Søgnebotnen Herstad,0,47,50,52,65,-68,68,52,68,120,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Ungdom Menn 85kg,Lyder Slagstad Aamot,0,-75,75,-80,-95,95,100,75,100,175,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Junior Menn 85kg,Olai Slagstad Aamot,0,95,98,100,125,127,-130,100,127,227,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Klubbmesterskap,2026-09-13,male - Ungdom Menn 65kg,Sigurd Kvame,0,42,44,46,55,58,-60,46,58,104,0,Tambarskjelvar IL,Ungdom Menn,Naustdal

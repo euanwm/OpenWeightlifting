@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KVF BEGYNDER,2001-04-21,male,Atif Mirza,62.0,65.0,0.0,0.0,87.5,0.0,0.0,65.0,87.5,152.5,18,AK Gotha
+KVF BEGYNDER,2001-04-21,male,Rami Zouzou,97.0,70.0,0.0,0.0,105.0,0.0,0.0,70.0,105.0,175.0,2000,AK Thor
+KVF BEGYNDER,2001-04-21,male,Jerry Andersen,42.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,13,AK Viking
+KVF BEGYNDER,2001-04-21,male,Michael Andersen,54.0,32.5,0.0,0.0,47.5,0.0,0.0,32.5,47.5,80.0,13,AK Viking
+KVF BEGYNDER,2001-04-21,male,Mikkel Andersen,50.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,12,AK Viking
+KVF BEGYNDER,2001-04-21,male,Nicki Scnipper,43.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,12,AK Viking
+KVF BEGYNDER,2001-04-21,male,Dennis Pedersen,29.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,10,AK Viking
+KVF BEGYNDER,2001-04-21,male,Lasse Lessel Larsen,36.0,22.5,0.0,0.0,27.5,0.0,0.0,22.5,27.5,50.0,11,IK 99
+KVF BEGYNDER,2001-04-21,male,Daniel Metzler,47.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,11,AK Viking
+KVF BEGYNDER,2001-04-21,male,Kevin Simonsen,62.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,13,AK Viking
+KVF BEGYNDER,2001-04-21,male,Mikkel Ringsted,46.0,22.5,0.0,0.0,27.5,0.0,0.0,22.5,27.5,50.0,12,AK Viking
+KVF BEGYNDER,2001-04-21,male,Patrik Andreasen,62.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,12,AK Viking
+KVF BEGYNDER,2001-04-21,male,Ruben Haastrup,43.0,0.0,0.0,0.0,22.5,0.0,0.0,0.0,22.5,0.0,10,IK 99
+KVF BEGYNDER,2001-04-21,female,Katja Kokholm,62.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,33,IK 99
+KVF BEGYNDER,2001-04-21,female,Berit Hjort Bek,81.0,42.5,0.0,0.0,52.5,0.0,0.0,42.5,52.5,95.0,26,IK 99
+KVF BEGYNDER,2001-04-21,female,Susan Mahler,80.0,32.5,0.0,0.0,50.0,0.0,0.0,32.5,50.0,82.5,30,IK 99

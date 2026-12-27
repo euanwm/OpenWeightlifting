@@ -1,0 +1,15 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,female -45,Waldmüller Marlene,42.5,26.0,0,0,34.0,0,0,26.0,34.0,60.0,11,HSV Langenlebarn-Kraftsport,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,female -45,Hadek Sophie,33.5,15.0,0,0,17.0,0,0,15.0,17.0,32.0,11,AKH Vösendorf,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,female -45,Hadek Viktoria,36.5,12.0,0,0,13.0,0,0,12.0,13.0,25.0,10,AKH Vösendorf,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,female -45,Janauschek Rebecca,37.0,12.0,0,0,14.0,0,0,12.0,14.0,26.0,10,AKH Vösendorf,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -55,Huber Christoph,34.7,14.0,0,0,20.0,0,0,14.0,20.0,34.0,13,STK Breitenfurt,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -55,Seitinger Julien,38.7,26.0,0,0,35.0,0,0,26.0,35.0,61.0,12,HSV Langenlebarn-Kraftsport,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -55,Koller Tiago,51.5,33.0,0,0,42.0,0,0,33.0,42.0,75.0,12,SVS OMV Schwechat,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -55,Jonovic Nikola,37.7,13.0,0,0,15.0,0,0,13.0,15.0,28.0,12,SSV SportMS Tulln,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -55,Zillinger Lukas,46.5,25.0,0,0,29.0,0,0,25.0,29.0,54.0,12,SSV SportMS Tulln,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -55,Weiss Fabian,32.1,13.0,0,0,15.0,0,0,13.0,15.0,28.0,13,SSV SportMS Tulln,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -81,Brunner Dustin,77.9,55.0,0,0,68.0,0,0,55.0,68.0,123.0,14,Polizei SV,W,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -67,Görner Erik,61.8,55.0,0,0,68.0,0,0,55.0,68.0,123.0,15,Badener AC,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -73,Danek Elias,67.5,52.0,0,0,68.0,0,0,52.0,68.0,120.0,14,HSV Langenlebarn-Kraftsport,NÖ,no
+NÖGV Nachwuchscup Breitenfurt,2023-03-26,male -55,Huber Andreas,45.8,27.0,0,0,34.0,0,0,27.0,34.0,61.0,14,STK Breitenfurt,NÖ,no

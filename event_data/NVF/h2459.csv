@@ -1,0 +1,51 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 85kg,Jantsen Øverås,0,95.0,0,0,125.0,0,0,95.0,125.0,220.0,0,Tambarskjelvar IL,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Ungdom Menn 69kg,Runar Klungervik,0,75.0,0,0,101.0,0,0,75.0,101.0,176.0,0,Hitra VK,Ungdom Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 69kg,Christian Lysenstøen,0,70.0,0,0,88.0,0,0,70.0,88.0,158.0,0,Spydeberg Atletene,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 77kg,Aleksander Vangen,0,71.0,0,0,92.0,0,0,71.0,92.0,163.0,0,Spydeberg Atletene,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 94kg,Tore Gjøringbø,0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,0,Tambarskjelvar IL,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 105kg,Mats Runar Bye Herø,0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,0,Hitra VK,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Ungdom Menn +94kg,Ole Magnus Strand,0,93.0,0,0,125.0,0,0,93.0,125.0,218.0,0,Hitra VK,Ungdom Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 105kg,Tom-Erik Lysenstøen,0,78.0,0,0,111.0,0,0,78.0,111.0,189.0,0,Spydeberg Atletene,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 94kg,Evald Osnes Devik,0,92.0,0,0,114.0,0,0,92.0,114.0,206.0,0,Tambarskjelvar IL,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 105kg,Hans Magnus Kleven,0,103.0,0,0,118.0,0,0,103.0,118.0,221.0,0,Spydeberg Atletene,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 85kg,Kevin Lund,0,100.0,0,0,137.0,0,0,100.0,137.0,237.0,0,Hitra VK,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Ungdom Menn 85kg,Eirik Kalland,0,75.0,0,0,97.0,0,0,75.0,97.0,172.0,0,Tambarskjelvar IL,Ungdom Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Junior Kvinner 58kg,Helene Angelica Markhus,0,47.0,0,0,68.0,0,0,47.0,68.0,115.0,0,Flaktveit IK,Junior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner 58kg,Sandra Trædal,0,62.0,0,0,78.0,0,0,62.0,78.0,140.0,0,Tambarskjelvar IL,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner +75kg,Else-Mari Rygg Lind,0,58.0,0,0,78.0,0,0,58.0,78.0,136.0,0,Trondheim AK,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner +75kg,Siri Magnussen,0,65.0,0,0,88.0,0,0,65.0,88.0,153.0,0,AK Bjørgvin,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner 75kg,Ingvild Brynjulfsen,0,69.0,0,0,90.0,0,0,69.0,90.0,159.0,0,Trondheim AK,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Ungdom Kvinner +69kg,Beatrice Llano,0,65.0,0,0,85.0,0,0,65.0,85.0,150.0,0,Flaktveit IK,Ungdom Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner 75kg,Anette Ellingsberg,0,61.0,0,0,80.0,0,0,61.0,80.0,141.0,0,Trondheim AK,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner 69kg,Marianne Hasfjord,0,62.0,0,0,88.0,0,0,62.0,88.0,150.0,0,AK Bjørgvin,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Junior Kvinner 69kg,Sunniva Bruland,0,63.0,0,0,73.0,0,0,63.0,73.0,136.0,0,Tambarskjelvar IL,Junior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner 58kg,Camilla Carlsen,0,56.0,0,0,71.0,0,0,56.0,71.0,127.0,0,AK Bjørgvin,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner 69kg,Marit Årdalsbakke,0,73.0,0,0,87.0,0,0,73.0,87.0,160.0,0,Tambarskjelvar IL,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Junior Kvinner 53kg,Sarah Hovden Øvsthus,0,64.0,0,0,74.0,0,0,64.0,74.0,138.0,0,Flaktveit IK,Junior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Veteran Kvinner K1 58kg,Lena Berntsson,0,71.0,0,0,88.0,0,0,71.0,88.0,159.0,0,AK Bjørgvin,Veteran Kvinner K1,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner 69kg,Elisabeth Holmstrøm,0,68.0,0,0,82.0,0,0,68.0,82.0,150.0,0,Trondheim AK,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 94kg,Sindre Madsgaard,0,113.0,0,0,145.0,0,0,113.0,145.0,258.0,0,AK Bjørgvin,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 94kg,Jarleif Amdal,0,132.0,0,0,165.0,0,0,132.0,165.0,297.0,0,Tønsberg-Kam.,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn +105kg,Espen Rørstadbotnen,0,115.0,0,0,155.0,0,0,115.0,155.0,270.0,0,Tambarskjelvar IL,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Ungdom Menn 62kg,Marvin Arntsen,0,65.0,0,0,90.0,0,0,65.0,90.0,155.0,0,Vigrestad IK,Ungdom Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Veteran Menn M2 85kg,Jan Robert Solli,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Tønsberg-Kam.,Veteran Menn M2,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 105kg,Sindre Rørstadbotnen,0,132.0,0,0,175.0,0,0,132.0,175.0,307.0,0,Tambarskjelvar IL,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 85kg,Roy Sømme Ommedal,0,101.0,0,0,121.0,0,0,101.0,121.0,222.0,0,Vigrestad IK,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 94kg,Fabian Fosse,0,111.0,0,0,135.0,0,0,111.0,135.0,246.0,0,AK Bjørgvin,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 69kg,Even H. Walaker,0,95.0,0,0,110.0,0,0,95.0,110.0,205.0,0,Tønsberg-Kam.,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Veteran Menn M1 105kg,Børge Aadland,0,121.0,0,0,164.0,0,0,121.0,164.0,285.0,0,AK Bjørgvin,Veteran Menn M1,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn +105kg,Jon Peter Ueland,0,125.0,0,0,157.0,0,0,125.0,157.0,282.0,0,Vigrestad IK,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn +105kg,Vebjørn Varlid,0,150.0,0,0,175.0,0,0,150.0,175.0,325.0,0,Tambarskjelvar IL,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 105kg,Kristian Helleren,0,125.0,0,0,157.0,0,0,125.0,157.0,282.0,0,Vigrestad IK,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,female - Senior Kvinner 69kg,Ruth Kasirye,0,93.0,0,0,115.0,0,0,93.0,115.0,208.0,0,Tønsberg-Kam.,Senior Kvinner,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 94kg,Runar Stikholmen,0,126.0,0,0,155.0,0,0,126.0,155.0,281.0,0,AK Bjørgvin,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 94kg,Tore Gjøringbø,0,114.0,0,0,145.0,0,0,114.0,145.0,259.0,0,Tambarskjelvar IL,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Veteran Menn M2 77kg,Per Arne Marstad,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Tønsberg-Kam.,Veteran Menn M2,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 77kg,Aleksander Tkachenko,0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,Vigrestad IK,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn +105kg,Ove Hordnes,0,128.0,0,0,165.0,0,0,128.0,165.0,293.0,0,AK Bjørgvin,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Junior Menn 69kg,Jantsen Øverås,0,111.0,0,0,138.0,0,0,111.0,138.0,249.0,0,Tambarskjelvar IL,Junior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 105kg,Per Hordnes,0,141.0,0,0,170.0,0,0,141.0,170.0,311.0,0,AK Bjørgvin,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Veteran Menn M1 77kg,Ronny Matnisdal,0,132.0,0,0,145.0,0,0,132.0,145.0,277.0,0,Vigrestad IK,Veteran Menn M1,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 94kg,Yngve Apneseth,0,117.0,0,0,143.0,0,0,117.0,143.0,260.0,0,Tambarskjelvar IL,Senior Menn,Trondheim Spektrum
+Trondheim AK NM Lag,2013-11-30,male - Senior Menn 94kg,Aleksander Nordmo,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Tønsberg-Kam.,Senior Menn,Trondheim Spektrum

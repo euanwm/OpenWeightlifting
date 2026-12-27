@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+AL Bank cup 2016,2016-10-08,male,Thomas Kronborg Larsen,112.8,135.0,140.0,143.0,165.0,170.0,-175.0,143.0,170.0,313.0,27,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,male,Martin Phuc Tran,80.7,110.0,115.0,-120.0,131.0,138.0,143.0,115.0,143.0,258.0,21,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,male,Morten Salling Gudnitz,91.8,105.0,-110.0,112.0,-130.0,135.0,140.0,112.0,140.0,252.0,34,Ålholm IF
+AL Bank cup 2016,2016-10-08,male,Phillip Heiberg,165.3,120.0,130.0,-136.0,140.0,150.0,-0.0,130.0,150.0,280.0,20,Ålholm IF
+AL Bank cup 2016,2016-10-08,male,Sebastian Robert Skærlund,82.8,98.0,102.0,-105.0,125.0,130.0,-135.0,102.0,130.0,232.0,21,VK Heden
+AL Bank cup 2016,2016-10-08,male,Sebastian Dam,82.5,93.0,98.0,103.0,125.0,-130.0,-132.0,103.0,125.0,228.0,24,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,male,Mathias Klitskov,86.2,100.0,105.0,-110.0,110.0,120.0,125.0,105.0,125.0,230.0,23,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,male,Kasper Egebo,87.3,95.0,100.0,105.0,120.0,125.0,-130.0,105.0,125.0,230.0,30,AK Jyden
+AL Bank cup 2016,2016-10-08,male,Kristian Hans Behrenthz Frederiksen,92.4,96.0,101.0,103.0,121.0,126.0,130.0,103.0,130.0,233.0,23,AK Jyden
+AL Bank cup 2016,2016-10-08,male,Rune Refsgaard,79.6,90.0,94.0,-96.0,110.0,115.0,-120.0,94.0,115.0,209.0,26,AK Jyden
+AL Bank cup 2016,2016-10-08,male,Rasmus Horslev,97.1,95.0,98.0,-102.0,125.0,128.0,130.0,98.0,130.0,228.0,24,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,male,Jannik Burmester,77.0,85.0,88.0,-90.0,110.0,115.0,-120.0,88.0,115.0,203.0,25,AK Jyden
+AL Bank cup 2016,2016-10-08,male,Mick Thimes Kristiansen,103.6,90.0,95.0,100.0,130.0,-135.0,-135.0,100.0,130.0,230.0,26,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,male,Kim Huynh,101.5,100.0,-105.0,-105.0,-125.0,-125.0,125.0,100.0,125.0,225.0,33,AK Jyden
+AL Bank cup 2016,2016-10-08,male,Claus Skallerup,90.1,92.0,96.0,-99.0,110.0,-115.0,-115.0,96.0,110.0,206.0,26,AK Jyden
+AL Bank cup 2016,2016-10-08,male,Arne Skou Pedersen,63.4,-67.0,67.0,70.0,92.0,96.0,-100.0,70.0,96.0,166.0,19,Forum
+AL Bank cup 2016,2016-10-08,male,Kasper Skovmann,93.2,85.0,-89.0,-89.0,112.0,117.0,-122.0,85.0,117.0,202.0,26,IK 99
+AL Bank cup 2016,2016-10-08,male,Mads Tarp,82.3,75.0,80.0,85.0,95.0,100.0,105.0,85.0,105.0,190.0,32,Ålholm IF
+AL Bank cup 2016,2016-10-08,male,Mikkel Bunch Johansen,96.7,-82.0,82.0,-87.0,105.0,112.0,-115.0,82.0,112.0,194.0,22,HG Vægtløftning/Styrkeløft
+AL Bank cup 2016,2016-10-08,male,Emil Kringel,86.5,67.0,70.0,-74.0,80.0,85.0,-88.0,70.0,85.0,155.0,15,AK Jyden
+AL Bank cup 2016,2016-10-08,male,Magnus Wedfald,81.3,85.0,-90.0,-91.0,-105.0,-0.0,-0.0,85.0,0.0,0.0,17,AK Jyden
+AL Bank cup 2016,2016-10-08,female,Line Holst,62.3,-78.0,78.0,80.0,93.0,95.0,97.0,80.0,97.0,177.0,30,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,female,Jinjira S Rasmussen,74.7,74.0,78.0,-81.0,92.0,-96.0,-97.0,78.0,92.0,170.0,25,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,female,Line Leth Nielsen,73.5,68.0,72.0,-74.0,84.0,88.0,-91.0,72.0,88.0,160.0,24,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,female,Charlotte Balle,52.4,54.0,-58.0,-58.0,70.0,74.0,-77.0,54.0,74.0,128.0,24,AK Jyden
+AL Bank cup 2016,2016-10-08,female,Stefanie Nielsen,56.2,45.0,48.0,51.0,65.0,69.0,73.0,51.0,73.0,124.0,24,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,female,Anne Holm Jensen,90.1,60.0,64.0,66.0,72.0,76.0,80.0,66.0,80.0,146.0,24,AK Jyden
+AL Bank cup 2016,2016-10-08,female,Sofie Amalie Møller Laugesen,64.5,-56.0,56.0,-59.0,61.0,66.0,68.0,56.0,68.0,124.0,24,AK Jyden
+AL Bank cup 2016,2016-10-08,female,Lærke Sofie Glamann,72.3,55.0,59.0,61.0,-66.0,66.0,70.0,61.0,70.0,131.0,27,AK Jyden
+AL Bank cup 2016,2016-10-08,female,Regitze Madsen,73.5,52.0,55.0,-57.0,72.0,75.0,-78.0,55.0,75.0,130.0,22,AK Jyden
+AL Bank cup 2016,2016-10-08,female,Elisa Kofod Mogensen,66.0,45.0,-47.0,48.0,64.0,-66.0,67.0,48.0,67.0,115.0,30,VK Heden
+AL Bank cup 2016,2016-10-08,female,Mette Majgaard Pedersen,65.9,45.0,-49.0,-50.0,-63.0,63.0,65.0,45.0,65.0,110.0,21,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,female,Helene Pihl Badsberg,61.1,44.0,-46.0,47.0,50.0,53.0,-55.0,47.0,53.0,100.0,27,Sportshøjskolen
+AL Bank cup 2016,2016-10-08,female,Rikke Jakobsen,52.0,-50.0,-53.0,-53.0,0.0,-0.0,-0.0,0.0,0.0,0.0,42,Ålholm IF
+AL Bank cup 2016,2016-10-08,female,Mia Thimes,74.8,-65.0,-65.0,-68.0,79.0,-83.0,83.0,0.0,83.0,0.0,24,Sportshøjskolen

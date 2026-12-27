@@ -1,0 +1,35 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Nordic Championship,2013-08-17,female 53 kg,Christina Trier Ejstrup,52.35,60.0,-63.0,63.0,70.0,74.0,77.0,63.0,77.0,140.0,28,DEN,S
+Nordic Championship,2013-08-17,female 53 kg,Sandra Instefjord Trædal,52.7,54.0,56.0,-58.0,73.0,-75.0,-75.0,56.0,73.0,129.0,21,NOR,U23
+Nordic Championship,2013-08-17,female 58 kg,Svanhildur Vigfúsdóttir,57.85,50.0,-55.0,-55.0,65.0,-70.0,70.0,50.0,70.0,120.0,36,ICE,M35
+Nordic Championship,2013-08-17,female 63 kg,Sarah Hammelstrup,62.6,-68.0,68.0,-70.0,-85.0,-85.0,85.0,68.0,85.0,153.0,23,DEN,U23
+Nordic Championship,2013-08-17,female 63 kg,Marit Årdalsbakke,62.3,63.0,66.0,68.0,79.0,-83.0,-83.0,68.0,79.0,147.0,21,NOR,U23
+Nordic Championship,2013-08-17,female 63 kg,Line Jacobsen,62.15,57.0,59.0,61.0,74.0,77.0,-80.0,61.0,77.0,138.0,21,DEN,U23
+Nordic Championship,2013-08-17,female 69 kg,Ruth Kasirye,63.9,90.0,93.0,96.0,113.0,-117.0,117.0,96.0,117.0,213.0,31,NOR,S
+Nordic Championship,2013-08-17,female 69 kg,Karina Hauge,68.0,-73.0,73.0,78.0,87.0,92.0,-95.0,78.0,92.0,170.0,25,DEN,S
+Nordic Championship,2013-08-17,female 75 kg,Madeleine Ahlner,70.25,65.0,70.0,-75.0,90.0,-94.0,94.0,70.0,94.0,164.0,26,SWE,S
+Nordic Championship,2013-08-17,female 75 kg,Sarah Krarup,73.05,69.0,-72.0,72.0,84.0,-88.0,88.0,72.0,88.0,160.0,34,DEN,S
+Nordic Championship,2013-08-17,female 75 kg,Pernille Hansen,70.15,66.0,-69.0,-70.0,80.0,-84.0,84.0,66.0,84.0,150.0,23,DEN,U23
+Nordic Championship,2013-08-17,female 75 kg,Auður Ása Maríasdóttir,73.0,50.0,55.0,-60.0,67.0,-74.0,-75.0,55.0,67.0,122.0,19,ICE,U20
+Nordic Championship,2013-08-17,male 56 kg,Darri Màr Magnùsson,53.5,-35.0,35.0,40.0,40.0,45.0,-50.0,40.0,45.0,85.0,17,ICE,U17
+Nordic Championship,2013-08-17,male 62 kg,Arto Lähdekorpi,60.55,75.0,82.0,86.0,95.0,102.0,-107.0,86.0,102.0,188.0,31,FIN,S
+Nordic Championship,2013-08-17,male 69 kg,Jantsen Øverås,66.35,104.0,-108.0,108.0,127.0,-132.0,-132.0,108.0,127.0,235.0,19,NOR,U20
+Nordic Championship,2013-08-17,male 69 kg,Róbert Eyþórsson,66.35,-64.0,64.0,68.0,80.0,87.0,91.0,68.0,91.0,159.0,22,ICE,U23
+Nordic Championship,2013-08-17,male 77 kg,Mikko Kuusisto,76.4,111.0,-114.0,115.0,142.0,148.0,-150.0,115.0,148.0,263.0,31,FIN,S
+Nordic Championship,2013-08-17,male 77 kg,Hrannar Gudmundsson,76.5,108.0,114.0,117.0,140.0,146.0,-148.0,117.0,146.0,263.0,27,ICE,S
+Nordic Championship,2013-08-17,male 77 kg,Jere Johansson,76.6,112.0,115.0,-117.0,90.0,0.0,0.0,115.0,90.0,205.0,26,FIN,S
+Nordic Championship,2013-08-17,male 85 kg,Jarleif Amdal,84.75,128.0,132.0,135.0,155.0,160.0,-166.0,135.0,160.0,295.0,25,NOR,S
+Nordic Championship,2013-08-17,male 85 kg,Simon Darville,84.85,125.0,-130.0,130.0,152.0,-157.0,160.0,130.0,160.0,290.0,20,DEN,U20
+Nordic Championship,2013-08-17,male 85 kg,Henri Kaikkonen,77.15,-105.0,-105.0,105.0,136.0,-142.0,-146.0,105.0,136.0,241.0,20,FIN,U20
+Nordic Championship,2013-08-17,male 85 kg,Björgvin Karl Guðmundsson,81.85,102.0,-106.0,106.0,125.0,135.0,-141.0,106.0,135.0,241.0,21,ICE,U23
+Nordic Championship,2013-08-17,male 94 kg,Per Hordnes,93.55,140.0,-143.0,143.0,175.0,180.0,-183.0,143.0,180.0,323.0,32,NOR,S
+Nordic Championship,2013-08-17,male 94 kg,Håvard Grostad,93.25,135.0,-139.0,-143.0,165.0,-170.0,170.0,135.0,170.0,305.0,25,NOR,S
+Nordic Championship,2013-08-17,male 94 kg,Tore Gjøringbø,86.9,102.0,107.0,-112.0,135.0,140.0,-143.0,107.0,140.0,247.0,18,NOR,U20
+Nordic Championship,2013-08-17,male 105 kg,Mikkel Andersen,104.55,140.0,-144.0,145.0,165.0,-170.0,-173.0,145.0,165.0,310.0,25,DEN,S
+Nordic Championship,2013-08-17,male 105 kg,Sindre Rørstadbotnen,94.9,-128.0,128.0,-132.0,168.0,172.0,-175.0,128.0,172.0,300.0,21,NOR,U23
+Nordic Championship,2013-08-17,male 105 kg,Árni Björn Kristjánsson,104.95,105.0,-112.0,-115.0,135.0,142.0,150.0,105.0,150.0,255.0,26,ICE,S
+Nordic Championship,2013-08-17,male 105 kg,Árni Freyr Stefánson,103.3,-113.0,-113.0,-113.0,0.0,0.0,0.0,0.0,0.0,0.0,28,ICE,S
+Nordic Championship,2013-08-17,male 105+ kg,Ragnar Öhman,126.55,140.0,-150.0,-150.0,180.0,192.0,-200.0,140.0,192.0,332.0,25,SWE,S
+Nordic Championship,2013-08-17,male 105+ kg,Kim Eirik Tollefsen,110.5,145.0,-150.0,-150.0,175.0,-180.0,185.0,145.0,185.0,330.0,24,NOR,S
+Nordic Championship,2013-08-17,male 105+ kg,Gísli Kristjánsson,111.1,140.0,-145.0,-150.0,-160.0,160.0,0.0,140.0,160.0,300.0,49,ICE,M45
+Nordic Championship,2013-08-17,male 105+ kg,Andri Gunnarsson,117.1,-118.0,120.0,130.0,-155.0,160.0,-171.0,130.0,160.0,290.0,30,ICE,S

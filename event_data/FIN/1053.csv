@@ -1,0 +1,7 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-kilpailut,2018-06-18,female 58,Niemelä Satu,54.4,52.0,0,0,66.0,0,0,52.0,66.0,118.0,50,KJ,EM
+Masters EM-kilpailut,2018-06-18,female 58,Rautiainen Anne,57.3,34.0,0,0,44.0,0,0,34.0,44.0,78.0,53,NuVo,EM
+Masters EM-kilpailut,2018-06-18,male 94,Kohtamäki Timo,93.3,95.0,0,0,105.0,0,0,95.0,105.0,200.0,56,HPV,EM
+Masters EM-kilpailut,2018-06-18,male 105,Hirvonen Jari,103.8,100.0,0,0,120.0,0,0,100.0,120.0,220.0,55,LoLif,EM
+Masters EM-kilpailut,2018-06-18,male 105,Kasanen Heikki,104.8,65.0,0,0,91.0,0,0,65.0,91.0,156.0,63,Bodonos,EM
+Masters EM-kilpailut,2018-06-18,male 105+,Pietilä Timo,121.3,70.0,0,0,100.0,0,0,70.0,100.0,170.0,57,RaPa,EM

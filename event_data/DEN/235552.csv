@@ -1,0 +1,7 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+VM MASTERS,2002-10-06,male,Preben Krebs,93.0,95.0,0.0,0.0,130.0,0.0,0.0,95.0,130.0,225.0,51,AK Gotha
+VM MASTERS,2002-10-06,male,Preben Bejlegård Petersen,90.0,77.5,0.0,0.0,100.0,0.0,0.0,77.5,100.0,177.5,62,AK Gotha
+VM MASTERS,2002-10-06,male,Erling Bell Petersen,68.0,62.5,0.0,0.0,72.5,0.0,0.0,62.5,72.5,135.0,61,AK Atlas
+VM MASTERS,2002-10-06,male,Roy Kerol,66.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,72,AK Jyden
+VM MASTERS,2002-10-06,male,Kurt Corfitsen,84.0,45.0,0.0,0.0,67.5,0.0,0.0,45.0,67.5,112.5,72,AK Gotha
+VM MASTERS,2002-10-06,female,Marga Jørgensen,53.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,47,Ringsted IF

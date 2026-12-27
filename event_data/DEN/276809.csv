@@ -1,0 +1,76 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DVF 5-kamp 2023,2023-06-10,male,Kristoffer Tuborg Krøyer,86.3,105.0,109.0,115.0,130.0,140.0,-150.0,115.0,140.0,255.0,29,Gladsaxe Crossfit
+DVF 5-kamp 2023,2023-06-10,male,William Hichmann Madsen,80.7,100.0,104.0,108.0,125.0,129.0,132.0,108.0,132.0,240.0,15,IK 99
+DVF 5-kamp 2023,2023-06-10,male,Gustav Jørgensen,95.9,110.0,115.0,-120.0,127.0,135.0,140.0,115.0,140.0,255.0,25,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,male,Bora Batur,107.3,110.0,115.0,120.0,130.0,135.0,140.0,120.0,140.0,260.0,23,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,male,Marcus Kjærgaard Andersen,87.7,97.0,-103.0,105.0,120.0,125.0,130.0,105.0,130.0,235.0,18,IK 99
+DVF 5-kamp 2023,2023-06-10,male,Johannes Lyby,92.2,95.0,100.0,105.0,120.0,125.0,-130.0,105.0,125.0,230.0,31,AK Viking
+DVF 5-kamp 2023,2023-06-10,male,Waqas Farooqui,83.8,92.0,96.0,-100.0,117.0,122.0,-125.0,96.0,122.0,218.0,33,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,male,Christoffer Vind Allsø,83.0,87.0,91.0,-95.0,117.0,121.0,125.0,91.0,125.0,216.0,30,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,male,Joen Funder,91.9,-98.0,98.0,101.0,116.0,-121.0,121.0,101.0,121.0,222.0,35,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,male,Tommy Molter Thiesen,79.7,90.0,96.0,100.0,105.0,-110.0,-0.0,100.0,105.0,205.0,26,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,male,Daniel Dokkedal,80.4,85.0,-92.0,92.0,105.0,110.0,-0.0,92.0,110.0,202.0,48,Onshore WL Club
+DVF 5-kamp 2023,2023-06-10,male,Clement Garvang,92.5,-91.0,95.0,-100.0,-120.0,120.0,-126.0,95.0,120.0,215.0,23,AK Thor
+DVF 5-kamp 2023,2023-06-10,male,William Kofoed Fich-Olsen,79.8,75.0,80.0,-83.0,103.0,108.0,112.0,80.0,112.0,192.0,20,AK Dan
+DVF 5-kamp 2023,2023-06-10,male,Christoffer Kappel,67.4,70.0,75.0,-80.0,85.0,90.0,95.0,75.0,95.0,170.0,24,VK 49
+DVF 5-kamp 2023,2023-06-10,male,Kasper Skovmann,105.3,-89.0,89.0,-93.0,115.0,120.0,125.0,89.0,125.0,214.0,33,AK Thor
+DVF 5-kamp 2023,2023-06-10,male,Gustav Bendix Beiter,107.4,95.0,100.0,-105.0,115.0,-120.0,-120.0,100.0,115.0,215.0,20,IK 99
+DVF 5-kamp 2023,2023-06-10,male,Mikkel Rosenløv Bondo,95.4,-85.0,-85.0,85.0,110.0,115.0,-120.0,85.0,115.0,200.0,37,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,male,Marcos Pombo,80.6,-77.0,-83.0,83.0,-90.0,-90.0,90.0,83.0,90.0,173.0,28,Onshore WL Club
+DVF 5-kamp 2023,2023-06-10,male,Emil Grønvald Horstmann,88.1,72.0,76.0,-80.0,90.0,95.0,100.0,76.0,100.0,176.0,23,AK Thor
+DVF 5-kamp 2023,2023-06-10,male,Christian Gjermstad,85.8,70.0,75.0,-80.0,80.0,-85.0,-0.0,75.0,80.0,155.0,40,AK Viking
+DVF 5-kamp 2023,2023-06-10,male,Mikkel Agerup,107.8,73.0,-76.0,76.0,90.0,-95.0,95.0,76.0,95.0,171.0,42,Gladsaxe Crossfit
+DVF 5-kamp 2023,2023-06-10,male,Aron Traber,55.0,40.0,45.0,50.0,60.0,65.0,-70.0,50.0,65.0,115.0,14,VK Esbern Snare
+DVF 5-kamp 2023,2023-06-10,male,Jakob Frandsen,75.1,58.0,62.0,-66.0,73.0,77.0,80.0,62.0,80.0,142.0,47,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,male,Jorge Nicolas Awwad Kokaly,65.1,50.0,53.0,-55.0,60.0,64.0,66.0,53.0,66.0,119.0,15,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,male,Lars Kjærulf,92.2,-66.0,66.0,-69.0,-78.0,-78.0,78.0,66.0,78.0,144.0,55,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,male,Leonard Winkel,70.8,-50.0,50.0,53.0,58.0,61.0,64.0,53.0,64.0,117.0,18,AK Thor
+DVF 5-kamp 2023,2023-06-10,male,Michael Vinther,77.2,50.0,53.0,55.0,60.0,-65.0,-70.0,55.0,60.0,115.0,63,AK Viking
+DVF 5-kamp 2023,2023-06-10,male,Lasse Engberg,85.0,40.0,45.0,50.0,50.0,55.0,60.0,50.0,60.0,110.0,18,AK Viking
+DVF 5-kamp 2023,2023-06-10,male,Billy Nielsen,45.2,25.0,27.0,-29.0,33.0,-36.0,36.0,27.0,36.0,63.0,11,AK Viking
+DVF 5-kamp 2023,2023-06-10,male,Kristian Witthøft,78.1,35.0,40.0,-45.0,45.0,50.0,-60.0,40.0,50.0,90.0,13,VK Esbern Snare
+DVF 5-kamp 2023,2023-06-10,male,Frederik per Christiani,45.8,20.0,-23.0,-23.0,24.0,26.0,28.0,20.0,28.0,48.0,10,AK Viking
+DVF 5-kamp 2023,2023-06-10,male,Noa Otto,30.2,10.0,11.0,12.0,11.0,12.0,13.0,12.0,13.0,25.0,10,AK Viking
+DVF 5-kamp 2023,2023-06-10,male,Blu Storm,43.1,14.0,-16.0,16.0,18.0,-20.0,20.0,16.0,20.0,36.0,11,AK Viking
+DVF 5-kamp 2023,2023-06-10,male,Johannes Bjørn Schwerin,84.1,-98.0,-98.0,-100.0,115.0,120.0,-130.0,0.0,120.0,0.0,17,IK 99
+DVF 5-kamp 2023,2023-06-10,male,Sylvester Hede-Toftdal,83.5,90.0,-95.0,-100.0,-100.0,-100.0,-100.0,90.0,0.0,0.0,19,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,female,Emilia Wodzka,64.0,75.0,78.0,81.0,83.0,85.0,87.0,81.0,87.0,168.0,28,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,female,Caroline Gernsøe,74.9,80.0,83.0,-86.0,98.0,-102.0,-102.0,83.0,98.0,181.0,24,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,female,Emily lykke Nielsen,68.7,73.0,-76.0,-76.0,95.0,100.0,-0.0,73.0,100.0,173.0,15,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Freja Obel Rosendahl,64.9,70.0,73.0,-76.0,83.0,86.0,88.0,73.0,88.0,161.0,23,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Maja Feil,75.7,78.0,-81.0,-83.0,-95.0,95.0,-100.0,78.0,95.0,173.0,22,IK 99
+DVF 5-kamp 2023,2023-06-10,female,Siff Wibling,62.7,68.0,-71.0,-71.0,85.0,88.0,-90.0,68.0,88.0,156.0,20,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Pernille Birch,66.7,66.0,69.0,72.0,79.0,83.0,87.0,72.0,87.0,159.0,29,AK Thor
+DVF 5-kamp 2023,2023-06-10,female,Chiara Stevanato,63.8,65.0,67.0,-70.0,76.0,79.0,-83.0,67.0,79.0,146.0,36,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,female,Alberte Saugmann Schmidt,38.8,38.0,40.0,42.0,50.0,-53.0,55.0,42.0,55.0,97.0,13,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Sofie Seiersen,72.8,64.0,67.0,-70.0,81.0,86.0,-90.0,67.0,86.0,153.0,27,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,female,Kirstine Mose Schade,70.9,67.0,-70.0,-71.0,83.0,-86.0,-87.0,67.0,83.0,150.0,28,AK Thor
+DVF 5-kamp 2023,2023-06-10,female,Mette Brynjolf Jepsen,61.9,55.0,60.0,62.0,66.0,72.0,76.0,62.0,76.0,138.0,53,Gladsaxe Crossfit
+DVF 5-kamp 2023,2023-06-10,female,Ida Lodal,68.6,62.0,65.0,-67.0,77.0,81.0,-83.0,65.0,81.0,146.0,18,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,female,Elin Franzen Nilsson,44.7,43.0,-46.0,46.0,55.0,58.0,61.0,46.0,61.0,107.0,13,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Emma El-Hadad Jensen,66.2,-58.0,58.0,62.0,70.0,73.0,76.0,62.0,76.0,138.0,20,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,female,Leyla Muratov,53.1,52.0,-55.0,-58.0,63.0,67.0,-70.0,52.0,67.0,119.0,15,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,female,Elisa Lif Ingvarsdóttir,67.3,53.0,56.0,59.0,71.0,74.0,77.0,59.0,77.0,136.0,28,AK Thor
+DVF 5-kamp 2023,2023-06-10,female,Pauline Stenbak Jørgensen,63.2,57.0,-60.0,61.0,70.0,-74.0,-76.0,61.0,70.0,131.0,28,IK 99
+DVF 5-kamp 2023,2023-06-10,female,Sandy Vuong-Nielsen,64.2,-60.0,60.0,-65.0,67.0,71.0,-75.0,60.0,71.0,131.0,31,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,female,Alberthe Hellenberg,70.3,55.0,59.0,-63.0,70.0,73.0,-75.0,59.0,73.0,132.0,27,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,female,Sørine Blinkenberg Rossing,78.1,60.0,63.0,65.0,73.0,-77.0,-77.0,65.0,73.0,138.0,26,Bagsværd VK
+DVF 5-kamp 2023,2023-06-10,female,Janany Jeyasingam,64.8,48.0,51.0,54.0,65.0,68.0,71.0,54.0,71.0,125.0,36,AK Dan
+DVF 5-kamp 2023,2023-06-10,female,Samia Danris,64.0,53.0,-56.0,-56.0,63.0,65.0,-68.0,53.0,65.0,118.0,21,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Simone Alexandra Jørholt,63.5,48.0,51.0,-54.0,62.0,65.0,-68.0,51.0,65.0,116.0,32,Gladsaxe Crossfit
+DVF 5-kamp 2023,2023-06-10,female,Katrine Kristensen,76.4,50.0,54.0,57.0,68.0,71.0,-75.0,57.0,71.0,128.0,28,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,female,Mathilde Sofie Jepsen,53.3,44.0,47.0,-50.0,54.0,-60.0,-60.0,47.0,54.0,101.0,20,Onshore WL Club
+DVF 5-kamp 2023,2023-06-10,female,Cilja Thomsen,61.5,43.0,46.0,-48.0,62.0,65.0,-68.0,46.0,65.0,111.0,26,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,female,Rikke Christiani,58.2,46.0,49.0,-51.0,50.0,54.0,-58.0,49.0,54.0,103.0,13,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Frida Tolba,53.0,-40.0,40.0,-43.0,53.0,55.0,-60.0,40.0,55.0,95.0,16,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Ida Marie Bjørnstrup,35.9,24.0,26.0,27.0,33.0,36.0,37.0,27.0,37.0,64.0,11,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,female,Kathrine Marie Pedersen,73.0,42.0,45.0,48.0,55.0,-60.0,60.0,48.0,60.0,108.0,20,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Johanne Østerlund Jørgensen,77.5,40.0,45.0,-47.0,58.0,61.0,65.0,45.0,65.0,110.0,25,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,female,Selina Lund Hansen,50.7,32.0,34.0,37.0,41.0,-44.0,44.0,37.0,44.0,81.0,11,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Yasmin Brinckmann Lund,66.7,35.0,39.0,44.0,47.0,53.0,-60.0,44.0,53.0,97.0,18,Ålholm IF
+DVF 5-kamp 2023,2023-06-10,female,Julie Lindegaard,76.4,-40.0,40.0,45.0,55.0,59.0,-62.0,45.0,59.0,104.0,29,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,female,Agnete Nissen,24.5,14.0,15.0,16.0,17.0,18.0,19.0,16.0,19.0,35.0,8,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Line Bornemann,68.2,36.0,38.0,41.0,45.0,47.0,-50.0,41.0,47.0,88.0,48,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,female,Line Kristine Petersen,115.9,35.0,38.0,-41.0,44.0,48.0,51.0,38.0,51.0,89.0,42,Alfa Omega
+DVF 5-kamp 2023,2023-06-10,female,Eleanor Nørløv,34.3,14.0,15.0,16.0,18.0,19.0,20.0,16.0,20.0,36.0,8,AK Viking
+DVF 5-kamp 2023,2023-06-10,female,Anita Lorenz Lützhøft,64.8,10.0,-13.0,13.0,-13.0,13.0,15.0,13.0,15.0,28.0,75,AK Viking

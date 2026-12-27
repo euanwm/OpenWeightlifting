@@ -1,12 +1,40 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 35,Erlend Nordrum,95,65,75,-80,80,91,-96,75,91,166
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 35,Steinar A. Aas,999,75,82,86,90,105,-114,86,105,191
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 40,Tommy Lande,95,85,90,95,100,105,110,95,110,205
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 45,Håkon Øgreid,110,66,-72,74,90,96,103,74,103,177
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 45,Kenneth Rusek,999,50,54,58,72,77,81,58,81,139
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 45,Robert Grønland,85,73,76,-79,94,100,103,76,103,179
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 50,Roy Arne Bysveen,70,45,50,53,62,67,70,53,70,123
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 55,Cornelius Wiedswang,110,-60,60,62,70,75,80,62,80,142
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 65,Pål Andersen,110,45,50,-52,55,-60,-60,50,55,105
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 65,Geir Hestmann,110,70,78,-80,70,0,0,78,70,148
-T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 70,Johan Thonerud,95,47,49,-51,62,65,67,49,67,116
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 35 95kg,Erlend Nordrum,0,65,75,-80,80,91,-96,75,91,166,0,T&IL National,Veteran Menn over 35,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 35 +110kg,Steinar A. Aas,0,75,82,86,90,105,-114,86,105,191,0,T&IL National,Veteran Menn over 35,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 40 95kg,Tommy Lande,0,85,90,95,100,105,110,95,110,205,0,Spydeberg Atletene,Veteran Menn over 40,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 45 110kg,Håkon Øgreid,0,66,-72,74,90,96,103,74,103,177,0,AK Bjørgvin,Veteran Menn over 45,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 45 +110kg,Kenneth Rusek,0,50,54,58,72,77,81,58,81,139,0,Christiania AK,Veteran Menn over 45,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 45 85kg,Robert Grønland,0,73,76,-79,94,100,103,76,103,179,0,Elverum AK,Veteran Menn over 45,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 50 70kg,Roy Arne Bysveen,0,45,50,53,62,67,70,53,70,123,0,T&IL National,Veteran Menn over 50,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 55 110kg,Cornelius Wiedswang,0,-60,60,62,70,75,80,62,80,142,0,Høybråten og Stovner IL,Veteran Menn over 55,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 65 110kg,Pål Andersen,0,45,50,-52,55,-60,-60,50,55,105,0,Oslo AK,Veteran Menn over 65,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 65 110kg,Geir Hestmann,0,70,78,-80,70,0,0,78,70,148,0,Høybråten og Stovner IL,Veteran Menn over 65,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Veteran Menn over 70 95kg,Johan Thonerud,0,47,49,-51,62,65,67,49,67,116,0,Spydeberg Atletene,Veteran Menn over 70,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 45kg,Emma Hundstuen,0,23,25,-28,30,33,35,25,35,60,0,T&IL National,Ungdom Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 45kg,Ella Thøgersen Muntingh,0,8,10,-12,10,13,15,10,15,25,0,Høybråten og Stovner IL,Ungdom Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 57kg,Marielle Hestmann Bruland,0,17,20,23,23,25,28,23,28,51,0,Høybråten og Stovner IL,Ungdom Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 69kg,Josefine Skjeltorp Nyborg,0,24,26,28,33,37,41,28,41,69,0,Høybråten og Stovner IL,Ungdom Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 69kg,Arwen Olea Dagsland Ravneng,0,32,34,37,44,47,50,37,50,87,0,T&IL National,Ungdom Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 69kg,Karoline Gjerstad,0,64,68,70,83,-87,87,70,87,157,0,Oslo AK,Ungdom Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 35 69kg,Karoline Merli,0,61,64,-67,72,76,-80,64,76,140,0,Oslo AK,Veteran Kvinner over 35,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 35 +86kg,Maren Matsson,0,55,59,61,73,76,80,61,80,141,0,Spydeberg Atletene,Veteran Kvinner over 35,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 40 69kg,Anine Akre,0,24,26,28,34,-38,38,28,38,66,0,Høybråten og Stovner IL,Veteran Kvinner over 40,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 40 77kg,Linda Espenes,0,73,75,80,87,92,96,80,96,176,0,Spydeberg Atletene,Veteran Kvinner over 40,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Ungdom Menn 65kg,Darian Aas,0,32,35,37,42,46,50,37,50,87,0,T&IL National,Ungdom Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Ungdom Menn 70kg,Pål-Steinar Pedersen Kure,0,30,32,34,44,47,51,34,51,85,0,T&IL National,Ungdom Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Ungdom Menn 70kg,Mustafa Samir Shaker,0,40,45,50,60,70,-75,50,70,120,0,T&IL National,Ungdom Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Ungdom Menn 85kg,Nathaniel Mortensen,0,30,33,-36,40,-45,47,33,47,80,0,T&IL National,Ungdom Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Ungdom Menn 85kg,Ola Wilhelmsen,0,31,33,36,40,45,-50,36,45,81,0,T&IL National,Ungdom Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Ungdom Menn 75kg,Jørgen Bysveen,0,90,97,101,120,125,130,101,130,231,0,T&IL National,Ungdom Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Senior Menn 85kg,Christian Lysenstøen,0,55,65,75,100,110,-115,75,110,185,0,Spydeberg Atletene,Senior Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Senior Menn 85kg,Sondre Davidsen,0,75,78,81,98,105,108,81,108,189,0,T&IL National,Senior Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Senior Menn 95kg,Ilia Kornietskii,0,75,80,85,95,100,-105,85,100,185,0,Spydeberg Atletene,Senior Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Senior Menn 95kg,Julius Ellertsson,0,-120,124,127,150,156,163,127,163,290,0,Spydeberg Atletene,Senior Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,male - Senior Menn 110kg,Knut Bjering Strand,0,100,-110,110,120,130,-140,110,130,240,0,T&IL National,Senior Menn,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Senior Kvinner 61kg,Serine Pedersen,0,65,68,71,83,87,91,71,91,162,0,Oslo AK,Senior Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Senior Kvinner 69kg,Frida Baade,0,62,65,-68,80,-83,-83,65,80,145,0,Oslo AK,Senior Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Senior Kvinner 69kg,Ylva Jacobine Taug,0,70,75,-80,97,101,-106,75,101,176,0,Aasgård FVK,Senior Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Senior Kvinner 77kg,Louisa Hjelmås,0,68,71,-74,78,81,84,71,84,155,0,Gjøvik AK,Senior Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Senior Kvinner 77kg,Tinna Henriette Ringsaker,0,79,82,85,100,105,110,85,110,195,0,Spydeberg Atletene,Senior Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Senior Kvinner +86kg,Juliette Hanns,0,55,58,62,75,80,-85,62,80,142,0,Spydeberg Atletene,Senior Kvinner,Skjeberghallen
+T&IL National Regionsmesterskap,2026-10-17,female - Senior Kvinner +86kg,Eva Kristin Erikson,0,70,-73,-73,-89,-91,-91,70,0.0,0.0,0,Spydeberg Atletene,Senior Kvinner,Skjeberghallen

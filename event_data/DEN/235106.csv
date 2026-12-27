@@ -1,0 +1,20 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JYSKE JUNIOR,1995-02-25,male,Kenneth Nielsen,80.0,102.5,0.0,0.0,135.0,0.0,0.0,102.5,135.0,237.5,19,AK Frem
+JYSKE JUNIOR,1995-02-25,male,Anders Knudsen,76.0,95.0,0.0,0.0,120.0,0.0,0.0,95.0,120.0,215.0,12,VK 49
+JYSKE JUNIOR,1995-02-25,male,Martin Mikkelsen,64.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,17,AK Frem
+JYSKE JUNIOR,1995-02-25,male,Dennis Thomsen,63.0,80.0,0.0,0.0,82.5,0.0,0.0,80.0,82.5,162.5,19,AK Jyden
+JYSKE JUNIOR,1995-02-25,male,Jan Severinsen,71.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,15,AK Frem
+JYSKE JUNIOR,1995-02-25,male,Mikkel Henriksen,58.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,14,AK Frem
+JYSKE JUNIOR,1995-02-25,male,Kenneth Hansen,64.0,62.5,0.0,0.0,80.0,0.0,0.0,62.5,80.0,142.5,14,AK Jyden
+JYSKE JUNIOR,1995-02-25,male,Flemming Jakobsen,56.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,15,AK Frem
+JYSKE JUNIOR,1995-02-25,male,Søren Gandrup,75.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,15,AK Frem
+JYSKE JUNIOR,1995-02-25,male,Thomas Nyborg,69.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,15,VK 49
+JYSKE JUNIOR,1995-02-25,male,Peter Hundebøl,68.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,14,VK 49
+JYSKE JUNIOR,1995-02-25,male,Michael Buth Rasmussen,56.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,13,AK Jyden
+JYSKE JUNIOR,1995-02-25,male,Brian Severinsen,41.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,11,AK Frem
+JYSKE JUNIOR,1995-02-25,male,Peter Knudsen,53.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,13,VK 49
+JYSKE JUNIOR,1995-02-25,male,Jesper Brandt,57.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,14,VK 49
+JYSKE JUNIOR,1995-02-25,male,Christian Birkebæk,49.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,11,VK 49
+JYSKE JUNIOR,1995-02-25,male,Thomas Hundebøl,52.0,22.5,0.0,0.0,35.0,0.0,0.0,22.5,35.0,57.5,11,VK 49
+JYSKE JUNIOR,1995-02-25,male,Thomas Smücker,43.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,10,AK Frem
+JYSKE JUNIOR,1995-02-25,male,Dennis Konstmann,37.0,20.0,0.0,0.0,20.0,0.0,0.0,20.0,20.0,40.0,10,VK 49

@@ -1,12 +1,12 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 63,Marylou Bassin,62.75,42,44,46,51,-54,54,46,54,100
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 53,Anouk Wüthrich,51.65,35,38,-40,46,49,-51,38,49,87
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 63,Laura Wütrich,61.15,38,-41,43,49,52,-55,43,52,95
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F >86,Joévine Zmoos,95.95,41,45,48,56,60,65,48,65,113
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 53,Peyton Sautebin,48.7,28,32,-35,40,45,-48,32,45,77
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 77,Dina Fahm,71.7,36,39,40,40,47,55,40,55,95
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 36,Yara Falfoul,26.6,13,15,17,17,19,21,17,21,38
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 48,Keyla Merillat,47.4,-25,25,-27,28,31,34,25,34,59
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 63,Rose Kämpf,58.05,25,27,30,28,-32,34,30,34,64
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F >86,Christine Wüthrich,86.65,28,31,33,36,40,45,33,45,78
-2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 36,Emely Iyadurai,29.75,10,12,13,15,17,19,13,19,32
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 63,Marylou Bassin,62.75,42,44,46,51,-54,54,46,54,100,32,BARBELL CLUB BIENNE SEELAND,1
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 53,Anouk Wüthrich,51.65,35,38,-40,46,49,-51,38,49,87,12,BARBELL CLUB BIENNE SEELAND,2
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 63,Laura Wütrich,61.15,38,-41,43,49,52,-55,43,52,95,14,BARBELL CLUB BIENNE SEELAND,3
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F >86,Joévine Zmoos,95.95,41,45,48,56,60,65,48,65,113,17,BARBELL CLUB BIENNE SEELAND,4
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 53,Peyton Sautebin,48.7,28,32,-35,40,45,-48,32,45,77,15,HC TRAMELAN,5
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 77,Dina Fahm,71.7,36,39,40,40,47,55,40,55,95,37,BARBELL CLUB BIENNE SEELAND,6
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 36,Yara Falfoul,26.6,13,15,17,17,19,21,17,21,38,8,BARBELL CLUB BIENNE SEELAND,7
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 48,Keyla Merillat,47.4,-25,25,-27,28,31,34,25,34,59,12,BARBELL CLUB BIENNE SEELAND,8
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 63,Rose Kämpf,58.05,25,27,30,28,-32,34,30,34,64,38,BARBELL CLUB BIENNE SEELAND,9
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F >86,Christine Wüthrich,86.65,28,31,33,36,40,45,33,45,78,38,BARBELL CLUB BIENNE SEELAND,10
+2025/26 - R - Z2 - 1 - L2F,2025-10-11,female F 36,Emely Iyadurai,29.75,10,12,13,15,17,19,13,19,32,9,BARBELL CLUB BIENNE SEELAND,11

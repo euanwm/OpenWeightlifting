@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Gjøvik AK Klubbmesterskap,2023-12-28,male - Ungdom Menn,Andreas Nyborg,81,50,55,-61,40,50,60,55,60,115
-Gjøvik AK Klubbmesterskap,2023-12-28,male - Ungdom Menn,Emil Viktor Sveum,61,75,80,-83,90,95,102,80,102,182
-Gjøvik AK Klubbmesterskap,2023-12-28,male - Veteran Menn over 35,Åsmund Rykhus,89,80,85,88,95,100,-105,88,100,188
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Gjøvik AK Klubbmesterskap,2023-12-28,male - Ungdom Menn 61kg,Emil Viktor Sveum,0,75,80,-83,90,95,102,80,102,182,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK Klubbmesterskap,2023-12-28,male - Veteran Menn over 35 89kg,Åsmund Rykhus,0,80,85,88,95,100,-105,88,100,188,0,Gjøvik AK,Veteran Menn over 35,Gjøvik
+Gjøvik AK Klubbmesterskap,2023-12-28,male - Ungdom Menn 81kg,Andreas Nyborg,0,50,55,-61,40,50,60,55,60,115,0,Gjøvik AK,Ungdom Menn,Gjøvik

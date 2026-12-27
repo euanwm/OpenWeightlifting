@@ -1,0 +1,28 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2023 Vinslöv,2023-02-04,male -55kg,Enzo PEDERSEN,45.0,31.0,-33.0,33.0,35.0,37.0,38.0,33.0,38.0,71.0,13,C4 KS
+Serie 1 2023 Vinslöv,2023-02-04,male -55kg,Adam PERSSON,45.42,25.0,-27.0,-27.0,32.0,34.0,-36.0,25.0,34.0,59.0,12,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male -73kg,Ronald SANDERBERG,71.3,55.0,59.0,-61.0,70.0,73.0,75.0,59.0,75.0,134.0,72,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male -81kg,Oliver PERSSON,77.55,-95.0,96.0,100.0,110.0,115.0,118.0,100.0,118.0,218.0,15,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male -81kg,Max ADERSJÖ,73.45,80.0,-83.0,84.0,105.0,-108.0,110.0,84.0,110.0,194.0,20,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male -89kg,Per MAGNUSSON,88.45,115.0,120.0,125.0,140.0,145.0,149.0,125.0,149.0,274.0,30,C4 KS
+Serie 1 2023 Vinslöv,2023-02-04,male -89kg,Linus PERSSON,84.95,98.0,-102.0,102.0,135.0,145.0,-150.0,102.0,145.0,247.0,18,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male -89kg,Benny PERSSON,87.35,95.0,-99.0,-99.0,125.0,130.0,136.0,95.0,136.0,231.0,46,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male -96kg,Victor GÖRANSSON MÖLLER,90.2,94.0,97.0,100.0,120.0,125.0,-130.0,100.0,125.0,225.0,18,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male -102kg,Joen VIKINGSSON SJÖBLOM,99.4,140.0,145.0,149.0,170.0,176.0,181.0,149.0,181.0,330.0,19,C4 KS
+Serie 1 2023 Vinslöv,2023-02-04,male -102kg,Rickard PERSSON,102.0,85.0,90.0,-94.0,111.0,115.0,-120.0,90.0,115.0,205.0,51,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male -109kg,Anders BRORSSON,103.8,85.0,90.0,95.0,105.0,110.0,115.0,95.0,115.0,210.0,35,C4 KS
+Serie 1 2023 Vinslöv,2023-02-04,male +109kg,Eddie FOGELBERG,117.7,95.0,100.0,-105.0,120.0,125.0,130.0,100.0,130.0,230.0,16,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,male +109kg,Ulf INGVERT,110.4,70.0,75.0,80.0,91.0,96.0,108.0,80.0,108.0,188.0,60,C4 KS
+Serie 1 2023 Vinslöv,2023-02-04,female -45kg,Wilma ARVIDSSON,38.1,30.0,35.0,38.0,38.0,42.0,45.0,38.0,45.0,83.0,11,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -45kg,Lovisa HAMMER,43.54,19.0,21.0,-23.0,22.0,24.0,26.0,21.0,26.0,47.0,12,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -55kg,Lily AXELSSON,54.18,27.0,29.0,31.0,35.0,38.0,40.0,31.0,40.0,71.0,13,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -59kg,Miranda MALMBERG,57.02,34.0,37.0,-40.0,44.0,47.0,49.0,37.0,49.0,86.0,15,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -59kg,Greta ANDERSSON,55.9,29.0,31.0,33.0,38.0,41.0,-43.0,33.0,41.0,74.0,13,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -64kg,Johanna HANSSON,63.75,57.0,-61.0,-61.0,78.0,81.0,84.0,57.0,84.0,141.0,32,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -64kg,Margareta HAMMER,62.95,55.0,58.0,60.0,75.0,78.0,79.0,60.0,79.0,139.0,35,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -64kg,Sofie ERIKSSON,62.45,50.0,54.0,57.0,63.0,67.0,70.0,57.0,70.0,127.0,18,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -71kg,Daniella GHERMAN,65.1,90.0,95.0,-98.0,110.0,115.0,-118.0,95.0,115.0,210.0,25,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -71kg,Sandra MÅRTENSSON,66.9,58.0,-61.0,61.0,-78.0,80.0,-82.0,61.0,80.0,141.0,40,C4 KS
+Serie 1 2023 Vinslöv,2023-02-04,female -71kg,Cecilia JÖNSSON,65.45,27.0,29.0,30.0,34.0,36.0,38.0,30.0,38.0,68.0,52,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -76kg,Wenche MALMGREN,71.25,-66.0,67.0,70.0,80.0,86.0,92.0,70.0,92.0,162.0,31,Sörby BoIS
+Serie 1 2023 Vinslöv,2023-02-04,female -81kg,Siri FOGELBERG,78.85,60.0,65.0,67.0,80.0,84.0,86.0,67.0,86.0,153.0,14,Sörby BoIS

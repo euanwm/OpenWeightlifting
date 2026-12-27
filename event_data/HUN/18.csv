@@ -1,0 +1,100 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Iskolás OB,2025-04-06,male férfi 49 kg,Rácz Zoltán,47.5,27.0,30.0,-35.0,33.0,36.0,40.0,30.0,40.0,70.0,15,Biharnagybajomi Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 49 kg,Hittér Tibor,48.1,26.0,27.0,-28.0,28.0,30.0,32.0,27.0,32.0,59.0,13,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 55 kg,Lukács Szabolcs,53.8,60.0,63.0,65.0,70.0,74.0,76.0,65.0,76.0,141.0,15,Szolnoki MÁV SE,Serdülő
+Iskolás OB,2025-04-06,male férfi 55 kg,Kocsi Gábor,54.0,50.0,53.0,-56.0,70.0,75.0,77.0,53.0,77.0,130.0,15,Tamási Koppány Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 55 kg,Nótár Sándor,54.2,40.0,43.0,-45.0,53.0,57.0,-58.0,43.0,57.0,100.0,15,Tiszaújvárosi Sport Club,Serdülő
+Iskolás OB,2025-04-06,male férfi 55 kg,Szalai Csobán,53.2,37.0,40.0,-42.0,50.0,53.0,54.0,40.0,54.0,94.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+Iskolás OB,2025-04-06,male férfi 61 kg,Gaál Kristóf Richárd,58.3,43.0,46.0,50.0,55.0,60.0,-64.0,50.0,60.0,110.0,15,Soroksári Súlyemelő és Szabadidősport Egyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 61 kg,Szabó Erik Zalán,56.5,37.0,40.0,43.0,50.0,53.0,56.0,43.0,56.0,99.0,15,Kecskeméti Testedző Egyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 61 kg,Parádi Kende Márk,60.8,-35.0,35.0,40.0,43.0,45.0,48.0,40.0,48.0,88.0,13,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 67 kg,Bán Gergely,65.5,76.0,-80.0,-80.0,92.0,-96.0,-98.0,76.0,92.0,168.0,14,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Serdülő
+Iskolás OB,2025-04-06,male férfi 67 kg,György János István,63.0,45.0,50.0,-55.0,60.0,65.0,70.0,50.0,70.0,120.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+Iskolás OB,2025-04-06,male férfi 67 kg,Kosnyider Gábor,62.2,38.0,41.0,43.0,50.0,54.0,57.0,43.0,57.0,100.0,13,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 67 kg,Trinfa Lóránd,65.0,35.0,-38.0,38.0,45.0,50.0,53.0,38.0,53.0,91.0,14,Tatabányai Sport Club,Serdülő
+Iskolás OB,2025-04-06,male férfi 67 kg,Máthé Noel,67.0,30.0,33.0,36.0,38.0,42.0,46.0,36.0,46.0,82.0,13,Biharnagybajomi Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 73 kg,Póti Botond,71.9,50.0,55.0,59.0,65.0,70.0,-75.0,59.0,70.0,129.0,13,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 73 kg,Németh Benedek,71.2,50.0,54.0,-56.0,55.0,60.0,65.0,54.0,65.0,119.0,15,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 73 kg,Ruha Bence,72.6,30.0,33.0,36.0,45.0,48.0,50.0,36.0,50.0,86.0,13,Tiszaújvárosi Sport Club,Serdülő
+Iskolás OB,2025-04-06,male férfi 73 kg,Tasnádi Dominik Acél,72.4,31.0,34.0,37.0,40.0,45.0,48.0,37.0,48.0,85.0,13,Testvériség-Újpalota SE,Serdülő
+Iskolás OB,2025-04-06,male férfi 81 kg,Virágos Zalán,80.45,60.0,65.0,68.0,75.0,80.0,-85.0,68.0,80.0,148.0,15,Téglásért Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 81 kg,Gao Rui,79.7,63.0,66.0,-70.0,73.0,78.0,-82.0,66.0,78.0,144.0,15,Soroksári Súlyemelő és Szabadidősport Egyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 81 kg,Németh Barnabás,79.3,50.0,-54.0,55.0,65.0,70.0,-75.0,55.0,70.0,125.0,15,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 81 kg,Török Balázs,74.4,40.0,44.0,46.0,55.0,60.0,-63.0,46.0,60.0,106.0,14,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 81 kg,Szórád Zalán Zsolt,76.4,40.0,43.0,46.0,53.0,-57.0,57.0,46.0,57.0,103.0,15,Tatabányai Sport Club,Serdülő
+Iskolás OB,2025-04-06,male férfi 81 kg,Kiss Martin,74.4,26.0,27.0,28.0,28.0,30.0,-32.0,28.0,30.0,58.0,13,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 89 kg,Simai Attila Kende,88.1,81.0,86.0,90.0,105.0,-111.0,-111.0,90.0,105.0,195.0,15,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Serdülő
+Iskolás OB,2025-04-06,male férfi 89 kg,Kis Botond,82.8,63.0,67.0,70.0,85.0,90.0,93.0,70.0,93.0,163.0,14,Kecskeméti Testedző Egyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 89 kg,Lengyel Bálint,85.1,60.0,65.0,70.0,80.0,85.0,87.0,70.0,87.0,157.0,15,Ózdi Súlyemelő és Fitness Club,Serdülő
+Iskolás OB,2025-04-06,male férfi 89 kg,Túri Tamás,83.5,60.0,65.0,68.0,78.0,83.0,85.0,68.0,85.0,153.0,15,Szegedi Lelkesedés SK,Serdülő
+Iskolás OB,2025-04-06,male férfi 96 kg,Azemi Kevin,93.4,75.0,80.0,-82.0,103.0,-105.0,-105.0,80.0,103.0,183.0,15,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 96 kg,Janusek Marcell,93.6,55.0,60.0,63.0,70.0,80.0,86.0,63.0,86.0,149.0,14,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 96 kg,Borók János,93.3,40.0,45.0,-50.0,60.0,65.0,-70.0,45.0,65.0,110.0,14,Kisújszállási Súlyemelő és Szabadidő Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,male férfi 96 kg,Balogh Róbert,90.9,40.0,43.0,45.0,55.0,58.0,61.0,45.0,61.0,106.0,13,Tiszaújvárosi Sport Club,Serdülő
+Iskolás OB,2025-04-06,male férfi + 96 kg,Mustos Tamás,96.5,53.0,55.0,58.0,63.0,68.0,70.0,58.0,70.0,128.0,14,Ózdi Súlyemelő és Fitness Club,Serdülő
+Iskolás OB,2025-04-06,male férfi + 96 kg,Czipa Dominik,105.9,40.0,42.0,45.0,50.0,-52.0,52.0,45.0,52.0,97.0,15,Szerencs Város Sportegyesülete,Serdülő
+Iskolás OB,2025-04-06,male férfi 61 kg,Fekécs Noel,59.25,83.0,87.0,-91.0,108.0,-118.0,-125.0,87.0,108.0,195.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 61 kg,Borsos Áron Koppány,60.25,65.0,68.0,-70.0,80.0,85.0,-88.0,68.0,85.0,153.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 67 kg,Újfalvi Martin,61.55,75.0,80.0,-83.0,90.0,95.0,-100.0,80.0,95.0,175.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 67 kg,Morvai Zalán,65.05,65.0,70.0,-75.0,75.0,80.0,85.0,70.0,85.0,155.0,17,Szerencs Város Sportegyesülete,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 67 kg,Horváth Miksa,66.75,59.0,61.0,63.0,70.0,73.0,75.0,63.0,75.0,138.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 67 kg,Láng András Árpád,61.85,53.0,56.0,60.0,64.0,69.0,-75.0,60.0,69.0,129.0,17,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 73 kg,Országh Botond,72.35,87.0,-91.0,91.0,105.0,110.0,-112.0,91.0,110.0,201.0,17,Kecskeméti Testedző Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 81 kg,Boros Barnabás,73.65,73.0,78.0,82.0,78.0,85.0,90.0,82.0,90.0,172.0,16,Győri Atlétikai Club – II. kerület Dózsa,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 89 kg,Gulyás Milán Attila,88.25,118.0,123.0,126.0,145.0,153.0,-160.0,126.0,153.0,279.0,16,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 89 kg,Demó András,82.05,93.0,97.0,-100.0,105.0,-110.0,110.0,97.0,110.0,207.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 96 kg,Mórocz Nándor,91.5,-80.0,80.0,85.0,93.0,97.0,-100.0,85.0,97.0,182.0,16,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 96 kg,Borz Dániel,91.3,55.0,60.0,65.0,72.0,77.0,82.0,65.0,82.0,147.0,17,Fehérvár Rugby Club Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 102 kg,Torma Szabolcs,98.7,80.0,85.0,88.0,105.0,110.0,115.0,88.0,115.0,203.0,17,Soroksári Súlyemelő és Szabadidősport Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi + 102 kg,Németh Szabolcs,131.9,-100.0,-100.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,16,Téglásért Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi + 102 kg,Mikovics Barnabás,109.9,75.0,80.0,85.0,100.0,105.0,110.0,85.0,110.0,195.0,17,Nyíregyházi Vasutas Sport Club,Ifjúsági
+Iskolás OB,2025-04-06,male férfi + 102 kg,Somfalvai Balázs,114.3,68.0,72.0,75.0,88.0,92.0,96.0,75.0,96.0,171.0,17,Soroksári Súlyemelő és Szabadidősport Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi + 102 kg,Gábor Bence,106.2,63.0,66.0,70.0,83.0,86.0,-90.0,70.0,86.0,156.0,17,Testvériség-Újpalota SE,Ifjúsági
+Iskolás OB,2025-04-06,male férfi + 102 kg,Vass Dániel János,125.7,60.0,65.0,70.0,70.0,75.0,82.0,70.0,82.0,152.0,17,Biharnagybajomi Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi + 102 kg,Oláh-Lukács Lajos,117.4,55.0,60.0,-64.0,75.0,80.0,85.0,60.0,85.0,145.0,16,Kazincbarcikai Városi Sport Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi + 102 kg,Kiss József,117.6,-58.0,58.0,62.0,73.0,76.0,80.0,62.0,80.0,142.0,17,Kecskeméti Testedző Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi + 102 kg,Halász Gábor Zalán,107.6,55.0,59.0,62.0,65.0,69.0,72.0,62.0,72.0,134.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,male férfi 55 kg,Kis-Törő Péter,46.7,55.0,60.0,63.0,75.0,-80.0,-80.0,63.0,75.0,138.0,19,Ózdi Súlyemelő és Fitness Club,Junior
+Iskolás OB,2025-04-06,male férfi 61 kg,Molnár Botond,61.0,80.0,89.0,-94.0,105.0,111.0,115.0,89.0,115.0,204.0,18,Soroksári Súlyemelő és Szabadidősport Egyesület,Junior
+Iskolás OB,2025-04-06,male férfi 67 kg,Gál Dávid Miklós,63.4,65.0,72.0,75.0,80.0,-93.0,-93.0,75.0,80.0,155.0,18,Tatabányai Sport Club,Junior
+Iskolás OB,2025-04-06,male férfi 73 kg,Czisztler Dániel,70.2,90.0,94.0,96.0,-100.0,-100.0,100.0,96.0,100.0,196.0,18,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,Junior
+Iskolás OB,2025-04-06,male férfi 81 kg,Borsos Borisz Boldizsár,79.1,95.0,100.0,103.0,115.0,120.0,-125.0,103.0,120.0,223.0,19,Kecskeméti Testedző Egyesület,Junior
+Iskolás OB,2025-04-06,male férfi 89 kg,Kovács Tamás Bálint,87.5,92.0,-96.0,98.0,120.0,125.0,130.0,98.0,130.0,228.0,19,Pécsi Súlyemelő Egyesület,Junior
+Iskolás OB,2025-04-06,male férfi 89 kg,Szabó Álmos Bence,88.5,65.0,70.0,-77.0,85.0,-93.0,-93.0,70.0,85.0,155.0,18,Tatabányai Sport Club,Junior
+Iskolás OB,2025-04-06,male férfi 96 kg,Tamtom Péter Marcell,95.1,117.0,122.0,-125.0,155.0,160.0,-162.0,122.0,160.0,282.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+Iskolás OB,2025-04-06,male férfi 96 kg,Kapás Dávid Donát,91.4,75.0,-80.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,18,Kecskeméti Testedző Egyesület,Junior
+Iskolás OB,2025-04-06,male férfi 96 kg,Rémai Vencel,89.1,70.0,76.0,-80.0,85.0,92.0,-97.0,76.0,92.0,168.0,19,Fehérvár Rugby Club Sportegyesület,Junior
+Iskolás OB,2025-04-06,male férfi 96 kg,Lestyán-Goda János,93.6,68.0,-72.0,-75.0,75.0,80.0,-86.0,68.0,80.0,148.0,19,Európa 2024 Ifjúsági és Kulturális Sportegyesület,Junior
+Iskolás OB,2025-04-06,male férfi + 109 kg,Bakó Szebasztián,160.2,100.0,-105.0,105.0,130.0,137.0,-0.0,105.0,137.0,242.0,18,Kecskeméti Testedző Egyesület,Junior
+Iskolás OB,2025-04-06,male férfi + 109 kg,Bódi Levente,123.5,-95.0,95.0,97.0,125.0,130.0,133.0,97.0,133.0,230.0,18,Szerencs Város Sportegyesülete,Junior
+Iskolás OB,2025-04-06,male férfi + 109 kg,Schmidt Raul,112.5,90.0,95.0,98.0,122.0,127.0,131.0,98.0,131.0,229.0,19,Pécsi Súlyemelő Egyesület,Junior
+Iskolás OB,2025-04-06,male férfi + 109 kg,Kék Zsolt,122.0,75.0,80.0,85.0,95.0,100.0,105.0,85.0,105.0,190.0,18,Szerencs Város Sportegyesülete,Junior
+Iskolás OB,2025-04-06,female női 45 kg,Ari Amanda Iringó,41.4,27.0,30.0,32.0,37.0,40.0,43.0,32.0,43.0,75.0,13,Vállalkozók Sportegyesülete Kisbér,Serdülő
+Iskolás OB,2025-04-06,female női 45 kg,Szopkó Eszter,43.2,27.0,30.0,32.0,37.0,40.0,-43.0,32.0,40.0,72.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+Iskolás OB,2025-04-06,female női 49 kg,Binszki Lili,46.0,30.0,34.0,36.0,40.0,44.0,-46.0,36.0,44.0,80.0,14,Soroksári Súlyemelő és Szabadidősport Egyesület,Serdülő
+Iskolás OB,2025-04-06,female női 49 kg,Patai MIra,48.8,26.0,29.0,31.0,30.0,33.0,36.0,31.0,36.0,67.0,13,Kecskeméti Testedző Egyesület,Serdülő
+Iskolás OB,2025-04-06,female női 49 kg,Hornyák Hajna,47.0,21.0,23.0,25.0,28.0,30.0,32.0,25.0,32.0,57.0,13,Kazincbarcikai Városi Sport Egyesület,Serdülő
+Iskolás OB,2025-04-06,female női 55 kg,Pusztai Kata,54.9,38.0,40.0,-42.0,48.0,51.0,-54.0,40.0,51.0,91.0,15,Győri Atlétikai Club – II. kerület Dózsa,Serdülő
+Iskolás OB,2025-04-06,female női 55 kg,Lencsés Viktória,54.9,30.0,35.0,40.0,45.0,49.0,-52.0,40.0,49.0,89.0,15,Baranyai Sportegyesület Tata,Serdülő
+Iskolás OB,2025-04-06,female női 55 kg,Országh Arina Lilla,54.0,23.0,25.0,26.0,32.0,35.0,37.0,26.0,37.0,63.0,14,Kecskeméti Testedző Egyesület,Serdülő
+Iskolás OB,2025-04-06,female női 64 kg,Török Fanni,63.6,54.0,56.0,56.0,66.0,68.0,71.0,56.0,71.0,127.0,15,Fehérvár Rugby Club Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,female női 71 kg,Mózes Hanna,65.4,50.0,53.0,55.0,60.0,65.0,-70.0,55.0,65.0,120.0,13,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,female női 76 kg,Bakos Nóra Evelin,74.5,25.0,28.0,30.0,30.0,33.0,35.0,30.0,35.0,65.0,15,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,female női + 76 kg,Németh Kloé,95.8,25.0,30.0,33.0,35.0,40.0,43.0,33.0,43.0,76.0,13,Téglásért Sportegyesület,Serdülő
+Iskolás OB,2025-04-06,female női + 76 kg,Horváth Léna,133.3,24.0,26.0,28.0,31.0,33.0,35.0,28.0,35.0,63.0,14,Pécsi Súlyemelő Egyesület,Serdülő
+Iskolás OB,2025-04-06,female női 45 kg,Gercsák Enikő,41.7,35.0,38.0,-41.0,-45.0,45.0,47.0,38.0,47.0,85.0,17,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,female női 55 kg,Pakó-Vajda Hanna,53.9,35.0,38.0,41.0,54.0,-57.0,57.0,41.0,57.0,98.0,16,Gyömrő Városi Sport Klub,Ifjúsági
+Iskolás OB,2025-04-06,female női 59 kg,Garamvölgyi Kasszandra Mira,57.3,64.0,67.0,-70.0,82.0,87.0,-92.0,67.0,87.0,154.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,female női 59 kg,Nagy Letícia,56.9,37.0,40.0,43.0,48.0,51.0,-55.0,43.0,51.0,94.0,16,Kecskeméti Testedző Egyesület,Ifjúsági
+Iskolás OB,2025-04-06,female női 59 kg,Boda Bernadett,57.3,25.0,30.0,32.0,35.0,40.0,42.0,32.0,42.0,74.0,17,Ózdi Súlyemelő és Fitness Club,Ifjúsági
+Iskolás OB,2025-04-06,female női 64 kg,Schável Anna,63.4,32.0,35.0,37.0,35.0,38.0,41.0,37.0,41.0,78.0,16,Fehérvár Rugby Club Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,female női + 81 kg,Nagy Korina,120.1,56.0,59.0,-62.0,75.0,-79.0,-79.0,59.0,75.0,134.0,16,Vállalkozók Sportegyesülete Kisbér,Ifjúsági
+Iskolás OB,2025-04-06,female női + 81 kg,Szabadi Luca,86.8,50.0,54.0,-57.0,70.0,74.0,-78.0,54.0,74.0,128.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+Iskolás OB,2025-04-06,female női + 81 kg,Gégény Anna Léna,100.8,-52.0,-52.0,52.0,-70.0,70.0,-80.0,52.0,70.0,122.0,16,Szerencs Város Sportegyesülete,Ifjúsági
+Iskolás OB,2025-04-06,female női 45 kg,Tóth Léna Gréta,41.6,33.0,36.0,38.0,45.0,47.0,50.0,38.0,50.0,88.0,19,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Iskolás OB,2025-04-06,female női 55 kg,Ari Éva Olívia,51.7,-56.0,-56.0,-56.0,-0.0,-0.0,-0.0,0.0,0.0,0.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+Iskolás OB,2025-04-06,female női 64 kg,Keresztes Dóra,62.6,60.0,65.0,70.0,80.0,85.0,90.0,70.0,90.0,160.0,19,Baranyai Sportegyesület Tata,Junior
+Iskolás OB,2025-04-06,female női 64 kg,Tomasovszki Franciska,60.3,54.0,56.0,60.0,74.0,76.0,-80.0,60.0,76.0,136.0,19,Testvériség-Újpalota SE,Junior
+Iskolás OB,2025-04-06,female női 64 kg,Kun Kata,63.2,53.0,57.0,60.0,64.0,68.0,71.0,60.0,71.0,131.0,18,Baranyai Sportegyesület Tata,Junior
+Iskolás OB,2025-04-06,female női 64 kg,Kézi Dorottya,61.2,30.0,-33.0,33.0,40.0,44.0,47.0,33.0,47.0,80.0,19,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Iskolás OB,2025-04-06,female női + 87 kg,Mórocz Noémi,92.7,64.0,67.0,70.0,76.0,81.0,85.0,70.0,85.0,155.0,18,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior

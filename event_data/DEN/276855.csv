@@ -1,0 +1,44 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Vest B-mesterskaber,2023-09-30,male -55kg,Jens Juul Lønqvist,50.6,23.0,26.0,27.0,28.0,32.0,35.0,27.0,35.0,62.0,11,AK Heros
+Vest B-mesterskaber,2023-09-30,male -61kg,Thorbjørn Daner Ellis,60.5,23.0,-30.0,30.0,30.0,34.0,39.0,30.0,39.0,69.0,11,Svendborg Atlet Club
+Vest B-mesterskaber,2023-09-30,male -61kg,Jeppe Hansen,58.2,15.0,17.0,-18.0,20.0,22.0,-23.0,17.0,22.0,39.0,11,Svendborg Atlet Club
+Vest B-mesterskaber,2023-09-30,male -67kg,William Büchmann-Møller,64.8,25.0,29.0,33.0,30.0,35.0,39.0,33.0,39.0,72.0,12,AK Heros
+Vest B-mesterskaber,2023-09-30,male -81kg,Simon Westermann,79.3,-80.0,80.0,-85.0,-100.0,-100.0,100.0,80.0,100.0,180.0,27,VK Kono
+Vest B-mesterskaber,2023-09-30,male -81kg,Wilhelm Niels Juel Hansen,78.2,23.0,27.0,-30.0,25.0,28.0,30.0,27.0,30.0,57.0,13,Svendborg Atlet Club
+Vest B-mesterskaber,2023-09-30,male -81kg,Marcos Pombo,77.8,77.0,82.0,86.0,-95.0,-98.0,-98.0,86.0,0.0,0.0,29,Onshore WL Club
+Vest B-mesterskaber,2023-09-30,male -89kg,Jens Vissing,87.4,90.0,95.0,100.0,125.0,130.0,135.0,100.0,135.0,235.0,27,VK Kono
+Vest B-mesterskaber,2023-09-30,male -89kg,Karl Thybo,86.4,90.0,95.0,-100.0,110.0,-115.0,-115.0,95.0,110.0,205.0,25,Aalborg VLF
+Vest B-mesterskaber,2023-09-30,male -89kg,Frederik Hartmann Madsen,84.1,83.0,87.0,-92.0,102.0,107.0,111.0,87.0,111.0,198.0,26,VK Kono
+Vest B-mesterskaber,2023-09-30,male -89kg,Thomas Christian Lund Jensen,83.2,-80.0,82.0,86.0,100.0,-106.0,109.0,86.0,109.0,195.0,23,Århus Atlet Klub
+Vest B-mesterskaber,2023-09-30,male -89kg,Patrick Fonseca Ryom Gauguin,85.8,75.0,-80.0,80.0,100.0,110.0,-115.0,80.0,110.0,190.0,23,VK Kono
+Vest B-mesterskaber,2023-09-30,male -89kg,Mads Engstrøm,87.7,55.0,58.0,61.0,66.0,70.0,73.0,61.0,73.0,134.0,39,Århus Atlet Klub
+Vest B-mesterskaber,2023-09-30,male -89kg,Emil Damgaard Lauridsen,83.2,36.0,41.0,-46.0,44.0,48.0,51.0,41.0,51.0,92.0,12,AK Heros
+Vest B-mesterskaber,2023-09-30,male -89kg,Daniel Thorsen,84.19,70.0,-75.0,-75.0,0.0,-0.0,-0.0,70.0,0.0,0.0,21,VK Heden
+Vest B-mesterskaber,2023-09-30,male -96kg,Jonas Price,94.5,-106.0,106.0,111.0,125.0,131.0,135.0,111.0,135.0,246.0,26,VK Kono
+Vest B-mesterskaber,2023-09-30,male -96kg,Jens Krogsgaard Hansen,94.3,80.0,90.0,96.0,111.0,121.0,-126.0,96.0,121.0,217.0,30,VK Kono
+Vest B-mesterskaber,2023-09-30,male -96kg,Victor Schurmann Johannsen,94.6,80.0,90.0,-95.0,115.0,-125.0,-125.0,90.0,115.0,205.0,22,VK Kono
+Vest B-mesterskaber,2023-09-30,male -96kg,Velid Besirevic,94.3,75.0,80.0,90.0,95.0,102.0,-108.0,90.0,102.0,192.0,22,Svendborg Atlet Club
+Vest B-mesterskaber,2023-09-30,male -96kg,William Berg,90.1,65.0,70.0,-75.0,-95.0,95.0,100.0,70.0,100.0,170.0,20,VK Heden
+Vest B-mesterskaber,2023-09-30,male -96kg,Mads Bruntt,93.8,64.0,67.0,-70.0,85.0,-89.0,91.0,67.0,91.0,158.0,21,Århus Atlet Klub
+Vest B-mesterskaber,2023-09-30,male -96kg,Thomas Øregaard,93.9,59.0,62.0,66.0,-72.0,74.0,77.0,66.0,77.0,143.0,48,Århus Atlet Klub
+Vest B-mesterskaber,2023-09-30,male -102kg,Christian Vinther Rasmussen,98.3,105.0,110.0,115.0,125.0,135.0,-145.0,115.0,135.0,250.0,27,VK Kono
+Vest B-mesterskaber,2023-09-30,male -109kg,Morten Erlefred Meisner,102.6,-105.0,105.0,110.0,120.0,127.0,135.0,110.0,135.0,245.0,30,VK Kono
+Vest B-mesterskaber,2023-09-30,male -109kg,Vitus Walløe Povlsen,108.6,40.0,43.0,45.0,53.0,57.0,-62.0,45.0,57.0,102.0,13,AK Heros
+Vest B-mesterskaber,2023-09-30,male +109kg,Jais Myrhøj,112.1,100.0,106.0,-110.0,-120.0,120.0,-130.0,106.0,120.0,226.0,33,Onshore WL Club
+Vest B-mesterskaber,2023-09-30,female -55kg,Mathilde Sofie Jepsen,51.12,40.0,44.0,-48.0,50.0,55.0,60.0,44.0,60.0,104.0,20,Onshore WL Club
+Vest B-mesterskaber,2023-09-30,female -59kg,Mia Sommer,56.84,41.0,44.0,47.0,61.0,66.0,-70.0,47.0,66.0,113.0,27,Århus Atlet Klub
+Vest B-mesterskaber,2023-09-30,female -59kg,Ida Storm,57.86,43.0,46.0,-48.0,50.0,55.0,-60.0,46.0,55.0,101.0,22,VK Heden
+Vest B-mesterskaber,2023-09-30,female -59kg,Signe Stolpe,57.02,32.0,36.0,39.0,45.0,-48.0,48.0,39.0,48.0,87.0,16,AK Heros
+Vest B-mesterskaber,2023-09-30,female -64kg,Lenny Crisostomo Thusholt,62.7,53.0,-56.0,-56.0,65.0,67.0,70.0,53.0,70.0,123.0,35,VK Kono
+Vest B-mesterskaber,2023-09-30,female -64kg,Emilie Thrane,60.74,38.0,41.0,45.0,50.0,-60.0,-60.0,45.0,50.0,95.0,16,AK Heros
+Vest B-mesterskaber,2023-09-30,female -71kg,Nina Stig Vishart,67.7,55.0,59.0,64.0,78.0,83.0,88.0,64.0,88.0,152.0,24,VK Kono
+Vest B-mesterskaber,2023-09-30,female -71kg,Jóhanna Björk Snorradóttir,69.04,50.0,55.0,-58.0,62.0,66.0,70.0,55.0,70.0,125.0,20,VK Kono
+Vest B-mesterskaber,2023-09-30,female -71kg,Carina Røj Christensen,67.74,-48.0,48.0,-52.0,62.0,67.0,-70.0,48.0,67.0,115.0,27,VK Kono
+Vest B-mesterskaber,2023-09-30,female -71kg,Camilla Kruse Søgaard Hedevang,70.1,40.0,44.0,45.0,53.0,56.0,60.0,45.0,60.0,105.0,33,VK Heden
+Vest B-mesterskaber,2023-09-30,female -76kg,Pernille Cirkeline Gyrup,76.0,65.0,-68.0,71.0,76.0,81.0,85.0,71.0,85.0,156.0,25,VK Kono
+Vest B-mesterskaber,2023-09-30,female -76kg,Karla Nygaard,73.34,-62.0,62.0,65.0,80.0,-84.0,-88.0,65.0,80.0,145.0,18,Århus Atlet Klub
+Vest B-mesterskaber,2023-09-30,female -76kg,Mathilde Toft,71.54,58.0,62.0,66.0,68.0,-72.0,72.0,66.0,72.0,138.0,16,Hobro SVF
+Vest B-mesterskaber,2023-09-30,female -76kg,Karen Rohde Johansson,72.32,17.0,19.0,-21.0,20.0,-23.0,23.0,19.0,23.0,42.0,46,Århus Atlet Klub
+Vest B-mesterskaber,2023-09-30,female -81kg,Signe Svaneklirk Berg,76.14,55.0,-61.0,-61.0,65.0,71.0,75.0,55.0,75.0,130.0,19,VK Kono
+Vest B-mesterskaber,2023-09-30,female -87kg,Gitte Büchmann-Møller,83.86,-48.0,48.0,53.0,-63.0,63.0,68.0,53.0,68.0,121.0,43,AK Heros
+Vest B-mesterskaber,2023-09-30,female +87kg,Maria Holmstrøm Lohmann,113.6,55.0,60.0,65.0,80.0,85.0,90.0,65.0,90.0,155.0,27,VK Kono

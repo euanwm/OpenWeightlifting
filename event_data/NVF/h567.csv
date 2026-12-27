@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,female - Ungdom Kvinner 48kg,Brit Elise Rasmussen,0,15.0,0,0,20.0,0,0,15.0,20.0,35.0,0,Stavanger VK,Ungdom Kvinner,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,female - Ungdom Kvinner 63kg,Ragnhild Sørensen,0,37.5,0,0,45.0,0,0,37.5,45.0,82.5,0,AK Bjørgvin,Ungdom Kvinner,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,female - Ungdom Kvinner 48kg,Camilla Carlsen,0,35.0,0,0,47.5,0,0,35.0,47.5,82.5,0,AK Bjørgvin,Ungdom Kvinner,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,female - Ungdom Kvinner 53kg,Anja-Evelin Jordalen,0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,0,AK Bjørgvin,Ungdom Kvinner,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,female - Ungdom Kvinner +69kg,Margrethe Schønhardt,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,AK Bjørgvin,Ungdom Kvinner,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 45kg,Petter Schawland,0,22.5,0,0,32.5,0,0,22.5,32.5,55.0,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 45kg,Henrik Herikstad,0,27.5,0,0,35.0,0,0,27.5,35.0,62.5,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 45kg,Espen Berg,0,30.0,0,0,45.0,0,0,30.0,45.0,75.0,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 50kg,Ole Todnem,0,25.0,0,0,37.5,0,0,25.0,37.5,62.5,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 56kg,Svend M. Svendsen,0,30.0,0,0,42.5,0,0,30.0,42.5,72.5,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 62kg,Kim Eirik Jonassen,0,35.0,0,0,50.0,0,0,35.0,50.0,85.0,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 77kg,William André Knudsen,0,27.5,0,0,37.5,0,0,27.5,37.5,65.0,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 62kg,Edvin L. Jæger-Hansen,0,60.0,0,0,82.5,0,0,60.0,82.5,142.5,0,Haugesund VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 62kg,Tor Eirik Rasmussen,0,42.5,0,0,50.0,0,0,42.5,50.0,92.5,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 62kg,Kenneth Vold,0,65.0,0,0,75.0,0,0,65.0,75.0,140.0,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 69kg,Daniel Fonnes,0,77.5,0,0,95.0,0,0,77.5,95.0,172.5,0,AK Bjørgvin,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 77kg,Ole Andre Teigen,0,65.0,0,0,75.0,0,0,65.0,75.0,140.0,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 85kg,Sigve Frafjord,0,62.5,0,0,80.0,0,0,62.5,80.0,142.5,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 77kg,Sturle Hordnes,0,87.5,0,0,105.0,0,0,87.5,105.0,192.5,0,AK Bjørgvin,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn +85kg,Andreas Haugen,0,90.0,0,0,100.0,0,0,90.0,100.0,190.0,0,Haugesund VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 45kg,Andreas Reiakvam,0,42.5,0,0,55.0,0,0,42.5,55.0,97.5,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 50kg,Jørn Petter Rasmussen,0,25.0,0,0,35.0,0,0,25.0,35.0,60.0,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 50kg,Jonny Bakke,0,30.0,0,0,37.5,0,0,30.0,37.5,67.5,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 56kg,Runar Stikholmen,0,30.0,0,0,50.0,0,0,30.0,50.0,80.0,0,AK Bjørgvin,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 62kg,Lars K. Bekker,0,32.5,0,0,40.0,0,0,32.5,40.0,72.5,0,Stavanger VK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 62kg,Torstein N. Mellingen,0,40.0,0,0,52.5,0,0,40.0,52.5,92.5,0,AK Bjørgvin,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 69kg,Vegar Farsund,0,55.0,0,0,72.5,0,0,55.0,72.5,127.5,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 62kg,Roy Kenneth Salte,0,62.5,0,0,75.0,0,0,62.5,75.0,137.5,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 69kg,Jarleif Amdal,0,75.0,0,0,90.0,0,0,75.0,90.0,165.0,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 77kg,Kim Helge Moe,0,67.5,0,0,85.0,0,0,67.5,85.0,152.5,0,Vigrestad IK,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn 85kg,Per Gunnar Teigen,0,67.5,0,0,90.0,0,0,67.5,90.0,157.5,0,Tambarskjelvar IL,Ungdom Menn,Bergen
+AK Bjørgvin Regional kval NM 5-Kamp,2002-06-08,male - Ungdom Menn +85kg,Bernt Inge Berg,0,70.0,0,0,80.0,0,0,70.0,80.0,150.0,0,Tambarskjelvar IL,Ungdom Menn,Bergen

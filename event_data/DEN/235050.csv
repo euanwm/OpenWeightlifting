@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM-VETERAN,1994-04-16,male,Peter Petersen,94.0,125.0,0.0,0.0,140.0,0.0,0.0,125.0,140.0,265.0,35,HG Vægtløftning/Styrkeløft
+DM-VETERAN,1994-04-16,male,Christian Bærensen,104.0,125.0,0.0,0.0,150.0,0.0,0.0,125.0,150.0,275.0,45,AK Viking
+DM-VETERAN,1994-04-16,male,Peter Vintersborg,90.0,112.5,0.0,0.0,140.0,0.0,0.0,112.5,140.0,252.5,52,HG Vægtløftning/Styrkeløft
+DM-VETERAN,1994-04-16,male,Benny Østerbye,83.0,105.0,0.0,0.0,120.0,0.0,0.0,105.0,120.0,225.0,35,AK Thor
+DM-VETERAN,1994-04-16,male,Erik Lennett,77.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,44,Ringsted IF
+DM-VETERAN,1994-04-16,male,Bo Dokkedal,71.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,44,VK 49
+DM-VETERAN,1994-04-16,male,Svend Hansen,80.0,87.5,0.0,0.0,112.5,0.0,0.0,87.5,112.5,200.0,50,AK Gotha
+DM-VETERAN,1994-04-16,male,Ole Carstensen,81.0,82.5,0.0,0.0,110.0,0.0,0.0,82.5,110.0,192.5,50,VK Esbern Snare
+DM-VETERAN,1994-04-16,male,Tommy Hansen,75.0,77.5,0.0,0.0,105.0,0.0,0.0,77.5,105.0,182.5,39,AK Gotha
+DM-VETERAN,1994-04-16,male,Keld Petersen,86.0,85.0,0.0,0.0,110.0,0.0,0.0,85.0,110.0,195.0,40,AK Gotha
+DM-VETERAN,1994-04-16,male,Vladimir Hcdlicka,82.0,85.0,0.0,0.0,105.0,0.0,0.0,85.0,105.0,190.0,44,VK Kono
+DM-VETERAN,1994-04-16,male,Carsten Poder,55.0,70.0,0.0,0.0,75.0,0.0,0.0,70.0,75.0,145.0,41,AK Viking
+DM-VETERAN,1994-04-16,male,Erling Langtved,115.0,97.5,0.0,0.0,110.0,0.0,0.0,97.5,110.0,207.5,39,AK Viking
+DM-VETERAN,1994-04-16,male,Per Hansen,91.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,36,VK 49
+DM-VETERAN,1994-04-16,male,Erling Hansen,74.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,55,VK Esbern Snare
+DM-VETERAN,1994-04-16,male,Henry Myrvang,94.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,55,VK Herkules
+DM-VETERAN,1994-04-16,male,Bjarne Pedersen,76.0,70.0,0.0,0.0,92.5,0.0,0.0,70.0,92.5,162.5,41,IK 99
+DM-VETERAN,1994-04-16,male,Per Lindstrøm,70.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,53,IK 99
+DM-VETERAN,1994-04-16,male,Kaj Helmer Madsen,80.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,51,IK 99
+DM-VETERAN,1994-04-16,male,John L. Carlsson,100.0,80.0,0.0,0.0,90.0,0.0,0.0,80.0,90.0,170.0,52,Bagsværd VK
+DM-VETERAN,1994-04-16,male,Leo Pedersen,81.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,48,Ringsted IF
+DM-VETERAN,1994-04-16,male,Kaj Salling,82.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,51,VK Herkules
+DM-VETERAN,1994-04-16,male,Finn Hindsgaul,98.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,41,AK Gotha
+DM-VETERAN,1994-04-16,male,Claus B. Pedersen,79.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,1993,AK Dan
+DM-VETERAN,1994-04-16,male,Kurt Corfitsen,87.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,63,AK Gotha
+DM-VETERAN,1994-04-16,male,Erik B. Pedersen,89.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,68,AK Viking
+DM-VETERAN,1994-04-16,male,Eigil Storm Olsen,87.0,90.0,0.0,0.0,0.0,0.0,0.0,90.0,0.0,0.0,47,Roskilde AK
+DM-VETERAN,1994-04-16,female,Eva T. Hansen,75.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,46,AK Gotha

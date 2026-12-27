@@ -1,0 +1,55 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Ungdom Menn 49kg,Jacob Thijn Sverdrup,0,21.0,0,0,25.0,0,0,21.0,25.0,46.0,0,Larvik AK,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Ungdom Menn 61kg,Rene Myhre,0,48.0,0,0,65.0,0,0,48.0,65.0,113.0,0,Tønsberg-Kam.,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Ungdom Menn 73kg,Sander Heyn Stave,0,79.0,0,0,100.0,0,0,79.0,100.0,179.0,0,Larvik AK,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Ungdom Menn 81kg,Oliver Haugan,0,71.0,0,0,90.0,0,0,71.0,90.0,161.0,0,Tønsberg-Kam.,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Ungdom Menn 89kg,William A. Christiansen,0,78.0,0,0,100.0,0,0,78.0,100.0,178.0,0,Larvik AK,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Junior Menn 89kg,Knut Bjering Strand,0,81.0,0,0,100.0,0,0,81.0,100.0,181.0,0,T&IL National,Junior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Junior Menn 89kg,Christian Karrestad,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Spydeberg Atletene,Junior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M2 81kg,Robert Grønland,0,77.0,0,0,105.0,0,0,77.0,105.0,182.0,0,Elverum AK,Veteran Menn M2,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M7 96kg,Johan Thonerud,0,70.0,0,0,85.0,0,0,70.0,85.0,155.0,0,Spydeberg Atletene,Veteran Menn M7,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Ungdom Kvinner 55kg,Julie Eriksen,0,25.0,0,0,28.0,0,0,25.0,28.0,53.0,0,Larvik AK,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Ungdom Kvinner 71kg,Linn Christina Larsen,0,67.0,0,0,74.0,0,0,67.0,74.0,141.0,0,Larvik AK,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Ungdom Kvinner 71kg,Mille Dekke,0,35.0,0,0,46.0,0,0,35.0,46.0,81.0,0,Spydeberg Atletene,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Junior Kvinner 76kg,Mia Mundal,0,70.0,0,0,97.0,0,0,70.0,97.0,167.0,0,Tønsberg-Kam.,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Veteran Kvinner K1 55kg,Linn Anneth Myrann,0,55.0,0,0,76.0,0,0,55.0,76.0,131.0,0,Oslo AK,Veteran Kvinner K1,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Veteran Kvinner K1 55kg,Kine Krøs,0,57.0,0,0,72.0,0,0,57.0,72.0,129.0,0,Spydeberg Atletene,Veteran Kvinner K1,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Veteran Kvinner K1 59kg,Nicole Assmann,0,50.0,0,0,65.0,0,0,50.0,65.0,115.0,0,Oslo AK,Veteran Kvinner K1,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Veteran Kvinner K2 71kg,Ruth Kasirye,0,76.0,0,0,100.0,0,0,76.0,100.0,176.0,0,Tønsberg-Kam.,Veteran Kvinner K2,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Veteran Kvinner K2 71kg,Aurora Foss,0,42.0,0,0,53.0,0,0,42.0,53.0,95.0,0,Oslo AK,Veteran Kvinner K2,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 45kg,Johanna Marie Solli,0,37.0,0,0,47.0,0,0,37.0,47.0,84.0,0,Tønsberg-Kam.,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 59kg,Evelina Galaibo,0,54.0,0,0,71.0,0,0,54.0,71.0,125.0,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 59kg,Ragnhild Haug Lillegård,0,72.0,0,0,89.0,0,0,72.0,89.0,161.0,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,73.0,0,0,98.0,0,0,73.0,98.0,171.0,0,Larvik AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 59kg,Oda Wiig,0,68.0,0,0,87.0,0,0,68.0,87.0,155.0,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 64kg,Emmy Kristine L. Rustad,0,70.0,0,0,84.0,0,0,70.0,84.0,154.0,0,Grenland Atletklubb,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 64kg,Karoline Merli,0,59.0,0,0,71.0,0,0,59.0,71.0,130.0,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 64kg,Celine Mariell Båtnes,0,63.0,0,0,92.0,0,0,63.0,92.0,155.0,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 64kg,Sara Broe Østvold,0,62.0,0,0,75.0,0,0,62.0,75.0,137.0,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 71kg,Ina-Kristin Asvang,0,57.0,0,0,70.0,0,0,57.0,70.0,127.0,0,Christiania AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 71kg,Tinna Ringsaker,0,82.0,0,0,97.0,0,0,82.0,97.0,179.0,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 71kg,Ane Westerheim,0,66.0,0,0,83.0,0,0,66.0,83.0,149.0,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner 71kg,Lisbeth Lervik,0,70.0,0,0,80.0,0,0,70.0,80.0,150.0,0,Grenland Atletklubb,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,female - Senior Kvinner +87kg,Eva Kristin Eriksen,0,61.0,0,0,80.0,0,0,61.0,80.0,141.0,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M1 73kg,Mauricio Kjeldner,0,83.0,0,0,118.0,0,0,83.0,118.0,201.0,0,Oslo AK,Veteran Menn M1,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M1 81kg,Marco Mogneis,0,104.0,0,0,132.0,0,0,104.0,132.0,236.0,0,Oslo AK,Veteran Menn M1,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M1 81kg,Kristoffer Thonerud,0,67.0,0,0,85.0,0,0,67.0,85.0,152.0,0,Spydeberg Atletene,Veteran Menn M1,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M3 96kg,Nuno Correia,0,102.0,0,0,118.0,0,0,102.0,118.0,220.0,0,Spydeberg Atletene,Veteran Menn M3,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M4 102kg,Lars-Thomas Grønlien,0,80.0,0,0,95.0,0,0,80.0,95.0,175.0,0,Oslo AK,Veteran Menn M4,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M6 81kg,Terje Gulvik,0,75.0,0,0,102.0,0,0,75.0,102.0,177.0,0,Larvik AK,Veteran Menn M6,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M6 102kg,Geir Hestmann,0,87.0,0,0,107.0,0,0,87.0,107.0,194.0,0,Oslo AK,Veteran Menn M6,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M6 102kg,Pål Andersen,0,57.0,0,0,65.0,0,0,57.0,65.0,122.0,0,Oslo AK,Veteran Menn M6,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M9 102kg,Kolbjørn Bjerkholt,0,57.0,0,0,72.0,0,0,57.0,72.0,129.0,0,Larvik AK,Veteran Menn M9,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Veteran Menn M10 96kg,Roald Bjerkholt,0,42.0,0,0,52.0,0,0,42.0,52.0,94.0,0,Larvik AK,Veteran Menn M10,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 73kg,Trygve Stenrud Nilsen,0,76.0,0,0,103.0,0,0,76.0,103.0,179.0,0,Oslo AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 73kg,Simen Nerkvern,0,60.0,0,0,85.0,0,0,60.0,85.0,145.0,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 73kg,Christian Lysenstøen,0,81.0,0,0,102.0,0,0,81.0,102.0,183.0,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 81kg,Jonas André Grønnhaug,0,100.0,0,0,125.0,0,0,100.0,125.0,225.0,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 89kg,Mats Olsen,0,110.0,0,0,148.0,0,0,110.0,148.0,258.0,0,Tønsberg-Kam.,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 89kg,Simen Leite Tajet,0,100.0,0,0,124.0,0,0,100.0,124.0,224.0,0,Oslo AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 96kg,Daniel Eriksen,0,126.0,0,0,148.0,0,0,126.0,148.0,274.0,0,Tønsberg-Kam.,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 102kg,Erlend Raastad,0,105.0,0,0,150.0,0,0,105.0,150.0,255.0,0,Grenland Atletklubb,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 102kg,Hans-Robert Høgbrenna Krefting,0,94.0,0,0,124.0,0,0,94.0,124.0,218.0,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 109kg,Ole Christiansen,0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,Grenland Atletklubb,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn 109kg,Leonard Sepehri,0,90.0,0,0,126.0,0,0,90.0,126.0,216.0,0,Tønsberg-Kam.,Senior Menn,Spydeberghallen
+Spydeberg Atletene Østlandsmesterskapet,2022-01-22,male - Senior Menn +109kg,Andre Liima,0,91.0,0,0,130.0,0,0,91.0,130.0,221.0,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

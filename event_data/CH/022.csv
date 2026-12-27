@@ -1,9 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 79,Yannick Châtelain,76.2,60,64,68,75,79,82,68,82,150
-2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 110,José Ferreira,100.35,66,69,71,85,88,91,71,91,162
-2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 79,Stéphane Châtelain,77.85,58,62,-65,68,72,75,62,75,137
-2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 94,Serge Butz,91.95,-64,64,-66,82,84,85,64,85,149
-2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 56,Sébastien Greppin,51.8,38,41,44,47,50,53,44,53,97
-2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 79,Thilo Leckebusch,73.35,42,45,48,66,70,72,48,72,120
-2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 65,Arnaud Maître,60.15,38,41,44,49,54,57,44,57,101
-2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 110,Laurent Litzler,98.9,45,0,0,76,80,0,45,80,125
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 79,Yannick Châtelain,76.2,60,64,68,75,79,82,68,82,150,25,HC TRAMELAN,1
+2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 110,José Ferreira,100.35,66,69,71,85,88,91,71,91,162,44,BARBELL CLUB BIENNE SEELAND,2
+2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 79,Stéphane Châtelain,77.85,58,62,-65,68,72,75,62,75,137,57,HC TRAMELAN,3
+2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 94,Serge Butz,91.95,-64,64,-66,82,84,85,64,85,149,47,BARBELL CLUB BIENNE SEELAND,4
+2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 56,Sébastien Greppin,51.8,38,41,44,47,50,53,44,53,97,26,SHP MOUTIER,5
+2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 79,Thilo Leckebusch,73.35,42,45,48,66,70,72,48,72,120,22,Barbell Club Bienne Seeland,6
+2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 65,Arnaud Maître,60.15,38,41,44,49,54,57,44,57,101,23,SHP MOUTIER,7
+2025/26 - R - Z2 - 1 - L2M,2025-10-11,male - M 110,Laurent Litzler,98.9,45,0,0,76,80,0,45,80,125,54,BARBELL CLUB BIENNE SEELAND,8

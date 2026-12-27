@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 50,Bjørn Tore Wiik,89,83,-88,-88,97,-103,-103,83,97,180
-Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 80,Leif Hepsø,109,50,55,-57,70,75,-77,55,75,130
-Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 55,Robert Finnanger,81,-55,55,-57,70,-75,75,55,75,130
-Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 75,Sverre Winnberg,96,50,53,-55,65,70,-74,53,70,123
-Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 75,William Wågan,73,25,-30,30,-35,-35,-35,30,0.0,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 50 89kg,Bjørn Tore Wiik,0,83,-88,-88,97,-103,-103,83,97,180,0,Namsos VK,Veteran Menn over 50,Namsoshallen
+Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 80 109kg,Leif Hepsø,0,50,55,-57,70,75,-77,55,75,130,0,Namsos VK,Veteran Menn over 80,Namsoshallen
+Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 75 96kg,Sverre Winnberg,0,50,53,-55,65,70,-74,53,70,123,0,Namsos VK,Veteran Menn over 75,Namsoshallen
+Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 75 73kg,William Wågan,0,25,-30,30,-35,-35,-35,30,0.0,0.0,0,Namsos VK,Veteran Menn over 75,Namsoshallen
+Namsos VK Nasjonalt stevne,2024-12-19,male - Veteran Menn over 55 81kg,Robert Finnanger,0,-55,55,-57,70,-75,75,55,75,130,0,Namsos VK,Veteran Menn over 55,Namsoshallen

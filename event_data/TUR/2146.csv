@@ -1,0 +1,402 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Batuhan Sancak,0.0,76.0,0.0,0.0,99.0,0.0,0.0,76.0,99.0,175.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ramazan Kara,0.0,93.0,0.0,0.0,120.0,0.0,0.0,93.0,120.0,213.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Cumali Kıvanç,0.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ednan Kızıl,0.0,70.0,0.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Alican Şahin,0.0,73.0,0.0,0.0,85.0,0.0,0.0,73.0,85.0,158.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,İsa Güngör,0.0,93.0,0.0,0.0,107.0,0.0,0.0,93.0,107.0,200.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Murat Ekinek,0.0,85.0,0.0,0.0,95.0,0.0,0.0,85.0,95.0,180.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Hacı İbrahim Tanır,0.0,68.0,0.0,0.0,89.0,0.0,0.0,68.0,89.0,157.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Umut Çelik,0.0,73.0,0.0,0.0,83.0,0.0,0.0,73.0,83.0,156.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Engin Savaş,0.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Berkant Yiğit,0.0,83.0,0.0,0.0,85.0,0.0,0.0,83.0,85.0,168.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Eşref Yakut,0.0,66.0,0.0,0.0,86.0,0.0,0.0,66.0,86.0,152.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Eren Can,0.0,63.0,0.0,0.0,83.0,0.0,0.0,63.0,83.0,146.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Abdulbaki Çelik,0.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Mehmet Bozan,0.0,70.0,0.0,0.0,83.0,0.0,0.0,70.0,83.0,153.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Kadir Karapınar,0.0,66.0,0.0,0.0,75.0,0.0,0.0,66.0,75.0,141.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Güven Demir,0.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ramazan Burak,0.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Yunus Çiçek,0.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Yusuf Bozkuş,0.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Burak Can Eren,0.0,63.0,0.0,0.0,75.0,0.0,0.0,63.0,75.0,138.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Fehmi Işık,0.0,68.0,0.0,0.0,78.0,0.0,0.0,68.0,78.0,146.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ali Çam,0.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Yunus Erkan Mert,0.0,58.0,0.0,0.0,71.0,0.0,0.0,58.0,71.0,129.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Abuzet Atıcı,0.0,58.0,0.0,0.0,71.0,0.0,0.0,58.0,71.0,129.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Mehmet Emin Çapar,0.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ercan Boz,0.0,60.0,0.0,0.0,65.0,0.0,0.0,60.0,65.0,125.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Erkan Kanöz,0.0,53.0,0.0,0.0,70.0,0.0,0.0,53.0,70.0,123.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Kadir Kaleli,0.0,55.0,0.0,0.0,65.0,0.0,0.0,55.0,65.0,120.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Bülent Borluoğlu,0.0,60.0,0.0,0.0,60.0,0.0,0.0,60.0,60.0,120.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Osman Çetin,0.0,50.0,0.0,0.0,63.0,0.0,0.0,50.0,63.0,113.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Sekan Çiçek,0.0,55.0,0.0,0.0,65.0,0.0,0.0,55.0,65.0,120.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Kerem Ertuğrul,0.0,53.0,0.0,0.0,63.0,0.0,0.0,53.0,63.0,116.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Cengiz Altun,0.0,48.0,0.0,0.0,63.0,0.0,0.0,48.0,63.0,111.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Mert Görkem Şenkal,0.0,48.0,0.0,0.0,60.0,0.0,0.0,48.0,60.0,108.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ahmet Yılmaz,0.0,55.0,0.0,0.0,60.0,0.0,0.0,55.0,60.0,115.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Mehmet Baylassın,0.0,47.0,0.0,0.0,66.0,0.0,0.0,47.0,66.0,113.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ubedullah Keloğlu,0.0,55.0,0.0,0.0,58.0,0.0,0.0,55.0,58.0,113.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Sencan Özbek,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Enes Gedik,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Halil İbrahim Ekelik,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Orhan Fidan,0.0,47.0,0.0,0.0,59.0,0.0,0.0,47.0,59.0,106.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,İbrahim Yağız,0.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Şahin Öztürk,0.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,İsmet Gürbüz,0.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Musa Kıl,0.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ramazan Zeydanlı,0.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Mehmet Fırat,0.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Hayrettin Küçükgökmen,0.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Onur Demir,0.0,42.0,0.0,0.0,47.0,0.0,0.0,42.0,47.0,89.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ahmet Kütük,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0.0,50.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Akın Emre Erol,0.0,0.0,0.0,0.0,53.0,0.0,0.0,0.0,53.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Taha Ramazan Kuru,0.0,39.0,0.0,0.0,0.0,0.0,0.0,39.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Turgay Kök,0.0,65.0,0.0,0.0,0.0,0.0,0.0,65.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ömür Keser,0.0,43.0,0.0,0.0,0.0,0.0,0.0,43.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Eyüphan Tozdemir,0.0,40.0,0.0,0.0,0.0,0.0,0.0,40.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,İsmail Yaban,0.0,40.0,0.0,0.0,0.0,0.0,0.0,40.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Yunus Baytemir,0.0,35.0,0.0,0.0,0.0,0.0,0.0,35.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Yaşarcan Özçelik,0.0,48.0,0.0,0.0,0.0,0.0,0.0,48.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 56 kg,Ersan Mazı,0.0,43.0,0.0,0.0,0.0,0.0,0.0,43.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Oğuzhan Çini,0.0,105.0,0.0,0.0,121.0,0.0,0.0,105.0,121.0,226.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Devran Kayra,0.0,96.0,0.0,0.0,120.0,0.0,0.0,96.0,120.0,216.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Ferhat Ali Yazıcı,0.0,100.0,0.0,0.0,117.0,0.0,0.0,100.0,117.0,217.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Muhammed Furkan Özbek,0.0,93.0,0.0,0.0,116.0,0.0,0.0,93.0,116.0,209.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Ramazan İlhan,0.0,100.0,0.0,0.0,113.0,0.0,0.0,100.0,113.0,213.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Özay Memiş,0.0,81.0,0.0,0.0,100.0,0.0,0.0,81.0,100.0,181.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Mahmut Terzi,0.0,93.0,0.0,0.0,107.0,0.0,0.0,93.0,107.0,200.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Hasan Özdemir,0.0,75.0,0.0,0.0,87.0,0.0,0.0,75.0,87.0,162.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Burak Emre Çakın,0.0,88.0,0.0,0.0,112.0,0.0,0.0,88.0,112.0,200.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Tolga Bakıcı,0.0,72.0,0.0,0.0,80.0,0.0,0.0,72.0,80.0,152.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Uğur Güler,0.0,91.0,0.0,0.0,101.0,0.0,0.0,91.0,101.0,192.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Osman Kağan Orhan,0.0,68.0,0.0,0.0,78.0,0.0,0.0,68.0,78.0,146.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Ertan Temiz,0.0,89.0,0.0,0.0,96.0,0.0,0.0,89.0,96.0,185.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Yusuf Işık,0.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Muharrem Can Taşbaş,0.0,83.0,0.0,0.0,100.0,0.0,0.0,83.0,100.0,183.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Abdullah Eren Ertürk,0.0,61.0,0.0,0.0,75.0,0.0,0.0,61.0,75.0,136.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Ali Yumuşak,0.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Enes Gençcan,0.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Sedat Aslan,0.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Oğuzhan Aydın,0.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Ayvaz Akdemir,0.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Tarık Barut,0.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Mutlu Sarıtaş,0.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Enes Ünal,0.0,53.0,0.0,0.0,68.0,0.0,0.0,53.0,68.0,121.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Süleyman Sırrı Kayır,0.0,75.0,0.0,0.0,87.0,0.0,0.0,75.0,87.0,162.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Hacı Yususf Kaplan,0.0,56.0,0.0,0.0,65.0,0.0,0.0,56.0,65.0,121.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Mert Altun,0.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Berk Artuç,0.0,70.0,0.0,0.0,88.0,0.0,0.0,70.0,88.0,158.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Mirza Andız,0.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Bünyamin Durmaz,0.0,71.0,0.0,0.0,83.0,0.0,0.0,71.0,83.0,154.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Ömer Buz,0.0,50.0,0.0,0.0,63.0,0.0,0.0,50.0,63.0,113.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Muhammet Sever,0.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Cihangir Aydın,0.0,52.0,0.0,0.0,60.0,0.0,0.0,52.0,60.0,112.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Hüseyin Yiğit,0.0,55.0,0.0,0.0,81.0,0.0,0.0,55.0,81.0,136.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Batuhan Çapaş,0.0,51.0,0.0,0.0,60.0,0.0,0.0,51.0,60.0,111.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Ökkeş Yılmaz,0.0,65.0,0.0,0.0,70.0,0.0,0.0,65.0,70.0,135.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Rıdvan Çakır,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Furkan Yalnız,0.0,64.0,0.0,0.0,70.0,0.0,0.0,64.0,70.0,134.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Süleyman Kutlu,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Oğuzhan Açıkgöz,0.0,57.0,0.0,0.0,70.0,0.0,0.0,57.0,70.0,127.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Tahsin Anadolu,0.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Barış Öğüt,0.0,58.0,0.0,0.0,65.0,0.0,0.0,58.0,65.0,123.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Ahmet Özden,0.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Sefa Akyüz,0.0,45.0,0.0,0.0,58.0,0.0,0.0,45.0,58.0,103.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Furkan Şahin,0.0,47.0,0.0,0.0,55.0,0.0,0.0,47.0,55.0,102.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Oğuzhan Yılmaz,0.0,44.0,0.0,0.0,52.0,0.0,0.0,44.0,52.0,96.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Davut Yıldız,0.0,60.0,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Recep Gedizli,0.0,50.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,İbrahim Daştan,0.0,50.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Murat Furan,0.0,0.0,0.0,0.0,70.0,0.0,0.0,0.0,70.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Halil İbrahim Sevindi,0.0,60.0,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 62 kg,Mehmet Kılınç,0.0,60.0,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Ali Durak,0.0,90.0,0.0,0.0,111.0,0.0,0.0,90.0,111.0,201.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Ahmet Çağdar,0.0,113.0,0.0,0.0,135.0,0.0,0.0,113.0,135.0,248.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Salih Yardımcı,0.0,96.0,0.0,0.0,106.0,0.0,0.0,96.0,106.0,202.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Enes Yaşar,0.0,93.0,0.0,0.0,107.0,0.0,0.0,93.0,107.0,200.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Abdulhalim Sular,0.0,86.0,0.0,0.0,101.0,0.0,0.0,86.0,101.0,187.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Samet Demirtaş,0.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Anılcan Akbulut,0.0,87.0,0.0,0.0,105.0,0.0,0.0,87.0,105.0,192.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Ali Eren Dikmen,0.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Veysel Karani Aydın,0.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Abdullah Ayhan,0.0,82.0,0.0,0.0,108.0,0.0,0.0,82.0,108.0,190.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Hacı Hakan Bakıcı,0.0,88.0,0.0,0.0,102.0,0.0,0.0,88.0,102.0,190.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Fehmi Enes Yüksel,0.0,61.0,0.0,0.0,77.0,0.0,0.0,61.0,77.0,138.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Oğuzhan Öztürk,0.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Mehmet Karakaya,0.0,85.0,0.0,0.0,102.0,0.0,0.0,85.0,102.0,187.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Dilgeç Kıvanç,0.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Mehmet Kılıç,0.0,55.0,0.0,0.0,68.0,0.0,0.0,55.0,68.0,123.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Berkant Çalıkoğlu,0.0,55.0,0.0,0.0,65.0,0.0,0.0,55.0,65.0,120.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Yaşar Kaya,0.0,77.0,0.0,0.0,105.0,0.0,0.0,77.0,105.0,182.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Sercan Orhan,0.0,85.0,0.0,0.0,95.0,0.0,0.0,85.0,95.0,180.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Ömer Turan Arslantekin,0.0,50.0,0.0,0.0,61.0,0.0,0.0,50.0,61.0,111.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Ramazan Gelen,0.0,90.0,0.0,0.0,90.0,0.0,0.0,90.0,90.0,180.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Hasan Pehlivan,0.0,78.0,0.0,0.0,96.0,0.0,0.0,78.0,96.0,174.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Muharrem Gündoğdu,0.0,85.0,0.0,0.0,88.0,0.0,0.0,85.0,88.0,173.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Doğuş Diken,0.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Şerif Diler Kabadayı,0.0,70.0,0.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Zeki Açıkgöz,0.0,75.0,0.0,0.0,83.0,0.0,0.0,75.0,83.0,158.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Metin Akay,0.0,70.0,0.0,0.0,86.0,0.0,0.0,70.0,86.0,156.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Ahmet Bircan Pehlivan,0.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Tayfun Yiğit,0.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,İbrahim Canpolat,0.0,66.0,0.0,0.0,80.0,0.0,0.0,66.0,80.0,146.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Muhammet Mustafa,0.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Mehmet Can Özkan,0.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Cihan Tunç,0.0,67.0,0.0,0.0,75.0,0.0,0.0,67.0,75.0,142.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Ahmet Taş,0.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Sefa Okur,0.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Emre Yılmaz,0.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Yavuz Mert Altınyollar,0.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Mehmet Nuri Arslan,0.0,60.0,0.0,0.0,70.0,0.0,0.0,60.0,70.0,130.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Hakan Toprak,0.0,0.0,0.0,0.0,70.0,0.0,0.0,0.0,70.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Muzaffer Er,0.0,75.0,0.0,0.0,0.0,0.0,0.0,75.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Alican Arık,0.0,50.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Furkan Yılmaz,0.0,60.0,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Hakkı Bulut Taşkıran,0.0,50.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Ahmet Erkılıçoğlu,0.0,55.0,0.0,0.0,0.0,0.0,0.0,55.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Aziz Palta,0.0,65.0,0.0,0.0,0.0,0.0,0.0,65.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Mertcan Polat,0.0,0.0,0.0,0.0,110.0,0.0,0.0,0.0,110.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,Kazım Figen,0.0,60.0,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 69 kg,İsmet Samed Coşkun,0.0,93.0,0.0,0.0,0.0,0.0,0.0,93.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Burhan Okçu,0.0,95.0,0.0,0.0,118.0,0.0,0.0,95.0,118.0,213.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Mehmet Yalçın,0.0,110.0,0.0,0.0,136.0,0.0,0.0,110.0,136.0,246.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Mücahit Ölçer,0.0,106.0,0.0,0.0,128.0,0.0,0.0,106.0,128.0,234.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Alparslan Can Güven,0.0,83.0,0.0,0.0,99.0,0.0,0.0,83.0,99.0,182.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Hasan Görol,0.0,80.0,0.0,0.0,97.0,0.0,0.0,80.0,97.0,177.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Muhammed Halil Avcıoğlu,0.0,105.0,0.0,0.0,124.0,0.0,0.0,105.0,124.0,229.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Kürşat Yıldırım,0.0,101.0,0.0,0.0,126.0,0.0,0.0,101.0,126.0,227.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Onur Akkoç,0.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Mehmet Avcıl,0.0,75.0,0.0,0.0,96.0,0.0,0.0,75.0,96.0,171.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Ali Süngü,0.0,101.0,0.0,0.0,121.0,0.0,0.0,101.0,121.0,222.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Can Turan,0.0,97.0,0.0,0.0,120.0,0.0,0.0,97.0,120.0,217.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Kerem Can Yıldız,0.0,76.0,0.0,0.0,95.0,0.0,0.0,76.0,95.0,171.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Tebriz Baran Mutlu,0.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Hüseyin Çakar,0.0,95.0,0.0,0.0,110.0,0.0,0.0,95.0,110.0,205.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Ali Zengin,0.0,90.0,0.0,0.0,108.0,0.0,0.0,90.0,108.0,198.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Şakir Çömlekçi,0.0,59.0,0.0,0.0,75.0,0.0,0.0,59.0,75.0,134.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Bekir Güleç,0.0,58.0,0.0,0.0,65.0,0.0,0.0,58.0,65.0,123.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Yusuf Nayir,0.0,90.0,0.0,0.0,105.0,0.0,0.0,90.0,105.0,195.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Eren Memiş,0.0,90.0,0.0,0.0,100.0,0.0,0.0,90.0,100.0,190.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Yakup Telli,0.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Erhan Memiş,0.0,80.0,0.0,0.0,98.0,0.0,0.0,80.0,98.0,178.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Kadir Kök,0.0,78.0,0.0,0.0,98.0,0.0,0.0,78.0,98.0,176.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Mustafa Çelik,0.0,75.0,0.0,0.0,88.0,0.0,0.0,75.0,88.0,163.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Yaşar Aydın,0.0,75.0,0.0,0.0,80.0,0.0,0.0,75.0,80.0,155.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Muhammed Kızmaz,0.0,71.0,0.0,0.0,80.0,0.0,0.0,71.0,80.0,151.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Recep Esnemez,0.0,63.0,0.0,0.0,80.0,0.0,0.0,63.0,80.0,143.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Mehmet Bircan,0.0,0.0,0.0,0.0,75.0,0.0,0.0,0.0,75.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Onur Özkan,0.0,55.0,0.0,0.0,0.0,0.0,0.0,55.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,B.Doğukan Dışhan,0.0,50.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Ahmet Kösedağ,0.0,100.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,Tarık Utku Zengin,0.0,55.0,0.0,0.0,0.0,0.0,0.0,55.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 77 kg,İzzet Ablak,0.0,50.0,0.0,0.0,0.0,0.0,0.0,50.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Ertan Mert,0.0,117.0,0.0,0.0,151.0,0.0,0.0,117.0,151.0,268.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Yıldıray Kaplan,0.0,102.0,0.0,0.0,115.0,0.0,0.0,102.0,115.0,217.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Yılmaz Öz,0.0,77.0,0.0,0.0,90.0,0.0,0.0,77.0,90.0,167.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Yasin Asar,0.0,73.0,0.0,0.0,85.0,0.0,0.0,73.0,85.0,158.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Cebrail Acar,0.0,83.0,0.0,0.0,95.0,0.0,0.0,83.0,95.0,178.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Yasin Seyhan,0.0,74.0,0.0,0.0,88.0,0.0,0.0,74.0,88.0,162.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Eyüp H. İbrahim Lekesiz,0.0,65.0,0.0,0.0,78.0,0.0,0.0,65.0,78.0,143.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Bahattin Serin,0.0,70.0,0.0,0.0,91.0,0.0,0.0,70.0,91.0,161.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Hasan Can Burun,0.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Seyfettin Cihan,0.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Nurican Polat,0.0,60.0,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 85 kg,Veyis Polat,0.0,60.0,0.0,0.0,0.0,0.0,0.0,60.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 94 kg,Enes Çakır,0.0,110.0,0.0,0.0,130.0,0.0,0.0,110.0,130.0,240.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 94 kg,Kaan Mert Al,0.0,95.0,0.0,0.0,111.0,0.0,0.0,95.0,111.0,206.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 94 kg,Mertcan Demir,0.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 94 kg,Osman Karasucukcu,0.0,77.0,0.0,0.0,0.0,0.0,0.0,77.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male +85 kg,Enes Özden,0.0,84.0,0.0,0.0,108.0,0.0,0.0,84.0,108.0,192.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male +85 kg,Muhittin Aslan,0.0,80.0,0.0,0.0,108.0,0.0,0.0,80.0,108.0,188.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male +85 kg,Fuat İlkbahar,0.0,76.0,0.0,0.0,97.0,0.0,0.0,76.0,97.0,173.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male +85 kg,Eyyüp Öz,0.0,70.0,0.0,0.0,86.0,0.0,0.0,70.0,86.0,156.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male +94 kg,Duhan Özdemir,0.0,95.0,0.0,0.0,125.0,0.0,0.0,95.0,125.0,220.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male +94 kg,Şevket Gültekin,0.0,85.0,0.0,0.0,110.0,0.0,0.0,85.0,110.0,195.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male +94 kg,Oğuzhan Demir,0.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Caner Toptaş,0.0,64.0,0.0,0.0,78.0,0.0,0.0,64.0,78.0,142.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,İbrahim Duman,0.0,58.0,0.0,0.0,68.0,0.0,0.0,58.0,68.0,126.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Burak Tavlı,0.0,53.0,0.0,0.0,70.0,0.0,0.0,53.0,70.0,123.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Barış Mensur,0.0,55.0,0.0,0.0,65.0,0.0,0.0,55.0,65.0,120.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Erkan Dalkıç,0.0,56.0,0.0,0.0,64.0,0.0,0.0,56.0,64.0,120.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Turan Güngör,0.0,54.0,0.0,0.0,61.0,0.0,0.0,54.0,61.0,115.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Hasan Kesek,0.0,46.0,0.0,0.0,63.0,0.0,0.0,46.0,63.0,109.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Atalay Andırman,0.0,49.0,0.0,0.0,59.0,0.0,0.0,49.0,59.0,108.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Bekir Emir Yıldız,0.0,46.0,0.0,0.0,55.0,0.0,0.0,46.0,55.0,101.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Yakup Yılmaz,0.0,50.0,0.0,0.0,50.0,0.0,0.0,50.0,50.0,100.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Mehmet Ali Yazıcı,0.0,43.0,0.0,0.0,56.0,0.0,0.0,43.0,56.0,99.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Mustafa Işık,0.0,45.0,0.0,0.0,50.0,0.0,0.0,45.0,50.0,95.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Yusuf Doğan,0.0,44.0,0.0,0.0,49.0,0.0,0.0,44.0,49.0,93.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Yusuf Kenan Aytar,0.0,43.0,0.0,0.0,49.0,0.0,0.0,43.0,49.0,92.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,İbrahim Demirtaş,0.0,41.0,0.0,0.0,51.0,0.0,0.0,41.0,51.0,92.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Oğuzhan Özen,0.0,38.0,0.0,0.0,53.0,0.0,0.0,38.0,53.0,91.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Halil İbrahim Karakaya,0.0,35.0,0.0,0.0,50.0,0.0,0.0,35.0,50.0,85.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Emre Göle,0.0,40.0,0.0,0.0,45.0,0.0,0.0,40.0,45.0,85.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Abdullah Yıldız,0.0,38.0,0.0,0.0,45.0,0.0,0.0,38.0,45.0,83.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Kaan Küçük,0.0,38.0,0.0,0.0,44.0,0.0,0.0,38.0,44.0,82.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Mehmet Can Gül,0.0,35.0,0.0,0.0,46.0,0.0,0.0,35.0,46.0,81.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Samet Doğan,0.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Gürkan Çalıkuşu,0.0,36.0,0.0,0.0,44.0,0.0,0.0,36.0,44.0,80.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Yılmaz Can Kozan,0.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Mehmet Şenol Bilgin,0.0,35.0,0.0,0.0,40.0,0.0,0.0,35.0,40.0,75.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Sezai Keşinli,0.0,32.0,0.0,0.0,43.0,0.0,0.0,32.0,43.0,75.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,İbrahim Halil Yiğit,0.0,32.0,0.0,0.0,40.0,0.0,0.0,32.0,40.0,72.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Mustafa Onur Baloğlu,0.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Özgür Güner,0.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Eren Cem Aslan,0.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Halil İbrahim Güven,0.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Ahmet Can Tat,0.0,26.0,0.0,0.0,40.0,0.0,0.0,26.0,40.0,66.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Egemen Işık,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Naif Yardımcı,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Mehmet Teke,0.0,29.0,0.0,0.0,0.0,0.0,0.0,29.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Hamza Gürkan Polat,0.0,26.0,0.0,0.0,0.0,0.0,0.0,26.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Emin Gökdemir,0.0,33.0,0.0,0.0,0.0,0.0,0.0,33.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Kaan Akdemir,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Emircan Dolunay,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Emir Şahin Yapıcı,0.0,34.0,0.0,0.0,0.0,0.0,0.0,34.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Diyar Köroğlu,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Nihat Abci,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Fatih Can Bal,0.0,29.0,0.0,0.0,0.0,0.0,0.0,29.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Emirhan Türkel,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 45 kg,Ferhat Alptekin,0.0,33.0,0.0,0.0,0.0,0.0,0.0,33.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Yusuf Göçmenoğlu,0.0,78.0,0.0,0.0,93.0,0.0,0.0,78.0,93.0,171.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Halit Can Başkaya,0.0,75.0,0.0,0.0,93.0,0.0,0.0,75.0,93.0,168.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Batu Han Yüksel,0.0,71.0,0.0,0.0,91.0,0.0,0.0,71.0,91.0,162.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Muhammet Gülten,0.0,75.0,0.0,0.0,80.0,0.0,0.0,75.0,80.0,155.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Batuhan Taş,0.0,64.0,0.0,0.0,80.0,0.0,0.0,64.0,80.0,144.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Resul Karaboğaz,0.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Ramazan Gülşen,0.0,68.0,0.0,0.0,82.0,0.0,0.0,68.0,82.0,150.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Dogan Dönen,0.0,63.0,0.0,0.0,76.0,0.0,0.0,63.0,76.0,139.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,İbrahim Tanrıverdi,0.0,62.0,0.0,0.0,75.0,0.0,0.0,62.0,75.0,137.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Adem Uzun,0.0,62.0,0.0,0.0,80.0,0.0,0.0,62.0,80.0,142.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Hakan Algül,0.0,60.0,0.0,0.0,65.0,0.0,0.0,60.0,65.0,125.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Kemal Erdoğan,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Burak Durkun,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Murat Karabacak,0.0,58.0,0.0,0.0,65.0,0.0,0.0,58.0,65.0,123.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Hüseyin Ölmez,0.0,47.0,0.0,0.0,60.0,0.0,0.0,47.0,60.0,107.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Batuhan Arslan,0.0,50.0,0.0,0.0,56.0,0.0,0.0,50.0,56.0,106.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Salih Sürmüş,0.0,45.0,0.0,0.0,56.0,0.0,0.0,45.0,56.0,101.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Göksun Türkeş,0.0,41.0,0.0,0.0,50.0,0.0,0.0,41.0,50.0,91.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Batuhan Kartal,0.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Seyithan Dursun,0.0,43.0,0.0,0.0,55.0,0.0,0.0,43.0,55.0,98.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Emre Künç,0.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Necip Bilgin,0.0,40.0,0.0,0.0,52.0,0.0,0.0,40.0,52.0,92.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Furkan Taran,0.0,42.0,0.0,0.0,50.0,0.0,0.0,42.0,50.0,92.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Abdullah Barış Özel,0.0,40.0,0.0,0.0,51.0,0.0,0.0,40.0,51.0,91.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Burakhan Sağlam,0.0,40.0,0.0,0.0,45.0,0.0,0.0,40.0,45.0,85.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Samet Keskin,0.0,35.0,0.0,0.0,50.0,0.0,0.0,35.0,50.0,85.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Ahmet Can Turhan,0.0,39.0,0.0,0.0,45.0,0.0,0.0,39.0,45.0,84.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Murat Zehir,0.0,38.0,0.0,0.0,45.0,0.0,0.0,38.0,45.0,83.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Emre Kol,0.0,38.0,0.0,0.0,45.0,0.0,0.0,38.0,45.0,83.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Hüsnü Arıkan,0.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Ferhat Gültekin,0.0,35.0,0.0,0.0,0.0,0.0,0.0,35.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Ahmet Çamlı,0.0,40.0,0.0,0.0,0.0,0.0,0.0,40.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Fatih Söyek,0.0,40.0,0.0,0.0,0.0,0.0,0.0,40.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,male 50 kg,Muhammed Sefa Nayir,0.0,35.0,0.0,0.0,0.0,0.0,0.0,35.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Buse İlhan,0.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Melike Koç,0.0,40.0,0.0,0.0,48.0,0.0,0.0,40.0,48.0,88.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Ceren Avcı,0.0,30.0,0.0,0.0,37.0,0.0,0.0,30.0,37.0,67.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Burcu Alıcı,0.0,50.0,0.0,0.0,55.0,0.0,0.0,50.0,55.0,105.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Sonay Günaçar,0.0,45.0,0.0,0.0,55.0,0.0,0.0,45.0,55.0,100.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Çiğdem Pek,0.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Sevinç Selçuk,0.0,38.0,0.0,0.0,50.0,0.0,0.0,38.0,50.0,88.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Buse Nur Şahin,0.0,36.0,0.0,0.0,45.0,0.0,0.0,36.0,45.0,81.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Aydanur Mert,0.0,37.0,0.0,0.0,40.0,0.0,0.0,37.0,40.0,77.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Ayşe Çakmak,0.0,33.0,0.0,0.0,40.0,0.0,0.0,33.0,40.0,73.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Rabia Sertel,0.0,30.0,0.0,0.0,37.0,0.0,0.0,30.0,37.0,67.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Sedanur Coşkun,0.0,27.0,0.0,0.0,32.0,0.0,0.0,27.0,32.0,59.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Duygu Sağır,0.0,25.0,0.0,0.0,30.0,0.0,0.0,25.0,30.0,55.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Hatice Baş,0.0,0.0,0.0,0.0,34.0,0.0,0.0,0.0,34.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 44 kg,Bahar Kapkıner,0.0,28.0,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Ayşe Doğan,0.0,58.0,0.0,0.0,68.0,0.0,0.0,58.0,68.0,126.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Yeşim Arslan,0.0,51.0,0.0,0.0,65.0,0.0,0.0,51.0,65.0,116.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Beyza Uka,0.0,47.0,0.0,0.0,61.0,0.0,0.0,47.0,61.0,108.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Semanur Karataş,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Duygu Alıcı,0.0,48.0,0.0,0.0,55.0,0.0,0.0,48.0,55.0,103.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Ayşe Afşar,0.0,43.0,0.0,0.0,58.0,0.0,0.0,43.0,58.0,101.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Güllü Aksoy,0.0,40.0,0.0,0.0,45.0,0.0,0.0,40.0,45.0,85.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Asuman Ayhan,0.0,44.0,0.0,0.0,50.0,0.0,0.0,44.0,50.0,94.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Nazmiye Abci,0.0,43.0,0.0,0.0,45.0,0.0,0.0,43.0,45.0,88.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Hüsna Mutlu,0.0,38.0,0.0,0.0,49.0,0.0,0.0,38.0,49.0,87.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Gizem Süngü,0.0,37.0,0.0,0.0,45.0,0.0,0.0,37.0,45.0,82.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Kübra Üstüner,0.0,33.0,0.0,0.0,37.0,0.0,0.0,33.0,37.0,70.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 48 kg,Safiye Nisa Şahin,0.0,27.0,0.0,0.0,0.0,0.0,0.0,27.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Gamze Yayla,0.0,64.0,0.0,0.0,75.0,0.0,0.0,64.0,75.0,139.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Gizem Nur Demir,0.0,55.0,0.0,0.0,68.0,0.0,0.0,55.0,68.0,123.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Sümeyye Meryem Kesim,0.0,57.0,0.0,0.0,64.0,0.0,0.0,57.0,64.0,121.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Aynızeliha Kılıç,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Sedanur Çolak,0.0,43.0,0.0,0.0,50.0,0.0,0.0,43.0,50.0,93.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Cansu Nur Sarıkaya,0.0,49.0,0.0,0.0,57.0,0.0,0.0,49.0,57.0,106.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Kevser Tamdemir,0.0,38.0,0.0,0.0,43.0,0.0,0.0,38.0,43.0,81.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Zeynep Topal,0.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Buse Küçükdeveli,0.0,32.0,0.0,0.0,41.0,0.0,0.0,32.0,41.0,73.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Rahime Berfin Yalçın,0.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Tuğba Güçlü,0.0,31.0,0.0,0.0,39.0,0.0,0.0,31.0,39.0,70.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Gamze Sarıaslan,0.0,46.0,0.0,0.0,54.0,0.0,0.0,46.0,54.0,100.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Aysu Mantaşoğlu,0.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Ayşenur Yılmaz,0.0,40.0,0.0,0.0,53.0,0.0,0.0,40.0,53.0,93.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Ferda Kızılırmak,0.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Özge Durmaz,0.0,35.0,0.0,0.0,43.0,0.0,0.0,35.0,43.0,78.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Didem Kökden,0.0,30.0,0.0,0.0,38.0,0.0,0.0,30.0,38.0,68.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Esra Doğan,0.0,30.0,0.0,0.0,38.0,0.0,0.0,30.0,38.0,68.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Edanur Kovucu,0.0,30.0,0.0,0.0,35.0,0.0,0.0,30.0,35.0,65.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Sebiha Boyalı,0.0,25.0,0.0,0.0,40.0,0.0,0.0,25.0,40.0,65.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Derya Hasar,0.0,0.0,0.0,0.0,40.0,0.0,0.0,0.0,40.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Meryem Erdoğan,0.0,25.0,0.0,0.0,0.0,0.0,0.0,25.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Melisa Arslan,0.0,55.0,0.0,0.0,0.0,0.0,0.0,55.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Şevval Çay,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 53 kg,Teslime Çapar,0.0,28.0,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Nuray Güngör,0.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Ayşegül Çakın,0.0,66.0,0.0,0.0,81.0,0.0,0.0,66.0,81.0,147.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Arzu Acar,0.0,50.0,0.0,0.0,53.0,0.0,0.0,50.0,53.0,103.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Gülşen Taşcı,0.0,53.0,0.0,0.0,65.0,0.0,0.0,53.0,65.0,118.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Melike Üstüner,0.0,48.0,0.0,0.0,53.0,0.0,0.0,48.0,53.0,101.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Demet Şahin,0.0,46.0,0.0,0.0,55.0,0.0,0.0,46.0,55.0,101.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Gamze Can,0.0,44.0,0.0,0.0,55.0,0.0,0.0,44.0,55.0,99.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Betül Öner,0.0,45.0,0.0,0.0,54.0,0.0,0.0,45.0,54.0,99.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Fulya Büyükleblebici,0.0,40.0,0.0,0.0,55.0,0.0,0.0,40.0,55.0,95.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Buse Yıldırım,0.0,45.0,0.0,0.0,50.0,0.0,0.0,45.0,50.0,95.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Leyla Kutluk,0.0,37.0,0.0,0.0,50.0,0.0,0.0,37.0,50.0,87.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Emine Pulat,0.0,36.0,0.0,0.0,46.0,0.0,0.0,36.0,46.0,82.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Dilara Narin,0.0,36.0,0.0,0.0,45.0,0.0,0.0,36.0,45.0,81.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,İrem Güz İnan,0.0,38.0,0.0,0.0,40.0,0.0,0.0,38.0,40.0,78.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Özlem Avcı,0.0,33.0,0.0,0.0,40.0,0.0,0.0,33.0,40.0,73.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Cansu Belen Tunay,0.0,31.0,0.0,0.0,0.0,0.0,0.0,31.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Ceylan Kutluk,0.0,31.0,0.0,0.0,0.0,0.0,0.0,31.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Elif Ünal,0.0,66.0,0.0,0.0,0.0,0.0,0.0,66.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 58 kg,Irmak Özdemir,0.0,28.0,0.0,0.0,0.0,0.0,0.0,28.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 63 kg,Gülşah Şimşek,0.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 63 kg,Yasemin Keskin,0.0,73.0,0.0,0.0,90.0,0.0,0.0,73.0,90.0,163.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 63 kg,Rabia Aslı Çelik,0.0,43.0,0.0,0.0,54.0,0.0,0.0,43.0,54.0,97.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 63 kg,Büşra Nur Dalmızrak,0.0,74.0,0.0,0.0,81.0,0.0,0.0,74.0,81.0,155.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 63 kg,Hazal Karakuş,0.0,39.0,0.0,0.0,48.0,0.0,0.0,39.0,48.0,87.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 63 kg,Sultan Tokmak,0.0,70.0,0.0,0.0,80.0,0.0,0.0,70.0,80.0,150.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 63 kg,Dilan Kaya,0.0,36.0,0.0,0.0,43.0,0.0,0.0,36.0,43.0,79.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 69 kg,Zeynep Atakan,0.0,79.0,0.0,0.0,102.0,0.0,0.0,79.0,102.0,181.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 69 kg,Suna Erdinler,0.0,60.0,0.0,0.0,71.0,0.0,0.0,60.0,71.0,131.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 69 kg,Dönüş Nur Karabıyık,0.0,60.0,0.0,0.0,70.0,0.0,0.0,60.0,70.0,130.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 69 kg,Nazlı İrem Özer,0.0,60.0,0.0,0.0,70.0,0.0,0.0,60.0,70.0,130.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 69 kg,Fatma Nur Topbaş,0.0,48.0,0.0,0.0,50.0,0.0,0.0,48.0,50.0,98.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +63 kg,Emine Ayyıldız,0.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +63 kg,Seda Bilir,0.0,57.0,0.0,0.0,65.0,0.0,0.0,57.0,65.0,122.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +63 kg,Rabia Danış,0.0,53.0,0.0,0.0,60.0,0.0,0.0,53.0,60.0,113.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +63 kg,Şaziye Kaya,0.0,47.0,0.0,0.0,55.0,0.0,0.0,47.0,55.0,102.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +63 kg,Gülüm İnci Kaya,0.0,43.0,0.0,0.0,55.0,0.0,0.0,43.0,55.0,98.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +63 kg,Cansu Gerez,0.0,43.0,0.0,0.0,49.0,0.0,0.0,43.0,49.0,92.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +63 kg,Nuran Yalçın,0.0,42.0,0.0,0.0,49.0,0.0,0.0,42.0,49.0,91.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +63 kg,Merve Nur Çöpatlamaz,0.0,39.0,0.0,0.0,43.0,0.0,0.0,39.0,43.0,82.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Tuğçe Boynueğri,0.0,73.0,0.0,0.0,85.0,0.0,0.0,73.0,85.0,158.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Melike Ambaroğlu,0.0,61.0,0.0,0.0,75.0,0.0,0.0,61.0,75.0,136.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Nazlıcan Özgün,0.0,55.0,0.0,0.0,75.0,0.0,0.0,55.0,75.0,130.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Melike Saydan,0.0,57.0,0.0,0.0,70.0,0.0,0.0,57.0,70.0,127.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Hatice Fırat,0.0,55.0,0.0,0.0,65.0,0.0,0.0,55.0,65.0,120.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Sema Nur Çetin,0.0,50.0,0.0,0.0,60.0,0.0,0.0,50.0,60.0,110.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Hilal Yeşilkaya,0.0,48.0,0.0,0.0,50.0,0.0,0.0,48.0,50.0,98.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Hilal Dönmez,0.0,0.0,0.0,0.0,56.0,0.0,0.0,0.0,56.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female +69 kg,Merve Demir,0.0,45.0,0.0,0.0,0.0,0.0,0.0,45.0,0.0,0.0,0,,
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 40 kg,Ayşe Narin,0.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 40 kg,Zeliha Ülker,0.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 40 kg,Meltem Nur Güldik,0.0,26.0,0.0,0.0,35.0,0.0,0.0,26.0,35.0,61.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 40 kg,Gamze Nur Sarıkaya,0.0,25.0,0.0,0.0,31.0,0.0,0.0,25.0,31.0,56.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 40 kg,Kardelen Taş,0.0,21.0,0.0,0.0,31.0,0.0,0.0,21.0,31.0,52.0,0,,"Yıldız,Büyük,Genç"
+Trabzon Yıldızlar ve 15 Yaş Altı (U15) Ferdi Türkiye Şampiyonası,2015-02-12,female 40 kg,Merve Nur Daldal,0.0,25.0,0.0,0.0,0.0,0.0,0.0,25.0,0.0,0.0,0,,"Yıldız,Büyük,Genç"

@@ -1,0 +1,182 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 33 kg,Shomurodova Shahrizoda,0.0,-35.0,35.0,0.0,40.0,45.0,-49.0,35.0,45.0,80.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 33 kg,Istamova Zarina,0.0,28.0,-32.0,32.0,35.0,-38.0,38.0,32.0,38.0,70.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 33 kg,Ashirbekova Sarvinoz,0.0,30.0,-32.0,-32.0,35.0,38.0,-41.0,30.0,38.0,68.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 33 kg,Maxmudova Shabnamoy,0.0,26.0,29.0,-31.0,33.0,-36.0,37.0,29.0,37.0,66.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 33 kg,Bisenbaeva Ulbosin,0.0,23.0,25.0,-27.0,27.0,-30.0,31.0,25.0,31.0,56.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 33 kg,Isoqjonova Mohirabonu,0.0,20.0,23.0,-24.0,27.0,30.0,-32.0,23.0,30.0,53.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 33 kg,Xudayorova Hilola,0.0,-22.0,-24.0,-26.0,30.0,-32.0,-33.0,0.0,30.0,0.0,0,Jizzakh,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 36 kg,Turdialiyeva Shahnoza,0.0,40.0,44.0,46.0,51.0,-54.0,-55.0,46.0,51.0,97.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 36 kg,Eshmirzayeva Gavhar,0.0,32.0,-35.0,-35.0,35.0,38.0,-40.0,32.0,38.0,70.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 36 kg,Yuldosheva Dilfuza,0.0,23.0,25.0,-27.0,33.0,-38.0,-38.0,25.0,33.0,58.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Bahodirova Soliha,0.0,49.0,51.0,53.0,62.0,66.0,68.0,53.0,68.0,121.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Jumanazarova Mahliyo,0.0,44.0,48.0,-50.0,-54.0,54.0,56.0,48.0,56.0,104.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Axmadjonova Shodiyona,0.0,44.0,47.0,-49.0,54.0,56.0,-58.0,47.0,56.0,103.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Abduxalilova Farangiz,0.0,-41.0,41.0,45.0,-51.0,51.0,53.0,45.0,53.0,98.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Ro'zmetova Zarina,0.0,41.0,43.0,-44.0,-55.0,55.0,-58.0,43.0,55.0,98.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Shodiyorova Diyora,0.0,38.0,-41.0,42.0,46.0,50.0,0.0,42.0,50.0,92.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Xidrboyeva Zebuzar,0.0,38.0,-41.0,42.0,48.0,-51.0,-53.0,42.0,48.0,90.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Qobilova Shahzoda,0.0,35.0,38.0,-40.0,43.0,-47.0,-47.0,38.0,43.0,81.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 40 kg,Qurbonova Marjona,0.0,21.0,23.0,-24.0,24.0,25.0,26.0,23.0,26.0,49.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 45 kg,Upayeva Gulbanu,0.0,52.0,-54.0,54.0,-63.0,63.0,-66.0,54.0,63.0,117.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 45 kg,Doniyarova Gulchehra,0.0,48.0,-52.0,53.0,58.0,-65.0,-65.0,53.0,58.0,111.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 45 kg,Xo'janazarova Kumush,0.0,45.0,47.0,50.0,53.0,55.0,57.0,50.0,57.0,107.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 45 kg,Mahmarahimova E'zoza,0.0,-43.0,43.0,-45.0,-57.0,57.0,60.0,43.0,60.0,103.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 45 kg,Pardayeva Jasmina,0.0,-35.0,40.0,-45.0,45.0,49.0,-52.0,40.0,49.0,89.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 45 kg,Arabjonova Nodirabegim,0.0,23.0,-25.0,25.0,30.0,32.0,0.0,25.0,32.0,57.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 45 kg,Maxmudova Muattar,0.0,35.0,-38.0,38.0,-43.0,-43.0,0.0,38.0,0.0,0.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 49 kg,Xodjiyeva Malika,0.0,60.0,-62.0,-62.0,70.0,73.0,-76.0,60.0,73.0,133.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 49 kg,Qayirgalieva Ayan,0.0,56.0,59.0,-61.0,68.0,71.0,-75.0,59.0,71.0,130.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 49 kg,Norbayeva Charosxon,0.0,55.0,-59.0,59.0,68.0,71.0,-73.0,59.0,71.0,130.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 49 kg,Abdumutalova Shaxzoda,0.0,55.0,-58.0,-59.0,-65.0,65.0,-70.0,55.0,65.0,120.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 49 kg,Xo'janazarova Malika,0.0,54.0,-57.0,-57.0,63.0,-66.0,-67.0,54.0,63.0,117.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 49 kg,Abdualimova Farzona,0.0,45.0,-48.0,-48.0,55.0,60.0,-63.0,45.0,60.0,105.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 55 kg,Uralova Mushtariy,0.0,65.0,68.0,70.0,80.0,83.0,-86.0,70.0,83.0,153.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 55 kg,Erdonova Baxtiniso,0.0,62.0,65.0,-67.0,-83.0,83.0,86.0,65.0,86.0,151.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 55 kg,Boltayeva Munisa,0.0,65.0,-68.0,-69.0,82.0,85.0,-87.0,65.0,85.0,150.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 55 kg,Namozova Moxichehra,0.0,60.0,63.0,-65.0,73.0,-77.0,-77.0,63.0,73.0,136.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 55 kg,Xudoyberdiyeva Xumora,0.0,47.0,50.0,53.0,61.0,65.0,-69.0,53.0,65.0,118.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 55 kg,Ravshanbekova Farangiz,0.0,49.0,-52.0,-52.0,58.0,-62.0,-62.0,49.0,58.0,107.0,0,Andijan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 55 kg,Otayarova Mahliyo,0.0,45.0,-49.0,-49.0,55.0,57.0,-60.0,45.0,57.0,102.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 55 kg,Komilova Imona,0.0,-35.0,35.0,38.0,38.0,40.0,42.0,38.0,42.0,80.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 59 kg,Qobilova Nurxayot,0.0,70.0,73.0,75.0,83.0,86.0,89.0,75.0,89.0,164.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 59 kg,Kamilova Kamola,0.0,65.0,68.0,71.0,83.0,-88.0,-92.0,71.0,83.0,154.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 59 kg,Tilavova Sarvara,0.0,60.0,63.0,-65.0,70.0,73.0,-75.0,63.0,73.0,136.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 59 kg,Kovanina Yuliana,0.0,-48.0,53.0,58.0,64.0,-70.0,-73.0,58.0,64.0,122.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 59 kg,Ashirmatova Ra'noxon,0.0,50.0,-54.0,55.0,67.0,-72.0,-73.0,55.0,67.0,122.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 59 kg,Komilova Shahrizoda,0.0,53.0,-57.0,-57.0,63.0,66.0,69.0,53.0,69.0,122.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 59 kg,To'ramirzayeva Gulyora,0.0,42.0,45.0,48.0,55.0,-58.0,58.0,48.0,58.0,106.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 59 kg,Arabjonova Husnidaxon,0.0,40.0,42.0,-45.0,42.0,-45.0,48.0,42.0,48.0,90.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 64 kg,Azimova Durdona,0.0,60.0,65.0,-69.0,75.0,83.0,88.0,65.0,88.0,153.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 64 kg,Sapaboyeva Osiyo,0.0,54.0,57.0,-59.0,60.0,63.0,66.0,57.0,66.0,123.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 64 kg,Sobirova Zarnigor,0.0,50.0,-53.0,53.0,58.0,65.0,-71.0,53.0,65.0,118.0,0,Andijan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 64 kg,Ro'ziyeva Mushtariy,0.0,-45.0,48.0,-51.0,50.0,55.0,-60.0,48.0,55.0,103.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 64 kg,Nuriddinova Ra'no,0.0,40.0,42.0,-45.0,50.0,53.0,55.0,42.0,55.0,97.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 71 kg,Nortojiyeva Durdona,0.0,80.0,-83.0,-85.0,100.0,105.0,110.0,80.0,110.0,190.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 71 kg,Esonboyeva Oynura,0.0,65.0,72.0,0.0,75.0,84.0,-89.0,72.0,84.0,156.0,0,Andijan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female 71 kg,Abdurayimova Bibinur,0.0,42.0,45.0,-48.0,50.0,53.0,55.0,45.0,55.0,100.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female +71 kg,Dauletbaeva Biybinaz,0.0,60.0,64.0,67.0,79.0,84.0,-88.0,67.0,84.0,151.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female +71 kg,Xojimurodova Suydixon,0.0,60.0,63.0,-65.0,76.0,-79.0,79.0,63.0,79.0,142.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female +71 kg,Hazratova Asalxon,0.0,58.0,-62.0,62.0,74.0,76.0,78.0,62.0,78.0,140.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female +71 kg,Xudayarova Mehrangiz,0.0,60.0,63.0,-65.0,71.0,74.0,-77.0,63.0,74.0,137.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female +71 kg,Ikromova Jasmina,0.0,60.0,-63.0,-64.0,72.0,77.0,-81.0,60.0,77.0,137.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,female +71 kg,Rustamova Bibikhonim,0.0,60.0,63.0,65.0,70.0,-72.0,-73.0,65.0,70.0,135.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Alisherov Baxtbek,0.0,45.0,47.0,-48.0,55.0,-57.0,57.0,47.0,57.0,104.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Raximov Muhammadali,0.0,44.0,-47.0,-47.0,55.0,59.0,-61.0,44.0,59.0,103.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Karimov Nurbek,0.0,-43.0,43.0,46.0,52.0,56.0,-59.0,46.0,56.0,102.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Haydarov Shomahmud,0.0,43.0,45.0,-48.0,55.0,-58.0,-58.0,45.0,55.0,100.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Ikromjonov Nodirbek,0.0,-42.0,42.0,-45.0,50.0,-52.0,52.0,42.0,52.0,94.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Umbarov Dilshodbek,0.0,42.0,44.0,-46.0,-49.0,49.0,-52.0,44.0,49.0,93.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Xurbayev Xasanboy,0.0,35.0,39.0,41.0,48.0,-51.0,-51.0,41.0,48.0,89.0,0,Andijan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Xushvaqtov Jumanazar,0.0,35.0,38.0,-41.0,45.0,-48.0,-48.0,38.0,45.0,83.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Begimov Amirjon,0.0,36.0,-38.0,38.0,-43.0,43.0,-45.0,38.0,43.0,81.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 36 kg,Jumag'ulov Nurfayz,0.0,-35.0,-37.0,-37.0,0.0,0.0,0.0,0.0,0.0,0.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Akbarov Javlonbek,0.0,53.0,-56.0,-57.0,65.0,-70.0,71.0,53.0,71.0,124.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Xudoybediyev Jonibek,0.0,53.0,-56.0,-56.0,64.0,68.0,70.0,53.0,70.0,123.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Abdulxakimov Azizbek,0.0,54.0,57.0,-59.0,64.0,-68.0,-68.0,57.0,64.0,121.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Do'lanov Xamdamboy,0.0,51.0,54.0,-56.0,60.0,-63.0,-63.0,54.0,60.0,114.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Maksumov Alisher,0.0,40.0,45.0,50.0,55.0,60.0,63.0,50.0,63.0,113.0,0,Tashkent City,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Qoyimov Ziyovuddin,0.0,47.0,50.0,-53.0,58.0,61.0,-65.0,50.0,61.0,111.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Nazarov Sarvar,0.0,-45.0,48.0,-50.0,55.0,-60.0,-60.0,48.0,55.0,103.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Nigmatillayev Maxmudjon,0.0,41.0,43.0,-46.0,52.0,56.0,59.0,43.0,59.0,102.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Shoaxmatov Akbar,0.0,42.0,-45.0,45.0,50.0,53.0,56.0,45.0,56.0,101.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Uzoqov Habibulla,0.0,42.0,45.0,-47.0,54.0,-56.0,-57.0,45.0,54.0,99.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Rajabov Sherzod,0.0,-44.0,-44.0,44.0,52.0,-55.0,55.0,44.0,55.0,99.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 40 kg,Isrojidinov Jumaydulla,0.0,35.0,40.0,-44.0,45.0,50.0,-54.0,40.0,50.0,90.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Xasanov Bexruz,0.0,62.0,65.0,67.0,72.0,77.0,81.0,67.0,81.0,148.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Usmonjonov Asilbek,0.0,57.0,60.0,62.0,71.0,75.0,79.0,62.0,79.0,141.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Tursinbayev Diyorbek,0.0,58.0,61.0,64.0,71.0,76.0,-81.0,64.0,76.0,140.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Abdulxakimov Oybek,0.0,-56.0,56.0,60.0,-70.0,-70.0,70.0,60.0,70.0,130.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Sadullayev Suxrob,0.0,52.0,55.0,57.0,-64.0,64.0,67.0,57.0,67.0,124.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Aslamov Ulug'bek,0.0,47.0,49.0,51.0,60.0,-64.0,64.0,51.0,64.0,115.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Fayzullayev Dilshodbek,0.0,48.0,-54.0,-55.0,60.0,65.0,-70.0,48.0,65.0,113.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Boboxolov Jaxongir,0.0,45.0,50.0,-53.0,60.0,-64.0,-64.0,50.0,60.0,110.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Mamajonov Sohibjon,0.0,35.0,38.0,-40.0,45.0,50.0,-51.0,38.0,50.0,88.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Ubaydullayev Ismoil,0.0,35.0,37.0,-40.0,45.0,-47.0,-47.0,37.0,45.0,82.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Xolmirzayev Firdavs,0.0,33.0,-36.0,-38.0,42.0,45.0,-48.0,33.0,45.0,78.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 44 kg,Baxrillayev Shaxboz,0.0,-53.0,-53.0,-53.0,0.0,0.0,0.0,0.0,0.0,0.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Maxmadaliyev Xasan,0.0,74.0,77.0,-80.0,88.0,-91.0,95.0,77.0,95.0,172.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Kuzmin Farrux,0.0,-76.0,79.0,-81.0,89.0,92.0,-96.0,79.0,92.0,171.0,0,Tashkent City,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Sadullayev Samandar,0.0,65.0,68.0,70.0,85.0,88.0,90.0,70.0,90.0,160.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Qurbonov Elnur,0.0,66.0,69.0,-71.0,83.0,-87.0,-87.0,69.0,83.0,152.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Ibragimov Javoxir,0.0,67.0,70.0,-73.0,80.0,-84.0,-86.0,70.0,80.0,150.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Qadamboyev Boburbek,0.0,63.0,66.0,-69.0,83.0,-86.0,-86.0,66.0,83.0,149.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Xolbo'tayev Kamronbek,0.0,62.0,-65.0,-66.0,78.0,81.0,-83.0,62.0,81.0,143.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Esirgapov Faxriddin,0.0,55.0,-58.0,58.0,69.0,-73.0,75.0,58.0,75.0,133.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Ibraximov Husan,0.0,55.0,58.0,-61.0,70.0,74.0,-78.0,58.0,74.0,132.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Abdusalomov Baxtibek,0.0,52.0,55.0,58.0,68.0,71.0,73.0,58.0,73.0,131.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Saydullayev Asadbek,0.0,49.0,-52.0,53.0,-67.0,67.0,70.0,53.0,70.0,123.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Ergashev Bilolbek,0.0,50.0,-53.0,-53.0,60.0,-65.0,67.0,50.0,67.0,117.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Jumaboyev Asliddin,0.0,45.0,-50.0,-50.0,55.0,60.0,65.0,45.0,65.0,110.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Ovlaqulov Mehriddin,0.0,40.0,43.0,-45.0,-50.0,50.0,-55.0,43.0,50.0,93.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Yangiboyev Dilbek,0.0,33.0,36.0,38.0,40.0,45.0,48.0,38.0,48.0,86.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Baxtiyorov Azizbek,0.0,-52.0,54.0,-56.0,0.0,0.0,0.0,54.0,0.0,0.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 49 kg,Bekpulotov Bahodir,0.0,73.0,-77.0,0.0,0.0,0.0,0.0,73.0,0.0,0.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Polatov Sherali,0.0,89.0,-92.0,92.0,112.0,115.0,-117.0,92.0,115.0,207.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Shoirov Boburjon,0.0,82.0,86.0,89.0,102.0,108.0,-111.0,89.0,108.0,197.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Muinov Alisher,0.0,-90.0,90.0,-93.0,106.0,-108.0,-110.0,90.0,106.0,196.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Arslonov Sulaymon,0.0,77.0,79.0,81.0,90.0,94.0,97.0,81.0,97.0,178.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Prlepesov Azizbek,0.0,77.0,-81.0,-81.0,100.0,-110.0,-110.0,77.0,100.0,177.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Axmadjanov Xayotbek,0.0,78.0,81.0,-84.0,92.0,95.0,-98.0,81.0,95.0,176.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Turdiyev Nurbek,0.0,70.0,-75.0,75.0,88.0,92.0,-95.0,75.0,92.0,167.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Qalandarov Shohjahon,0.0,-73.0,73.0,75.0,-92.0,92.0,-97.0,75.0,92.0,167.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Imomqulov Zuxriddin,0.0,68.0,71.0,-75.0,85.0,-90.0,90.0,71.0,90.0,161.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Sherniyazov Qudaybergen,0.0,-71.0,71.0,75.0,80.0,-84.0,84.0,75.0,84.0,159.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,G'aybullayev Muhammajahon,0.0,-67.0,-67.0,67.0,82.0,86.0,90.0,67.0,90.0,157.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Rashidov Kamron,0.0,60.0,63.0,65.0,70.0,75.0,78.0,65.0,78.0,143.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Hotamov Abduraxmon,0.0,55.0,60.0,62.0,70.0,75.0,78.0,62.0,78.0,140.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Adilbekov Behruzbek,0.0,-55.0,55.0,-60.0,70.0,75.0,80.0,55.0,80.0,135.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Usmonov Mubin,0.0,55.0,57.0,-60.0,65.0,68.0,70.0,57.0,70.0,127.0,0,Bukhara,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Ochilov Firdavs,0.0,50.0,-54.0,-54.0,65.0,70.0,-73.0,50.0,70.0,120.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Alixonov Mustafo,0.0,40.0,-42.0,-42.0,50.0,53.0,-55.0,40.0,53.0,93.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Ne'matov Bobur,0.0,-77.0,-77.0,-78.0,0.0,0.0,0.0,0.0,0.0,0.0,0,Andijan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 55 kg,Shamsiddinov Olimjon,0.0,75.0,78.0,-81.0,-95.0,-95.0,-95.0,78.0,0.0,0.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Toshkulov Shayboniyxon,0.0,93.0,96.0,-98.0,116.0,124.0,0.0,96.0,124.0,220.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Ismoilov Og'abek,0.0,-95.0,95.0,99.0,-119.0,-119.0,120.0,99.0,120.0,219.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Soleyev Mirsayid,0.0,95.0,-98.0,-99.0,110.0,-115.0,-118.0,95.0,110.0,205.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Eshpulatov Sherdor,0.0,88.0,91.0,93.0,105.0,108.0,-110.0,93.0,108.0,201.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Maxmudjanov Asliddin,0.0,93.0,-97.0,99.0,101.0,-109.0,-111.0,99.0,101.0,200.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Mamadaliyev Muslimjon,0.0,85.0,90.0,-93.0,97.0,102.0,105.0,90.0,105.0,195.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Muxanov Azatbek,0.0,-83.0,83.0,-88.0,100.0,106.0,110.0,83.0,110.0,193.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Shoaxmatov Anvar,0.0,83.0,-87.0,87.0,100.0,105.0,-110.0,87.0,105.0,192.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Qodirov Islombek,0.0,81.0,84.0,87.0,97.0,100.0,102.0,87.0,102.0,189.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,G'anijonov Maxmudboy,0.0,78.0,-81.0,-81.0,100.0,104.0,-108.0,78.0,104.0,182.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Sabirov Ruslonbek,0.0,63.0,67.0,70.0,-82.0,83.0,-87.0,70.0,83.0,153.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Eshmurodov Elbek,0.0,50.0,-55.0,-55.0,60.0,-65.0,65.0,50.0,65.0,115.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 61 kg,Kurbanbayev Jasur,0.0,91.0,96.0,100.0,-107.0,-107.0,-108.0,100.0,0.0,0.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Turobov Toxir,0.0,108.0,111.0,-114.0,129.0,-132.0,-132.0,111.0,129.0,240.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,MO'MINJONOV OZODBEK,0.0,96.0,99.0,-102.0,132.0,-142.0,-142.0,99.0,132.0,231.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Nurmatov Raxat,0.0,95.0,99.0,-102.0,115.0,-120.0,120.0,99.0,120.0,219.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Allaberdiev Alibek,0.0,91.0,96.0,-100.0,122.0,-128.0,0.0,96.0,122.0,218.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Babajanov Baxtbek,0.0,92.0,-97.0,-100.0,115.0,120.0,-125.0,92.0,120.0,212.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Abdixoliqov Alibek,0.0,87.0,90.0,92.0,105.0,110.0,-114.0,92.0,110.0,202.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Rahmonov Jaxongir,0.0,-88.0,-88.0,88.0,100.0,105.0,109.0,88.0,109.0,197.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Ziyovaddinov Jonibek,0.0,-76.0,80.0,-83.0,-95.0,95.0,100.0,80.0,100.0,180.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Suyunov Muhammad,0.0,59.0,63.0,66.0,65.0,-70.0,0.0,66.0,65.0,131.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 67 kg,Allaberganov Mirshod,0.0,55.0,58.0,60.0,70.0,-75.0,-76.0,60.0,70.0,130.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,ERGASHEV BEXRUZ,0.0,115.0,118.0,121.0,147.0,151.0,156.0,121.0,156.0,277.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,Sayfidinov Sayfullo,0.0,105.0,108.0,-111.0,122.0,125.0,127.0,108.0,127.0,235.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,Safarov Nazarbek,0.0,-103.0,103.0,-106.0,125.0,-129.0,-129.0,103.0,125.0,228.0,0,Surkhandarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,Anvarov Saydullo,0.0,95.0,98.0,101.0,115.0,120.0,-125.0,101.0,120.0,221.0,0,Andijan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,Xudaynazarov Ibrohim,0.0,87.0,90.0,93.0,103.0,107.0,-110.0,93.0,107.0,200.0,0,Kashkadarya,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,Dilshodov Daler,0.0,80.0,85.0,88.0,100.0,104.0,-106.0,88.0,104.0,192.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,Tojimirzayev Paxlavon,0.0,83.0,86.0,-90.0,100.0,-103.0,103.0,86.0,103.0,189.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,Mavlanov Yusuf,0.0,65.0,68.0,71.0,78.0,82.0,-86.0,71.0,82.0,153.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 73 kg,Mamutov Artur,0.0,65.0,69.0,-72.0,79.0,82.0,-85.0,69.0,82.0,151.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 81 kg,Bekmurodov Mamurjon,0.0,-105.0,105.0,111.0,130.0,141.0,146.0,111.0,146.0,257.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 81 kg,Qutbiddinov Azizbek,0.0,111.0,-115.0,115.0,135.0,-140.0,141.0,115.0,141.0,256.0,0,Namangan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 81 kg,Mamarajabov Asilbek,0.0,98.0,102.0,-106.0,124.0,127.0,130.0,102.0,130.0,232.0,0,Navoi,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 81 kg,Xakimov Sardor,0.0,100.0,-105.0,105.0,118.0,123.0,-125.0,105.0,123.0,228.0,0,Tashkent City,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 81 kg,Tajigaliev Bibaris,0.0,90.0,-95.0,-95.0,110.0,-120.0,-120.0,90.0,110.0,200.0,0,Karakalpakstan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 81 kg,Abdumannobov Humoyun,0.0,80.0,85.0,-91.0,100.0,-106.0,0.0,85.0,100.0,185.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 81 kg,Tashkanboyev Dostonbek,0.0,53.0,57.0,60.0,72.0,75.0,77.0,60.0,77.0,137.0,0,Fergana,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male 81 kg,Djurayev Imron,0.0,53.0,56.0,59.0,60.0,65.0,75.0,59.0,75.0,134.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,ABDUMUTALOV ALIJON,0.0,123.0,128.0,135.0,152.0,160.0,165.0,135.0,165.0,300.0,0,Tashkent Region,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,Narzulloyev Navruz,0.0,117.0,121.0,-124.0,140.0,145.0,151.0,121.0,151.0,272.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,Muminbaev Ikram,0.0,105.0,109.0,113.0,130.0,137.0,140.0,113.0,140.0,253.0,0,Tashkent City,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,Abdusamatov Xumoyunmirzo,0.0,96.0,100.0,104.0,120.0,-125.0,-125.0,104.0,120.0,224.0,0,Tashkent City,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,Yo'ldashov Xayrulla,0.0,82.0,87.0,89.0,96.0,-102.0,-103.0,89.0,96.0,185.0,0,Khorezm,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,Jakbaraliyev Oyatillo,0.0,75.0,80.0,-85.0,95.0,100.0,-105.0,80.0,100.0,180.0,0,Andijan,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,Komilov Dilmurod,0.0,75.0,78.0,80.0,-95.0,95.0,100.0,80.0,100.0,180.0,0,University,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,Akmalov Damir,0.0,62.0,65.0,68.0,83.0,-86.0,-86.0,68.0,83.0,151.0,0,Samarkand,Kichik o'smirlar
+Kichik o'smirlar O'zbekiston chempionati,2025-05-17,male +81 kg,Xamrayev Otabek,0.0,60.0,65.0,-70.0,0.0,0.0,0.0,65.0,0.0,0.0,0,Navoi,Kichik o'smirlar

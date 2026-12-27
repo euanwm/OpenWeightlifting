@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Södra Götalands TF Visby 2022,2022-12-03,male -55kg,Izack KOSKELA,39.75,28.0,-29.0,29.0,37.0,-38.0,38.0,29.0,38.0,67.0,12,Olofströms FK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -67kg,Fredrik LJUNGDAHL,63.1,62.0,66.0,-70.0,85.0,-90.0,90.0,66.0,90.0,156.0,30,Värnamo AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -81kg,Linus STILLMAN,80.95,97.0,101.0,-106.0,120.0,123.0,-130.0,101.0,123.0,224.0,21,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -81kg,Oskar STILLMAN,80.95,95.0,100.0,105.0,110.0,115.0,118.0,105.0,118.0,223.0,27,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -81kg,Stefan HOLST,80.85,72.0,77.0,80.0,88.0,94.0,97.0,80.0,97.0,177.0,40,Jönköpings AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -89kg,Teodor MOLIN,88.55,98.0,-102.0,102.0,128.0,132.0,135.0,102.0,135.0,237.0,22,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -89kg,Harry HADENIUS,84.0,67.0,70.0,72.0,82.0,86.0,90.0,72.0,90.0,162.0,17,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -89kg,Sebastian SANDELL,84.05,62.0,67.0,-70.0,75.0,80.0,-85.0,67.0,80.0,147.0,29,Värnamo AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -96kg,Björn ANDERSSON,94.8,80.0,-85.0,85.0,100.0,107.0,-110.0,85.0,107.0,192.0,55,Kalmar AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -96kg,Milton ARVIDSSON,93.05,-55.0,55.0,58.0,72.0,75.0,-78.0,58.0,75.0,133.0,14,Olofströms FK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -102kg,Pontus LIND,101.1,110.0,115.0,-120.0,145.0,152.0,-154.0,115.0,152.0,267.0,27,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -102kg,Andreas FRANSSON,100.65,105.0,-111.0,111.0,140.0,146.0,153.0,111.0,153.0,264.0,32,Kalmar AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male -102kg,Oskar HANSSON,96.9,105.0,-110.0,-0.0,125.0,-0.0,-0.0,105.0,125.0,230.0,40,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,male +109kg,Emil ANDERSSON,113.6,90.0,95.0,-100.0,105.0,110.0,-115.0,95.0,110.0,205.0,24,Kalmar AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -45kg,Ester FYHR,38.5,10.0,12.0,14.0,15.0,18.0,-20.0,14.0,18.0,32.0,10,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -45kg,Vega JÖRNÉUS WÄSS,35.6,10.0,12.0,13.0,14.0,16.0,17.0,13.0,17.0,30.0,8,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -45kg,Ester TUNEGÅRD,42.55,10.0,12.0,15.0,15.0,-18.0,-18.0,15.0,15.0,30.0,10,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -55kg,Ingrid GARLAND,54.55,36.0,39.0,-42.0,47.0,50.0,53.0,39.0,53.0,92.0,17,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -59kg,Josefine QVIST,56.55,-50.0,50.0,55.0,70.0,73.0,-76.0,55.0,73.0,128.0,31,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -59kg,Millie KARLSSON,58.3,48.0,52.0,-56.0,67.0,71.0,75.0,52.0,75.0,127.0,16,Olofströms FK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -59kg,Fanny ANDERSSON,58.05,42.0,45.0,-48.0,55.0,60.0,63.0,45.0,63.0,108.0,36,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -59kg,Ebba ANDERSSON,57.15,-34.0,35.0,38.0,45.0,47.0,-50.0,38.0,47.0,85.0,14,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -59kg,Michaela WÄSS,58.25,30.0,33.0,-35.0,45.0,-47.0,-47.0,33.0,45.0,78.0,42,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -64kg,Moa HENRIKSSON,61.2,73.0,76.0,-78.0,93.0,97.0,-100.0,76.0,97.0,173.0,23,Kalmar AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -64kg,Elin ALMROTH,63.55,-51.0,53.0,56.0,65.0,70.0,-75.0,56.0,70.0,126.0,23,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -64kg,Josefin GUSTAFSSON,63.4,-50.0,50.0,-52.0,-60.0,60.0,-63.0,50.0,60.0,110.0,33,Kalmar AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -71kg,Hanna STILLMAN,67.55,70.0,75.0,-78.0,89.0,94.0,-100.0,75.0,94.0,169.0,25,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -71kg,Emilia SVÄRD,68.15,60.0,63.0,66.0,73.0,76.0,80.0,66.0,80.0,146.0,29,Kalmar AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -76kg,Isabelle CARLSTRÖM,75.75,-65.0,-65.0,65.0,80.0,85.0,90.0,65.0,90.0,155.0,28,Värnamo AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -76kg,Alma GUSTAFSSON,71.65,57.0,60.0,63.0,74.0,78.0,82.0,63.0,82.0,145.0,17,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -76kg,Carolina KÄLLÉN,71.25,-58.0,58.0,-62.0,-80.0,-80.0,80.0,58.0,80.0,138.0,43,Visby AK
+DM Södra Götalands TF Visby 2022,2022-12-03,female -87kg,Jenni SUNDIN,86.8,-60.0,-60.0,60.0,75.0,79.0,82.0,60.0,82.0,142.0,32,Kalmar AK

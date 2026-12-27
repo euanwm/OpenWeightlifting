@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Mastest 2011,2011-11-12,male 35-39år  -77kg,Rasmus Nørgaard Christiansen,73.0,80.0,85.0,90.0,103.0,108.0,110.0,90.0,110.0,200.0,36,Ålholm IF
+DM Mastest 2011,2011-11-12,male 35-39år  -85kg,Daniel Dokkedal,83.2,90.0,95.0,-100.0,105.0,112.0,117.0,95.0,117.0,212.0,36,VK 49
+DM Mastest 2011,2011-11-12,male 35-39år  -94kg,Søren Nymand,93.2,95.0,-101.0,-101.0,115.0,120.0,-125.0,95.0,120.0,215.0,37,Ålholm IF
+DM Mastest 2011,2011-11-12,male 35-39år  -105kg,Jan Nissen,98.6,105.0,115.0,-118.0,125.0,135.0,140.0,115.0,140.0,255.0,38,Ålholm IF
+DM Mastest 2011,2011-11-12,male 35-39år  -105kg,Per Stokholm Nielsen,98.0,85.0,-90.0,-90.0,115.0,-120.0,-120.0,85.0,115.0,200.0,36,AK Thor
+DM Mastest 2011,2011-11-12,male 40-44år  -77kg,Carsten Lau,76.0,75.0,80.0,-82.0,-95.0,95.0,-100.0,80.0,95.0,175.0,43,Sportshøjskolen
+DM Mastest 2011,2011-11-12,male 40-44år  -85kg,Kent Rømer,77.5,60.0,70.0,-76.0,80.0,-90.0,-90.0,70.0,80.0,150.0,43,Ålholm IF
+DM Mastest 2011,2011-11-12,male 45-49år  -94kg,Rene Petersen,93.6,-97.0,97.0,-107.0,110.0,120.0,-130.0,97.0,120.0,217.0,45,Ålholm IF
+DM Mastest 2011,2011-11-12,male 45-49år  -94kg,Kim Jensen,91.5,85.0,92.0,-100.0,100.0,-105.0,105.0,92.0,105.0,197.0,47,Ålholm IF
+DM Mastest 2011,2011-11-12,male 45-49år  -94kg,Jens Peter Larsen,91.7,90.0,93.0,95.0,100.0,104.0,-0.0,95.0,104.0,199.0,45,AK Heros
+DM Mastest 2011,2011-11-12,male 45-49år  -94kg,Steen Sonne,87.2,73.0,77.0,-80.0,100.0,105.0,-109.0,77.0,105.0,182.0,48,AK Gotha
+DM Mastest 2011,2011-11-12,male 45-49år  -94kg,Brian Boese Johnsen,88.5,55.0,60.0,65.0,80.0,85.0,-90.0,65.0,85.0,150.0,48,AK Gotha
+DM Mastest 2011,2011-11-12,male 45-49år  -105kg,Claus Ellegaard,95.3,60.0,65.0,70.0,85.0,90.0,-95.0,70.0,90.0,160.0,46,Ålholm IF
+DM Mastest 2011,2011-11-12,male 45-49år  +105kg,Poul Erik Hansen,105.4,70.0,-73.0,-0.0,90.0,-95.0,-0.0,70.0,90.0,160.0,49,VK Kono
+DM Mastest 2011,2011-11-12,male 50-54år  -94kg,Lars Bromose,87.0,70.0,-73.0,73.0,95.0,-100.0,-100.0,73.0,95.0,168.0,52,Ålholm IF
+DM Mastest 2011,2011-11-12,male 50-54år  -105kg,Bjørn Nielsen,104.8,79.0,83.0,86.0,90.0,96.0,101.0,86.0,101.0,187.0,52,Roskilde AK
+DM Mastest 2011,2011-11-12,male 60-64år  -77kg,Bo Dokkedal,72.7,57.0,-62.0,62.0,72.0,-77.0,77.0,62.0,77.0,139.0,62,VK 49
+DM Mastest 2011,2011-11-12,male 60-64år  -85kg,Maref Hassan Saleh,83.3,55.0,-57.0,-57.0,80.0,82.0,-84.0,55.0,82.0,137.0,64,Ringsted IF
+DM Mastest 2011,2011-11-12,male 60-64år  -105kg,Preben Krebs,101.5,-87.0,87.0,92.0,117.0,-122.0,-0.0,92.0,117.0,209.0,60,AK Jyden
+DM Mastest 2011,2011-11-12,male 65-69år  -85kg,Heinz Reimer,82.9,60.0,65.0,68.0,80.0,85.0,-88.0,68.0,85.0,153.0,65,AK Viking
+DM Mastest 2011,2011-11-12,male 65-69år  -85kg,Erling Johansen,80.1,-60.0,-60.0,-60.0,0.0,-0.0,-0.0,0.0,0.0,0.0,67,Bagsværd VK
+DM Mastest 2011,2011-11-12,male 65-69år  -94kg,Ole Carstensen,85.8,-58.0,58.0,60.0,78.0,81.0,-83.0,60.0,81.0,141.0,68,VK Esbern Snare
+DM Mastest 2011,2011-11-12,male 70-74år  -77kg,Erling Hansen,76.2,48.0,50.0,52.0,60.0,62.0,-65.0,52.0,62.0,114.0,72,VK Esbern Snare
+DM Mastest 2011,2011-11-12,male 70-74år  -85kg,Esbern Hansen,80.8,52.0,56.0,60.0,-70.0,-75.0,-75.0,60.0,0.0,0.0,73,Bagsværd VK
+DM Mastest 2011,2011-11-12,male 70-74år  -94kg,Peter Vintersborg,87.7,70.0,75.0,-78.0,-90.0,90.0,-0.0,75.0,90.0,165.0,70,HG Vægtløftning/Styrkeløft
+DM Mastest 2011,2011-11-12,male 80-84år  -94kg,Kurt Corfitsen,91.3,28.0,29.0,30.0,40.0,45.0,-49.0,30.0,45.0,75.0,81,AK Gotha
+DM Mastest 2011,2011-11-12,female 35-39år  +75kg,Mette Østergård,75.4,28.0,-30.0,30.0,38.0,40.0,-42.0,30.0,40.0,70.0,39,Ålholm IF
+DM Mastest 2011,2011-11-12,female 40-44år  +75kg,Dorthe Salin Lauridsen,117.4,40.0,44.0,-47.0,52.0,57.0,61.0,44.0,61.0,105.0,41,IK 99
+DM Mastest 2011,2011-11-12,female 45-49år  -69kg,Helle Pedersen,64.5,25.0,-27.0,27.0,32.0,35.0,38.0,27.0,38.0,65.0,45,Ringsted IF
+DM Mastest 2011,2011-11-12,female 55-59år  -53kg,Marga Jørgensen,48.8,40.0,44.0,46.0,52.0,55.0,-57.0,46.0,55.0,101.0,56,Ringsted IF
+DM Mastest 2011,2011-11-12,female 55-59år  -69kg,Lene Dorit Larsen,66.1,30.0,32.0,-34.0,40.0,43.0,45.0,32.0,45.0,77.0,56,Ringsted IF

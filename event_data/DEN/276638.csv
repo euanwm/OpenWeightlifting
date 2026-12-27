@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM hold 2022,2022-06-25,male,Omed Alam,83.1,140.0,145.0,150.0,173.0,178.0,-185.0,150.0,178.0,328.0,23,IK 99
+DM hold 2022,2022-06-25,male,Tim Kring,78.0,135.0,140.0,-143.0,165.0,-169.0,-171.0,140.0,165.0,305.0,31,Alfa Omega
+DM hold 2022,2022-06-25,male,Simon Kastbjerg Darville,97.2,132.0,138.0,-145.0,170.0,176.0,-179.0,138.0,176.0,314.0,28,Bagsværd VK
+DM hold 2022,2022-06-25,male,Rasmus Knudsen,90.5,120.0,126.0,-130.0,150.0,157.0,-163.0,126.0,157.0,283.0,25,AK Heros
+DM hold 2022,2022-06-25,male,Alexander Underwood,96.6,-125.0,125.0,-130.0,152.0,-157.0,-157.0,125.0,152.0,277.0,30,Alfa Omega
+DM hold 2022,2022-06-25,male,Andreas Panayotis,95.1,117.0,121.0,-125.0,148.0,153.0,-156.0,121.0,153.0,274.0,22,Århus Atlet Klub
+DM hold 2022,2022-06-25,male,Mathias Feraran Agersø,98.8,120.0,125.0,128.0,150.0,-156.0,-156.0,128.0,150.0,278.0,26,Bagsværd VK
+DM hold 2022,2022-06-25,male,Natthawut Buasai Mikkelsen,107.4,120.0,125.0,-128.0,150.0,157.0,162.0,125.0,162.0,287.0,22,Bagsværd VK
+DM hold 2022,2022-06-25,male,Thomas Strøier,88.4,120.0,-125.0,-125.0,130.0,-140.0,142.0,120.0,142.0,262.0,26,IK 99
+DM hold 2022,2022-06-25,male,Louis Strøier,87.7,-105.0,-108.0,110.0,140.0,144.0,-147.0,110.0,144.0,254.0,27,Alfa Omega
+DM hold 2022,2022-06-25,male,Kristian Hans Behrenthz Frederiksen,99.6,115.0,-120.0,-120.0,142.0,149.0,-155.0,115.0,149.0,264.0,29,Sportshøjskolen
+DM hold 2022,2022-06-25,male,Jacob Hansen,101.8,110.0,115.0,120.0,140.0,145.0,-150.0,120.0,145.0,265.0,26,Sportshøjskolen
+DM hold 2022,2022-06-25,male,Frederik Jakobsen,81.5,98.0,-102.0,103.0,126.0,131.0,135.0,103.0,135.0,238.0,36,Århus Atlet Klub
+DM hold 2022,2022-06-25,male,Gustav Jørgensen,96.0,114.0,-118.0,-120.0,134.0,141.0,-147.0,114.0,141.0,255.0,24,Bagsværd VK
+DM hold 2022,2022-06-25,male,Esben Bragason,94.8,116.0,-121.0,-121.0,135.0,-140.0,-140.0,116.0,135.0,251.0,26,IK 99
+DM hold 2022,2022-06-25,male,Esben Kjær Fuglbjerg,79.5,105.0,-109.0,-109.0,120.0,-125.0,-125.0,105.0,120.0,225.0,18,Århus Atlet Klub
+DM hold 2022,2022-06-25,male,Thomas Korsgård Lund,90.2,-100.0,100.0,-110.0,125.0,132.0,-140.0,100.0,132.0,232.0,41,IK 99
+DM hold 2022,2022-06-25,male,Christian Madsen,86.2,-92.0,92.0,100.0,120.0,-123.0,-125.0,100.0,120.0,220.0,29,Alfa Omega
+DM hold 2022,2022-06-25,male,Rasmus Brøgger,81.6,85.0,90.0,95.0,105.0,-110.0,115.0,95.0,115.0,210.0,20,Sportshøjskolen
+DM hold 2022,2022-06-25,male,Simon Hansen,98.4,90.0,95.0,100.0,-120.0,120.0,125.0,100.0,125.0,225.0,24,Sportshøjskolen
+DM hold 2022,2022-06-25,male,Lucas Versluis,69.6,67.0,-0.0,-0.0,95.0,100.0,105.0,67.0,105.0,172.0,20,Sportshøjskolen
+DM hold 2022,2022-06-25,male,Shuagib Ibrahim,85.7,-85.0,-85.0,-85.0,-105.0,-0.0,-0.0,0.0,0.0,0.0,24,AK Heros
+DM hold 2022,2022-06-25,male,Mick Thimes Kristiansen,100.4,110.0,-114.0,-114.0,-147.0,-147.0,-147.0,110.0,0.0,0.0,31,Sportshøjskolen
+DM hold 2022,2022-06-25,male,Jacob Alexander Panayotis Diakovasilis,103.4,135.0,-140.0,145.0,-175.0,-183.0,-183.0,145.0,0.0,0.0,25,Århus Atlet Klub
+DM hold 2022,2022-06-25,female,Line Ravn Gude,69.8,88.0,-91.0,93.0,112.0,118.0,-122.0,93.0,118.0,211.0,24,Århus Atlet Klub
+DM hold 2022,2022-06-25,female,Katrine Bruhn,57.8,75.0,79.0,82.0,100.0,-104.0,-104.0,82.0,100.0,182.0,30,AK Atlas
+DM hold 2022,2022-06-25,female,Clara Jul Andreasen,78.4,90.0,-93.0,94.0,108.0,111.0,114.0,94.0,114.0,208.0,24,IK 99
+DM hold 2022,2022-06-25,female,Helena Isabell Zoffmann Rønnebæk,63.5,80.0,-82.0,82.0,101.0,-105.0,-105.0,82.0,101.0,183.0,25,IK 99
+DM hold 2022,2022-06-25,female,Laura Vest Tolstrup,70.1,78.0,82.0,85.0,96.0,100.0,103.0,85.0,103.0,188.0,24,Århus Atlet Klub
+DM hold 2022,2022-06-25,female,Emilia Wodzka,61.7,78.0,-81.0,-83.0,90.0,94.0,-98.0,78.0,94.0,172.0,27,Bagsværd VK
+DM hold 2022,2022-06-25,female,Maiken Buch Christensen,74.2,-80.0,80.0,-83.0,100.0,105.0,110.0,80.0,110.0,190.0,23,IK 99
+DM hold 2022,2022-06-25,female,Maya Marquard Nielsen,74.4,-85.0,85.0,-89.0,-100.0,101.0,-105.0,85.0,101.0,186.0,24,Århus Atlet Klub
+DM hold 2022,2022-06-25,female,Nina Babore Skyhøj,70.1,72.0,76.0,81.0,91.0,97.0,-101.0,81.0,97.0,178.0,38,Alfa Omega
+DM hold 2022,2022-06-25,female,Veronika Storm,85.3,80.0,85.0,-90.0,-105.0,105.0,110.0,85.0,110.0,195.0,23,AK Atlas
+DM hold 2022,2022-06-25,female,Mette Fasmila Pedersen,70.9,78.0,-82.0,-82.0,98.0,-101.0,-101.0,78.0,98.0,176.0,29,IK 99
+DM hold 2022,2022-06-25,female,Diana Brogaard,54.6,61.0,64.0,-67.0,82.0,-85.0,-85.0,64.0,82.0,146.0,27,Århus Atlet Klub
+DM hold 2022,2022-06-25,female,Caroline Gernsøe,75.4,70.0,75.0,-80.0,90.0,-95.0,95.0,75.0,95.0,170.0,23,Bagsværd VK
+DM hold 2022,2022-06-25,female,Helena Petursdottir,68.2,-70.0,-70.0,70.0,-85.0,85.0,90.0,70.0,90.0,160.0,25,AK Atlas
+DM hold 2022,2022-06-25,female,Natascha Toft Simonsen,59.7,-60.0,62.0,-66.0,80.0,-84.0,-84.0,62.0,80.0,142.0,29,Bagsværd VK
+DM hold 2022,2022-06-25,female,Chiara Stevanato,61.2,61.0,-63.0,-63.0,73.0,76.0,79.0,61.0,79.0,140.0,35,Alfa Omega
+DM hold 2022,2022-06-25,female,Josephine Rehl,62.4,55.0,58.0,61.0,75.0,-80.0,80.0,61.0,80.0,141.0,20,AK Atlas
+DM hold 2022,2022-06-25,female,Kristina Hauge Smith Hansen,60.4,58.0,-61.0,-61.0,-71.0,71.0,-76.0,58.0,71.0,129.0,44,Alfa Omega
+DM hold 2022,2022-06-25,female,Tilde Busk,80.0,58.0,62.0,64.0,70.0,-74.0,-74.0,64.0,70.0,134.0,25,Sportshøjskolen
+DM hold 2022,2022-06-25,female,Maria Eg,81.0,48.0,53.0,57.0,65.0,68.0,71.0,57.0,71.0,128.0,24,Sportshøjskolen
+DM hold 2022,2022-06-25,female,Astrid Sofie Thuesen,75.1,52.0,55.0,57.0,55.0,60.0,62.0,57.0,62.0,119.0,23,Sportshøjskolen
+DM hold 2022,2022-06-25,female,Ida Caroline Mørck,55.0,60.0,-63.0,-64.0,-77.0,-80.0,-80.0,60.0,0.0,0.0,15,Bagsværd VK
+DM hold 2022,2022-06-25,female,Tina Himmelstrup Jensen,55.2,-56.0,-57.0,-57.0,68.0,-71.0,-0.0,0.0,68.0,0.0,39,Alfa Omega
+DM hold 2022,2022-06-25,female,Helene Pihl Badsberg,60.5,-48.0,-48.0,-48.0,55.0,60.0,-65.0,0.0,60.0,0.0,32,Sportshøjskolen

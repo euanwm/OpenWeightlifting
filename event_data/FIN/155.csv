@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Piirikunnalliset ja jäsentenväliset kilpailut,2012-01-01,male 85,Niemimaa Pekka,81.2,63.0,0,0,90.0,0,0,63.0,90.0,153.0,34,OP,jv
+Piirikunnalliset ja jäsentenväliset kilpailut,2012-01-01,male 105,Haanpää Tuomas,104.7,101.0,0,0,140.0,0,0,101.0,140.0,241.0,36,OP,jv
+Piirikunnalliset ja jäsentenväliset kilpailut,2012-01-01,male 105,Haanpää Heikki,96.0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,32,OP,jv
+Piirikunnalliset ja jäsentenväliset kilpailut,2012-01-01,male 105,Pesu Martti,95.2,77.0,0,0,97.0,0,0,77.0,97.0,174.0,54,OP,jv

@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 88,Jarod Enfedaque,85.45,110,-115,115,135,140,145,115,145,260
-2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 79,Steve MONGINY,72.75,93,-97,99,106,-112,-115,99,106,205
-2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 71,Hernan Lavanchy,69.65,-85,-85,85,105,110,-118,85,110,195
-2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 88,David Cervini,83.25,95,100,-105,108,115,-120,100,115,215
-2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 88,Benjamin Progin,82.55,93,97,-100,110,116,-121,97,116,213
-2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 94,Benjamin DONAT,91.45,90,95,98,120,125,0,98,125,223
-2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 79,Félix Jaques,75.75,-85,-85,90,105,-110,110,90,110,200
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 88,Jarod Enfedaque,85.45,110,-115,115,135,140,145,115,145,260,26,CLHM LAUSANNE,1
+2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 79,Steve MONGINY,72.75,93,-97,99,106,-112,-115,99,106,205,39,PTL WEIGHTLIFTING GENEVE,2
+2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 71,Hernan Lavanchy,69.65,-85,-85,85,105,110,-118,85,110,195,22,CLHM LAUSANNE,3
+2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 88,David Cervini,83.25,95,100,-105,108,115,-120,100,115,215,36,CLHM LAUSANNE,4
+2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 88,Benjamin Progin,82.55,93,97,-100,110,116,-121,97,116,213,30,WEIGHTLIFTING CLUB 1700,5
+2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 94,Benjamin DONAT,91.45,90,95,98,120,125,0,98,125,223,38,PTL WEIGHTLIFTING GENEVE,6
+2025/26 - R - Z1 - 2 - L1M,2026-02-07,male - M 79,Félix Jaques,75.75,-85,-85,90,105,-110,110,90,110,200,38,CLHM LAUSANNE,7

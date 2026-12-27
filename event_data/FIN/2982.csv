@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+"Kainuun kansalliset kilpailut, Kajaani (KajKu)",2025-07-12,female 69,Mäkelä Anniina,68.5,54.0,0,0,74.0,0,0,54.0,74.0,128.0,32,AU,ks
+"Kainuun kansalliset kilpailut, Kajaani (KajKu)",2025-07-12,male 79,Ryynänen Tuomo,75.8,36.0,0,0,55.0,0,0,36.0,55.0,91.0,71,KajKu,ks
+"Kainuun kansalliset kilpailut, Kajaani (KajKu)",2025-07-12,male 94,Karvinen Iiro,92.0,116.0,0,0,146.0,0,0,116.0,146.0,262.0,36,ViPa,ks
+"Kainuun kansalliset kilpailut, Kajaani (KajKu)",2025-07-12,male 110,Juutinen Samuli,100.0,80.0,0,0,103.0,0,0,80.0,103.0,183.0,31,KajKu,ks

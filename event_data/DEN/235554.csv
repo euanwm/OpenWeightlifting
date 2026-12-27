@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM SENIOR,2003-02-22,male,Henrik Nobel,106.0,145.0,0.0,0.0,170.0,0.0,0.0,145.0,170.0,315.0,29,AK Gotha
+DM SENIOR,2003-02-22,male,Jesper Jørgensen,84.0,125.0,0.0,0.0,160.0,0.0,0.0,125.0,160.0,285.0,25,AK Jyden
+DM SENIOR,2003-02-22,male,Peter Banke,90.0,125.0,0.0,0.0,165.0,0.0,0.0,125.0,165.0,290.0,33,VK 49
+DM SENIOR,2003-02-22,male,Hans Jørgensen,85.0,125.0,0.0,0.0,155.0,0.0,0.0,125.0,155.0,280.0,42,Ålholm IF
+DM SENIOR,2003-02-22,male,Henrik Herr,103.0,130.0,0.0,0.0,170.0,0.0,0.0,130.0,170.0,300.0,37,AK Viking
+DM SENIOR,2003-02-22,male,Sonny Hartmann,69.0,105.0,0.0,0.0,130.0,0.0,0.0,105.0,130.0,235.0,34,AK Odin
+DM SENIOR,2003-02-22,male,Jesper Bojsen,91.0,115.0,0.0,0.0,147.5,0.0,0.0,115.0,147.5,262.5,18,VK 49
+DM SENIOR,2003-02-22,male,Lasse Møller,86.0,110.0,0.0,0.0,145.0,0.0,0.0,110.0,145.0,255.0,20,Ålholm IF
+DM SENIOR,2003-02-22,male,Alex Engell Thomsen,76.0,105.0,0.0,0.0,132.5,0.0,0.0,105.0,132.5,237.5,19,HG Vægtløftning/Styrkeløft
+DM SENIOR,2003-02-22,male,Gordon Lund,86.0,105.0,0.0,0.0,137.5,0.0,0.0,105.0,137.5,242.5,36,AK Gotha
+DM SENIOR,2003-02-22,male,Rasmus Nørgaard Christiansen,77.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,27,Ålholm IF
+DM SENIOR,2003-02-22,male,Jan Toft,68.0,92.5,0.0,0.0,110.0,0.0,0.0,92.5,110.0,202.5,33,Bagsværd VK
+DM SENIOR,2003-02-22,male,Henrik Eriksen,74.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,29,VK 49
+DM SENIOR,2003-02-22,male,Martin Faber,82.0,95.0,0.0,0.0,125.0,0.0,0.0,95.0,125.0,220.0,31,Ålholm IF
+DM SENIOR,2003-02-22,male,David Troelsen,83.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,25,AK Gotha
+DM SENIOR,2003-02-22,male,Lars Bojsen,73.0,90.0,0.0,0.0,112.5,0.0,0.0,90.0,112.5,202.5,15,VK 49
+DM SENIOR,2003-02-22,male,Roland Giessing,116.0,110.0,0.0,0.0,130.0,0.0,0.0,110.0,130.0,240.0,36,AK Viking
+DM SENIOR,2003-02-22,male,Peter K. Nielsen,96.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,42,Roskilde AK
+DM SENIOR,2003-02-22,male,Tom O. Jensen,105.0,102.5,0.0,0.0,122.5,0.0,0.0,102.5,122.5,225.0,43,VK 49
+DM SENIOR,2003-02-22,male,Magnus Rasmussen,79.0,95.0,0.0,0.0,100.0,0.0,0.0,95.0,100.0,195.0,18,HG Vægtløftning/Styrkeløft
+DM SENIOR,2003-02-22,male,Alexey Boubnov,69.0,77.5,0.0,0.0,102.5,0.0,0.0,77.5,102.5,180.0,18,IK 99
+DM SENIOR,2003-02-22,male,Lennert Skibsbye,77.0,87.5,0.0,0.0,97.5,0.0,0.0,87.5,97.5,185.0,26,Lillerød Vægtløfter Klub
+DM SENIOR,2003-02-22,male,Mark Lessel Nielsen,57.0,62.5,0.0,0.0,87.5,0.0,0.0,62.5,87.5,150.0,15,IK 99
+DM SENIOR,2003-02-22,male,Bjørn Nielsen,106.0,90.0,0.0,0.0,115.0,0.0,0.0,90.0,115.0,205.0,44,Roskilde AK
+DM SENIOR,2003-02-22,male,Lasse Andersen,63.0,62.5,0.0,0.0,90.0,0.0,0.0,62.5,90.0,152.5,19,AK Viking
+DM SENIOR,2003-02-22,male,Jørn Herløv Jensen,62.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,55,AK Dan
+DM SENIOR,2003-02-22,male,Anders Knudsen,72.0,62.5,0.0,0.0,90.0,0.0,0.0,62.5,90.0,152.5,20,AK Viking
+DM SENIOR,2003-02-22,male,Kennie Dahlmann,45.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,14,Ringsted IF
+DM SENIOR,2003-02-22,male,Mikkel Andersen,62.0,57.5,0.0,0.0,70.0,0.0,0.0,57.5,70.0,127.5,14,AK Viking
+DM SENIOR,2003-02-22,male,Jerry Andersen,53.0,42.5,0.0,0.0,57.5,0.0,0.0,42.5,57.5,100.0,15,AK Viking
+DM SENIOR,2003-02-22,male,Mike Lund Olesen,52.0,37.5,0.0,0.0,55.0,0.0,0.0,37.5,55.0,92.5,15,VK 49
+DM SENIOR,2003-02-22,male,Morten Siemoniet Christensen,76.0,90.0,0.0,0.0,0.0,0.0,0.0,90.0,0.0,0.0,34,AK Dan

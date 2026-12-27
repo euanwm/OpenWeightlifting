@@ -1,0 +1,95 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM senior 2019,2019-03-09,male -55kg,Micklas Grandorf Hansen,53.9,-58.0,-58.0,58.0,-70.0,70.0,-76.0,58.0,70.0,128.0,13,IK 99
+DM senior 2019,2019-03-09,male -61kg,Thor Dal Wellendorph,60.9,-92.0,92.0,-100.0,112.0,117.0,-120.0,92.0,117.0,209.0,25,AK Jyden
+DM senior 2019,2019-03-09,male -61kg,Gustav Wang,59.9,80.0,85.0,-90.0,100.0,105.0,-109.0,85.0,105.0,190.0,16,Holstebro styrkesport
+DM senior 2019,2019-03-09,male -67kg,Jack Xu,66.5,80.0,85.0,89.0,105.0,110.0,115.0,89.0,115.0,204.0,28,Bagsværd VK
+DM senior 2019,2019-03-09,male -73kg,Tim Kring,72.9,125.0,130.0,135.0,155.0,165.0,-0.0,135.0,165.0,300.0,28,IK 99
+DM senior 2019,2019-03-09,male -73kg,Mathias Strøm,73.0,105.0,108.0,-111.0,130.0,135.0,138.0,108.0,138.0,246.0,28,IK 99
+DM senior 2019,2019-03-09,male -73kg,Esben Helmø-Larsen,72.0,90.0,97.0,103.0,-110.0,115.0,120.0,103.0,120.0,223.0,15,Bagsværd VK
+DM senior 2019,2019-03-09,male -73kg,Arne Skou Pedersen,72.1,-85.0,85.0,-88.0,0.0,-0.0,-0.0,85.0,0.0,0.0,21,Århus Atlet Klub
+DM senior 2019,2019-03-09,male -81kg,Omed Alam,80.9,136.0,141.0,145.0,170.0,-180.0,-180.0,145.0,170.0,315.0,19,Ålholm IF
+DM senior 2019,2019-03-09,male -81kg,Martin Phuc Tran,80.0,110.0,115.0,-120.0,135.0,141.0,146.0,115.0,146.0,261.0,23,Sportshøjskolen
+DM senior 2019,2019-03-09,male -81kg,Michaell Floyd Weber Thorsager,79.7,115.0,120.0,-125.0,135.0,140.0,-145.0,120.0,140.0,260.0,28,Klub 100
+DM senior 2019,2019-03-09,male -81kg,Sebastian Robert Skærlund,80.6,108.0,-112.0,-115.0,-140.0,140.0,-145.0,108.0,140.0,248.0,23,IK 99
+DM senior 2019,2019-03-09,male -81kg,Magnus Roed Ostermann,77.8,110.0,-114.0,-115.0,130.0,-135.0,135.0,110.0,135.0,245.0,20,IK 99
+DM senior 2019,2019-03-09,male -81kg,Mads Held,79.8,102.0,-107.0,111.0,120.0,125.0,130.0,111.0,130.0,241.0,25,VK Kono
+DM senior 2019,2019-03-09,male -81kg,Lasse Yassine Bräuner,79.7,103.0,108.0,113.0,-120.0,122.0,127.0,113.0,127.0,240.0,24,AK Atlas
+DM senior 2019,2019-03-09,male -81kg,peder Ebeling,80.2,95.0,-100.0,101.0,120.0,125.0,130.0,101.0,130.0,231.0,20,AK Atlas
+DM senior 2019,2019-03-09,male -81kg,Daniel Aagaard Rasmussen,77.5,85.0,90.0,93.0,105.0,108.0,111.0,93.0,111.0,204.0,32,Århus Atlet Klub
+DM senior 2019,2019-03-09,male -89kg,Tobias Spedtsberg,88.5,123.0,127.0,131.0,150.0,156.0,164.0,131.0,164.0,295.0,27,IK 99
+DM senior 2019,2019-03-09,male -89kg,Nikolaj Vincentzen,87.9,115.0,119.0,122.0,138.0,142.0,-150.0,122.0,142.0,264.0,28,Ålholm IF
+DM senior 2019,2019-03-09,male -89kg,Andreas Panayotis,88.6,-110.0,-112.0,112.0,140.0,-146.0,148.0,112.0,148.0,260.0,19,Århus Atlet Klub
+DM senior 2019,2019-03-09,male -89kg,Peter Lynge,87.8,110.0,-115.0,-115.0,130.0,-133.0,133.0,110.0,133.0,243.0,26,Klub 100
+DM senior 2019,2019-03-09,male -89kg,Christian Madsen,87.8,100.0,-104.0,-105.0,130.0,136.0,-140.0,100.0,136.0,236.0,25,Århus Atlet Klub
+DM senior 2019,2019-03-09,male -89kg,Andreas Lindhardt Mogensen,87.6,90.0,95.0,100.0,115.0,120.0,126.0,100.0,126.0,226.0,20,Sportshøjskolen
+DM senior 2019,2019-03-09,male -89kg,Alexander Andersen,87.9,100.0,105.0,-110.0,-115.0,120.0,-125.0,105.0,120.0,225.0,25,Bagsværd VK
+DM senior 2019,2019-03-09,male -89kg,Thomas Strøier,84.7,95.0,100.0,-105.0,105.0,111.0,120.0,100.0,120.0,220.0,22,IK 99
+DM senior 2019,2019-03-09,male -96kg,Simon Kastbjerg Darville,95.8,130.0,140.0,145.0,-160.0,160.0,180.0,145.0,180.0,325.0,25,Bagsværd VK
+DM senior 2019,2019-03-09,male -96kg,Mathias Feraran Agersø,95.6,-110.0,111.0,114.0,130.0,135.0,-139.0,114.0,135.0,249.0,23,Århus Atlet Klub
+DM senior 2019,2019-03-09,male -96kg,Gustav Jørgensen,95.3,105.0,110.0,113.0,120.0,-125.0,130.0,113.0,130.0,243.0,21,Bagsværd VK
+DM senior 2019,2019-03-09,male -96kg,Natthawut Buasai Mikkelsen,92.9,100.0,105.0,-109.0,115.0,120.0,125.0,105.0,125.0,230.0,18,Bagsværd VK
+DM senior 2019,2019-03-09,male -96kg,Claus Skallerup,95.7,97.0,-101.0,-102.0,118.0,122.0,-125.0,97.0,122.0,219.0,28,AK Jyden
+DM senior 2019,2019-03-09,male -96kg,Anders Grau,94.3,91.0,96.0,-100.0,-116.0,116.0,121.0,96.0,121.0,217.0,24,Fighters
+DM senior 2019,2019-03-09,male -102kg,Jeppe Nørgaard,96.3,125.0,130.0,135.0,155.0,-0.0,-0.0,135.0,155.0,290.0,30,AK Thor
+DM senior 2019,2019-03-09,male -102kg,Max Hildebrand,100.0,-120.0,125.0,-134.0,141.0,-147.0,147.0,125.0,147.0,272.0,29,Sportshøjskolen
+DM senior 2019,2019-03-09,male -102kg,Mathias Constantin Lindhardt,98.0,-123.0,124.0,-134.0,135.0,-141.0,141.0,124.0,141.0,265.0,24,AK Atlas
+DM senior 2019,2019-03-09,male -102kg,Stefan Hovaldt,101.6,115.0,-120.0,-120.0,140.0,147.0,-151.0,115.0,147.0,262.0,27,AK Jyden
+DM senior 2019,2019-03-09,male -102kg,Jonathan Manfeld Groves,100.5,114.0,-119.0,-119.0,-135.0,139.0,-145.0,114.0,139.0,253.0,25,Bagsværd VK
+DM senior 2019,2019-03-09,male -102kg,Jacob Hansen,98.8,-83.0,85.0,90.0,130.0,136.0,-140.0,90.0,136.0,226.0,23,Sportshøjskolen
+DM senior 2019,2019-03-09,male -102kg,Mathias Nancke Nilsson,100.1,-118.0,-120.0,-123.0,150.0,156.0,-161.0,0.0,156.0,0.0,25,AK Viking
+DM senior 2019,2019-03-09,male -102kg,Ole Lykke Thomsen,98.8,-120.0,-120.0,-120.0,155.0,160.0,170.0,0.0,170.0,0.0,21,Bagsværd VK
+DM senior 2019,2019-03-09,male -109kg,Mikkel Andersen,108.5,140.0,145.0,-153.0,-170.0,170.0,-0.0,145.0,170.0,315.0,30,AK Viking
+DM senior 2019,2019-03-09,male -109kg,Mick Thimes Kristiansen,108.7,105.0,110.0,115.0,145.0,-154.0,155.0,115.0,155.0,270.0,28,AK Jyden
+DM senior 2019,2019-03-09,male +109kg,Thomas Kronborg Larsen,113.4,135.0,-142.0,-142.0,165.0,172.0,-182.0,135.0,172.0,307.0,29,Sportshøjskolen
+DM senior 2019,2019-03-09,male +109kg,Andreas Kofod,115.3,130.0,-135.0,-135.0,150.0,-156.0,-156.0,130.0,150.0,280.0,24,Sportshøjskolen
+DM senior 2019,2019-03-09,male +109kg,Elias Meskouk Mathiesen,147.9,110.0,120.0,-125.0,140.0,-148.0,-148.0,120.0,140.0,260.0,29,Bagsværd VK
+DM senior 2019,2019-03-09,male +109kg,Michael Buth Rasmussen,124.5,110.0,116.0,-121.0,140.0,-146.0,-149.0,116.0,140.0,256.0,37,AK Atlas
+DM senior 2019,2019-03-09,female -45kg,Clara Barsøe,44.4,40.0,42.0,-45.0,50.0,54.0,57.0,42.0,57.0,99.0,24,AK Atlas
+DM senior 2019,2019-03-09,female -45kg,Sara Dietz Pedersen,44.7,-42.0,-42.0,-42.0,47.0,50.0,-52.0,0.0,50.0,0.0,30,AK Jyden
+DM senior 2019,2019-03-09,female -49  kg,Serap Tamer,48.8,50.0,53.0,-55.0,60.0,-65.0,65.0,53.0,65.0,118.0,28,AK Atlas
+DM senior 2019,2019-03-09,female -49  kg,Merethe Jin Kruge,47.8,-35.0,35.0,38.0,-48.0,48.0,-51.0,38.0,48.0,86.0,32,CF North Vægtløftning
+DM senior 2019,2019-03-09,female -55kg,Katrine Bruhn,55.0,-73.0,73.0,-77.0,92.0,-97.0,-97.0,73.0,92.0,165.0,27,AK Atlas
+DM senior 2019,2019-03-09,female -55kg,Sandra Høgfeldt Jensen,54.7,-71.0,71.0,-74.0,-86.0,86.0,-91.0,71.0,86.0,157.0,25,AK Atlas
+DM senior 2019,2019-03-09,female -55kg,Maja Fjeldsøe Tønnesen,54.2,58.0,-61.0,62.0,71.0,75.0,78.0,62.0,78.0,140.0,27,Århus Atlet Klub
+DM senior 2019,2019-03-09,female -55kg,Luna Ohm Lydestad,50.5,49.0,-52.0,53.0,60.0,63.0,-65.0,53.0,63.0,116.0,14,IK 99
+DM senior 2019,2019-03-09,female -59kg,Amalie Løvind,58.0,75.0,80.0,-83.0,95.0,101.0,105.0,80.0,105.0,185.0,24,Ålholm IF
+DM senior 2019,2019-03-09,female -59kg,Katia Thanild,58.1,55.0,-58.0,58.0,78.0,80.0,-84.0,58.0,80.0,138.0,26,IK 99
+DM senior 2019,2019-03-09,female -59kg,Siff Wibling,57.5,62.0,65.0,-67.0,72.0,-75.0,-75.0,65.0,72.0,137.0,15,AK Viking
+DM senior 2019,2019-03-09,female -59kg,Natascha Toft Simonsen,57.6,50.0,54.0,58.0,64.0,-68.0,-71.0,58.0,64.0,122.0,25,Bagsværd VK
+DM senior 2019,2019-03-09,female -59kg,Lenny Crisostomo Thusholt,58.2,51.0,-53.0,-55.0,60.0,62.0,-64.0,51.0,62.0,113.0,30,VK Kono
+DM senior 2019,2019-03-09,female -64kg,Amanda Novakowska Poulsen,62.8,81.0,85.0,-87.0,102.0,106.0,-108.0,85.0,106.0,191.0,26,IK 99
+DM senior 2019,2019-03-09,female -64kg,Mille Celina Søgaard,62.6,70.0,73.0,-76.0,92.0,-95.0,97.0,73.0,97.0,170.0,24,IK 99
+DM senior 2019,2019-03-09,female -64kg,Kiki Andersen,63.1,70.0,74.0,-77.0,90.0,93.0,-95.0,74.0,93.0,167.0,25,Napoleon Complex Barbell Club
+DM senior 2019,2019-03-09,female -64kg,Olga Fidor,63.6,53.0,56.0,59.0,78.0,81.0,-84.0,59.0,81.0,140.0,20,VK Herkules
+DM senior 2019,2019-03-09,female -64kg,Sofie Amalie Møller Laugesen,63.2,65.0,68.0,-70.0,71.0,-75.0,-75.0,68.0,71.0,139.0,26,AK Jyden
+DM senior 2019,2019-03-09,female -64kg,Jasmin Agertoft,62.5,55.0,60.0,-63.0,70.0,78.0,-80.0,60.0,78.0,138.0,17,Bagsværd VK
+DM senior 2019,2019-03-09,female -64kg,Daniela Nicole Sørensen,62.1,53.0,56.0,60.0,67.0,70.0,74.0,60.0,74.0,134.0,27,IK 99
+DM senior 2019,2019-03-09,female -64kg,Anna Barta,63.0,52.0,55.0,-60.0,-78.0,78.0,-80.0,55.0,78.0,133.0,22,IK 99
+DM senior 2019,2019-03-09,female -64kg,Elisa Kofod Mogensen,61.5,52.0,-55.0,56.0,72.0,75.0,-78.0,56.0,75.0,131.0,33,Århus Atlet Klub
+DM senior 2019,2019-03-09,female -64kg,Christel Hansen,62.9,-50.0,-53.0,53.0,68.0,71.0,-73.0,53.0,71.0,124.0,28,Klub 100
+DM senior 2019,2019-03-09,female -71kg,Julie Hougård Nielsen,68.5,-82.0,82.0,85.0,-95.0,95.0,99.0,85.0,99.0,184.0,27,IK 99
+DM senior 2019,2019-03-09,female -71kg,Mette Fasmila Pedersen,70.3,-80.0,80.0,84.0,95.0,-99.0,-101.0,84.0,95.0,179.0,25,Bagsværd VK
+DM senior 2019,2019-03-09,female -71kg,Nanna Lønstrup Vigild,67.6,71.0,76.0,-78.0,90.0,94.0,-97.0,76.0,94.0,170.0,24,AK Atlas
+DM senior 2019,2019-03-09,female -71kg,Line Leth Nielsen,69.8,71.0,74.0,-76.0,89.0,93.0,-96.0,74.0,93.0,167.0,27,Sportshøjskolen
+DM senior 2019,2019-03-09,female -71kg,Laura Vest Tolstrup,68.7,70.0,73.0,-76.0,89.0,94.0,-98.0,73.0,94.0,167.0,21,Århus Atlet Klub
+DM senior 2019,2019-03-09,female -71kg,Pernille Kold Munch,70.2,73.0,-76.0,-78.0,-90.0,90.0,-94.0,73.0,90.0,163.0,28,Athlete Nation
+DM senior 2019,2019-03-09,female -71kg,Maya Marquard Nielsen,69.7,72.0,75.0,-77.0,-86.0,86.0,-90.0,75.0,86.0,161.0,21,Århus Atlet Klub
+DM senior 2019,2019-03-09,female -71kg,Amanda Manfeld Groves,69.9,60.0,65.0,67.0,80.0,85.0,-0.0,67.0,85.0,152.0,27,Bagsværd VK
+DM senior 2019,2019-03-09,female -71kg,Maiken Buch Christensen,70.2,60.0,63.0,66.0,72.0,-75.0,77.0,66.0,77.0,143.0,20,IK 99
+DM senior 2019,2019-03-09,female -71kg,Rikke Koreska Andersen,64.5,60.0,63.0,-65.0,73.0,76.0,-78.0,63.0,76.0,139.0,27,AK Viking
+DM senior 2019,2019-03-09,female -76kg,Sofie Dehli,72.8,77.0,81.0,84.0,97.0,101.0,105.0,84.0,105.0,189.0,23,Århus Crossfit Vægtløftning
+DM senior 2019,2019-03-09,female -76kg,Freja Obel Rosendahl,71.1,77.0,80.0,82.0,87.0,90.0,-92.0,82.0,90.0,172.0,19,AK Viking
+DM senior 2019,2019-03-09,female -76kg,Clara Jul Andreasen,75.5,73.0,75.0,78.0,88.0,-91.0,93.0,78.0,93.0,171.0,21,IK 99
+DM senior 2019,2019-03-09,female -76kg,Anna Kristina Niclasen,71.2,70.0,73.0,76.0,-90.0,91.0,-96.0,76.0,91.0,167.0,31,AK Gotha
+DM senior 2019,2019-03-09,female -76kg,Thuy My Vu,72.9,62.0,-65.0,66.0,78.0,82.0,-85.0,66.0,82.0,148.0,30,Århus Atlet Klub
+DM senior 2019,2019-03-09,female -76kg,Julie Runing Jørgensen,75.2,57.0,60.0,64.0,77.0,80.0,83.0,64.0,83.0,147.0,29,AK Atlas
+DM senior 2019,2019-03-09,female -76kg,Tina Facius,71.7,58.0,-61.0,62.0,68.0,-71.0,72.0,62.0,72.0,134.0,38,Århus Atlet Klub
+DM senior 2019,2019-03-09,female -76kg,Lotte Schødt Jeppesen,74.5,58.0,62.0,-65.0,60.0,65.0,-69.0,62.0,65.0,127.0,26,Århus Atlet Klub
+DM senior 2019,2019-03-09,female -76kg,Signe Løgstrup Nordahl Jensen,73.4,59.0,-62.0,-63.0,65.0,68.0,-70.0,59.0,68.0,127.0,28,Århus Atlet Klub
+DM senior 2019,2019-03-09,female -81kg,Emma Sofie V Karlsen,79.6,70.0,75.0,80.0,91.0,96.0,101.0,80.0,101.0,181.0,21,AK Atlas
+DM senior 2019,2019-03-09,female -81kg,Sofie Storm,78.8,55.0,60.0,65.0,80.0,85.0,-90.0,65.0,85.0,150.0,21,Klub 100
+DM senior 2019,2019-03-09,female -81kg,Malene Bjørnholdt Knudsen,79.2,61.0,65.0,68.0,-75.0,75.0,81.0,68.0,81.0,149.0,25,VL 8500
+DM senior 2019,2019-03-09,female -87kg,Jannie Holm Nielsen,86.0,-71.0,71.0,-74.0,93.0,-96.0,-97.0,71.0,93.0,164.0,31,Aalborg VLF
+DM senior 2019,2019-03-09,female +87kg,Louise Vennekilde,88.2,90.0,-95.0,-100.0,112.0,-118.0,118.0,90.0,118.0,208.0,33,AK Atlas
+DM senior 2019,2019-03-09,female +87kg,Anette Maria Christensen,91.6,-70.0,70.0,-73.0,88.0,92.0,-96.0,70.0,92.0,162.0,34,Bagsværd VK
+DM senior 2019,2019-03-09,male udenfor konkurrence,Christian Holm,88.0,117.0,122.0,126.0,-155.0,163.0,-0.0,126.0,163.0,289.0,19,VK 49

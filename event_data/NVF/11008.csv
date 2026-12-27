@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2026-06-19,male - Veteran Menn over 85,Per Marstad,110,17,0,0,20,21,0,17,21,38
-Tønsberg-Kam. Seriestevne,2026-06-19,female - Veteran Kvinner over 35,Heidi Johansen,86,65,0,0,84,85,0,65,85,150
-Tønsberg-Kam. Seriestevne,2026-06-19,female - Junior Kvinner,Elnaz Tajik,69,40,43,46,55,58,60,46,60,106
-Tønsberg-Kam. Seriestevne,2026-06-19,female - Veteran Kvinner over 45,Helen Rennehvammen,86,32,35,-38,45,49,51,35,51,86
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2026-06-19,male - Veteran Menn over 85 110kg,Per Marstad,0,17,0,0,20,21,0,17,21,38,0,Tønsberg-Kam.,Veteran Menn over 85,Tk-Hallen
+Tønsberg-Kam. Seriestevne,2026-06-19,female - Veteran Kvinner over 35 86kg,Heidi Johansen,0,65,0,0,84,85,0,65,85,150,0,Tønsberg-Kam.,Veteran Kvinner over 35,Tk-Hallen
+Tønsberg-Kam. Seriestevne,2026-06-19,female - Junior Kvinner 69kg,Elnaz Tajik,0,40,43,46,55,58,60,46,60,106,0,Tønsberg-Kam.,Junior Kvinner,Tk-Hallen
+Tønsberg-Kam. Seriestevne,2026-06-19,female - Veteran Kvinner over 45 86kg,Helen Rennehvammen,0,32,35,-38,45,49,51,35,51,86,0,Tønsberg-Kam.,Veteran Kvinner over 45,Tk-Hallen

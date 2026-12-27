@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+La coruna,2016-07-02,male,Kris Suckow-Breum,84.76,120.0,125.0,128.0,144.0,-150.0,150.0,128.0,150.0,278.0,21,AK Atlas
+La coruna,2016-07-02,male,Thomas Holdersen,84.62,-101.0,101.0,107.0,122.0,128.0,133.0,107.0,133.0,240.0,22,Århus Atlet Klub
+La coruna,2016-07-02,male,Mathias Constantin Lindhardt,103.46,110.0,115.0,120.0,130.0,135.0,-140.0,120.0,135.0,255.0,22,Århus Atlet Klub
+La coruna,2016-07-02,female,Sandra Høgfeldt Jensen,56.98,63.0,66.0,-69.0,75.0,-80.0,-81.0,66.0,75.0,141.0,22,AK Atlas

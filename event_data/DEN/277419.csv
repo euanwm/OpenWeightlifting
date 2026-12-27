@@ -1,0 +1,30 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Ålholm cup 2026,2026-09-19,male -35kg,Boris Shtadchenko,26.8,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,6,Ålholm IF
+Ålholm cup 2026,2026-09-19,male -45kg,Thor Jensen,43.8,30.0,33.0,35.0,40.0,43.0,-45.0,35.0,43.0,78.0,12,Ålholm IF
+Ålholm cup 2026,2026-09-19,male -49kg,Christoffer Andersen,47.7,27.0,29.0,-30.0,28.0,30.0,33.0,29.0,33.0,62.0,12,AK Viking
+Ålholm cup 2026,2026-09-19,male -55kg,Ilias panandudakis,50.8,22.0,25.0,27.0,29.0,31.0,-33.0,27.0,31.0,58.0,11,AK Viking
+Ålholm cup 2026,2026-09-19,male -65kg,Kalle Ingemann Nicolajsen,63.9,22.0,24.0,25.0,25.0,28.0,30.0,25.0,30.0,55.0,13,AK Viking
+Ålholm cup 2026,2026-09-19,male -75kg,Frederik per Christiani,71.1,52.0,55.0,-58.0,70.0,73.0,-75.0,55.0,73.0,128.0,14,AK Viking
+Ålholm cup 2026,2026-09-19,male -95kg,Johannes Bjørn Schwerin,90.4,125.0,-129.0,-131.0,145.0,-150.0,-0.0,125.0,145.0,270.0,21,IK 99
+Ålholm cup 2026,2026-09-19,male -95kg,Louis Strøier,86.0,-116.0,-117.0,117.0,149.0,-153.0,-153.0,117.0,149.0,266.0,32,Bagsværd VK
+Ålholm cup 2026,2026-09-19,male -95kg,Marcus Traber,86.6,110.0,-120.0,-120.0,141.0,145.0,-150.0,110.0,145.0,255.0,25,VK Esbern Snare
+Ålholm cup 2026,2026-09-19,male -95kg,Mathias Hedman,89.2,100.0,105.0,-108.0,140.0,144.0,-150.0,105.0,144.0,249.0,23,Ålholm IF
+Ålholm cup 2026,2026-09-19,male +95kg,Gustav Bendix Beiter,108.0,104.0,108.0,-112.0,135.0,-140.0,142.0,108.0,142.0,250.0,23,IK 99
+Ålholm cup 2026,2026-09-19,female -35kg,Asta Fuglsang,34.3,22.0,24.0,-26.0,29.0,31.0,-33.0,24.0,31.0,55.0,12,AK Viking
+Ålholm cup 2026,2026-09-19,female -35kg,Sigrid Bjørnstrup,34.0,19.0,20.0,21.0,26.0,28.0,30.0,21.0,30.0,51.0,8,Ålholm IF
+Ålholm cup 2026,2026-09-19,female -35kg,Carla Viola Mark Johansen,34.4,14.0,16.0,-18.0,18.0,20.0,22.0,16.0,22.0,38.0,9,AK Viking
+Ålholm cup 2026,2026-09-19,female -35kg,Gaia Bløndal Skovgaard,29.1,11.0,12.0,13.0,13.0,15.0,-17.0,13.0,15.0,28.0,8,AK Viking
+Ålholm cup 2026,2026-09-19,female -40kg,Nova Gry Simonsen,38.7,27.0,29.0,31.0,33.0,35.0,-38.0,31.0,35.0,66.0,9,AK Viking
+Ålholm cup 2026,2026-09-19,female -40kg,Nanna Vangaa Larsen,37.4,14.0,16.0,17.0,18.0,20.0,22.0,17.0,22.0,39.0,8,AK Viking
+Ålholm cup 2026,2026-09-19,female -45kg,Agnete Nissen,42.1,27.0,29.0,31.0,35.0,37.0,39.0,31.0,39.0,70.0,12,AK Viking
+Ålholm cup 2026,2026-09-19,female -45kg,Gabriella Valentina Sørensen,41.4,26.0,28.0,30.0,35.0,-38.0,-38.0,30.0,35.0,65.0,11,AK Viking
+Ålholm cup 2026,2026-09-19,female -45kg,Isabella Hinke Bare,41.4,25.0,26.0,27.0,31.0,33.0,34.0,27.0,34.0,61.0,11,AK Viking
+Ålholm cup 2026,2026-09-19,female -49kg,Ida Marie Bjørnstrup,48.6,50.0,53.0,-55.0,60.0,-64.0,-64.0,53.0,60.0,113.0,15,Ålholm IF
+Ålholm cup 2026,2026-09-19,female -53kg,Alva Augusta Bloch,53.0,21.0,23.0,-24.0,27.0,29.0,31.0,23.0,31.0,54.0,11,AK Viking
+Ålholm cup 2026,2026-09-19,female -57kg,Matilde Rasborg,55.7,64.0,66.0,69.0,83.0,85.0,-88.0,69.0,85.0,154.0,21,Ålholm IF
+Ålholm cup 2026,2026-09-19,female -57kg,Eleanor Nørløv,54.8,32.0,34.0,35.0,40.0,42.0,44.0,35.0,44.0,79.0,11,AK Viking
+Ålholm cup 2026,2026-09-19,female -69kg,Emily lykke Nielsen,68.5,76.0,79.0,82.0,95.0,98.0,100.0,82.0,100.0,182.0,19,AK Viking
+Ålholm cup 2026,2026-09-19,female -69kg,Leyla Muratov,64.0,60.0,65.0,-68.0,70.0,75.0,80.0,65.0,80.0,145.0,18,Ålholm IF
+Ålholm cup 2026,2026-09-19,female -69kg,Erika Holmsteen,61.8,30.0,32.0,33.0,39.0,41.0,43.0,33.0,43.0,76.0,11,AK Viking
+Ålholm cup 2026,2026-09-19,female -77kg,Rikke Christiani,73.4,70.0,73.0,-76.0,83.0,87.0,-91.0,73.0,87.0,160.0,17,IK 99
+Ålholm cup 2026,2026-09-19,female -77kg,Edith Ilsøe Simmelkjær,70.1,47.0,51.0,-54.0,60.0,64.0,67.0,51.0,67.0,118.0,15,Bagsværd VK

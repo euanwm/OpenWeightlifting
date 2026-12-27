@@ -1,5 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2026-07-31,male - Ungdom Menn,Jacob T. Sverdrup,71,54,56,-58,70,73,-76,56,73,129
-Larvik AK Seriestevne,2026-07-31,male - Ungdom Menn,Mikkel Lynum Refsdal,79,55,58,61,68,71,74,61,74,135
-Larvik AK Seriestevne,2026-07-31,male - Junior Menn,Samuel Dantas De Sousa Juliussen,71,87,92,-95,110,-115,-118,92,110,202
-Larvik AK Seriestevne,2026-07-31,male - Senior Menn,Erlend Raastad,110,105,110,115,140,-150,150,115,150,265
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2026-07-31,male - Ungdom Menn 71kg,Jacob T. Sverdrup,0,54,56,-58,70,73,-76,56,73,129,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2026-07-31,male - Ungdom Menn 79kg,Mikkel Lynum Refsdal,0,55,58,61,68,71,74,61,74,135,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2026-07-31,male - Junior Menn 71kg,Samuel Dantas De Sousa Juliussen,0,87,92,-95,110,-115,-118,92,110,202,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Seriestevne,2026-07-31,male - Senior Menn 110kg,Erlend Raastad,0,105,110,115,140,-150,150,115,150,265,0,Larvik AK,Senior Menn,Stavernhallen
+Larvik AK Seriestevne,2026-07-31,female - Senior Kvinner 58kg,Rebekka Tao Jacobsen,0,75,77,0,97,100,102,77,102,179,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2026-07-31,female - Senior Kvinner 69kg,Martina Elise Gregersen,0,60,64,67,75,80,-85,67,80,147,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2026-07-31,female - Veteran Kvinner over 35 77kg,Melissa Schanche,0,77,80,83,93,98,101,83,101,184,0,Larvik AK,Veteran Kvinner over 35,Stavernhallen
+Larvik AK Seriestevne,2026-07-31,female - Veteran Kvinner over 45 86kg,Heidrun S. Sigurdardottir,0,68,71,-73,87,91,93,71,93,164,0,Larvik AK,Veteran Kvinner over 45,Stavernhallen

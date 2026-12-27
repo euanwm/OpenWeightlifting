@@ -1,0 +1,86 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -55kg,Simon LANG,49.7,-47.0,49.0,51.0,61.0,65.0,66.0,51.0,66.0,117.0,12,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -55kg,Lukas SVENSSON,51.1,48.0,50.0,52.0,61.0,64.0,-66.0,52.0,64.0,116.0,15,Jönköpings AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -55kg,Malte SANDBERG,45.7,41.0,44.0,-47.0,52.0,56.0,-60.0,44.0,56.0,100.0,12,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -61kg,Andy TOHA,57.2,65.0,70.0,75.0,90.0,95.0,-100.0,75.0,95.0,170.0,18,Jönköpings AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -61kg,Linus PERSSON,60.6,66.0,71.0,-76.0,80.0,85.0,-95.0,71.0,85.0,156.0,14,Sörby BoIS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -67kg,Kiomars ZARGARINEJAD,66.5,93.0,97.0,-102.0,110.0,120.0,-125.0,97.0,120.0,217.0,24,Lunds TK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -67kg,Anäs MUHIADDIN,65.7,83.0,87.0,-92.0,108.0,-115.0,115.0,87.0,115.0,202.0,29,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -67kg,Noa FRANZÉN,64.3,55.0,61.0,-66.0,80.0,87.0,-92.0,61.0,87.0,148.0,16,Jönköpings AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -73kg,Mark VILLAROSA,71.9,-87.0,87.0,95.0,-110.0,-110.0,110.0,95.0,110.0,205.0,19,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -73kg,Mikael OLSSON,70.5,74.0,77.0,79.0,95.0,100.0,105.0,79.0,105.0,184.0,49,Ronneby AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Felix HENRIKSSON,79.3,105.0,111.0,113.0,130.0,-135.0,-135.0,113.0,130.0,243.0,23,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Alvin BROMAN,79.6,107.0,-112.0,-113.0,130.0,135.0,-140.0,107.0,135.0,242.0,16,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Henrik ARVIDSSON,79.6,107.0,-111.0,-112.0,130.0,133.0,-0.0,107.0,133.0,240.0,33,Sörby BoIS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Robin ÅKESÄTER,80.3,100.0,-106.0,-106.0,130.0,140.0,-144.0,100.0,140.0,240.0,27,TLK Lidköping
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Efraim SANDGREN,80.7,100.0,-105.0,-105.0,-125.0,128.0,-131.0,100.0,128.0,228.0,27,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Jesper DAHLGREN,76.4,85.0,-89.0,91.0,105.0,-110.0,-112.0,91.0,105.0,196.0,26,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Johan PETERSSON,80.3,80.0,87.0,-92.0,100.0,-107.0,107.0,87.0,107.0,194.0,22,Ronneby AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Eric SVENSSON,75.0,80.0,85.0,90.0,98.0,103.0,-108.0,90.0,103.0,193.0,16,Trelleborgs ABK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Andreas LINDHOLM,74.8,80.0,85.0,-91.0,95.0,100.0,105.0,85.0,105.0,190.0,22,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Mohammad MUSAVI,77.7,60.0,65.0,68.0,75.0,81.0,87.0,68.0,87.0,155.0,14,Jönköpings AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -81kg,Johan BARKENTIN,79.6,98.0,103.0,-105.0,-124.0,-127.0,-127.0,103.0,0.0,0.0,53,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Jakob FRIDMAR,86.2,107.0,112.0,116.0,139.0,145.0,147.0,116.0,147.0,263.0,25,Fysiken AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Charlie KARLSSON,87.2,107.0,112.0,115.0,135.0,-140.0,140.0,115.0,140.0,255.0,26,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Alexander TALJEGÅRD,87.8,107.0,110.0,-113.0,138.0,-141.0,-145.0,110.0,138.0,248.0,31,Fysiken AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Joen VIKINGSSON SJÖBLOM,86.3,106.0,110.0,-115.0,130.0,-135.0,135.0,110.0,135.0,245.0,16,C4 KS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Kevin ZEMANN,88.0,-100.0,-103.0,103.0,115.0,-0.0,-0.0,103.0,115.0,218.0,17,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Oskar HINNERSSON,89.0,90.0,-95.0,95.0,110.0,115.0,-120.0,95.0,115.0,210.0,23,Jönköpings AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Fredrik NILSSON,87.8,83.0,87.0,-89.0,-101.0,101.0,-112.0,87.0,101.0,188.0,46,Klippans KK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Linus RÖMAN,89.0,80.0,-85.0,85.0,95.0,100.0,-105.0,85.0,100.0,185.0,25,Lunds TK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,John BROLIN,86.7,68.0,72.0,75.0,85.0,-91.0,-91.0,75.0,85.0,160.0,23,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Samuel ALMQVIST,82.8,55.0,58.0,-61.0,72.0,78.0,80.0,58.0,80.0,138.0,16,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Rasmus LINDQVIST,86.1,-56.0,56.0,60.0,66.0,-71.0,-72.0,60.0,66.0,126.0,16,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Jonas SEGERLUND,88.9,-115.0,-116.0,-116.0,0.0,-0.0,-0.0,0.0,0.0,0.0,32,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -89kg,Ted OLSSON GUNHAMN,88.0,-105.0,108.0,-110.0,-137.0,-137.0,-142.0,108.0,0.0,0.0,26,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Kalle ADAMSSON,95.6,122.0,-126.0,-126.0,150.0,155.0,-0.0,122.0,155.0,277.0,28,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Per MAGNUSSON,95.6,115.0,120.0,123.0,140.0,142.0,146.0,123.0,146.0,269.0,27,C4 KS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Andreas FRANSSON,91.3,100.0,110.0,115.0,130.0,140.0,150.0,115.0,150.0,265.0,29,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Jesper EMILSSON,94.1,107.0,-111.0,-111.0,-145.0,-145.0,146.0,107.0,146.0,253.0,29,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Tommy FORS,94.4,-110.0,110.0,-115.0,140.0,-150.0,-150.0,110.0,140.0,250.0,29,Jönköpings AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,David MARTIN,93.1,-95.0,95.0,100.0,-120.0,120.0,-126.0,100.0,120.0,220.0,31,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Jerker KARLSSON,94.6,-95.0,-95.0,95.0,125.0,-132.0,-132.0,95.0,125.0,220.0,40,Värnamo AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Carl MELIN,91.9,83.0,88.0,91.0,107.0,112.0,-115.0,91.0,112.0,203.0,19,Värnamo AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Jens JOHANSSON,92.3,73.0,76.0,78.0,-85.0,85.0,92.0,78.0,92.0,170.0,28,Fysiken AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -96kg,Oscar LEO,92.8,60.0,63.0,-66.0,78.0,-83.0,-83.0,63.0,78.0,141.0,22,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -102kg,Robin RIDELL,99.8,127.0,-132.0,-135.0,151.0,160.0,-165.0,127.0,160.0,287.0,24,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -102kg,Pierre ANDREASSON,101.8,115.0,120.0,-122.0,142.0,-150.0,-150.0,120.0,142.0,262.0,33,HAK Greppet
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -102kg,Anders BRORSSON,100.4,-101.0,101.0,-106.0,120.0,123.0,126.0,101.0,126.0,227.0,32,C4 KS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -102kg,Johan TAPPER,97.0,95.0,100.0,103.0,110.0,115.0,120.0,103.0,120.0,223.0,27,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -102kg,Fredrik HERTZBERG,101.9,52.0,55.0,57.0,78.0,83.0,85.0,57.0,85.0,142.0,46,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -109kg,Anton MALMROS,107.8,105.0,110.0,-115.0,135.0,140.0,145.0,110.0,145.0,255.0,24,C4 KS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male -109kg,Andreas GUSTAFSSON,108.2,97.0,102.0,107.0,110.0,115.0,-120.0,107.0,115.0,222.0,39,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,male +109kg,Anton MÅRTENSSON,121.8,130.0,-137.0,-139.0,165.0,172.0,-178.0,130.0,172.0,302.0,21,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -45kg,Nasrin MOSAWI,44.7,38.0,40.0,-43.0,50.0,-55.0,55.0,40.0,55.0,95.0,30,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -45kg,Elisa DONNERHAG,43.2,32.0,34.0,36.0,38.0,-40.0,40.0,36.0,40.0,76.0,12,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -49  kg,Lottie BORGKVIST,48.1,40.0,-43.0,-43.0,54.0,57.0,-60.0,40.0,57.0,97.0,29,Klippans KK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -55kg,Ida EDVARDSSON,52.2,48.0,52.0,-55.0,60.0,63.0,65.0,52.0,65.0,117.0,16,United Fighters IF
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -55kg,Emelie SENGENBJERG,53.6,46.0,50.0,54.0,-58.0,59.0,-63.0,54.0,59.0,113.0,28,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -55kg,Tilde REINHOLDS,54.5,45.0,-48.0,-49.0,-55.0,55.0,-59.0,45.0,55.0,100.0,18,Sörby BoIS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -55kg,Alma REINHOLDS,49.6,40.0,42.0,-44.0,50.0,53.0,-55.0,42.0,53.0,95.0,16,Sörby BoIS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -55kg,Zejna TURKOVIC,52.3,-43.0,43.0,-45.0,48.0,51.0,-53.0,43.0,51.0,94.0,15,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -55kg,Hanna BRODIN,50.2,-43.0,-45.0,-45.0,54.0,-57.0,-57.0,0.0,54.0,0.0,15,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -59kg,Lisa NYSTRÖM,58.6,62.0,65.0,-68.0,72.0,75.0,79.0,65.0,79.0,144.0,29,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -59kg,Elin ALMROTH,58.6,53.0,-56.0,-57.0,68.0,-70.0,70.0,53.0,70.0,123.0,20,Sörby BoIS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -59kg,Lisa NEIGART,58.8,53.0,56.0,58.0,63.0,-67.0,-67.0,58.0,63.0,121.0,21,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -59kg,Lisa JOHNSSON,58.6,48.0,-50.0,50.0,-63.0,63.0,66.0,50.0,66.0,116.0,33,Fysiken AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -59kg,Kathrine RASMUSSON,59.0,45.0,47.0,-51.0,55.0,-60.0,60.0,47.0,60.0,107.0,24,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -59kg,Madeleine ÖRTEGREN,58.0,-42.0,42.0,-45.0,48.0,-51.0,51.0,42.0,51.0,93.0,15,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -59kg,Elin FORSNOR NILSSON,58.4,-46.0,-46.0,-47.0,57.0,61.0,-66.0,0.0,61.0,0.0,30,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -64kg,Alva NELDEMYR,60.9,57.0,62.0,65.0,80.0,85.0,-88.0,65.0,85.0,150.0,19,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -64kg,Nerma SARKIS KRIKOR,62.5,65.0,70.0,-72.0,75.0,-80.0,-80.0,70.0,75.0,145.0,24,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -64kg,Sara HELGESSON,59.7,60.0,63.0,-66.0,78.0,-83.0,-83.0,63.0,78.0,141.0,23,Landskrona AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -64kg,Ida MELIN SJÖ,62.6,43.0,48.0,-52.0,60.0,66.0,70.0,48.0,70.0,118.0,14,Jönköpings AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -64kg,Åsa KALDERSTAM,60.3,-50.0,-50.0,50.0,61.0,64.0,-67.0,50.0,64.0,114.0,39,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -64kg,Frida LINDGREN,62.4,45.0,50.0,-55.0,55.0,60.0,-66.0,50.0,60.0,110.0,26,Mossebergs AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -71kg,Louise NYBERG,70.4,68.0,72.0,-74.0,84.0,88.0,-90.0,72.0,88.0,160.0,27,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -71kg,Lotta CORNELIUSSON,69.4,60.0,-65.0,-66.0,-80.0,-81.0,81.0,60.0,81.0,141.0,29,Fysiken AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -71kg,Ingrid STRANDBERG,69.7,53.0,56.0,58.0,70.0,-0.0,-0.0,58.0,70.0,128.0,29,Fysiken AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -71kg,Josefin GUSTAFSSON,66.2,50.0,53.0,-55.0,60.0,-63.0,-63.0,53.0,60.0,113.0,30,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -71kg,Eleni KAMVISSIS,68.5,43.0,47.0,-51.0,-56.0,58.0,62.0,47.0,62.0,109.0,34,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -71kg,Elin ALM,69.8,47.0,51.0,-53.0,54.0,-58.0,-60.0,51.0,54.0,105.0,22,Malmö LK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -76kg,Wenche MALMGREN,74.0,75.0,80.0,-84.0,95.0,-100.0,100.0,80.0,100.0,180.0,28,Sörby BoIS
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -76kg,Jenni SUNDIN,74.1,58.0,62.0,65.0,73.0,76.0,80.0,65.0,80.0,145.0,29,Kalmar AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -81kg,Matilda HJÄLTERYD,77.8,77.0,80.0,83.0,95.0,100.0,-103.0,83.0,100.0,183.0,27,Fysiken AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -81kg,Josefine HASSESSON,77.2,66.0,-69.0,-71.0,-86.0,86.0,-89.0,66.0,86.0,152.0,30,Ronneby AK
+Götalandsmästerskapen 2019 Landskrona,2019-12-07,female -81kg,Anna VIKNER,77.7,53.0,-57.0,-57.0,64.0,-67.0,-67.0,53.0,64.0,117.0,25,Landskrona AK

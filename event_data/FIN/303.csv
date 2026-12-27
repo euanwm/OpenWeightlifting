@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-kilpailut,2014-05-17,male 56,Oksanen Matti,55.9,31.0,0,0,40.0,0,0,31.0,40.0,71.0,74,TaSi,EM
+Masters EM-kilpailut,2014-05-17,male 62,Helin Harri,61.9,70.0,0,0,90.0,0,0,70.0,90.0,160.0,50,NuVo,EM
+Masters EM-kilpailut,2014-05-17,male 69,Silvennoinen Tomi,67.8,70.0,0,0,91.0,0,0,70.0,91.0,161.0,36,RiKi,EM
+Masters EM-kilpailut,2014-05-17,male 69,Salo Pekka,68.1,49.0,0,0,68.0,0,0,49.0,68.0,117.0,73,RiKi,EM
+Masters EM-kilpailut,2014-05-17,male 69,Rossi Pertti,68.2,40.0,0,0,55.0,0,0,40.0,55.0,95.0,72,KonnU,EM
+Masters EM-kilpailut,2014-05-17,male 77,Tarkiainen Kari,76.8,68.0,0,0,88.0,0,0,68.0,88.0,156.0,63,LepU,EM
+Masters EM-kilpailut,2014-05-17,male 77,Niemelä Heikki,75.2,58.0,0,0,80.0,0,0,58.0,80.0,138.0,67,LoVe,EM
+Masters EM-kilpailut,2014-05-17,male 77,Kupari Väinö,69.5,35.0,0,0,38.0,0,0,35.0,38.0,73.0,82,KonnU,EM
+Masters EM-kilpailut,2014-05-17,male 85,Malin Jari,83.1,75.0,0,0,90.0,0,0,75.0,90.0,165.0,47,Bodonos,EM
+Masters EM-kilpailut,2014-05-17,male 85,Rättyä Keijo,84.1,93.0,0,0,0.0,0,0,93.0,0.0,0.0,46,RK,EM
+Masters EM-kilpailut,2014-05-17,male 94,Salo Pekka,85.6,65.0,0,0,83.0,0,0,65.0,83.0,148.0,73,RiKi,EM
+Masters EM-kilpailut,2014-05-17,male 105,Hirvonen Jari,103.9,117.0,0,0,125.0,0,0,117.0,125.0,242.0,51,LoLif,EM
+Masters EM-kilpailut,2014-05-17,male 105,Lantto Juha,98.9,72.0,0,0,107.0,0,0,72.0,107.0,179.0,55,Herakles,EM
+Masters EM-kilpailut,2014-05-17,male 105,Vuorivirta Juha,103.7,56.0,0,0,78.0,0,0,56.0,78.0,134.0,61,Herakles,EM
+Masters EM-kilpailut,2014-05-17,male 105+,Savonen Arto,125.7,112.0,0,0,139.0,0,0,112.0,139.0,251.0,54,LoLif,EM
+Masters EM-kilpailut,2014-05-17,male 105+,Kasanen Heikki,105.6,72.0,0,0,100.0,0,0,72.0,100.0,172.0,59,Bodonos,EM

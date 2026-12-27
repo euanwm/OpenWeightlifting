@@ -1,0 +1,45 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 48kg,Emma Bergstein Bergh,0,37.0,0,0,48.0,0,0,37.0,48.0,85.0,0,Tønsberg-Kam.,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Ungdom Kvinner 53kg,Thea Andersen Larsen,0,34.0,0,0,42.0,0,0,34.0,42.0,76.0,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Ungdom Kvinner 53kg,Åse Johanne Berge,0,36.0,0,0,47.0,0,0,36.0,47.0,83.0,0,Hitra VK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Ungdom Kvinner 53kg,Ronja Lenvik,0,44.0,0,0,58.0,0,0,44.0,58.0,102.0,0,Hitra VK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 53kg,Tiril Boge,0,59.0,0,0,75.0,0,0,59.0,75.0,134.0,0,AK Bjørgvin,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 58kg,Lise Nordahl Eide,0,41.0,0,0,55.0,0,0,41.0,55.0,96.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 58kg,Maithe Eilander,0,32.0,0,0,47.0,0,0,32.0,47.0,79.0,0,Breimsbygda IL,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 58kg,Hanna Rullestad,0,46.0,0,0,64.0,0,0,46.0,64.0,110.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Ungdom Kvinner 58kg,Agathe Skuggedal,0,39.0,0,0,50.0,0,0,39.0,50.0,89.0,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 58kg,Ida Vaka,0,45.0,0,0,54.0,0,0,45.0,54.0,99.0,0,Tysvær VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn 62kg,Kim Alexander Kværnø,0,88.0,0,0,107.0,0,0,88.0,107.0,195.0,0,Hitra VK,Junior Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn 62kg,Marcus Bratli,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,AK Bjørgvin,Junior Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn 69kg,Robert Andre Moldestad,0,88.0,0,0,115.0,0,0,88.0,115.0,203.0,0,Breimsbygda IL,Junior Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn 69kg,Bendik Dalen,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Stavanger VK,Junior Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Ungdom Menn 77kg,Aron Süssmann,0,90.0,0,0,105.0,0,0,90.0,105.0,195.0,0,Stavanger VK,Ungdom Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Ungdom Menn 77kg,Remy Aune,0,75.0,0,0,94.0,0,0,75.0,94.0,169.0,0,Hitra VK,Ungdom Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Ungdom Menn 77kg,Øystein Aleksander Skauge,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Nidelv IL,Ungdom Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Ungdom Menn 85kg,Dennis Lauritsen,0,97.0,0,0,108.0,0,0,97.0,108.0,205.0,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Ungdom Menn 85kg,Håkon Eik Litland,0,88.0,0,0,105.0,0,0,88.0,105.0,193.0,0,AK Bjørgvin,Ungdom Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn 85kg,Sigurd Kristoffer Notøy,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,AK Bjørgvin,Junior Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 63kg,Oda Helene Sunde Svendsen,0,55.0,0,0,66.0,0,0,55.0,66.0,121.0,0,Jølster IL,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Ungdom Kvinner 63kg,Sofie Prytz Løwer,0,58.0,0,0,67.0,0,0,58.0,67.0,125.0,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 63kg,Lene Charlotte Wee,0,37.0,0,0,54.0,0,0,37.0,54.0,91.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 63kg,Andrine Sandved Hestenes,0,53.0,0,0,70.0,0,0,53.0,70.0,123.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 69kg,Marthe Knutsen,0,47.0,0,0,68.0,0,0,47.0,68.0,115.0,0,Tysvær VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 69kg,Cathrine Horneland,0,54.0,0,0,66.0,0,0,54.0,66.0,120.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 69kg,Martine Warvik Hasseløy,0,55.0,0,0,71.0,0,0,55.0,71.0,126.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 69kg,Marielle Skogland Roland,0,38.0,0,0,48.0,0,0,38.0,48.0,86.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 69kg,Ida Regine Thorstensen,0,52.0,0,0,63.0,0,0,52.0,63.0,115.0,0,Tromsø AK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Ungdom Kvinner 69kg,Hannah Økland,0,48.0,0,0,63.0,0,0,48.0,63.0,111.0,0,Trondheim AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Ungdom Kvinner 75kg,Camilla Strand,0,39.0,0,0,50.0,0,0,39.0,50.0,89.0,0,Larvik AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 75kg,Vilde Sårheim,0,57.0,0,0,67.0,0,0,57.0,67.0,124.0,0,Breimsbygda IL,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 75kg,Maren Fikse,0,82.0,0,0,96.0,0,0,82.0,96.0,178.0,0,Gjøvik AK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Ungdom Kvinner 75kg,Amalie Straume,0,46.0,0,0,56.0,0,0,46.0,56.0,102.0,0,Trondheim AK,Ungdom Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 75kg,Maria Tjoflot,0,45.0,0,0,56.0,0,0,45.0,56.0,101.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 90kg,Åshild Haugsgjerd,0,56.0,0,0,74.0,0,0,56.0,74.0,130.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner 90kg,Kristina Støfring,0,56.0,0,0,68.0,0,0,56.0,68.0,124.0,0,Jølster IL,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,female - Junior Kvinner +90kg,Tiril Andrea Skeie Sætran,0,58.0,0,0,75.0,0,0,58.0,75.0,133.0,0,Haugesund VK,Junior Kvinner,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Ungdom Menn 94kg,Mikal Akseth,0,73.0,0,0,95.0,0,0,73.0,95.0,168.0,0,Hitra VK,Ungdom Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn 94kg,John Vidar Lund,0,78.0,0,0,105.0,0,0,78.0,105.0,183.0,0,Lenja AK,Junior Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn 94kg,Daniel S. Solberg,0,80.0,0,0,104.0,0,0,80.0,104.0,184.0,0,Tønsberg-Kam.,Junior Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn 105kg,Ole-Kristoffer Sørland,0,85.0,0,0,116.0,0,0,85.0,116.0,201.0,0,Breimsbygda IL,Junior Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Ungdom Menn +94kg,Ragnar Holme,0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,0,Tambarskjelvar IL,Ungdom Menn,Stavernhallen
+Larvik AK NM junior 2018,2018-04-28,male - Junior Menn +105kg,Kristen Brosvik,0,101.0,0,0,135.0,0,0,101.0,135.0,236.0,0,AK Bjørgvin,Junior Menn,Stavernhallen

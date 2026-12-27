@@ -1,0 +1,48 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Gjøvik AK NM Ungdom,2001-04-21,female - Ungdom Kvinner 44kg,Camilla Carlsen,0,25.0,0,0,35.0,0,0,25.0,35.0,60.0,0,AK Bjørgvin,Ungdom Kvinner,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,female - Ungdom Kvinner 58kg,Veronica Sørensen,0,45.0,0,0,57.5,0,0,45.0,57.5,102.5,0,AK Bjørgvin,Ungdom Kvinner,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,female - Ungdom Kvinner 63kg,Beate Henriksen,0,27.5,0,0,45.0,0,0,27.5,45.0,72.5,0,AK Bjørgvin,Ungdom Kvinner,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 45kg,Tor Arne Faafeng,0,45.0,0,0,57.5,0,0,45.0,57.5,102.5,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 45kg,Vegar Farsund,0,30.0,0,0,42.5,0,0,30.0,42.5,72.5,0,Førde IL,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 45kg,Andreas Reiakvam,0,27.5,0,0,40.0,0,0,27.5,40.0,67.5,0,Tambarskjelvar IL,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 45kg,Tore Høien,0,25.0,0,0,35.0,0,0,25.0,35.0,60.0,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 45kg,Kristian Skaflestad,0,20.0,0,0,30.0,0,0,20.0,30.0,50.0,0,Tambarskjelvar IL,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 45kg,Jørn Petter Rasmussen,0,17.5,0,0,27.5,0,0,17.5,27.5,45.0,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 50kg,Christian Hafsmo,0,32.5,0,0,42.5,0,0,32.5,42.5,75.0,0,Hitra VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 50kg,Torstein N. Mellingen,0,30.0,0,0,42.5,0,0,30.0,42.5,72.5,0,AK Bjørgvin,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 56kg,Ørjan Simensen,0,57.5,0,0,75.0,0,0,57.5,75.0,132.5,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 56kg,Jarleif Amdal,0,55.0,0,0,75.0,0,0,55.0,75.0,130.0,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 56kg,Kenneth Vold,0,52.5,0,0,62.5,0,0,52.5,62.5,115.0,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 56kg,Thor Jørgen Berg,0,50.0,0,0,60.0,0,0,50.0,60.0,110.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 56kg,Trygve E. Dyremyhr,0,50.0,0,0,57.5,0,0,50.0,57.5,107.5,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 56kg,Roy Kenneth Salte,0,47.5,0,0,57.5,0,0,47.5,57.5,105.0,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 56kg,Kristoffer Thonerud,0,42.5,0,0,57.5,0,0,42.5,57.5,100.0,0,T&IL National,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 56kg,Steffen H. Jansen,0,27.5,0,0,45.0,0,0,27.5,45.0,72.5,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 62kg,Daniel Fonnes,0,60.0,0,0,80.0,0,0,60.0,80.0,140.0,0,AK Bjørgvin,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 62kg,Joakim Sofienlund,0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 62kg,Pål Kr. Kletthagen,0,52.5,0,0,67.5,0,0,52.5,67.5,120.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 62kg,Anders Sele,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 62kg,Alexander W. Skog,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 62kg,Kim Arne B. Weseth,0,40.0,0,0,60.0,0,0,40.0,60.0,100.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 62kg,Mads Enæs,0,32.5,0,0,45.0,0,0,32.5,45.0,77.5,0,AK Bjørgvin,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 62kg,Tor Eirik Rasmussen,0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 69kg,Christer Ersland,0,77.5,0,0,87.5,0,0,77.5,87.5,165.0,0,Tønsberg-Kam.,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 69kg,Sturle Hordnes,0,70.0,0,0,77.5,0,0,70.0,77.5,147.5,0,AK Bjørgvin,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 69kg,Per Gunnar Teigen,0,52.5,0,0,67.5,0,0,52.5,67.5,120.0,0,Tambarskjelvar IL,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 69kg,Kim Helge Moe,0,52.5,0,0,65.0,0,0,52.5,65.0,117.5,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 69kg,Espen Grostad,0,45.0,0,0,52.5,0,0,45.0,52.5,97.5,0,Nidelv IL,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 69kg,Svein Ove Fuglestad,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,Vigrestad IK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 69kg,Joakim Tjensvold,0,30.0,0,0,40.0,0,0,30.0,40.0,70.0,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 77kg,Espen Bjaaland,0,77.5,0,0,100.0,0,0,77.5,100.0,177.5,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 77kg,Svein Arne Follinglo,0,75.0,0,0,90.0,0,0,75.0,90.0,165.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 77kg,Kristian Gjølberg,0,57.5,0,0,85.0,0,0,57.5,85.0,142.5,0,Tønsberg-Kam.,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 77kg,Sigve Frafjord,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 77kg,Per Andrew Lier,0,52.5,0,0,70.0,0,0,52.5,70.0,122.5,0,Tønsberg-Kam.,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 77kg,Aldrin Hafsmo,0,50.0,0,0,60.0,0,0,50.0,60.0,110.0,0,Hitra VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 77kg,Jørgen Johnsen,0,47.5,0,0,60.0,0,0,47.5,60.0,107.5,0,Nidelv IL,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn 85kg,Olav Johansen,0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn +85kg,Vegard Sletvold,0,72.5,0,0,90.0,0,0,72.5,90.0,162.5,0,Nidelv IL,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn +85kg,Even Simensen,0,65.0,0,0,85.0,0,0,65.0,85.0,150.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn +85kg,Magnus K. Jensen,0,60.0,0,0,70.0,0,0,60.0,70.0,130.0,0,Stavanger VK,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn +85kg,Tobias Litherland,0,55.0,0,0,67.5,0,0,55.0,67.5,122.5,0,Tønsberg-Kam.,Ungdom Menn,Gjøvik
+Gjøvik AK NM Ungdom,2001-04-21,male - Ungdom Menn +85kg,Bernt Inge Berg,0,47.5,0,0,50.0,0,0,47.5,50.0,97.5,0,Tambarskjelvar IL,Ungdom Menn,Gjøvik

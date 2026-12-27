@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Oderpokal,2008-12-06,male -56kg,Jimmie Petersen,51.5,52.0,56.0,58.0,68.0,70.0,72.0,58.0,72.0,130.0,12,AK Viking
+Oderpokal,2008-12-06,male -69kg,Pietro Annuzzi,66.1,70.0,74.0,78.0,88.0,93.0,94.0,78.0,94.0,172.0,14,IK 99
+Oderpokal,2008-12-06,male -77kg,Mads Held,70.2,68.0,72.0,75.0,95.0,-100.0,100.0,75.0,100.0,175.0,15,VK Kono
+Oderpokal,2008-12-06,male -94           kg,Hans Bagge,94.0,95.0,-100.0,-100.0,123.0,126.0,131.0,95.0,131.0,226.0,15,Ålholm IF

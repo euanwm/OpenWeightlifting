@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 58,Yli-Hannuksela Pouta Saga,54.75,57.0,0,0,84.0,0,0,57.0,84.0,141.0,26,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 58,Häjänen Suvi,56.45,55.0,0,0,70.0,0,0,55.0,70.0,125.0,42,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 58,Puurunen Titta,57.85,27.0,0,0,36.0,0,0,27.0,36.0,63.0,56,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 63,Lindström Venla,58.95,61.0,0,0,0.0,0,0,61.0,0.0,0.0,22,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 69,Kononen Lumi,63.55,74.0,0,0,85.0,0,0,74.0,85.0,159.0,20,ÄH,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 69,Joensuu Miia,67.75,45.0,0,0,60.0,0,0,45.0,60.0,105.0,45,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 77,Matilainen Riikka,71.45,72.0,0,0,90.0,0,0,72.0,90.0,162.0,28,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 77,Back Annika,70.95,59.0,0,0,77.0,0,0,59.0,77.0,136.0,27,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 86,Pelkonen Sanna,83.15,58.0,0,0,76.0,0,0,58.0,76.0,134.0,38,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 86,Anria Sari,84.7,54.0,0,0,68.0,0,0,54.0,68.0,122.0,53,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 86,Ihalainen Salla,84.95,44.0,0,0,60.0,0,0,44.0,60.0,104.0,42,ViPa,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 86+,Varis Iida-Maria,97.75,59.0,0,0,79.0,0,0,59.0,79.0,138.0,26,HPV,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,female 86+,Pylkkänen Noora,89.25,43.0,0,0,61.0,0,0,43.0,61.0,104.0,38,ViPa,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 71,Pennanen Lauri,70.15,69.0,0,0,93.0,0,0,69.0,93.0,162.0,18,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 71,Welling Jarkko,68.15,58.0,0,0,70.0,0,0,58.0,70.0,128.0,55,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 71,Oikarinen Juhani,68.55,35.0,0,0,45.0,0,0,35.0,45.0,80.0,88,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 79,Kumpulainen Eetu,74.65,109.0,0,0,130.0,0,0,109.0,130.0,239.0,28,TP,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 79,Räsänen Eelis,73.75,65.0,0,0,85.0,0,0,65.0,85.0,150.0,26,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 88,Kontro Onni,82.05,114.0,0,0,140.0,0,0,114.0,140.0,254.0,24,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 88,Päivähonka Marko,86.65,85.0,0,0,110.0,0,0,85.0,110.0,195.0,55,HWJ,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 88,Kykyri Jani,84.45,77.0,0,0,100.0,0,0,77.0,100.0,177.0,50,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 88,Silvonen Tero,84.55,67.0,0,0,90.0,0,0,67.0,90.0,157.0,43,ViPa,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 94,Kouhia Mikael,90.25,115.0,0,0,145.0,0,0,115.0,145.0,260.0,31,TP,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 94,Karvinen Iiro-Mikko,91.05,115.0,0,0,140.0,0,0,115.0,140.0,255.0,37,ViPa,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 110,Näkkilä Tino,100.35,125.0,0,0,153.0,0,0,125.0,153.0,278.0,31,SaJy,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 110,Onkamo Antti,104.35,108.0,0,0,118.0,0,0,108.0,118.0,226.0,48,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 110,Rousku Oleksi,101.45,96.0,0,0,120.0,0,0,96.0,120.0,216.0,26,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 110,Rasi Jussi,103.85,72.0,0,0,85.0,0,0,72.0,85.0,157.0,48,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 110,Keskiniemi Matti,97.45,0.0,0,0,0.0,0,0,0.0,0.0,0.0,30,KelVi,ks
+Keski-Suomen piirinmestaruuskilpailut (KelVi),2026-02-01,male 110+,Nissinen Tomi,138.75,88.0,0,0,120.0,0,0,88.0,120.0,208.0,51,ViPa,ks

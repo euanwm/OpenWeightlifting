@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2024-02-29,male - Senior Menn,Even Sønstebø Døvik,89,100,105,110,130,135,140,110,140,250
-Grenland AK Seriestevne,2024-02-29,female - Ungdom Kvinner,Ingvild Holm,59,45,-48,-48,54,-56,0,45,54,99
-Grenland AK Seriestevne,2024-02-29,female - Senior Kvinner,Martina Elise Gregersen,64,60,-63,-65,-78,0,0,60,0.0,0.0
-Grenland AK Seriestevne,2024-02-29,female - Senior Kvinner,Merethe Solli,71,63,66,-70,80,84,-86,66,84,150
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2024-02-29,male - Senior Menn 89kg,Even Sønstebø Døvik,0,100,105,110,130,135,140,110,140,250,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2024-02-29,female - Ungdom Kvinner 59kg,Ingvild Holm,0,45,-48,-48,54,-56,0,45,54,99,0,Grenland AK,Ungdom Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-02-29,female - Senior Kvinner 64kg,Martina Elise Gregersen,0,60,-63,-65,-78,0,0,60,0.0,0.0,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-02-29,female - Senior Kvinner 71kg,Merethe Solli,0,63,66,-70,80,84,-86,66,84,150,0,Grenland AK,Senior Kvinner,Porsgrunn

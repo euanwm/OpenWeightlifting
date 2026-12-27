@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+MR-CUP 10,2016-12-15,female 48,Iivonen Ella,46.1,30.0,0,0,40.0,0,0,30.0,40.0,70.0,12,PuKa,ks
+MR-CUP 10,2016-12-15,female 48,Harell Emmi,41.73,27.0,0,0,35.0,0,0,27.0,35.0,62.0,11,PuKa,ks
+MR-CUP 10,2016-12-15,female 48,Harjunen Jenna,43.95,22.0,0,0,32.0,0,0,22.0,32.0,54.0,13,PuKa,jv
+MR-CUP 10,2016-12-15,female 48,Harell Ella,32.97,15.0,0,0,21.0,0,0,15.0,21.0,36.0,9,PuKa,ks
+MR-CUP 10,2016-12-15,female 63,Sillanpää Satu,63.0,37.0,0,0,45.0,0,0,37.0,45.0,82.0,14,PuKa,jv
+MR-CUP 10,2016-12-15,female 69,Ruotsalainen Salla,67.7,44.0,0,0,66.0,0,0,44.0,66.0,110.0,17,PuKa,ks
+MR-CUP 10,2016-12-15,male 56,Mikkola Eemeli,40.18,34.0,0,0,40.0,0,0,34.0,40.0,74.0,13,PuKa,ks
+MR-CUP 10,2016-12-15,male 56,Ojala Veikko,36.55,35.0,0,0,38.0,0,0,35.0,38.0,73.0,10,PuKa,ks
+MR-CUP 10,2016-12-15,male 56,Viitasaari Joona,30.6,21.0,0,0,27.0,0,0,21.0,27.0,48.0,12,PuKa,jv
+MR-CUP 10,2016-12-15,male 69,Törmä Heimo,68.64,54.0,0,0,70.0,0,0,54.0,70.0,124.0,66,PuKa,ks
+MR-CUP 10,2016-12-15,male 77,Malkavaara Heikki,70.5,44.0,0,0,60.0,0,0,44.0,60.0,104.0,71,PuKa,ks
+MR-CUP 10,2016-12-15,male 85,Leino Riku,84.95,95.0,0,0,117.0,0,0,95.0,117.0,212.0,29,PuKa,jv
+MR-CUP 10,2016-12-15,male 85,Koivisto Eero,82.05,90.0,0,0,109.0,0,0,90.0,109.0,199.0,23,PuKa,ks
+MR-CUP 10,2016-12-15,male 105,Lehtikangas Kimmo,96.2,130.0,0,0,170.0,0,0,130.0,170.0,300.0,24,PuKa,ks
+MR-CUP 10,2016-12-15,male 105+,Janhunen Teemu,124.5,118.0,0,0,140.0,0,0,118.0,140.0,258.0,24,PuKa,ks

@@ -1,11 +1,18 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2024-05-15,male - Senior Menn,Bent André Midtbø,89,-108,-108,108,135,140,145,108,145,253
-AK Bjørgvin Seriestevne,2024-05-15,male - Veteran Menn over 45,Børge Aadland,109,100,-103,0,135,141,-146,100,141,241
-AK Bjørgvin Seriestevne,2024-05-15,male - Veteran Menn over 50,Endre Dolata Gundersen,96,80,90,-92,100,-105,107,90,107,197
-AK Bjørgvin Seriestevne,2024-05-15,female - Ungdom Kvinner,Heidi Nævdal,55,40,43,-45,50,52,-54,43,52,95
-AK Bjørgvin Seriestevne,2024-05-15,female - Ungdom Kvinner,Ingrid Skag Skjefstad,40,27,-30,-32,-38,38,-40,27,38,65
-AK Bjørgvin Seriestevne,2024-05-15,male - Ungdom Menn,Nikolai K. Aadland,96,100,-105,-105,130,135,-141,100,135,235
-AK Bjørgvin Seriestevne,2024-05-15,male - Veteran Menn over 35,Patricio Yanez,89,82,86,-90,105,110,-115,86,110,196
-AK Bjørgvin Seriestevne,2024-05-15,male - Veteran Menn over 60,Petter N. Sæterdal,102,70,75,-80,90,95,100,75,100,175
-AK Bjørgvin Seriestevne,2024-05-15,female - Senior Kvinner,Sarah Hovden Øvsthus,55,74,76,-77,91,94,-97,76,94,170
-AK Bjørgvin Seriestevne,2024-05-15,male - Senior Menn,Sindre K. Nesheim,109,120,125,-130,-157,157,-163,125,157,282
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2024-05-15,male - Senior Menn 89kg,Bent André Midtbø,0,-108,-108,108,135,140,145,108,145,253,0,Breimsbygda IL,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,male - Veteran Menn over 45 109kg,Børge Aadland,0,100,-103,0,135,141,-146,100,141,241,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,male - Veteran Menn over 50 96kg,Endre Dolata Gundersen,0,80,90,-92,100,-105,107,90,107,197,0,Bryggen AK,Veteran Menn over 50,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Ungdom Kvinner 55kg,Heidi Nævdal,0,40,43,-45,50,52,-54,43,52,95,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,27,-30,-32,-38,38,-40,27,38,65,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,male - Ungdom Menn 96kg,Nikolai K. Aadland,0,100,-105,-105,130,135,-141,100,135,235,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,male - Veteran Menn over 35 89kg,Patricio Yanez,0,82,86,-90,105,110,-115,86,110,196,0,AK Bjørgvin,Veteran Menn over 35,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,male - Veteran Menn over 60 102kg,Petter N. Sæterdal,0,70,75,-80,90,95,100,75,100,175,0,AK Bjørgvin,Veteran Menn over 60,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,74,76,-77,91,94,-97,76,94,170,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,male - Senior Menn 109kg,Sindre K. Nesheim,0,120,125,-130,-157,157,-163,125,157,282,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Senior Kvinner 71kg,Caroline Røsbø,0,63,-66,-66,82,86,88,63,88,151,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,-67,67,-69,80,-82,84,67,84,151,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Senior Kvinner 71kg,Iselin Hatlenes,0,-66,67,-70,81,-84,-86,67,81,148,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Junior Kvinner 76kg,Laila Therese K. Bjørnarheim,0,67,70,73,87,90,93,73,93,166,0,Breimsbygda IL,Junior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Veteran Kvinner over 60 76kg,Margit Skjervheim,0,45,47,49,55,-58,-58,49,55,104,0,AK Bjørgvin,Veteran Kvinner over 60,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Veteran Kvinner over 40 71kg,Marianne Erdal Holm,0,58,60,-63,-75,75,-80,60,75,135,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-15,female - Senior Kvinner 76kg,Tuva Loodtz,0,68,70,72,92,-95,96,72,96,168,0,AK Bjørgvin,Senior Kvinner,Bergenshallen

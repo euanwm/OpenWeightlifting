@@ -1,0 +1,14 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JVF UNGDOM,2001-11-17,male,Jesper Bojsen,85.0,107.5,0.0,0.0,132.5,0.0,0.0,107.5,132.5,240.0,17,VK 49
+JVF UNGDOM,2001-11-17,male,Rune Rasmussen,73.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,17,AK Frem
+JVF UNGDOM,2001-11-17,male,Lars Bojsen,62.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,14,VK 49
+JVF UNGDOM,2001-11-17,male,Jimmie Lund,77.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,15,AK Frem
+JVF UNGDOM,2001-11-17,male,Nicolai Grue Nymark,48.0,35.0,0.0,0.0,47.5,0.0,0.0,35.0,47.5,82.5,13,AK Jyden
+JVF UNGDOM,2001-11-17,male,Lasse Slaikjer,54.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,14,AK Jyden
+JVF UNGDOM,2001-11-17,male,Matthias Down,42.0,25.0,0.0,0.0,37.5,0.0,0.0,25.0,37.5,62.5,12,AK Jyden
+JVF UNGDOM,2001-11-17,male,Mike Lund Olesen,43.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,13,VK 49
+JVF UNGDOM,2001-11-17,male,Gunnar Jensen,61.0,27.5,0.0,0.0,45.0,0.0,0.0,27.5,45.0,72.5,13,VK 49
+JVF UNGDOM,2001-11-17,male,Lass Esbensen,61.0,27.5,0.0,0.0,37.5,0.0,0.0,27.5,37.5,65.0,12,AK Jyden
+JVF UNGDOM,2001-11-17,male,Mark Lund Olesen,31.0,15.0,0.0,0.0,15.0,0.0,0.0,15.0,15.0,30.0,10,VK 49
+JVF UNGDOM,2001-11-17,male,Marck Madsen,61.0,20.0,0.0,0.0,35.0,0.0,0.0,20.0,35.0,55.0,10,VK 49
+JVF UNGDOM,2001-11-17,male,Christoffer Bachmann,48.0,15.0,0.0,0.0,17.5,0.0,0.0,15.0,17.5,32.5,11,VK 49

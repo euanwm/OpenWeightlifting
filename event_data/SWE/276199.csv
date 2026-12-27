@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Västra Götalands TF,2019-05-25,male -55kg,Alex GISSLÉN,48.4,32.0,35.0,-38.0,41.0,44.0,-46.0,35.0,44.0,79.0,12,Falköpings AIK
+DM Västra Götalands TF,2019-05-25,male -61kg,Manh NGUYEN,60.3,60.0,65.0,-68.0,75.0,80.0,83.0,65.0,83.0,148.0,29,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -67kg,Jack MATTSON,65.5,58.0,63.0,68.0,80.0,83.0,88.0,68.0,88.0,156.0,26,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -73kg,Andreas HÄRSTRÖM,70.5,82.0,-85.0,-85.0,105.0,110.0,-0.0,82.0,110.0,192.0,27,Falköpings AIK
+DM Västra Götalands TF,2019-05-25,male -81kg,Felix HENRIKSSON,80.5,100.0,105.0,108.0,128.0,132.0,135.0,108.0,135.0,243.0,23,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -81kg,Robin ÅKESÄTER,80.6,95.0,100.0,-103.0,130.0,138.0,-144.0,100.0,138.0,238.0,26,TLK Lidköping
+DM Västra Götalands TF,2019-05-25,male -81kg,Fredrik HOLMGREN,79.0,102.0,106.0,-108.0,124.0,130.0,-134.0,106.0,130.0,236.0,28,Skara AK
+DM Västra Götalands TF,2019-05-25,male -81kg,Torbjörn GUSTAFSSON,79.6,90.0,98.0,-100.0,115.0,122.0,-125.0,98.0,122.0,220.0,49,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -81kg,Ha TRAN,80.1,86.0,91.0,95.0,-110.0,110.0,-116.0,95.0,110.0,205.0,30,Borås AK
+DM Västra Götalands TF,2019-05-25,male -81kg,Andreas LINDHOLM,73.4,-80.0,-80.0,-80.0,90.0,95.0,-100.0,0.0,95.0,0.0,22,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -89kg,Charlie KARLSSON,87.5,107.0,112.0,114.0,135.0,141.0,-145.0,114.0,141.0,255.0,26,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -89kg,Alexander TALJEGÅRD,88.5,-110.0,110.0,-113.0,138.0,-145.0,-145.0,110.0,138.0,248.0,31,Fysiken AK
+DM Västra Götalands TF,2019-05-25,male -89kg,Robert KRONBERG,87.7,-105.0,105.0,108.0,132.0,135.0,-138.0,108.0,135.0,243.0,42,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -89kg,Ted OLSSON GUNHAMN,86.8,-105.0,-110.0,-110.0,-135.0,-141.0,141.0,0.0,141.0,0.0,25,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -96kg,Ivar OLSSON,90.2,115.0,125.0,133.0,145.0,155.0,-163.0,133.0,155.0,288.0,25,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -96kg,Mikael LENNEFORS,91.9,95.0,100.0,-105.0,115.0,120.0,-125.0,100.0,120.0,220.0,24,Fysiken AK
+DM Västra Götalands TF,2019-05-25,male -96kg,Anders HÄGERSTRÖM,95.1,-96.0,96.0,-104.0,110.0,-120.0,-125.0,96.0,110.0,206.0,35,Borås AK
+DM Västra Götalands TF,2019-05-25,male -96kg,Pelle ANDERSSON,94.3,77.0,83.0,-86.0,110.0,115.0,-120.0,83.0,115.0,198.0,19,Skara AK
+DM Västra Götalands TF,2019-05-25,male -109kg,Richard ÅKESÄTER,108.1,130.0,-140.0,-140.0,160.0,-170.0,-170.0,130.0,160.0,290.0,29,TLK Lidköping
+DM Västra Götalands TF,2019-05-25,male -109kg,Mathias BERGMAN,108.1,125.0,-130.0,-130.0,145.0,150.0,-0.0,125.0,150.0,275.0,30,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,male -109kg,Tomas PETTERSSON,108.7,56.0,60.0,63.0,70.0,75.0,80.0,63.0,80.0,143.0,60,Borås AK
+DM Västra Götalands TF,2019-05-25,male +109kg,Kjell LINDHOLM,114.6,60.0,65.0,70.0,90.0,95.0,-100.0,70.0,95.0,165.0,57,Skara AK
+DM Västra Götalands TF,2019-05-25,female -45kg,Nasrin MOSAWI,44.6,38.0,41.0,-43.0,53.0,-56.0,-56.0,41.0,53.0,94.0,29,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,female -55kg,Emelie SENGENBJERG,54.3,-55.0,55.0,-58.0,63.0,70.0,-0.0,55.0,70.0,125.0,28,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,female -55kg,Fanny KÖHLER,49.3,34.0,37.0,-40.0,44.0,-47.0,47.0,37.0,47.0,84.0,13,Falköpings AIK
+DM Västra Götalands TF,2019-05-25,female -59kg,Nerma SARKIS KRIKOR,57.7,60.0,-65.0,-68.0,69.0,75.0,-80.0,60.0,75.0,135.0,23,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,female -59kg,Lisa JOHNSSON,58.7,45.0,48.0,-50.0,60.0,65.0,-68.0,48.0,65.0,113.0,32,Fysiken AK
+DM Västra Götalands TF,2019-05-25,female -64kg,Linnea DAHLIN,63.9,63.0,-67.0,-69.0,-80.0,80.0,-84.0,63.0,80.0,143.0,29,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,female -64kg,Erika NILSSON,62.5,45.0,50.0,-56.0,65.0,70.0,75.0,50.0,75.0,125.0,26,421 Crossfit AK
+DM Västra Götalands TF,2019-05-25,female -71kg,Cecilia ISAKSSON,70.2,70.0,73.0,-75.0,82.0,-87.0,-87.0,73.0,82.0,155.0,33,Fysiken AK
+DM Västra Götalands TF,2019-05-25,female -71kg,Magdalena BORG-JENSEN,69.9,-64.0,64.0,68.0,86.0,-92.0,-92.0,68.0,86.0,154.0,28,421 Crossfit AK
+DM Västra Götalands TF,2019-05-25,female -71kg,Lotta CORNELIUSSON,70.5,60.0,65.0,-67.0,76.0,80.0,-83.0,65.0,80.0,145.0,28,Fysiken AK
+DM Västra Götalands TF,2019-05-25,female -71kg,Sara BOLIN,69.8,45.0,-50.0,50.0,65.0,70.0,-73.0,50.0,70.0,120.0,27,421 Crossfit AK
+DM Västra Götalands TF,2019-05-25,female -76kg,Mimi PELLING,74.5,-72.0,72.0,76.0,90.0,95.0,-100.0,76.0,95.0,171.0,26,Mossebergs AK
+DM Västra Götalands TF,2019-05-25,female -76kg,Zara HEDLUND,72.9,55.0,-60.0,62.0,70.0,75.0,-78.0,62.0,75.0,137.0,29,Fysiken AK
+DM Västra Götalands TF,2019-05-25,female -76kg,Sara WAHMAN (DAHLIN),72.6,42.0,46.0,50.0,53.0,57.0,60.0,50.0,60.0,110.0,30,Falköpings AIK
+DM Västra Götalands TF,2019-05-25,female -87kg,Therese MELLBY,86.8,58.0,62.0,66.0,75.0,80.0,-84.0,66.0,80.0,146.0,31,Fysiken AK
+DM Västra Götalands TF,2019-05-25,female +87kg,Elin BENDEFORS,87.5,61.0,-63.0,63.0,81.0,-85.0,-0.0,63.0,81.0,144.0,24,Falköpings AIK

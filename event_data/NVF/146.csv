@@ -1,5 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tromsø AK Seriestevne,2023-03-19,female - Senior Kvinner,Linda Johansen,87,50,53,-55,60,62,-64,53,62,115
-Tromsø AK Seriestevne,2023-03-19,female - Veteran Kvinner over 50,Eva Bjørkeng,59,43,46,-48,52,55,57,46,57,103
-Tromsø AK Seriestevne,2023-03-19,female - Veteran Kvinner over 45,Ingvild Bratterud,87,52,54,56,67,70,72,56,72,128
-Tromsø AK Seriestevne,2023-03-19,female - Veteran Kvinner over 45,Maria Israelsson,87,44,-47,-49,53,-56,-57,44,53,97
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tromsø AK Seriestevne,2023-03-19,female - Senior Kvinner 87kg,Linda Johansen,0,50,53,-55,60,62,-64,53,62,115,0,Tromsø AK,Senior Kvinner,"Alfheim, klubblokalet"
+Tromsø AK Seriestevne,2023-03-19,female - Veteran Kvinner over 50 59kg,Eva Bjørkeng,0,43,46,-48,52,55,57,46,57,103,0,Tromsø AK,Veteran Kvinner over 50,"Alfheim, klubblokalet"
+Tromsø AK Seriestevne,2023-03-19,female - Veteran Kvinner over 45 87kg,Ingvild Bratterud,0,52,54,56,67,70,72,56,72,128,0,Tromsø AK,Veteran Kvinner over 45,"Alfheim, klubblokalet"
+Tromsø AK Seriestevne,2023-03-19,female - Veteran Kvinner over 45 87kg,Maria Israelsson,0,44,-47,-49,53,-56,-57,44,53,97,0,Tromsø AK,Veteran Kvinner over 45,"Alfheim, klubblokalet"
+Tromsø AK Seriestevne,2023-03-19,female - Senior Kvinner 71kg,Marie Huchler,0,32,35,38,45,48,51,38,51,89,0,Tromsø AK,Senior Kvinner,"Alfheim, klubblokalet"
+Tromsø AK Seriestevne,2023-03-19,female - Senior Kvinner 87kg,Renate Skagseth,0,33,37,41,45,50,53,41,53,94,0,Tromsø AK,Senior Kvinner,"Alfheim, klubblokalet"
+Tromsø AK Seriestevne,2023-03-19,male - Senior Menn 89kg,Thomas Nilsen,0,45,48,50,53,58,63,50,63,113,0,Tromsø AK,Senior Menn,"Alfheim, klubblokalet"
+Tromsø AK Seriestevne,2023-03-19,female - Veteran Kvinner over 40 87kg,Vibeke Aune,0,30,-34,34,50,54,58,34,58,92,0,Tromsø AK,Veteran Kvinner over 40,"Alfheim, klubblokalet"

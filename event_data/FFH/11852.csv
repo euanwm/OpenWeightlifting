@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AURA - Challenge Avenir - Romans sur isere - Drome Ardèche Isère Jeunes Masculin,2025-11-01,U15 Men >88,VARDANYAN Vardges,121.5,72.0,75.0,78.0,90.0,-95.0,95.0,78.0,95.0,173.0
-AURA - Challenge Avenir - Romans sur isere - Drome Ardèche Isère Jeunes Masculin,2025-11-01,U17 Men 71,LAMBERT Matheo,65.6,35.0,37.0,40.0,44.0,47.0,-52.0,40.0,47.0,87.0
-AURA - Challenge Avenir - Romans sur isere - Drome Ardèche Isère Jeunes Masculin,2025-11-01,U17 Men 88,PAPA Maximilien,87.0,75.0,80.0,-82.0,90.0,-95.0,95.0,80.0,95.0,175.0
-AURA - Challenge Avenir - Romans sur isere - Drome Ardèche Isère Jeunes Masculin,2025-11-01,U17 Men >94,EYSSAVEL Jerome,124.55,82.0,-87.0,-90.0,90.0,97.0,100.0,82.0,100.0,182.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,nation,region,level
+AURA - Challenge Avenir - Romans sur isere - Drome Ardèche Isère Jeunes Masculin,2025-11-01,U15 Men >88,VARDANYAN Vardges,121.5,72.0,75.0,78.0,90.0,-95.0,95.0,78.0,95.0,173.0,13,VALENCE HALTEROPHILIE,AM,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - Romans sur isere - Drome Ardèche Isère Jeunes Masculin,2025-11-01,U17 Men 71,LAMBERT Matheo,65.6,35.0,37.0,40.0,44.0,47.0,-52.0,40.0,47.0,87.0,15,HC PIERRELATTE,FR,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - Romans sur isere - Drome Ardèche Isère Jeunes Masculin,2025-11-01,U17 Men 88,PAPA Maximilien,87.0,75.0,80.0,-82.0,90.0,-95.0,95.0,80.0,95.0,175.0,15,HALTEROPHILIE ROMANAIS PEAGEOIS,FR,AUVERGNE-RHONE-ALPES,NAT
+AURA - Challenge Avenir - Romans sur isere - Drome Ardèche Isère Jeunes Masculin,2025-11-01,U17 Men >94,EYSSAVEL Jerome,124.55,82.0,-87.0,-90.0,90.0,97.0,100.0,82.0,100.0,182.0,16,HALTEROPHILIE ROMANAIS PEAGEOIS,FR,AUVERGNE-RHONE-ALPES,NAT

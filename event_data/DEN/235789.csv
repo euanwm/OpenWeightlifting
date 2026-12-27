@@ -1,0 +1,53 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Begynder 2011,2011-04-02,male -56kg,Daniel Haugstrup,55.3,-36.0,-36.0,36.0,-43.0,43.0,45.0,36.0,45.0,81.0,16,Freja VF
+DM Begynder 2011,2011-04-02,male -56kg,Morten Mattias Mikkelsen,44.3,25.0,28.0,30.0,35.0,37.0,39.0,30.0,39.0,69.0,11,AK Atlas
+DM Begynder 2011,2011-04-02,male -56kg,Jeff Clausen,54.4,24.0,26.0,27.0,35.0,38.0,40.0,27.0,40.0,67.0,11,Ålholm IF
+DM Begynder 2011,2011-04-02,male -56kg,Mikkel Hallund Christensen,45.0,25.0,27.0,-29.0,36.0,-39.0,39.0,27.0,39.0,66.0,10,AK Jyden
+DM Begynder 2011,2011-04-02,male -56kg,Samuel Gyldenris,35.5,22.0,24.0,-26.0,26.0,28.0,33.0,24.0,33.0,57.0,10,AK Atlas
+DM Begynder 2011,2011-04-02,male -56kg,William Pedersen,36.0,20.0,23.0,25.0,29.0,32.0,-33.0,25.0,32.0,57.0,10,Forum
+DM Begynder 2011,2011-04-02,male -56kg,Casper Dokkedal,34.9,20.0,23.0,25.0,25.0,28.0,31.0,25.0,31.0,56.0,12,VK 49
+DM Begynder 2011,2011-04-02,male -56kg,Job Elsafty,53.6,18.0,20.0,-24.0,25.0,28.0,31.0,20.0,31.0,51.0,10,AK Atlas
+DM Begynder 2011,2011-04-02,male -56kg,Lars Andersen,41.3,14.0,-16.0,16.0,18.0,21.0,23.0,16.0,23.0,39.0,10,VK 49
+DM Begynder 2011,2011-04-02,male -56kg,Daniel Jørgensen,43.9,15.0,-17.0,17.0,20.0,-22.0,22.0,17.0,22.0,39.0,12,VK Kono
+DM Begynder 2011,2011-04-02,male -62kg,Rasmus Nissen,60.6,50.0,55.0,-60.0,80.0,85.0,-86.0,55.0,85.0,140.0,21,AK Jyden
+DM Begynder 2011,2011-04-02,male -62kg,Mikkel Kristensen,61.2,40.0,43.0,45.0,50.0,54.0,-58.0,45.0,54.0,99.0,13,AK Heros
+DM Begynder 2011,2011-04-02,male -62kg,Magnus Pedersen,57.1,-20.0,-20.0,20.0,27.0,30.0,33.0,20.0,33.0,53.0,11,AK Jyden
+DM Begynder 2011,2011-04-02,male -69kg,David Havmand,69.0,67.0,71.0,-74.0,-93.0,93.0,97.0,71.0,97.0,168.0,27,AK Gotha
+DM Begynder 2011,2011-04-02,male -69kg,Edis Adilovic,69.0,40.0,43.0,44.0,50.0,55.0,58.0,44.0,58.0,102.0,19,AK Atlas
+DM Begynder 2011,2011-04-02,male -69kg,Rasmus Koch Sørensen,69.0,40.0,-43.0,43.0,40.0,-0.0,-0.0,43.0,40.0,83.0,16,Freja VF
+DM Begynder 2011,2011-04-02,male -69kg,Mathias S. Mortensen,62.9,29.0,32.0,33.0,45.0,47.0,-50.0,33.0,47.0,80.0,15,Freja VF
+DM Begynder 2011,2011-04-02,male -69kg,Thor Jensen,63.2,24.0,27.0,28.0,35.0,38.0,40.0,28.0,40.0,68.0,11,AK Jyden
+DM Begynder 2011,2011-04-02,male -77kg,Christian Hegaard Liborius,73.1,60.0,-65.0,65.0,83.0,85.0,90.0,65.0,90.0,155.0,18,Svendborg Atlet Club
+DM Begynder 2011,2011-04-02,male -77kg,Rune Eisig,74.2,58.0,63.0,65.0,77.0,-81.0,81.0,65.0,81.0,146.0,14,AK Viking
+DM Begynder 2011,2011-04-02,male -77kg,Ditlev Terkildsen,69.8,45.0,48.0,50.0,60.0,65.0,67.0,50.0,67.0,117.0,17,Freja VF
+DM Begynder 2011,2011-04-02,male -77kg,Anders Halager,69.3,40.0,45.0,47.0,-63.0,63.0,-70.0,47.0,63.0,110.0,23,Århus Atlet Klub
+DM Begynder 2011,2011-04-02,male -85kg,Brian Møller Larsen,80.0,95.0,-102.0,102.0,-115.0,115.0,-125.0,102.0,115.0,217.0,23,Svendborg Atlet Club
+DM Begynder 2011,2011-04-02,male -85kg,Simon Strøyer,84.1,65.0,70.0,75.0,90.0,95.0,100.0,75.0,100.0,175.0,23,IK 99
+DM Begynder 2011,2011-04-02,male -85kg,Jens Phannoi Hansen,79.9,55.0,-60.0,-60.0,77.0,79.0,82.0,55.0,82.0,137.0,17,Freja VF
+DM Begynder 2011,2011-04-02,male -85kg,Jonas Smidt,78.6,55.0,-59.0,59.0,62.0,66.0,70.0,59.0,70.0,129.0,17,Ringsted IF
+DM Begynder 2011,2011-04-02,male -85kg,Kalle Ploug-Jørgensen,81.3,45.0,-48.0,-48.0,55.0,59.0,-65.0,45.0,59.0,104.0,16,Freja VF
+DM Begynder 2011,2011-04-02,male -85kg,Nicolaj Kruse,78.3,35.0,37.0,38.0,50.0,53.0,56.0,38.0,56.0,94.0,15,Freja VF
+DM Begynder 2011,2011-04-02,male -94           kg,Per Trads Ørskov,94.0,85.0,90.0,-95.0,110.0,115.0,120.0,90.0,120.0,210.0,30,Svendborg Atlet Club
+DM Begynder 2011,2011-04-02,male -94           kg,Nikolaj Lindbjerg,91.7,72.0,-79.0,79.0,102.0,109.0,114.0,79.0,114.0,193.0,19,AK Heros
+DM Begynder 2011,2011-04-02,male -105          kg,Kenny Cenholt,100.2,70.0,75.0,80.0,-100.0,100.0,110.0,80.0,110.0,190.0,27,Århus Atlet Klub
+DM Begynder 2011,2011-04-02,male -105          kg,Mikkel Højlund,101.5,63.0,-66.0,66.0,87.0,92.0,97.0,66.0,97.0,163.0,26,AK Gotha
+DM Begynder 2011,2011-04-02,male -105          kg,Bjørn Andersen,98.9,55.0,61.0,-66.0,75.0,81.0,85.0,61.0,85.0,146.0,23,VK 49
+DM Begynder 2011,2011-04-02,male +105kg,Jan Mikkelsen,105.4,55.0,60.0,66.0,77.0,85.0,90.0,66.0,90.0,156.0,42,AK Atlas
+DM Begynder 2011,2011-04-02,male +105kg,Morten John Mikkelsen,119.8,55.0,60.0,-65.0,65.0,70.0,75.0,60.0,75.0,135.0,18,AK Atlas
+DM Begynder 2011,2011-04-02,male +105kg,Jens Nielsen,118.6,40.0,45.0,-50.0,45.0,55.0,60.0,45.0,60.0,105.0,47,AK Atlas
+DM Begynder 2011,2011-04-02,female -48kg,Victoria Obel Rosendahl,43.0,21.0,23.0,25.0,30.0,33.0,35.0,25.0,35.0,60.0,14,AK Viking
+DM Begynder 2011,2011-04-02,female -48kg,Sasha Suckow-Breum,33.1,18.0,20.0,23.0,24.0,26.0,28.0,23.0,28.0,51.0,10,AK Atlas
+DM Begynder 2011,2011-04-02,female -48kg,Asta Hendriksen,31.7,18.0,20.0,-22.0,23.0,25.0,-30.0,20.0,25.0,45.0,10,AK Atlas
+DM Begynder 2011,2011-04-02,female -48kg,Freja Obel Rosendahl,36.9,17.0,19.0,-21.0,22.0,23.0,26.0,19.0,26.0,45.0,11,AK Viking
+DM Begynder 2011,2011-04-02,female -48kg,Frederikke Jønsson,45.9,15.0,16.0,18.0,21.0,23.0,25.0,18.0,25.0,43.0,14,Ringsted IF
+DM Begynder 2011,2011-04-02,female -48kg,Melanie Arp,41.6,14.0,15.0,16.0,19.0,21.0,23.0,16.0,23.0,39.0,10,AK Viking
+DM Begynder 2011,2011-04-02,female -48kg,Katja Petersen,33.4,14.0,16.0,17.0,19.0,21.0,-23.0,17.0,21.0,38.0,11,AK Viking
+DM Begynder 2011,2011-04-02,female -48kg,Viktoria Schrøder,33.4,14.0,15.0,16.0,16.0,18.0,20.0,16.0,20.0,36.0,10,AK Viking
+DM Begynder 2011,2011-04-02,female -58           kg,Helene Vedel,56.0,27.0,30.0,31.0,35.0,37.0,39.0,31.0,39.0,70.0,16,Freja VF
+DM Begynder 2011,2011-04-02,female -58           kg,Aksu Tükengün,57.6,24.0,26.0,28.0,34.0,36.0,38.0,28.0,38.0,66.0,15,Ringsted IF
+DM Begynder 2011,2011-04-02,female -58           kg,Maria Pihl,57.4,22.0,24.0,26.0,32.0,34.0,36.0,26.0,36.0,62.0,14,Ringsted IF
+DM Begynder 2011,2011-04-02,female -63           kg,Tina Hansen,61.8,17.0,19.0,20.0,22.0,24.0,26.0,20.0,26.0,46.0,12,AK Atlas
+DM Begynder 2011,2011-04-02,female -69           kg,Nina Rode Andersen,66.6,23.0,25.0,26.0,-35.0,35.0,-36.0,26.0,35.0,61.0,15,Freja VF
+DM Begynder 2011,2011-04-02,female -75           kg,Ditte Elisabeth Jacobsen,69.1,42.0,45.0,48.0,55.0,60.0,65.0,48.0,65.0,113.0,23,IK 99
+DM Begynder 2011,2011-04-02,female -75           kg,Sarah Troelsen Krarup,74.5,42.0,45.0,48.0,55.0,60.0,65.0,48.0,65.0,113.0,32,IK 99
+DM Begynder 2011,2011-04-02,female +75kg,Nadin Abou-harb,93.3,15.0,17.0,18.0,-21.0,21.0,22.0,18.0,22.0,40.0,14,Ringsted IF

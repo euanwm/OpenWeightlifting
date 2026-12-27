@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM hold 2026,2026-06-27,male,Gustav Wang,76.81,122.0,126.0,130.0,-153.0,153.0,156.0,130.0,156.0,286.0,23,Sportshøjskolen
+DM hold 2026,2026-06-27,male,Tim Kring,74.99,122.0,-126.0,128.0,145.0,150.0,-155.0,128.0,150.0,278.0,35,Alfa Omega
+DM hold 2026,2026-06-27,male,Marcus Kjærgaard Andersen,102.55,125.0,130.0,135.0,-158.0,158.0,165.0,135.0,165.0,300.0,21,IK 99
+DM hold 2026,2026-06-27,male,Jon Herskind,109.89,126.0,-131.0,132.0,165.0,175.0,-180.0,132.0,175.0,307.0,32,Århus Atlet Klub
+DM hold 2026,2026-06-27,male,Natthawut Buasai Mikkelsen,114.25,128.0,-133.0,135.0,165.0,-176.0,176.0,135.0,176.0,311.0,26,Bagsværd VK
+DM hold 2026,2026-06-27,male,William Hichmann Madsen,92.43,127.0,131.0,135.0,150.0,-158.0,-158.0,135.0,150.0,285.0,18,IK 99
+DM hold 2026,2026-06-27,male,Johannes Bjørn Schwerin,89.45,122.0,-126.0,126.0,144.0,148.0,152.0,126.0,152.0,278.0,20,IK 99
+DM hold 2026,2026-06-27,male,Thomas Vinther Nielsen,62.39,-98.0,-98.0,98.0,120.0,-125.0,125.0,98.0,125.0,223.0,21,Århus Atlet Klub
+DM hold 2026,2026-06-27,male,Anders Holm Meiltoft,91.59,120.0,123.0,126.0,140.0,145.0,150.0,126.0,150.0,276.0,34,Århus Atlet Klub
+DM hold 2026,2026-06-27,male,Marcus Bang,85.95,110.0,115.0,120.0,140.0,144.0,-148.0,120.0,144.0,264.0,25,Sportshøjskolen
+DM hold 2026,2026-06-27,male,Louis Strøier,85.91,-115.0,-115.0,115.0,140.0,-150.0,-150.0,115.0,140.0,255.0,31,Bagsværd VK
+DM hold 2026,2026-06-27,male,Jeppe Egholm,103.07,120.0,125.0,-130.0,-150.0,-150.0,150.0,125.0,150.0,275.0,22,Sportshøjskolen
+DM hold 2026,2026-06-27,male,Emil Thers Gøttsche,88.89,109.0,115.0,120.0,130.0,136.0,-140.0,120.0,136.0,256.0,16,Alfa Omega
+DM hold 2026,2026-06-27,male,Carl Kornum,98.67,115.0,121.0,-126.0,135.0,140.0,145.0,121.0,145.0,266.0,23,Bagsværd VK
+DM hold 2026,2026-06-27,male,Patrick Fonseca Ryom Gauguin,99.35,115.0,-120.0,-0.0,145.0,150.0,-157.0,115.0,150.0,265.0,26,VK Kono
+DM hold 2026,2026-06-27,male,Jacob Hansen,109.29,100.0,110.0,115.0,145.0,149.0,153.0,115.0,153.0,268.0,30,Sportshøjskolen
+DM hold 2026,2026-06-27,male,Eldon Achara,89.85,112.0,-116.0,-117.0,122.0,130.0,133.0,112.0,133.0,245.0,31,Alfa Omega
+DM hold 2026,2026-06-27,male,Gustav Jørgensen,94.73,-108.0,108.0,112.0,133.0,138.0,-144.0,112.0,138.0,250.0,28,Bagsværd VK
+DM hold 2026,2026-06-27,male,Ignacio Pregnan Johannesen,88.33,103.0,108.0,111.0,125.0,-130.0,130.0,111.0,130.0,241.0,32,IK 99
+DM hold 2026,2026-06-27,male,Mathias Constantin Lindhardt,97.63,-110.0,110.0,116.0,125.0,131.0,136.0,116.0,136.0,252.0,32,VK Kono
+DM hold 2026,2026-06-27,male,Sylvester Torp,102.91,-98.0,102.0,-110.0,134.0,143.0,-0.0,102.0,143.0,245.0,24,Alfa Omega
+DM hold 2026,2026-06-27,male,Mads Skytte Thomasen,97.71,-100.0,100.0,-111.0,125.0,-135.0,-135.0,100.0,125.0,225.0,32,VK Kono
+DM hold 2026,2026-06-27,male,Frederik Hartmann Madsen,87.69,-90.0,-90.0,-90.0,120.0,-125.0,-130.0,0.0,120.0,0.0,28,VK Kono
+DM hold 2026,2026-06-27,male,Andreas Panayotis,92.71,115.0,-120.0,-120.0,-148.0,-148.0,-148.0,115.0,0.0,0.0,26,Århus Atlet Klub
+DM hold 2026,2026-06-27,female,Line Ravn Gude,69.69,80.0,85.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,28,Århus Atlet Klub
+DM hold 2026,2026-06-27,female,Laura Vest Tolstrup,76.81,87.0,91.0,93.0,112.0,116.0,-122.0,93.0,116.0,209.0,28,Århus Atlet Klub
+DM hold 2026,2026-06-27,female,Caroline Gernsøe,75.71,85.0,90.0,-93.0,105.0,111.0,-114.0,90.0,111.0,201.0,27,Bagsværd VK
+DM hold 2026,2026-06-27,female,Helena Isabell Zoffmann Rønnebæk,61.31,76.0,79.0,-81.0,95.0,99.0,-101.0,79.0,99.0,178.0,29,IK 99
+DM hold 2026,2026-06-27,female,Aurelia Rebekka Pedersen,138.55,93.0,98.0,-103.0,120.0,126.0,130.0,98.0,130.0,228.0,22,AK Atlas
+DM hold 2026,2026-06-27,female,Emilia Wodzka,65.85,78.0,82.0,85.0,90.0,95.0,-100.0,85.0,95.0,180.0,31,Bagsværd VK
+DM hold 2026,2026-06-27,female,Astrid Tind Petersen,78.05,86.0,90.0,-93.0,-104.0,104.0,-110.0,90.0,104.0,194.0,31,IK 99
+DM hold 2026,2026-06-27,female,Amalie Løvind,60.51,-70.0,70.0,-74.0,90.0,95.0,100.0,70.0,100.0,170.0,32,IK 99
+DM hold 2026,2026-06-27,female,Sabrina Raahauge,72.59,82.0,-85.0,-85.0,100.0,-105.0,105.0,82.0,105.0,187.0,35,IK 99
+DM hold 2026,2026-06-27,female,Maibrit Reynheim Petersen,68.57,75.0,-80.0,81.0,95.0,100.0,-103.0,81.0,100.0,181.0,29,AK Atlas
+DM hold 2026,2026-06-27,female,Etna Jøker Dohn,58.51,65.0,69.0,71.0,85.0,90.0,94.0,71.0,94.0,165.0,25,Sportshøjskolen
+DM hold 2026,2026-06-27,female,Vibe Stendell Bøgedal,75.57,80.0,-84.0,85.0,97.0,101.0,-104.0,85.0,101.0,186.0,21,AK Atlas
+DM hold 2026,2026-06-27,female,Diana Brogaard,53.31,68.0,-71.0,-71.0,85.0,-90.0,-90.0,68.0,85.0,153.0,31,Sportshøjskolen
+DM hold 2026,2026-06-27,female,Karla Nygaard,75.47,80.0,85.0,-90.0,95.0,100.0,-105.0,85.0,100.0,185.0,21,Århus Atlet Klub
+DM hold 2026,2026-06-27,female,Freja Heuckendorff,59.99,-71.0,71.0,74.0,85.0,90.0,-94.0,74.0,90.0,164.0,24,Sportshøjskolen
+DM hold 2026,2026-06-27,female,Emma El-Hadad Jensen,68.67,-75.0,75.0,80.0,90.0,94.0,-97.0,80.0,94.0,174.0,23,Butchers lab
+DM hold 2026,2026-06-27,female,Signe Ravnholt Gram,60.95,65.0,70.0,-72.0,84.0,88.0,-90.0,70.0,88.0,158.0,25,Sportshøjskolen
+DM hold 2026,2026-06-27,female,Thorkatala Fridriksdottir,64.03,69.0,72.0,-74.0,90.0,-93.0,-93.0,72.0,90.0,162.0,21,Århus Atlet Klub
+DM hold 2026,2026-06-27,female,Sigga Bay-Valdan,67.23,67.0,70.0,-73.0,85.0,89.0,92.0,70.0,92.0,162.0,25,AK Atlas
+DM hold 2026,2026-06-27,female,Trisha Eliasson,63.07,60.0,64.0,68.0,78.0,84.0,-88.0,68.0,84.0,152.0,24,Bagsværd VK
+DM hold 2026,2026-06-27,female,Victoria Meulengracht,71.55,70.0,73.0,75.0,85.0,-89.0,-90.0,75.0,85.0,160.0,26,Butchers lab
+DM hold 2026,2026-06-27,female,Katrine Arendt Rasmussen,74.81,65.0,68.0,-71.0,86.0,89.0,-92.0,68.0,89.0,157.0,31,Butchers lab
+DM hold 2026,2026-06-27,female,Maya Bjørnvik,59.71,-55.0,55.0,59.0,75.0,-78.0,-80.0,59.0,75.0,134.0,23,Bagsværd VK
+DM hold 2026,2026-06-27,female,Rebekka Holmbom,74.59,62.0,-65.0,65.0,78.0,-81.0,-81.0,65.0,78.0,143.0,35,Butchers lab

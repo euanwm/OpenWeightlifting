@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -48,Steidl Anja,44.0,36.0,0,0,46.0,0,0,36.0,46.0,82.0,15,SC Harland,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -58,Zizlavsky Anna,57.0,68.0,0,0,82.0,0,0,68.0,82.0,150.0,24,FAC Gitti-City,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -58,Kamper Lena,57.9,61.0,0,0,76.0,0,0,61.0,76.0,137.0,19,FAC Gitti-City,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -58,Kasbarian Petra,56.8,40.0,0,0,48.0,0,0,40.0,48.0,88.0,31,FAC Gitti-City,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -63,Grabenschweiger Isabella,62.7,59.0,0,0,70.0,0,0,59.0,70.0,129.0,22,AKH Vösendorf,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -63,Rektenwald Viola,59.0,56.0,0,0,75.0,0,0,56.0,75.0,131.0,21,FAC Gitti-City,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -63,Gasiorova Hana,62.9,63.0,0,0,82.0,0,0,63.0,82.0,145.0,25,AKH Vösendorf,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -69,Bernhaupt Patricia,63.1,65.0,0,0,73.0,0,0,65.0,73.0,138.0,27,FAC Gitti-City,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,female -75,Koprivica Vanesa,71.7,57.0,0,0,65.0,0,0,57.0,65.0,122.0,22,FAC Gitti-City,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -62,Pinther Mario,59.9,72.0,0,0,80.0,0,0,72.0,80.0,152.0,31,AKH Vösendorf,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -69,Bohatschek Kurt,65.3,40.0,0,0,48.0,0,0,40.0,48.0,88.0,83,STK Breitenfurt,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -77,Pöttinger Mario,73.6,95.0,0,0,120.0,0,0,95.0,120.0,215.0,21,FAC Gitti-City,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -77,Najemnik Matthias,76.9,85.0,0,0,101.0,0,0,85.0,101.0,186.0,46,SVS OMV Schwechat,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -77,Fojtik Philip,76.4,71.0,0,0,83.0,0,0,71.0,83.0,154.0,26,FAC Gitti-City,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -62,Oberparleiter Nicolas,57.4,37.0,0,0,45.0,0,0,37.0,45.0,82.0,13,AKH Vösendorf,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -85,Figl Peter,80.2,85.0,0,0,107.0,0,0,85.0,107.0,192.0,34,SC Harland,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -85,Graf Franz,80.5,50.0,0,0,57.0,0,0,50.0,57.0,107.0,70,SVS OMV Schwechat,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -85,Legel Christoph,80.8,102.0,0,0,120.0,0,0,102.0,120.0,222.0,27,AKH Vösendorf,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -85,Legel Walter,83.5,70.0,0,0,95.0,0,0,70.0,95.0,165.0,55,AKH Vösendorf,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -85,Laaber Gerald,82.2,95.0,0,0,120.0,0,0,95.0,120.0,215.0,31,AKH Vösendorf,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -85,Schrall Tobias,82.2,49.0,0,0,58.0,0,0,49.0,58.0,107.0,15,SVS OMV Schwechat,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -94,Studeny Andreas,88.0,67.0,0,0,96.0,0,0,67.0,96.0,163.0,34,STK Breitenfurt,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -94,Bognar Johann,91.5,72.0,0,0,90.0,0,0,72.0,90.0,162.0,52,SVS OMV Schwechat,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -105,Secka Mario,102.0,130.0,0,0,150.0,0,0,130.0,150.0,280.0,20,AKH Vösendorf,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male -105,Dvorak Richard,101.7,90.0,0,0,103.0,0,0,90.0,103.0,193.0,43,STK Breitenfurt,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male +105,Burger Anton,124.8,57.0,0,0,76.0,0,0,57.0,76.0,133.0,59,STK Breitenfurt,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male +105,Abraham Martin,105.2,105.0,0,0,125.0,0,0,105.0,125.0,230.0,35,STK Breitenfurt,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male +105,Pfeifer Dieter,110.1,80.0,0,0,112.0,0,0,80.0,112.0,192.0,36,SC Harland,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male +105,Poucherk Maximilian,108.9,40.0,0,0,53.0,0,0,40.0,53.0,93.0,71,STK Breitenfurt,NÖ,no
+ASKÖ Landesmeisterschaften NÖ,2018-01-20,male +105,Lackner Hubert,105.8,80.0,0,0,105.0,0,0,80.0,105.0,185.0,57,SVS OMV Schwechat,NÖ,no

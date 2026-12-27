@@ -1,0 +1,35 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM VETERAN,1999-06-12,male,Peter K. Nielsen,100.0,125.5,0.0,0.0,152.5,0.0,0.0,125.5,152.5,278.0,38,Roskilde AK
+DM VETERAN,1999-06-12,male,Niels Jacobsen,82.0,110.0,0.0,0.0,140.0,0.0,0.0,110.0,140.0,250.0,39,AK Jyden
+DM VETERAN,1999-06-12,male,Peter Petersen,93.0,120.0,0.0,0.0,137.5,0.0,0.0,120.0,137.5,257.5,41,HG Vægtløftning/Styrkeløft
+DM VETERAN,1999-06-12,male,Peter Koch Pedersen,85.0,110.0,0.0,0.0,135.0,0.0,0.0,110.0,135.0,245.0,43,Bagsværd VK
+DM VETERAN,1999-06-12,male,Jan Jørgensen,84.0,95.0,0.0,0.0,135.0,0.0,0.0,95.0,135.0,230.0,38,AK Atlas
+DM VETERAN,1999-06-12,male,Preben Krebs,99.0,107.5,0.0,0.0,135.0,0.0,0.0,107.5,135.0,242.5,48,AK Jyden
+DM VETERAN,1999-06-12,male,Erling Johansen,78.0,95.0,0.0,0.0,107.5,0.0,0.0,95.0,107.5,202.5,54,Bagsværd VK
+DM VETERAN,1999-06-12,male,Steen Krogh Noisen,84.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,44,AK Jyden
+DM VETERAN,1999-06-12,male,Bo Dokkedal,69.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,49,VK 49
+DM VETERAN,1999-06-12,male,Arne Daugaard Nielsen,86.0,82.5,0.0,0.0,110.0,0.0,0.0,82.5,110.0,192.5,35,AK Thor
+DM VETERAN,1999-06-12,male,Peter M. Wahlstrøm,85.0,80.0,0.0,0.0,110.0,0.0,0.0,80.0,110.0,190.0,51,Bagsværd VK
+DM VETERAN,1999-06-12,male,Ole Carstensen,84.0,77.5,0.0,0.0,102.5,0.0,0.0,77.5,102.5,180.0,55,VK Esbern Snare
+DM VETERAN,1999-06-12,male,Bjarne B. Petersen,78.0,77.5,0.0,0.0,95.0,0.0,0.0,77.5,95.0,172.5,51,Roskilde AK
+DM VETERAN,1999-06-12,male,Kim Nielsen,62.0,62.5,0.0,0.0,85.0,0.0,0.0,62.5,85.0,147.5,41,AK Gotha
+DM VETERAN,1999-06-12,male,Preben Bejlegård Petersen,84.0,75.0,0.0,0.0,97.5,0.0,0.0,75.0,97.5,172.5,59,Ringsted IF
+DM VETERAN,1999-06-12,male,Jørgen Pedersen,84.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,37,IK 99
+DM VETERAN,1999-06-12,male,Eigil Storm Olsen,90.0,85.0,0.0,0.0,90.0,0.0,0.0,85.0,90.0,175.0,53,AK Atlas
+DM VETERAN,1999-06-12,male,Jørn Herløv Jensen,61.0,65.0,0.0,0.0,75.0,0.0,0.0,65.0,75.0,140.0,51,AK Dan
+DM VETERAN,1999-06-12,male,Bjarne Pedersen,77.0,70.0,0.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,46,IK 99
+DM VETERAN,1999-06-12,male,John L. Carlsson,104.0,77.5,0.0,0.0,105.0,0.0,0.0,77.5,105.0,182.5,57,Bagsværd VK
+DM VETERAN,1999-06-12,male,Erik Rene Olsen,82.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,35,AK Heros
+DM VETERAN,1999-06-12,male,Kaj Salling,87.0,77.5,0.0,0.0,90.0,0.0,0.0,77.5,90.0,167.5,56,VK Herkules
+DM VETERAN,1999-06-12,male,Tommy Hansen,67.0,60.0,0.0,0.0,85.0,0.0,0.0,60.0,85.0,145.0,38,VK Esbern Snare
+DM VETERAN,1999-06-12,male,Henry Myrvang,98.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,60,VK Herkules
+DM VETERAN,1999-06-12,male,Erling Hansen,76.0,70.0,0.0,0.0,85.0,0.0,0.0,70.0,85.0,155.0,60,VK Esbern Snare
+DM VETERAN,1999-06-12,male,Erling Bell Petersen,67.0,60.0,0.0,0.0,70.0,0.0,0.0,60.0,70.0,130.0,57,AK Atlas
+DM VETERAN,1999-06-12,male,Roy Kerol,69.0,60.0,0.0,0.0,65.0,0.0,0.0,60.0,65.0,125.0,68,AK Jyden
+DM VETERAN,1999-06-12,male,Flemming Sarup,79.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,65,AK Dan
+DM VETERAN,1999-06-12,male,Kurt Corfitsen,88.0,52.5,0.0,0.0,75.0,0.0,0.0,52.5,75.0,127.5,68,AK Gotha
+DM VETERAN,1999-06-12,male,Kurt Elfving,85.0,47.5,0.0,0.0,70.0,0.0,0.0,47.5,70.0,117.5,65,Ringsted IF
+DM VETERAN,1999-06-12,male,Preben Jacobsen,77.0,45.0,0.0,0.0,65.0,0.0,0.0,45.0,65.0,110.0,64,Bagsværd VK
+DM VETERAN,1999-06-12,male,Hugo Ernst,97.0,65.0,0.0,0.0,0.0,0.0,0.0,65.0,0.0,0.0,52,AK Heros
+DM VETERAN,1999-06-12,female,Marga Jørgensen,53.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,43,Ringsted IF
+DM VETERAN,1999-06-12,female,Lene Dorit Larsen,63.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,44,Ringsted IF

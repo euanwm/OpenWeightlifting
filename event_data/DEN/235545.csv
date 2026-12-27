@@ -1,0 +1,20 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+GOTHAS FØDSTÆVNE,2002-12-14,male,Peter Banke,91.0,130.0,0.0,0.0,173.0,0.0,0.0,130.0,173.0,303.0,33,VK 49
+GOTHAS FØDSTÆVNE,2002-12-14,male,Hans Jørgensen,85.0,125.0,0.0,0.0,157.5,0.0,0.0,125.0,157.5,282.5,42,Ålholm IF
+GOTHAS FØDSTÆVNE,2002-12-14,male,Henrik Nobel,105.0,135.0,0.0,0.0,165.0,0.0,0.0,135.0,165.0,300.0,29,AK Gotha
+GOTHAS FØDSTÆVNE,2002-12-14,male,Kim Lynge Pedersen,102.0,127.5,0.0,0.0,160.0,0.0,0.0,127.5,160.0,287.5,37,AK Jyden
+GOTHAS FØDSTÆVNE,2002-12-14,male,Søren Henriksen,84.0,120.5,0.0,0.0,145.0,0.0,0.0,120.5,145.0,265.5,19,AK Dan
+GOTHAS FØDSTÆVNE,2002-12-14,male,David Troelsen,81.0,100.0,0.0,0.0,120.0,0.0,0.0,100.0,120.0,220.0,25,AK Gotha
+GOTHAS FØDSTÆVNE,2002-12-14,male,Martin Faber,80.0,95.0,0.0,0.0,120.0,0.0,0.0,95.0,120.0,215.0,31,AK Jyden
+GOTHAS FØDSTÆVNE,2002-12-14,male,Casper Andersen,150.0,97.5,0.0,0.0,110.0,0.0,0.0,97.5,110.0,207.5,17,AK Atlas
+GOTHAS FØDSTÆVNE,2002-12-14,male,Mark Lessel Nielsen,56.0,57.5,0.0,0.0,75.0,0.0,0.0,57.5,75.0,132.5,14,IK 99
+GOTHAS FØDSTÆVNE,2002-12-14,male,Filip Johansen,90.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,23,AK Atlas
+GOTHAS FØDSTÆVNE,2002-12-14,male,Nicolai Jørgensen,49.0,42.5,0.0,0.0,62.5,0.0,0.0,42.5,62.5,105.0,14,AK Atlas
+GOTHAS FØDSTÆVNE,2002-12-14,male,Kevin Simonsen,82.0,65.0,0.0,0.0,77.5,0.0,0.0,65.0,77.5,142.5,14,AK Viking
+GOTHAS FØDSTÆVNE,2002-12-14,male,Joen Funder,44.0,37.5,0.0,0.0,52.5,0.0,0.0,37.5,52.5,90.0,14,Ålholm IF
+GOTHAS FØDSTÆVNE,2002-12-14,male,Jerry Andersen,53.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,15,AK Viking
+GOTHAS FØDSTÆVNE,2002-12-14,male,Kurt Corfitsen,88.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,72,AK Gotha
+GOTHAS FØDSTÆVNE,2002-12-14,male,Lasse Lessel Larsen,41.0,32.5,0.0,0.0,37.5,0.0,0.0,32.5,37.5,70.0,13,IK 99
+GOTHAS FØDSTÆVNE,2002-12-14,male,Antonio Olivera,62.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,15,IK 99
+GOTHAS FØDSTÆVNE,2002-12-14,female,Lisbeth Østergaard,56.0,77.5,0.0,0.0,92.5,0.0,0.0,77.5,92.5,170.0,29,AK Jyden
+GOTHAS FØDSTÆVNE,2002-12-14,female,Birgitte Bundgaard,60.0,47.5,0.0,0.0,65.0,0.0,0.0,47.5,65.0,112.5,36,VK Ares

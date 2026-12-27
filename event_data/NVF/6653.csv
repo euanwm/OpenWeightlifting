@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2025-09-29,female - Senior Kvinner,Fride Olsen Mork,86,65,-68,70,86,-90,-90,70,86,156
-Grenland AK Seriestevne,2025-09-29,male - Senior Menn,Steinar Fredriksen,94,85,91,95,112,120,-125,95,120,215
-Grenland AK Seriestevne,2025-09-29,male - Veteran Menn over 35,Robin Røed-Andresen,94,105,-110,110,140,-145,-145,110,140,250
-Grenland AK Seriestevne,2025-09-29,male - Veteran Menn over 60,Bjørnar Olsen,88,80,0,0,80,0,0,80,80,160
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2025-09-29,female - Senior Kvinner 86kg,Fride Olsen Mork,0,65,-68,70,86,-90,-90,70,86,156,0,Grenland AK,Senior Kvinner,Porsgrunn / Online
+Grenland AK Seriestevne,2025-09-29,male - Senior Menn 94kg,Steinar Fredriksen,0,85,91,95,112,120,-125,95,120,215,0,Grenland AK,Senior Menn,Porsgrunn / Online
+Grenland AK Seriestevne,2025-09-29,male - Veteran Menn over 35 94kg,Robin Røed-Andresen,0,105,-110,110,140,-145,-145,110,140,250,0,Grenland AK,Veteran Menn over 35,Porsgrunn / Online
+Grenland AK Seriestevne,2025-09-29,male - Veteran Menn over 60 88kg,Bjørnar Olsen,0,80,0,0,80,0,0,80,80,160,0,Grenland AK,Veteran Menn over 60,Porsgrunn / Online

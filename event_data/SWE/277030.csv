@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2024 Stockholm II,2024-09-08,male -73kg,Jesper ERIKSSON,69.02,83.0,90.0,93.0,106.0,-111.0,111.0,93.0,111.0,204.0,35,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,male -73kg,Martin SVENSSON,72.55,72.0,76.0,80.0,90.0,95.0,-100.0,80.0,95.0,175.0,31,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,male -81kg,Emil JOHANSSON,76.88,-105.0,105.0,110.0,130.0,135.0,140.0,110.0,140.0,250.0,29,Become an Athlete SS
+Serie 3 2024 Stockholm II,2024-09-08,male -81kg,Christoffer ÅKERSTRÖM,79.98,90.0,100.0,-105.0,115.0,125.0,-130.0,100.0,125.0,225.0,26,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,male -81kg,Olof SVENSSON,73.75,83.0,87.0,-91.0,108.0,113.0,-118.0,87.0,113.0,200.0,40,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,male -81kg,Mattias JACOBSSON,77.54,70.0,75.0,80.0,95.0,98.0,103.0,80.0,103.0,183.0,35,Lagrets Lyftare AK
+Serie 3 2024 Stockholm II,2024-09-08,male -81kg,Mats ROUPÉ,77.54,66.0,69.0,71.0,86.0,89.0,91.0,71.0,91.0,162.0,49,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,male -81kg,Gustav LARSSON,74.25,50.0,55.0,-61.0,75.0,78.0,-79.0,55.0,78.0,133.0,29,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,male -81kg,August JÖNSSON,78.25,48.0,51.0,55.0,67.0,70.0,75.0,55.0,75.0,130.0,28,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,male -89kg,Sipan LENNEVALD-CALLI,85.53,78.0,82.0,88.0,-103.0,103.0,-112.0,88.0,103.0,191.0,44,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,male -89kg,Daniel ENGMAN,85.19,67.0,-70.0,70.0,-90.0,90.0,-96.0,70.0,90.0,160.0,41,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,male -96kg,Simon JUSTESEN,94.67,105.0,-110.0,110.0,125.0,130.0,-135.0,110.0,130.0,240.0,33,Lagrets Lyftare AK
+Serie 3 2024 Stockholm II,2024-09-08,male -96kg,Samir UPPUGUNDURI,90.44,90.0,-95.0,95.0,100.0,107.0,114.0,95.0,114.0,209.0,31,Become an Athlete SS
+Serie 3 2024 Stockholm II,2024-09-08,male -96kg,Karl ASP,89.79,55.0,58.0,62.0,70.0,75.0,80.0,62.0,80.0,142.0,53,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,male -96kg,Fredrik HÖGLIN,93.85,40.0,43.0,46.0,55.0,60.0,65.0,46.0,65.0,111.0,40,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,male -109kg,Daniel NYMAN,107.53,65.0,70.0,75.0,85.0,93.0,100.0,75.0,100.0,175.0,29,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,female -55kg,Olivia BJURLING,54.25,64.0,69.0,-73.0,76.0,79.0,81.0,69.0,81.0,150.0,29,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,female -55kg,Hanna ÅLIN,54.85,53.0,56.0,-60.0,60.0,64.0,-67.0,56.0,64.0,120.0,31,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,female -59kg,Nicole HARTWIG,57.59,61.0,-63.0,-64.0,70.0,-72.0,73.0,61.0,73.0,134.0,31,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,female -59kg,Ankita KANJILAL,58.25,45.0,50.0,-53.0,63.0,67.0,-70.0,50.0,67.0,117.0,29,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,female -59kg,Elin JUNSJÖ BJÄRKSTEDT,56.67,46.0,-48.0,49.0,56.0,0.0,0.0,49.0,56.0,105.0,47,Lagrets Lyftare AK
+Serie 3 2024 Stockholm II,2024-09-08,female -64kg,Sara LUNDBERG,63.61,63.0,65.0,-69.0,78.0,80.0,-83.0,65.0,80.0,145.0,37,Lagrets Lyftare AK
+Serie 3 2024 Stockholm II,2024-09-08,female -64kg,Kitty THAI,62.15,58.0,61.0,-64.0,78.0,83.0,-87.0,61.0,83.0,144.0,25,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,female -64kg,Lina HAGMAN,60.43,50.0,-55.0,60.0,60.0,66.0,72.0,60.0,72.0,132.0,44,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,female -71kg,Caroline GRAVELEY,65.7,60.0,63.0,-66.0,75.0,80.0,-85.0,63.0,80.0,143.0,20,Become an Athlete SS
+Serie 3 2024 Stockholm II,2024-09-08,female -71kg,Elvira SÖDERBÄCK,69.47,58.0,60.0,-64.0,68.0,71.0,-75.0,60.0,71.0,131.0,31,Become an Athlete SS
+Serie 3 2024 Stockholm II,2024-09-08,female -71kg,Angelika PÄRLHAMN,65.33,57.0,60.0,-62.0,67.0,70.0,-72.0,60.0,70.0,130.0,29,Hägerstens TK
+Serie 3 2024 Stockholm II,2024-09-08,female -71kg,Sumeia ASSENAI,67.49,53.0,-55.0,55.0,65.0,68.0,-70.0,55.0,68.0,123.0,35,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,female -71kg,Mikaela URBOM,64.77,50.0,55.0,-59.0,63.0,66.0,68.0,55.0,68.0,123.0,31,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,female -71kg,Sara ELFSTRAND,67.45,50.0,53.0,-57.0,65.0,68.0,-70.0,53.0,68.0,121.0,33,Lagrets Lyftare AK
+Serie 3 2024 Stockholm II,2024-09-08,female -76kg,Mikaela PERSSON SILFVERBRAND,73.71,55.0,59.0,-65.0,80.0,85.0,89.0,59.0,89.0,148.0,32,Lagrets Lyftare AK
+Serie 3 2024 Stockholm II,2024-09-08,female -76kg,Lise PEDERSEN,71.03,45.0,50.0,54.0,60.0,0.0,0.0,54.0,60.0,114.0,44,Lagrets Lyftare AK
+Serie 3 2024 Stockholm II,2024-09-08,female -76kg,Anna ENGELBERT,73.67,35.0,38.0,40.0,45.0,48.0,51.0,40.0,51.0,91.0,41,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,female -76kg,Helena SÄLLSTRÖM,75.07,33.0,35.0,37.0,46.0,-49.0,-49.0,37.0,46.0,83.0,37,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,female -76kg,Greta MONTÉN,72.43,32.0,35.0,-39.0,-47.0,47.0,-50.0,35.0,47.0,82.0,30,Rosenlunds AF
+Serie 3 2024 Stockholm II,2024-09-08,female +87kg,Lovisa WICKHOLM,99.65,35.0,40.0,-46.0,40.0,48.0,50.0,40.0,50.0,90.0,28,Hägerstens TK

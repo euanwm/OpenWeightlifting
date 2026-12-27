@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-04-28,male - Veteran Menn over 35,John Anders Terland,999,95,100,108,120,125,-130,108,125,233
-Spydeberg Atletene Seriestevne,2024-04-28,male - Senior Menn,Mikael Kristiansen,102,75,-81,81,-105,105,111,81,111,192
-Spydeberg Atletene Seriestevne,2024-04-28,male - Senior Menn,Simen Nerkvern,81,45,55,0,75,85,95,55,95,150
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-04-28,male - Veteran Menn over 35 +109kg,John Anders Terland,0,95,100,108,120,125,-130,108,125,233,0,Lenja AK,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-04-28,male - Senior Menn 102kg,Mikael Kristiansen,0,75,-81,81,-105,105,111,81,111,192,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-04-28,male - Senior Menn 81kg,Simen Nerkvern,0,45,55,0,75,85,95,55,95,150,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

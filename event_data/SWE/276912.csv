@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Nyårstävling 2023 Vinslöv,2023-12-30,male -55kg,Ensio RAMQUIST,54.05,41.0,44.0,46.0,48.0,52.0,-55.0,46.0,52.0,98.0,12,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -55kg,Adam PERSSON,53.75,30.0,32.0,34.0,38.0,40.0,42.0,34.0,42.0,76.0,13,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -55kg,August ÅSTRÖM,40.29,21.0,-23.0,23.0,28.0,30.0,32.0,23.0,32.0,55.0,11,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -55kg,Vincent NORDKVIST,48.79,18.0,20.0,22.0,23.0,25.0,28.0,22.0,28.0,50.0,11,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -55kg,Charlie DAHLMAN,30.61,-16.0,18.0,-19.0,20.0,22.0,-24.0,18.0,22.0,40.0,11,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -55kg,Leo MOE,31.11,14.0,16.0,-18.0,18.0,20.0,22.0,16.0,22.0,38.0,11,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -55kg,Nils MUHR,26.89,13.0,16.0,-17.0,17.0,19.0,-20.0,16.0,19.0,35.0,9,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -81kg,Henrik ARVIDSSON,80.0,70.0,85.0,95.0,95.0,108.0,115.0,95.0,115.0,210.0,37,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -81kg,Max ADERSJÖ,76.8,75.0,80.0,-87.0,105.0,110.0,-114.0,80.0,110.0,190.0,21,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -81kg,Rolf SJÖLIN,73.6,20.0,22.0,0.0,22.0,25.0,0.0,22.0,25.0,47.0,85,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -89kg,Oliver PERSSON,82.25,105.0,-110.0,-115.0,125.0,130.0,-132.0,105.0,130.0,235.0,16,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -89kg,Benny PERSSON,88.85,90.0,95.0,-100.0,116.0,125.0,130.0,95.0,130.0,225.0,46,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -89kg,Martin LARSSON,81.4,66.0,71.0,76.0,90.0,96.0,101.0,76.0,101.0,177.0,35,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -102kg,Linus PERSSON,96.3,95.0,-102.0,-102.0,135.0,145.0,153.0,95.0,153.0,248.0,19,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -102kg,Victor GÖRANSSON MÖLLER,96.25,95.0,100.0,-104.0,128.0,-132.0,-132.0,100.0,128.0,228.0,19,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -109kg,Rickard PERSSON,104.2,85.0,90.0,-95.0,115.0,120.0,-125.0,90.0,120.0,210.0,52,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male -109kg,Rasmus JÖRGENSEN,105.5,65.0,70.0,75.0,105.0,110.0,-113.0,75.0,110.0,185.0,37,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,male +109kg,Eddie FOGELBERG,117.55,105.0,112.0,-120.0,145.0,-153.0,-153.0,112.0,145.0,257.0,17,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -45kg,Wilma ARVIDSSON,43.95,40.0,43.0,46.0,-50.0,50.0,56.0,46.0,56.0,102.0,12,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -45kg,Elise ÅSTRÖM,38.95,11.0,13.0,16.0,15.0,17.0,-20.0,16.0,17.0,33.0,8,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -45kg,Vera DAHLMAN,29.41,8.0,10.0,13.0,13.0,15.0,-18.0,13.0,15.0,28.0,8,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -49  kg,Julia GUSTAVSSON,48.03,34.0,-37.0,38.0,45.0,48.0,51.0,38.0,51.0,89.0,24,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -49  kg,Emmy RAMQUIST,48.39,17.0,-19.0,-19.0,20.0,23.0,26.0,17.0,26.0,43.0,10,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -59kg,Greta ANDERSSON,57.65,37.0,40.0,43.0,50.0,55.0,60.0,43.0,60.0,103.0,14,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -59kg,Miranda MALMBERG,57.75,36.0,38.0,41.0,45.0,48.0,-50.0,41.0,48.0,89.0,16,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -64kg,Lily AXELSSON,60.7,33.0,35.0,-38.0,40.0,43.0,46.0,35.0,46.0,81.0,14,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -71kg,Johanna HANSSON,66.05,62.0,66.0,-70.0,82.0,86.0,-90.0,66.0,86.0,152.0,33,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -71kg,Dajana BÖRJESSON,66.3,54.0,57.0,-60.0,67.0,72.0,-74.0,57.0,72.0,129.0,38,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -71kg,Sofie ERIKSSON,64.95,50.0,-54.0,55.0,63.0,67.0,72.0,55.0,72.0,127.0,19,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -76kg,Wenche MALMGREN,73.25,67.0,-75.0,75.0,87.0,-93.0,-95.0,75.0,87.0,162.0,32,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -76kg,Helene SVENSSON,75.8,60.0,63.0,66.0,73.0,76.0,80.0,66.0,80.0,146.0,30,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -76kg,Miranda BORG,72.3,53.0,55.0,-57.0,80.0,-85.0,85.0,55.0,85.0,140.0,21,Sörby BoIS
+Nyårstävling 2023 Vinslöv,2023-12-30,female -81kg,Siri FOGELBERG,80.25,65.0,69.0,-71.0,-81.0,-81.0,0.0,69.0,0.0,0.0,15,Sörby BoIS

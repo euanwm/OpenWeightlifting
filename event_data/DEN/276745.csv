@@ -1,0 +1,74 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B-DM 2023,2023-02-04,male -55kg,Aron Traber,53.3,35.0,40.0,-45.0,45.0,50.0,55.0,40.0,55.0,95.0,14,VK Esbern Snare
+B-DM 2023,2023-02-04,male -73kg,Lucas Versluis,71.7,-85.0,-85.0,85.0,100.0,108.0,-112.0,85.0,108.0,193.0,21,Sportshøjskolen
+B-DM 2023,2023-02-04,male -73kg,Mikkel Birkedal,72.5,80.0,85.0,-88.0,102.0,-109.0,-109.0,85.0,102.0,187.0,26,AK Atlas
+B-DM 2023,2023-02-04,male -73kg,Mike Lauesen,71.4,-48.0,48.0,-51.0,70.0,73.0,76.0,48.0,76.0,124.0,32,AK Atlas
+B-DM 2023,2023-02-04,male -73kg,Kristian Witthøft,71.4,35.0,40.0,42.0,45.0,-50.0,50.0,42.0,50.0,92.0,13,VK Esbern Snare
+B-DM 2023,2023-02-04,male -81kg,William Hichmann Madsen,80.0,97.0,-101.0,103.0,118.0,122.0,126.0,103.0,126.0,229.0,15,IK 99
+B-DM 2023,2023-02-04,male -81kg,Rasmus Thomassen,74.1,93.0,-97.0,-100.0,113.0,118.0,-122.0,93.0,118.0,211.0,23,Sportshøjskolen
+B-DM 2023,2023-02-04,male -81kg,Gergely Szabó,76.9,80.0,85.0,90.0,105.0,-110.0,110.0,90.0,110.0,200.0,27,AK Atlas
+B-DM 2023,2023-02-04,male -81kg,Frederik Hartmann Madsen,79.9,77.0,81.0,85.0,105.0,-110.0,-115.0,85.0,105.0,190.0,25,VK Kono
+B-DM 2023,2023-02-04,male -81kg,Nicky Højstrand Jensen,80.6,77.0,81.0,-85.0,100.0,-105.0,107.0,81.0,107.0,188.0,29,VK Kono
+B-DM 2023,2023-02-04,male -81kg,Christian Jørgensen,78.4,74.0,78.0,-81.0,92.0,96.0,100.0,78.0,100.0,178.0,20,Holstebro styrkesport
+B-DM 2023,2023-02-04,male -81kg,Benjamin Bach,79.4,70.0,-74.0,75.0,90.0,95.0,100.0,75.0,100.0,175.0,21,AK Jyden
+B-DM 2023,2023-02-04,male -81kg,Marcos Pombo,80.4,80.0,-84.0,-85.0,-90.0,90.0,-100.0,80.0,90.0,170.0,28,Onshore WL Club
+B-DM 2023,2023-02-04,male -81kg,Nicklas Berwald Christensen,79.4,70.0,74.0,-77.0,82.0,86.0,88.0,74.0,88.0,162.0,20,Århus Atlet Klub
+B-DM 2023,2023-02-04,male -81kg,Rasmus Hjøllund Davidsen,75.8,60.0,63.0,-66.0,75.0,79.0,-83.0,63.0,79.0,142.0,23,AK Jyden
+B-DM 2023,2023-02-04,male -81kg,Wilhelm Niels Juel Hansen,75.9,18.0,19.0,-21.0,22.0,26.0,28.0,19.0,28.0,47.0,13,Svendborg Atlet Club
+B-DM 2023,2023-02-04,male -89kg,Phillip Ferreira Baade-Pedersen,86.8,90.0,95.0,100.0,110.0,115.0,-120.0,100.0,115.0,215.0,20,Århus Atlet Klub
+B-DM 2023,2023-02-04,male -89kg,Jonas Smidt,86.1,-88.0,88.0,93.0,112.0,116.0,-122.0,93.0,116.0,209.0,28,Bagsværd VK
+B-DM 2023,2023-02-04,male -89kg,Jonas Munk Rasmussen,85.4,85.0,-90.0,-90.0,115.0,-120.0,-122.0,85.0,115.0,200.0,24,Ålholm IF
+B-DM 2023,2023-02-04,male -89kg,Anders Søby,88.4,67.0,71.0,-75.0,90.0,96.0,101.0,71.0,101.0,172.0,32,VK Kono
+B-DM 2023,2023-02-04,male -89kg,Kenneth Ladefoged,87.0,67.0,-70.0,71.0,85.0,90.0,-95.0,71.0,90.0,161.0,18,Holstebro styrkesport
+B-DM 2023,2023-02-04,male -89kg,Simo Juel Hansen,86.5,55.0,60.0,-65.0,70.0,75.0,-80.0,60.0,75.0,135.0,14,Svendborg Atlet Club
+B-DM 2023,2023-02-04,male -89kg,Jeppe Egholm,85.1,-83.0,-85.0,85.0,-108.0,-110.0,-110.0,85.0,0.0,0.0,19,AK Jyden
+B-DM 2023,2023-02-04,male -96kg,Benjamin Bennetzen,94.3,120.0,125.0,-128.0,140.0,145.0,150.0,125.0,150.0,275.0,22,AK Jyden
+B-DM 2023,2023-02-04,male -96kg,Sofus Bech,94.3,100.0,-105.0,106.0,130.0,136.0,-142.0,106.0,136.0,242.0,28,AK Atlas
+B-DM 2023,2023-02-04,male -96kg,Lars Aktor,95.5,-95.0,95.0,-100.0,120.0,126.0,-130.0,95.0,126.0,221.0,31,Alfa Omega
+B-DM 2023,2023-02-04,male -96kg,Lasse Holk Madsen,90.4,93.0,98.0,102.0,115.0,118.0,-121.0,102.0,118.0,220.0,21,Århus Atlet Klub
+B-DM 2023,2023-02-04,male -96kg,Kristian Stokholm,95.3,90.0,95.0,-100.0,110.0,-115.0,115.0,95.0,115.0,210.0,41,Ålholm IF
+B-DM 2023,2023-02-04,male -96kg,Mortan á Bøgarði,94.2,75.0,80.0,85.0,104.0,108.0,112.0,85.0,112.0,197.0,24,AK Atlas
+B-DM 2023,2023-02-04,male -96kg,Martin Trane,95.1,65.0,70.0,75.0,90.0,-95.0,95.0,75.0,95.0,170.0,29,AK Atlas
+B-DM 2023,2023-02-04,male -96kg,Victor Berg,92.7,63.0,-67.0,67.0,90.0,95.0,100.0,67.0,100.0,167.0,23,VK Heden
+B-DM 2023,2023-02-04,male -102kg,Mads Skytte Thomasen,96.6,95.0,-100.0,-105.0,120.0,125.0,-130.0,95.0,125.0,220.0,29,VK Kono
+B-DM 2023,2023-02-04,male -102kg,Mads William Rasmussen,101.1,85.0,91.0,-95.0,120.0,125.0,-130.0,91.0,125.0,216.0,29,Århus Atlet Klub
+B-DM 2023,2023-02-04,male -102kg,Andreas Giessing Nielsen,99.5,88.0,-92.0,93.0,115.0,-121.0,-121.0,93.0,115.0,208.0,21,Århus Atlet Klub
+B-DM 2023,2023-02-04,male -102kg,Mikkel Rosenløv Bondo,97.2,85.0,-90.0,-91.0,110.0,-115.0,-118.0,85.0,110.0,195.0,36,Bagsværd VK
+B-DM 2023,2023-02-04,male -102kg,Nikki Dommer,99.4,76.0,-80.0,80.0,98.0,-103.0,103.0,80.0,103.0,183.0,25,Bagsværd VK
+B-DM 2023,2023-02-04,male -102kg,Janick Navne,99.8,68.0,72.0,75.0,100.0,103.0,-106.0,75.0,103.0,178.0,48,Gladsaxe Crossfit
+B-DM 2023,2023-02-04,male -102kg,Thomas Herskind-Carlsen,100.9,73.0,-77.0,-77.0,90.0,95.0,-100.0,73.0,95.0,168.0,45,Ålholm IF
+B-DM 2023,2023-02-04,male -109kg,Jonas Kehler,103.8,105.0,110.0,120.0,130.0,135.0,141.0,120.0,141.0,261.0,29,Alfa Omega
+B-DM 2023,2023-02-04,male +109kg,Niklas Enevoldsen,109.9,100.0,105.0,-110.0,-130.0,130.0,-140.0,105.0,130.0,235.0,22,Svendborg Atlet Club
+B-DM 2023,2023-02-04,male +109kg,Nikolai Brinch Tritter,142.8,87.0,91.0,-98.0,108.0,113.0,117.0,91.0,117.0,208.0,17,AK Gotha
+B-DM 2023,2023-02-04,male +109kg,Nicklas Jensen Jakobsen,115.7,60.0,63.0,66.0,70.0,75.0,80.0,66.0,80.0,146.0,21,AK Atlas
+B-DM 2023,2023-02-04,female -49  kg,Dicte Aviaaja Bech,47.8,34.0,-36.0,36.0,44.0,46.0,48.0,36.0,48.0,84.0,13,IK 99
+B-DM 2023,2023-02-04,female -55kg,Hadia Soria,50.4,45.0,47.0,-49.0,53.0,55.0,-58.0,47.0,55.0,102.0,38,Bagsværd VK
+B-DM 2023,2023-02-04,female -59kg,Freja Heuckendorff,58.5,60.0,63.0,-65.0,75.0,79.0,82.0,63.0,82.0,145.0,21,Aalborg VLF
+B-DM 2023,2023-02-04,female -59kg,Thorkatala Fridriksdottir,58.4,54.0,57.0,60.0,72.0,76.0,-80.0,60.0,76.0,136.0,18,Holstebro styrkesport
+B-DM 2023,2023-02-04,female -59kg,Julie Skjellerup Jacobsen,57.1,-49.0,-49.0,49.0,-65.0,-65.0,65.0,49.0,65.0,114.0,20,VK Kono
+B-DM 2023,2023-02-04,female -59kg,Kamma Kock,57.9,33.0,36.0,38.0,45.0,48.0,50.0,38.0,50.0,88.0,47,AK Atlas
+B-DM 2023,2023-02-04,female -64kg,Asta Egilstoft Nielsen,59.4,49.0,52.0,54.0,64.0,67.0,70.0,54.0,70.0,124.0,19,AK Atlas
+B-DM 2023,2023-02-04,female -64kg,Signe Ravnholt Gram,61.9,48.0,51.0,53.0,64.0,67.0,70.0,53.0,70.0,123.0,21,Sportshøjskolen
+B-DM 2023,2023-02-04,female -64kg,Sofie-Marie Greve-Nielsen,63.1,46.0,49.0,-52.0,-65.0,65.0,67.0,49.0,67.0,116.0,23,Århus Atlet Klub
+B-DM 2023,2023-02-04,female -64kg,Simone Alexandra Jørholt,61.4,48.0,51.0,-54.0,64.0,-69.0,-69.0,51.0,64.0,115.0,32,Gladsaxe Crossfit
+B-DM 2023,2023-02-04,female -64kg,Cilie Andersen,60.5,45.0,48.0,-52.0,58.0,61.0,-64.0,48.0,61.0,109.0,29,Århus Atlet Klub
+B-DM 2023,2023-02-04,female -64kg,Signe Thomsen,60.6,46.0,49.0,-51.0,56.0,-59.0,59.0,49.0,59.0,108.0,24,AK Thor
+B-DM 2023,2023-02-04,female -64kg,Rikke Therese larsen,62.7,42.0,-44.0,45.0,55.0,-58.0,-58.0,45.0,55.0,100.0,53,AK Atlas
+B-DM 2023,2023-02-04,female -64kg,Gitte Jensen,62.0,31.0,-33.0,33.0,45.0,48.0,51.0,33.0,51.0,84.0,51,AK Atlas
+B-DM 2023,2023-02-04,female -71kg,Pernille Amalie Kristensen,70.9,68.0,-71.0,71.0,92.0,96.0,-100.0,71.0,96.0,167.0,27,AK Thor
+B-DM 2023,2023-02-04,female -71kg,Sandra Sørensen,66.2,-72.0,72.0,-75.0,82.0,86.0,90.0,72.0,90.0,162.0,21,AK Jyden
+B-DM 2023,2023-02-04,female -71kg,Anne Doile Jensen,69.9,63.0,67.0,-70.0,83.0,87.0,-90.0,67.0,87.0,154.0,29,VK Heden
+B-DM 2023,2023-02-04,female -71kg,Sara Kjær,67.0,42.0,45.0,-50.0,62.0,64.0,-66.0,45.0,64.0,109.0,24,Alfa Omega
+B-DM 2023,2023-02-04,female -71kg,Sabrina Winther Rasmussen,70.5,35.0,38.0,40.0,55.0,58.0,62.0,40.0,62.0,102.0,30,AK Atlas
+B-DM 2023,2023-02-04,female -76kg,Daniela Nicole Sørensen,71.8,62.0,65.0,-68.0,78.0,81.0,83.0,65.0,83.0,148.0,30,Alfa Omega
+B-DM 2023,2023-02-04,female -76kg,Ida Hother Le Fevre,71.9,53.0,56.0,59.0,73.0,76.0,78.0,59.0,78.0,137.0,18,Bagsværd VK
+B-DM 2023,2023-02-04,female -76kg,Julia Jacobsen,74.9,54.0,57.0,60.0,65.0,70.0,76.0,60.0,76.0,136.0,18,AK Atlas
+B-DM 2023,2023-02-04,female -76kg,Tilde Busk,73.7,62.0,65.0,-67.0,-68.0,68.0,70.0,65.0,70.0,135.0,25,Sportshøjskolen
+B-DM 2023,2023-02-04,female -76kg,Rebekka Holmbom,71.8,40.0,46.0,50.0,-51.0,51.0,55.0,50.0,55.0,105.0,32,AK Gotha
+B-DM 2023,2023-02-04,female -76kg,Trine Eline Lundgaard,71.7,-40.0,41.0,44.0,50.0,55.0,58.0,44.0,58.0,102.0,27,AK Atlas
+B-DM 2023,2023-02-04,female -81kg,Camilla Stefansen,79.1,70.0,73.0,-75.0,90.0,93.0,96.0,73.0,96.0,169.0,26,AK Atlas
+B-DM 2023,2023-02-04,female -81kg,Clara Jarl Emborg,79.4,64.0,67.0,70.0,75.0,80.0,82.0,70.0,82.0,152.0,26,IK 99
+B-DM 2023,2023-02-04,female -81kg,Laura Mortansdóttir Berjastein,76.1,35.0,38.0,41.0,50.0,53.0,56.0,41.0,56.0,97.0,24,AK Atlas
+B-DM 2023,2023-02-04,female -87kg,Pernille Gudmund,82.6,41.0,-44.0,44.0,61.0,64.0,67.0,44.0,67.0,111.0,50,Ålholm IF
+B-DM 2023,2023-02-04,female +87kg,Aurelia Rebekka Pedersen,98.9,50.0,54.0,-58.0,70.0,73.0,75.0,54.0,75.0,129.0,19,AK Atlas
+B-DM 2023,2023-02-04,female +87kg,Diana Sindal Pedersen,89.4,48.0,51.0,53.0,60.0,63.0,-66.0,53.0,63.0,116.0,28,Århus Atlet Klub

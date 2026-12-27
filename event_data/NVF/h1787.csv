@@ -1,0 +1,23 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,female - Ungdom Kvinner 58kg,Sunniva Bruland,0,43.0,0,0,57.0,0,0,43.0,57.0,100.0,0,Tambarskjelvar IL,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,female - Ungdom Kvinner 69kg,Margrete Jonstad,0,48.0,0,0,65.0,0,0,48.0,65.0,113.0,0,Tambarskjelvar IL,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,female - Junior Kvinner 69kg,Marte Rygg Årdal,0,55.0,0,0,65.0,0,0,55.0,65.0,120.0,0,Tambarskjelvar IL,Junior Kvinner,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,female - Junior Kvinner 69kg,Marit Årdalsbakke,0,48.0,0,0,60.0,0,0,48.0,60.0,108.0,0,Tambarskjelvar IL,Junior Kvinner,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,female - Senior Kvinner 69kg,Marianne Hasfjord,0,50.0,0,0,64.0,0,0,50.0,64.0,114.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,female - Senior Kvinner 69kg,Anja-Evelin Jordalen,0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 50kg,Preben Flygansvær,0,18.0,0,0,25.0,0,0,18.0,25.0,43.0,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 50kg,Martin Anfinsen,0,0,0,0,0,0,0,0.0,0.0,0.0,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 50kg,Gardar Stikholmen,0,0,0,0,0,0,0,0.0,0.0,0.0,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 56kg,Andreas Lossius Ask,0,34.0,0,0,48.0,0,0,34.0,48.0,82.0,0,Flaktveit IK,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 62kg,Markus Sandvik,0,29.0,0,0,39.0,0,0,29.0,39.0,68.0,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 62kg,Joakim Snildal,0,28.0,0,0,39.0,0,0,28.0,39.0,67.0,0,Tambarskjelvar IL,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 62kg,Mathias Aase,0,21.0,0,0,25.0,0,0,21.0,25.0,46.0,0,Tambarskjelvar IL,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 69kg,Bjarne Bergheim,0,30.0,0,0,44.0,0,0,30.0,44.0,74.0,0,Breimsbygda IL,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 69kg,Henrik Madsen,0,49.0,0,0,66.0,0,0,49.0,66.0,115.0,0,Flaktveit IK,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 69kg,Joachim Heier,0,25.0,0,0,36.0,0,0,25.0,36.0,61.0,0,Flaktveit IK,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Ungdom Menn 85kg,Tore Gjøringbø,0,91.0,0,0,117.0,0,0,91.0,117.0,208.0,0,Tambarskjelvar IL,Ungdom Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Junior Menn +105kg,Daniel Holstad,0,107.0,0,0,128.0,0,0,107.0,128.0,235.0,0,Tambarskjelvar IL,Junior Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Senior Menn 85kg,Per Christian Terum,0,102.0,0,0,121.0,0,0,102.0,121.0,223.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Senior Menn 85kg,Fabian Fosse,0,103.0,0,0,120.0,0,0,103.0,120.0,223.0,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Veteran Menn M3 105kg,Petter N. Sæterdal,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,AK Bjørgvin,Veteran Menn M3,Bergenshallen
+AK Bjørgvin KM Nord-Vestlandet,2010-10-23,male - Veteran Menn M4 +105kg,Per Ola Dalsbø,0,84.0,0,0,111.0,0,0,84.0,111.0,195.0,0,AK Bjørgvin,Veteran Menn M4,Bergenshallen

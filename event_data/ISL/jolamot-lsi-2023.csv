@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Jólamót LSÍ,2023-12-17,female 55 kg,Birna Ólafsdóttir,50.35,40.0,43.0,45.0,50.0,-55.0,-55.0,45.0,50.0,95.0,15,LFK,U15
+Jólamót LSÍ,2023-12-17,female 55 kg,Heiða Máney Einarsdóttir Hafberg,54.7,33.0,35.0,-37.0,40.0,-45.0,45.0,35.0,45.0,80.0,15,LFK,U15
+Jólamót LSÍ,2023-12-17,female 59 kg,Freyja Björt Svavarsdóttir,56.8,50.0,53.0,55.0,68.0,71.0,73.0,55.0,73.0,128.0,18,LFR,U20
+Jólamót LSÍ,2023-12-17,female 59 kg,Helga Hlín Hákonardóttir,59.0,53.0,56.0,-59.0,67.0,-70.0,-70.0,56.0,67.0,123.0,51,STJ,M50
+Jólamót LSÍ,2023-12-17,female 64 kg,Snædís Líf P. Dison,61.65,-68.0,-68.0,68.0,83.0,-86.0,86.0,68.0,86.0,154.0,23,LFR,U23
+Jólamót LSÍ,2023-12-17,female 64 kg,Erna Freydís Traustadóttir,62.0,55.0,59.0,63.0,70.0,74.0,-77.0,63.0,74.0,137.0,24,MAS,S
+Jólamót LSÍ,2023-12-17,female 64 kg,Elísa Magnúsdóttir Dison,60.75,37.0,40.0,43.0,50.0,-55.0,55.0,43.0,55.0,98.0,16,ARM,U17
+Jólamót LSÍ,2023-12-17,female 71 kg,Bergrós Björnsdóttir,68.6,70.0,75.0,80.0,95.0,100.0,-105.0,80.0,100.0,180.0,16,LFR,U17
+Jólamót LSÍ,2023-12-17,female 71 kg,Andrea Rún Þorvaldsdóttir,68.35,72.0,76.0,80.0,90.0,-94.0,-96.0,80.0,90.0,170.0,23,LFR,U23
+Jólamót LSÍ,2023-12-17,female 71 kg,Steindís Elín Magnúsdóttir,67.1,47.0,50.0,53.0,64.0,67.0,-70.0,53.0,67.0,120.0,15,LFR,U15
+Jólamót LSÍ,2023-12-17,female 71 kg,Hólmfríður Bjartmarsdóttir,67.85,45.0,47.0,50.0,60.0,-65.0,-67.0,50.0,60.0,110.0,14,LFR,U15
+Jólamót LSÍ,2023-12-17,female 71 kg,Rakel Sara Snorradóttir,67.4,-48.0,-48.0,50.0,53.0,55.0,58.0,50.0,58.0,108.0,17,LFR,U17
+Jólamót LSÍ,2023-12-17,female 71 kg,Arey Rakel Guðnadóttir,65.55,-76.0,-76.0,-76.0,94.0,-97.0,-100.0,0.0,94.0,0.0,21,LFR,U23
+Jólamót LSÍ,2023-12-17,female 76 kg,Signý Sveinbjörnsdóttir,71.45,40.0,45.0,-48.0,55.0,60.0,65.0,45.0,65.0,110.0,19,LFK,U20
+Jólamót LSÍ,2023-12-17,female 81 kg,Selma Gísladóttir,78.55,68.0,-72.0,-73.0,83.0,86.0,-90.0,68.0,86.0,154.0,24,LFR,S
+Jólamót LSÍ,2023-12-17,female 87 kg,Anna Guðrún Halldórsdóttir,85.9,51.0,54.0,57.0,73.0,77.0,80.0,57.0,80.0,137.0,54,HEN,M50
+Jólamót LSÍ,2023-12-17,female 87 kg,Máney Dögg Björvinsdóttir,86.0,45.0,50.0,-55.0,60.0,65.0,-70.0,50.0,65.0,115.0,28,MAS,S
+Jólamót LSÍ,2023-12-17,female 87+ kg,Erla Ágústsdóttir,116.25,93.0,-96.0,-96.0,110.0,115.0,118.0,93.0,118.0,211.0,22,LFK,U23
+Jólamót LSÍ,2023-12-17,female 87+ kg,Unnur Sjöfn Jónasdóttir,102.2,55.0,60.0,63.0,75.0,80.0,85.0,63.0,85.0,148.0,19,LFK,U20
+Jólamót LSÍ,2023-12-17,male 67 kg,Stígur Bergmann Þórðarson,62.9,42.0,47.0,-53.0,52.0,57.0,62.0,47.0,62.0,109.0,15,LFM,U15
+Jólamót LSÍ,2023-12-17,male 73 kg,Guðjón Gauti Vignisson,71.55,42.0,47.0,-53.0,56.0,60.0,65.0,47.0,65.0,112.0,14,LFM,U15
+Jólamót LSÍ,2023-12-17,male 73 kg,Guðjón Hagalín Kristjánsson,69.2,40.0,45.0,-53.0,52.0,57.0,-65.0,45.0,57.0,102.0,15,LFM,U15
+Jólamót LSÍ,2023-12-17,male 89 kg,Gerald Brimir Einarsson,88.1,120.0,125.0,-130.0,155.0,160.0,-165.0,125.0,160.0,285.0,25,LFR,S
+Jólamót LSÍ,2023-12-17,male 89 kg,Ögri Harðarson,84.45,105.0,110.0,115.0,125.0,-130.0,130.0,115.0,130.0,245.0,23,KA,U23
+Jólamót LSÍ,2023-12-17,male 89 kg,Árni Rúnar Baldursson,81.2,105.0,-110.0,110.0,125.0,-135.0,-145.0,110.0,125.0,235.0,28,LFR,S
+Jólamót LSÍ,2023-12-17,male 89 kg,Daníel Magnússon,87.15,80.0,85.0,-90.0,110.0,-115.0,117.0,85.0,117.0,202.0,30,LFM,S
+Jólamót LSÍ,2023-12-17,male 89 kg,Konráð Krummi Sigurðsson,84.45,80.0,85.0,-90.0,105.0,110.0,-113.0,85.0,110.0,195.0,20,LFK,U20
+Jólamót LSÍ,2023-12-17,male 89 kg,Jón Kaldalóns Björnsson,82.7,105.0,-108.0,-110.0,-133.0,-133.0,-135.0,105.0,0.0,0.0,24,LFR,S
+Jólamót LSÍ,2023-12-17,male 96 kg,Daníel Róbertsson,90.7,120.0,125.0,-130.0,140.0,-145.0,-145.0,125.0,140.0,265.0,32,LFR,S
+Jólamót LSÍ,2023-12-17,male 96 kg,Suthaphat Saengchueapo,95.35,-90.0,90.0,97.0,120.0,-125.0,127.0,97.0,127.0,224.0,29,LFK,S
+Jólamót LSÍ,2023-12-17,male 96 kg,Hafliði Jökull Jóhannesson,95.1,85.0,90.0,-96.0,110.0,-115.0,120.0,90.0,120.0,210.0,21,MAS,U23
+Jólamót LSÍ,2023-12-17,male 102 kg,Ingólfur Pétursson,97.75,77.0,-82.0,85.0,110.0,-117.0,-123.0,85.0,110.0,195.0,36,LFM,M35

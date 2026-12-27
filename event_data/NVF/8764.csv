@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Mjøsa FFAK Seriestevne,2026-02-22,female - Veteran Kvinner over 40,Veronicha Johnsen,63,32,33,34,47,50,52,34,52,86
-Mjøsa FFAK Seriestevne,2026-02-22,male - Veteran Menn over 35,Jon Peter Ueland,110,105,110,-115,132,137,-140,110,137,247
-Mjøsa FFAK Seriestevne,2026-02-22,male - Veteran Menn over 50,Per Edvin Fjeldbu,999,60,70,-76,80,-85,85,70,85,155
-Mjøsa FFAK Seriestevne,2026-02-22,male - Senior Menn,Marius Ryan Halvorsen,999,90,96,102,122,-125,125,102,125,227
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Mjøsa FFAK Seriestevne,2026-02-22,female - Veteran Kvinner over 40 63kg,Veronicha Johnsen,0,32,33,34,47,50,52,34,52,86,0,Mjøsa FFAK,Veteran Kvinner over 40,XT Mjøsa
+Mjøsa FFAK Seriestevne,2026-02-22,male - Veteran Menn over 35 110kg,Jon Peter Ueland,0,105,110,-115,132,137,-140,110,137,247,0,Vigrestad IK,Veteran Menn over 35,XT Mjøsa
+Mjøsa FFAK Seriestevne,2026-02-22,male - Veteran Menn over 50 +110kg,Per Edvin Fjeldbu,0,60,70,-76,80,-85,85,70,85,155,0,Mjøsa FFAK,Veteran Menn over 50,XT Mjøsa
+Mjøsa FFAK Seriestevne,2026-02-22,male - Senior Menn +110kg,Marius Ryan Halvorsen,0,90,96,102,122,-125,125,102,125,227,0,Mjøsa FFAK,Senior Menn,XT Mjøsa

@@ -1,3 +1,3 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Nasjonalt stevne,2025-10-26,female - Junior Kvinner,Maria-Isabel Velasquez Lie,999,35,40,0,40,45,0,40,45,85
-Spydeberg Atletene Nasjonalt stevne,2025-10-26,male - Veteran Menn over 70,Johan Thonerud,110,-45,45,0,64,0,0,45,64,109
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Nasjonalt stevne,2025-10-26,female - Junior Kvinner +86kg,Maria-Isabel Velasquez Lie,0,35,40,0,40,45,0,40,45,85,0,Spydeberg Atletene,Junior Kvinner,Gym Thonerud
+Spydeberg Atletene Nasjonalt stevne,2025-10-26,male - Veteran Menn over 70 110kg,Johan Thonerud,0,-45,45,0,64,0,0,45,64,109,0,Spydeberg Atletene,Veteran Menn over 70,Gym Thonerud

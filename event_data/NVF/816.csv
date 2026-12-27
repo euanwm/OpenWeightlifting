@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Namsos VK Seriestevne,2024-09-26,male - Veteran Menn over 50,Bjørn Tore Wiik,89,83,87,-89,100,105,109,87,109,196
-Namsos VK Seriestevne,2024-09-26,female - Veteran Kvinner over 40,Inger Kristin Haugdal,64,35,38,40,53,56,58,40,58,98
-Namsos VK Seriestevne,2024-09-26,male - Veteran Menn over 45,Olav Roger Laugen,81,50,-52,-54,60,65,70,50,70,120
-Namsos VK Seriestevne,2024-09-26,male - Senior Menn,Patrik Hals,109,70,-75,-75,80,85,88,70,88,158
-Namsos VK Seriestevne,2024-09-26,male - Veteran Menn over 75,Sverre Winnberg,89,48,50,53,65,-70,72,53,72,125
-Namsos VK Seriestevne,2024-09-26,female - Veteran Kvinner over 50,Trude Nordengen-Røli,71,35,38,40,53,56,58,40,58,98
-Namsos VK Seriestevne,2024-09-26,male - Veteran Menn over 75,William Wågan,73,25,30,33,30,35,39,33,39,72
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Namsos VK Seriestevne,2024-09-26,male - Veteran Menn over 50 89kg,Bjørn Tore Wiik,0,83,87,-89,100,105,109,87,109,196,0,Namsos VK,Veteran Menn over 50,Namsoshallen
+Namsos VK Seriestevne,2024-09-26,female - Veteran Kvinner over 40 64kg,Inger Kristin Haugdal,0,35,38,40,53,56,58,40,58,98,0,Namsos VK,Veteran Kvinner over 40,Namsoshallen
+Namsos VK Seriestevne,2024-09-26,male - Senior Menn 109kg,Patrik Hals,0,70,-75,-75,80,85,88,70,88,158,0,Namsos VK,Senior Menn,Namsoshallen
+Namsos VK Seriestevne,2024-09-26,male - Veteran Menn over 75 89kg,Sverre Winnberg,0,48,50,53,65,-70,72,53,72,125,0,Namsos VK,Veteran Menn over 75,Namsoshallen
+Namsos VK Seriestevne,2024-09-26,female - Veteran Kvinner over 50 71kg,Trude Nordengen-Røli,0,35,38,40,53,56,58,40,58,98,0,Namsos VK,Veteran Kvinner over 50,Namsoshallen
+Namsos VK Seriestevne,2024-09-26,male - Veteran Menn over 75 73kg,William Wågan,0,25,30,33,30,35,39,33,39,72,0,Namsos VK,Veteran Menn over 75,Namsoshallen
+Namsos VK Seriestevne,2024-09-26,male - Veteran Menn over 45 81kg,Olav Roger Laugen,0,50,-52,-54,60,65,70,50,70,120,0,Namsos VK,Veteran Menn over 45,Namsoshallen

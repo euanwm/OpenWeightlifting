@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters-MM,2016-10-03,male 62,Kahelin Uolevi,61.45,67.0,0,0,85.0,0,0,67.0,85.0,152.0,66,VaKi,kv
+Masters-MM,2016-10-03,male 69,Törmikoski Lasse,68.6,57.0,0,0,70.0,0,0,57.0,70.0,127.0,67,OP,kv
+Masters-MM,2016-10-03,male 85,Salo Pekka,84.15,55.0,0,0,70.0,0,0,55.0,70.0,125.0,75,RiKi,kv
+Masters-MM,2016-10-03,male 94,Tiainen Risto,93.6,70.0,0,0,90.0,0,0,70.0,90.0,160.0,71,Herakles,kv

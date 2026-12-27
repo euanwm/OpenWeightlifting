@@ -1,7 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2023-06-30,male - Veteran Menn over 60,Ketil Wiik Johnsen,89,55,59,61,70,74,-76,61,74,135
-Trondheim AK Seriestevne,2023-06-30,male - Veteran Menn over 75,Reidar Vårvik,96,35,40,45,50,55,0,45,55,100
-Trondheim AK Seriestevne,2023-06-30,female - Senior Kvinner,Sarah Mari Sande,81,61,-63,-63,-74,74,-78,61,74,135
-Trondheim AK Seriestevne,2023-06-30,female - Senior Kvinner,Julie Alexandra Klæboe,71,55,58,60,65,70,-72,60,70,130
-Trondheim AK Seriestevne,2023-06-30,female - Senior Kvinner,Hannah Økland,64,51,54,-57,62,65,-68,54,65,119
-Trondheim AK Seriestevne,2023-06-30,female - Senior Kvinner,Siri Guddingsmo,81,53,56,59,66,69,72,59,72,131
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2023-06-30,male - Veteran Menn over 60 89kg,Ketil Wiik Johnsen,0,55,59,61,70,74,-76,61,74,135,0,Trondheim AK,Veteran Menn over 60,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,male - Veteran Menn over 75 96kg,Reidar Vårvik,0,35,40,45,50,55,0,45,55,100,0,Trondheim AK,Veteran Menn over 75,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,female - Senior Kvinner 81kg,Sarah Mari Sande,0,61,-63,-63,-74,74,-78,61,74,135,0,Trondheim AK,Senior Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,female - Senior Kvinner 71kg,Julie Alexandra Klæboe,0,55,58,60,65,70,-72,60,70,130,0,Trondheim AK,Senior Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,female - Senior Kvinner 64kg,Hannah Økland,0,51,54,-57,62,65,-68,54,65,119,0,Trondheim AK,Senior Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,female - Senior Kvinner 81kg,Siri Guddingsmo,0,53,56,59,66,69,72,59,72,131,0,Trondheim AK,Senior Kvinner,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,male - Senior Menn 89kg,Torbjørn Øverås,0,93,97,-100,116,121,125,97,125,222,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,male - Veteran Menn over 35 109kg,Magnus Mikalsen,0,70,75,-80,85,90,95,75,95,170,0,Trondheim AK,Veteran Menn over 35,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,male - Senior Menn 96kg,Sigurd Haug Korsvoll,0,100,-110,0,120,125,130,100,130,230,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Seriestevne,2023-06-30,male - Senior Menn 109kg,Kristoffer Ytterbø,0,80,85,90,105,110,115,90,115,205,0,Trondheim AK,Senior Menn,Lademoen skole

@@ -1,0 +1,97 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM senior 2021,2021-09-18,male -55kg,Luka Tiago Jensen,51.3,50.0,54.0,56.0,60.0,62.0,-66.0,56.0,62.0,118.0,16,Alfa Omega
+DM senior 2021,2021-09-18,male -55kg,Christian Jensen,54.7,-45.0,-45.0,45.0,53.0,57.0,61.0,45.0,61.0,106.0,15,VK 49
+DM senior 2021,2021-09-18,male -61kg,Alexander Nyberg,59.7,75.0,78.0,-83.0,95.0,100.0,-105.0,78.0,100.0,178.0,15,AK Atlas
+DM senior 2021,2021-09-18,male -67kg,Jack Xu,66.9,87.0,91.0,95.0,110.0,117.0,-121.0,95.0,117.0,212.0,30,Bagsværd VK
+DM senior 2021,2021-09-18,male -67kg,Niels Áki Mørk,66.1,75.0,78.0,83.0,-95.0,95.0,100.0,83.0,100.0,183.0,19,AK Atlas
+DM senior 2021,2021-09-18,male -67kg,Jesper Nordentoft Jespersen,65.2,-70.0,70.0,75.0,-90.0,90.0,-95.0,75.0,90.0,165.0,33,Aalborg VLF
+DM senior 2021,2021-09-18,male -73kg,Pól Hendrikur Andreasen,71.7,80.0,87.0,90.0,101.0,109.0,115.0,90.0,115.0,205.0,26,AK Atlas
+DM senior 2021,2021-09-18,male -73kg,Matteo Pazienza,70.6,76.0,80.0,-83.0,92.0,96.0,100.0,80.0,100.0,180.0,34,VK Heden
+DM senior 2021,2021-09-18,male -81kg,Tim Kring,75.2,116.0,125.0,135.0,150.0,160.0,165.0,135.0,165.0,300.0,31,Alfa Omega
+DM senior 2021,2021-09-18,male -81kg,Marco Pedersen,79.1,-108.0,110.0,112.0,130.0,-135.0,-135.0,112.0,130.0,242.0,21,IK 99
+DM senior 2021,2021-09-18,male -81kg,Lasse Yassine Bräuner,80.5,-106.0,106.0,111.0,128.0,-133.0,-133.0,111.0,128.0,239.0,26,AK Atlas
+DM senior 2021,2021-09-18,male -81kg,Leif á Bøgarði,80.4,92.0,97.0,101.0,117.0,122.0,-126.0,101.0,122.0,223.0,34,AK Atlas
+DM senior 2021,2021-09-18,male -81kg,Christoffer Vind Allsø,78.2,-80.0,80.0,83.0,102.0,-106.0,-109.0,83.0,102.0,185.0,28,Bagsværd VK
+DM senior 2021,2021-09-18,male -81kg,Buster Andreas Thorsen,78.6,92.0,-96.0,97.0,-124.0,-125.0,-125.0,97.0,0.0,0.0,22,AK Jyden
+DM senior 2021,2021-09-18,male -89kg,Omed Alam,84.0,140.0,145.0,148.0,172.0,-177.0,181.0,148.0,181.0,329.0,22,IK 99
+DM senior 2021,2021-09-18,male -89kg,Rasmus Knudsen,88.0,110.0,-116.0,117.0,145.0,150.0,155.0,117.0,155.0,272.0,24,AK Heros
+DM senior 2021,2021-09-18,male -89kg,Sebastian Agersø,88.1,115.0,120.0,-126.0,140.0,-146.0,146.0,120.0,146.0,266.0,24,Bagsværd VK
+DM senior 2021,2021-09-18,male -89kg,Thomas Strøier,88.1,-115.0,115.0,125.0,-135.0,-135.0,140.0,125.0,140.0,265.0,25,IK 99
+DM senior 2021,2021-09-18,male -89kg,Louis Strøier,88.5,97.0,101.0,105.0,127.0,-131.0,132.0,105.0,132.0,237.0,27,Alfa Omega
+DM senior 2021,2021-09-18,male -89kg,Mathias Kjeldsen,88.0,-100.0,100.0,105.0,120.0,127.0,131.0,105.0,131.0,236.0,28,Bagsværd VK
+DM senior 2021,2021-09-18,male -96kg,Mathias Feraran Agersø,95.7,123.0,-130.0,-133.0,150.0,-155.0,155.0,123.0,155.0,278.0,26,Århus Atlet Klub
+DM senior 2021,2021-09-18,male -96kg,Kristian Hans Behrenthz Frederiksen,94.4,115.0,-118.0,118.0,145.0,151.0,154.0,118.0,154.0,272.0,28,AK Jyden
+DM senior 2021,2021-09-18,male -96kg,Andreas Panayotis,95.8,112.0,-117.0,117.0,142.0,147.0,153.0,117.0,153.0,270.0,21,Århus Atlet Klub
+DM senior 2021,2021-09-18,male -96kg,Benjamin Bennetzen,92.9,108.0,-112.0,-113.0,133.0,139.0,-145.0,108.0,139.0,247.0,21,AK Jyden
+DM senior 2021,2021-09-18,male -96kg,Gustav Jørgensen,92.4,-105.0,108.0,112.0,123.0,129.0,-136.0,112.0,129.0,241.0,24,Bagsværd VK
+DM senior 2021,2021-09-18,male -96kg,Oliver Valentin Toft,93.4,-105.0,105.0,110.0,128.0,-135.0,-137.0,110.0,128.0,238.0,20,Dannebrog lifters
+DM senior 2021,2021-09-18,male -96kg,Kris Suckow-Breum,95.3,90.0,100.0,105.0,120.0,130.0,-140.0,105.0,130.0,235.0,26,AK Atlas
+DM senior 2021,2021-09-18,male -96kg,Sofus Bech,93.5,-95.0,96.0,-101.0,120.0,125.0,-130.0,96.0,125.0,221.0,26,AK Atlas
+DM senior 2021,2021-09-18,male -96kg,Michael Harbo Lassen,95.8,89.0,-93.0,93.0,-106.0,106.0,-110.0,93.0,106.0,199.0,31,AK Viking
+DM senior 2021,2021-09-18,male -102kg,Jacob Alexander Panayotis Diakovasilis,100.8,140.0,-145.0,-145.0,175.0,-182.0,-187.0,140.0,175.0,315.0,24,Århus Atlet Klub
+DM senior 2021,2021-09-18,male -102kg,Jacob Hansen,100.4,107.0,112.0,-118.0,141.0,-146.0,147.0,112.0,147.0,259.0,26,Sportshøjskolen
+DM senior 2021,2021-09-18,male -102kg,Morten Trolle Ahrenkiel,97.0,110.0,117.0,-121.0,130.0,-140.0,-141.0,117.0,130.0,247.0,44,AK Gotha
+DM senior 2021,2021-09-18,male -102kg,Bora Batur,99.0,104.0,109.0,113.0,125.0,-130.0,-135.0,113.0,125.0,238.0,22,Ålholm IF
+DM senior 2021,2021-09-18,male -102kg,Jonathan Manfeld Groves,98.0,105.0,-110.0,-110.0,-125.0,125.0,130.0,105.0,130.0,235.0,28,Bagsværd VK
+DM senior 2021,2021-09-18,male -109kg,Johannes Birk Poulsen,107.7,120.0,-126.0,128.0,-149.0,150.0,156.0,128.0,156.0,284.0,23,Århus Atlet Klub
+DM senior 2021,2021-09-18,male -109kg,Mathias Klitskov,102.3,110.0,120.0,-126.0,125.0,-131.0,131.0,120.0,131.0,251.0,28,Sportshøjskolen
+DM senior 2021,2021-09-18,male +109kg,Martin Minkwitz,117.7,120.0,124.0,-130.0,145.0,-149.0,149.0,124.0,149.0,273.0,28,IK 99
+DM senior 2021,2021-09-18,male +109kg,Natthawut Buasai Mikkelsen,111.4,114.0,120.0,-125.0,139.0,148.0,-154.0,120.0,148.0,268.0,21,Bagsværd VK
+DM senior 2021,2021-09-18,male +109kg,Michael Buth Rasmussen,129.0,112.0,116.0,-120.0,140.0,-146.0,-149.0,116.0,140.0,256.0,39,AK Atlas
+DM senior 2021,2021-09-18,male +109kg,Mick Thimes Kristiansen,109.2,80.0,90.0,-0.0,130.0,-140.0,-0.0,90.0,130.0,220.0,31,AK Jyden
+DM senior 2021,2021-09-18,female -55kg,Sandra Høgfeldt Jensen,54.4,70.0,75.0,-80.0,85.0,90.0,-95.0,75.0,90.0,165.0,27,AK Atlas
+DM senior 2021,2021-09-18,female -55kg,Diana Brogaard,54.1,60.0,64.0,66.0,76.0,80.0,-84.0,66.0,80.0,146.0,26,Århus Atlet Klub
+DM senior 2021,2021-09-18,female -55kg,Emily lykke Nielsen,55.0,-55.0,55.0,-57.0,70.0,73.0,-75.0,55.0,73.0,128.0,14,AK Viking
+DM senior 2021,2021-09-18,female -55kg,Josephine Bunch Jensen,54.5,52.0,-55.0,-56.0,73.0,76.0,-78.0,52.0,76.0,128.0,27,AK Atlas
+DM senior 2021,2021-09-18,female -55kg,Ida Caroline Mørck,51.6,50.0,53.0,-56.0,69.0,73.0,-77.0,53.0,73.0,126.0,14,Bagsværd VK
+DM senior 2021,2021-09-18,female -55kg,Simone von Linstow,53.7,53.0,56.0,-59.0,66.0,-70.0,-71.0,56.0,66.0,122.0,27,Ålholm IF
+DM senior 2021,2021-09-18,female -55kg,Sarah Oparah,55.0,44.0,49.0,-53.0,65.0,70.0,73.0,49.0,73.0,122.0,26,Århus Atlet Klub
+DM senior 2021,2021-09-18,female -55kg,Serap Tamer,54.4,-52.0,52.0,55.0,62.0,66.0,-70.0,55.0,66.0,121.0,31,AK Atlas
+DM senior 2021,2021-09-18,female -59kg,Amalie Løvind,57.5,75.0,-78.0,79.0,-94.0,94.0,-98.0,79.0,94.0,173.0,27,Ålholm IF
+DM senior 2021,2021-09-18,female -59kg,Mille Celina Søgaard,58.8,75.0,77.0,-79.0,-95.0,96.0,-99.0,77.0,96.0,173.0,27,IK 99
+DM senior 2021,2021-09-18,female -59kg,Amanda Manfeld Groves,58.9,68.0,72.0,76.0,88.0,91.0,-94.0,76.0,91.0,167.0,30,Bagsværd VK
+DM senior 2021,2021-09-18,female -59kg,Kiki Andersen,58.8,75.0,77.0,-80.0,89.0,-91.0,-93.0,77.0,89.0,166.0,28,IK 99
+DM senior 2021,2021-09-18,female -59kg,Line Burmølle Knudsen,58.1,67.0,-70.0,-70.0,85.0,-90.0,-90.0,67.0,85.0,152.0,25,AK Jyden
+DM senior 2021,2021-09-18,female -59kg,Kristina Hauge Smith Hansen,58.2,57.0,60.0,-63.0,69.0,71.0,73.0,60.0,73.0,133.0,43,Alfa Omega
+DM senior 2021,2021-09-18,female -59kg,Maya Bjørnvik,56.8,-52.0,56.0,58.0,66.0,69.0,72.0,58.0,72.0,130.0,18,Bagsværd VK
+DM senior 2021,2021-09-18,female -59kg,Lenny Crisostomo Thusholt,58.8,-53.0,-53.0,55.0,68.0,-71.0,71.0,55.0,71.0,126.0,33,VK Kono
+DM senior 2021,2021-09-18,female -64kg,Amanda Novakowska Poulsen,61.7,84.0,87.0,-90.0,105.0,-110.0,-110.0,87.0,105.0,192.0,28,IK 99
+DM senior 2021,2021-09-18,female -64kg,Helena Isabell Zoffmann Rønnebæk,62.8,-78.0,80.0,-83.0,97.0,101.0,103.0,80.0,103.0,183.0,24,IK 99
+DM senior 2021,2021-09-18,female -64kg,Anna Kristina Niclasen,64.0,74.0,-78.0,-78.0,94.0,96.0,99.0,74.0,99.0,173.0,33,AK Atlas
+DM senior 2021,2021-09-18,female -64kg,Emilia Wodzka,62.7,73.0,77.0,-81.0,-90.0,92.0,95.0,77.0,95.0,172.0,27,Bagsværd VK
+DM senior 2021,2021-09-18,female -64kg,Alexis-Timea Bolchis-Szalai,62.6,-69.0,-70.0,70.0,85.0,-88.0,88.0,70.0,88.0,158.0,21,IK 99
+DM senior 2021,2021-09-18,female -64kg,Jennifer Habib,63.6,67.0,-70.0,-70.0,-86.0,86.0,-90.0,67.0,86.0,153.0,25,AK Jyden
+DM senior 2021,2021-09-18,female -64kg,Maibrit Reynheim Petersen,63.8,64.0,-67.0,67.0,84.0,-87.0,-87.0,67.0,84.0,151.0,24,AK Atlas
+DM senior 2021,2021-09-18,female -64kg,Siff Wibling,59.9,65.0,68.0,70.0,-78.0,-80.0,80.0,70.0,80.0,150.0,18,AK Viking
+DM senior 2021,2021-09-18,female -64kg,Sofie Amalie Møller Laugesen,62.7,-70.0,-70.0,70.0,-80.0,80.0,-83.0,70.0,80.0,150.0,29,Århus Atlet Klub
+DM senior 2021,2021-09-18,female -64kg,Jasmin Agertoft,63.1,60.0,65.0,68.0,73.0,78.0,80.0,68.0,80.0,148.0,19,Bagsværd VK
+DM senior 2021,2021-09-18,female -64kg,Rikke Lund Hansen,61.3,60.0,63.0,-66.0,75.0,79.0,83.0,63.0,83.0,146.0,20,Holstebro styrkesport
+DM senior 2021,2021-09-18,female -64kg,Alberte Norlyk,62.9,47.0,51.0,-55.0,58.0,63.0,66.0,51.0,66.0,117.0,18,Århus Atlet Klub
+DM senior 2021,2021-09-18,female -64kg,Samia Danris,60.3,50.0,52.0,-54.0,60.0,62.0,-64.0,52.0,62.0,114.0,19,AK Viking
+DM senior 2021,2021-09-18,female -71kg,Line Ravn Gude,69.5,86.0,89.0,92.0,106.0,111.0,116.0,92.0,116.0,208.0,23,Århus Atlet Klub
+DM senior 2021,2021-09-18,female -71kg,Laura Vest Tolstrup,70.5,84.0,87.0,-90.0,108.0,112.0,-117.0,87.0,112.0,199.0,24,Århus Atlet Klub
+DM senior 2021,2021-09-18,female -71kg,Mette Fasmila Pedersen,71.0,79.0,82.0,85.0,95.0,99.0,-101.0,85.0,99.0,184.0,28,IK 99
+DM senior 2021,2021-09-18,female -71kg,Freja Obel Rosendahl,65.1,75.0,-79.0,-79.0,80.0,83.0,85.0,75.0,85.0,160.0,21,AK Viking
+DM senior 2021,2021-09-18,female -71kg,Jessie Sarah Larsen,65.8,66.0,70.0,-73.0,89.0,-93.0,-93.0,70.0,89.0,159.0,22,Ålholm IF
+DM senior 2021,2021-09-18,female -71kg,Amalie Breiner Havmand,65.8,67.0,-70.0,-72.0,-83.0,83.0,90.0,67.0,90.0,157.0,26,IK 99
+DM senior 2021,2021-09-18,female -71kg,Nana Juel Ibsen,65.3,66.0,-69.0,-71.0,82.0,85.0,-88.0,66.0,85.0,151.0,25,IK 99
+DM senior 2021,2021-09-18,female -71kg,Caroline Barslund,70.3,63.0,-66.0,67.0,-83.0,83.0,-87.0,67.0,83.0,150.0,27,AK Jyden
+DM senior 2021,2021-09-18,female -71kg,Maja Bjørn,70.5,63.0,-66.0,-66.0,78.0,82.0,85.0,63.0,85.0,148.0,15,IK 99
+DM senior 2021,2021-09-18,female -71kg,Lærke Busk Christensen,69.8,62.0,-66.0,-68.0,-80.0,82.0,-90.0,62.0,82.0,144.0,25,AK Heros
+DM senior 2021,2021-09-18,female -71kg,Daniela Nicole Sørensen,70.7,61.0,-64.0,-65.0,76.0,79.0,-82.0,61.0,79.0,140.0,29,Alfa Omega
+DM senior 2021,2021-09-18,female -71kg,Anne Berthou Lauritsen,69.8,57.0,60.0,-63.0,77.0,-79.0,-80.0,60.0,77.0,137.0,32,Alfa Omega
+DM senior 2021,2021-09-18,female -71kg,Pernille Birch,64.9,55.0,57.0,60.0,67.0,71.0,75.0,60.0,75.0,135.0,28,AK Thor
+DM senior 2021,2021-09-18,female -76kg,Clara Jul Andreasen,75.3,87.0,90.0,-93.0,104.0,107.0,-110.0,90.0,107.0,197.0,24,IK 99
+DM senior 2021,2021-09-18,female -76kg,Maya Marquard Nielsen,73.7,83.0,86.0,88.0,97.0,-101.0,102.0,88.0,102.0,190.0,24,Århus Atlet Klub
+DM senior 2021,2021-09-18,female -76kg,Maiken Buch Christensen,72.4,81.0,84.0,-88.0,101.0,-104.0,104.0,84.0,104.0,188.0,23,Sportshøjskolen
+DM senior 2021,2021-09-18,female -76kg,Julie Hougård Nielsen,71.5,80.0,84.0,-89.0,94.0,98.0,102.0,84.0,102.0,186.0,29,IK 99
+DM senior 2021,2021-09-18,female -76kg,Nina Babore Skyhøj,71.3,-74.0,74.0,-79.0,92.0,-96.0,-97.0,74.0,92.0,166.0,37,Alfa Omega
+DM senior 2021,2021-09-18,female -76kg,Frederikke Bjerg,73.4,55.0,57.0,60.0,72.0,-76.0,-80.0,60.0,72.0,132.0,23,Roskilde AK
+DM senior 2021,2021-09-18,female -81kg,Veronika Storm,79.9,75.0,79.0,-83.0,95.0,100.0,-103.0,79.0,100.0,179.0,22,AK Atlas
+DM senior 2021,2021-09-18,female -81kg,Tine Rindholm,78.4,64.0,-67.0,-67.0,80.0,84.0,-87.0,64.0,84.0,148.0,43,Alfa Omega
+DM senior 2021,2021-09-18,female -87kg,Simone Foged Mogensen,83.2,65.0,70.0,-72.0,80.0,-85.0,85.0,70.0,85.0,155.0,29,AK Heros
+DM senior 2021,2021-09-18,female -87kg,Frederikke Emilie Bach,82.1,-67.0,67.0,-71.0,83.0,86.0,-89.0,67.0,86.0,153.0,24,AK Jyden
+DM senior 2021,2021-09-18,female -87kg,Malene Bjørnholdt Knudsen,86.4,63.0,65.0,-69.0,80.0,-84.0,86.0,65.0,86.0,151.0,27,AK Jyden
+DM senior 2021,2021-09-18,female +87kg,Louise Vennekilde,88.9,90.0,95.0,100.0,110.0,-115.0,-115.0,100.0,110.0,210.0,35,AK Atlas
+DM senior 2021,2021-09-18,female +87kg,Sarah Stilling Lahn,105.5,72.0,-76.0,-76.0,85.0,-88.0,-90.0,72.0,85.0,157.0,20,Århus Atlet Klub
+DM senior 2021,2021-09-18,female +87kg,Jannie Holm Nielsen,94.7,-62.0,63.0,66.0,-85.0,-85.0,85.0,66.0,85.0,151.0,34,Dannebrog lifters

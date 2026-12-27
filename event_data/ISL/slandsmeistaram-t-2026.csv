@@ -1,0 +1,47 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,2026-02-07,female 53 kg,Birna Ólafsdóttir,50.35,-43.0,43.0,46.0,50.0,55.0,-59.0,46.0,55.0,101.0,18,LFK,U20
+Íslandsmeistaramót,2026-02-07,female 58 kg,Freyja Björt Svavarsdóttir,57.8,62.0,65.0,-67.0,82.0,86.0,90.0,65.0,90.0,155.0,21,LFR,U23
+Íslandsmeistaramót,2026-02-07,female 58 kg,Íris Rut Jónsdóttir,57.8,60.0,63.0,65.0,82.0,86.0,-91.0,65.0,86.0,151.0,35,MAS,M35
+Íslandsmeistaramót,2026-02-07,female 63 kg,Snædís Líf P. Dison,62.95,65.0,68.0,70.0,85.0,90.0,0.0,70.0,90.0,160.0,26,LFR,S
+Íslandsmeistaramót,2026-02-07,female 63 kg,Dísa Edwards,61.7,63.0,66.0,69.0,81.0,85.0,-88.0,69.0,85.0,154.0,39,MAS,M35
+Íslandsmeistaramót,2026-02-07,female 63 kg,Vigdís Lilja Guðmundsdóttir,61.4,62.0,64.0,-67.0,72.0,77.0,81.0,64.0,81.0,145.0,25,LFK,S
+Íslandsmeistaramót,2026-02-07,female 63 kg,Elísabet Sara Gísladóttir,60.6,50.0,53.0,56.0,65.0,70.0,-73.0,56.0,70.0,126.0,23,MAS,U23
+Íslandsmeistaramót,2026-02-07,female 63 kg,Gísla Rún Kristjánsdóttir,62.1,38.0,40.0,-42.0,52.0,54.0,-56.0,40.0,54.0,94.0,45,LFK,M45
+Íslandsmeistaramót,2026-02-07,female 69 kg,Sigurbjörg Eiríksdóttir,66.3,74.0,77.0,-80.0,90.0,94.0,-98.0,77.0,94.0,171.0,25,LFM,S
+Íslandsmeistaramót,2026-02-07,female 69 kg,Steindís Elín Magnúsdóttir,68.9,68.0,71.0,73.0,90.0,-94.0,-94.0,73.0,90.0,163.0,18,LFR,U20
+Íslandsmeistaramót,2026-02-07,female 69 kg,Hólmfríður K. Kjartansdóttir,68.25,70.0,-75.0,-75.0,-85.0,85.0,-90.0,70.0,85.0,155.0,31,LFK,S
+Íslandsmeistaramót,2026-02-07,female 69 kg,Sigrún Ágústsdóttir,68.0,63.0,66.0,-68.0,82.0,-86.0,-86.0,66.0,82.0,148.0,30,LFK,S
+Íslandsmeistaramót,2026-02-07,female 69 kg,Erla Guðmundsdóttir,67.65,57.0,60.0,63.0,-73.0,74.0,81.0,63.0,81.0,144.0,46,LFK,M45
+Íslandsmeistaramót,2026-02-07,female 69 kg,Margrét Bára Þorkellsdóttir,67.5,53.0,55.0,-58.0,-75.0,76.0,-80.0,55.0,76.0,131.0,43,LFK,M40
+Íslandsmeistaramót,2026-02-07,female 69 kg,Birna Salóme Friðriksdóttir,63.35,53.0,56.0,60.0,64.0,68.0,70.0,60.0,70.0,130.0,17,LFR,U17
+Íslandsmeistaramót,2026-02-07,female 69 kg,Rakel Sara Snorradóttir,67.4,-60.0,-60.0,60.0,-73.0,0.0,-75.0,60.0,0.0,0.0,20,LFR,U20
+Íslandsmeistaramót,2026-02-07,female 77 kg,Guðný Björk Stefánsdóttir,70.8,91.0,-94.0,-96.0,112.0,116.0,118.0,91.0,118.0,209.0,25,LFM,S
+Íslandsmeistaramót,2026-02-07,female 77 kg,Elín Birna Hallgrímsdóttir,76.45,78.0,-82.0,-83.0,108.0,-112.0,-112.0,78.0,108.0,186.0,26,LFR,S
+Íslandsmeistaramót,2026-02-07,female 77 kg,Aþena Eir Jónsdóttir,74.65,70.0,-73.0,74.0,93.0,96.0,-98.0,74.0,96.0,170.0,28,MAS,S
+Íslandsmeistaramót,2026-02-07,female 77 kg,Valdís Brynjarsdóttir,76.2,66.0,70.0,73.0,77.0,82.0,86.0,73.0,86.0,159.0,22,LFR,U23
+Íslandsmeistaramót,2026-02-07,female 77 kg,Sigríður Lína Viðarsdóttir,74.7,50.0,55.0,58.0,62.0,65.0,68.0,58.0,68.0,126.0,38,LFK,M35
+Íslandsmeistaramót,2026-02-07,female 77 kg,Signý Sveinbjörnsdóttir,73.4,42.0,45.0,48.0,60.0,65.0,70.0,48.0,70.0,118.0,22,LFK,U23
+Íslandsmeistaramót,2026-02-07,female 77 kg,Sara Líf Ólafsdóttir,75.8,35.0,38.0,41.0,-45.0,45.0,50.0,41.0,50.0,91.0,16,LFK,U17
+Íslandsmeistaramót,2026-02-07,female 77 kg,Guðrún Björg Elíasdóttir,75.35,30.0,-34.0,34.0,-40.0,40.0,42.0,34.0,42.0,76.0,52,LFK,M50
+Íslandsmeistaramót,2026-02-07,female 86 kg,Ásdís Hjálmsdóttir Annerud,83.1,76.0,80.0,-82.0,99.0,104.0,-108.0,80.0,104.0,184.0,41,STJ,M40
+Íslandsmeistaramót,2026-02-07,female 86 kg,Ásta Sachi Jónasdóttir,84.6,70.0,73.0,75.0,0.0,80.0,85.0,75.0,85.0,160.0,26,LFR,S
+Íslandsmeistaramót,2026-02-07,female 86 kg,Auður Arna Eyþórsdóttir,84.2,60.0,-64.0,64.0,70.0,74.0,78.0,64.0,78.0,142.0,28,STJ,S
+Íslandsmeistaramót,2026-02-07,female 86 kg,Brynja María Bjarnadóttir,78.3,50.0,-53.0,55.0,76.0,79.0,82.0,55.0,82.0,137.0,36,LFR,M35
+Íslandsmeistaramót,2026-02-07,female 86+ kg,Friðný Jónsdóttir,92.45,96.0,100.0,-105.0,118.0,123.0,128.0,100.0,128.0,228.0,29,STJ,S
+Íslandsmeistaramót,2026-02-07,female 86+ kg,Erla Ágústsdóttir,115.85,98.0,-102.0,-105.0,120.0,125.0,128.0,98.0,128.0,226.0,25,LFK,S
+Íslandsmeistaramót,2026-02-07,female 86+ kg,Unnur Sjöfn Jónasdóttir,105.4,62.0,-65.0,66.0,87.0,-92.0,93.0,66.0,93.0,159.0,22,LFK,U23
+Íslandsmeistaramót,2026-02-07,female 86+ kg,Máney Dögg Björvinsdóttir,86.5,60.0,-63.0,-65.0,70.0,73.0,-75.0,60.0,73.0,133.0,31,LFK,S
+Íslandsmeistaramót,2026-02-07,female 86+ kg,Hildur Björk Þórðardóttir,98.05,37.0,42.0,-46.0,43.0,46.0,-50.0,42.0,46.0,88.0,41,ÍA,M40
+Íslandsmeistaramót,2026-02-07,male 79 kg,Kristinn Þór Hilmarsson,73.35,-85.0,87.0,90.0,102.0,-110.0,110.0,90.0,110.0,200.0,19,LFR,U20
+Íslandsmeistaramót,2026-02-07,male 79 kg,Brynjar Örn Thorlacius Kristjánsson,75.1,65.0,-70.0,70.0,-90.0,95.0,100.0,70.0,100.0,170.0,29,LFK,S
+Íslandsmeistaramót,2026-02-07,male 88 kg,Kristófer Logi Hauksson,81.3,90.0,-94.0,95.0,115.0,-118.0,120.0,95.0,120.0,215.0,18,LFK,U20
+Íslandsmeistaramót,2026-02-07,male 94 kg,Rökkvi Guðnason,90.5,-115.0,120.0,123.0,145.0,155.0,158.0,123.0,158.0,281.0,21,LFR,U23
+Íslandsmeistaramót,2026-02-07,male 94 kg,Bergur Sverrisson,92.95,120.0,-127.0,130.0,145.0,150.0,-157.0,130.0,150.0,280.0,32,KA,S
+Íslandsmeistaramót,2026-02-07,male 94 kg,Sigurður Óli Magnússon,91.15,100.0,105.0,110.0,133.0,140.0,145.0,110.0,145.0,255.0,31,LFA,S
+Íslandsmeistaramót,2026-02-07,male 94 kg,Jóhannes Þór Ævarsson,92.45,70.0,73.0,-77.0,-95.0,100.0,-103.0,73.0,100.0,173.0,53,LFK,M50
+Íslandsmeistaramót,2026-02-07,male 110 kg,Þórbergur Ernir Hlynsson,107.15,140.0,145.0,-150.0,165.0,173.0,180.0,145.0,180.0,325.0,21,LFR,U23
+Íslandsmeistaramót,2026-02-07,male 110 kg,Einar Karelsson,107.75,107.0,112.0,-118.0,135.0,-140.0,142.0,112.0,142.0,254.0,28,STJ,S
+Íslandsmeistaramót,2026-02-07,male 110 kg,Guðmundur Grétar Magnússon,98.35,95.0,100.0,105.0,125.0,-130.0,135.0,105.0,135.0,240.0,22,LFK,U23
+Íslandsmeistaramót,2026-02-07,male 110 kg,Guðmundur Ásgeirsson,95.9,80.0,83.0,86.0,-108.0,108.0,-114.0,86.0,108.0,194.0,45,LFK,M45
+Íslandsmeistaramót,2026-02-07,male 110 kg,Hilmar Örn Pétursson,94.5,-85.0,85.0,-90.0,95.0,-105.0,-105.0,85.0,95.0,180.0,21,LFR,U23
+Íslandsmeistaramót,2026-02-07,male 110 kg,Viktor Jóhannes Kristófersson,101.75,115.0,-120.0,125.0,0.0,0.0,0.0,125.0,0.0,0.0,27,KA,S

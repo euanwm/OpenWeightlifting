@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2023-03-29,female - Senior Kvinner,Ane Hofstad,76,35,38,41,46,50,53,41,53,94
-Trondheim AK Seriestevne,2023-03-29,female - Senior Kvinner,Aurora Høyem Grove,59,-30,30,-33,35,40,43,30,43,73
-Trondheim AK Seriestevne,2023-03-29,male - Ungdom Menn,Hauk Gulbrandsen,49,13,14,15,20,25,27,15,27,42
-Trondheim AK Seriestevne,2023-03-29,male - Ungdom Menn,Markus Ansnes,61,15,17,20,-20,25,30,20,30,50
-Trondheim AK Seriestevne,2023-03-29,male - Ungdom Menn,Marlon Gulbrandsen,49,-10,10,13,13,14,15,13,15,28
-Trondheim AK Seriestevne,2023-03-29,male - Senior Menn,Robin Skrogstad,89,50,-54,54,57,-62,62,54,62,116
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2023-03-29,female - Senior Kvinner 76kg,Ane Hofstad,0,35,38,41,46,50,53,41,53,94,0,Trondheim AK,Senior Kvinner,"Lademoen, Trondheim"
+Trondheim AK Seriestevne,2023-03-29,female - Senior Kvinner 59kg,Aurora Høyem Grove,0,-30,30,-33,35,40,43,30,43,73,0,Trondheim AK,Senior Kvinner,"Lademoen, Trondheim"
+Trondheim AK Seriestevne,2023-03-29,male - Ungdom Menn 61kg,Markus Ansnes,0,15,17,20,-20,25,30,20,30,50,0,Trondheim AK,Ungdom Menn,"Lademoen, Trondheim"
+Trondheim AK Seriestevne,2023-03-29,male - Senior Menn 89kg,Robin Skrogstad,0,50,-54,54,57,-62,62,54,62,116,0,Trondheim AK,Senior Menn,"Lademoen, Trondheim"
+Trondheim AK Seriestevne,2023-03-29,male - Ungdom Menn 49kg,Hauk Gulbrandsen,0,13,14,15,20,25,27,15,27,42,0,Trondheim AK,Ungdom Menn,"Lademoen, Trondheim"
+Trondheim AK Seriestevne,2023-03-29,male - Ungdom Menn 49kg,Marlon Gulbrandsen,0,-10,10,13,13,14,15,13,15,28,0,Trondheim AK,Ungdom Menn,"Lademoen, Trondheim"

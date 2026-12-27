@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Vest Senior,2013-11-16,male -62kg,Jacob Heiner Søndergaard,61.2,80.0,-85.0,85.0,100.0,105.0,110.0,85.0,110.0,195.0,28,VK Kono
+Vest Senior,2013-11-16,male -62kg,Mark Schmidt,58.8,66.0,69.0,71.0,80.0,85.0,-87.0,71.0,85.0,156.0,15,Forum
+Vest Senior,2013-11-16,male -62kg,Casper Dokkedal,59.2,55.0,60.0,-65.0,67.0,73.0,-76.0,60.0,73.0,133.0,14,VK 49
+Vest Senior,2013-11-16,male -62kg,Oskar Hamborg Rosenkvist,60.4,42.0,-47.0,47.0,-60.0,-60.0,60.0,47.0,60.0,107.0,16,AK Jyden
+Vest Senior,2013-11-16,male -69kg,Thor Dal Wellendorph,65.7,-73.0,73.0,-80.0,85.0,-88.0,88.0,73.0,88.0,161.0,20,AK Jyden
+Vest Senior,2013-11-16,male -69kg,Rasmus Nissen,62.7,-69.0,69.0,-72.0,87.0,-91.0,91.0,69.0,91.0,160.0,24,AK Jyden
+Vest Senior,2013-11-16,male -69kg,Kevin Nielsen,63.5,62.0,-65.0,65.0,80.0,84.0,-86.0,65.0,84.0,149.0,14,AK Jyden
+Vest Senior,2013-11-16,male -77kg,Sonny Hartmann,76.8,85.0,90.0,95.0,110.0,115.0,120.0,95.0,120.0,215.0,45,Århus Atlet Klub
+Vest Senior,2013-11-16,male -77kg,Alexander Toulaev,75.0,90.0,95.0,97.0,110.0,115.0,-120.0,97.0,115.0,212.0,27,Sportshøjskolen
+Vest Senior,2013-11-16,male -77kg,Kasper Bredahl,77.0,77.0,-82.0,83.0,100.0,105.0,-108.0,83.0,105.0,188.0,17,VK 49
+Vest Senior,2013-11-16,male -77kg,Søren Larsen,76.1,75.0,80.0,-83.0,93.0,-100.0,-100.0,80.0,93.0,173.0,26,Sportshøjskolen
+Vest Senior,2013-11-16,male -77kg,Jens Pedersen,75.5,-73.0,73.0,77.0,87.0,-90.0,93.0,77.0,93.0,170.0,25,AK Jyden
+Vest Senior,2013-11-16,male -77kg,Lasse Carøe Larsen,76.3,-70.0,70.0,-75.0,90.0,-94.0,-94.0,70.0,90.0,160.0,20,Løfteriet Vægtløftning
+Vest Senior,2013-11-16,male -85kg,Chris Gejl Gregersen,83.3,113.0,118.0,120.0,130.0,138.0,141.0,120.0,141.0,261.0,22,Sportshøjskolen
+Vest Senior,2013-11-16,male -85kg,Timmy Wæxfeldt,82.5,90.0,95.0,-100.0,120.0,125.0,132.0,95.0,132.0,227.0,24,Sportshøjskolen
+Vest Senior,2013-11-16,male -85kg,Peter Banke,84.8,102.0,-110.0,-114.0,-120.0,124.0,-132.0,102.0,124.0,226.0,44,VK 49
+Vest Senior,2013-11-16,male -85kg,Jan Severinsen,83.5,100.0,104.0,107.0,110.0,114.0,118.0,107.0,118.0,225.0,34,AK Jyden
+Vest Senior,2013-11-16,male -85kg,Niklas Sloth,83.2,95.0,100.0,-105.0,-115.0,115.0,118.0,100.0,118.0,218.0,26,AK Jyden
+Vest Senior,2013-11-16,male -85kg,Michaell Floyd Weber Thorsager,81.5,90.0,96.0,-100.0,107.0,-114.0,-121.0,96.0,107.0,203.0,22,Løfteriet Vægtløftning
+Vest Senior,2013-11-16,male -85kg,Nikita Kislichko,77.8,70.0,75.0,-77.0,83.0,86.0,87.0,75.0,87.0,162.0,25,AK Jyden
+Vest Senior,2013-11-16,male -94           kg,Odisho Warda,93.2,95.0,100.0,-103.0,125.0,129.0,135.0,100.0,135.0,235.0,23,Århus Atlet Klub
+Vest Senior,2013-11-16,male -94           kg,Martin Roed,90.5,-95.0,95.0,-102.0,125.0,130.0,140.0,95.0,140.0,235.0,26,AK Jyden
+Vest Senior,2013-11-16,male -94           kg,Frederik Rønne Pachler,90.9,90.0,95.0,-98.0,110.0,115.0,-118.0,95.0,115.0,210.0,25,AK Jyden
+Vest Senior,2013-11-16,male -105          kg,Jesper Hørby Olsen,101.0,108.0,112.0,116.0,129.0,-134.0,-136.0,116.0,129.0,245.0,31,Sportshøjskolen
+Vest Senior,2013-11-16,male -105          kg,Anders Galaly,95.1,103.0,-108.0,108.0,125.0,-131.0,-131.0,108.0,125.0,233.0,26,AK Jyden
+Vest Senior,2013-11-16,male -105          kg,Torben Troldvad,97.2,90.0,-93.0,-93.0,115.0,120.0,-126.0,90.0,120.0,210.0,33,Løfteriet Vægtløftning
+Vest Senior,2013-11-16,male -105          kg,Søren Jørgensen,98.2,80.0,-85.0,87.0,108.0,113.0,116.0,87.0,116.0,203.0,21,VK 49
+Vest Senior,2013-11-16,male -105          kg,Klaus Nielsen,98.5,65.0,72.0,-80.0,90.0,-102.0,105.0,72.0,105.0,177.0,21,VK 49
+Vest Senior,2013-11-16,female -53           kg,Majken Valgaard Hansen,50.6,35.0,-39.0,-39.0,50.0,55.0,58.0,35.0,58.0,93.0,24,Sportshøjskolen
+Vest Senior,2013-11-16,female -53           kg,Nanna Filippa Habekost Berny,51.9,-34.0,-34.0,-34.0,44.0,46.0,48.0,0.0,48.0,0.0,13,Forum
+Vest Senior,2013-11-16,female -58           kg,Helene Bach Kjær,55.2,48.0,51.0,55.0,66.0,-70.0,70.0,55.0,70.0,125.0,22,Sportshøjskolen
+Vest Senior,2013-11-16,female -58           kg,Cecilie Claville Christiansen,57.4,50.0,53.0,56.0,60.0,65.0,-69.0,56.0,65.0,121.0,22,Sportshøjskolen
+Vest Senior,2013-11-16,female -58           kg,Sandra Høgfeldt Jensen,55.5,50.0,-55.0,-55.0,-60.0,60.0,63.0,50.0,63.0,113.0,19,Løfteriet Vægtløftning
+Vest Senior,2013-11-16,female -69           kg,Sara Ellegaard,63.1,61.0,65.0,-68.0,74.0,78.0,-80.0,65.0,78.0,143.0,20,AK Jyden
+Vest Senior,2013-11-16,female -75           kg,Susanne Sørensen,69.4,48.0,51.0,53.0,58.0,61.0,-64.0,53.0,61.0,114.0,29,AK Jyden
+Vest Senior,2013-11-16,female +75kg,Maria Mikkelsen,86.5,51.0,54.0,-57.0,61.0,65.0,-67.0,54.0,65.0,119.0,20,AK Jyden

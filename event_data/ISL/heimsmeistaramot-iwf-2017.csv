@@ -1,0 +1,48 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Hsing-Chun Kuo,57.6,99.0,102.0,105.0,126.0,131.0,135.0,105.0,135.0,240.0,24,TPE,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Sukanya Srisurat,56.42,99.0,102.0,105.0,117.0,120.0,-124.0,105.0,120.0,225.0,22,THA,U23
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Rebeka Koha,57.55,94.0,98.0,101.0,114.0,118.0,121.0,101.0,121.0,222.0,19,LAT,U20
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Mikiko Andoh,57.87,-93.0,93.0,-95.0,123.0,126.0,-130.0,93.0,126.0,219.0,25,JPN,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Maria Escobar Guerrero,57.64,93.0,96.0,-99.0,116.0,119.0,122.0,96.0,122.0,218.0,37,ECU,M35
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Quisia Guicho Recio,57.81,87.0,89.0,91.0,118.0,121.0,-123.0,91.0,121.0,212.0,30,MEX,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Maria Lobon Viafara,57.9,93.0,95.0,-98.0,112.0,-117.0,-119.0,95.0,112.0,207.0,22,COL,U23
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Evagjelia Veli,56.9,90.0,-94.0,-94.0,110.0,-113.0,113.0,90.0,113.0,203.0,26,ALB,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Tali Darsigny,57.76,84.0,-87.0,87.0,103.0,107.0,109.0,87.0,109.0,196.0,19,KAN,U20
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Þuríður Erla Helgadóttir,57.65,79.0,83.0,86.0,97.0,103.0,108.0,86.0,108.0,194.0,26,ICE,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Jennifer Lombardo,55.88,81.0,83.0,-85.0,100.0,105.0,108.0,83.0,108.0,191.0,26,ITA,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Katarzyna Kraska,57.85,80.0,82.0,-84.0,-108.0,108.0,-113.0,82.0,108.0,190.0,24,POL,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Irina-Lacramioara Lepsa,57.75,-82.0,82.0,-85.0,98.0,102.0,-105.0,82.0,102.0,184.0,25,ROM,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Rachel Leblanc-Bazinet,57.43,-76.0,76.0,78.0,98.0,-101.0,-101.0,78.0,98.0,176.0,29,KAN,S
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Laura Rachel Hewitt,57.43,75.0,79.0,-82.0,93.0,-99.0,-99.0,79.0,93.0,172.0,23,GBR,U23
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Muattar Nabieva,57.05,90.0,94.0,97.0,-113.0,-113.0,-115.0,97.0,0.0,0.0,21,UZB,U23
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Karool Blanco Gonzales,57.77,-93.0,-93.0,-93.0,-111.0,-111.0,111.0,0.0,111.0,0.0,22,COL,U23
+Heimsmeistaramót (IWF),2017-12-05,female 58 kg,Kim Sohwa,57.86,89.0,-92.0,-92.0,-110.0,-110.0,-110.0,89.0,0.0,0.0,25,KOR,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Loredana-Elena Toma,62.87,103.0,106.0,109.0,123.0,126.0,128.0,109.0,128.0,237.0,22,ROM,U23
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Lina Marcela Rivas Ordonez,62.51,101.0,-104.0,-104.0,120.0,124.0,-127.0,101.0,124.0,225.0,27,COL,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Mercedes Isabel Perez Tigrero,62.69,97.0,-101.0,101.0,-123.0,-124.0,124.0,101.0,124.0,225.0,30,COL,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Rattanawan Wamalun,62.63,92.0,96.0,98.0,124.0,-127.0,127.0,98.0,127.0,225.0,22,THA,U23
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Maude Charron,62.72,95.0,99.0,102.0,118.0,-122.0,122.0,102.0,122.0,224.0,24,KAN,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Sarah Davies,62.84,88.0,-91.0,-93.0,118.0,121.0,-124.0,88.0,121.0,209.0,25,GBR,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Maria Grazia Alemanno,62.13,90.0,93.0,95.0,110.0,-113.0,113.0,95.0,113.0,208.0,27,ITA,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Nien-Hsin Chiang,60.8,-90.0,-90.0,90.0,114.0,118.0,-122.0,90.0,118.0,208.0,20,TPE,U20
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Akane Yoshida,61.86,87.0,90.0,92.0,112.0,115.0,-117.0,92.0,115.0,207.0,23,JPN,U23
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Mahassen Hala Fattouh,62.8,86.0,89.0,91.0,108.0,113.0,-117.0,91.0,113.0,204.0,19,LBN,U20
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Eri Mitsuke,62.6,-88.0,88.0,-92.0,110.0,113.0,115.0,88.0,115.0,203.0,25,JPN,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Anni Vuohijoki,62.73,-90.0,-90.0,90.0,-112.0,112.0,-120.0,90.0,112.0,202.0,29,FIN,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Mona Pretorius,62.39,-88.0,88.0,-91.0,-112.0,112.0,-115.0,88.0,112.0,200.0,29,RSA,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Irene Martinez Santiago,62.31,-92.0,92.0,-97.0,100.0,105.0,-108.0,92.0,105.0,197.0,24,ESP,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Yadira Maria Nazareno Peralta,62.99,83.0,87.0,89.0,103.0,108.0,-112.0,89.0,108.0,197.0,21,ECU,U23
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Galya Anetova Shatova,62.7,85.0,-88.0,88.0,105.0,108.0,-110.0,88.0,108.0,196.0,16,BUL,U17
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Björk Óðinsdóttir,62.82,82.0,85.0,-88.0,106.0,109.0,-112.0,85.0,109.0,194.0,29,ICE,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Saara Retulainen,62.92,84.0,87.0,89.0,99.0,104.0,-109.0,89.0,104.0,193.0,24,FIN,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Anuujin Ganzorig,62.85,84.0,87.0,-90.0,100.0,106.0,-109.0,87.0,106.0,193.0,19,MGL,U20
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Madalina-Bianca Molie,60.34,87.0,-91.0,-92.0,105.0,-111.0,-112.0,87.0,105.0,192.0,21,ROM,U23
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Eldi Jhasmin Parades Vasquez,62.72,77.0,80.0,83.0,103.0,107.0,-109.0,83.0,107.0,190.0,17,PER,U17
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Thi Tuyet Nguyen,62.81,89.0,0.0,0.0,-124.0,-125.0,-125.0,89.0,0.0,0.0,21,VIE,U23
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Angelica Roos,60.9,-85.0,-85.0,-86.0,0.0,0.0,0.0,0.0,0.0,0.0,28,SWE,S
+Heimsmeistaramót (IWF),2017-12-05,female 63 kg,Jessica Maria Lucero,61.76,-90.0,-91.0,-91.0,110.0,-114.0,114.0,0.0,114.0,0.0,28,USA,S
+Heimsmeistaramót (IWF),2017-12-05,female 69 kg,Patricia Strenius,68.72,94.0,-99.0,-99.0,121.0,-127.0,127.0,94.0,127.0,221.0,28,SWE,S
+Heimsmeistaramót (IWF),2017-12-05,female 69 kg,Sólveig Sigurðardóttir,67.93,82.0,-86.0,-86.0,-103.0,104.0,108.0,82.0,108.0,190.0,22,ICE,U23
+Heimsmeistaramót (IWF),2017-12-05,female 69 kg,Aníta Líf Aradóttir,67.29,-78.0,78.0,-81.0,100.0,104.0,-111.0,78.0,104.0,182.0,29,ICE,S
+Heimsmeistaramót (IWF),2017-12-05,female 90 kg,Meri Ilmarinen,77.14,100.0,-102.0,102.0,121.0,124.0,-126.0,102.0,124.0,226.0,26,FIN,S
+Heimsmeistaramót (IWF),2017-12-05,male 69 kg,Tim Kring,66.21,142.0,0.0,0.0,175.0,0.0,0.0,142.0,175.0,317.0,27,DEN,S

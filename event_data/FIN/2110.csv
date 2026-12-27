@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Helsingin piirikunnalliset kilpailut (Herakles),2022-12-01,female 71,Majamaa Karoliina,70.8,52.0,0,0,64.0,0,0,52.0,64.0,116.0,51,PorPa,pk
+Helsingin piirikunnalliset kilpailut (Herakles),2022-12-01,male 81,Hietanen Ismo,74.1,58.0,0,0,88.0,0,0,58.0,88.0,146.0,59,HeTa,pk
+Helsingin piirikunnalliset kilpailut (Herakles),2022-12-01,male 89,Salmi Jussi,86.7,92.0,0,0,122.0,0,0,92.0,122.0,214.0,40,Herakles,pk

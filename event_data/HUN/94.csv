@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Területi mínősítő verseny,2026-06-14,male férfi 79 kg,Trinfa Lóránd,71.95,48.0,52.0,-55.0,60.0,65.0,-68.0,52.0,65.0,117.0,15,Tatabányai Sport Club,Serdülő
+Területi mínősítő verseny,2026-06-14,male férfi 88 kg,Németh Rudolf,87.15,54.0,-57.0,-57.0,60.0,65.0,70.0,54.0,70.0,124.0,13,Oroszlányi Szabadidő Egyesület,Serdülő
+Területi mínősítő verseny,2026-06-14,male férfi 88 kg,Kiss Bálint,84.55,45.0,50.0,55.0,55.0,60.0,-68.0,55.0,60.0,115.0,16,Tatabányai Sport Club,Ifjúsági
+Területi mínősítő verseny,2026-06-14,male férfi 71 kg,Molnár Dénes,67.85,50.0,-55.0,-56.0,62.0,66.0,-69.0,50.0,66.0,116.0,21,Budafoki Küzdősport Egyesület,Felnőtt
+Területi mínősítő verseny,2026-06-14,male férfi 94 kg,Trasszer Dávid,91.45,85.0,95.0,-102.0,120.0,127.0,135.0,95.0,135.0,230.0,25,Pécsi Súlyemelő Egyesület,Felnőtt
+Területi mínősítő verseny,2026-06-14,male férfi 110 kg,P. Nagy Bálint,100.95,90.0,96.0,100.0,116.0,125.0,-139.0,100.0,125.0,225.0,32,Nememberek Erőemelő és Rekreációs Sportegyesület,Felnőtt
+Területi mínősítő verseny,2026-06-14,male férfi 79 kg,Bodrogi Ádám,74.55,-84.0,84.0,-88.0,106.0,111.0,-116.0,84.0,111.0,195.0,37,Nememberek Erőemelő és Rekreációs Sportegyesület,M35
+Területi mínősítő verseny,2026-06-14,male férfi 88 kg,Boros János Norbert,82.95,86.0,-89.0,90.0,106.0,109.0,-112.0,90.0,109.0,199.0,48,Győri Atlétikai Club – II. kerület Dózsa,M45
+Területi mínősítő verseny,2026-06-14,male férfi 94 kg,Skuba Zsolt,93.25,75.0,-80.0,80.0,95.0,100.0,-105.0,80.0,100.0,180.0,47,Baranyai Sportegyesület Tata,M45
+Területi mínősítő verseny,2026-06-14,male férfi 88 kg,Balog Béla,86.15,71.0,76.0,-81.0,95.0,102.0,106.0,76.0,106.0,182.0,54,Budafoki Küzdősport Egyesület,M50
+Területi mínősítő verseny,2026-06-14,male férfi 110 kg,Pelyhe Zsolt András,100.55,75.0,80.0,85.0,90.0,100.0,-0.0,85.0,100.0,185.0,53,Budafoki Küzdősport Egyesület,M50
+Területi mínősítő verseny,2026-06-14,male férfi 110 kg,Balázs Szabolcs,95.25,70.0,75.0,80.0,90.0,95.0,-100.0,80.0,95.0,175.0,53,Kisbér Város Sport és Szabadidő Sportegyesülete,M50
+Területi mínősítő verseny,2026-06-14,male férfi + 110 kg,Dezső András,121.15,-48.0,-48.0,48.0,60.0,65.0,70.0,48.0,70.0,118.0,55,Oroszlányi Szabadidő Egyesület,M55
+Területi mínősítő verseny,2026-06-14,male férfi 88 kg,Temcsák Imre,82.85,50.0,-55.0,55.0,70.0,75.0,-0.0,55.0,75.0,130.0,67,Műegyetemi Atlétikai és Football Club,M65
+Területi mínősítő verseny,2026-06-14,female női 48 kg,Micskó Vanessza,46.45,21.0,23.0,24.0,23.0,26.0,-29.0,24.0,26.0,50.0,15,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Területi mínősítő verseny,2026-06-14,female női 53 kg,Nagy Bianka,49.05,25.0,29.0,31.0,37.0,41.0,-43.0,31.0,41.0,72.0,14,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Területi mínősítő verseny,2026-06-14,female női 58 kg,Nick Anna,53.75,21.0,22.0,23.0,30.0,-34.0,35.0,23.0,35.0,58.0,13,Baranyai Sportegyesület Tata,Serdülő
+Területi mínősítő verseny,2026-06-14,female női 63 kg,Burai Anna,58.15,38.0,41.0,-44.0,50.0,53.0,57.0,41.0,57.0,98.0,13,Tatabányai Sport Club,Serdülő
+Területi mínősítő verseny,2026-06-14,female női + 69 kg,Csomor Jázmin,107.25,30.0,32.0,-33.0,37.0,41.0,43.0,32.0,43.0,75.0,15,Kisbér Város Sport és Szabadidő Sportegyesülete,Serdülő
+Területi mínősítő verseny,2026-06-14,female női + 69 kg,Szemcsó Zorka Liza,75.85,26.0,-28.0,-28.0,30.0,33.0,36.0,26.0,36.0,62.0,13,Tatabányai Sport Club,Serdülő
+Területi mínősítő verseny,2026-06-14,female női 58 kg,Hopp Kata,57.15,23.0,27.0,30.0,40.0,43.0,45.0,30.0,45.0,75.0,19,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Területi mínősítő verseny,2026-06-14,female női 77 kg,Ungi Borbála Bolda,70.45,30.0,33.0,36.0,40.0,44.0,47.0,36.0,47.0,83.0,19,Műegyetemi Atlétikai és Football Club,Junior
+Területi mínősítő verseny,2026-06-14,female női + 86 kg,László Karolina,92.25,25.0,30.0,33.0,30.0,33.0,35.0,33.0,35.0,68.0,19,Budafoki Küzdősport Egyesület,Junior
+Területi mínősítő verseny,2026-06-14,female női 63 kg,Fehér Barbara,60.15,51.0,54.0,57.0,60.0,64.0,67.0,57.0,67.0,124.0,32,Nememberek Erőemelő és Rekreációs Sportegyesület,Felnőtt
+Területi mínősítő verseny,2026-06-14,female női 63 kg,Trasszer Vivien,62.95,50.0,52.0,-53.0,60.0,-63.0,63.0,52.0,63.0,115.0,22,Pécsi Súlyemelő Egyesület,Felnőtt
+Területi mínősítő verseny,2026-06-14,female női 63 kg,Palumby Éva,61.75,27.0,30.0,-33.0,32.0,38.0,-42.0,30.0,38.0,68.0,54,Budafoki Küzdősport Egyesület,Felnőtt
+Területi mínősítő verseny,2026-06-14,female női 77 kg,Maász Marietta,72.7,47.0,51.0,54.0,67.0,71.0,-74.0,54.0,71.0,125.0,25,Scarbantia Súlyemelő Egyesület,Felnőtt
+Területi mínősítő verseny,2026-06-14,female női 86 kg,Szabó Alexa Fanni,81.75,30.0,34.0,-38.0,48.0,51.0,-54.0,34.0,51.0,85.0,29,Scarbantia Súlyemelő Egyesület,Felnőtt

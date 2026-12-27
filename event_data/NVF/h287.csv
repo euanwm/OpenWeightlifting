@@ -1,0 +1,64 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 69kg,Gunnar Reiakvam,0,92.5,0,0,112.5,0,0,92.5,112.5,205.0,0,Tambarskjelvar IL,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 77kg,Vidar Sæland,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Vigrestad IK,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 85kg,Roger Trones,0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,0,T&IL National,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 85kg,Trond Kvilhaug,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Nidelv IL,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 85kg,Per Berger Olsen,0,87.5,0,0,110.0,0,0,87.5,110.0,197.5,0,T&IL National,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 94kg,Ole Erik Raad,0,117.5,0,0,0,0,0,117.5,0.0,0.0,0,Trondheim AK,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 94kg,Ole Jakob Aas,0,105.0,0,0,135.0,0,0,105.0,135.0,240.0,0,T&IL National,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 94kg,Petter N. Sæterdal,0,100.0,0,0,115.0,0,0,100.0,115.0,215.0,0,MILO IL,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 94kg,Stig Mistereggen,0,80.0,0,0,115.0,0,0,80.0,115.0,195.0,0,IL Kraftsport,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 105kg,Tore Farsund,0,90.0,0,0,0,0,0,90.0,0.0,0.0,0,Førde IL,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV +105kg,Knut Ivar Borgen,0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,Tønsberg-Kam.,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV +105kg,Ove Varlid,0,0,0,0,117.5,0,0,0.0,117.5,0.0,0,Førde IL,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 56kg,Richard Bergmann,0,42.5,0,0,57.5,0,0,42.5,57.5,100.0,0,Nidelv IL,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 69kg,Per Nordstrand,0,82.5,0,0,102.5,0,0,82.5,102.5,185.0,0,Nidelv IL,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 77kg,Bjørn Vidar Rasmussen,0,92.5,0,0,117.5,0,0,92.5,117.5,210.0,0,T&IL National,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 77kg,Tore Bjørnsen,0,92.5,0,0,117.5,0,0,92.5,117.5,210.0,0,Stavanger VK,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 77kg,Kjell Magne Sunde,0,60.0,0,0,80.0,0,0,60.0,80.0,140.0,0,Stavanger VK,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 85kg,Sigvald Monsen,0,85.0,0,0,107.5,0,0,85.0,107.5,192.5,0,Stavanger VK,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 85kg,Tor Magnussen,0,80.0,0,0,97.5,0,0,80.0,97.5,177.5,0,IL Kraftsport,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 85kg,Roald Bjerkholt,0,70.0,0,0,85.0,0,0,70.0,85.0,155.0,0,Larvik AK,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 94kg,Johan Thonerud,0,97.5,0,0,122.5,0,0,97.5,122.5,220.0,0,T&IL National,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 94kg,Oddmund Frafjord,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Stavanger VK,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 94kg,Tom Farsund,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Førde IL,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 56kg,Erik Eide,0,0,0,0,90.0,0,0,0.0,90.0,0.0,0,Stavanger VK,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Ungdom Menn 56kg,Åsmund Sveinsvoll,0,67.5,0,0,82.5,0,0,67.5,82.5,150.0,0,Voll IL,Ungdom Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 85kg,Håvar Røyseth,0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,Tambarskjelvar IL,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV 105kg,Eskil Lian,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Trondheim AK,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV +105kg,Jan Nystrøm,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Trondheim AK,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn EV +105kg,Thor Underhaug,0,107.5,0,0,125.0,0,0,107.5,125.0,232.5,0,Tønsberg-Kam.,Veteran Menn EV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 62kg,Ketil Eriksen,0,80.0,0,0,100.0,0,0,80.0,100.0,180.0,0,Trondheim AK,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 62kg,Jostein Frøyd,0,82.5,0,0,105.0,0,0,82.5,105.0,187.5,0,Larvik AK,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 62kg,Anders By,0,80.0,0,0,102.5,0,0,80.0,102.5,182.5,0,Nidelv IL,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 69kg,Trond Skifjeld,0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,0,Grenland Atletklubb,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 69kg,Atle Rønning,0,102.5,0,0,145.0,0,0,102.5,145.0,247.5,0,Rjukan Idrettslag,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 77kg,Per Arne Marstad,0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,0,Tønsberg-Kam.,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 77kg,Geir Inge Sørvåg,0,115.0,0,0,135.0,0,0,115.0,135.0,250.0,0,Tysvær VK,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 77kg,Per Hordnes,0,105.0,0,0,0,0,0,105.0,0.0,0.0,0,AK Bjørgvin,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 77kg,Steinar Kvame,0,112.5,0,0,130.0,0,0,112.5,130.0,242.5,0,Tambarskjelvar IL,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 77kg,Morten Gjersvik,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Vigrestad IK,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 77kg,Hadi Jouhar,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Gjøvik AK,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,female - Senior Kvinner 58kg,Anita Kristoffersen,0,50.0,0,0,62.5,0,0,50.0,62.5,112.5,0,Stavanger VK,Senior Kvinner,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,female - Senior Kvinner 63kg,Hilde Kaland,0,45.0,0,0,60.0,0,0,45.0,60.0,105.0,0,AK Bjørgvin,Senior Kvinner,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,female - Senior Kvinner +75kg,Katarina Sederholm Hoff,0,75.0,0,0,90.0,0,0,75.0,90.0,165.0,0,Trondheim AK,Senior Kvinner,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 85kg,Jarle Hammersvik,0,122.5,0,0,155.0,0,0,122.5,155.0,277.5,0,Stavanger VK,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 85kg,Trond Arild Smedshammer,0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,Gjøvik AK,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 85kg,Kjetil Lindanger,0,125.0,0,0,150.0,0,0,125.0,150.0,275.0,0,Haugesund VK,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 85kg,Lars Vegard Jahnsen,0,105.0,0,0,135.0,0,0,105.0,135.0,240.0,0,Tønsberg-Kam.,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 85kg,Roy Morten Dahl,0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,Nidelv IL,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 94kg,Thomas Lilleborgen,0,120.0,0,0,157.5,0,0,120.0,157.5,277.5,0,T&IL National,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 94kg,Patrick Læret,0,100.0,0,0,132.5,0,0,100.0,132.5,232.5,0,Tønsberg-Kam.,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 94kg,Alexander Bahmanyar,0,122.5,0,0,0,0,0,122.5,0.0,0.0,0,T&IL National,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 105kg,Vidar Vassliås,0,137.5,0,0,0,0,0,137.5,0.0,0.0,0,Tambarskjelvar IL,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 105kg,Børge Aadland,0,127.5,0,0,170.0,0,0,127.5,170.0,297.5,0,Tysvær VK,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 105kg,Richard Foyn Markeng,0,135.0,0,0,0,0,0,135.0,0.0,0.0,0,Tønsberg-Kam.,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV 105kg,Terje Bjerke,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,IL Kraftsport,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn +105kg,Per Olav Dagsland,0,115.0,0,0,157.5,0,0,115.0,157.5,272.5,0,Haugesund VK,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Veteran Menn YV +105kg,Roar Hoff,0,127.5,0,0,162.5,0,0,127.5,162.5,290.0,0,Trondheim AK,Veteran Menn YV,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 77kg,Jan Robert Solli,0,120.0,0,0,160.0,0,0,120.0,160.0,280.0,0,Tønsberg-Kam.,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 85kg,Ørjan Østhus,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Tysvær VK,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 94kg,Odd Gunnar Røyseth,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Tambarskjelvar IL,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Junior Menn 94kg,Geir Grønnevik,0,0,0,0,0,0,0,0.0,0.0,0.0,0,Tambarskjelvar IL,Junior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn 105kg,Geir Johansen,0,0,0,0,172.5,0,0,0.0,172.5,0.0,0,T&IL National,Senior Menn,Førde
+Førde IL/Tamb. NM Senior / Veteran,2000-03-03,male - Senior Menn +105kg,Stian Grimseth,0,185.0,0,0,220.0,0,0,185.0,220.0,405.0,0,Tambarskjelvar IL,Senior Menn,Førde

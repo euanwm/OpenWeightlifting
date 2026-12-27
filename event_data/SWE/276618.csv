@@ -1,0 +1,40 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 2022 Olofström,2022-04-02,male -55kg,Caspian RASMUSSEN,48.75,30.0,33.0,-35.0,35.0,40.0,43.0,33.0,43.0,76.0,12,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -73kg,Tolga MOL,72.15,95.0,98.0,101.0,120.0,125.0,130.0,101.0,130.0,231.0,37,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,male -73kg,Mikael OLSSON,73.0,70.0,75.0,-0.0,90.0,95.0,100.0,75.0,100.0,175.0,51,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -73kg,Linus ALVEHEIM,70.55,60.0,65.0,70.0,75.0,80.0,85.0,70.0,85.0,155.0,21,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,male -81kg,Henrik BENGTSSON,78.1,72.0,77.0,80.0,-94.0,96.0,100.0,80.0,100.0,180.0,38,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,male -81kg,Ville STYRLIND,77.25,70.0,75.0,-80.0,90.0,-95.0,97.0,75.0,97.0,172.0,19,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -81kg,Henrik ANDERSSON,80.95,65.0,-68.0,69.0,75.0,78.0,85.0,69.0,85.0,154.0,44,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,male -81kg,Roy ANDERSSON,73.2,55.0,60.0,-65.0,65.0,70.0,75.0,60.0,75.0,135.0,50,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,male -89kg,William BLOMQVIST,86.4,100.0,105.0,110.0,120.0,126.0,131.0,110.0,131.0,241.0,25,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -89kg,Max BONA,87.1,90.0,95.0,-100.0,113.0,118.0,123.0,95.0,123.0,218.0,17,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -89kg,Simon TORIKKA,85.4,85.0,90.0,95.0,110.0,115.0,120.0,95.0,120.0,215.0,28,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,male -89kg,Rickard LÖVDAHL,83.55,68.0,73.0,78.0,93.0,-100.0,-100.0,78.0,93.0,171.0,44,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -89kg,Milton ARVIDSSON,86.45,46.0,50.0,53.0,57.0,60.0,63.0,53.0,63.0,116.0,14,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,male -96kg,Jimmy LUND,90.5,95.0,100.0,105.0,118.0,-125.0,128.0,105.0,128.0,233.0,45,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,male -96kg,Elias LUNDQVIST,92.55,93.0,98.0,-101.0,115.0,123.0,-127.0,98.0,123.0,221.0,21,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -96kg,Mikael ANDERSSON,90.15,75.0,80.0,-85.0,100.0,107.0,112.0,80.0,112.0,192.0,40,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -96kg,Pontus KRISTOFFERSSON,92.95,55.0,60.0,-65.0,80.0,85.0,-90.0,60.0,85.0,145.0,61,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,male -102kg,Elias AXELSSON,96.9,95.0,-100.0,100.0,-115.0,-115.0,115.0,100.0,115.0,215.0,18,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,male -102kg,Piotr ANDRUKIEWICZ,97.9,83.0,88.0,91.0,108.0,114.0,119.0,91.0,119.0,210.0,42,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,male +109kg,Elvis PERSSON,115.15,80.0,83.0,-86.0,105.0,110.0,115.0,83.0,115.0,198.0,16,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,male +109kg,Daniel SANDBERG,109.3,76.0,81.0,-88.0,102.0,107.0,-112.0,81.0,107.0,188.0,51,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,female -45kg,Saga HEISKANEN,43.05,31.0,33.0,34.0,41.0,44.0,-45.0,34.0,44.0,78.0,13,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,female -55kg,Millie KARLSSON,54.6,46.0,-48.0,-48.0,62.0,65.0,67.0,46.0,67.0,113.0,15,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,female -59kg,Freya KOSKELA,58.65,56.0,58.0,-61.0,75.0,78.0,-81.0,58.0,78.0,136.0,13,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,female -59kg,Sara LUNDGREN,58.45,48.0,52.0,-55.0,65.0,69.0,-73.0,52.0,69.0,121.0,25,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,female -59kg,Chanica NORD,56.85,45.0,48.0,-50.0,60.0,64.0,-68.0,48.0,64.0,112.0,45,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,female -59kg,Ellen LÖVDAHL,58.3,-42.0,42.0,-45.0,50.0,54.0,56.0,42.0,56.0,98.0,17,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,female -64kg,Liv ORTIZ ANDERSON,62.9,60.0,-64.0,64.0,80.0,83.0,86.0,64.0,86.0,150.0,26,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,female -64kg,Hanna SUUA,63.15,47.0,50.0,52.0,53.0,58.0,-61.0,52.0,58.0,110.0,28,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,female -71kg,Matilda MATTSSON,67.75,42.0,45.0,-48.0,53.0,56.0,58.0,45.0,58.0,103.0,23,Olofströms FK
+Serie 2 2022 Olofström,2022-04-02,female -71kg,Wilma SAMUELSSON OLSSON,67.85,38.0,41.0,-44.0,55.0,-60.0,60.0,41.0,60.0,101.0,20,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,female -76kg,Matilda MADRUSAN,72.3,60.0,65.0,68.0,75.0,79.0,83.0,68.0,83.0,151.0,20,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,female -76kg,Sabina HJELMBERG,74.45,63.0,67.0,-71.0,80.0,-85.0,-88.0,67.0,80.0,147.0,30,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,female -76kg,Maria HJALMARSSON,74.55,55.0,59.0,63.0,73.0,76.0,80.0,63.0,80.0,143.0,31,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,female -76kg,Emmie OLSSON,74.35,42.0,45.0,-50.0,55.0,-58.0,-58.0,45.0,55.0,100.0,17,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,female -81kg,Alice ENGSTRÖM,79.15,-55.0,55.0,61.0,70.0,75.0,80.0,61.0,80.0,141.0,16,Växjö AK
+Serie 2 2022 Olofström,2022-04-02,female -87kg,Josefine HASSESSON,81.35,68.0,71.0,75.0,88.0,90.0,93.0,75.0,93.0,168.0,32,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,female -87kg,Elina BÖRJESSON,85.75,61.0,-65.0,65.0,80.0,85.0,-90.0,65.0,85.0,150.0,19,Ronneby AK
+Serie 2 2022 Olofström,2022-04-02,female +87kg,Bea MAGNSTEDT,108.8,32.0,35.0,38.0,50.0,55.0,-57.0,38.0,55.0,93.0,17,Olofströms FK

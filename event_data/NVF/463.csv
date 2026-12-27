@@ -1,13 +1,42 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner,Ane Westrheim,71,62,66,72,85,90,94,72,94,166
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner,Asta Rønning Fjærli,71,60,-63,-63,75,77,79,60,79,139
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner,Celine Mariell Båtnes,64,65,-69,69,90,94,98,69,98,167
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner,Iselin Hatlenes,64,64,67,-69,76,-79,80,67,80,147
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner,Karoline Merli,71,60,63,-66,73,77,-80,63,77,140
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Veteran Kvinner over 35,Kine Krøs,55,53,-57,57,73,76,78,57,78,135
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Ungdom Kvinner,Mariell Endestad Hellevang,76,63,66,-68,80,83,-86,66,83,149
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner,Ragnhild Haug Lillegård,64,67,70,-73,87,90,-92,70,90,160
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner,Sarah Hovden Øvsthus,55,73,75,-77,-92,-92,-92,75,0.0,0.0
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Junior Kvinner,Tine Rognaldsen Pedersen,76,-83,83,-85,106,-109,-109,83,106,189
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Junior Kvinner,Trine Endestad Hellevang,87,72,75,-78,90,93,96,75,96,171
-Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Junior Kvinner,Tuva Loodtz,71,65,-68,-68,-90,90,93,65,93,158
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Veteran Kvinner over 35 55kg,Kine Krøs,0,53,-57,57,73,76,78,57,78,135,0,Spydeberg Atletene,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 64kg,Ragnhild Haug Lillegård,0,67,70,-73,87,90,-92,70,90,160,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 64kg,Celine Mariell Båtnes,0,65,-69,69,90,94,98,69,98,167,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 64kg,Iselin Hatlenes,0,64,67,-69,76,-79,80,67,80,147,0,AK Bjørgvin,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,73,75,-77,-92,-92,-92,75,0.0,0.0,0,AK Bjørgvin,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 71kg,Asta Rønning Fjærli,0,60,-63,-63,75,77,79,60,79,139,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Junior Kvinner 76kg,Tine Rognaldsen Pedersen,0,-83,83,-85,106,-109,-109,83,106,189,0,Tambarskjelvar IL,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Junior Kvinner 87kg,Trine Endestad Hellevang,0,72,75,-78,90,93,96,75,96,171,0,Tambarskjelvar IL,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Ungdom Kvinner 76kg,Mariell Endestad Hellevang,0,63,66,-68,80,83,-86,66,83,149,0,Tambarskjelvar IL,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 71kg,Karoline Merli,0,60,63,-66,73,77,-80,63,77,140,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Junior Kvinner 71kg,Tuva Loodtz,0,65,-68,-68,-90,90,93,65,93,158,0,AK Bjørgvin,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 71kg,Ane Westrheim,0,62,66,72,85,90,94,72,94,166,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 76kg,Tinna Henriette Ringsaker,0,84,87,-90,109,113,-115,87,113,200,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 71kg,Marit Årdalsbakke,0,86,89,-91,100,105,-111,89,105,194,0,Tambarskjelvar IL,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 87kg,Lone Kalland,0,82,85,88,-106,106,110,88,110,198,0,Tambarskjelvar IL,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Junior Kvinner 64kg,Sandra Nævdal,0,69,71,73,85,88,90,73,90,163,0,AK Bjørgvin,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 71kg,Sara Broe Østvold,0,-64,64,67,-79,79,82,67,82,149,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 71kg,Julia Jordanger Loen,0,86,88,-90,107,112,-115,88,112,200,0,Breimsbygda IL,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 71kg,Frida Baade,0,64,-67,67,83,87,90,67,90,157,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Senior Kvinner 76kg,Victoria Wille Waage,0,62,65,67,-82,-87,-87,67,0.0,0.0,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,female - Ungdom Kvinner 71kg,Edle Eik Litland,0,66,70,-73,90,-94,-95,70,90,160,0,AK Bjørgvin,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Veteran Menn over 45 109kg,Børge Aadland,0,105,109,112,145,153,-156,112,153,265,0,AK Bjørgvin,Veteran Menn over 45,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 81kg,Runar Klungervik,0,95,100,105,115,120,125,105,125,230,0,Hitra VK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Veteran Menn over 35 109kg,Jon Peter Ueland,0,100,105,109,133,137,141,109,141,250,0,Vigrestad IK,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 102kg,Sindre K. Nesheim,0,110,-114,114,142,146,150,114,150,264,0,AK Bjørgvin,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 81kg,Marius Haranes,0,92,97,100,110,115,-118,100,115,215,0,Hitra VK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 96kg,Nikolai Gobel,0,90,96,-100,120,125,128,96,128,224,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Veteran Menn over 55 102kg,Alexander Bahmanyar,0,85,-90,91,120,125,-130,91,125,216,0,Spydeberg Atletene,Veteran Menn over 55,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Junior Menn 89kg,Even Matningsdal,0,104,107,110,124,127,-130,110,127,237,0,Vigrestad IK,Junior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 81kg,Jonas Grønstad,0,100,105,-110,125,130,133,105,133,238,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Junior Menn 73kg,Rasmus Heggvik Aune,0,90,95,-100,116,120,-123,95,120,215,0,Hitra VK,Junior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn +109kg,Jørgen Kjellevand,0,130,135,138,160,-168,168,138,168,306,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 89kg,Adrian Henneli,0,113,117,120,134,140,147,120,147,267,0,AK Bjørgvin,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Veteran Menn over 45 89kg,Ronny Matnisdal,0,120,123,-126,135,-140,-140,123,135,258,0,Vigrestad IK,Veteran Menn over 45,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn +109kg,Tord Gravdal,0,120,-122,-122,-150,-150,0,120,0.0,0.0,0,Vigrestad IK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 96kg,Roy Sømme Ommedal,0,112,116,-120,145,151,156,116,156,272,0,Vigrestad IK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 89kg,Remy Heggvik Aune,0,112,116,118,145,150,153,118,153,271,0,Hitra VK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 102kg,Vetle Andersen,0,129,134,138,145,-153,-153,138,145,283,0,AK Bjørgvin,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 89kg,Håkon Lorentzen,0,-110,110,114,134,-138,-138,114,134,248,0,AK Bjørgvin,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 109kg,Mikal Akseth,0,110,115,118,145,-150,-150,118,145,263,0,Hitra VK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Norgesmesterskap Lag,2023-12-09,male - Senior Menn 96kg,Reza Benorouz,0,-123,-123,123,147,-153,-153,123,147,270,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Sumarmót,2015-07-04,female 53 kg,Rakel Ragnheiður Jónsdóttir,48.8,-33.0,33.0,36.0,43.0,48.0,-53.0,36.0,48.0,84.0,16,LFG,U17
+Sumarmót,2015-07-04,female 63 kg,Ásta Karen Kristjánsdóttir,62.1,25.0,30.0,-35.0,45.0,50.0,53.0,30.0,53.0,83.0,27,ARM,S
+Sumarmót,2015-07-04,female 69 kg,Aníta Líf Aradóttir,67.95,60.0,-65.0,65.0,80.0,85.0,-90.0,65.0,85.0,150.0,27,HEN,S
+Sumarmót,2015-07-04,female 69 kg,Hildur Byström,65.8,35.0,-40.0,42.0,55.0,-60.0,-60.0,42.0,55.0,97.0,32,LFH,S
+Sumarmót,2015-07-04,female 69 kg,Lilja Lind Helgadóttir,68.75,55.0,0.0,0.0,0.0,0.0,0.0,55.0,0.0,0.0,19,LFG,U20
+Sumarmót,2015-07-04,male 69 kg,Einar Ingi Jónsson,67.75,96.0,-101.0,-101.0,-115.0,118.0,123.0,96.0,123.0,219.0,19,LFR,U20
+Sumarmót,2015-07-04,male 69 kg,Haraldur Holgeirsson,68.95,70.0,76.0,-82.0,95.0,101.0,-105.0,76.0,101.0,177.0,17,LFG,U17
+Sumarmót,2015-07-04,male 77 kg,Guðmundur Steinn Gíslason Kjeld,71.5,-85.0,85.0,88.0,105.0,110.0,-115.0,88.0,110.0,198.0,20,LFR,U20
+Sumarmót,2015-07-04,male 77 kg,Árni Rúnar Baldursson,69.6,80.0,85.0,90.0,100.0,-110.0,-110.0,90.0,100.0,190.0,20,HEN,U20
+Sumarmót,2015-07-04,male 77 kg,Jón Þórarinn Úlfsson,74.55,75.0,-80.0,-85.0,95.0,105.0,110.0,75.0,110.0,185.0,22,STJ,U23
+Sumarmót,2015-07-04,male 77 kg,Andri Örn Heiðberg,74.5,55.0,60.0,-66.0,80.0,-86.0,86.0,60.0,86.0,146.0,20,LFG,U20
+Sumarmót,2015-07-04,male 77 kg,Áki Jónsson,73.0,40.0,45.0,50.0,65.0,70.0,75.0,50.0,75.0,125.0,30,ARM,S
+Sumarmót,2015-07-04,male 77 kg,Fannar Már Arnarson,76.8,-70.0,-75.0,-75.0,0.0,0.0,0.0,0.0,0.0,0.0,24,LFK,S
+Sumarmót,2015-07-04,male 77 kg,Emil Ragnar Ægisson,76.25,-105.0,-110.0,-110.0,0.0,0.0,0.0,0.0,0.0,0.0,21,MAS,U23
+Sumarmót,2015-07-04,male 85 kg,Jakob Daníel Magnússon,84.5,115.0,120.0,-128.0,140.0,-145.0,-151.0,120.0,140.0,260.0,27,LFH,S
+Sumarmót,2015-07-04,male 85 kg,Stefán Ernir Rossen,77.5,95.0,100.0,-103.0,101.0,112.0,-122.0,100.0,112.0,212.0,21,FH,U23
+Sumarmót,2015-07-04,male 85 kg,Stefán Snær Stefánsson,78.9,75.0,80.0,-86.0,100.0,105.0,-110.0,80.0,105.0,185.0,23,LFG,U23
+Sumarmót,2015-07-04,male 85 kg,Ingimar Jónsson,77.25,70.0,76.0,-82.0,95.0,102.0,106.0,76.0,106.0,182.0,17,LFG,U17
+Sumarmót,2015-07-04,male 85 kg,Bjarki Hlynsson,79.8,70.0,-75.0,-80.0,100.0,-105.0,105.0,70.0,105.0,175.0,20,ARM,U20
+Sumarmót,2015-07-04,male 85 kg,Jón Helgi Ingvarsson,83.9,65.0,70.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,21,ARM,U23
+Sumarmót,2015-07-04,male 85 kg,Einar Orri Pétursson,79.0,-80.0,-85.0,-85.0,0.0,0.0,0.0,0.0,0.0,0.0,36,ARM,M35
+Sumarmót,2015-07-04,male 94 kg,Goði Ómarsson,92.3,92.0,100.0,-107.0,127.0,135.0,140.0,100.0,140.0,240.0,24,LFG,S
+Sumarmót,2015-07-04,male 94 kg,Gunnar Gylfason,91.9,90.0,100.0,-110.0,105.0,115.0,125.0,100.0,125.0,225.0,26,STJ,S
+Sumarmót,2015-07-04,male 94 kg,Vignir Valgeirsson,88.05,92.0,97.0,-102.0,115.0,-120.0,125.0,97.0,125.0,222.0,21,LFG,U23
+Sumarmót,2015-07-04,male 94 kg,Sindri Ingvarsson,93.3,50.0,55.0,60.0,70.0,75.0,80.0,60.0,80.0,140.0,14,ARM,U15
+Sumarmót,2015-07-04,male 105 kg,Ingólfur Þór Ævarsson,98.15,115.0,120.0,-123.0,140.0,-145.0,147.0,120.0,147.0,267.0,24,MAS,S

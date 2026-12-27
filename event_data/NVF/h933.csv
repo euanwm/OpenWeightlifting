@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn 105kg,Espen Bjaaland,0,115.0,0,0,142.5,0,0,115.0,142.5,257.5,0,Gjøvik AK,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn +105kg,Kenneth Heidenberg,0,105.0,0,0,142.5,0,0,105.0,142.5,247.5,0,Lenja AK,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Veteran Menn M2 105kg,Ole Jakob Aas,0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,T&IL National,Veteran Menn M2,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Junior Menn 85kg,Svein Arne Follinglo,0,115.0,0,0,137.5,0,0,115.0,137.5,252.5,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Veteran Menn M2 +105kg,Terje Bjerke,0,130.0,0,0,150.0,0,0,130.0,150.0,280.0,0,Lenja AK,Veteran Menn M2,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn 94kg,Jostein Frøyd,0,130.0,0,0,162.5,0,0,130.0,162.5,292.5,0,Larvik AK,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn +105kg,Geir Johansen,0,132.5,0,0,175.0,0,0,132.5,175.0,307.5,0,Lenja AK,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn 105kg,Richard Foyn Markeng,0,145.0,0,0,175.0,0,0,145.0,175.0,320.0,0,Tønsberg-Kam.,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn 77kg,Marius Hovdum,0,90.0,0,0,105.0,0,0,90.0,105.0,195.0,0,T&IL National,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Junior Menn 77kg,Tor Kristoffer Klethagen,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Veteran Menn M3 +105kg,Karl-Jørgen Hoff,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,T&IL National,Veteran Menn M3,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn 85kg,Hadi Jouhar,0,115.0,0,0,140.0,0,0,115.0,140.0,255.0,0,Gjøvik AK,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Veteran Menn M4 105kg,Johan Thonerud,0,90.0,0,0,120.0,0,0,90.0,120.0,210.0,0,T&IL National,Veteran Menn M4,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Veteran Menn M1 94kg,Lars-Thomas Grønlien,0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,Oslo AK,Veteran Menn M1,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Veteran Menn M2 85kg,Roger Trones,0,100.0,0,0,115.0,0,0,100.0,115.0,215.0,0,Oslo AK,Veteran Menn M2,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn 85kg,Per Arne Marstad,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Tønsberg-Kam.,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Ungdom Menn 50kg,Tom Martin Stensrud,0,20.0,0,0,25.0,0,0,20.0,25.0,45.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Ungdom Menn 50kg,Alexander Aronsen,0,55.0,0,0,67.5,0,0,55.0,67.5,122.5,0,T&IL National,Ungdom Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Ungdom Menn 56kg,Dag Aleksander Klethagen,0,47.5,0,0,57.5,0,0,47.5,57.5,105.0,0,Gjøvik AK,Ungdom Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Veteran Menn M1 62kg,Bjørn Thore Olsen,0,55.0,0,0,75.0,0,0,55.0,75.0,130.0,0,T&IL National,Veteran Menn M1,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Ungdom Menn 69kg,Leik Simon Aas,0,72.5,0,0,90.0,0,0,72.5,90.0,162.5,0,T&IL National,Ungdom Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Ungdom Menn 69kg,Mohammed Mostafei,0,60.0,0,0,70.0,0,0,60.0,70.0,130.0,0,Lenja AK,Ungdom Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Junior Menn 77kg,Pål Kr. Klethagen,0,65.0,0,0,72.5,0,0,65.0,72.5,137.5,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,female - Senior Kvinner 53kg,Tine Rasmussen,0,55.0,0,0,65.0,0,0,55.0,65.0,120.0,0,T&IL National,Senior Kvinner,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,female - Senior Kvinner 63kg,Ruth Kasirye,0,80.0,0,0,95.0,0,0,80.0,95.0,175.0,0,Tønsberg-Kam.,Senior Kvinner,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Junior Menn 85kg,Sune Hagen,0,70.0,0,0,95.0,0,0,70.0,95.0,165.0,0,Tønsberg-Kam.,Junior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Junior Menn 94kg,Jan Kenneth Ludvigsen,0,72.5,0,0,95.0,0,0,72.5,95.0,167.5,0,Lenja AK,Junior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Ungdom Menn 85kg,Asef Mostafaei,0,82.5,0,0,115.0,0,0,82.5,115.0,197.5,0,Lenja AK,Ungdom Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Junior Menn 105kg,Kristoffer Solheimsnes,0,75.0,0,0,105.0,0,0,75.0,105.0,180.0,0,Gjøvik AK,Junior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Senior Menn 85kg,Sindre Madsgaard,0,95.0,0,0,125.0,0,0,95.0,125.0,220.0,0,AK Bjørgvin,Senior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Junior Menn 77kg,Sturle Hordnes,0,95.0,0,0,110.0,0,0,95.0,110.0,205.0,0,AK Bjørgvin,Junior Menn,Gjøvik
+Gjøvik AK Østlandsmesterskapet,2005-01-22,male - Ungdom Menn 85kg,Steinar A. Aas,0,40.0,0,0,55.0,0,0,40.0,55.0,95.0,0,T&IL National,Ungdom Menn,Gjøvik

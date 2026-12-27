@@ -1,0 +1,23 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK NM 5 kamp,2021-09-12,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,79.0,0,0,103.0,0,0,79.0,103.0,182.0,0,AK Bjørgvin,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,77.0,0,0,100.0,0,0,77.0,100.0,177.0,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,female - Senior Kvinner 59kg,Isabell Thorberg,0,52.0,0,0,65.0,0,0,52.0,65.0,117.0,0,Tønsberg-Kam.,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,female - Senior Kvinner 64kg,Sara Broe Østvold,0,56.0,0,0,70.0,0,0,56.0,70.0,126.0,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,female - Senior Kvinner 59kg,Kamilla Storstein Grønnestad,0,63.0,0,0,80.0,0,0,63.0,80.0,143.0,0,Tysvær VK,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,female - Senior Kvinner 64kg,Ine Andersson,0,90.0,0,0,117.0,0,0,90.0,117.0,207.0,0,Tambarskjelvar IL,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,female - Senior Kvinner 76kg,Melissa Schanche,0,87.0,0,0,108.0,0,0,87.0,108.0,195.0,0,Spydeberg Atletene,Senior Kvinner,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 73kg,Michael Rosenberg,0,100.0,0,0,115.0,0,0,100.0,115.0,215.0,0,Elverum AK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 81kg,Daniel Roness,0,0,0,0,155.0,0,0,0.0,155.0,0.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 81kg,Jonas André Grønnhaug,0,108.0,0,0,125.0,0,0,108.0,125.0,233.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 89kg,Jonas Hetland Mong,0,105.0,0,0,135.0,0,0,105.0,135.0,240.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 89kg,Bjarne Bergheim,0,75.0,0,0,0,0,0,75.0,0.0,0.0,0,Breimsbygda IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Veteran Menn M1 81kg,Aron Gem Donerciler,0,80.0,0,0,92.0,0,0,80.0,92.0,172.0,0,Tysvær VK,Veteran Menn M1,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Veteran Menn M3 109kg,Børge Aadland,0,110.0,0,0,149.0,0,0,110.0,149.0,259.0,0,AK Bjørgvin,Veteran Menn M3,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Veteran Menn M4 109kg,Dag Rønnevik,0,80.0,0,0,102.0,0,0,80.0,102.0,182.0,0,Tysvær VK,Veteran Menn M4,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 96kg,Lars Espedal,0,107.0,0,0,125.0,0,0,107.0,125.0,232.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 96kg,Roy Sømme Ommedal,0,105.0,0,0,145.0,0,0,105.0,145.0,250.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 102kg,Edvin Øygard,0,111.0,0,0,126.0,0,0,111.0,126.0,237.0,0,Breimsbygda IL,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 102kg,Victor Boquetale Domez,0,120.0,0,0,150.0,0,0,120.0,150.0,270.0,0,Larvik AK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 109kg,Jørgen Kjellevand,0,130.0,0,0,166.0,0,0,130.0,166.0,296.0,0,Spydeberg Atletene,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn 109kg,Tord Gravdal,0,110.0,0,0,125.0,0,0,110.0,125.0,235.0,0,Vigrestad IK,Senior Menn,Stavernhallen
+Larvik AK NM 5 kamp,2021-09-12,male - Senior Menn +109kg,Kim Eirik Tollefsen,0,155.0,0,0,0,0,0,155.0,0.0,0.0,0,Tønsberg-Kam.,Senior Menn,Stavernhallen

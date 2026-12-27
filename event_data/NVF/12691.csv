@@ -1,6 +1,21 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 35,Dennis Åkre Danielsen,110,100,-110,110,132,-140,-140,110,132,242
-Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 40,Pavel Petukhov,95,90,-94,-94,102,106,-109,90,106,196
-Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 45,Erik Torp Johannessen,110,80,-85,85,105,110,115,85,115,200
-Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 65,Terje Gulvik,85,-65,65,-70,85,-88,88,65,88,153
-Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 80,Ole Kolbjørn Bjerkholt,95,43,46,48,55,58,-60,48,58,106
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 35 110kg,Dennis Åkre Danielsen,0,100,-110,110,132,-140,-140,110,132,242,0,Grenland AK,Veteran Menn over 35,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 40 95kg,Pavel Petukhov,0,90,-94,-94,102,106,-109,90,106,196,0,Grenland AK,Veteran Menn over 40,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 45 110kg,Erik Torp Johannessen,0,80,-85,85,105,110,115,85,115,200,0,Grenland AK,Veteran Menn over 45,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 65 85kg,Terje Gulvik,0,-65,65,-70,85,-88,88,65,88,153,0,Larvik AK,Veteran Menn over 65,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Veteran Menn over 80 95kg,Ole Kolbjørn Bjerkholt,0,43,46,48,55,58,-60,48,58,106,0,Larvik AK,Veteran Menn over 80,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,female - Ungdom Kvinner 77kg,Jessica Deeraksa Lund,0,31,36,-38,38,41,43,36,43,79,0,Grenland AK,Ungdom Kvinner,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,female - Junior Kvinner 69kg,Elnaz Tajik,0,47,50,52,62,66,-68,52,66,118,0,Tønsberg-Kam.,Junior Kvinner,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,female - Senior Kvinner 57kg,Rebekka Tao Jacobsen,0,75,77,79,99,102,-104,79,102,181,0,Larvik AK,Senior Kvinner,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,female - Senior Kvinner 69kg,Martina Elise Gregersen,0,50,55,60,70,72,0,60,72,132,0,Larvik AK,Senior Kvinner,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,female - Senior Kvinner 86kg,Ronja Smerud,0,56,60,-65,75,80,85,60,85,145,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 40 69kg,Camilla Heggelund Paulsen,0,24,26,-28,30,32,35,26,35,61,0,Larvik AK,Veteran Kvinner over 40,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,female - Veteran Kvinner over 45 86kg,Heidrun S. Sigurdardottir,0,-72,72,74,91,-94,94,74,94,168,0,Larvik AK,Veteran Kvinner over 45,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Ungdom Menn 55kg,Troy Aleksander Paulsen,0,40,42,45,51,54,57,45,57,102,0,Larvik AK,Ungdom Menn,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Ungdom Menn 70kg,Gytautas Juonys,0,55,60,-65,63,67,71,60,71,131,0,Grenland AK,Ungdom Menn,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Ungdom Menn 70kg,Leo-Alander Fjelløve,0,39,42,45,48,51,-54,45,51,96,0,Larvik AK,Ungdom Menn,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Ungdom Menn 85kg,Mikkel Lynum Refsdal,0,55,58,61,65,68,71,61,71,132,0,Larvik AK,Ungdom Menn,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Ungdom Menn 85kg,Isach August Lamø Larsen,0,65,71,75,87,92,-95,75,92,167,0,Grenland AK,Ungdom Menn,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Junior Menn 70kg,Samuel Dantas de Souza Juliussen,0,-89,91,96,112,-118,-120,96,112,208,0,Larvik AK,Junior Menn,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Senior Menn 95kg,Steinar Fredriksen,0,94,98,-101,121,124,127,98,127,225,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Regionsmesterskap,2026-10-17,male - Senior Menn 110kg,Erlend Raastad,0,112,-116,-116,140,-150,150,112,150,262,0,Larvik AK,Senior Menn,Porsgrunn

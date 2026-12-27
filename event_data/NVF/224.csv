@@ -1,6 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Seriestevne,2023-04-26,male - Ungdom Menn,Hauk Gulbrandsen,49,15,17,-18,17,25,28,17,28,45
-Trondheim AK Seriestevne,2023-04-26,male - Veteran Menn over 75,Jan Olav Nystrøm,109,-48,48,50,70,72,-74,50,72,122
-Trondheim AK Seriestevne,2023-04-26,male - Ungdom Menn,Markus Ansnes,61,18,21,-23,18,25,-31,21,25,46
-Trondheim AK Seriestevne,2023-04-26,male - Ungdom Menn,Marlon Gulbrandsen,49,-13,13,-14,0,0,0,13,0.0,0.0
-Trondheim AK Seriestevne,2023-04-26,male - Veteran Menn over 75,Reidar Vårvik,96,40,45,0,50,55,60,45,60,105
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Seriestevne,2023-04-26,male - Veteran Menn over 75 109kg,Jan Olav Nystrøm,0,-48,48,50,70,72,-74,50,72,122,0,Trondheim AK,Veteran Menn over 75,Lademoen
+Trondheim AK Seriestevne,2023-04-26,male - Ungdom Menn 61kg,Markus Ansnes,0,18,21,-23,18,25,-31,21,25,46,0,Trondheim AK,Ungdom Menn,Lademoen
+Trondheim AK Seriestevne,2023-04-26,male - Veteran Menn over 75 96kg,Reidar Vårvik,0,40,45,0,50,55,60,45,60,105,0,Trondheim AK,Veteran Menn over 75,Lademoen
+Trondheim AK Seriestevne,2023-04-26,male - Ungdom Menn 49kg,Hauk Gulbrandsen,0,15,17,-18,17,25,28,17,28,45,0,Trondheim AK,Ungdom Menn,Lademoen
+Trondheim AK Seriestevne,2023-04-26,male - Ungdom Menn 49kg,Marlon Gulbrandsen,0,-13,13,-14,0,0,0,13,0.0,0.0,0,Trondheim AK,Ungdom Menn,Lademoen
+Trondheim AK Seriestevne,2023-04-26,female - Senior Kvinner 59kg,Aurora Høyem Grove,0,30,33,36,45,-49,49,36,49,85,0,Trondheim AK,Senior Kvinner,Lademoen
+Trondheim AK Seriestevne,2023-04-26,female - Senior Kvinner 81kg,Sarah Mari Sande,0,58,60,-62,72,-74,75,60,75,135,0,Trondheim AK,Senior Kvinner,Lademoen
+Trondheim AK Seriestevne,2023-04-26,female - Senior Kvinner 71kg,Julie Alexandra Klæboe,0,56,58,60,70,-73,0,60,70,130,0,Trondheim AK,Senior Kvinner,Lademoen
+Trondheim AK Seriestevne,2023-04-26,male - Senior Menn 89kg,Lukas Baldauf,0,90,95,-100,-115,115,122,95,122,217,0,Trondheim AK,Senior Menn,Lademoen
+Trondheim AK Seriestevne,2023-04-26,male - Senior Menn 81kg,Bengt William Bokn,0,65,70,73,95,100,103,73,103,176,0,Trondheim AK,Senior Menn,Lademoen

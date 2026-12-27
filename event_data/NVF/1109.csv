@@ -1,8 +1,16 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner,Camilla Strand,71,25,27,29,30,33,36,29,36,65
-Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Ungdom Kvinner,Elnaz Tajik,64,37,40,41,48,51,53,41,53,94
-Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner,Fride Olsen Mork,81,-63,-63,-63,76,80,83,0.0,83,0.0
-Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Ungdom Kvinner,Ingvild Holm,59,42,45,50,52,56,61,50,61,111
-Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner,Lotte Marie Gule Andervik,71,55,58,-60,68,70,72,58,72,130
-Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner,Martina Elise Gregersen,64,55,60,-63,75,79,82,60,82,142
-Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner,Rebekka Tao Jacobsen,59,70,74,77,96,101,103,77,103,180
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner 71kg,Camilla Strand,0,25,27,29,30,33,36,29,36,65,0,Larvik AK,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 64kg,Elnaz Tajik,0,37,40,41,48,51,53,41,53,94,0,Tønsberg-Kam.,Ungdom Kvinner,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner 81kg,Fride Olsen Mork,0,-63,-63,-63,76,80,83,0.0,83,0.0,0,Grenland AK,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 59kg,Ingvild Holm,0,42,45,50,52,56,61,50,61,111,0,Grenland AK,Ungdom Kvinner,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner 71kg,Lotte Marie Gule Andervik,0,55,58,-60,68,70,72,58,72,130,0,Grenland AK,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner 64kg,Martina Elise Gregersen,0,55,60,-63,75,79,82,60,82,142,0,Grenland AK,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,70,74,77,96,101,103,77,103,180,0,Larvik AK,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,male - Ungdom Menn 61kg,Jacob T. Sverdrup,0,41,43,45,49,52,55,45,55,100,0,Larvik AK,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,male - Veteran Menn over 35 102kg,Szymon Aleksander Korzeniowski,0,50,-60,60,70,78,84,60,84,144,0,Grenland AK,Veteran Menn over 35,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,male - Veteran Menn over 40 96kg,Pavel Petukhov,0,-80,80,85,95,100,-103,85,100,185,0,Grenland AK,Veteran Menn over 40,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,male - Junior Menn +109kg,Nikolai Tritter,0,95,100,105,118,125,130,105,130,235,0,Tønsberg-Kam.,Junior Menn,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,male - Senior Menn 109kg,Dennis Åkre Danielsen,0,105,110,-113,140,-145,-145,110,140,250,0,Grenland AK,Senior Menn,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,male - Veteran Menn over 55 81kg,Tom Danielsen,0,70,75,79,90,95,0,79,95,174,0,Larvik AK,Veteran Menn over 55,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,male - Junior Menn 81kg,Emil Martin Harcourt,0,85,90,-95,105,-110,110,90,110,200,0,Tønsberg-Kam.,Junior Menn,Tønsberg
+Tønsberg-Kam. Regionsmesterskap,2024-10-13,male - Veteran Menn over 60 81kg,Atle Rønning Kauppinen,0,80,-83,83,105,-111,111,83,111,194,0,Grenland AK,Veteran Menn over 60,Tønsberg

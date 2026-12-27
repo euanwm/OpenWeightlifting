@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+AAK Open,2024-05-25,male,Andreas Panayotis,95.75,120.0,123.0,-126.0,153.0,158.0,-161.0,123.0,158.0,281.0,24,Århus Atlet Klub
+AAK Open,2024-05-25,male,Marcus Bang,91.1,116.0,-120.0,120.0,145.0,150.0,153.0,120.0,153.0,273.0,23,Sportshøjskolen
+AAK Open,2024-05-25,male,Alexander Underwood,98.55,124.0,127.0,-130.0,146.0,-152.0,152.0,127.0,152.0,279.0,32,IK 99
+AAK Open,2024-05-25,male,Johannes Bjørn Schwerin,87.6,113.0,-118.0,118.0,137.0,142.0,-147.0,118.0,142.0,260.0,18,IK 99
+AAK Open,2024-05-25,male,Simon Thinggaard,93.05,120.0,-125.0,-127.0,141.0,-144.0,147.0,120.0,147.0,267.0,26,Århus Crossfit Vægtløftning
+AAK Open,2024-05-25,male,Frederik Jakobsen,85.0,100.0,105.0,110.0,132.0,138.0,143.0,110.0,143.0,253.0,38,Århus Atlet Klub
+AAK Open,2024-05-25,male,Gustav Jørgensen,98.2,115.0,-120.0,-125.0,136.0,141.0,-146.0,115.0,141.0,256.0,26,Bagsværd VK
+AAK Open,2024-05-25,male,Mathias Feraran Agersø,108.4,115.0,120.0,-125.0,140.0,-145.0,145.0,120.0,145.0,265.0,28,Bagsværd VK
+AAK Open,2024-05-25,male,Christian Søgaard,72.9,85.0,89.0,93.0,110.0,-115.0,115.0,93.0,115.0,208.0,30,Spartan Mentality Vægtløftning
+AAK Open,2024-05-25,male,Erland Gjersdal,80.95,93.0,98.0,-102.0,107.0,113.0,118.0,98.0,118.0,216.0,34,Århus Atlet Klub
+AAK Open,2024-05-25,male,Mathias Kjeldsen,88.6,90.0,95.0,100.0,115.0,120.0,125.0,100.0,125.0,225.0,31,Bagsværd VK
+AAK Open,2024-05-25,male,Mikkel Rosenkvist Simonsen,95.8,97.0,-105.0,-106.0,120.0,130.0,135.0,97.0,135.0,232.0,29,Århus Crossfit Vægtløftning
+AAK Open,2024-05-25,male,Christopher Holm Larsen,86.15,90.0,95.0,100.0,-111.0,113.0,118.0,100.0,118.0,218.0,30,Århus Atlet Klub
+AAK Open,2024-05-25,male,Jonas Frich Pedersen,91.0,90.0,95.0,-101.0,115.0,122.0,128.0,95.0,128.0,223.0,34,Århus Crossfit Vægtløftning
+AAK Open,2024-05-25,male,Anders Frodo Mikkelsen,85.4,90.0,94.0,-97.0,-106.0,-110.0,110.0,94.0,110.0,204.0,40,Århus Atlet Klub
+AAK Open,2024-05-25,male,Arne Skou Pedersen,81.0,82.0,86.0,-90.0,107.0,111.0,-115.0,86.0,111.0,197.0,27,Århus Atlet Klub
+AAK Open,2024-05-25,male,Christian Jørgensen,81.0,-84.0,84.0,87.0,105.0,109.0,-113.0,87.0,109.0,196.0,21,Holstebro styrkesport
+AAK Open,2024-05-25,male,Jesper Nordentoft Jespersen,66.85,72.0,75.0,77.0,90.0,94.0,97.0,77.0,97.0,174.0,36,AK Jyden
+AAK Open,2024-05-25,male,Benjamin Guldbæk Bach,88.55,85.0,88.0,-91.0,105.0,110.0,-113.0,88.0,110.0,198.0,23,AK Jyden
+AAK Open,2024-05-25,male,Mads Bruntt,95.15,80.0,82.0,-85.0,100.0,105.0,108.0,82.0,108.0,190.0,21,Århus Atlet Klub
+AAK Open,2024-05-25,male,Nicklas Berwald Christensen,84.65,83.0,-86.0,86.0,86.0,-91.0,-91.0,86.0,86.0,172.0,22,Århus Atlet Klub
+AAK Open,2024-05-25,male,Kristian Højgaard Bech Hald,81.6,-65.0,67.0,71.0,90.0,95.0,-100.0,71.0,95.0,166.0,20,Århus Atlet Klub
+AAK Open,2024-05-25,male,Mads Bech Hald,98.3,72.0,-75.0,75.0,92.0,97.0,-100.0,75.0,97.0,172.0,22,Århus Atlet Klub
+AAK Open,2024-05-25,male,Malthe Gehlert Povlsen,60.95,53.0,56.0,-59.0,65.0,69.0,72.0,56.0,72.0,128.0,14,AK Jyden
+AAK Open,2024-05-25,male,Brian Nielsen,93.75,68.0,72.0,75.0,78.0,82.0,-86.0,75.0,82.0,157.0,44,AK Jyden
+AAK Open,2024-05-25,male,Daniel Schwartz,99.95,-63.0,63.0,-67.0,68.0,73.0,77.0,63.0,77.0,140.0,17,AK Sydkysten
+AAK Open,2024-05-25,male,Alexander Nyberg,76.5,-90.0,90.0,-100.0,-115.0,-115.0,-115.0,90.0,0.0,0.0,18,Århus Atlet Klub
+AAK Open,2024-05-25,male,Anders Laursen Rindom,111.95,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,27,Århus Atlet Klub
+AAK Open,2024-05-25,female,Sandra Sørensen,67.3,78.0,81.0,83.0,93.0,96.0,98.0,83.0,98.0,181.0,23,AK Jyden
+AAK Open,2024-05-25,female,Arey Rakel Guðnadóttir,64.0,73.0,76.0,-78.0,92.0,-96.0,96.0,76.0,96.0,172.0,22,Sportshøjskolen
+AAK Open,2024-05-25,female,Diana Brogaard,54.25,65.0,68.0,-70.0,85.0,-88.0,-88.0,68.0,85.0,153.0,29,Århus Atlet Klub
+AAK Open,2024-05-25,female,Line Burmølle Knudsen,58.85,-66.0,66.0,69.0,85.0,89.0,92.0,69.0,92.0,161.0,27,Holstebro styrkesport
+AAK Open,2024-05-25,female,Etna Jøker Dohn,59.0,65.0,68.0,-70.0,85.0,89.0,91.0,68.0,91.0,159.0,22,Sportshøjskolen
+AAK Open,2024-05-25,female,Caroline Gernsøe,79.85,72.0,76.0,80.0,90.0,95.0,100.0,80.0,100.0,180.0,25,Bagsværd VK
+AAK Open,2024-05-25,female,Thorkatala Fridriksdottir,58.25,-66.0,66.0,-69.0,84.0,-87.0,-87.0,66.0,84.0,150.0,19,Holstebro styrkesport
+AAK Open,2024-05-25,female,Andrea Rún Þorvaldsdóttir,69.8,71.0,74.0,78.0,88.0,-91.0,-91.0,78.0,88.0,166.0,24,Spartan Mentality Vægtløftning
+AAK Open,2024-05-25,female,Sine Ho Shun Olsen,56.15,55.0,58.0,-61.0,71.0,75.0,-78.0,58.0,75.0,133.0,27,Århus Atlet Klub
+AAK Open,2024-05-25,female,Sørine Blinkenberg Rossing,77.55,-67.0,67.0,70.0,-84.0,84.0,-88.0,70.0,84.0,154.0,27,Bagsværd VK
+AAK Open,2024-05-25,female,Alberte Norlyk,68.05,60.0,64.0,-67.0,74.0,77.0,80.0,64.0,80.0,144.0,21,Århus Atlet Klub
+AAK Open,2024-05-25,female,Sarah Oparah,62.85,56.0,59.0,-62.0,73.0,-77.0,-79.0,59.0,73.0,132.0,29,Århus Atlet Klub
+AAK Open,2024-05-25,female,Michelle Stenbakken,63.8,-54.0,54.0,57.0,72.0,-74.0,74.0,57.0,74.0,131.0,22,Alfa Omega
+AAK Open,2024-05-25,female,Lenny Crisostomo Thusholt,62.65,53.0,-56.0,56.0,70.0,-0.0,-0.0,56.0,70.0,126.0,35,VK Kono
+AAK Open,2024-05-25,female,Sille Rosengreen,72.5,58.0,60.0,62.0,68.0,73.0,-76.0,62.0,73.0,135.0,23,Hobro SVF
+AAK Open,2024-05-25,female,Signe Svaneklirk Berg,76.65,-63.0,-63.0,63.0,73.0,-77.0,-80.0,63.0,73.0,136.0,20,VK Kono
+AAK Open,2024-05-25,female,Astrid Sofie Thuesen,74.15,61.0,64.0,-67.0,67.0,-70.0,-72.0,64.0,67.0,131.0,25,Sportshøjskolen
+AAK Open,2024-05-25,female,Clara Holm,70.25,50.0,-53.0,54.0,65.0,69.0,-73.0,54.0,69.0,123.0,23,VK Kono
+AAK Open,2024-05-25,female,Sidsel Gade Nielsen,77.95,47.0,50.0,52.0,65.0,-70.0,73.0,52.0,73.0,125.0,25,Århus Crossfit Vægtløftning
+AAK Open,2024-05-25,female,Karla Nygaard,75.55,-73.0,-73.0,-73.0,85.0,-90.0,-0.0,0.0,85.0,0.0,19,Århus Atlet Klub

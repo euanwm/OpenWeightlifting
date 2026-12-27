@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Arnepokalen,2021-08-21,male -61kg,Milo ENGZELL,60.18,70.0,73.0,75.0,90.0,95.0,-100.0,75.0,95.0,170.0,15,Sandvikens AK
+Arnepokalen,2021-08-21,male -67kg,August QVIST,65.85,85.0,-90.0,-90.0,105.0,-108.0,108.0,85.0,108.0,193.0,16,Bergsjö AK
+Arnepokalen,2021-08-21,male -67kg,Tarik PAULSSON,62.67,50.0,53.0,-56.0,60.0,64.0,66.0,53.0,66.0,119.0,13,Vallentuna TK
+Arnepokalen,2021-08-21,male -81kg,Ture FRIBERG,80.92,75.0,-80.0,-81.0,90.0,95.0,-100.0,75.0,95.0,170.0,16,Dönje AK
+Arnepokalen,2021-08-21,male -89kg,Emil VIGREN,87.87,103.0,108.0,112.0,130.0,140.0,-145.0,112.0,140.0,252.0,30,Crossfit Gårda AK
+Arnepokalen,2021-08-21,male -89kg,Klas ÅBERG,88.6,70.0,-75.0,-78.0,90.0,100.0,-110.0,70.0,100.0,170.0,59,Fyshuset klubb Gefle
+Arnepokalen,2021-08-21,male -89kg,Jorma KORTELAINEN,81.45,58.0,62.0,64.0,88.0,92.0,-95.0,64.0,92.0,156.0,61,Vallentuna TK
+Arnepokalen,2021-08-21,male -102kg,Klas EKBERG,97.3,133.0,138.0,-143.0,163.0,-172.0,-172.0,138.0,163.0,301.0,25,Fyshuset klubb Gefle
+Arnepokalen,2021-08-21,male -109kg,Stefan ÅGREN,107.8,153.0,-160.0,-160.0,190.0,200.0,-207.0,153.0,200.0,353.0,32,Fyshuset klubb Gefle
+Arnepokalen,2021-08-21,male -109kg,Mohammedreza MALEKI,103.88,138.0,145.0,-150.0,100.0,-0.0,-0.0,145.0,100.0,245.0,25,Vallentuna TK
+Arnepokalen,2021-08-21,male -109kg,Dennis PERSSON,105.42,70.0,75.0,78.0,100.0,105.0,108.0,78.0,108.0,186.0,16,Dönje AK
+Arnepokalen,2021-08-21,male +109kg,Erik NILSSON,160.97,-90.0,-90.0,90.0,120.0,125.0,-126.0,90.0,125.0,215.0,43,Örebro KK
+Arnepokalen,2021-08-21,female -55kg,Sofia ENOCSSON-RITO,54.47,69.0,71.0,73.0,83.0,87.0,90.0,73.0,90.0,163.0,35,Allmänna SK
+Arnepokalen,2021-08-21,female -55kg,Emely PERSSON,52.37,45.0,48.0,-50.0,53.0,56.0,58.0,48.0,58.0,106.0,15,Borlänge AK
+Arnepokalen,2021-08-21,female -59kg,Jasmine GRACIA,57.94,57.0,-61.0,-61.0,75.0,80.0,-85.0,57.0,80.0,137.0,23,Fyshuset klubb Gefle
+Arnepokalen,2021-08-21,female -59kg,Olivia FALK,57.89,-50.0,52.0,-55.0,65.0,69.0,72.0,52.0,72.0,124.0,44,Vallentuna TK
+Arnepokalen,2021-08-21,female -59kg,Elsa ÖRNEBLAD,58.89,48.0,51.0,54.0,55.0,58.0,61.0,54.0,61.0,115.0,16,Spårvägens TLK
+Arnepokalen,2021-08-21,female -64kg,Sandra ANDRIAINEN,63.84,60.0,-63.0,63.0,75.0,80.0,-86.0,63.0,80.0,143.0,29,Sandvikens AK
+Arnepokalen,2021-08-21,female -64kg,Cassandra DANNBERG,59.08,37.0,41.0,43.0,-55.0,55.0,-59.0,43.0,55.0,98.0,15,Sandvikens AK
+Arnepokalen,2021-08-21,female -64kg,Gabriella DANNBERG,59.14,-37.0,37.0,-41.0,55.0,-60.0,60.0,37.0,60.0,97.0,15,Sandvikens AK
+Arnepokalen,2021-08-21,female -64kg,Daniella GHERMAN,63.51,98.0,102.0,-103.0,-116.0,-117.0,-117.0,102.0,0.0,0.0,23,Sörby BoIS
+Arnepokalen,2021-08-21,female -71kg,Linnea LEJON,67.85,76.0,79.0,81.0,93.0,-97.0,-97.0,81.0,93.0,174.0,25,Crossfit Gårda AK
+Arnepokalen,2021-08-21,female -76kg,Ida RÖNN,75.59,85.0,-90.0,90.0,110.0,-120.0,-120.0,90.0,110.0,200.0,24,Fyshuset klubb Gefle
+Arnepokalen,2021-08-21,female -76kg,Anna LILJEGREN,75.38,38.0,-40.0,-40.0,53.0,-56.0,-56.0,38.0,53.0,91.0,47,Vallentuna TK
+Arnepokalen,2021-08-21,female -76kg,Eden RICKARDSDOTTER,75.55,35.0,37.0,-39.0,48.0,50.0,52.0,37.0,52.0,89.0,16,Lugnet och Kristinegymnasiets IF
+Arnepokalen,2021-08-21,female -76kg,Sofie FROM,75.9,30.0,35.0,37.0,40.0,45.0,50.0,37.0,50.0,87.0,24,Dönje AK
+Arnepokalen,2021-08-21,female -81kg,Alva BYLUND NYSTRÖM,77.17,40.0,44.0,46.0,55.0,60.0,-65.0,46.0,60.0,106.0,17,Dönje AK
+Arnepokalen,2021-08-21,female -81kg,Greta QVIST,76.9,37.0,40.0,42.0,-47.0,-47.0,-47.0,42.0,0.0,0.0,13,Bergsjö AK
+Arnepokalen,2021-08-21,female -87kg,Josefin ERIKSSON,86.22,65.0,70.0,-74.0,85.0,-95.0,-95.0,70.0,85.0,155.0,24,Fyshuset klubb Gefle
+Arnepokalen,2021-08-21,female +87kg,Karina PERSSON,91.83,-65.0,65.0,70.0,75.0,80.0,85.0,70.0,85.0,155.0,31,Sandvikens AK

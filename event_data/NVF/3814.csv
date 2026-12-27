@@ -1,2 +1,2 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Haugesund VK Seriestevne,2025-03-27,female - Junior Kvinner,Alexandra Sandsgård Schirru,71,45,50,-55,50,60,65,50,65,115
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Haugesund VK Seriestevne,2025-03-27,female - Junior Kvinner 71kg,Alexandra Sandsgård Schirru,0,45,50,-55,50,60,65,50,65,115,0,Haugesund VK,Junior Kvinner,Haraldshallen

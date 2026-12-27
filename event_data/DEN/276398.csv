@@ -1,0 +1,41 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B vest 2020,2020-09-05,male -55kg,Rasmus Luffe,52.6,35.0,38.0,40.0,45.0,50.0,-55.0,40.0,50.0,90.0,15,Svendborg Atlet Club
+B vest 2020,2020-09-05,male -55kg,Theon Jensen,54.0,35.0,37.0,40.0,45.0,48.0,-50.0,40.0,48.0,88.0,15,Svendborg Atlet Club
+B vest 2020,2020-09-05,male -67kg,Jesper Nordentoft Jespersen,66.0,75.0,-77.0,77.0,95.0,-97.0,97.0,77.0,97.0,174.0,32,Aalborg VLF
+B vest 2020,2020-09-05,male -67kg,Nikolaj Lerche,63.7,55.0,60.0,-69.0,30.0,40.0,50.0,60.0,50.0,110.0,15,Svendborg Atlet Club
+B vest 2020,2020-09-05,male -73kg,Metteo Pazienza,70.8,65.0,69.0,72.0,80.0,84.0,88.0,72.0,88.0,160.0,33,VK Heden
+B vest 2020,2020-09-05,male -73kg,Johan Berdischewsky,72.4,55.0,60.0,-69.0,75.0,85.0,95.0,60.0,95.0,155.0,19,Svendborg Atlet Club
+B vest 2020,2020-09-05,male -73kg,Jonas Nielsen,70.3,41.0,45.0,47.0,53.0,57.0,62.0,47.0,62.0,109.0,30,VK Heden
+B vest 2020,2020-09-05,male -81kg,Erland Gjersdal,78.8,86.0,91.0,96.0,110.0,-115.0,118.0,96.0,118.0,214.0,30,Århus Atlet Klub
+B vest 2020,2020-09-05,male -81kg,Axel Yang Kornvig,80.8,90.0,96.0,-101.0,105.0,111.0,117.0,96.0,117.0,213.0,32,Århus Crossfit Vægtløftning
+B vest 2020,2020-09-05,male -81kg,Frederik Breinholt Juhl,79.6,81.0,86.0,90.0,100.0,106.0,112.0,90.0,112.0,202.0,19,Onshore WL Club
+B vest 2020,2020-09-05,male -81kg,Lukas Emil Jensen,79.1,86.0,90.0,-95.0,95.0,105.0,111.0,90.0,111.0,201.0,19,VK Heden
+B vest 2020,2020-09-05,male -81kg,Ryan Sebastian Abbas,77.5,70.0,76.0,80.0,93.0,100.0,104.0,80.0,104.0,184.0,21,Århus Atlet Klub
+B vest 2020,2020-09-05,male -81kg,Frederik Poulsen,78.2,-72.0,-75.0,75.0,92.0,97.0,-102.0,75.0,97.0,172.0,21,VK Heden
+B vest 2020,2020-09-05,male -81kg,Christian Pedersen,75.8,65.0,70.0,75.0,85.0,90.0,94.0,75.0,94.0,169.0,28,VK Heden
+B vest 2020,2020-09-05,male -81kg,Lars Søndertoft Nielsen,76.5,36.0,39.0,-42.0,-42.0,42.0,-45.0,39.0,42.0,81.0,30,Århus Atlet Klub
+B vest 2020,2020-09-05,male -89kg,Frederik Vork,88.7,85.0,90.0,-93.0,103.0,110.0,-117.0,90.0,110.0,200.0,19,Onshore WL Club
+B vest 2020,2020-09-05,male -89kg,Emil Cramer,85.9,85.0,90.0,-93.0,100.0,106.0,-111.0,90.0,106.0,196.0,28,AK Jyden
+B vest 2020,2020-09-05,male -89kg,Velid Besirevic,88.0,-70.0,70.0,-75.0,90.0,95.0,-100.0,70.0,95.0,165.0,19,Svendborg Atlet Club
+B vest 2020,2020-09-05,male -89kg,Ali Besirevic,83.4,63.0,-67.0,-67.0,75.0,80.0,83.0,63.0,83.0,146.0,19,Svendborg Atlet Club
+B vest 2020,2020-09-05,male -89kg,Stefan Daugaard Poulsen,86.3,45.0,50.0,-54.0,65.0,-70.0,70.0,50.0,70.0,120.0,40,Århus Atlet Klub
+B vest 2020,2020-09-05,male -96kg,Hariesh Arulanantham,90.8,65.0,69.0,72.0,98.0,103.0,108.0,72.0,108.0,180.0,25,Aalborg VLF
+B vest 2020,2020-09-05,male -102kg,Simon Zepernick,98.2,85.0,90.0,-95.0,100.0,107.0,112.0,90.0,112.0,202.0,27,AK Jyden
+B vest 2020,2020-09-05,male -109kg,Anders Laursen Rindom,106.1,65.0,71.0,77.0,85.0,-92.0,92.0,77.0,92.0,169.0,23,Århus Atlet Klub
+B vest 2020,2020-09-05,female -45kg,Sophie Lerche,43.2,32.0,35.0,37.0,45.0,50.0,52.0,37.0,52.0,89.0,12,Svendborg Atlet Club
+B vest 2020,2020-09-05,female -55kg,Diana Brogaard,53.8,54.0,57.0,-61.0,68.0,71.0,-75.0,57.0,71.0,128.0,25,Århus Atlet Klub
+B vest 2020,2020-09-05,female -55kg,Malene Hjelm,54.2,25.0,28.0,-32.0,30.0,33.0,36.0,28.0,36.0,64.0,26,VK Heden
+B vest 2020,2020-09-05,female -59kg,Line Burmølle Knudsen,58.3,-63.0,63.0,66.0,80.0,84.0,86.0,66.0,86.0,152.0,24,AK Jyden
+B vest 2020,2020-09-05,female -59kg,Nanna Poulsen,55.2,-36.0,39.0,42.0,46.0,49.0,-52.0,42.0,49.0,91.0,26,VK Heden
+B vest 2020,2020-09-05,female -59kg,Agnete Andreassen,57.8,36.0,40.0,-45.0,46.0,49.0,-53.0,40.0,49.0,89.0,18,VK Heden
+B vest 2020,2020-09-05,female -64kg,Julie Støttrup,61.7,41.0,44.0,46.0,52.0,57.0,-63.0,46.0,57.0,103.0,20,AK Jyden
+B vest 2020,2020-09-05,female -64kg,Line Marie Daugaard Poulsen,63.1,30.0,-34.0,36.0,44.0,48.0,-52.0,36.0,48.0,84.0,39,Århus Atlet Klub
+B vest 2020,2020-09-05,female -71kg,Stine Vangkilde,67.4,57.0,60.0,63.0,80.0,84.0,87.0,63.0,87.0,150.0,35,Hobro SVF
+B vest 2020,2020-09-05,female -71kg,Caroline Barslund,69.1,68.0,61.0,64.0,78.0,82.0,-87.0,68.0,82.0,150.0,26,AK Jyden
+B vest 2020,2020-09-05,female -71kg,Maria Kristiansen,67.5,45.0,48.0,-51.0,65.0,69.0,-72.0,48.0,69.0,117.0,31,AK Jyden
+B vest 2020,2020-09-05,female -76kg,Brina Overgaard,74.6,52.0,56.0,-59.0,73.0,77.0,-81.0,56.0,77.0,133.0,27,Århus Atlet Klub
+B vest 2020,2020-09-05,female -76kg,Jasmin Waskiw,73.5,31.0,34.0,38.0,44.0,48.0,53.0,38.0,53.0,91.0,21,VK Heden
+B vest 2020,2020-09-05,female -76kg,Camilla Nielsen,74.5,30.0,33.0,-37.0,42.0,44.0,-46.0,33.0,44.0,77.0,29,VK Heden
+B vest 2020,2020-09-05,female +87kg,Sarah Stilling Lahn,99.1,65.0,70.0,72.0,78.0,81.0,-85.0,72.0,81.0,153.0,18,Århus Atlet Klub
+B vest 2020,2020-09-05,female +87kg,Diana Regitze Kjærulff,128.9,50.0,55.0,-60.0,65.0,70.0,-73.0,55.0,70.0,125.0,39,Dannebrog lifters
+B vest 2020,2020-09-05,female +87kg,Trine Rasmussen,87.5,30.0,35.0,40.0,43.0,47.0,-52.0,40.0,47.0,87.0,26,VK Heden

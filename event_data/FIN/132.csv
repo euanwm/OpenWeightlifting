@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,female 58,Talasterä Suvi,57.5,50.0,0,0,62.0,0,0,50.0,62.0,112.0,13,PuKa,ks
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,female 69,Nisander Anniina,66.17,45.0,0,0,55.0,0,0,45.0,55.0,100.0,14,PuKa,ks
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,female 75,Kömi Heidi,71.21,31.0,0,0,41.0,0,0,31.0,41.0,72.0,13,PuKa,jv
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,female 75+,Rimpiläinen Taija,83.21,25.0,0,0,37.0,0,0,25.0,37.0,62.0,17,PuKa,jv
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,male 56,Mannila Kalle,46.55,27.0,0,0,33.0,0,0,27.0,33.0,60.0,11,PuKa,jv
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,male 62,Kosonen Jasper,58.1,65.0,0,0,83.0,0,0,65.0,83.0,148.0,14,PuKa,ks
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,male 77,Mäkelä Joni,69.47,46.0,0,0,83.0,0,0,46.0,83.0,129.0,16,PuKa,jv
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,male 94,Koivisto Eero,87.89,94.0,0,0,115.0,0,0,94.0,115.0,209.0,19,PuKa,jv
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,male 94,Ristolainen Antti,93.02,50.0,0,0,69.0,0,0,50.0,69.0,119.0,14,PuKa,ks
+Kansalliset ja jäsentenväliset kilpailut,2012-02-23,male 105,Hietanen Otto,103.85,116.0,0,0,155.0,0,0,116.0,155.0,271.0,35,PuKa,ks

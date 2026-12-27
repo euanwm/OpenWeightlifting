@@ -1,0 +1,38 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Ålholm Cup 2016,2016-09-10,male -35kg,Ben Meyer,33.8,17.0,-19.0,19.0,20.0,23.0,26.0,19.0,26.0,45.0,9,Herrnburger Athletenverein 77
+Ålholm Cup 2016,2016-09-10,male -40kg,Oliver Ege Hedman,36.4,17.0,19.0,21.0,20.0,24.0,27.0,21.0,27.0,48.0,11,Ålholm IF
+Ålholm Cup 2016,2016-09-10,male -45kg,Noah Mortensen,42.0,16.0,18.0,19.0,19.0,21.0,-23.0,19.0,21.0,40.0,10,AK Viking
+Ålholm Cup 2016,2016-09-10,male -50kg,Frederik Stein,47.0,30.0,35.0,38.0,40.0,45.0,48.0,38.0,48.0,86.0,13,Ringsted IF
+Ålholm Cup 2016,2016-09-10,male -56           kg,Paul Kroll,51.4,25.0,29.0,-30.0,35.0,39.0,42.0,29.0,42.0,71.0,13,Herrnburger Athletenverein 77
+Ålholm Cup 2016,2016-09-10,male -56           kg,Adam Muratov,51.0,23.0,26.0,29.0,33.0,36.0,-40.0,29.0,36.0,65.0,13,Ålholm IF
+Ålholm Cup 2016,2016-09-10,male -62           kg,Alvin Broman,60.7,-46.0,46.0,50.0,55.0,60.0,62.0,50.0,62.0,112.0,13,Landskrona Atletklubb
+Ålholm Cup 2016,2016-09-10,male -62           kg,Benjamin Oved,60.7,42.0,46.0,-48.0,53.0,57.0,60.0,46.0,60.0,106.0,13,Bagsværd VK
+Ålholm Cup 2016,2016-09-10,male -62           kg,Eric Svensson,59.3,43.0,47.0,49.0,50.0,55.0,-61.0,49.0,55.0,104.0,12,Trelleborgs ABK
+Ålholm Cup 2016,2016-09-10,male -62           kg,Maximilian Mette,58.0,25.0,28.0,31.0,33.0,36.0,39.0,31.0,39.0,70.0,12,Herrnburger Athletenverein 77
+Ålholm Cup 2016,2016-09-10,male -69           kg,Marcus Paulson,66.4,55.0,60.0,66.0,68.0,75.0,-82.0,66.0,75.0,141.0,16,Trelleborgs ABK
+Ålholm Cup 2016,2016-09-10,male -77           kg,Omed Alam,75.3,105.0,110.0,115.0,125.0,130.0,135.0,115.0,135.0,250.0,17,Ålholm IF
+Ålholm Cup 2016,2016-09-10,male -77           kg,Oskar Toldam Schneider,73.6,85.0,-90.0,-90.0,-110.0,110.0,115.0,85.0,115.0,200.0,18,Roskilde AK
+Ålholm Cup 2016,2016-09-10,male -77           kg,Dion Wibling,71.7,62.0,65.0,68.0,77.0,80.0,-86.0,68.0,80.0,148.0,18,AK Viking
+Ålholm Cup 2016,2016-09-10,male -77           kg,Leo Albin,77.0,65.0,68.0,-71.0,-75.0,75.0,-80.0,68.0,75.0,143.0,16,Landskrona Atletklubb
+Ålholm Cup 2016,2016-09-10,male -77           kg,Sandy Lehnert,74.6,50.0,-55.0,55.0,60.0,65.0,68.0,55.0,68.0,123.0,17,Herrnburger Athletenverein 77
+Ålholm Cup 2016,2016-09-10,male -77           kg,Attila Spottag,73.9,-30.0,35.0,38.0,40.0,45.0,-50.0,38.0,45.0,83.0,15,AK Jyden
+Ålholm Cup 2016,2016-09-10,male -94kg,Ole Lykke Thomsen,94.0,98.0,103.0,105.0,122.0,129.0,135.0,105.0,135.0,240.0,19,Bagsværd VK
+Ålholm Cup 2016,2016-09-10,male -94kg,Natthawut Buasai Mikkelsen,89.5,-100.0,100.0,104.0,117.0,-122.0,122.0,104.0,122.0,226.0,16,Bagsværd VK
+Ålholm Cup 2016,2016-09-10,male -94kg,Mads Hørsholt,91.0,93.0,96.0,-100.0,110.0,117.0,-125.0,96.0,117.0,213.0,19,Ålholm IF
+Ålholm Cup 2016,2016-09-10,male -94kg,Emil Kringel,89.3,65.0,70.0,73.0,80.0,85.0,-88.0,73.0,85.0,158.0,15,AK Jyden
+Ålholm Cup 2016,2016-09-10,male -94kg,Anders Warberg Johansen,86.2,65.0,67.0,69.0,82.0,-85.0,-85.0,69.0,82.0,151.0,15,AK Viking
+Ålholm Cup 2016,2016-09-10,male -105kg,Mathias W Pedersen,99.8,45.0,50.0,55.0,55.0,60.0,-65.0,55.0,60.0,115.0,16,Bagsværd VK
+Ålholm Cup 2016,2016-09-10,male +105kg,Tom Brügge,142.2,90.0,97.0,-100.0,105.0,112.0,120.0,97.0,120.0,217.0,16,Herrnburger Athletenverein 77
+Ålholm Cup 2016,2016-09-10,male +105kg,Karl Bajorat,114.0,85.0,90.0,94.0,107.0,113.0,-117.0,94.0,113.0,207.0,17,Herrnburger Athletenverein 77
+Ålholm Cup 2016,2016-09-10,female -35kg,Leyla Muratov,26.0,8.0,10.0,11.0,12.0,14.0,15.0,11.0,15.0,26.0,8,Ålholm IF
+Ålholm Cup 2016,2016-09-10,female -40kg,Julie Kuhre Nyrup,36.0,13.0,15.0,16.0,16.0,19.0,-21.0,16.0,19.0,35.0,9,AK Viking
+Ålholm Cup 2016,2016-09-10,female -44kg,Hanna Brodin,43.3,28.0,30.0,-33.0,40.0,43.0,45.0,30.0,45.0,75.0,12,Landskrona Atletklubb
+Ålholm Cup 2016,2016-09-10,female -48           kg,Siff Wibling,48.0,43.0,45.0,47.0,50.0,53.0,-55.0,47.0,53.0,100.0,13,AK Viking
+Ålholm Cup 2016,2016-09-10,female -48           kg,Samia Danris,46.5,25.0,27.0,30.0,36.0,38.0,40.0,30.0,40.0,70.0,14,AK Viking
+Ålholm Cup 2016,2016-09-10,female -48           kg,Zeina Turkowic,44.5,17.0,20.0,22.0,-24.0,24.0,29.0,22.0,29.0,51.0,12,Landskrona Atletklubb
+Ålholm Cup 2016,2016-09-10,female -53kg,Jasmin Agertoft,52.4,38.0,41.0,44.0,50.0,54.0,57.0,44.0,57.0,101.0,14,Bagsværd VK
+Ålholm Cup 2016,2016-09-10,female -53kg,Ida Edvardsson,50.2,23.0,24.0,26.0,35.0,37.0,40.0,26.0,40.0,66.0,13,Trelleborgs ABK
+Ålholm Cup 2016,2016-09-10,female -63kg,Freja Obel Rosendahl,60.4,55.0,60.0,-63.0,55.0,60.0,65.0,60.0,65.0,125.0,16,AK Viking
+Ålholm Cup 2016,2016-09-10,female -69kg,Jessie Sarah Larsen,64.3,60.0,63.0,-66.0,75.0,80.0,85.0,63.0,85.0,148.0,17,Ålholm IF
+Ålholm Cup 2016,2016-09-10,female -69kg,Victoria Obel Rosendahl,64.5,53.0,56.0,58.0,57.0,60.0,-0.0,58.0,60.0,118.0,19,AK Viking
+Ålholm Cup 2016,2016-09-10,female -69kg,Caroline Gernsøe,66.0,40.0,44.0,-47.0,48.0,-53.0,-53.0,44.0,48.0,92.0,17,Bagsværd VK

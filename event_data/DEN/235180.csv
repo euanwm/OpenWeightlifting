@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM VETERAN 1996,1996-04-27,male,Kim E. Petersen,94.0,130.0,0.0,0.0,152.5,0.0,0.0,130.0,152.5,282.5,35,AK Viking
+DM VETERAN 1996,1996-04-27,male,Peter Petersen,93.0,125.0,0.0,0.0,145.0,0.0,0.0,125.0,145.0,270.0,38,HG Vægtløftning/Styrkeløft
+DM VETERAN 1996,1996-04-27,male,Peter K. Nielsen,98.0,117.5,0.0,0.0,157.5,0.0,0.0,117.5,157.5,275.0,35,Roskilde AK
+DM VETERAN 1996,1996-04-27,male,Jan Jørgensen,80.0,100.0,0.0,0.0,142.5,0.0,0.0,100.0,142.5,242.5,35,AK Atlas
+DM VETERAN 1996,1996-04-27,male,Preben Krebs,97.0,105.0,0.0,0.0,135.0,0.0,0.0,105.0,135.0,240.0,45,AK Jyden
+DM VETERAN 1996,1996-04-27,male,Peter Vintersborg,90.0,110.0,0.0,0.0,122.5,0.0,0.0,110.0,122.5,232.5,54,HG Vægtløftning/Styrkeløft
+DM VETERAN 1996,1996-04-27,male,Jabbar Yazdani,83.0,100.0,0.0,0.0,122.5,0.0,0.0,100.0,122.5,222.5,34,AK Odin
+DM VETERAN 1996,1996-04-27,male,Alaedin Seyedi,69.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,35,AK Odin
+DM VETERAN 1996,1996-04-27,male,Finn B. Nielsen,77.0,85.0,0.0,0.0,110.0,0.0,0.0,85.0,110.0,195.0,35,AK Dan
+DM VETERAN 1996,1996-04-27,male,Peter M. Wahlstrøm,82.0,85.0,0.0,0.0,115.0,0.0,0.0,85.0,115.0,200.0,48,Bagsværd VK
+DM VETERAN 1996,1996-04-27,male,Verner Jensen,79.0,80.0,0.0,0.0,110.0,0.0,0.0,80.0,110.0,190.0,36,Ringsted IF
+DM VETERAN 1996,1996-04-27,male,Bo Dokkedal,70.0,82.5,0.0,0.0,95.0,0.0,0.0,82.5,95.0,177.5,46,VK 49
+DM VETERAN 1996,1996-04-27,male,Svend Hansen,76.0,83.0,0.0,0.0,103.0,0.0,0.0,83.0,103.0,186.0,52,AK Gotha
+DM VETERAN 1996,1996-04-27,male,Jan Juel Cramer,108.0,95.0,0.0,0.0,120.0,0.0,0.0,95.0,120.0,215.0,34,Ålholm IF
+DM VETERAN 1996,1996-04-27,male,Steen Krogh Noisen,80.0,82.5,0.0,0.0,102.5,0.0,0.0,82.5,102.5,185.0,41,AK Jyden
+DM VETERAN 1996,1996-04-27,male,Carsten Poder,58.0,67.5,0.0,0.0,83.0,0.0,0.0,67.5,83.0,150.5,43,AK Viking
+DM VETERAN 1996,1996-04-27,male,Lars Bromose,82.0,85.0,0.0,0.0,100.0,0.0,0.0,85.0,100.0,185.0,36,Ålholm IF
+DM VETERAN 1996,1996-04-27,male,Henning Hegnsborg,118.0,87.5,0.0,0.0,122.5,0.0,0.0,87.5,122.5,210.0,49,AK Viking
+DM VETERAN 1996,1996-04-27,male,Eigil Storm Olsen,89.0,85.0,0.0,0.0,102.5,0.0,0.0,85.0,102.5,187.5,49,AK Atlas
+DM VETERAN 1996,1996-04-27,male,Erling Langtved,123.0,92.5,0.0,0.0,112.5,0.0,0.0,92.5,112.5,205.0,41,AK Viking
+DM VETERAN 1996,1996-04-27,male,Preben Bejlegård Petersen,79.0,72.5,0.0,0.0,100.0,0.0,0.0,72.5,100.0,172.5,56,Ringsted IF
+DM VETERAN 1996,1996-04-27,male,Ole Carstensen,82.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,52,VK Esbern Snare
+DM VETERAN 1996,1996-04-27,male,Bjarne Pedersen,78.0,75.0,0.0,0.0,95.0,0.0,0.0,75.0,95.0,170.0,43,IK 99
+DM VETERAN 1996,1996-04-27,male,Erling Hansen,75.0,70.0,0.0,0.0,92.5,0.0,0.0,70.0,92.5,162.5,57,VK Esbern Snare
+DM VETERAN 1996,1996-04-27,male,Henry Myrvang,92.0,82.5,0.0,0.0,95.0,0.0,0.0,82.5,95.0,177.5,57,VK Herkules
+DM VETERAN 1996,1996-04-27,male,Kaj Helmer Madsen,82.0,80.0,0.0,0.0,87.5,0.0,0.0,80.0,87.5,167.5,53,IK 99
+DM VETERAN 1996,1996-04-27,male,Tommy Andreasen,92.0,75.0,0.0,0.0,100.0,0.0,0.0,75.0,100.0,175.0,35,AK Viking
+DM VETERAN 1996,1996-04-27,male,Leo Pedersen,79.0,75.0,0.0,0.0,80.0,0.0,0.0,75.0,80.0,155.0,50,Ringsted IF
+DM VETERAN 1996,1996-04-27,male,Kaj Salling,86.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,53,VK Herkules
+DM VETERAN 1996,1996-04-27,male,Flemming Sarup,80.0,60.0,0.0,0.0,73.0,0.0,0.0,60.0,73.0,133.0,62,AK Dan
+DM VETERAN 1996,1996-04-27,male,Roy Kerol,64.0,55.0,0.0,0.0,55.0,0.0,0.0,55.0,55.0,110.0,65,AK Jyden
+DM VETERAN 1996,1996-04-27,male,Kurt Corfitsen,84.0,50.0,0.0,0.0,75.5,0.0,0.0,50.0,75.5,125.5,65,AK Gotha
+DM VETERAN 1996,1996-04-27,male,Leif Petersen,64.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,51,AK Jyden
+DM VETERAN 1996,1996-04-27,male,Erik B. Pedersen,89.0,50.0,0.0,0.0,75.0,0.0,0.0,50.0,75.0,125.0,70,AK Viking
+DM VETERAN 1996,1996-04-27,male,Allan Bruun,101.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,35,VK Herkules
+DM VETERAN 1996,1996-04-27,male,Finn Larsen,70.0,75.0,0.0,0.0,0.0,0.0,0.0,75.0,0.0,0.0,35,HG Vægtløftning/Styrkeløft

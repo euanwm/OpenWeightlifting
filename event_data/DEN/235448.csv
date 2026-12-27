@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+NM VETERAN 2000,2000-05-06,male,Jan Jørgensen,88.0,95.0,0.0,0.0,135.0,0.0,0.0,95.0,135.0,230.0,39,AK Atlas
+NM VETERAN 2000,2000-05-06,male,Steen Krogh Noisen,83.0,92.5,0.0,0.0,105.0,0.0,0.0,92.5,105.0,197.5,45,AK Jyden
+NM VETERAN 2000,2000-05-06,female,Marga Jørgensen,54.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,44,Ringsted IF

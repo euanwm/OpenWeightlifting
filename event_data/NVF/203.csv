@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Seriestevne,2023-04-12,female - Senior Kvinner,Ine Andersson,64,87,89,0,105,110,-114,89,110,199
-Tambarskjelvar IL Seriestevne,2023-04-12,male - Senior Menn,Ragnar Holme,999,155,160,-165,190,-200,200,160,200,360
-Tambarskjelvar IL Seriestevne,2023-04-12,female - Senior Kvinner,Solfrid Koanda,87,105,111,116,142,148,152,116,152,268
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Seriestevne,2023-04-12,female - Senior Kvinner 64kg,Ine Andersson,0,87,89,0,105,110,-114,89,110,199,0,Tambarskjelvar IL,Senior Kvinner,Førde
+Tambarskjelvar IL Seriestevne,2023-04-12,male - Senior Menn +109kg,Ragnar Holme,0,155,160,-165,190,-200,200,160,200,360,0,Tambarskjelvar IL,Senior Menn,Førde
+Tambarskjelvar IL Seriestevne,2023-04-12,female - Senior Kvinner 87kg,Solfrid Koanda,0,105,111,116,142,148,152,116,152,268,0,Kvadraturen IK,Senior Kvinner,Førde

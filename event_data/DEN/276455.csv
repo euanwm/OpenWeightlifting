@@ -1,0 +1,74 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DVF 5-kamp 2021,2021-06-12,male,Marco Pedersen,82.1,112.0,116.0,-120.0,135.0,-140.0,142.0,116.0,142.0,258.0,21,IK 99
+DVF 5-kamp 2021,2021-06-12,male,Lasse Yassine Bräuner,81.5,105.0,110.0,-115.0,130.0,-135.0,135.0,110.0,135.0,245.0,26,AK Atlas
+DVF 5-kamp 2021,2021-06-12,male,Michael Buth Rasmussen,128.7,107.0,112.0,117.0,135.0,142.0,150.0,117.0,150.0,267.0,39,AK Atlas
+DVF 5-kamp 2021,2021-06-12,male,Alexander Nyberg,60.9,-77.0,79.0,82.0,98.0,102.0,-0.0,82.0,102.0,184.0,15,Århus Atlet Klub
+DVF 5-kamp 2021,2021-06-12,male,Louis Strøier,88.4,90.0,95.0,100.0,117.0,122.0,125.0,100.0,125.0,225.0,26,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,male,Nicolai Stollesen,80.8,85.0,90.0,-95.0,105.0,112.0,-116.0,90.0,112.0,202.0,26,IK 99
+DVF 5-kamp 2021,2021-06-12,male,Christoffer Vind Allsø,79.3,77.0,82.0,-86.0,106.0,-112.0,115.0,82.0,115.0,197.0,28,Bagsværd VK
+DVF 5-kamp 2021,2021-06-12,male,Nicky Chengde ye,70.8,75.0,78.0,80.0,100.0,-105.0,-109.0,80.0,100.0,180.0,18,AK Viking
+DVF 5-kamp 2021,2021-06-12,male,Christian Madsen,85.4,75.0,80.0,85.0,104.0,109.0,115.0,85.0,115.0,200.0,28,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,male,Nikolaj Lerche,63.1,65.0,70.0,-73.0,75.0,80.0,90.0,70.0,90.0,160.0,16,Svendborg Atlet Club
+DVF 5-kamp 2021,2021-06-12,male,Tim Andersen,71.6,73.0,76.0,80.0,90.0,-94.0,-95.0,80.0,90.0,170.0,28,AK Atlas
+DVF 5-kamp 2021,2021-06-12,male,Peter Banke,88.2,78.0,86.0,-91.0,95.0,103.0,-114.0,86.0,103.0,189.0,52,VK 49
+DVF 5-kamp 2021,2021-06-12,male,Michael Harbo Lassen,95.9,85.0,89.0,-92.0,-100.0,100.0,106.0,89.0,106.0,195.0,31,AK Viking
+DVF 5-kamp 2021,2021-06-12,male,William Kofoed Fich-Olsen,71.1,65.0,68.0,70.0,85.0,-90.0,90.0,70.0,90.0,160.0,18,AK Dan
+DVF 5-kamp 2021,2021-06-12,male,Henrik Schmidt-Lund,90.5,77.0,81.0,-86.0,94.0,-98.0,100.0,81.0,100.0,181.0,47,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,male,Luka Tiago Jensen,48.8,51.0,54.0,-56.0,56.0,60.0,-63.0,54.0,60.0,114.0,15,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,male,Stian Jørgensen,82.2,70.0,77.0,-80.0,85.0,-92.0,-92.0,77.0,85.0,162.0,26,Ringsted IF
+DVF 5-kamp 2021,2021-06-12,male,Magnus Olesen,63.8,60.0,-65.0,65.0,70.0,-75.0,-80.0,65.0,70.0,135.0,16,Svendborg Atlet Club
+DVF 5-kamp 2021,2021-06-12,male,Ali Besirevic,92.4,70.0,75.0,-78.0,85.0,90.0,-95.0,75.0,90.0,165.0,19,Svendborg Atlet Club
+DVF 5-kamp 2021,2021-06-12,male,Christian Gjermstad,85.3,-70.0,72.0,76.0,-82.0,82.0,-87.0,76.0,82.0,158.0,38,AK Viking
+DVF 5-kamp 2021,2021-06-12,male,Sofus Hansen,82.7,65.0,-0.0,-0.0,82.0,-90.0,-90.0,65.0,82.0,147.0,45,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,male,Mikkel Marryat Johansen,72.4,50.0,53.0,56.0,63.0,66.0,70.0,56.0,70.0,126.0,15,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,male,Bjørn Nielsen,87.6,58.0,-62.0,62.0,60.0,65.0,-70.0,62.0,65.0,127.0,62,Roskilde AK
+DVF 5-kamp 2021,2021-06-12,male,Alfred Høj,40.9,27.0,29.0,31.0,35.0,37.0,39.0,31.0,39.0,70.0,12,AK Viking
+DVF 5-kamp 2021,2021-06-12,male,Lars Kjærulf,88.7,40.0,45.0,-50.0,56.0,61.0,67.0,45.0,67.0,112.0,53,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,male,Mikkel Miguel Franco,33.2,15.0,16.0,17.0,20.0,21.0,22.0,17.0,22.0,39.0,10,AK Viking
+DVF 5-kamp 2021,2021-06-12,male,Sejer Matisson,55.9,18.0,21.0,23.0,25.0,-28.0,28.0,23.0,28.0,51.0,12,AK Viking
+DVF 5-kamp 2021,2021-06-12,male,Oliver Lundgreen Rosenvold,37.1,10.0,12.0,14.0,15.0,17.0,19.0,14.0,19.0,33.0,11,Bagsværd VK
+DVF 5-kamp 2021,2021-06-12,male,Jesper Bøge,81.7,100.0,105.0,110.0,-122.0,-122.0,-128.0,110.0,0.0,0.0,38,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,male,Velid Besirevic,92.1,-75.0,75.0,80.0,-95.0,-95.0,-0.0,80.0,0.0,0.0,20,Svendborg Atlet Club
+DVF 5-kamp 2021,2021-06-12,male,Niklas Enevoldsen,100.4,91.0,96.0,-102.0,0.0,-0.0,-0.0,96.0,0.0,0.0,20,Svendborg Atlet Club
+DVF 5-kamp 2021,2021-06-12,female,Mille Celina Søgaard,59.5,73.0,76.0,-79.0,90.0,94.0,98.0,76.0,98.0,174.0,27,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Helena Isabell Zoffmann Rønnebæk,62.7,71.0,77.0,81.0,95.0,-99.0,-101.0,81.0,95.0,176.0,24,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Kiki Andersen,63.1,-77.0,77.0,-80.0,90.0,-94.0,-95.0,77.0,90.0,167.0,27,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Mette Fasmila Pedersen,74.4,-82.0,82.0,-86.0,96.0,100.0,-102.0,82.0,100.0,182.0,28,Bagsværd VK
+DVF 5-kamp 2021,2021-06-12,female,Freja Obel Rosendahl,66.9,73.0,76.0,80.0,83.0,86.0,-90.0,80.0,86.0,166.0,21,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Nina Babore Skyhøj,69.4,-70.0,70.0,75.0,92.0,-96.0,-96.0,75.0,92.0,167.0,36,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,female,Nana Juel Ibsen,64.3,65.0,68.0,71.0,82.0,-86.0,86.0,71.0,86.0,157.0,25,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Alexis-Timea Bolchis-Szalai,61.9,65.0,-68.0,-70.0,80.0,85.0,-90.0,65.0,85.0,150.0,21,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Amalie Breiner Havmand,66.4,63.0,67.0,70.0,82.0,86.0,-90.0,70.0,86.0,156.0,26,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Siff Wibling,57.4,63.0,66.0,-70.0,75.0,-80.0,-80.0,66.0,75.0,141.0,18,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Luna Ohm Lydestad,54.2,58.0,61.0,-64.0,72.0,-76.0,-76.0,61.0,72.0,133.0,16,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Simone von Linstow,54.8,55.0,58.0,-61.0,68.0,71.0,-74.0,58.0,71.0,129.0,27,Ålholm IF
+DVF 5-kamp 2021,2021-06-12,female,Ida Caroline Mørck,51.9,49.0,52.0,55.0,62.0,65.0,69.0,55.0,69.0,124.0,14,Bagsværd VK
+DVF 5-kamp 2021,2021-06-12,female,Emily lykke Nielsen,52.5,48.0,50.0,53.0,63.0,-66.0,70.0,53.0,70.0,123.0,13,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Kristina Hauge Smith Hansen,59.6,57.0,60.0,62.0,70.0,-73.0,-73.0,62.0,70.0,132.0,43,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,female,Maja Bjørn,68.6,57.0,60.0,-63.0,72.0,76.0,80.0,60.0,80.0,140.0,15,Ålholm IF
+DVF 5-kamp 2021,2021-06-12,female,Maya Bjørnvik,57.9,-53.0,-53.0,54.0,65.0,68.0,70.0,54.0,70.0,124.0,18,Bagsværd VK
+DVF 5-kamp 2021,2021-06-12,female,Pernille Birch,65.8,54.0,57.0,60.0,67.0,-71.0,71.0,60.0,71.0,131.0,27,AK Thor
+DVF 5-kamp 2021,2021-06-12,female,Tilde Hansen,48.4,41.0,44.0,-47.0,50.0,54.0,57.0,44.0,57.0,101.0,14,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Signe Judithe Weis,75.1,54.0,-57.0,57.0,63.0,66.0,70.0,57.0,70.0,127.0,36,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,female,Samia Danris,62.0,-50.0,50.0,-53.0,55.0,60.0,63.0,50.0,63.0,113.0,19,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Gerd Mejdahl Siemen,55.5,40.0,45.0,-47.0,50.0,-55.0,60.0,45.0,60.0,105.0,24,Svendborg Atlet Club
+DVF 5-kamp 2021,2021-06-12,female,Clara Jarl Emborg,78.5,50.0,55.0,57.0,63.0,-67.0,67.0,57.0,67.0,124.0,24,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Kirstine Mose Schade,71.1,50.0,-53.0,54.0,60.0,-63.0,64.0,54.0,64.0,118.0,26,AK Thor
+DVF 5-kamp 2021,2021-06-12,female,Natali Stig Pilegaard,69.4,45.0,50.0,55.0,-60.0,61.0,-68.0,55.0,61.0,116.0,23,Svendborg Atlet Club
+DVF 5-kamp 2021,2021-06-12,female,Pauline Stenbak Jørgensen,61.2,45.0,48.0,51.0,55.0,-60.0,-63.0,51.0,55.0,106.0,26,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Dicte Aviaaja Bech,33.9,25.0,-27.0,27.0,34.0,-36.0,-36.0,27.0,34.0,61.0,11,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Alberte Saugmann Schmidt,32.4,23.0,-24.0,24.0,32.0,33.0,34.0,24.0,34.0,58.0,11,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Elin Franzen Nilsson,35.6,24.0,25.0,27.0,34.0,35.0,36.0,27.0,36.0,63.0,11,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Simone Björk Lautrup,61.2,33.0,37.0,40.0,43.0,48.0,52.0,40.0,52.0,92.0,22,Roskilde AK
+DVF 5-kamp 2021,2021-06-12,female,Line Bornemann,61.6,35.0,38.0,40.0,45.0,49.0,-52.0,40.0,49.0,89.0,47,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,female,Amanda Obel Rosendahl,61.6,35.0,-37.0,37.0,46.0,48.0,50.0,37.0,50.0,87.0,59,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Tiana Nihøj Stockford,61.6,40.0,-42.0,-42.0,43.0,46.0,-48.0,40.0,46.0,86.0,12,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Kira Gall Henriksen,81.4,38.0,40.0,42.0,53.0,-56.0,56.0,42.0,56.0,98.0,50,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Frida Tolba,44.4,24.0,-26.0,26.0,35.0,37.0,39.0,26.0,39.0,65.0,14,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Ann Frank Andresen,74.9,33.0,35.0,37.0,45.0,49.0,53.0,37.0,53.0,90.0,47,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,female,Therese Rasmussen,64.4,31.0,34.0,37.0,38.0,-41.0,43.0,37.0,43.0,80.0,27,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,female,Lærke Røpke Schmidt,37.7,-18.0,20.0,22.0,25.0,28.0,30.0,22.0,30.0,52.0,10,IK 99
+DVF 5-kamp 2021,2021-06-12,female,Li Ying Wu,64.2,33.0,35.0,37.0,37.0,40.0,-42.0,37.0,40.0,77.0,42,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Matilde Schmidt-Lund,56.6,26.0,28.0,30.0,35.0,38.0,-40.0,30.0,38.0,68.0,15,Alfa Omega
+DVF 5-kamp 2021,2021-06-12,female,Agnete Nissen,21.1,8.0,10.0,11.0,10.0,11.0,13.0,11.0,13.0,24.0,6,AK Viking
+DVF 5-kamp 2021,2021-06-12,female,Rikke Michaela Greve,83.5,-30.0,30.0,32.0,33.0,36.0,39.0,32.0,39.0,71.0,40,Alfa Omega

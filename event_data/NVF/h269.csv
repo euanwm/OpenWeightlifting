@@ -1,0 +1,38 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Vestlandsmesterskapet,2000-01-15,female - Junior Kvinner 63kg,Silje Sletten,0,35.0,0,0,42.5,0,0,35.0,42.5,77.5,0,AK Bjørgvin,Junior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,female - Senior Kvinner 53kg,Anne Lise Rygg,0,25.0,0,0,35.0,0,0,25.0,35.0,60.0,0,Stavanger VK,Senior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,female - Senior Kvinner 58kg,Anita Kristoffersen,0,55.0,0,0,62.5,0,0,55.0,62.5,117.5,0,Stavanger VK,Senior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,female - Senior Kvinner 63kg,Hilde Kaland,0,40.0,0,0,62.5,0,0,40.0,62.5,102.5,0,AK Bjørgvin,Senior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,female - Senior Kvinner 69kg,Ingelin Bareksten,0,45.0,0,0,52.5,0,0,45.0,52.5,97.5,0,AK Bjørgvin,Senior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,female - Senior Kvinner 69kg,Jorunn Meling,0,25.0,0,0,40.0,0,0,25.0,40.0,65.0,0,Stavanger VK,Senior Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,female - Ungdom Kvinner 53kg,Veronica Sørensen,0,32.5,0,0,47.5,0,0,32.5,47.5,80.0,0,AK Bjørgvin,Ungdom Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,female - Ungdom Kvinner 63kg,Beate Henriksen,0,25.0,0,0,32.5,0,0,25.0,32.5,57.5,0,AK Bjørgvin,Ungdom Kvinner,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Ungdom Menn 45kg,Tor Arne Faafeng,0,35.0,0,0,45.0,0,0,35.0,45.0,80.0,0,Stavanger VK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Ungdom Menn 62kg,Sturle Hordnes,0,42.5,0,0,52.5,0,0,42.5,52.5,95.0,0,AK Bjørgvin,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Ungdom Menn +85kg,Jan Inge Hammer,0,70.0,0,0,100.0,0,0,70.0,100.0,170.0,0,Tysvær VK,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 69kg,Ole Kristian Håvardsen,0,60.0,0,0,70.0,0,0,60.0,70.0,130.0,0,Tysvær VK,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 77kg,Per Hordnes,0,100.0,0,0,137.5,0,0,100.0,137.5,237.5,0,AK Bjørgvin,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 77kg,Steinar Kvame,0,107.5,0,0,127.5,0,0,107.5,127.5,235.0,0,Tambarskjelvar IL,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 77kg,Morten Gjersvik,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Vigrestad IK,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 77kg,Sindre Madsgaard,0,57.5,0,0,85.0,0,0,57.5,85.0,142.5,0,AK Bjørgvin,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 77kg,Ronny Mæland,0,62.5,0,0,75.0,0,0,62.5,75.0,137.5,0,Vigrestad IK,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 77kg,Kjell Ingvar Aniksdal,0,52.5,0,0,65.0,0,0,52.5,65.0,117.5,0,Vigrestad IK,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 85kg,Kjetil Lindanger,0,112.5,0,0,130.0,0,0,112.5,130.0,242.5,0,Haugesund VK,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Ungdom Menn +85kg,Thomas Solheim,0,90.0,0,0,112.5,0,0,90.0,112.5,202.5,0,Tambarskjelvar IL,Ungdom Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 94kg,Idar Andersen,0,77.5,0,0,100.0,0,0,77.5,100.0,177.5,0,Voll IL,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 94kg,Stian Skeiseid,0,72.5,0,0,90.0,0,0,72.5,90.0,162.5,0,Haugesund VK,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 105kg,Geir Grønnevik,0,125.0,0,0,157.5,0,0,125.0,157.5,282.5,0,Tambarskjelvar IL,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Junior Menn 94kg,Ken Egil Hove,0,105.0,0,0,142.5,0,0,105.0,142.5,247.5,0,Tambarskjelvar IL,Junior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Veteran Menn EV 77kg,Tore Bjørnsen,0,90.0,0,0,110.0,0,0,90.0,110.0,200.0,0,Stavanger VK,Veteran Menn EV,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Veteran Menn EV 85kg,Sigvald Monsen,0,90.0,0,0,102.5,0,0,90.0,102.5,192.5,0,Stavanger VK,Veteran Menn EV,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Veteran Menn EV 77kg,Kjell Magne Sunde,0,65.0,0,0,75.0,0,0,65.0,75.0,140.0,0,Stavanger VK,Veteran Menn EV,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Senior Menn 105kg,Børge Aadland,0,125.0,0,0,170.0,0,0,125.0,170.0,295.0,0,Tysvær VK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Senior Menn 94kg,Jarle Hammersvik,0,120.0,0,0,152.5,0,0,120.0,152.5,272.5,0,Stavanger VK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Senior Menn 105kg,Geir Stølsvik,0,135.0,0,0,152.5,0,0,135.0,152.5,287.5,0,Tysvær VK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Senior Menn 85kg,Geir Inge Sørvåg,0,112.5,0,0,140.0,0,0,112.5,140.0,252.5,0,Tysvær VK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Senior Menn +105kg,Per Olav Dagsland,0,115.0,0,0,160.0,0,0,115.0,160.0,275.0,0,Haugesund VK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Senior Menn 85kg,John Kåre Monsen,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Stavanger VK,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Senior Menn 85kg,Sigve Nedrebø,0,80.0,0,0,95.0,0,0,80.0,95.0,175.0,0,Voll IL,Senior Menn,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Veteran Menn YV 77kg,Gunnar Reiakvam,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Tambarskjelvar IL,Veteran Menn YV,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Veteran Menn YV 85kg,Vidar Sæland,0,92.5,0,0,120.0,0,0,92.5,120.0,212.5,0,Vigrestad IK,Veteran Menn YV,Tysvær
+Tysvær VK Vestlandsmesterskapet,2000-01-15,male - Veteran Menn YV 94kg,Petter N. Sæterdal,0,102.5,0,0,120.0,0,0,102.5,120.0,222.5,0,MILO IL,Veteran Menn YV,Tysvær

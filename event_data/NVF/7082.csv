@@ -1,11 +1,11 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Nasjonalt stevne,2025-11-08,female - Junior Kvinner,Melissa Magnes,63,47,-50,50,61,64,67,50,67,117
-Vigrestad IK Nasjonalt stevne,2025-11-08,female - Junior Kvinner,Trine Endestad Hellevang,77,68,72,76,88,92,-95,76,92,168
-Vigrestad IK Nasjonalt stevne,2025-11-08,female - Senior Kvinner,Rebekka Tao Jacobsen,58,75,77,79,96,100,103,79,103,182
-Vigrestad IK Nasjonalt stevne,2025-11-08,female - Junior Kvinner,Mathilde Loy Enger,77,70,73,-75,90,95,-97,73,95,168
-Vigrestad IK Nasjonalt stevne,2025-11-08,female - Junior Kvinner,Hedda Øverli,86,80,83,-85,-102,102,107,83,107,190
-Vigrestad IK Nasjonalt stevne,2025-11-08,female - Senior Kvinner,Vilde Elisabeth Davidsen,86,68,72,-76,-87,87,-93,72,87,159
-Vigrestad IK Nasjonalt stevne,2025-11-08,male - Junior Menn,Rene A. Rand Djupå,88,-88,-88,88,102,105,0,88,105,193
-Vigrestad IK Nasjonalt stevne,2025-11-08,male - Junior Menn,Jakub Karol Kudyba,94,98,102,-105,122,130,-135,102,130,232
-Vigrestad IK Nasjonalt stevne,2025-11-08,male - Senior Menn,Alexander Eide,110,120,-124,124,140,145,-150,124,145,269
-Vigrestad IK Nasjonalt stevne,2025-11-08,male - Junior Menn,Tomack Sand,79,88,91,-94,110,116,-120,91,116,207
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Nasjonalt stevne,2025-11-08,female - Junior Kvinner 63kg,Melissa Magnes,0,47,-50,50,61,64,67,50,67,117,0,Spydeberg Atletene,Junior Kvinner,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,female - Junior Kvinner 77kg,Trine Endestad Hellevang,0,68,72,76,88,92,-95,76,92,168,0,Tambarskjelvar IL,Junior Kvinner,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,female - Senior Kvinner 58kg,Rebekka Tao Jacobsen,0,75,77,79,96,100,103,79,103,182,0,Larvik AK,Senior Kvinner,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,female - Junior Kvinner 77kg,Mathilde Loy Enger,0,70,73,-75,90,95,-97,73,95,168,0,AK Bjørgvin,Junior Kvinner,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,female - Junior Kvinner 86kg,Hedda Øverli,0,80,83,-85,-102,102,107,83,107,190,0,Tromsø AK,Junior Kvinner,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,female - Senior Kvinner 86kg,Vilde Elisabeth Davidsen,0,68,72,-76,-87,87,-93,72,87,159,0,Nidelv IL,Senior Kvinner,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,male - Junior Menn 88kg,Rene A. Rand Djupå,0,-88,-88,88,102,105,0,88,105,193,0,Hitra VK,Junior Menn,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,male - Junior Menn 94kg,Jakub Karol Kudyba,0,98,102,-105,122,130,-135,102,130,232,0,Tambarskjelvar IL,Junior Menn,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,male - Senior Menn 110kg,Alexander Eide,0,120,-124,124,140,145,-150,124,145,269,0,Haugesund VK,Senior Menn,Vigrestadhallen
+Vigrestad IK Nasjonalt stevne,2025-11-08,male - Junior Menn 79kg,Tomack Sand,0,88,91,-94,110,116,-120,91,116,207,0,Hitra VK,Junior Menn,Vigrestadhallen

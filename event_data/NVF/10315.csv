@@ -1,8 +1,14 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 35,Ove Hordnes,999,107,112,115,137,-142,150,115,150,265
-Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 50,Gard Hauge,110,85,90,-95,110,115,121,90,121,211
-Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 50,Endre Dolata Gundersen,88,75,80,-85,-95,95,-98,80,95,175
-Bryggen AK Seriestevne,2025-04-17,male - Senior Menn,Finn Casey,88,75,80,85,100,105,-108,85,105,190
-Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 45,Svein Gunnar Standnes,110,88,-93,96,110,115,-120,96,115,211
-Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 40,Mikus Strelis,79,80,90,-95,110,120,125,90,125,215
-Bryggen AK Seriestevne,2025-04-17,male - Junior Menn,Heine Alsaker-Kolle,88,-85,85,90,105,-110,110,90,110,200
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 35 +110kg,Ove Hordnes,0,107,112,115,137,-142,150,115,150,265,0,Bryggen AK,Veteran Menn over 35,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 50 110kg,Gard Hauge,0,85,90,-95,110,115,121,90,121,211,0,Bryggen AK,Veteran Menn over 50,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 50 88kg,Endre Dolata Gundersen,0,75,80,-85,-95,95,-98,80,95,175,0,Bryggen AK,Veteran Menn over 50,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,male - Senior Menn 88kg,Finn Casey,0,75,80,85,100,105,-108,85,105,190,0,Bryggen AK,Senior Menn,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 45 110kg,Svein Gunnar Standnes,0,88,-93,96,110,115,-120,96,115,211,0,AK Bjørgvin,Veteran Menn over 45,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,male - Veteran Menn over 40 79kg,Mikus Strelis,0,80,90,-95,110,120,125,90,125,215,0,Bryggen AK,Veteran Menn over 40,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,male - Junior Menn 88kg,Heine Alsaker-Kolle,0,-85,85,90,105,-110,110,90,110,200,0,Bryggen AK,Junior Menn,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,female - Senior Kvinner 69kg,Hilde Meinert Odland,0,56,59,-62,75,77,-80,59,77,136,0,Bryggen AK,Senior Kvinner,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,female - Veteran Kvinner over 45 63kg,Lena Hordnes,0,58,61,63,72,76,78,63,78,141,0,AK Bjørgvin,Veteran Kvinner over 45,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,female - Senior Kvinner 63kg,Sofie Solli Løseth,0,60,64,67,79,83,85,67,85,152,0,Bryggen AK,Senior Kvinner,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,female - Senior Kvinner 69kg,Tomine Dyrnes,0,40,-45,-45,45,50,55,40,55,95,0,Bryggen AK,Senior Kvinner,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,female - Veteran Kvinner over 45 +86kg,Ingeborg Endresen,0,61,63,66,78,-81,-83,66,78,144,0,AK Bjørgvin,Veteran Kvinner over 45,Bontelabo
+Bryggen AK Seriestevne,2025-04-17,female - Ungdom Kvinner 63kg,Sandra Viktoria N. Amundsen,0,62,64,67,77,80,83,67,83,150,0,AK Bjørgvin,Ungdom Kvinner,Bontelabo

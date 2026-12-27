@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+AK Atlas jubilæumsstævne,2018-04-28,male,Sebastian Robert Skærlund,78.0,114.0,118.0,-122.0,142.0,150.0,-155.0,118.0,150.0,268.0,23,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,male,Kris Suckow-Breum,89.3,105.0,110.0,115.0,130.0,139.0,145.0,115.0,145.0,260.0,23,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,male,Mathias Constantin Lindhardt,97.4,115.0,120.0,-132.0,140.0,-150.0,-150.0,120.0,140.0,260.0,24,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,male,Martin Aksel Jensen,122.6,-92.0,94.0,100.0,122.0,126.0,-130.0,100.0,126.0,226.0,32,Århus Atlet Klub
+AK Atlas jubilæumsstævne,2018-04-28,male,Anders Grau,95.0,83.0,-87.0,87.0,109.0,113.0,119.0,87.0,119.0,206.0,24,Fighters
+AK Atlas jubilæumsstævne,2018-04-28,male,Kim Simonsen,91.3,75.0,80.0,85.0,100.0,105.0,110.0,85.0,110.0,195.0,33,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,male,Jacob Haurum,103.5,78.0,-83.0,85.0,100.0,-105.0,106.0,85.0,106.0,191.0,30,VK Esbern Snare
+AK Atlas jubilæumsstævne,2018-04-28,male,Tobias Dige Heiberg,100.9,80.0,85.0,-90.0,100.0,-107.0,-107.0,85.0,100.0,185.0,41,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,male,Morten Østfeldt,76.2,65.0,70.0,-74.0,80.0,85.0,90.0,70.0,90.0,160.0,42,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,male,Allain Mwiseneza,76.4,60.0,-65.0,65.0,75.0,80.0,-85.0,65.0,80.0,145.0,18,VK Esbern Snare
+AK Atlas jubilæumsstævne,2018-04-28,female,Amanda Novakowska Poulsen,61.8,74.0,78.0,80.0,94.0,98.0,-101.0,80.0,98.0,178.0,25,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,female,Louise Vennekilde,95.0,84.0,88.0,92.0,105.0,110.0,113.0,92.0,113.0,205.0,32,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,female,Sandra Høgfeldt Jensen,58.0,68.0,71.0,-74.0,82.0,85.0,87.0,71.0,87.0,158.0,24,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,female,Katia Thanild,57.1,55.0,58.0,-61.0,80.0,-83.0,83.0,58.0,83.0,141.0,26,IK 99
+AK Atlas jubilæumsstævne,2018-04-28,female,Mette Brynjolf Jepsen,65.2,60.0,-65.0,65.0,75.0,79.0,82.0,65.0,82.0,147.0,47,Bagsværd VK
+AK Atlas jubilæumsstævne,2018-04-28,female,Line Jacobsen,61.8,52.0,-55.0,55.0,72.0,75.0,-77.0,55.0,75.0,130.0,25,Århus Atlet Klub
+AK Atlas jubilæumsstævne,2018-04-28,female,Freja Obel Rosendahl,65.5,74.0,-76.0,-0.0,60.0,-0.0,-0.0,74.0,60.0,134.0,18,AK Viking
+AK Atlas jubilæumsstævne,2018-04-28,female,Elisa Kofod Mogensen,61.9,48.0,51.0,-54.0,68.0,70.0,-72.0,51.0,70.0,121.0,32,Århus Atlet Klub
+AK Atlas jubilæumsstævne,2018-04-28,female,Tina Facius,71.1,53.0,56.0,59.0,63.0,66.0,69.0,59.0,69.0,128.0,37,Århus Atlet Klub
+AK Atlas jubilæumsstævne,2018-04-28,female,Signe Løgstrup Nordahl Jensen,73.5,55.0,58.0,60.0,66.0,69.0,-71.0,60.0,69.0,129.0,27,Århus Atlet Klub
+AK Atlas jubilæumsstævne,2018-04-28,female,Emma Sofie V Karlsen,77.4,50.0,54.0,57.0,65.0,70.0,-75.0,57.0,70.0,127.0,20,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,female,Samia Danris,52.1,42.0,45.0,-47.0,53.0,55.0,-57.0,45.0,55.0,100.0,16,AK Viking
+AK Atlas jubilæumsstævne,2018-04-28,female,Tine Rindholm,75.1,45.0,48.0,-50.0,64.0,66.0,68.0,48.0,68.0,116.0,39,Bagsværd VK
+AK Atlas jubilæumsstævne,2018-04-28,female,Ea Korgaard Hansen,72.0,43.0,45.0,47.0,55.0,58.0,61.0,47.0,61.0,108.0,23,AK Atlas
+AK Atlas jubilæumsstævne,2018-04-28,female,Emily lykke Nielsen,35.9,-24.0,24.0,-26.0,30.0,33.0,36.0,24.0,36.0,60.0,10,AK Viking
+AK Atlas jubilæumsstævne,2018-04-28,female,Kira Gall Henriksen,82.3,35.0,-38.0,38.0,48.0,51.0,53.0,38.0,53.0,91.0,47,AK Viking

@@ -1,0 +1,13 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Helsingin kuukausikilpailut,2018-02-01,female 63,Fuchs Juliane,59.7,51.0,0,0,69.0,0,0,51.0,69.0,120.0,19,Herakles,jv
+Helsingin kuukausikilpailut,2018-02-01,female 69,Isometsä Aino,67.6,52.0,0,0,68.0,0,0,52.0,68.0,120.0,23,HeTa,jv
+Helsingin kuukausikilpailut,2018-02-01,female 90+,Paukkala Karoliina,98.6,65.0,0,0,78.0,0,0,65.0,78.0,143.0,44,Herakles,pk
+Helsingin kuukausikilpailut,2018-02-01,male 77,Luojus Kari,76.6,65.0,0,0,95.0,0,0,65.0,95.0,160.0,40,HeTa,pk
+Helsingin kuukausikilpailut,2018-02-01,male 77,Muttilainen Jyrki,76.6,60.0,0,0,95.0,0,0,60.0,95.0,155.0,52,Herakles,pk
+Helsingin kuukausikilpailut,2018-02-01,male 94,Ylimäki Petri,87.1,80.0,0,0,110.0,0,0,80.0,110.0,190.0,41,LoVe,pk
+Helsingin kuukausikilpailut,2018-02-01,male 94,Samuelsson Pekka,92.5,64.0,0,0,90.0,0,0,64.0,90.0,154.0,47,Herakles,pk
+Helsingin kuukausikilpailut,2018-02-01,male 94,Tiainen Risto,90.5,65.0,0,0,80.0,0,0,65.0,80.0,145.0,73,Herakles,pk
+Helsingin kuukausikilpailut,2018-02-01,male 105,Luonila Jukka,104.0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,46,Herakles,pk
+Helsingin kuukausikilpailut,2018-02-01,male 105,Lantto Juha,95.6,75.0,0,0,105.0,0,0,75.0,105.0,180.0,59,Herakles,pk
+Helsingin kuukausikilpailut,2018-02-01,male 105,Kasanen Heikki,104.9,60.0,0,0,80.0,0,0,60.0,80.0,140.0,63,Bodonos,pk
+Helsingin kuukausikilpailut,2018-02-01,male 105+,Kantola Juha,110.0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,37,HeTa,jv

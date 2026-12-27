@@ -1,7 +1,17 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Klubbmesterskap,2023-12-31,female - Veteran Kvinner over 50,Anita Kristoffersen,64,35,38,-40,45,48,-50,38,48,86
-Stavanger AK Klubbmesterskap,2023-12-31,female - Veteran Kvinner over 35,Anna Szigeti,71,55,58,60,63,65,68,60,68,128
-Stavanger AK Klubbmesterskap,2023-12-31,female - Senior Kvinner,Camilla Eiane Larsen,59,40,46,50,55,59,65,50,65,115
-Stavanger AK Klubbmesterskap,2023-12-31,female - Veteran Kvinner over 40,Nhu Tran,64,-48,48,-52,55,60,65,48,65,113
-Stavanger AK Klubbmesterskap,2023-12-31,female - Senior Kvinner,Sara Vestvik,64,40,44,-49,50,55,-58,44,55,99
-Stavanger AK Klubbmesterskap,2023-12-31,female - Senior Kvinner,Silje Kolnes,71,-50,-54,54,75,-80,80,54,80,134
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Klubbmesterskap,2023-12-31,female - Veteran Kvinner over 50 64kg,Anita Kristoffersen,0,35,38,-40,45,48,-50,38,48,86,0,Stavanger AK,Veteran Kvinner over 50,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,female - Veteran Kvinner over 35 71kg,Anna Szigeti,0,55,58,60,63,65,68,60,68,128,0,Stavanger AK,Veteran Kvinner over 35,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,female - Senior Kvinner 59kg,Camilla Eiane Larsen,0,40,46,50,55,59,65,50,65,115,0,Stavanger AK,Senior Kvinner,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,female - Veteran Kvinner over 40 64kg,Nhu Tran,0,-48,48,-52,55,60,65,48,65,113,0,Stavanger AK,Veteran Kvinner over 40,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,female - Senior Kvinner 64kg,Sara Vestvik,0,40,44,-49,50,55,-58,44,55,99,0,Stavanger AK,Senior Kvinner,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,female - Senior Kvinner 71kg,Silje Kolnes,0,-50,-54,54,75,-80,80,54,80,134,0,Stavanger AK,Senior Kvinner,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Senior Menn 89kg,Andreas Eriksen,0,80,-85,85,120,125,0,85,125,210,0,Stavanger AK,Senior Menn,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Veteran Menn over 55 89kg,Dag A Klinkenberg,0,65,-72,-72,85,90,0,65,90,155,0,Stavanger AK,Veteran Menn over 55,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Veteran Menn over 40 96kg,Edvin Eimstad Riisem,0,70,80,83,95,105,110,83,110,193,0,Stavanger AK,Veteran Menn over 40,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Veteran Menn over 50 102kg,John Kåre Monsen,0,65,-70,72,70,0,0,72,70,142,0,Stavanger AK,Veteran Menn over 50,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Veteran Menn over 45 96kg,Juraj Szigeti,0,88,93,95,106,111,-115,95,111,206,0,Stavanger AK,Veteran Menn over 45,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Senior Menn 96kg,Lars Espedal,0,93,96,100,117,124,-131,100,124,224,0,AK Bjørgvin,Senior Menn,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Senior Menn 109kg,Sander Skjørestad,0,84,-89,-89,106,115,120,84,120,204,0,Stavanger AK,Senior Menn,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Veteran Menn over 40 89kg,Yngve Sundt,0,60,70,75,90,100,105,75,105,180,0,Stavanger AK,Veteran Menn over 40,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Senior Menn 81kg,Andreas Klinkenberg,0,94,-96,-98,126,136,0,94,136,230,0,Stavanger AK,Senior Menn,Stavanger
+Stavanger AK Klubbmesterskap,2023-12-31,male - Senior Menn 81kg,Arve Tjelta Stangeland,0,-80,80,-85,102,108,-113,80,108,188,0,Stavanger AK,Senior Menn,Stavanger

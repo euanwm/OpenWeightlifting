@@ -1,9 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2024-05-30,female - Ungdom Kvinner,Andrea Gimmestad Eik,71,25,27,29,35,39,-41,29,39,68
-AK Bjørgvin Seriestevne,2024-05-30,female - Ungdom Kvinner,Astrid Hermansen,45,13,15,-17,17,19,-21,15,19,34
-AK Bjørgvin Seriestevne,2024-05-30,female - Senior Kvinner,Iselin Hatlenes,64,67,70,-72,82,-85,0,70,82,152
-AK Bjørgvin Seriestevne,2024-05-30,female - Junior Kvinner,Laila Therese K. Bjørnarheim,76,-70,72,75,90,94,96,75,96,171
-AK Bjørgvin Seriestevne,2024-05-30,female - Veteran Kvinner over 50,Line Søfteland,64,40,42,-45,55,58,-60,42,58,100
-AK Bjørgvin Seriestevne,2024-05-30,female - Veteran Kvinner over 60,Margit Skjervheim,76,45,-48,48,56,59,-60,48,59,107
-AK Bjørgvin Seriestevne,2024-05-30,female - Veteran Kvinner over 40,Marianne Erdal Holm,71,-58,-58,58,-75,75,79,58,79,137
-AK Bjørgvin Seriestevne,2024-05-30,female - Ungdom Kvinner,Oline Mella,40,18,-20,-20,19,21,23,18,23,41
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2024-05-30,female - Ungdom Kvinner 71kg,Andrea Gimmestad Eik,0,25,27,29,35,39,-41,29,39,68,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-30,female - Ungdom Kvinner 45kg,Astrid Hermansen,0,13,15,-17,17,19,-21,15,19,34,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-30,female - Senior Kvinner 64kg,Iselin Hatlenes,0,67,70,-72,82,-85,0,70,82,152,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-30,female - Junior Kvinner 76kg,Laila Therese K. Bjørnarheim,0,-70,72,75,90,94,96,75,96,171,0,Breimsbygda IL,Junior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-30,female - Veteran Kvinner over 50 64kg,Line Søfteland,0,40,42,-45,55,58,-60,42,58,100,0,AK Bjørgvin,Veteran Kvinner over 50,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-30,female - Veteran Kvinner over 60 76kg,Margit Skjervheim,0,45,-48,48,56,59,-60,48,59,107,0,AK Bjørgvin,Veteran Kvinner over 60,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-30,female - Veteran Kvinner over 40 71kg,Marianne Erdal Holm,0,-58,-58,58,-75,75,79,58,79,137,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2024-05-30,female - Ungdom Kvinner 40kg,Oline Mella,0,18,-20,-20,19,21,23,18,23,41,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen

@@ -1,0 +1,13 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kuusaankosken kansalliset,2014-11-29,female 53,Sankamo Maija,53.0,30.0,0,0,39.0,0,0,30.0,39.0,69.0,58,KuKisa,ks
+Kuusaankosken kansalliset,2014-11-29,female 53,Felin Hilkka,53.0,21.0,0,0,28.0,0,0,21.0,28.0,49.0,62,Hektor,ks
+Kuusaankosken kansalliset,2014-11-29,male 56,Heikuksela Saku,45.0,51.0,0,0,68.0,0,0,51.0,68.0,119.0,15,KuKisa,ks
+Kuusaankosken kansalliset,2014-11-29,male 56,Heikuksela Timo,50.0,50.0,0,0,65.0,0,0,50.0,65.0,115.0,13,KuKisa,ks
+Kuusaankosken kansalliset,2014-11-29,male 69,Pöntynen Miika,69.0,70.0,0,0,80.0,0,0,70.0,80.0,150.0,0,EV,ks
+Kuusaankosken kansalliset,2014-11-29,male 77,Eronen Kalevi,77.0,57.0,0,0,82.0,0,0,57.0,82.0,139.0,64,KuKisa,ks
+Kuusaankosken kansalliset,2014-11-29,male 85,Auvinen Jyrki,85.0,93.0,0,0,110.0,0,0,93.0,110.0,203.0,49,EV,ks
+Kuusaankosken kansalliset,2014-11-29,male 94,Pihlman Tino,94.0,110.0,0,0,130.0,0,0,110.0,130.0,240.0,25,IJ,ks
+Kuusaankosken kansalliset,2014-11-29,male 94,Heikuksela Ilkka,94.0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,49,KuKisa,ks
+Kuusaankosken kansalliset,2014-11-29,male 94,Ylärakkola Teemu,94.0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,31,EV,ks
+Kuusaankosken kansalliset,2014-11-29,male 105,Eerola Harri,105.0,100.0,0,0,125.0,0,0,100.0,125.0,225.0,44,KuKisa,ks
+Kuusaankosken kansalliset,2014-11-29,male 105,Inkeroinen Markku,105.0,70.0,0,0,97.0,0,0,70.0,97.0,167.0,42,KuKisa,ks

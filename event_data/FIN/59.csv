@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kv kilpailut,2012-07-22,male 69,Koski Mikael,69.0,45.0,0,0,0.0,0,0,45.0,0.0,0.0,16,OAK,kv
+Kv kilpailut,2012-07-22,male 77,Keskitalo Hannes,77.0,67.0,0,0,83.0,0,0,67.0,83.0,150.0,16,OAK,kv
+Kv kilpailut,2012-07-22,male 85,Aro Ville,85.0,76.0,0,0,96.0,0,0,76.0,96.0,172.0,21,OAK,kv

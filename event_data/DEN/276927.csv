@@ -1,0 +1,82 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+B-DM 2024,2024-02-03,male -55kg,Anton Tran,53.4,-30.0,-30.0,30.0,45.0,50.0,53.0,30.0,53.0,83.0,13,Svendborg Atlet Club
+B-DM 2024,2024-02-03,male -61kg,Aron Traber,58.3,55.0,60.0,-65.0,65.0,70.0,75.0,60.0,75.0,135.0,15,VK Esbern Snare
+B-DM 2024,2024-02-03,male -61kg,Jens Ole Frederiksen,58.3,29.0,31.0,33.0,34.0,-37.0,39.0,33.0,39.0,72.0,13,Bagsværd VK
+B-DM 2024,2024-02-03,male -61kg,Frederik Francker,56.4,25.0,30.0,-33.0,35.0,-40.0,-43.0,30.0,35.0,65.0,13,VK Esbern Snare
+B-DM 2024,2024-02-03,male -61kg,Jeppe Hansen,60.0,20.0,-22.0,22.0,20.0,22.0,26.0,22.0,26.0,48.0,11,Svendborg Atlet Club
+B-DM 2024,2024-02-03,male -67kg,Aksel Lund,65.3,65.0,68.0,72.0,85.0,88.0,93.0,72.0,93.0,165.0,19,Sportshøjskolen
+B-DM 2024,2024-02-03,male -67kg,Alexander de Ferranti,64.8,-63.0,-63.0,63.0,70.0,-75.0,78.0,63.0,78.0,141.0,20,IK 99
+B-DM 2024,2024-02-03,male -73kg,Jorge Nicolas Awwad Kokaly,71.1,-62.0,64.0,-67.0,77.0,80.0,83.0,64.0,83.0,147.0,15,Bagsværd VK
+B-DM 2024,2024-02-03,male -81kg,Toke Jørgensen,79.5,85.0,-89.0,89.0,111.0,118.0,121.0,89.0,121.0,210.0,23,Sportshøjskolen
+B-DM 2024,2024-02-03,male -81kg,Gergely Szabó,78.3,85.0,90.0,95.0,105.0,112.0,-117.0,95.0,112.0,207.0,28,AK Atlas
+B-DM 2024,2024-02-03,male -81kg,Henrik Lerche,75.9,72.0,76.0,-78.0,100.0,-105.0,105.0,76.0,105.0,181.0,55,Svendborg Atlet Club
+B-DM 2024,2024-02-03,male -81kg,Kasper Jensen,79.2,50.0,54.0,57.0,-70.0,70.0,74.0,57.0,74.0,131.0,52,AK Atlas
+B-DM 2024,2024-02-03,male -81kg,Kristian Witthøft,79.5,45.0,50.0,55.0,55.0,62.0,-70.0,55.0,62.0,117.0,14,VK Esbern Snare
+B-DM 2024,2024-02-03,male -81kg,Morten Hyldahl Nissen,78.9,40.0,45.0,-50.0,-63.0,63.0,-65.0,45.0,63.0,108.0,13,Svendborg Atlet Club
+B-DM 2024,2024-02-03,male -81kg,Wilhelm Niels Juel Hansen,79.3,25.0,30.0,-35.0,30.0,35.0,-42.0,30.0,35.0,65.0,14,Svendborg Atlet Club
+B-DM 2024,2024-02-03,male -89kg,Rasmus Breinholt,89.0,98.0,103.0,107.0,115.0,121.0,125.0,107.0,125.0,232.0,29,Holstebro styrkesport
+B-DM 2024,2024-02-03,male -89kg,Julius Henriksen,87.1,90.0,95.0,-101.0,120.0,125.0,130.0,95.0,130.0,225.0,21,Holstebro styrkesport
+B-DM 2024,2024-02-03,male -89kg,Tommy Molter Thiesen,81.9,97.0,-100.0,103.0,117.0,-122.0,-126.0,103.0,117.0,220.0,27,Bagsværd VK
+B-DM 2024,2024-02-03,male -89kg,Jonas Koch Kragelund,86.4,95.0,-100.0,-100.0,-115.0,115.0,-120.0,95.0,115.0,210.0,30,Århus Atlet Klub
+B-DM 2024,2024-02-03,male -89kg,Frederik Hartmann Madsen,86.7,90.0,-93.0,-95.0,112.0,120.0,-123.0,90.0,120.0,210.0,26,VK Kono
+B-DM 2024,2024-02-03,male -89kg,Thomas Christian Lund Jensen,85.9,85.0,90.0,-93.0,108.0,-113.0,113.0,90.0,113.0,203.0,23,Århus Atlet Klub
+B-DM 2024,2024-02-03,male -89kg,Benjamin Clemmensen,84.7,87.0,91.0,-94.0,109.0,-113.0,-119.0,91.0,109.0,200.0,24,Alfa Omega
+B-DM 2024,2024-02-03,male -89kg,Nicklas Berwald Christensen,83.1,80.0,83.0,85.0,83.0,88.0,93.0,85.0,93.0,178.0,21,Århus Atlet Klub
+B-DM 2024,2024-02-03,male -89kg,Jonas Amundsen,89.0,70.0,74.0,77.0,93.0,96.0,99.0,77.0,99.0,176.0,33,Alfa Omega
+B-DM 2024,2024-02-03,male -89kg,Lauritz Christiansen,85.4,65.0,68.0,71.0,-82.0,82.0,-86.0,71.0,82.0,153.0,21,Sportshøjskolen
+B-DM 2024,2024-02-03,male -89kg,Frederik Rask Andersen,86.2,54.0,57.0,60.0,66.0,70.0,73.0,60.0,73.0,133.0,27,AK Jyden
+B-DM 2024,2024-02-03,male -96kg,Carl Kornum,92.6,110.0,-114.0,115.0,127.0,133.0,139.0,115.0,139.0,254.0,20,Alfa Omega
+B-DM 2024,2024-02-03,male -96kg,Patrick Fonseca Ryom Gauguin,92.4,100.0,105.0,-110.0,125.0,131.0,-135.0,105.0,131.0,236.0,23,VK Kono
+B-DM 2024,2024-02-03,male -96kg,Jonas Kynde,89.5,100.0,105.0,-108.0,-125.0,125.0,130.0,105.0,130.0,235.0,27,Holstebro styrkesport
+B-DM 2024,2024-02-03,male -96kg,Mikkel Marryat Johansen,95.5,85.0,90.0,95.0,105.0,112.0,120.0,95.0,120.0,215.0,18,Alfa Omega
+B-DM 2024,2024-02-03,male -96kg,Jonas Koczubal,95.7,96.0,101.0,-105.0,-114.0,114.0,-0.0,101.0,114.0,215.0,23,Holstebro styrkesport
+B-DM 2024,2024-02-03,male -96kg,Eigil Norton,92.0,100.0,-105.0,-108.0,-110.0,112.0,-116.0,100.0,112.0,212.0,22,AK Gotha
+B-DM 2024,2024-02-03,male -96kg,Dylan Nicholas Emil Thomas,90.8,90.0,-95.0,95.0,105.0,110.0,-115.0,95.0,110.0,205.0,25,AK Gotha
+B-DM 2024,2024-02-03,male -96kg,Mads Bruntt,93.9,75.0,78.0,81.0,-98.0,98.0,-103.0,81.0,98.0,179.0,21,Århus Atlet Klub
+B-DM 2024,2024-02-03,male -96kg,Adrian Ivanov,92.4,56.0,62.0,67.0,80.0,-88.0,88.0,67.0,88.0,155.0,22,Sportshøjskolen
+B-DM 2024,2024-02-03,male -96kg,Thomas Øregaard,94.6,63.0,67.0,-71.0,76.0,-77.0,81.0,67.0,81.0,148.0,48,Århus Atlet Klub
+B-DM 2024,2024-02-03,male -96kg,Mads Bech Hald,95.5,60.0,-63.0,63.0,85.0,-90.0,-90.0,63.0,85.0,148.0,22,Århus Atlet Klub
+B-DM 2024,2024-02-03,male -102kg,Mikkel Rosenløv Bondo,97.4,83.0,87.0,91.0,114.0,119.0,124.0,91.0,124.0,215.0,37,Bagsværd VK
+B-DM 2024,2024-02-03,male -102kg,Velid Besirevic,96.7,-80.0,80.0,85.0,100.0,105.0,-111.0,85.0,105.0,190.0,22,Svendborg Atlet Club
+B-DM 2024,2024-02-03,male -102kg,Daniel Hovelsøe,100.6,75.0,79.0,-83.0,107.0,-112.0,-113.0,79.0,107.0,186.0,35,AK Thor
+B-DM 2024,2024-02-03,male -102kg,Magnus Ursin Nissen Andersen,99.4,75.0,79.0,-84.0,96.0,-101.0,-102.0,79.0,96.0,175.0,21,IK 99
+B-DM 2024,2024-02-03,male +109kg,Asger Søderberg,115.5,-104.0,104.0,108.0,-133.0,136.0,141.0,108.0,141.0,249.0,25,Bagsværd VK
+B-DM 2024,2024-02-03,male +109kg,Sebastian Jensen,129.0,71.0,75.0,78.0,90.0,95.0,100.0,78.0,100.0,178.0,23,AK Jyden
+B-DM 2024,2024-02-03,female -55kg,Sine Ho Shun Olsen,53.9,-52.0,-52.0,52.0,66.0,70.0,-73.0,52.0,70.0,122.0,27,Århus Atlet Klub
+B-DM 2024,2024-02-03,female -55kg,Emma Thiesen Nielsen,55.0,40.0,43.0,-45.0,53.0,57.0,-60.0,43.0,57.0,100.0,26,Bagsværd VK
+B-DM 2024,2024-02-03,female -55kg,Smilla Dines Nørgaard,50.7,34.0,36.0,38.0,42.0,44.0,46.0,38.0,46.0,84.0,11,AK Viking
+B-DM 2024,2024-02-03,female -55kg,Edith Ilsøe Simmelkjær,50.0,32.0,34.0,36.0,43.0,45.0,47.0,36.0,47.0,83.0,12,Bagsværd VK
+B-DM 2024,2024-02-03,female -59kg,Freja Heuckendorff,58.3,55.0,-62.0,-62.0,71.0,75.0,79.0,55.0,79.0,134.0,22,Sportshøjskolen
+B-DM 2024,2024-02-03,female -59kg,Julie Marie Petersen,56.5,48.0,51.0,55.0,70.0,74.0,-77.0,55.0,74.0,129.0,25,Århus Atlet Klub
+B-DM 2024,2024-02-03,female -59kg,Rikke Christiani,58.7,54.0,-56.0,56.0,64.0,66.0,-68.0,56.0,66.0,122.0,14,AK Viking
+B-DM 2024,2024-02-03,female -59kg,Cecilie Scharff,56.8,45.0,48.0,52.0,55.0,58.0,62.0,52.0,62.0,114.0,23,IK 99
+B-DM 2024,2024-02-03,female -59kg,Laura Anna Jakobsen,57.4,36.0,39.0,-41.0,55.0,-59.0,-59.0,39.0,55.0,94.0,17,Holstebro styrkesport
+B-DM 2024,2024-02-03,female -59kg,Kamma Kock,58.0,36.0,38.0,40.0,48.0,50.0,52.0,40.0,52.0,92.0,48,AK Atlas
+B-DM 2024,2024-02-03,female -59kg,Henriette Gilhøj,57.7,21.0,23.0,-25.0,30.0,32.0,-35.0,23.0,32.0,55.0,58,Bagsværd VK
+B-DM 2024,2024-02-03,female -64kg,Asta Egilstoft Nielsen,60.5,54.0,-57.0,57.0,68.0,73.0,77.0,57.0,77.0,134.0,20,AK Atlas
+B-DM 2024,2024-02-03,female -64kg,Sarah Oparah,62.5,53.0,56.0,-58.0,70.0,74.0,77.0,56.0,77.0,133.0,28,Århus Atlet Klub
+B-DM 2024,2024-02-03,female -64kg,Trisha Eliasson,62.9,48.0,51.0,-54.0,64.0,67.0,-70.0,51.0,67.0,118.0,22,Alfa Omega
+B-DM 2024,2024-02-03,female -64kg,Sun Nicolaisen,61.4,-48.0,48.0,50.0,64.0,-67.0,67.0,50.0,67.0,117.0,45,AK Thor
+B-DM 2024,2024-02-03,female -64kg,Embla Bjarkhamar,59.9,34.0,37.0,40.0,47.0,51.0,55.0,40.0,55.0,95.0,14,AK Atlas
+B-DM 2024,2024-02-03,female -64kg,Herborg Eyðundóttir Justinussen,61.8,-36.0,36.0,40.0,45.0,50.0,54.0,40.0,54.0,94.0,18,AK Atlas
+B-DM 2024,2024-02-03,female -64kg,Gitte Jensen,63.8,34.0,36.0,38.0,48.0,51.0,53.0,38.0,53.0,91.0,52,AK Atlas
+B-DM 2024,2024-02-03,female -71kg,Nina Stig Vishart,66.8,58.0,62.0,-65.0,81.0,86.0,89.0,62.0,89.0,151.0,24,VK Kono
+B-DM 2024,2024-02-03,female -71kg,Caroline Rinfeldt,66.7,-61.0,-61.0,61.0,86.0,90.0,-92.0,61.0,90.0,151.0,27,IK 99
+B-DM 2024,2024-02-03,female -71kg,Malou Petersen Larsen,67.2,60.0,63.0,-66.0,73.0,76.0,-79.0,63.0,76.0,139.0,27,VK Kono
+B-DM 2024,2024-02-03,female -71kg,Elisa Lif Ingvarsdóttir,69.1,56.0,-59.0,-60.0,76.0,79.0,-81.0,56.0,79.0,135.0,29,AK Thor
+B-DM 2024,2024-02-03,female -71kg,Carina Røj Christensen,67.5,50.0,53.0,56.0,65.0,69.0,72.0,56.0,72.0,128.0,27,VK Kono
+B-DM 2024,2024-02-03,female -71kg,Ane Kathrine Pedersen,68.5,48.0,51.0,54.0,65.0,68.0,71.0,54.0,71.0,125.0,29,AK Gotha
+B-DM 2024,2024-02-03,female -71kg,Clara Holm,69.6,46.0,49.0,52.0,60.0,65.0,-70.0,52.0,65.0,117.0,23,VK Kono
+B-DM 2024,2024-02-03,female -71kg,Ronja Dam,68.1,-45.0,-47.0,50.0,55.0,60.0,-65.0,50.0,60.0,110.0,18,AK Atlas
+B-DM 2024,2024-02-03,female -71kg,Elisabeth Witthøft Hansen,65.9,25.0,30.0,-33.0,35.0,40.0,-45.0,30.0,40.0,70.0,18,VK Esbern Snare
+B-DM 2024,2024-02-03,female -76kg,Nikoline Frølich,74.3,60.0,62.0,64.0,76.0,80.0,82.0,64.0,82.0,146.0,25,AK Jyden
+B-DM 2024,2024-02-03,female -76kg,Rebekka Holmbom,72.9,58.0,61.0,-64.0,69.0,-73.0,-76.0,61.0,69.0,130.0,33,AK Gotha
+B-DM 2024,2024-02-03,female -76kg,Trine Eline Lundgaard,73.0,48.0,-50.0,50.0,60.0,-65.0,-65.0,50.0,60.0,110.0,28,AK Atlas
+B-DM 2024,2024-02-03,female -76kg,Vinnie Davida Søndergaard,72.8,34.0,38.0,43.0,44.0,-50.0,55.0,43.0,55.0,98.0,43,Bagsværd VK
+B-DM 2024,2024-02-03,female -81kg,Sørine Blinkenberg Rossing,78.2,61.0,-65.0,-67.0,-80.0,82.0,-84.0,61.0,82.0,143.0,26,Bagsværd VK
+B-DM 2024,2024-02-03,female -81kg,Signe Svaneklirk Berg,76.9,58.0,-63.0,-65.0,73.0,76.0,-80.0,58.0,76.0,134.0,20,VK Kono
+B-DM 2024,2024-02-03,female -81kg,Astrid Nielsen,76.8,57.0,60.0,-62.0,70.0,-75.0,-75.0,60.0,70.0,130.0,25,IK 99
+B-DM 2024,2024-02-03,female -81kg,Alice Darville,79.1,27.0,29.0,-31.0,35.0,38.0,41.0,29.0,41.0,70.0,59,Bagsværd VK
+B-DM 2024,2024-02-03,female -87kg,Anne Weinreich,85.6,31.0,33.0,-35.0,-42.0,42.0,44.0,33.0,44.0,77.0,52,Bagsværd VK
+B-DM 2024,2024-02-03,female +87kg,Louise Vennekilde,88.0,70.0,75.0,80.0,90.0,95.0,-100.0,80.0,95.0,175.0,38,AK Atlas
+B-DM 2024,2024-02-03,female +87kg,Maria Egelund Kristensen,134.3,48.0,50.0,53.0,59.0,63.0,66.0,53.0,66.0,119.0,32,IK 99

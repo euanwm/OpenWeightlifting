@@ -1,0 +1,35 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+U15 DM 2020,2020-02-29,male -35kg,Alfred Høj,33.1,22.0,24.0,25.0,30.0,-32.0,32.0,25.0,32.0,57.0,11,AK Viking
+U15 DM 2020,2020-02-29,male -44kg,Christian Jensen,42.7,27.0,32.0,-35.0,36.0,40.0,-43.0,32.0,40.0,72.0,13,VK 49
+U15 DM 2020,2020-02-29,male -44kg,Oscar Andreassen,43.0,16.0,18.0,20.0,22.0,25.0,28.0,20.0,28.0,48.0,10,Århus Crossfit Vægtløftning
+U15 DM 2020,2020-02-29,male -49kg,Luka Tiago Jensen,44.8,39.0,42.0,44.0,48.0,51.0,53.0,44.0,53.0,97.0,14,IK 99
+U15 DM 2020,2020-02-29,male -55kg,Alexander Nyberg,55.0,57.0,-60.0,63.0,77.0,80.0,82.0,63.0,82.0,145.0,14,Århus Crossfit Vægtløftning
+U15 DM 2020,2020-02-29,male -55kg,Mathias Peter Damm,51.8,35.0,-38.0,-38.0,45.0,49.0,-52.0,35.0,49.0,84.0,13,Ålholm IF
+U15 DM 2020,2020-02-29,male -55kg,Gustav Terp Laursen,52.8,19.0,21.0,23.0,25.0,28.0,31.0,23.0,31.0,54.0,12,Århus Crossfit Vægtløftning
+U15 DM 2020,2020-02-29,male -61kg,Micklas Grandorf Hansen,60.4,67.0,-70.0,70.0,83.0,-87.0,87.0,70.0,87.0,157.0,14,IK 99
+U15 DM 2020,2020-02-29,male -61kg,Magnus Olesen,57.8,50.0,54.0,57.0,59.0,65.0,-70.0,57.0,65.0,122.0,14,Svendborg Atlet Club
+U15 DM 2020,2020-02-29,male -61kg,Oliver Ege Hedman,58.6,50.0,-54.0,-54.0,-65.0,65.0,-73.0,50.0,65.0,115.0,14,Ålholm IF
+U15 DM 2020,2020-02-29,male -61kg,Mathias Berg-olsen,57.3,37.0,40.0,-43.0,-55.0,-55.0,55.0,40.0,55.0,95.0,13,Ålholm IF
+U15 DM 2020,2020-02-29,male -61kg,Daniel Nicolaisen,56.8,16.0,-18.0,18.0,20.0,22.0,24.0,18.0,24.0,42.0,11,Århus Crossfit Vægtløftning
+U15 DM 2020,2020-02-29,female -35kg,Elin Franzen Nilsson,29.4,20.0,22.0,23.0,28.0,30.0,32.0,23.0,32.0,55.0,9,AK Viking
+U15 DM 2020,2020-02-29,female -35kg,Alberte Saugmann Schmidt,27.6,18.0,-19.0,19.0,-27.0,27.0,28.0,19.0,28.0,47.0,10,AK Viking
+U15 DM 2020,2020-02-29,female -35kg,Dicte Aviaaja Bech,29.8,18.0,20.0,-22.0,22.0,-24.0,-24.0,20.0,22.0,42.0,10,IK 99
+U15 DM 2020,2020-02-29,female -35kg,Kamma Gammeltoft,29.4,-10.0,11.0,-12.0,-10.0,-11.0,11.0,11.0,11.0,22.0,8,Bagsværd VK
+U15 DM 2020,2020-02-29,female -35kg,Freja Welling,24.5,-10.0,10.0,-11.0,10.0,11.0,12.0,10.0,12.0,22.0,9,Bagsværd VK
+U15 DM 2020,2020-02-29,female -40kg,Sophie Lerche,39.9,31.0,33.0,34.0,43.0,46.0,-47.0,34.0,46.0,80.0,12,Svendborg Atlet Club
+U15 DM 2020,2020-02-29,female -40kg,Tilde Hansen,39.3,32.0,-34.0,-36.0,42.0,45.0,-47.0,32.0,45.0,77.0,13,IK 99
+U15 DM 2020,2020-02-29,female -40kg,Leyla Muratov,36.7,30.0,32.0,-34.0,36.0,-40.0,-40.0,32.0,36.0,68.0,11,Ålholm IF
+U15 DM 2020,2020-02-29,female -40kg,Vigga Klitgaard,38.9,27.0,-29.0,29.0,31.0,-33.0,34.0,29.0,34.0,63.0,10,IK 99
+U15 DM 2020,2020-02-29,female -40kg,Frida Tolba,37.1,22.0,-24.0,-24.0,28.0,30.0,32.0,22.0,32.0,54.0,12,AK Viking
+U15 DM 2020,2020-02-29,female -40kg,Frida Viola Brøchner,37.8,17.0,-19.0,-19.0,26.0,-28.0,28.0,17.0,28.0,45.0,10,AK Viking
+U15 DM 2020,2020-02-29,female -40kg,Matilde Saugmann Schmidt,36.3,15.0,16.0,-17.0,22.0,-23.0,-23.0,16.0,22.0,38.0,11,AK Viking
+U15 DM 2020,2020-02-29,female -40kg,Edith Ilsøe Simmelkjær,35.5,10.0,11.0,12.0,-10.0,10.0,11.0,12.0,11.0,23.0,8,Bagsværd VK
+U15 DM 2020,2020-02-29,female -45kg,Emily lykke Nielsen,44.1,38.0,40.0,-42.0,-53.0,53.0,-56.0,40.0,53.0,93.0,12,AK Viking
+U15 DM 2020,2020-02-29,female -45kg,Ida Caroline Mørck,45.0,33.0,36.0,39.0,46.0,49.0,51.0,39.0,51.0,90.0,13,Bagsværd VK
+U15 DM 2020,2020-02-29,female -45kg,Olivia Achen,42.3,-22.0,23.0,25.0,-29.0,-29.0,29.0,25.0,29.0,54.0,15,AK Viking
+U15 DM 2020,2020-02-29,female -45kg,Frederikke Andersen,40.3,19.0,21.0,22.0,21.0,23.0,25.0,22.0,25.0,47.0,11,Bagsværd VK
+U15 DM 2020,2020-02-29,female -49kg,Annika Thomasen,46.1,21.0,22.0,-23.0,26.0,-28.0,28.0,22.0,28.0,50.0,12,AK Viking
+U15 DM 2020,2020-02-29,female -55kg,Frida Styrk Høecke,53.4,32.0,34.0,36.0,39.0,-42.0,-43.0,36.0,39.0,75.0,14,IK 99
+U15 DM 2020,2020-02-29,female -55kg,Sophia Lidlgruber Agertoft,53.3,26.0,28.0,31.0,35.0,38.0,-40.0,31.0,38.0,69.0,14,Bagsværd VK
+U15 DM 2020,2020-02-29,female -55kg,Mira Skydsgaard,52.9,-18.0,-18.0,18.0,21.0,23.0,-25.0,18.0,23.0,41.0,10,AK Viking
+U15 DM 2020,2020-02-29,female -59kg,Liv Staun,56.5,30.0,33.0,37.0,43.0,47.0,-51.0,37.0,47.0,84.0,14,Dannebrog lifters

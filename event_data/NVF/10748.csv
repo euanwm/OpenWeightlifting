@@ -1,11 +1,26 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Brage Aurheim,65,20,23,-25,29,31,34,23,34,57
-Nidelv IL Regionsmesterskap,2026-06-06,male - Senior Menn,Rasmus Heggvik Aune,79,95,99,102,120,130,138,102,138,240
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Nicolai Schjetne Kristiansen,56,12,14,17,17,19,-21,17,19,36
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Alexander Stormoen Bruun,71,70,73,-75,80,83,85,73,85,158
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Lukas Buss,56,17,20,22,21,24,26,22,26,48
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Naser Mohammed,65,-39,39,43,57,61,-66,43,61,104
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Sindre Lysø Sletvold,79,53,-55,55,67,-70,-70,55,67,122
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Emil Røvik,65,-60,60,62,75,-78,-78,62,75,137
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Storm Ulvan Sandvik,56,15,17,-19,18,21,24,17,24,41
-Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn,Theo Blåsberg Bjørstad,71,20,22,-24,26,29,31,22,31,53
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 65kg,Brage Aurheim,0,20,23,-25,29,31,34,23,34,57,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Senior Menn 79kg,Rasmus Heggvik Aune,0,95,99,102,120,130,138,102,138,240,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 56kg,Nicolai Schjetne Kristiansen,0,12,14,17,17,19,-21,17,19,36,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 71kg,Alexander Stormoen Bruun,0,70,73,-75,80,83,85,73,85,158,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 56kg,Lukas Buss,0,17,20,22,21,24,26,22,26,48,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 65kg,Naser Mohammed,0,-39,39,43,57,61,-66,43,61,104,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 79kg,Sindre Lysø Sletvold,0,53,-55,55,67,-70,-70,55,67,122,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 65kg,Emil Røvik,0,-60,60,62,75,-78,-78,62,75,137,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 56kg,Storm Ulvan Sandvik,0,15,17,-19,18,21,24,17,24,41,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Ungdom Menn 71kg,Theo Blåsberg Bjørstad,0,20,22,-24,26,29,31,22,31,53,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,female - Junior Kvinner 86kg,Hedda Øverli,0,86,-89,-89,-110,-110,110,86,110,196,0,Tromsø AK,Junior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,female - Veteran Kvinner over 55 63kg,Lindis Heggvik Aune,0,25,28,31,35,38,0,31,38,69,0,Hitra VK,Veteran Kvinner over 55,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,female - Senior Kvinner 69kg,Andrine Sandved Hestenes,0,-65,65,68,80,84,88,68,88,156,0,Leangen AK,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,female - Senior Kvinner 77kg,Julia Jordanger Loen,0,85,88,-90,108,111,-113,88,111,199,0,Breimsbygda IL,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 44kg,Natali Siska,0,28,30,-32,38,40,42,30,42,72,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 48kg,June Danielsen,0,15,18,-20,21,25,28,18,28,46,0,Nidelv IL,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 48kg,Ebba Schanche-Östervall,0,16,19,21,20,23,26,21,26,47,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,female - Ungdom Kvinner 53kg,Solveig Olsen,0,37,-40,41,48,51,53,41,53,94,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Junior Menn 79kg,Tomack Sand,0,88,90,-93,112,116,-123,90,116,206,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Senior Menn 65kg,Kim Alexander Kvernø,0,87,90,93,105,110,115,93,115,208,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Senior Menn 79kg,Remy Heggvik Aune,0,116,120,-124,145,150,155,120,155,275,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Senior Menn 79kg,Leo Kolstad Yuen,0,60,64,70,75,80,85,70,85,155,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Senior Menn 88kg,Ingimar Jönsson,0,105,-115,-115,130,137,145,105,145,250,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Senior Menn 88kg,Vegard Vikane,0,110,114,-118,120,127,-132,114,127,241,0,Leangen AK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2026-06-06,male - Senior Menn 110kg,Mikal Akseth,0,-120,-120,-120,130,140,-150,0.0,140,0.0,0,Hitra VK,Senior Menn,Tempebanen

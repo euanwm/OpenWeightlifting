@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,nation,rank
+EWF Senior Championships Vienna,1929-09-08,male 60kg,ANDRYSEK Franz,0.0,87.5,0,0,115.0,0,0,87.5,115.0,202.5,0,AUT,1
+EWF Senior Championships Vienna,1929-09-08,male 60kg,TROPPERT Rudolf,0.0,82.5,0,0,110.0,0,0,82.5,110.0,192.5,0,AUT,2
+EWF Senior Championships Vienna,1929-09-08,male 60kg,SCHAFER Helmut,0.0,80.0,0,0,105.0,0,0,80.0,105.0,185.0,0,GER,3
+EWF Senior Championships Vienna,1929-09-08,male 60kg,VACEK Josef,0.0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,TCH,4
+EWF Senior Championships Vienna,1929-09-08,male 60kg,HRUSCHKA L.,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,5
+EWF Senior Championships Vienna,1929-09-08,male 67.5kg,FEIN Robert,0.0,95.0,0,0,110.0,0,0,95.0,110.0,205.0,0,AUT,1
+EWF Senior Championships Vienna,1929-09-08,male 67.5kg,JORDAN Eugen,0.0,87.5,0,0,122.5,0,0,87.5,122.5,210.0,0,GER,2
+EWF Senior Championships Vienna,1929-09-08,male 67.5kg,HELBIG Kurt,0.0,90.0,0,0,117.5,0,0,90.0,117.5,207.5,0,GER,3
+EWF Senior Championships Vienna,1929-09-08,male 67.5kg,PUCHINGER F.,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,4
+EWF Senior Championships Vienna,1929-09-08,male 67.5kg,VALKOVIC Blazej,0.0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,TCH,5
+EWF Senior Championships Vienna,1929-09-08,male 67.5kg,TEITELBAUM R.,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,EST,6
+EWF Senior Championships Vienna,1929-09-08,male 67.5kg,IRAK H.,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,7
+EWF Senior Championships Vienna,1929-09-08,male 75kg,HIPFINGER Karl,0.0,102.5,0,0,132.5,0,0,102.5,132.5,235.0,0,AUT,1
+EWF Senior Championships Vienna,1929-09-08,male 75kg,REINFRANK Wilhelm,0.0,97.5,0,0,132.5,0,0,97.5,132.5,230.0,0,GER,2
+EWF Senior Championships Vienna,1929-09-08,male 75kg,HOFFMANN Wilhelm,0.0,92.5,0,0,125.0,0,0,92.5,125.0,217.5,0,GER,3
+EWF Senior Championships Vienna,1929-09-08,male 75kg,OLSEN Svend,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,DEN,4
+EWF Senior Championships Vienna,1929-09-08,male 75kg,EDINGER Rudolf,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,5
+EWF Senior Championships Vienna,1929-09-08,male 75kg,PIPPEK Karl,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,6
+EWF Senior Championships Vienna,1929-09-08,male 75kg,PILC Vaclav,0.0,85.0,0,0,110.0,0,0,85.0,110.0,195.0,0,TCH,7
+EWF Senior Championships Vienna,1929-09-08,male 75kg,SCHEFFER August,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,NED,8
+EWF Senior Championships Vienna,1929-09-08,male 82.5kg,VOGT Jakob,0.0,107.5,0,0,142.5,0,0,107.5,142.5,250.0,0,GER,1
+EWF Senior Championships Vienna,1929-09-08,male 82.5kg,PSENICKA Vaclav,0.0,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,TCH,2
+EWF Senior Championships Vienna,1929-09-08,male 82.5kg,BIERWIRTH Karl,0.0,105.0,0,0,132.5,0,0,105.0,132.5,237.5,0,GER,3
+EWF Senior Championships Vienna,1929-09-08,male 82.5kg,KOHLER S.,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,4
+EWF Senior Championships Vienna,1929-09-08,male 82.5kg,BOGNER,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,5
+EWF Senior Championships Vienna,1929-09-08,male 82.5kg,SZABADOS Johann von,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,6
+EWF Senior Championships Vienna,1929-09-08,male +82.5kg,STRASSBERGER Josef,0.0,107.5,0,0,145.0,0,0,107.5,145.0,252.5,0,GER,1
+EWF Senior Championships Vienna,1929-09-08,male +82.5kg,SCHILBERG Rudolf,0.0,102.5,0,0,137.5,0,0,102.5,137.5,240.0,0,AUT,2
+EWF Senior Championships Vienna,1929-09-08,male +82.5kg,SKOBLA Jaroslav,99.5,105.0,0,0,140.0,0,0,105.0,140.0,245.0,0,TCH,3
+EWF Senior Championships Vienna,1929-09-08,male +82.5kg,VOLZ Hermann,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,GER,4
+EWF Senior Championships Vienna,1929-09-08,male +82.5kg,LUIGA Olaf,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,EST,5
+EWF Senior Championships Vienna,1929-09-08,male +82.5kg,VEIGL,0.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,0,AUT,6

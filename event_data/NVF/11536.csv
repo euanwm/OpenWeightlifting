@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2026-08-19,female - Senior Kvinner,Kaia Arnøy Høyheim,86,60,62,64,70,72,-74,64,72,136
-AK Bjørgvin Seriestevne,2026-08-19,female - Senior Kvinner,Marit Årdalsbakke,77,78,81,84,98,102,105,84,105,189
-AK Bjørgvin Seriestevne,2026-08-19,male - Veteran Menn over 50,Endre Dolata Gundersen,85,78,-82,82,-90,90,-95,82,90,172
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2026-08-19,female - Senior Kvinner 86kg,Kaia Arnøy Høyheim,0,60,62,64,70,72,-74,64,72,136,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2026-08-19,female - Senior Kvinner 77kg,Marit Årdalsbakke,0,78,81,84,98,102,105,84,105,189,0,Tambarskjelvar IL,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2026-08-19,male - Veteran Menn over 50 85kg,Endre Dolata Gundersen,0,78,-82,82,-90,90,-95,82,90,172,0,Bryggen AK,Veteran Menn over 50,Bergenshallen

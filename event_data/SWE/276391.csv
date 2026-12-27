@@ -1,0 +1,11 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 3 2020 Borlänge II,2020-08-22,male,Liam MAGNUSSON,60.65,-85.0,-85.0,85.0,95.0,-100.0,-0.0,85.0,95.0,180.0,19,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,male,Umut ADMIS,81.35,90.0,93.0,96.0,-110.0,112.0,115.0,96.0,115.0,211.0,21,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,male,Isac BACKMAN,51.65,62.0,-65.0,-65.0,78.0,-81.0,-81.0,62.0,78.0,140.0,17,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,male,Felix ENGSTRÖM WALLMAN,89.35,68.0,71.0,75.0,80.0,86.0,90.0,75.0,90.0,165.0,14,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,female,Ebba LINDGREN,61.5,56.0,60.0,62.0,-67.0,69.0,-72.0,62.0,69.0,131.0,16,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,female,Emilia HÄGG,63.3,56.0,58.0,-60.0,66.0,-68.0,-68.0,58.0,66.0,124.0,15,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,female,Minna HELOAHO,80.85,-61.0,61.0,-64.0,70.0,73.0,-75.0,61.0,73.0,134.0,15,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,female,Aida ALMASI,103.65,65.0,-68.0,-70.0,73.0,76.0,80.0,65.0,80.0,145.0,24,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,female,Tindra PERSSON,49.75,23.0,25.0,26.0,30.0,32.0,-34.0,26.0,32.0,58.0,11,Borlänge AK
+serie 3 2020 Borlänge II,2020-08-22,female,Emely PERSSON,49.85,-43.0,43.0,46.0,-53.0,-53.0,-0.0,46.0,0.0,0.0,14,Borlänge AK

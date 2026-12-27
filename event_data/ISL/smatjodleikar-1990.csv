@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Smáþjóðleikar,1990-03-03,male 67.5 kg,Tryggvi Jóhann Heimisson,67.5,100.0,0.0,0.0,112.5,0.0,0.0,100.0,112.5,212.5,19,ICE,U20
+Smáþjóðleikar,1990-03-03,male 82.5 kg,Ingvar Jóel Ingvarsson,82.5,120.0,0.0,0.0,150.0,0.0,0.0,120.0,150.0,270.0,27,ICE,S
+Smáþjóðleikar,1990-03-03,male 90 kg,Baldur Borgþórsson,90.0,140.0,0.0,0.0,167.5,0.0,0.0,140.0,167.5,307.5,27,ICE,S
+Smáþjóðleikar,1990-03-03,male 90 kg,Guðmundur Sigurðsson,90.0,130.0,0.0,0.0,160.0,0.0,0.0,130.0,160.0,290.0,44,ICE,M40
+Smáþjóðleikar,1990-03-03,male 110 kg,Guðmundur Helgi Helgason,110.0,145.0,0.0,0.0,190.0,0.0,0.0,145.0,190.0,335.0,29,ICE,S

@@ -1,0 +1,79 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+USM 2024 Olofström,2024-05-11,male -49kg,Ebbe EDMUNDSSON,47.75,32.0,34.0,36.0,44.0,46.0,-48.0,36.0,46.0,82.0,12,Olofströms FK
+USM 2024 Olofström,2024-05-11,male -49kg,August ÅSTRÖM,41.75,30.0,32.0,-35.0,35.0,37.0,40.0,32.0,40.0,72.0,11,Sörby BoIS
+USM 2024 Olofström,2024-05-11,male -49kg,Love MODIG,39.2,21.0,23.0,-25.0,30.0,34.0,-36.0,23.0,34.0,57.0,12,Kalmar AK
+USM 2024 Olofström,2024-05-11,male -55kg,Isac ALMÉR,54.75,50.0,55.0,57.0,65.0,-73.0,73.0,57.0,73.0,130.0,16,Trelleborgs ABK
+USM 2024 Olofström,2024-05-11,male -55kg,Izack KOSKELA,52.4,45.0,48.0,52.0,59.0,61.0,64.0,52.0,64.0,116.0,13,Olofströms FK
+USM 2024 Olofström,2024-05-11,male -55kg,Ensio RAMQUIST,53.7,46.0,49.0,51.0,56.0,60.0,63.0,51.0,63.0,114.0,12,Sörby BoIS
+USM 2024 Olofström,2024-05-11,male -55kg,Enzo PEDERSEN,52.35,47.0,49.0,50.0,56.0,58.0,60.0,50.0,60.0,110.0,14,C4 KS
+USM 2024 Olofström,2024-05-11,male -61kg,Caspian RASMUSSEN,59.7,55.0,59.0,62.0,70.0,-75.0,-77.0,62.0,70.0,132.0,14,Ronneby AK
+USM 2024 Olofström,2024-05-11,male -61kg,Albin VALRYGG,58.95,-50.0,50.0,-52.0,65.0,68.0,70.0,50.0,70.0,120.0,15,Norrköpings AK
+USM 2024 Olofström,2024-05-11,male -61kg,Viggo TANNERSTEDT,58.65,42.0,45.0,-47.0,58.0,-62.0,62.0,45.0,62.0,107.0,15,Kalmar AK
+USM 2024 Olofström,2024-05-11,male -61kg,Matteus PERSSON,58.3,38.0,-42.0,45.0,47.0,52.0,55.0,45.0,55.0,100.0,12,Trelleborgs ABK
+USM 2024 Olofström,2024-05-11,male -61kg,Tor ANDERSSON,59.3,-40.0,40.0,45.0,48.0,-52.0,52.0,45.0,52.0,97.0,12,Sörby BoIS
+USM 2024 Olofström,2024-05-11,male -61kg,Adam PERSSON,57.25,36.0,40.0,-43.0,44.0,47.0,-49.0,40.0,47.0,87.0,13,Sörby BoIS
+USM 2024 Olofström,2024-05-11,male -61kg,Linus SKOG,55.3,35.0,37.0,-40.0,45.0,48.0,-51.0,37.0,48.0,85.0,14,Karlstads AK
+USM 2024 Olofström,2024-05-11,male -61kg,Evald SCHYGGE,57.65,30.0,36.0,-42.0,40.0,44.0,-48.0,36.0,44.0,80.0,11,Jönköpings AK
+USM 2024 Olofström,2024-05-11,male -67kg,Casper PELINDER,64.25,80.0,-85.0,85.0,90.0,100.0,-110.0,85.0,100.0,185.0,17,Malmö LK
+USM 2024 Olofström,2024-05-11,male -67kg,Edvin AXELSSON,66.35,28.0,31.0,34.0,40.0,-45.0,45.0,34.0,45.0,79.0,12,Ronneby AK
+USM 2024 Olofström,2024-05-11,male -73kg,Simon SPARELIUS,71.25,75.0,79.0,-83.0,100.0,106.0,112.0,79.0,112.0,191.0,16,Norrköpings AK
+USM 2024 Olofström,2024-05-11,male -73kg,Samuel STENMARKER,70.45,60.0,-63.0,65.0,80.0,-85.0,-85.0,65.0,80.0,145.0,14,Landskrona AK
+USM 2024 Olofström,2024-05-11,male -73kg,Carl SJÖGREN,71.9,55.0,62.0,66.0,70.0,-76.0,77.0,66.0,77.0,143.0,14,TLK Lidköping
+USM 2024 Olofström,2024-05-11,male -73kg,Tor PERSSON,71.3,56.0,-59.0,59.0,70.0,76.0,78.0,59.0,78.0,137.0,14,HAK Greppet
+USM 2024 Olofström,2024-05-11,male -73kg,Milton REHN,70.65,47.0,-50.0,-50.0,60.0,63.0,66.0,47.0,66.0,113.0,14,Olofströms FK
+USM 2024 Olofström,2024-05-11,male -73kg,Eric JOHANSSON,70.35,40.0,45.0,48.0,55.0,60.0,64.0,48.0,64.0,112.0,14,TLK Lidköping
+USM 2024 Olofström,2024-05-11,male -81kg,Ceasar THORP,77.0,89.0,94.0,99.0,-101.0,101.0,-111.0,99.0,101.0,200.0,17,Vagnhallen AK
+USM 2024 Olofström,2024-05-11,male -81kg,Linus LEANDERSSON,78.75,82.0,-86.0,-86.0,103.0,105.0,-119.0,82.0,105.0,187.0,17,Klippans KK
+USM 2024 Olofström,2024-05-11,male -81kg,Viktor SÖDERBERG,77.65,75.0,80.0,83.0,98.0,101.0,103.0,83.0,103.0,186.0,15,Lugnet och Kristinegymnasiets IF
+USM 2024 Olofström,2024-05-11,male -81kg,Milton KARLSSON,74.55,63.0,67.0,71.0,81.0,85.0,90.0,71.0,90.0,161.0,13,Borlänge AK
+USM 2024 Olofström,2024-05-11,male -81kg,Kenth ROMERO,76.05,55.0,60.0,63.0,78.0,-84.0,84.0,63.0,84.0,147.0,15,Falköpings AIK
+USM 2024 Olofström,2024-05-11,male -81kg,Alfred GRABAR,76.7,-60.0,-60.0,60.0,75.0,80.0,83.0,60.0,83.0,143.0,16,Jönköpings AK
+USM 2024 Olofström,2024-05-11,male -81kg,Viktor KIRKEGAARD SVALENBERG,75.2,-60.0,-60.0,60.0,-73.0,73.0,-77.0,60.0,73.0,133.0,16,Landskrona AK
+USM 2024 Olofström,2024-05-11,male -81kg,Theo AXBARR,76.85,45.0,48.0,51.0,60.0,65.0,68.0,51.0,68.0,119.0,14,Landskrona AK
+USM 2024 Olofström,2024-05-11,male -81kg,Moritz BARTON,77.5,36.0,39.0,-42.0,49.0,52.0,55.0,39.0,55.0,94.0,15,Visby AK
+USM 2024 Olofström,2024-05-11,male -81kg,Oskar ERKKI,75.75,63.0,67.0,70.0,-80.0,-80.0,0.0,70.0,0.0,0.0,16,Kalmar AK
+USM 2024 Olofström,2024-05-11,male -89kg,Oliver PERSSON,88.9,107.0,-114.0,117.0,-125.0,125.0,138.0,117.0,138.0,255.0,17,Sörby BoIS
+USM 2024 Olofström,2024-05-11,male -89kg,Mahdi MUSAVI,88.9,83.0,87.0,-90.0,105.0,-110.0,112.0,87.0,112.0,199.0,15,Jönköpings AK
+USM 2024 Olofström,2024-05-11,male -89kg,Marcus GRELA,88.9,80.0,84.0,88.0,103.0,107.0,110.0,88.0,110.0,198.0,15,Stockholms AK
+USM 2024 Olofström,2024-05-11,male -89kg,Hugo SJÖDEN,89.0,65.0,70.0,76.0,82.0,88.0,-93.0,76.0,88.0,164.0,14,Borlänge AK
+USM 2024 Olofström,2024-05-11,male -89kg,Lukas TYDAL,86.55,65.0,68.0,71.0,85.0,88.0,-90.0,71.0,88.0,159.0,17,Sundbybergs TK
+USM 2024 Olofström,2024-05-11,male -89kg,Hugo JENSEN,87.4,47.0,50.0,55.0,60.0,63.0,67.0,55.0,67.0,122.0,15,Kalmar AK
+USM 2024 Olofström,2024-05-11,male -96kg,Malte SANDBERG,89.8,92.0,97.0,103.0,120.0,125.0,-130.0,103.0,125.0,228.0,17,HAK Greppet
+USM 2024 Olofström,2024-05-11,male -96kg,Arda ADMIS,92.05,91.0,96.0,-100.0,114.0,-120.0,-124.0,96.0,114.0,210.0,16,Borlänge AK
+USM 2024 Olofström,2024-05-11,male -96kg,Milton ARVIDSSON,89.15,74.0,78.0,-82.0,92.0,96.0,100.0,78.0,100.0,178.0,16,Olofströms FK
+USM 2024 Olofström,2024-05-11,male -102kg,Malkhaz LOMTADZE,98.55,85.0,89.0,-91.0,107.0,112.0,-115.0,89.0,112.0,201.0,14,Sundbybergs TK
+USM 2024 Olofström,2024-05-11,male +102kg,Matti KUHA,109.15,75.0,83.0,-90.0,88.0,95.0,-100.0,83.0,95.0,178.0,16,Vikmanshyttans AK
+USM 2024 Olofström,2024-05-11,male +102kg,Bastian SELANDER LARSSON,104.3,56.0,58.0,-60.0,-85.0,85.0,-88.0,58.0,85.0,143.0,13,Olofströms FK
+USM 2024 Olofström,2024-05-11,female -40kg,Malva DELKERTZ,35.55,23.0,25.0,27.0,28.0,30.0,32.0,27.0,32.0,59.0,11,Sörby BoIS
+USM 2024 Olofström,2024-05-11,female -45kg,Adelé PERSSON,42.85,27.0,29.0,30.0,37.0,39.0,41.0,30.0,41.0,71.0,11,Sundbybergs TK
+USM 2024 Olofström,2024-05-11,female -45kg,Mirabelle RASMUSSEN,43.15,25.0,-28.0,-28.0,35.0,39.0,-42.0,25.0,39.0,64.0,12,Ronneby AK
+USM 2024 Olofström,2024-05-11,female -49       kg,Wilma ARVIDSSON,46.55,45.0,-50.0,50.0,55.0,60.0,63.0,50.0,63.0,113.0,12,Sörby BoIS
+USM 2024 Olofström,2024-05-11,female -49       kg,Lina DOTZSKY,47.6,33.0,36.0,-39.0,40.0,43.0,46.0,36.0,46.0,82.0,14,Borlänge AK
+USM 2024 Olofström,2024-05-11,female -55kg,Ida HULTIN,53.6,55.0,57.0,60.0,-75.0,76.0,80.0,60.0,80.0,140.0,16,Kramforsalliansen
+USM 2024 Olofström,2024-05-11,female -55kg,Azjargal JARGALSAIKHAN,52.3,47.0,49.0,50.0,59.0,62.0,64.0,50.0,64.0,114.0,16,Sundbybergs TK
+USM 2024 Olofström,2024-05-11,female -55kg,Emma VO,52.75,42.0,45.0,47.0,64.0,67.0,-68.0,47.0,67.0,114.0,17,Värnamo AK
+USM 2024 Olofström,2024-05-11,female -55kg,Esmeralda KNÖÖS,52.5,48.0,-50.0,50.0,60.0,63.0,-65.0,50.0,63.0,113.0,17,Lugnet och Kristinegymnasiets IF
+USM 2024 Olofström,2024-05-11,female -59kg,Felicia WÄRNEHULT,56.25,-50.0,50.0,-53.0,62.0,65.0,68.0,50.0,68.0,118.0,16,Norrköpings AK
+USM 2024 Olofström,2024-05-11,female -59kg,Greta ANDERSSON,57.5,41.0,44.0,46.0,55.0,60.0,65.0,46.0,65.0,111.0,15,Sörby BoIS
+USM 2024 Olofström,2024-05-11,female -59kg,Tuwa FRENNESSON,57.4,42.0,44.0,-47.0,46.0,49.0,-51.0,44.0,49.0,93.0,16,Kalmar AK
+USM 2024 Olofström,2024-05-11,female -59kg,Agnes YJORD,56.65,38.0,40.0,-42.0,47.0,50.0,-52.0,40.0,50.0,90.0,14,Landskrona AK
+USM 2024 Olofström,2024-05-11,female -59kg,Benji SVALENBERG,57.45,36.0,-39.0,-39.0,42.0,-44.0,45.0,36.0,45.0,81.0,13,Landskrona AK
+USM 2024 Olofström,2024-05-11,female -59kg,Clara SIGVARDSSON,57.2,32.0,35.0,-37.0,40.0,44.0,-47.0,35.0,44.0,79.0,14,Kalmar AK
+USM 2024 Olofström,2024-05-11,female -59kg,Keira RAGNEBJER,57.65,23.0,-24.0,-24.0,27.0,-29.0,-30.0,23.0,27.0,50.0,10,Karlstads AK
+USM 2024 Olofström,2024-05-11,female -64kg,Freya KOSKELA,62.8,72.0,-76.0,76.0,92.0,96.0,98.0,76.0,98.0,174.0,15,Olofströms FK
+USM 2024 Olofström,2024-05-11,female -64kg,Linnea EKSTRÖM,63.4,-60.0,60.0,63.0,77.0,81.0,85.0,63.0,85.0,148.0,15,Örebro City´s TK
+USM 2024 Olofström,2024-05-11,female -64kg,Tindra PERSSON,63.5,46.0,49.0,51.0,52.0,54.0,-57.0,51.0,54.0,105.0,15,Borlänge AK
+USM 2024 Olofström,2024-05-11,female -64kg,Molly DEWRANG,62.6,42.0,45.0,-48.0,52.0,-55.0,58.0,45.0,58.0,103.0,15,Vagnhallen AK
+USM 2024 Olofström,2024-05-11,female -64kg,Maya JONSSON,62.6,42.0,44.0,-46.0,53.0,-56.0,56.0,44.0,56.0,100.0,16,Kalmar AK
+USM 2024 Olofström,2024-05-11,female -71kg,Elisa DONNERHAG,65.6,50.0,53.0,-55.0,62.0,-65.0,-65.0,53.0,62.0,115.0,16,Landskrona AK
+USM 2024 Olofström,2024-05-11,female -71kg,Klara HÖVIK,64.55,35.0,38.0,40.0,46.0,49.0,51.0,40.0,51.0,91.0,13,Sundbybergs TK
+USM 2024 Olofström,2024-05-11,female -71kg,Stina KARLSSON,66.1,30.0,31.0,37.0,46.0,50.0,-53.0,37.0,50.0,87.0,17,Värnamo AK
+USM 2024 Olofström,2024-05-11,female -76kg,Elsa EICHHOLZER,74.8,60.0,65.0,67.0,78.0,83.0,-86.0,67.0,83.0,150.0,15,HAK Greppet
+USM 2024 Olofström,2024-05-11,female -76kg,Tilly WERNSTRÖM,74.9,-45.0,45.0,-48.0,57.0,61.0,65.0,45.0,65.0,110.0,15,Visby AK
+USM 2024 Olofström,2024-05-11,female -76kg,Felicia GRÖNING,73.7,42.0,-47.0,-47.0,48.0,55.0,60.0,42.0,60.0,102.0,12,Borlänge AK
+USM 2024 Olofström,2024-05-11,female -81kg,Siri FOGELBERG,80.2,-70.0,70.0,75.0,85.0,-90.0,-90.0,75.0,85.0,160.0,16,Sörby BoIS
+USM 2024 Olofström,2024-05-11,female -81kg,Enya FREDIN,78.5,28.0,31.0,35.0,30.0,35.0,-40.0,35.0,35.0,70.0,14,Kalmar AK
+USM 2024 Olofström,2024-05-11,female +81kg,Vera ENGLUNDH,94.2,60.0,64.0,66.0,68.0,-73.0,-75.0,66.0,68.0,134.0,17,Bergsjö AK
+USM 2024 Olofström,2024-05-11,female +81kg,Greta QVIST,81.8,55.0,58.0,60.0,65.0,-69.0,-69.0,60.0,65.0,125.0,16,Bergsjö AK
+USM 2024 Olofström,2024-05-11,female +81kg,Anna STRID,82.0,48.0,51.0,-54.0,57.0,-60.0,-60.0,51.0,57.0,108.0,14,Allmänna SK
+USM 2024 Olofström,2024-05-11,female +81kg,Astrid KARLSSON,81.7,32.0,35.0,38.0,38.0,-42.0,42.0,38.0,42.0,80.0,16,Kalmar AK

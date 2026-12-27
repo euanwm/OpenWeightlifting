@@ -1,0 +1,40 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+"LEM NÖ, Baden",2021-11-21,female -49,Steidl Anja,48.5,54.0,0,0,63.0,0,0,54.0,63.0,117.0,18,SC Harland,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -59,Bauer Carmen,55.5,33.0,0,0,50.0,0,0,33.0,50.0,83.0,22,UAK Waldviertel,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -64,Widerna Regina,62.0,60.0,0,0,83.0,0,0,60.0,83.0,143.0,32,KSK Brunn/Gebirge,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -64,Amerstorfer Bettina,63.5,70.0,0,0,85.0,0,0,70.0,85.0,155.0,29,KSK Brunn/Gebirge,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -71,Gasiorova Hana,70.5,55.0,0,0,64.0,0,0,55.0,64.0,119.0,28,AKH Vösendorf,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -71,Novak Alina,65.2,68.0,0,0,95.0,0,0,68.0,95.0,163.0,18,HSV Langenlebarn-Kraftsport,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -71,Cosovic Anita,70.0,76.0,0,0,89.0,0,0,76.0,89.0,165.0,29,Union KSV Pressbaum,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -71,Teuschl Katharina,70.0,52.0,0,0,71.0,0,0,52.0,71.0,123.0,47,SC Harland,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -76,Kilian Barbara,74.0,60.0,0,0,70.0,0,0,60.0,70.0,130.0,36,HSV Langenlebarn-Kraftsport,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -76,"Storka Katrin, DI",74.2,63.0,0,0,74.0,0,0,63.0,74.0,137.0,40,HSV Langenlebarn-Kraftsport,NÖ,no
+"LEM NÖ, Baden",2021-11-21,female -87,"Fischer Anna, Ing.Bed",85.1,28.0,0,0,40.0,0,0,28.0,40.0,68.0,55,UKJ Weinviertel,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -61,Galuska Franz,58.8,55.0,0,0,78.0,0,0,55.0,78.0,133.0,64,SK Loosdorf,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -61,Fenzl Josef sen.,58.1,28.0,0,0,36.0,0,0,28.0,36.0,64.0,61,SVS OMV Schwechat,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -67,Gregor Matthias,64.0,55.0,0,0,75.0,0,0,55.0,75.0,130.0,22,HSV Langenlebarn-Kraftsport,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -67,Bohatschek Kurt,61.5,35.0,0,0,38.0,0,0,35.0,38.0,73.0,86,STK Breitenfurt,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -73,Kanyka Mario,68.5,86.0,0,0,110.0,0,0,86.0,110.0,196.0,19,1. KSV Mödling,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -73,Husner Maximilian,69.4,60.0,0,0,65.0,0,0,60.0,65.0,125.0,14,HSV Langenlebarn-Kraftsport,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -81,Weißinger Johann,80.5,85.0,0,0,110.0,0,0,85.0,110.0,195.0,52,UAK Waldviertel,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -81,Najemnik Matthias,78.1,80.0,0,0,94.0,0,0,80.0,94.0,174.0,49,SVS OMV Schwechat,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -81,Pöltl Philipp,76.1,83.0,0,0,103.0,0,0,83.0,103.0,186.0,16,HSV Langenlebarn-Kraftsport,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -81,Kornfeld Alexander,79.0,102.0,0,0,120.0,0,0,102.0,120.0,222.0,33,Badener AC,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -81,Widerna Patrick,80.15,87.0,0,0,117.0,0,0,87.0,117.0,204.0,35,KSK Brunn/Gebirge,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -89,Bognar Johann,87.5,76.0,0,0,83.0,0,0,76.0,83.0,159.0,55,SVS OMV Schwechat,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -89,Wanitschek Norbert,84.9,65.0,0,0,85.0,0,0,65.0,85.0,150.0,58,SK Loosdorf,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -89,Graf Franz,86.1,50.0,0,0,55.0,0,0,50.0,55.0,105.0,73,SVS OMV Schwechat,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -89,Weißinger Michael,87.0,75.0,0,0,92.0,0,0,75.0,92.0,167.0,26,UAK Waldviertel,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -89,Gotthart Philip,86.9,105.0,0,0,126.0,0,0,105.0,126.0,231.0,23,HSV Langenlebarn-Kraftsport,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -96,Moldaschl Maximilian,92.5,112.0,0,0,133.0,0,0,112.0,133.0,245.0,21,HSV Langenlebarn-Kraftsport,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -96,Schieber Friedrich,91.4,91.0,0,0,111.0,0,0,91.0,111.0,202.0,26,Badener AC,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -96,Fellner Felix,94.4,77.0,0,0,101.0,0,0,77.0,101.0,178.0,37,FAC Gitti-City,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -96,"Sedlacek Claus, Mag.",92.5,95.0,0,0,115.0,0,0,95.0,115.0,210.0,50,UAK Waldviertel,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -96,Feiler Thomas,94.2,93.0,0,0,109.0,0,0,93.0,109.0,202.0,31,UAK Waldviertel,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -96,Orth Pavol,91.0,105.0,0,0,130.0,0,0,105.0,130.0,235.0,32,ASKÖ AK Traiskirchen,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -102,Fischer Thomas,102.0,77.0,0,0,95.0,0,0,77.0,95.0,172.0,49,SVS OMV Schwechat,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -102,Tacho Harald,101.6,90.0,0,0,135.0,0,0,90.0,135.0,225.0,35,KSK Milon St.Pölten,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -109,Poucherk Maximilian,106.0,39.0,0,0,48.0,0,0,39.0,48.0,87.0,74,STK Breitenfurt,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male -109,Gill Alexander,106.6,97.0,0,0,112.0,0,0,97.0,112.0,209.0,28,KSK Milon St.Pölten,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male +109,Stütz Patrick,126.2,101.0,0,0,123.0,0,0,101.0,123.0,224.0,31,UAK Waldviertel,NÖ,no
+"LEM NÖ, Baden",2021-11-21,male +109,Trnka Roland,132.5,102.0,0,0,131.0,0,0,102.0,131.0,233.0,49,Badener AC,NÖ,no

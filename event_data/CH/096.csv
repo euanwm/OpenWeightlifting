@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - PO - QUART - 3,2026-04-11,male - M 110,Dominic Niemand,96.9,105,110,115,105,125,145,115,145,260
-2025/26 - PO - QUART - 3,2026-04-11,male - M 88,Patrick  Cornes,81.7,105,110,-120,105,110,0,110,110,220
-2025/26 - PO - QUART - 3,2026-04-11,female F 63,Claudia Rodriguez Iturrino,60.6,57,-64,-68,75,80,-85,57,80,137
-2025/26 - PO - QUART - 3,2026-04-11,female F 69,Emma  Trujillo Fernández ,64.4,60,65,70,75,-80,-80,70,75,145
-2025/26 - PO - QUART - 3,2026-04-11,male - M 79,Titouan Verloes,73.2,100,101,102,-110,110,115,102,115,217
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - PO - QUART - 3,2026-04-11,male - M 110,Dominic Niemand,96.9,105,110,115,105,125,145,115,145,260,27,CLHM LAUSANNE,190.934875
+2025/26 - PO - QUART - 3,2026-04-11,male - M 88,Patrick  Cornes,81.7,105,110,-120,105,110,0,110,110,220,32,CLHM LAUSANNE,153.1624553
+2025/26 - PO - QUART - 3,2026-04-11,female F 63,Claudia Rodriguez Iturrino,60.6,57,-64,-68,75,80,-85,57,80,137,37,CLHM LAUSANNE,130.3224851
+2025/26 - PO - QUART - 3,2026-04-11,female F 69,Emma  Trujillo Fernández ,64.4,60,65,70,75,-80,-80,70,75,145,28,CLHM LAUSANNE,126.7868111
+2025/26 - PO - QUART - 3,2026-04-11,male - M 79,Titouan Verloes,73.2,100,101,102,-110,110,115,102,115,217,35,PTL WEIGHTLIFTING GENEVE,177.7388395

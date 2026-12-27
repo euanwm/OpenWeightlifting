@@ -1,14 +1,14 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 110,Roy Missall,96.75,90,95,100,110,115,120,100,120,220
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 79,Matteo Santini,77.45,80,85,-88,100,105,-108,85,105,190
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Andrea Riverso,86.65,83,-86,88,103,108,113,88,113,201
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Dominic Talos,86.15,79,84,-88,104,108,115,84,115,199
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 110,Thomas Bänziger,96.65,84,89,94,106,111,116,94,116,210
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M >110,Ali Türk,111.35,83,88,92,107,112,116,92,116,208
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Adrian Spiess,85.75,78,82,-85,96,101,-105,82,101,183
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Florian Gelev,86.25,73,76,-80,100,-105,-110,76,100,176
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 79,Roland Riesen,72.15,68,71,-75,84,88,-93,71,88,159
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Roman Röthlisberger,80.75,78,-83,-84,91,0,0,78,91,169
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 79,Markus Bialek,73.25,63,68,-71,80,85,-90,68,85,153
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 65,Samuel Büchler,64.85,-62,62,-65,74,77,-80,62,77,139
-2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M >110,Youssef Takla,120.15,-75,75,80,98,103,-108,80,103,183
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 110,Roy Missall,96.75,90,95,100,110,115,120,100,120,220,32,GKS ZURICH,1
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 79,Matteo Santini,77.45,80,85,-88,100,105,-108,85,105,190,25,VIS NOVA,2
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Andrea Riverso,86.65,83,-86,88,103,108,113,88,113,201,28,VIS NOVA,3
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Dominic Talos,86.15,79,84,-88,104,108,115,84,115,199,28,VZG ZURICH,4
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 110,Thomas Bänziger,96.65,84,89,94,106,111,116,94,116,210,30,AS RORSCHACH,5
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M >110,Ali Türk,111.35,83,88,92,107,112,116,92,116,208,37,AS RORSCHACH,6
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Adrian Spiess,85.75,78,82,-85,96,101,-105,82,101,183,28,GKS ZURICH,7
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Florian Gelev,86.25,73,76,-80,100,-105,-110,76,100,176,38,VZG ZURICH,8
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 79,Roland Riesen,72.15,68,71,-75,84,88,-93,71,88,159,37,VZG ZURICH,9
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 88,Roman Röthlisberger,80.75,78,-83,-84,91,0,0,78,91,169,39,AS RORSCHACH,10
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 79,Markus Bialek,73.25,63,68,-71,80,85,-90,68,85,153,39,AS RORSCHACH,11
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M 65,Samuel Büchler,64.85,-62,62,-65,74,77,-80,62,77,139,37,AS RORSCHACH,12
+2025/26 - R - Z4 - 1 - L2M,2025-11-15,male - M >110,Youssef Takla,120.15,-75,75,80,98,103,-108,80,103,183,24,GKS ZURICH,13

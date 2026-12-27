@@ -1,0 +1,51 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2022 Kalmar,2022-09-03,male -61kg,Andy TOHA,60.95,93.0,98.0,-102.0,115.0,122.0,-125.0,98.0,122.0,220.0,21,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -61kg,Simon SPARELIUS,59.9,45.0,50.0,52.0,60.0,65.0,70.0,52.0,70.0,122.0,14,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -73kg,Jesper VALRYGG,68.25,85.0,90.0,-95.0,110.0,115.0,-117.0,90.0,115.0,205.0,23,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -73kg,Markus ANDERSSON,69.65,85.0,90.0,93.0,105.0,107.0,110.0,93.0,110.0,203.0,32,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -73kg,Mahdi MUSAVI,68.15,15.0,20.0,-25.0,-25.0,25.0,-30.0,20.0,25.0,45.0,14,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -81kg,William KREUTZ,79.05,83.0,88.0,91.0,109.0,113.0,117.0,91.0,117.0,208.0,17,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -81kg,Nils AHLMAN,76.6,80.0,85.0,-88.0,105.0,110.0,115.0,85.0,115.0,200.0,33,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -81kg,Joakim NILSSON,76.85,80.0,85.0,-88.0,100.0,105.0,110.0,85.0,110.0,195.0,33,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -81kg,Andrée ERICKSON,78.1,75.0,80.0,-85.0,100.0,-106.0,-106.0,80.0,100.0,180.0,24,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,male -81kg,Hawar AHMED,78.4,70.0,-75.0,76.0,95.0,-100.0,-100.0,76.0,95.0,171.0,24,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -81kg,Philip SVENSSON,76.55,65.0,70.0,75.0,80.0,85.0,90.0,75.0,90.0,165.0,18,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -81kg,Alfred GRABAR,73.05,50.0,54.0,-57.0,62.0,67.0,-70.0,54.0,67.0,121.0,15,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -89kg,Johan PETERSSON,83.6,-92.0,92.0,-100.0,105.0,112.0,-117.0,92.0,112.0,204.0,25,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -89kg,Thony RAGNARSSON,86.75,70.0,75.0,-78.0,93.0,98.0,-100.0,75.0,98.0,173.0,53,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,male -96kg,Jesper EMILSSON,93.65,100.0,-105.0,-105.0,141.0,-146.0,-150.0,100.0,141.0,241.0,32,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,male -96kg,Mohammad MUSAVI,91.9,-105.0,-105.0,105.0,125.0,133.0,-140.0,105.0,133.0,238.0,17,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -96kg,Patrik BERGGREN,89.7,85.0,90.0,93.0,105.0,112.0,116.0,93.0,116.0,209.0,35,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -96kg,Andreas BERGGREN,90.1,70.0,75.0,78.0,90.0,95.0,100.0,78.0,100.0,178.0,35,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -102kg,Robin EVERITT,101.35,120.0,127.0,130.0,145.0,150.0,-155.0,130.0,150.0,280.0,33,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -102kg,Andreas FRANSSON,98.26,105.0,110.0,-120.0,130.0,140.0,150.0,110.0,150.0,260.0,32,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,male -102kg,Tommy FORS,101.7,-110.0,111.0,-120.0,145.0,-151.0,-151.0,111.0,145.0,256.0,32,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male -102kg,Johan DAHLSTEDT,101.0,90.0,-95.0,95.0,120.0,125.0,130.0,95.0,130.0,225.0,35,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,male -102kg,Johan TAPPER,99.95,90.0,95.0,100.0,110.0,115.0,120.0,100.0,120.0,220.0,30,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,male -109kg,Erik GRAHN LJUSBERG,103.0,-90.0,90.0,100.0,110.0,115.0,120.0,100.0,120.0,220.0,45,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male +109kg,Anton MÅRTENSSON,134.55,110.0,121.0,128.0,135.0,145.0,155.0,128.0,155.0,283.0,23,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male +109kg,Pontus BERGVALL,123.6,110.0,-115.0,-115.0,140.0,-145.0,145.0,110.0,145.0,255.0,22,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,male +109kg,Emil ANDERSSON,115.2,80.0,85.0,90.0,105.0,110.0,-115.0,90.0,110.0,200.0,24,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,female -49  kg,Ester BURÉN,47.65,-35.0,-35.0,-35.0,50.0,54.0,-58.0,0.0,54.0,0.0,14,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -55kg,Zara KARLSSON,52.1,63.0,-67.0,-67.0,72.0,75.0,77.0,63.0,77.0,140.0,27,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -55kg,Katarina VUORENSYRJÄ EMILSSON,54.9,58.0,62.0,-65.0,70.0,74.0,77.0,62.0,77.0,139.0,28,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,female -55kg,Isel GUSTAFSSON,51.65,35.0,38.0,42.0,-50.0,50.0,54.0,42.0,54.0,96.0,13,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -55kg,Felicia WÄRNEHULT,50.75,36.0,40.0,43.0,50.0,53.0,-56.0,43.0,53.0,96.0,14,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -55kg,Julia SPARELIUS,49.35,30.0,34.0,36.0,40.0,43.0,45.0,36.0,45.0,81.0,12,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -64kg,Moa HENRIKSSON,61.35,-72.0,72.0,-74.0,88.0,92.0,95.0,72.0,95.0,167.0,23,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,female -64kg,Lisa NYSTRÖM,62.8,59.0,62.0,64.0,69.0,73.0,75.0,64.0,75.0,139.0,32,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,female -64kg,Matilda INGVES,63.0,54.0,57.0,-60.0,70.0,75.0,-78.0,57.0,75.0,132.0,33,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -64kg,Ellen LIBERG,61.0,43.0,46.0,-48.0,48.0,51.0,54.0,46.0,54.0,100.0,19,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -64kg,Astrid SÖDER,61.5,32.0,36.0,-38.0,43.0,46.0,49.0,36.0,49.0,85.0,12,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -64kg,Alice MATTSSON,60.25,30.0,34.0,-38.0,47.0,50.0,-53.0,34.0,50.0,84.0,14,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -64kg,Lo ANDERSSON,60.35,30.0,33.0,-38.0,-43.0,43.0,45.0,33.0,45.0,78.0,14,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -71kg,Matilda MODIN,66.65,67.0,71.0,-73.0,80.0,85.0,-88.0,71.0,85.0,156.0,33,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -71kg,Olivia WÄRNEHULT,65.35,61.0,65.0,-67.0,80.0,85.0,-88.0,65.0,85.0,150.0,16,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -71kg,Emilia SVÄRD,68.5,60.0,-65.0,-65.0,70.0,73.0,-75.0,60.0,73.0,133.0,29,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,female -71kg,Emmie ÅKESSON,69.6,47.0,50.0,53.0,67.0,70.0,73.0,53.0,73.0,126.0,25,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,female -71kg,Josefin GUSTAFSSON,66.95,52.0,54.0,-56.0,62.0,-65.0,65.0,54.0,65.0,119.0,32,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,female -71kg,Mira HÄGGDAHL,65.85,47.0,50.0,52.0,57.0,60.0,-62.0,52.0,60.0,112.0,19,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -76kg,Matilda HJÄLTERYD,73.35,72.0,75.0,78.0,90.0,95.0,98.0,78.0,98.0,176.0,29,Kalmar AK
+Serie 3 2022 Kalmar,2022-09-03,female -76kg,Lena BLOMQVIST,74.0,56.0,60.0,61.0,67.0,71.0,-73.0,61.0,71.0,132.0,42,Norrköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female -76kg,Tea EDMAN IHREGREN,75.35,43.0,-47.0,-50.0,53.0,58.0,60.0,43.0,60.0,103.0,19,Jönköpings AK
+Serie 3 2022 Kalmar,2022-09-03,female +87kg,Matilda SVANBERG,90.4,60.0,65.0,68.0,80.0,85.0,-88.0,68.0,85.0,153.0,30,Norrköpings AK

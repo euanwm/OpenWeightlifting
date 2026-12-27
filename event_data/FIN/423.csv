@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Helsingin pk-/jv-kilpailut,2015-06-04,male 85,Turunen Markku,85.0,0.0,0,0,0.0,0,0,0.0,0.0,0.0,36,HeTa,pk
+Helsingin pk-/jv-kilpailut,2015-06-04,male 94,Heikkilä Teemu,92.75,90.0,0,0,120.0,0,0,90.0,120.0,210.0,23,HeTa,pk
+Helsingin pk-/jv-kilpailut,2015-06-04,male 94,Rinne Timo,88.6,114.0,0,0,0.0,0,0,114.0,0.0,0.0,27,Herakles,pk
+Helsingin pk-/jv-kilpailut,2015-06-04,male 105,Kokko Klaus,100.0,65.0,0,0,82.0,0,0,65.0,82.0,147.0,54,LoLif,pk

@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC,1993-01-23,male,Henrik Herr,90.0,125.0,0.0,0.0,155.0,0.0,0.0,125.0,155.0,280.0,27,AK Viking
+CWC,1993-01-23,male,Gordon Lund,81.0,110.0,0.0,0.0,147.5,0.0,0.0,110.0,147.5,257.5,26,AK Gotha
+CWC,1993-01-23,male,Thomas Rosenfeldt,78.0,112.5,0.0,0.0,140.0,0.0,0.0,112.5,140.0,252.5,17,IK 99
+CWC,1993-01-23,male,Henrik Nobel,87.0,115.0,0.0,0.0,140.0,0.0,0.0,115.0,140.0,255.0,19,AK Gotha
+CWC,1993-01-23,male,Bo Hegnsborg,80.0,102.5,0.0,0.0,122.5,0.0,0.0,102.5,122.5,225.0,17,AK Viking
+CWC,1993-01-23,male,Henrik Lind,82.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,22,AK Gotha
+CWC,1993-01-23,male,Roland Giessing,109.0,110.0,0.0,0.0,125.0,0.0,0.0,110.0,125.0,235.0,26,AK Viking
+CWC,1993-01-23,male,Torbjørn Raad,89.0,95.0,0.0,0.0,112.5,0.0,0.0,95.0,112.5,207.5,24,AK Gotha
+CWC,1993-01-23,male,Esben Madsen,70.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,24,AK Dan
+CWC,1993-01-23,male,Henrik Kaus,83.0,80.0,0.0,0.0,105.0,0.0,0.0,80.0,105.0,185.0,17,AK Viking
+CWC,1993-01-23,male,Søren Poder,43.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,12,AK Viking
+CWC,1993-01-23,female,Rikke Moosdorf,62.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,28,AK Jyden
+CWC,1993-01-23,female,Anja Bærentsen,50.0,50.0,0.0,0.0,62.5,0.0,0.0,50.0,62.5,112.5,13,AK Jyden
+CWC,1993-01-23,female,Birgitte Olsen,73.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,26,Roskilde AK
+CWC,1993-01-23,female,Maj Hansen,60.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,16,AK Viking
+CWC,1993-01-23,female,Leena Tuukkaja,70.0,47.5,0.0,0.0,62.5,0.0,0.0,47.5,62.5,110.0,25,AK Viking

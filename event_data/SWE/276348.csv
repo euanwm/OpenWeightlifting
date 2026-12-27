@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 1 2020 Stockholm,2020-02-08,male,Olof SVENSSON,79.1,75.0,80.0,85.0,95.0,101.0,105.0,85.0,105.0,190.0,35,Södra TK
+serie 1 2020 Stockholm,2020-02-08,male,Fredrik MALMQVIST,91.8,65.0,72.0,76.0,87.0,94.0,-100.0,76.0,94.0,170.0,41,Södra TK
+serie 1 2020 Stockholm,2020-02-08,male,Anders ERIKSSON,85.8,55.0,60.0,65.0,90.0,95.0,-100.0,65.0,95.0,160.0,35,Södra TK
+serie 1 2020 Stockholm,2020-02-08,male,Daniel ENGMAN,88.6,60.0,-0.0,-0.0,80.0,-0.0,-0.0,60.0,80.0,140.0,37,Södra TK
+serie 1 2020 Stockholm,2020-02-08,male,Lennart RYNO ADERLIED,74.9,38.0,42.0,44.0,-45.0,45.0,-50.0,44.0,45.0,89.0,73,Södra TK

@@ -1,9 +1,73 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn,Alexander Stormoen Bruun,61,38,40,-42,48,-50,50,40,50,90
-Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn,Hauk Gulbrandsen,61,43,45,-47,53,55,57,45,57,102
-Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner,Ingrid Skag Skjefstad,40,-29,-29,-29,36,-39,-40,0.0,36,0.0
-Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner,Lilje Kristine M. Røyseth,59,-47,47,49,65,68,70,49,70,119
-Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn,Lyder Slagstad Aamot,73,60,62,64,70,75,-78,64,75,139
-Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn,Marlon Gulbrandsen,49,23,27,-29,33,34,36,27,36,63
-Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,59,55,59,63,74,78,80,63,80,143
-Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn,Sondre Elias Fredriksen,81,69,72,74,83,86,-88,74,86,160
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 81kg,Sondre Elias Fredriksen,0,69,72,74,83,86,-88,74,86,160,0,Nidelv IL,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 61kg,Hauk Gulbrandsen,0,43,45,-47,53,55,57,45,57,102,0,Trondheim AK,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner 59kg,Lilje Kristine M. Røyseth,0,-47,47,49,65,68,70,49,70,119,0,Tambarskjelvar IL,Ungdom Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 61kg,Alexander Stormoen Bruun,0,38,40,-42,48,-50,50,40,50,90,0,Nidelv IL,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner 59kg,Sandra Viktoria N. Amundsen,0,55,59,63,74,78,80,63,80,143,0,AK Bjørgvin,Ungdom Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 49kg,Marlon Gulbrandsen,0,23,27,-29,33,34,36,27,36,63,0,Trondheim AK,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,-29,-29,-29,36,-39,-40,0.0,36,0.0,0,AK Bjørgvin,Ungdom Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 73kg,Lyder Slagstad Aamot,0,60,62,64,70,75,-78,64,75,139,0,Tambarskjelvar IL,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Junior Kvinner 64kg,Sandra Nævdal,0,65,68,-71,81,84,87,68,87,155,0,AK Bjørgvin,Junior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Junior Kvinner 81kg,Trine Endestad Hellevang,0,63,65,68,80,84,88,68,88,156,0,Tambarskjelvar IL,Junior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Senior Kvinner 71kg,Julia Jordanger Loen,0,-84,84,87,106,-110,-110,87,106,193,0,Breimsbygda IL,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Junior Kvinner 59kg,Rina Tysse,0,40,-46,-46,51,-57,-57,40,51,91,0,Tysvær VK,Junior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Senior Kvinner 71kg,Ida Johannessen,0,-51,51,54,71,-74,74,54,74,128,0,AK Bjørgvin,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Junior Kvinner 71kg,Laila Therese K. Bjørnarheim,0,76,80,-84,89,91,93,80,93,173,0,Breimsbygda IL,Junior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Senior Kvinner 76kg,Anna Wiik,0,-40,40,42,48,52,55,42,55,97,0,Breimsbygda IL,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Junior Kvinner 64kg,Siv-Helene Haaland,0,-33,36,-40,35,38,42,36,42,78,0,Tysvær VK,Junior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Junior Kvinner 87kg,Anita Haugseth,0,64,68,-71,86,89,-91,68,89,157,0,Vigrestad IK,Junior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Senior Kvinner 81kg,Emilie Kolseth Jensen,0,40,45,-50,50,55,60,45,60,105,0,Breimsbygda IL,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,107,112,-115,127,137,-143,112,137,249,0,AK Bjørgvin,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner 71kg,Ingeborg Liland,0,47,-50,50,-65,65,-70,50,65,115,0,Vigrestad IK,Ungdom Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 61kg,Andreas Kvame,0,48,51,54,60,64,-67,54,64,118,0,Tambarskjelvar IL,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 89kg,Andreas Kvamsås Savland,0,73,-76,76,83,86,-89,76,86,162,0,Tambarskjelvar IL,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 55kg,Roland Siska,0,55,-58,58,70,75,-78,58,75,133,0,Hitra VK,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 61kg,Anders Lysø Sletvold,0,48,-50,-51,60,62,-64,48,62,110,0,Hitra VK,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner 59kg,Lea Berge Jensen,0,54,-57,-58,67,70,-73,54,70,124,0,Vigrestad IK,Ungdom Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,75,78,81,100,105,-110,81,105,186,0,Tambarskjelvar IL,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner 55kg,Mathea Dypvik Kvaale,0,34,36,-38,42,44,46,36,46,82,0,Hitra VK,Ungdom Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner 55kg,Heidi Nævdal,0,40,43,46,50,53,55,46,55,101,0,AK Bjørgvin,Ungdom Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,38,41,-44,48,51,54,41,54,95,0,Hitra VK,Ungdom Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 81kg,Alvolai Myrvang Røyseth,0,114,-117,118,140,145,150,118,150,268,0,Tambarskjelvar IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 73kg,Aksel Lykkebø Svorstøl,0,85,-90,-90,110,115,120,85,120,205,0,Tambarskjelvar IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 81kg,Ruben Vikhals Bjerkan,0,77,82,87,100,108,115,87,115,202,0,Nidelv IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 67kg,Erik Orasmäe,0,70,73,-75,85,-90,-90,73,85,158,0,Tambarskjelvar IL,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 96kg,Jakub Karol Kudyba,0,90,93,-97,110,115,120,93,120,213,0,Tambarskjelvar IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 81kg,Brede Tengel Lesto,0,78,81,-84,100,105,108,81,108,189,0,Tambarskjelvar IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,female - Junior Kvinner 64kg,Hannah-Emilie D. Iversen,0,42,47,-52,57,61,-65,47,61,108,0,Gjøvik AK,Junior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 67kg,Lars Erik Jordanger,0,38,41,-44,50,54,58,41,58,99,0,Breimsbygda IL,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 73kg,Noah Mathias R. Svanholm,0,65,70,-75,85,90,-100,70,90,160,0,Gjøvik AK,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 61kg,Emil Viktor Sveum,0,75,82,-85,90,100,106,82,106,188,0,Gjøvik AK,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 89kg,Nima Berntsen Lama,0,103,108,112,130,135,-140,112,135,247,0,Tambarskjelvar IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 81kg,Henrik F. Kjeldsberg,0,60,63,-66,68,-73,73,63,73,136,0,Nidelv IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 73kg,Tomack Sand,0,82,-85,86,106,110,114,86,114,200,0,Hitra VK,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Ungdom Menn 81kg,Rene A. Rand Djupå,0,75,78,80,95,-98,-100,80,95,175,0,Hitra VK,Ungdom Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 109kg,Alexander Eide,0,118,123,126,138,144,-150,126,144,270,0,Haugesund VK,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Senior Menn 89kg,Remy Heggvik Aune,0,106,110,114,140,147,-155,114,147,261,0,Hitra VK,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Senior Menn 73kg,Aron Süssmann,0,90,93,95,105,-110,110,95,110,205,0,Stavanger AK,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 73kg,Stefan Rønnevik,0,107,112,-117,127,136,141,112,141,253,0,Tysvær VK,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Senior Menn +109kg,Sindre K. Nesheim,0,126,130,133,155,160,-165,133,160,293,0,AK Bjørgvin,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 89kg,Henrik Reiakvam,0,-90,90,95,0,0,0,95,0.0,0.0,0,Tambarskjelvar IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Junior Menn 102kg,William Hjelde Stormoen,0,100,-105,106,-120,130,-135,106,130,236,0,Nidelv IL,Junior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Senior Menn +109kg,Arnes Hrnjic,0,105,111,115,130,138,-145,115,138,253,0,AK Bjørgvin,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-14,male - Senior Menn 67kg,Son Lam Phan,0,65,69,75,85,90,-95,75,90,165,0,Christiania AK,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Senior Kvinner 71kg,Marit Årdalsbakke,0,88,91,-93,110,-113,-113,91,110,201,0,Tambarskjelvar IL,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Senior Kvinner 87kg,Lone Kalland,0,-80,80,83,105,109,-113,83,109,192,0,Tambarskjelvar IL,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Senior Kvinner 64kg,Iselin Hatlenes,0,68,70,72,81,83,-85,72,83,155,0,AK Bjørgvin,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,65,68,71,81,85,-89,71,85,156,0,AK Bjørgvin,Veteran Kvinner over 40,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Senior Kvinner 71kg,Caroline Røsbø,0,-63,63,66,83,-86,86,66,86,152,0,AK Bjørgvin,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Senior Kvinner 81kg,Lilly Småland,0,58,61,63,82,-86,86,63,86,149,0,AK Bjørgvin,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Veteran Kvinner over 35 64kg,Iris Luna Millstein,0,-52,52,54,72,75,-77,54,75,129,0,Tambarskjelvar IL,Veteran Kvinner over 35,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Senior Kvinner 59kg,Sol Anette Waaler,0,-83,83,85,104,107,-110,85,107,192,0,Trondheim AK,Senior Kvinner,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,female - Veteran Kvinner over 35 71kg,Tina Nyhammer,0,57,60,63,75,-77,77,63,77,140,0,Tambarskjelvar IL,Veteran Kvinner over 35,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Veteran Menn over 45 109kg,Børge Aadland,0,-98,98,-102,130,136,0,98,136,234,0,AK Bjørgvin,Veteran Menn over 45,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Senior Menn 89kg,Adrian Henneli,0,122,126,-130,-145,145,-148,126,145,271,0,AK Bjørgvin,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Veteran Menn over 55 109kg,Dag Rønnevik,0,70,75,-78,90,100,107,75,107,182,0,Tysvær VK,Veteran Menn over 55,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Veteran Menn over 60 89kg,Jørn Helgheim,0,51,55,-58,60,65,78,55,78,133,0,Tambarskjelvar IL,Veteran Menn over 60,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Senior Menn +109kg,Tord Gravdal,0,107,113,-120,-132,136,140,113,140,253,0,Vigrestad IK,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Senior Menn 102kg,Bjarne Bergheim,0,65,70,0,85,90,0,70,90,160,0,Breimsbygda IL,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Senior Menn 96kg,Lars Espedal,0,100,-105,105,125,-135,-135,105,125,230,0,AK Bjørgvin,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Senior Menn 61kg,Kim Aleksander Kværnø,0,90,93,-95,110,115,-118,93,115,208,0,Hitra VK,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Senior Menn 89kg,Bent André Midtbø,0,108,-112,-115,136,-143,145,108,145,253,0,Breimsbygda IL,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Senior Menn 96kg,Håkon Lorentzen,0,110,-115,-115,135,145,150,110,150,260,0,AK Bjørgvin,Senior Menn,Sandane
+Breimsbygda IL Norgesmesterskap 5-kamp,2024-09-15,male - Senior Menn 89kg,Ted Johansen,0,102,107,111,121,126,130,111,130,241,0,Nidelv IL,Senior Menn,Sandane

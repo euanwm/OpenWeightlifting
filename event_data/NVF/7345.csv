@@ -1,6 +1,44 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn,Erik Orasmäe,67,76,-79,-79,90,-95,-95,76,90,166
-Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn,Lyder Slagstad Aamot,73,60,-63,-63,66,71,-75,60,71,131
-Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn,Olai Slagstad Aamot,81,78,81,-84,100,105,-110,81,105,186
-Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn,Andreas Kvamsås Savland,89,73,76,-80,80,-85,0,76,80,156
-Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn,Albert Jonas Midtbø-Figueroa,998,40,45,50,60,65,70,50,70,120
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn 67kg,Erik Orasmäe,0,76,-79,-79,90,-95,-95,76,90,166,0,Tambarskjelvar IL,Ungdom Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn 89kg,Andreas Kvamsås Savland,0,73,76,-80,80,-85,0,76,80,156,0,Tambarskjelvar IL,Ungdom Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,78,81,-84,100,105,-110,81,105,186,0,Tambarskjelvar IL,Ungdom Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn 73kg,Lyder Slagstad Aamot,0,60,-63,-63,66,71,-75,60,71,131,0,Tambarskjelvar IL,Ungdom Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-11,male - Ungdom Menn +102kg,Albert Jonas Midtbø-Figueroa,0,40,45,50,60,65,70,50,70,120,0,Tambarskjelvar IL,Ungdom Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-12,male - Senior Menn 81kg,Adrian Henneli,0,120,125,-129,145,150,155,125,155,280,0,AK Bjørgvin,Senior Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-12,male - Junior Menn 89kg,Alvolai Myrvang Røyseth,0,116,-119,120,143,-148,-151,120,143,263,0,Tambarskjelvar IL,Junior Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-12,female - Senior Kvinner 87kg,Solfrid Koanda,0,100,105,110,123,132,-165,110,132,242,0,Larvik AK,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-12,male - Senior Menn +109kg,Ragnar G. Holme,0,150,157,162,190,195,-200,162,195,357,0,Tambarskjelvar IL,Senior Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-12,female - Veteran Kvinner over 35 59kg,Ine Andersson,0,84,87,-89,106,-110,-110,87,106,193,0,Tambarskjelvar IL,Veteran Kvinner over 35,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-12,female - Senior Kvinner 59kg,Sol Anette Waaler,0,80,84,-86,102,-106,-108,84,102,186,0,Trondheim AK,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 76kg,Mariell Endestad Hellevang,0,56,60,64,70,75,80,64,80,144,0,Tambarskjelvar IL,Ungdom Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 59kg,Lilje Kristine M. Røyseth,0,-50,50,52,68,71,74,52,74,126,0,Tambarskjelvar IL,Ungdom Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 59kg,Sandra Viktoria N. Amundsen,0,60,63,66,77,81,83,66,83,149,0,AK Bjørgvin,Ungdom Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,28,31,33,38,41,-43,33,41,74,0,AK Bjørgvin,Ungdom Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,37,40,-42,48,51,-53,40,51,91,0,Tambarskjelvar IL,Ungdom Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 40kg,Miriam Mella,0,19,21,22,21,23,24,22,24,46,0,AK Bjørgvin,Ungdom Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Ungdom Kvinner 45kg,Oline Mella,0,19,21,22,21,23,24,22,24,46,0,AK Bjørgvin,Ungdom Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Senior Kvinner 76kg,Kaia Arnøy Høyheim,0,52,55,57,70,74,77,57,77,134,0,AK Bjørgvin,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Senior Kvinner 87kg,Lone Kalland,0,80,-84,-84,104,108,111,80,111,191,0,Tambarskjelvar IL,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,68,71,73,82,-87,-87,73,82,155,0,AK Bjørgvin,Veteran Kvinner over 40,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Junior Kvinner 81kg,Trine Endestad Hellevang,0,65,-68,68,83,86,89,68,89,157,0,Tambarskjelvar IL,Junior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Senior Kvinner 76kg,Julia Jordanger Loen,0,80,84,88,105,110,113,88,113,201,0,Breimsbygda IL,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 50 64kg,Line Søfteland,0,41,44,-46,57,60,-62,44,60,104,0,AK Bjørgvin,Veteran Kvinner over 50,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Junior Kvinner 71kg,Mathilde Loy Enger,0,55,60,65,75,80,83,65,83,148,0,AK Bjørgvin,Junior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Senior Kvinner 71kg,Ida Johannessen,0,52,-55,55,72,-75,76,55,76,131,0,AK Bjørgvin,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Senior Kvinner 81kg,Lilly Småland,0,63,66,68,85,89,92,68,92,160,0,AK Bjørgvin,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Senior Kvinner 81kg,Maren Grøndahl,0,66,-69,69,80,-84,0,69,80,149,0,AK Bjørgvin,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Junior Kvinner 71kg,Laila Therese K. Bjørnarheim,0,-77,78,-82,93,95,98,78,98,176,0,Breimsbygda IL,Junior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Veteran Kvinner over 35 64kg,Iris Luna Millstein,0,52,54,56,72,74,76,56,76,132,0,Tambarskjelvar IL,Veteran Kvinner over 35,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,female - Senior Kvinner 71kg,Tuva Loodtz,0,66,69,71,85,90,94,71,94,165,0,AK Bjørgvin,Senior Kvinner,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,101,106,110,130,135,140,110,140,250,0,AK Bjørgvin,Ungdom Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Veteran Menn over 45 109kg,Børge Aadland,0,98,101,-103,130,135,140,101,140,241,0,AK Bjørgvin,Veteran Menn over 45,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Veteran Menn over 60 89kg,Jørn Helgheim,0,50,53,56,60,65,70,56,70,126,0,Tambarskjelvar IL,Veteran Menn over 60,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Veteran Menn over 35 89kg,Patricio Yanez,0,74,78,82,103,107,111,82,111,193,0,AK Bjørgvin,Veteran Menn over 35,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Senior Menn 96kg,Lars Espedal,0,100,105,108,125,-132,-132,108,125,233,0,AK Bjørgvin,Senior Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Veteran Menn over 60 81kg,Gunnar Reiakvam,0,50,0,0,70,0,0,50,70,120,0,Tambarskjelvar IL,Veteran Menn over 60,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Veteran Menn over 40 96kg,Geir Grønnevik,0,50,55,0,70,80,90,55,90,145,0,Tambarskjelvar IL,Veteran Menn over 40,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Senior Menn 109kg,Sindre K. Nesheim,0,125,130,-135,157,163,168,130,168,298,0,AK Bjørgvin,Senior Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Junior Menn 81kg,Brede Tengel Lesto,0,-80,-80,-80,0,0,0,0.0,0.0,0.0,0,Tambarskjelvar IL,Junior Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Ungdom Menn 67kg,Lars Erik Jordanger,0,36,42,-46,51,56,61,42,61,103,0,Breimsbygda IL,Ungdom Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Senior Menn +109kg,Arnes Hrnjic,0,-110,110,115,140,145,-150,115,145,260,0,AK Bjørgvin,Senior Menn,Scandic Sunnfjord
+Tambarskjelvar IL Regionsmesterskap,2024-10-13,male - Ungdom Menn 102kg,Noah Gimmestad Støyva,0,43,47,55,50,55,-63,55,55,110,0,Breimsbygda IL,Ungdom Menn,Scandic Sunnfjord

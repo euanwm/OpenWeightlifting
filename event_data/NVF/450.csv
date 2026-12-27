@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Nasjonalt stevne,2023-10-25,male - Ungdom Menn,Hauk Gulbrandsen,55,27,-30,30,32,35,38,30,38,68
-Trondheim AK Nasjonalt stevne,2023-10-25,male - Ungdom Menn,Marlon Gulbrandsen,49,15,17,-20,20,23,-25,17,23,40
-Trondheim AK Nasjonalt stevne,2023-10-25,male - Ungdom Menn,Viktor Steiro,55,17,20,-22,23,25,27,20,27,47
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Nasjonalt stevne,2023-10-25,male - Ungdom Menn 55kg,Hauk Gulbrandsen,0,27,-30,30,32,35,38,30,38,68,0,Trondheim AK,Ungdom Menn,Lademoen
+Trondheim AK Nasjonalt stevne,2023-10-25,male - Ungdom Menn 49kg,Marlon Gulbrandsen,0,15,17,-20,20,23,-25,17,23,40,0,Trondheim AK,Ungdom Menn,Lademoen
+Trondheim AK Nasjonalt stevne,2023-10-25,male - Ungdom Menn 55kg,Viktor Steiro,0,17,20,-22,23,25,27,20,27,47,0,Trondheim AK,Ungdom Menn,Lademoen

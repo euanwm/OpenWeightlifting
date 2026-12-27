@@ -1,10 +1,57 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 85,Roald Bjerkholt,96,30,33,34,37,40,43,34,43,77
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80,Kåre Sagmyr,81,40,42,44,45,-51,-51,44,45,89
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80,Reidar Vårvik,96,35,40,45,45,50,55,45,55,100
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80,Ole Kolbjørn Bjerkholt,102,48,51,53,60,65,67,53,67,120
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80,Jan Olav Nystrøm,999,46,-48,48,65,68,70,48,70,118
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80,Leif Hepsø,102,50,54,-56,70,73,-75,54,73,127
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 75,Sverre Winnberg,89,45,-50,-50,60,65,68,45,68,113
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 65,Trond Kvilhaug,89,-57,57,61,66,72,78,61,78,139
-Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 65,Arne Larsen,96,50,55,-60,65,70,75,55,75,130
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80 102kg,Leif Hepsø,0,50,54,-56,70,73,-75,54,73,127,0,Namsos VK,Veteran Menn over 80,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80 +109kg,Jan Olav Nystrøm,0,46,-48,48,65,68,70,48,70,118,0,Trondheim AK,Veteran Menn over 80,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 85 96kg,Roald Bjerkholt,0,30,33,34,37,40,43,34,43,77,0,Larvik AK,Veteran Menn over 85,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 65 89kg,Trond Kvilhaug,0,-57,57,61,66,72,78,61,78,139,0,Nidelv IL,Veteran Menn over 65,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 65 96kg,Arne Larsen,0,50,55,-60,65,70,75,55,75,130,0,Tambarskjelvar IL,Veteran Menn over 65,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 75 89kg,Sverre Winnberg,0,45,-50,-50,60,65,68,45,68,113,0,Namsos VK,Veteran Menn over 75,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80 96kg,Reidar Vårvik,0,35,40,45,45,50,55,45,55,100,0,Trondheim AK,Veteran Menn over 80,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80 81kg,Kåre Sagmyr,0,40,42,44,45,-51,-51,44,45,89,0,Nidelv IL,Veteran Menn over 80,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 80 102kg,Ole Kolbjørn Bjerkholt,0,48,51,53,60,65,67,53,67,120,0,Larvik AK,Veteran Menn over 80,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 55 96kg,Lars-Thomas Grønlien,0,70,75,-80,90,-95,-95,75,90,165,0,Oslo AK,Veteran Menn over 55,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 60 102kg,Iver Klingenberg,0,50,55,57,67,71,72,57,72,129,0,Nidelv IL,Veteran Menn over 60,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 60 81kg,Terje Gulvik,0,65,-70,-70,85,-90,-92,65,85,150,0,Larvik AK,Veteran Menn over 60,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 55 109kg,Dag Rønnevik,0,65,-72,72,90,100,-105,72,100,172,0,Tysvær VK,Veteran Menn over 55,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 60 89kg,Jørn Helgheim,0,50,55,59,64,68,-72,59,68,127,0,Tambarskjelvar IL,Veteran Menn over 60,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,95,100,-103,110,115,-120,100,115,215,0,Hitra VK,Veteran Menn over 55,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 55 64kg,Line Søfteland,0,38,41,-43,55,-58,-58,41,55,96,0,AK Bjørgvin,Veteran Kvinner over 55,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 60 81kg,Mette Norbye,0,25,28,31,35,39,43,31,43,74,0,Aasgård FVK,Veteran Kvinner over 60,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 50 +87kg,Lena Haugseth,0,40,-44,-44,50,54,56,40,56,96,0,Elverum AK,Veteran Kvinner over 50,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 60 87kg,Lise Arnesen,0,25,28,-31,38,42,45,28,45,73,0,Aasgård FVK,Veteran Kvinner over 60,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 50 76kg,Monika Zakrzewska,0,38,-41,41,55,61,64,41,64,105,0,Tysvær VK,Veteran Kvinner over 50,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 60 76kg,Margit Skjervheim,0,45,-48,48,56,-60,-60,48,56,104,0,AK Bjørgvin,Veteran Kvinner over 60,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 50 71kg,Trude Nordengen-Røli,0,41,43,45,57,59,61,45,61,106,0,Namsos VK,Veteran Kvinner over 50,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 60 71kg,Turid Krudtå,0,20,23,-26,33,36,-40,23,36,59,0,Aasgård FVK,Veteran Kvinner over 60,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 50 +87kg,Hege Bekkvik,0,22,24,26,30,33,35,26,35,61,0,Hitra VK,Veteran Kvinner over 50,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 87kg,Maria Israelsson,0,37,40,43,43,-46,47,43,47,90,0,Tromsø AK,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 +87kg,Ingvild Bratterud,0,48,52,55,65,68,72,55,72,127,0,Tromsø AK,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 71kg,Hege E. Grønland,0,32,34,-37,47,50,-53,34,50,84,0,Elverum AK,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 87kg,Ingeborg Endresen,0,55,-59,61,70,74,77,61,77,138,0,AK Bjørgvin,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 81kg,Larisa Izumrudova,0,40,43,46,52,57,62,46,62,108,0,Vigrestad IK,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 71kg,Siren Loy,0,54,57,-60,65,68,-70,57,68,125,0,AK Bjørgvin,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 81kg,Renate Overholdt,0,37,40,-42,50,52,-57,40,52,92,0,Trondheim AK,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 81kg,Lill-Beate Søttar Unhjem,0,38,40,-42,48,51,54,40,54,94,0,Nidelv IL,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 76kg,Birgit Ryningen,0,40,45,-50,60,65,-70,45,65,110,0,Leangen AK,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 45 87kg,Christine Berge Christiansen,0,37,41,43,47,51,54,43,54,97,0,Tysvær VK,Veteran Kvinner over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 35 55kg,Kine Krøs,0,54,-57,57,73,77,-81,57,77,134,0,Spydeberg Atletene,Veteran Kvinner over 35,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 40 59kg,Mia S. Mobæk,0,31,34,-37,45,48,50,34,50,84,0,Elverum AK,Veteran Kvinner over 40,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 40 76kg,Hannah Ming Siu Vickers,0,36,39,41,52,55,-57,41,55,96,0,Tromsø AK,Veteran Kvinner over 40,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 40 55kg,Lene Alexandra Øien,0,41,43,-45,52,55,-57,43,55,98,0,Spydeberg Atletene,Veteran Kvinner over 40,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 40 76kg,Cecilie Waland,0,55,60,-65,73,77,-82,60,77,137,0,Vigrestad IK,Veteran Kvinner over 40,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 40 64kg,Inger Kristin Haugdal,0,40,43,46,58,60,-64,46,60,106,0,Namsos VK,Veteran Kvinner over 40,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 35 76kg,Elisabeth Settem,0,59,62,65,77,80,-83,65,80,145,0,Trondheim AK,Veteran Kvinner over 35,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 35 64kg,Iselin Brogeland,0,71,74,-77,90,93,96,74,96,170,0,Stavanger AK,Veteran Kvinner over 35,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 40 76kg,Bente Torill Solemsmo,0,30,32,35,48,52,56,35,56,91,0,Elverum AK,Veteran Kvinner over 40,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,female - Veteran Kvinner over 35 49kg,Kaja Elisabeth Nilsen,0,30,32,34,40,43,-45,34,43,77,0,Nidelv IL,Veteran Kvinner over 35,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 50 89kg,Bjørn Tore Wiik,0,80,-86,-86,95,-102,-102,80,95,175,0,Namsos VK,Veteran Menn over 50,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 50 96kg,Per Olav Meosli,0,70,-75,76,80,86,90,76,90,166,0,Namsos VK,Veteran Menn over 50,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 45 81kg,Robert Grønland,0,73,78,-81,90,104,-110,78,104,182,0,Elverum AK,Veteran Menn over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 40 96kg,Magnus Mikalsen,0,70,75,-79,90,95,100,75,100,175,0,Trondheim AK,Veteran Menn over 40,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 35 +109kg,Jon Peter Ueland,0,110,115,120,140,145,150,120,150,270,0,Vigrestad IK,Veteran Menn over 35,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 50 73kg,Roy Arne Bysveen,0,48,51,55,67,70,73,55,73,128,0,T&IL National,Veteran Menn over 50,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 45 81kg,Martin Hatle,0,71,74,76,83,86,88,76,88,164,0,Hitra VK,Veteran Menn over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 45 96kg,Kenneth Kaald Jørgensen,0,64,68,71,82,86,89,71,89,160,0,Hitra VK,Veteran Menn over 45,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 35 +109kg,John Anders Terland,0,100,105,-111,-115,115,-122,105,115,220,0,T&IL National,Veteran Menn over 35,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 35 109kg,Thomas Nordengen-Røli,0,80,83,-87,-115,115,-122,83,115,198,0,Namsos VK,Veteran Menn over 35,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 40 81kg,Jakob Ciljan Skjelbred,0,78,83,-85,97,102,-106,83,102,185,0,Leangen AK,Veteran Menn over 40,Hitrahallen
+Hitra VK Norgesmesterskap Veteran,2025-04-05,male - Veteran Menn over 45 102kg,Bjørn Henning Rundberget,0,65,71,-77,88,92,95,71,95,166,0,Elverum AK,Veteran Menn over 45,Hitrahallen

@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-2017,2017-08-13,male 62,Kahelin Uolevi,61.63,67.0,0,0,85.0,0,0,67.0,85.0,152.0,67,VaKi,EM
+Masters EM-2017,2017-08-13,male 69,Broman Jörgen,68.51,70.0,0,0,86.0,0,0,70.0,86.0,156.0,65,VaKi,EM
+Masters EM-2017,2017-08-13,male 77,Koivunen Timo,75.31,62.0,0,0,80.0,0,0,62.0,80.0,142.0,70,KelVi,EM
+Masters EM-2017,2017-08-13,male 77,Törmikoski Lasse,73.06,64.0,0,0,74.0,0,0,64.0,74.0,138.0,68,OP,EM
+Masters EM-2017,2017-08-13,male 77,Laamanen Paavo,76.29,57.0,0,0,65.0,0,0,57.0,65.0,122.0,66,PaU,EM
+Masters EM-2017,2017-08-13,male 85,Tarkiainen Kari,80.89,72.0,0,0,88.0,0,0,72.0,88.0,160.0,66,KelVi,EM
+Masters EM-2017,2017-08-13,male 94,Sutinen Jouko,85.4,66.0,0,0,95.0,0,0,66.0,95.0,161.0,68,HauSi,EM
+Masters EM-2017,2017-08-13,male 94,Tiainen Risto,93.12,0.0,0,0,0.0,0,0,0.0,0.0,0.0,72,Herakles,EM
+Masters EM-2017,2017-08-13,male 105,Ylimäki Kari,103.15,75.0,0,0,90.0,0,0,75.0,90.0,165.0,65,AU,EM

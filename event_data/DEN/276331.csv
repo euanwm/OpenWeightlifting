@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC senior 2020,2020-01-18,male,Tim Kring,73.0,135.0,139.0,-141.0,165.0,-170.0,-170.0,139.0,165.0,304.0,29,IK 99
+CWC senior 2020,2020-01-18,male,Tobias Spedtsberg,92.0,130.0,135.0,139.0,160.0,-167.0,167.0,139.0,167.0,306.0,28,IK 99
+CWC senior 2020,2020-01-18,male,Simon Kastbjerg Darville,97.4,125.0,132.0,140.0,155.0,165.0,-175.0,140.0,165.0,305.0,26,Bagsværd VK
+CWC senior 2020,2020-01-18,male,Ole Lykke Thomsen,101.7,127.0,-134.0,135.0,-160.0,160.0,-167.0,135.0,160.0,295.0,22,Bagsværd VK
+CWC senior 2020,2020-01-18,male,Magnus Roed Ostermann,77.9,110.0,115.0,-120.0,135.0,140.0,145.0,115.0,145.0,260.0,21,IK 99
+CWC senior 2020,2020-01-18,male,Sebastian Robert Skærlund,80.8,110.0,-115.0,-115.0,140.0,145.0,-150.0,110.0,145.0,255.0,24,IK 99
+CWC senior 2020,2020-01-18,male,Peter Lynge,88.2,-112.0,115.0,120.0,138.0,143.0,-147.0,120.0,143.0,263.0,27,Klub 100
+CWC senior 2020,2020-01-18,male,Marco Pedersen,74.8,-102.0,106.0,-110.0,128.0,133.0,-136.0,106.0,133.0,239.0,20,IK 99
+CWC senior 2020,2020-01-18,male,Mick Thimes Kristiansen,105.1,110.0,116.0,-120.0,146.0,-152.0,-155.0,116.0,146.0,262.0,29,AK Jyden
+CWC senior 2020,2020-01-18,male,Buster Andreas Thorsen,75.6,91.0,96.0,-99.0,120.0,126.0,-130.0,96.0,126.0,222.0,20,AK Jyden
+CWC senior 2020,2020-01-18,male,Kris Suckow-Breum,80.9,95.0,100.0,105.0,110.0,120.0,-130.0,105.0,120.0,225.0,24,AK Atlas
+CWC senior 2020,2020-01-18,male,Martin Minkwitz,112.6,-115.0,115.0,-122.0,-133.0,133.0,140.0,115.0,140.0,255.0,27,IK 99
+CWC senior 2020,2020-01-18,male,Gustav Jørgensen,96.9,-105.0,105.0,112.0,-127.0,127.0,-137.0,112.0,127.0,239.0,22,Bagsværd VK
+CWC senior 2020,2020-01-18,male,Andreas Broman-Alsvold,105.5,80.0,85.0,90.0,-120.0,120.0,-130.0,90.0,120.0,210.0,40,Trelleborgs ABK
+CWC senior 2020,2020-01-18,male,Tomas Holm Pilsborg,89.7,78.0,83.0,87.0,105.0,110.0,-115.0,87.0,110.0,197.0,46,Alfa Omega
+CWC senior 2020,2020-01-18,male,Trung-Tin Pham,116.8,80.0,-85.0,85.0,100.0,110.0,-115.0,85.0,110.0,195.0,20,Trelleborgs ABK
+CWC senior 2020,2020-01-18,male,Emil Kurti,115.3,125.0,130.0,-135.0,-165.0,-167.0,-167.0,130.0,0.0,0.0,25,Andre
+CWC senior 2020,2020-01-18,male,Esben Bragason,92.4,108.0,-113.0,-113.0,0.0,-0.0,-0.0,108.0,0.0,0.0,24,IK 99
+CWC senior 2020,2020-01-18,male,Anders Holm Meiltoft,88.7,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,27,Århus Atlet Klub
+CWC senior 2020,2020-01-18,female,Amanda Novakowska Poulsen,63.4,82.0,85.0,88.0,98.0,103.0,-106.0,88.0,103.0,191.0,27,IK 99
+CWC senior 2020,2020-01-18,female,Line Ravn Gude,69.3,80.0,-83.0,84.0,100.0,105.0,-110.0,84.0,105.0,189.0,21,Århus Atlet Klub
+CWC senior 2020,2020-01-18,female,Laura Vest Tolstrup,70.5,79.0,83.0,-86.0,98.0,102.0,106.0,83.0,106.0,189.0,22,Århus Atlet Klub
+CWC senior 2020,2020-01-18,female,Nanna Lønstrup Vigild,70.7,75.0,79.0,-82.0,93.0,97.0,-101.0,79.0,97.0,176.0,25,AK Atlas
+CWC senior 2020,2020-01-18,female,Kiki Andersen,63.5,-72.0,72.0,76.0,87.0,89.0,-91.0,76.0,89.0,165.0,26,IK 99
+CWC senior 2020,2020-01-18,female,Mette Fasmila Pedersen,72.6,74.0,77.0,80.0,88.0,92.0,95.0,80.0,95.0,175.0,26,Bagsværd VK
+CWC senior 2020,2020-01-18,female,Amanda Manfeld Groves,63.6,-70.0,-70.0,70.0,85.0,89.0,92.0,70.0,92.0,162.0,28,Bagsværd VK
+CWC senior 2020,2020-01-18,female,Freja Obel Rosendahl,68.6,78.0,81.0,-83.0,85.0,88.0,-90.0,81.0,88.0,169.0,20,AK Viking
+CWC senior 2020,2020-01-18,female,Maya Marquard Nielsen,73.1,79.0,-83.0,-84.0,90.0,-94.0,-95.0,79.0,90.0,169.0,22,Århus Atlet Klub
+CWC senior 2020,2020-01-18,female,Clara Boch-Jakobsen,76.3,67.0,71.0,73.0,77.0,81.0,83.0,73.0,83.0,156.0,21,IK 99
+CWC senior 2020,2020-01-18,female,Jannie Holm Nielsen,93.5,74.0,-77.0,-78.0,95.0,-100.0,-100.0,74.0,95.0,169.0,32,Dannebrog lifters
+CWC senior 2020,2020-01-18,female,Anette Maria Christensen,92.4,72.0,75.0,-78.0,89.0,93.0,-97.0,75.0,93.0,168.0,35,Bagsværd VK
+CWC senior 2020,2020-01-18,female,Daniela Nicole Sørensen,63.0,60.0,64.0,-67.0,75.0,-80.0,-82.0,64.0,75.0,139.0,27,IK 99
+CWC senior 2020,2020-01-18,female,Nicoline Josephine Bach,78.3,65.0,68.0,-72.0,82.0,-86.0,88.0,68.0,88.0,156.0,25,Århus Crossfit Vægtløftning
+CWC senior 2020,2020-01-18,female,Kristina Hauge Smith Hansen,58.2,-53.0,54.0,-56.0,66.0,69.0,-72.0,54.0,69.0,123.0,41,IK 99
+CWC senior 2020,2020-01-18,female,Line Bornemann,61.2,35.0,-37.0,-37.0,46.0,49.0,-51.0,35.0,49.0,84.0,45,IK 99

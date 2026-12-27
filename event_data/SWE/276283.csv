@@ -1,0 +1,54 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 4 2019 Vallentuna,2019-10-19,male,Marcus NILSSON,68.4,90.0,94.0,98.0,120.0,125.0,130.0,98.0,130.0,228.0,27,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Rasmus OLOFSSON,97.7,115.0,120.0,-125.0,135.0,140.0,145.0,120.0,145.0,265.0,35,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Linus HAGSTRÖM,70.5,90.0,95.0,100.0,115.0,120.0,125.0,100.0,125.0,225.0,26,Örebro KK
+Serie 4 2019 Vallentuna,2019-10-19,male,Jesper EMILSSON,96.65,109.0,-112.0,-112.0,145.0,150.0,-156.0,109.0,150.0,259.0,29,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Eric WEIL,77.55,100.0,-105.0,-110.0,120.0,130.0,-140.0,100.0,130.0,230.0,22,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Vincent EVERS,85.5,100.0,-105.0,110.0,-130.0,130.0,-140.0,110.0,130.0,240.0,25,Örebro KK
+Serie 4 2019 Vallentuna,2019-10-19,male,Erik JONSSON,78.9,100.0,105.0,-106.0,120.0,125.0,-0.0,105.0,125.0,230.0,28,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Jesper BENGTSSON,72.95,90.0,95.0,100.0,110.0,115.0,120.0,100.0,120.0,220.0,24,Örebro KK
+Serie 4 2019 Vallentuna,2019-10-19,male,Samir RAHBI,89.0,100.0,105.0,113.0,120.0,130.0,-140.0,113.0,130.0,243.0,20,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,male,Sam BURMAN,76.05,102.0,-107.0,-111.0,122.0,-127.0,-132.0,102.0,122.0,224.0,25,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Johan ANDERSSON,109.95,110.0,115.0,-120.0,140.0,147.0,-152.0,115.0,147.0,262.0,33,Örebro KK
+Serie 4 2019 Vallentuna,2019-10-19,male,Isak BERG,80.05,100.0,103.0,105.0,110.0,115.0,120.0,105.0,120.0,225.0,28,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Emil JOHANSSON,71.45,80.0,85.0,90.0,100.0,107.0,110.0,90.0,110.0,200.0,24,Become an Athlete SS
+Serie 4 2019 Vallentuna,2019-10-19,male,Johan TAPPER,96.4,95.0,100.0,-103.0,110.0,115.0,-120.0,100.0,115.0,215.0,27,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Raimo KORTELAINEN,66.45,72.0,76.0,78.0,91.0,96.0,98.0,78.0,98.0,176.0,57,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,male,William ROZENEK,83.75,78.0,82.0,86.0,100.0,106.0,110.0,86.0,110.0,196.0,20,Sundbybergs TK
+Serie 4 2019 Vallentuna,2019-10-19,male,Björn ANDERSSON,98.3,90.0,-95.0,95.0,110.0,115.0,-0.0,95.0,115.0,210.0,52,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Magnus SCHÖN,79.25,80.0,85.0,90.0,80.0,85.0,90.0,90.0,90.0,180.0,39,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Andreas SCHNEIDER WIRÉN,86.7,82.0,85.0,88.0,94.0,98.0,-102.0,88.0,98.0,186.0,42,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Peter WAHLGREN,71.6,-65.0,65.0,70.0,-85.0,85.0,-88.0,70.0,85.0,155.0,64,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,John BROLIN,86.3,65.0,70.0,74.0,80.0,85.0,90.0,74.0,90.0,164.0,23,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Anders HÖRNDAHL,73.5,63.0,66.0,-68.0,80.0,84.0,-86.0,66.0,84.0,150.0,46,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Svante RAGNARSSON,97.05,60.0,65.0,71.0,80.0,85.0,90.0,71.0,90.0,161.0,71,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Nils STANG,68.85,50.0,54.0,-57.0,63.0,67.0,70.0,54.0,70.0,124.0,16,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Stefan BERGLUND,83.75,-50.0,50.0,-55.0,60.0,63.0,-67.0,50.0,63.0,113.0,53,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,male,Hans MAGNUSSON,80.1,38.0,41.0,-43.0,53.0,-56.0,-56.0,41.0,53.0,94.0,74,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,male,Noah PEREIRA,93.65,-105.0,-105.0,-108.0,130.0,140.0,145.0,0.0,145.0,0.0,22,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,male,Erik NILSSON,167.85,-75.0,-75.0,-75.0,45.0,-0.0,-0.0,0.0,45.0,0.0,42,Örebro KK
+Serie 4 2019 Vallentuna,2019-10-19,male,Fredrik HINDORF,78.65,-93.0,-93.0,-93.0,110.0,120.0,-125.0,0.0,120.0,0.0,30,Örebro KK
+Serie 4 2019 Vallentuna,2019-10-19,female,Jenny ADOLFSSON,63.35,80.0,85.0,87.0,100.0,105.0,107.0,87.0,107.0,194.0,37,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Jessica BORGSTRÖM,59.8,68.0,72.0,75.0,83.0,87.0,90.0,75.0,90.0,165.0,27,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Marica MERKEL JOHANSSON,63.35,68.0,72.0,75.0,84.0,88.0,91.0,75.0,91.0,166.0,28,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Mimmi LIWENDAHL,73.55,72.0,75.0,78.0,90.0,95.0,-0.0,78.0,95.0,173.0,19,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Alva NELDEMYR,60.6,55.0,60.0,63.0,80.0,85.0,-88.0,63.0,85.0,148.0,18,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Hanna JANSSON,88.3,70.0,74.0,-77.0,90.0,95.0,-101.0,74.0,95.0,169.0,31,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,female,Karin NYLÉN,62.2,-63.0,63.0,-66.0,73.0,76.0,79.0,63.0,79.0,142.0,46,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,female,Lisa NYSTRÖM,61.45,60.0,-64.0,64.0,71.0,76.0,-79.0,64.0,76.0,140.0,29,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Malin FAHLANDER,52.55,54.0,57.0,-59.0,60.0,63.0,-65.0,57.0,63.0,120.0,30,Become an Athlete SS
+Serie 4 2019 Vallentuna,2019-10-19,female,Emma WINELL,68.2,57.0,60.0,63.0,75.0,78.0,-81.0,63.0,78.0,141.0,24,Become an Athlete SS
+Serie 4 2019 Vallentuna,2019-10-19,female,Melissa KAHILAINEN,63.95,50.0,55.0,58.0,65.0,70.0,75.0,58.0,75.0,133.0,21,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Helena SMENTOWSKA,70.5,58.0,61.0,-63.0,74.0,77.0,-80.0,61.0,77.0,138.0,23,Become an Athlete SS
+Serie 4 2019 Vallentuna,2019-10-19,female,Jenni SUNDIN,74.8,58.0,60.0,62.0,68.0,71.0,75.0,62.0,75.0,137.0,29,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Sofie NILSSON,76.8,52.0,55.0,59.0,72.0,77.0,-80.0,59.0,77.0,136.0,25,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Rebecca BLOMSTRAND,78.4,45.0,48.0,50.0,70.0,74.0,-77.0,50.0,74.0,124.0,30,Become an Athlete SS
+Serie 4 2019 Vallentuna,2019-10-19,female,Elin PAULSSON,64.15,43.0,-47.0,50.0,54.0,56.0,60.0,50.0,60.0,110.0,17,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,female,Josefin SASSE,63.75,43.0,45.0,-47.0,56.0,60.0,62.0,45.0,62.0,107.0,26,IK Birka
+Serie 4 2019 Vallentuna,2019-10-19,female,Josefin GUSTAFSSON,66.3,-50.0,50.0,-53.0,59.0,-60.0,-61.0,50.0,59.0,109.0,30,Kalmar AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Linnea HUUSKO,82.95,48.0,53.0,-57.0,-63.0,65.0,68.0,53.0,68.0,121.0,22,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,female,Tove KARLSSON,63.75,37.0,40.0,43.0,57.0,60.0,-64.0,43.0,60.0,103.0,25,Become an Athlete SS
+Serie 4 2019 Vallentuna,2019-10-19,female,Nasaa ZVGZEE,67.95,-45.0,45.0,48.0,55.0,-60.0,-60.0,48.0,55.0,103.0,38,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,female,Nilla WERMERSSON,63.4,40.0,43.0,-45.0,-53.0,53.0,-56.0,43.0,53.0,96.0,15,Stockholms AK
+Serie 4 2019 Vallentuna,2019-10-19,female,Edla LOWBRINK,61.15,28.0,31.0,33.0,40.0,43.0,45.0,33.0,45.0,78.0,15,Vallentuna TK
+Serie 4 2019 Vallentuna,2019-10-19,female,Lisa JOHANSSON,85.0,-33.0,33.0,36.0,45.0,49.0,52.0,36.0,52.0,88.0,48,IK Birka

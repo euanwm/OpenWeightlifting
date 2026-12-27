@@ -1,3 +1,3 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-REU - Championnat de France Elite - Dunkerque - W,2025-06-14,SEN Women 45,MOREAU Élisabeth,43.4,53.0,-55.0,-56.0,-66.0,-66.0,-68.0,53.0,0.0,0.0
-REU - Championnat de France Elite - Dunkerque - W,2025-06-14,SEN Women 59,VERMONT Morgane,58.5,75.0,-78.0,78.0,92.0,-95.0,-95.0,78.0,92.0,170.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,nation,region,level
+REU - Championnat de France Elite - Dunkerque - W,2025-06-14,SEN Women 45,MOREAU Élisabeth,43.4,53.0,-55.0,-56.0,-66.0,-66.0,-68.0,53.0,0.0,0.0,29,MAHAVELI HALTÉROPHILIE RÉUNION,FR,REUNION,NAT
+REU - Championnat de France Elite - Dunkerque - W,2025-06-14,SEN Women 59,VERMONT Morgane,58.5,75.0,-78.0,78.0,92.0,-95.0,-95.0,78.0,92.0,170.0,37,LO SAN JOSEPH BARBELL CLUB,FR,REUNION,NAT

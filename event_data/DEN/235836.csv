@@ -1,0 +1,73 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Senior 2013,2013-02-23,male -56kg,Daniel Kristensen,53.2,70.0,74.0,-76.0,80.0,-0.0,-0.0,74.0,80.0,154.0,15,Forum
+DM Senior 2013,2013-02-23,male -56kg,Christoffer Jørgensen,56.0,45.0,48.0,-51.0,-64.0,64.0,67.0,48.0,67.0,115.0,16,AK Jyden
+DM Senior 2013,2013-02-23,male -56kg,Thomas Hansen,53.7,44.0,47.0,50.0,57.0,61.0,63.0,50.0,63.0,113.0,17,VK Kono
+DM Senior 2013,2013-02-23,male -62kg,Jacob Heiner Søndergaard,61.5,80.0,83.0,86.0,105.0,110.0,114.0,86.0,114.0,200.0,28,VK Kono
+DM Senior 2013,2013-02-23,male -62kg,Omed Alam,57.2,82.0,-85.0,85.0,96.0,-101.0,-101.0,85.0,96.0,181.0,13,Ålholm IF
+DM Senior 2013,2013-02-23,male -69kg,Kris Suckow-Breum,68.9,88.0,92.0,95.0,110.0,116.0,-0.0,95.0,116.0,211.0,17,AK Atlas
+DM Senior 2013,2013-02-23,male -69kg,Nicklas Jørgensen,68.1,84.0,-87.0,87.0,112.0,-115.0,115.0,87.0,115.0,202.0,23,AK Jyden
+DM Senior 2013,2013-02-23,male -69kg,David Havmand,68.4,82.0,-86.0,87.0,-105.0,-113.0,113.0,87.0,113.0,200.0,29,AK Gotha
+DM Senior 2013,2013-02-23,male -77kg,Tim Kring,75.2,120.0,125.0,130.0,148.0,155.0,-160.0,130.0,155.0,285.0,22,IK 99
+DM Senior 2013,2013-02-23,male -77kg,Steffen Andersen,75.9,90.0,-93.0,93.0,112.0,-116.0,-116.0,93.0,112.0,205.0,27,AK Jyden
+DM Senior 2013,2013-02-23,male -77kg,Alexander Toulaev,75.6,-85.0,85.0,90.0,105.0,110.0,112.0,90.0,112.0,202.0,27,Sportshøjskolen
+DM Senior 2013,2013-02-23,male -77kg,Christian Madsen,72.3,-80.0,80.0,-86.0,-105.0,105.0,108.0,80.0,108.0,188.0,19,VK Kono
+DM Senior 2013,2013-02-23,male -77kg,David Jensen,70.7,80.0,84.0,-88.0,102.0,-105.0,-0.0,84.0,102.0,186.0,17,AK Viking
+DM Senior 2013,2013-02-23,male -77kg,Joachim Blix,71.1,-65.0,-65.0,65.0,80.0,-85.0,-0.0,65.0,80.0,145.0,17,AK Viking
+DM Senior 2013,2013-02-23,male -85kg,Simon Kastbjerg Darville,84.2,115.0,120.0,124.0,138.0,145.0,150.0,124.0,150.0,274.0,19,Bagsværd VK
+DM Senior 2013,2013-02-23,male -85kg,Alex Engell Thomsen,85.0,105.0,112.0,120.0,145.0,150.0,-155.0,120.0,150.0,270.0,29,HG Vægtløftning/Styrkeløft
+DM Senior 2013,2013-02-23,male -85kg,Pietro Annuzzi,84.1,110.0,115.0,120.0,138.0,145.0,-0.0,120.0,145.0,265.0,18,IK 99
+DM Senior 2013,2013-02-23,male -85kg,Kasper Egebo,84.5,-102.0,102.0,107.0,131.0,-136.0,136.0,107.0,136.0,243.0,27,AK Jyden
+DM Senior 2013,2013-02-23,male -85kg,Jan Severinsen,79.4,93.0,96.0,99.0,110.0,115.0,-118.0,99.0,115.0,214.0,33,AK Jyden
+DM Senior 2013,2013-02-23,male -85kg,Nicolai Engtoft Mark,84.4,93.0,98.0,-100.0,-110.0,110.0,113.0,98.0,113.0,211.0,24,AK Jyden
+DM Senior 2013,2013-02-23,male -85kg,Nicolai Mainz,83.6,82.0,-87.0,87.0,110.0,116.0,-121.0,87.0,116.0,203.0,24,Copenhagen BarBell Club
+DM Senior 2013,2013-02-23,male -85kg,Timmy Wæxfeldt,81.6,80.0,85.0,90.0,100.0,107.0,112.0,90.0,112.0,202.0,24,Sportshøjskolen
+DM Senior 2013,2013-02-23,male -85kg,Mads Thøgersø,84.3,90.0,-93.0,-93.0,110.0,-116.0,-116.0,90.0,110.0,200.0,28,Ringsted IF
+DM Senior 2013,2013-02-23,male -85kg,Christoffer Bruun Korfitsen,84.6,80.0,84.0,-88.0,110.0,116.0,-121.0,84.0,116.0,200.0,20,CrossFit Copenhagen
+DM Senior 2013,2013-02-23,male -94           kg,Max Hildebrand,91.6,-95.0,97.0,100.0,110.0,120.0,125.0,100.0,125.0,225.0,23,Sportshøjskolen
+DM Senior 2013,2013-02-23,male -94           kg,Martin Roed,88.6,-92.0,92.0,96.0,120.0,125.0,-129.0,96.0,125.0,221.0,25,AK Jyden
+DM Senior 2013,2013-02-23,male -94           kg,Morten Salling Gudnitz,93.4,88.0,93.0,97.0,115.0,120.0,-123.0,97.0,120.0,217.0,30,Ålholm IF
+DM Senior 2013,2013-02-23,male -94           kg,Morten Hannesbo,90.2,85.0,90.0,97.0,112.0,118.0,-123.0,97.0,118.0,215.0,24,Sportshøjskolen
+DM Senior 2013,2013-02-23,male -94           kg,Morten Jakobsen,92.6,95.0,-98.0,98.0,112.0,-115.0,116.0,98.0,116.0,214.0,22,AK Jyden
+DM Senior 2013,2013-02-23,male -94           kg,Maharai Mahendran,91.3,90.0,-95.0,95.0,-112.0,-112.0,112.0,95.0,112.0,207.0,30,AK Jyden
+DM Senior 2013,2013-02-23,male -94           kg,Torben Troldvad,92.6,85.0,-90.0,-90.0,115.0,-121.0,-121.0,85.0,115.0,200.0,32,VK Kono
+DM Senior 2013,2013-02-23,male -94           kg,Tobias Bai,86.1,-85.0,85.0,-91.0,110.0,-115.0,-116.0,85.0,110.0,195.0,34,AK Jyden
+DM Senior 2013,2013-02-23,male -94           kg,Jesper Bruun Pedersen,87.8,85.0,-92.0,-92.0,-100.0,-102.0,-102.0,85.0,0.0,0.0,27,Sportshøjskolen
+DM Senior 2013,2013-02-23,male -105          kg,Samuel Smidt,104.0,120.0,123.0,125.0,140.0,146.0,151.0,125.0,151.0,276.0,28,Ålholm IF
+DM Senior 2013,2013-02-23,male -105          kg,Lars Bojsen,99.8,117.0,122.0,124.0,137.0,145.0,150.0,124.0,150.0,274.0,25,VK 49
+DM Senior 2013,2013-02-23,male -105          kg,Troels Bjerre,98.7,115.0,-120.0,122.0,120.0,130.0,-135.0,122.0,130.0,252.0,28,CrossFit Copenhagen
+DM Senior 2013,2013-02-23,male -105          kg,Jesper Hørby Olsen,101.9,100.0,105.0,-110.0,125.0,-130.0,130.0,105.0,130.0,235.0,30,Sportshøjskolen
+DM Senior 2013,2013-02-23,male -105          kg,Dines Andersen,99.4,95.0,100.0,-106.0,125.0,130.0,135.0,100.0,135.0,235.0,30,AK Jyden
+DM Senior 2013,2013-02-23,male -105          kg,Steffen Fisker,99.3,80.0,85.0,90.0,135.0,140.0,-145.0,90.0,140.0,230.0,25,AK Jyden
+DM Senior 2013,2013-02-23,male -105          kg,Phillip Nørregaard Hargett,96.0,95.0,-100.0,100.0,125.0,130.0,-135.0,100.0,130.0,230.0,25,IK 99
+DM Senior 2013,2013-02-23,male -105          kg,Anders Galaly,97.0,-98.0,-98.0,98.0,118.0,-0.0,-0.0,98.0,118.0,216.0,25,AK Jyden
+DM Senior 2013,2013-02-23,male -105          kg,Marcus Cerveira Madsen,103.8,85.0,90.0,-95.0,-118.0,124.0,-130.0,90.0,124.0,214.0,23,AK Gotha
+DM Senior 2013,2013-02-23,male +105kg,Bahador Maleki,107.5,-140.0,140.0,150.0,165.0,180.0,-0.0,150.0,180.0,330.0,22,Ålholm IF
+DM Senior 2013,2013-02-23,male +105kg,Hans Bagge,105.1,105.0,110.0,115.0,145.0,150.0,155.0,115.0,155.0,270.0,19,Ålholm IF
+DM Senior 2013,2013-02-23,male +105kg,Kim Lynge Pedersen,109.8,110.0,-117.0,117.0,140.0,145.0,-0.0,117.0,145.0,262.0,47,Sportshøjskolen
+DM Senior 2013,2013-02-23,male +105kg,Paw Møller,115.7,110.0,116.0,-120.0,130.0,140.0,-147.0,116.0,140.0,256.0,22,Bagsværd VK
+DM Senior 2013,2013-02-23,male +105kg,Thor Wowk Larsen,105.8,97.0,102.0,107.0,127.0,132.0,136.0,107.0,136.0,243.0,28,CrossFit Copenhagen
+DM Senior 2013,2013-02-23,male +105kg,Preben Krebs,105.1,-88.0,-88.0,88.0,117.0,-0.0,-0.0,88.0,117.0,205.0,61,AK Jyden
+DM Senior 2013,2013-02-23,female -48kg,Lene Østvik,46.1,40.0,43.0,-44.0,55.0,-58.0,58.0,43.0,58.0,101.0,24,VK 49
+DM Senior 2013,2013-02-23,female -48kg,Kristina Laugesen,44.9,-41.0,41.0,43.0,54.0,56.0,-59.0,43.0,56.0,99.0,28,AK Jyden
+DM Senior 2013,2013-02-23,female -53           kg,Christina Trier Ejstrup,52.2,63.0,65.0,-67.0,74.0,76.0,-80.0,65.0,76.0,141.0,27,AK Viking
+DM Senior 2013,2013-02-23,female -53           kg,Victoria Obel Rosendahl,52.0,-50.0,50.0,-52.0,52.0,55.0,-57.0,50.0,55.0,105.0,15,AK Viking
+DM Senior 2013,2013-02-23,female -58           kg,Line Jacobsen,57.4,55.0,58.0,59.0,73.0,76.0,-81.0,59.0,76.0,135.0,20,AK Jyden
+DM Senior 2013,2013-02-23,female -58           kg,Sara Ellegaard,56.9,54.0,-57.0,57.0,70.0,73.0,-75.0,57.0,73.0,130.0,20,AK Jyden
+DM Senior 2013,2013-02-23,female -58           kg,Lisbeth Østergaard,57.5,-55.0,55.0,-60.0,65.0,70.0,-72.0,55.0,70.0,125.0,39,AK Jyden
+DM Senior 2013,2013-02-23,female -58           kg,Helene Bach Kjær,56.5,44.0,47.0,-50.0,64.0,67.0,-70.0,47.0,67.0,114.0,21,Sportshøjskolen
+DM Senior 2013,2013-02-23,female -58           kg,Jessie Sarah Larsen,57.1,51.0,-54.0,-54.0,-65.0,-68.0,-68.0,51.0,0.0,0.0,14,Ålholm IF
+DM Senior 2013,2013-02-23,female -63           kg,Sarah Hammelstrup,62.0,65.0,-68.0,-68.0,-75.0,75.0,-78.0,65.0,75.0,140.0,22,AK Atlas
+DM Senior 2013,2013-02-23,female -63           kg,Pia Simonsen,62.8,45.0,48.0,-51.0,69.0,73.0,-76.0,48.0,73.0,121.0,24,AK Jyden
+DM Senior 2013,2013-02-23,female -63           kg,Lisa Jørgensen,61.6,40.0,43.0,46.0,57.0,60.0,61.0,46.0,61.0,107.0,40,AK Gotha
+DM Senior 2013,2013-02-23,female -63           kg,Liselotte Kjep Nørgaard,62.1,40.0,44.0,-47.0,50.0,53.0,56.0,44.0,56.0,100.0,19,Sportshøjskolen
+DM Senior 2013,2013-02-23,female -69           kg,Karina Hauge,68.4,-71.0,71.0,76.0,85.0,-90.0,90.0,76.0,90.0,166.0,24,IK 99
+DM Senior 2013,2013-02-23,female -69           kg,Ditte Elisabeth Jacobsen,66.4,53.0,56.0,-59.0,65.0,69.0,72.0,56.0,72.0,128.0,25,Copenhagen BarBell Club
+DM Senior 2013,2013-02-23,female -69           kg,Maya Schrøder,66.6,46.0,-50.0,52.0,55.0,-58.0,60.0,52.0,60.0,112.0,41,Ringsted IF
+DM Senior 2013,2013-02-23,female -69           kg,Mette Fasmila Pedersen,68.4,-47.0,47.0,50.0,55.0,-57.0,60.0,50.0,60.0,110.0,19,AK Viking
+DM Senior 2013,2013-02-23,female -69           kg,Susanne Sørensen,67.3,-43.0,43.0,-45.0,-54.0,54.0,57.0,43.0,57.0,100.0,28,AK Jyden
+DM Senior 2013,2013-02-23,female -69           kg,Katrina Nagel,68.4,35.0,-38.0,38.0,45.0,49.0,53.0,38.0,53.0,91.0,21,AK Atlas
+DM Senior 2013,2013-02-23,female -75           kg,Sarah Troelsen Krarup,74.5,68.0,71.0,-73.0,81.0,85.0,-88.0,71.0,85.0,156.0,33,IK 99
+DM Senior 2013,2013-02-23,female -75           kg,Pernille Sølund Wahlgren,73.6,-63.0,63.0,-68.0,80.0,84.0,88.0,63.0,88.0,151.0,22,VK Kono
+DM Senior 2013,2013-02-23,female -75           kg,Mathilde Aagaard,71.4,55.0,58.0,61.0,-70.0,72.0,75.0,61.0,75.0,136.0,15,Bokseklubben Limfjord
+DM Senior 2013,2013-02-23,female +75kg,Julie Almsten,76.4,60.0,63.0,-66.0,75.0,80.0,-85.0,63.0,80.0,143.0,25,VK Kono
+DM Senior 2013,2013-02-23,female +75kg,Lise Mogensen,75.3,53.0,-57.0,-57.0,60.0,64.0,-0.0,53.0,64.0,117.0,30,IK 99

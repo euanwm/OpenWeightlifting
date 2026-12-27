@@ -1,12 +1,17 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 40,Ingeborg Endresen,87,64,67,-70,80,84,-85,67,84,151
-AK Bjørgvin Seriestevne,2024-08-15,female - Ungdom Kvinner,Ingrid Skag Skjefstad,40,30,32,-34,38,40,-41,32,40,72
-AK Bjørgvin Seriestevne,2024-08-15,female - Senior Kvinner,Iselin Hatlenes,64,62,64,66,75,79,-81,66,79,145
-AK Bjørgvin Seriestevne,2024-08-15,female - Junior Kvinner,Laila Therese K. Bjørnarheim,76,76,79,81,94,-96,-96,81,94,175
-AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 50,Line Søfteland,64,-40,-42,-43,55,58,59,0.0,59,0.0
-AK Bjørgvin Seriestevne,2024-08-15,female - Junior Kvinner,Malin Amundsen,81,71,73,75,89,94,-97,75,94,169
-AK Bjørgvin Seriestevne,2024-08-15,female - Senior Kvinner,Maren Grøndahl,81,65,67,-69,82,-85,-85,67,82,149
-AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 60,Margit Skjervheim,81,45,-48,48,56,59,-61,48,59,107
-AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 35,Ragnhild Mathilde Freyrheim,71,-62,-62,62,70,73,75,62,75,137
-AK Bjørgvin Seriestevne,2024-08-15,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,64,61,64,-66,74,77,-79,64,77,141
-AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 45,Siren Loy,76,54,57,-60,65,69,71,57,71,128
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,64,67,-70,80,84,-85,67,84,151,0,AK Bjørgvin,Veteran Kvinner over 40,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,30,32,-34,38,40,-41,32,40,72,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Senior Kvinner 64kg,Iselin Hatlenes,0,62,64,66,75,79,-81,66,79,145,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Junior Kvinner 76kg,Laila Therese K. Bjørnarheim,0,76,79,81,94,-96,-96,81,94,175,0,Breimsbygda IL,Junior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 50 64kg,Line Søfteland,0,-40,-42,-43,55,58,59,0.0,59,0.0,0,AK Bjørgvin,Veteran Kvinner over 50,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Junior Kvinner 81kg,Malin Amundsen,0,71,73,75,89,94,-97,75,94,169,0,AK Bjørgvin,Junior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Senior Kvinner 81kg,Maren Grøndahl,0,65,67,-69,82,-85,-85,67,82,149,0,AK Bjørgvin,Senior Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 60 81kg,Margit Skjervheim,0,45,-48,48,56,59,-61,48,59,107,0,AK Bjørgvin,Veteran Kvinner over 60,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 35 71kg,Ragnhild Mathilde Freyrheim,0,-62,-62,62,70,73,75,62,75,137,0,AK Bjørgvin,Veteran Kvinner over 35,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Ungdom Kvinner 64kg,Sandra Viktoria N. Amundsen,0,61,64,-66,74,77,-79,64,77,141,0,AK Bjørgvin,Ungdom Kvinner,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,female - Veteran Kvinner over 45 76kg,Siren Loy,0,54,57,-60,65,69,71,57,71,128,0,AK Bjørgvin,Veteran Kvinner over 45,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,male - Senior Menn 89kg,Adrian Henneli,0,120,124,-127,144,148,154,124,154,278,0,AK Bjørgvin,Senior Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,male - Veteran Menn over 45 109kg,Børge Aadland,0,92,97,-100,128,133,-138,97,133,230,0,AK Bjørgvin,Veteran Menn over 45,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,male - Veteran Menn over 35 +109kg,Kim Eirik Tollefsen,0,140,145,150,170,180,-187,150,180,330,0,Tønsberg-Kam.,Veteran Menn over 35,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,107,-111,111,-135,135,-141,111,135,246,0,AK Bjørgvin,Ungdom Menn,Bergenshallen
+AK Bjørgvin Seriestevne,2024-08-15,male - Senior Menn +109kg,Sindre K. Nesheim,0,125,-129,-129,157,-163,-163,125,157,282,0,AK Bjørgvin,Senior Menn,Bergenshallen

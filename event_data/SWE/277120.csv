@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 Kalmar 2025,2025-01-25,male -67kg,Viggo TANNERSTEDT,62.1,48.0,51.0,55.0,60.0,65.0,70.0,55.0,70.0,125.0,15,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -81kg,Tor ADRIANSSON,75.25,50.0,53.0,-56.0,-55.0,55.0,61.0,53.0,61.0,114.0,13,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -89kg,Ted OLSSON GUNHAMN,87.0,103.0,-108.0,-108.0,130.0,-135.0,-135.0,103.0,130.0,233.0,31,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -89kg,Martin BERGSTRÖM,82.3,93.0,-98.0,100.0,117.0,122.0,126.0,100.0,126.0,226.0,32,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -89kg,Andreas JOHANESSON,86.4,75.0,79.0,83.0,106.0,-112.0,-112.0,83.0,106.0,189.0,27,Växjö AK
+Serie 1 Kalmar 2025,2025-01-25,male -89kg,Daniel PERSSON,81.6,70.0,-75.0,75.0,90.0,95.0,0.0,75.0,95.0,170.0,36,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -96kg,Jimmy LUND,92.5,97.0,103.0,107.0,125.0,130.0,135.0,107.0,135.0,242.0,48,Olofströms FK
+Serie 1 Kalmar 2025,2025-01-25,male -96kg,Svante RAGNARSSON,91.95,55.0,-60.0,60.0,65.0,70.0,0.0,60.0,70.0,130.0,77,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -102kg,Andreas FRANSSON,100.15,110.0,-115.0,-120.0,135.0,145.0,150.0,110.0,150.0,260.0,34,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -102kg,Filip RUDBRATT,101.25,110.0,-115.0,-115.0,130.0,-136.0,137.0,110.0,137.0,247.0,30,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -102kg,Johan TAPPER,99.65,95.0,100.0,-105.0,115.0,121.0,-126.0,100.0,121.0,221.0,33,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male -102kg,Emil RAUSFÄLT,96.3,84.0,88.0,92.0,-110.0,110.0,118.0,92.0,118.0,210.0,28,Olofströms FK
+Serie 1 Kalmar 2025,2025-01-25,male -109kg,Karl ROSENQUIST,104.45,108.0,-112.0,-112.0,133.0,-137.0,137.0,108.0,137.0,245.0,29,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male +109kg,Emil ANDERSSON,127.75,112.0,118.0,-122.0,133.0,-137.0,-137.0,118.0,133.0,251.0,26,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,male +109kg,Elvis PERSSON,120.2,100.0,104.0,106.0,130.0,135.0,140.0,106.0,140.0,246.0,18,Olofströms FK
+Serie 1 Kalmar 2025,2025-01-25,male +109kg,Bastian SELANDER LARSSON,110.2,63.0,-66.0,-66.0,87.0,90.0,92.0,63.0,92.0,155.0,14,Olofströms FK
+Serie 1 Kalmar 2025,2025-01-25,female -45kg,Marielle BIZANGA SCHÖN,44.45,23.0,25.0,27.0,25.0,28.0,-30.0,27.0,28.0,55.0,9,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -45kg,Klara ADRIANSSON,34.55,20.0,23.0,25.0,23.0,25.0,28.0,25.0,28.0,53.0,11,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -55kg,Tuwa FRENNESSON,54.1,43.0,46.0,-48.0,48.0,50.0,-52.0,46.0,50.0,96.0,17,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -59kg,Sara LUNDGREN,58.5,60.0,62.0,-65.0,74.0,78.0,80.0,62.0,80.0,142.0,28,Växjö AK
+Serie 1 Kalmar 2025,2025-01-25,female -59kg,Chanica NORD,58.1,44.0,46.0,-48.0,60.0,63.0,66.0,46.0,66.0,112.0,48,Växjö AK
+Serie 1 Kalmar 2025,2025-01-25,female -64kg,Moa HENRIKSSON,60.1,78.0,80.0,82.0,90.0,93.0,96.0,82.0,96.0,178.0,26,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -64kg,Katarina VUORENSYRJÄ EMILSSON,61.7,68.0,72.0,75.0,85.0,88.0,92.0,75.0,92.0,167.0,30,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -71kg,Emmie ÅKESSON,68.65,60.0,63.0,66.0,76.0,79.0,83.0,66.0,83.0,149.0,27,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -76kg,Annie MALM,75.15,-56.0,56.0,-59.0,68.0,70.0,72.0,56.0,72.0,128.0,32,Växjö AK
+Serie 1 Kalmar 2025,2025-01-25,female -76kg,Astrid KARLSSON,75.3,41.0,-44.0,-44.0,50.0,-53.0,53.0,41.0,53.0,94.0,16,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -81kg,Saga BREDMAR,80.7,50.0,52.0,56.0,64.0,67.0,69.0,56.0,69.0,125.0,18,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -81kg,Enya FREDIN,77.25,35.0,38.0,40.0,45.0,48.0,50.0,40.0,50.0,90.0,15,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female -87kg,Moa PETERSÉN,84.35,70.0,73.0,-77.0,88.0,91.0,94.0,73.0,94.0,167.0,25,Kalmar AK
+Serie 1 Kalmar 2025,2025-01-25,female +87kg,Thea BERGLUND,91.25,37.0,39.0,41.0,51.0,54.0,57.0,41.0,57.0,98.0,24,Kalmar AK

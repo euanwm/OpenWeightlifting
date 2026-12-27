@@ -1,0 +1,25 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,female 53,Vihantola Emilia,53.0,66.0,0,0,87.0,0,0,66.0,87.0,153.0,33,CFK,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,female 69,Eronen Oona,69.0,55.0,0,0,65.0,0,0,55.0,65.0,120.0,24,CFK,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,female 69,Liimatainen Heidi,64.3,46.0,0,0,61.0,0,0,46.0,61.0,107.0,28,CFK,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,female 75,Ristolainen Kaisa,74.7,51.0,0,0,60.0,0,0,51.0,60.0,111.0,41,SaWo,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,female 90,Ovaskainen Niina,79.4,53.0,0,0,68.0,0,0,53.0,68.0,121.0,39,SaWo,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,female 90,Törmänen Veera,75.3,45.0,0,0,61.0,0,0,45.0,61.0,106.0,24,CFK,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,female 90+,Savolainen Sera,126.1,36.0,0,0,68.0,0,0,36.0,68.0,104.0,19,CFK,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,female 90+,Saukkonen Pirjo,96.0,36.0,0,0,52.0,0,0,36.0,52.0,88.0,50,LepU,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 69,Oikarinen Juhani,68.5,43.0,0,0,60.0,0,0,43.0,60.0,103.0,80,KelVi,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 77,Ryynänen Tuomo,76.5,52.0,0,0,80.0,0,0,52.0,80.0,132.0,64,IisVi,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 77,Kellman Mika,75.2,58.0,0,0,72.0,0,0,58.0,72.0,130.0,50,MiVo,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 85,Niemelä Kai,83.6,83.0,0,0,101.0,0,0,83.0,101.0,184.0,44,SaWo,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 85,Hård Risto,85.0,63.0,0,0,91.0,0,0,63.0,91.0,154.0,58,KelVi,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 85,Tarkiainen Kari,79.9,70.0,0,0,80.0,0,0,70.0,80.0,150.0,67,KelVi,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 85,Ihonen Pentti,83.6,39.0,0,0,54.0,0,0,39.0,54.0,93.0,75,MiVo,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 85,Karppinen Lauri,84.2,0.0,0,0,116.0,0,0,0.0,116.0,0.0,31,SaWo,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 94,Pitkänen Ville,94.0,60.0,0,0,80.0,0,0,60.0,80.0,140.0,28,CFK,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 105,Savolainen Risto,99.4,100.0,0,0,146.0,0,0,100.0,146.0,246.0,36,SaWo,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 105,Nokka Tero,105.0,100.0,0,0,130.0,0,0,100.0,130.0,230.0,35,SaWo,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 105,Holviala Jarkko,98.4,60.0,0,0,80.0,0,0,60.0,80.0,140.0,48,KelVi,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 105,Matilainen Jarmo,96.4,55.0,0,0,85.0,0,0,55.0,85.0,140.0,58,MiVo,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 105+,Matilainen Joona,112.4,110.0,0,0,140.0,0,0,110.0,140.0,250.0,28,MiVo,ks
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 105+,Matilainen Kimmo,133.1,60.0,0,0,101.0,0,0,60.0,101.0,161.0,36,CFK,jv
+Avoimet TUL:n Savon piirinmestaruuskilpailut,2018-03-17,male 105+,Kasanen Heikki,105.6,63.0,0,0,85.0,0,0,63.0,85.0,148.0,63,Bodonos,ks

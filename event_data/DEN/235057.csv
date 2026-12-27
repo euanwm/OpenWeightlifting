@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+JUNIORPOKAL,1994-05-12,male,Ronni Bærentsen,70.0,105.0,0.0,0.0,145.0,0.0,0.0,105.0,145.0,250.0,19,AK Jyden
+JUNIORPOKAL,1994-05-12,male,Søren Nymand,83.0,115.0,0.0,0.0,132.5,0.0,0.0,115.0,132.5,247.5,20,Ålholm IF
+JUNIORPOKAL,1994-05-12,male,Kenneth Nielsen,77.0,100.0,0.0,0.0,130.0,0.0,0.0,100.0,130.0,230.0,18,AK Frem
+JUNIORPOKAL,1994-05-12,male,Henrik Kaus,94.0,115.0,0.0,0.0,135.0,0.0,0.0,115.0,135.0,250.0,18,AK Viking
+JUNIORPOKAL,1994-05-12,male,Bo Hegnsborg,80.0,102.5,0.0,0.0,120.0,0.0,0.0,102.5,120.0,222.5,19,AK Viking
+JUNIORPOKAL,1994-05-12,male,Jens Ibsen,65.0,80.0,0.0,0.0,95.0,0.0,0.0,80.0,95.0,175.0,18,Ålholm IF
+JUNIORPOKAL,1994-05-12,male,Jacob Jensen,74.0,80.0,0.0,0.0,107.5,0.0,0.0,80.0,107.5,187.5,15,VK 49
+JUNIORPOKAL,1994-05-12,male,Jakob Bolther,61.0,70.0,0.0,0.0,92.5,0.0,0.0,70.0,92.5,162.5,18,AK Frem
+JUNIORPOKAL,1994-05-12,male,Daniel Dokkedal,66.0,77.5,0.0,0.0,92.5,0.0,0.0,77.5,92.5,170.0,19,VK 49
+JUNIORPOKAL,1994-05-12,male,Dennis Thomsen,62.0,75.0,0.0,0.0,87.5,0.0,0.0,75.0,87.5,162.5,19,AK Jyden
+JUNIORPOKAL,1994-05-12,male,Søren Poder,49.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,13,AK Viking
+JUNIORPOKAL,1994-05-12,male,Jan Severinsen,58.0,65.0,0.0,0.0,87.5,0.0,0.0,65.0,87.5,152.5,14,AK Frem
+JUNIORPOKAL,1994-05-12,male,Allan Flittner,65.0,75.0,0.0,0.0,85.0,0.0,0.0,75.0,85.0,160.0,17,HG Vægtløftning/Styrkeløft
+JUNIORPOKAL,1994-05-12,male,Per Klembo Nielsen,57.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,19,VK Esbern Snare
+JUNIORPOKAL,1994-05-12,male,Allan Grauengaard,62.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,16,AK Atlas
+JUNIORPOKAL,1994-05-12,male,Christian Clausen,60.0,65.0,0.0,0.0,80.0,0.0,0.0,65.0,80.0,145.0,18,HG Vægtløftning/Styrkeløft
+JUNIORPOKAL,1994-05-12,male,Martin Fisker Schmidt,71.0,70.0,0.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,19,Ålholm IF
+JUNIORPOKAL,1994-05-12,male,Dennis Østergård,70.0,75.0,0.0,0.0,80.0,0.0,0.0,75.0,80.0,155.0,16,AK Frem
+JUNIORPOKAL,1994-05-12,male,Stefan Rennebod,67.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,17,VK Kono
+JUNIORPOKAL,1994-05-12,male,Thomas Ravn,81.0,70.0,0.0,0.0,95.0,0.0,0.0,70.0,95.0,165.0,20,VK Esbern Snare
+JUNIORPOKAL,1994-05-12,male,Kenneth Hansen,58.0,57.5,0.0,0.0,70.0,0.0,0.0,57.5,70.0,127.5,14,AK Jyden
+JUNIORPOKAL,1994-05-12,male,Steffen Sejer Hansen,83.0,72.5,0.0,0.0,85.0,0.0,0.0,72.5,85.0,157.5,15,VK Esbern Snare
+JUNIORPOKAL,1994-05-12,male,Daniel Bærentsen,36.0,37.5,0.0,0.0,42.5,0.0,0.0,37.5,42.5,80.0,12,AK Jyden
+JUNIORPOKAL,1994-05-12,male,Jan Struck,89.0,72.5,0.0,0.0,80.0,0.0,0.0,72.5,80.0,152.5,20,VK 49
+JUNIORPOKAL,1994-05-12,male,Søren Gandrup,63.0,50.0,0.0,0.0,72.5,0.0,0.0,50.0,72.5,122.5,14,AK Frem
+JUNIORPOKAL,1994-05-12,male,Micki Grandt,63.0,50.0,0.0,0.0,72.5,0.0,0.0,50.0,72.5,122.5,15,Ålholm IF
+JUNIORPOKAL,1994-05-12,male,Kristian Sjøstrøm,38.0,30.0,0.0,0.0,40.0,0.0,0.0,30.0,40.0,70.0,13,Ålholm IF
+JUNIORPOKAL,1994-05-12,male,Anders Sejer Hansen,63.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,15,VK Esbern Snare
+JUNIORPOKAL,1994-05-12,male,Simon Ravn,94.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,17,VK Esbern Snare
+JUNIORPOKAL,1994-05-12,male,Mikkel Henriksen,53.0,37.5,0.0,0.0,50.0,0.0,0.0,37.5,50.0,87.5,14,AK Frem
+JUNIORPOKAL,1994-05-12,male,Allan Hansen,77.0,45.0,0.0,0.0,65.0,0.0,0.0,45.0,65.0,110.0,14,VK Kono
+JUNIORPOKAL,1994-05-12,male,Stefan Jørgensen,54.0,32.5,0.0,0.0,47.5,0.0,0.0,32.5,47.5,80.0,17,VK Esbern Snare
+JUNIORPOKAL,1994-05-12,male,Thomas Nyborg,59.0,35.0,0.0,0.0,50.0,0.0,0.0,35.0,50.0,85.0,14,VK 49
+JUNIORPOKAL,1994-05-12,male,Brian Severinsen,36.0,25.0,0.0,0.0,30.0,0.0,0.0,25.0,30.0,55.0,10,AK Frem
+JUNIORPOKAL,1994-05-12,male,Peter Hundebøl,60.0,32.5,0.0,0.0,45.0,0.0,0.0,32.5,45.0,77.5,13,VK 49
+JUNIORPOKAL,1994-05-12,male,Peter Knudsen,48.0,25.0,0.0,0.0,35.0,0.0,0.0,25.0,35.0,60.0,12,VK 49
+JUNIORPOKAL,1994-05-12,male,Lars Lynghøj,72.0,102.5,0.0,0.0,0.0,0.0,0.0,102.5,0.0,0.0,17,AK Jyden
+JUNIORPOKAL,1994-05-12,female,Anja Bærentsen,55.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,15,AK Jyden

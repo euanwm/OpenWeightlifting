@@ -1,0 +1,14 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+KLM KSV Rum,2022-11-26,female -71,Lamparter Anna,66.7,63.0,0,0,80.0,0,0,63.0,80.0,143.0,18,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,female -81,Norz Tamara,79.8,55.0,0,0,70.0,0,0,55.0,70.0,125.0,32,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,female -81,Fürle Britta,76.6,23.0,0,0,26.0,0,0,23.0,26.0,49.0,32,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -55,Aigner Maximilian,49.3,36.0,0,0,50.0,0,0,36.0,50.0,86.0,11,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -55,Hofer Benjamin,30.6,21.0,0,0,28.0,0,0,21.0,28.0,49.0,10,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -102,Barth Florian,100.1,90.0,0,0,106.0,0,0,90.0,106.0,196.0,17,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -89,Bayer Monty,83.7,85.0,0,0,115.0,0,0,85.0,115.0,200.0,33,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -89,Descher Hubert,82.5,101.0,0,0,110.0,0,0,101.0,110.0,211.0,29,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -96,Mörth Gerhard,92.7,70.0,0,0,80.0,0,0,70.0,80.0,150.0,65,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -109,Walkam Lukas,106.4,80.0,0,0,104.0,0,0,80.0,104.0,184.0,24,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -89,Manzl Peter,84.1,73.0,0,0,104.0,0,0,73.0,104.0,177.0,27,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -81,Plank Wolfgang,77.6,68.0,0,0,80.0,0,0,68.0,80.0,148.0,27,KSV Rum,T,no
+KLM KSV Rum,2022-11-26,male -89,Sathianathan Marc,81.8,75.0,0,0,98.0,0,0,75.0,98.0,173.0,45,KSV Rum,T,no

@@ -1,0 +1,14 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Majlyftet 2023 Göteborg,2023-05-27,male -89kg,Kim CARLSSON,82.1,105.0,-110.0,110.0,135.0,140.0,145.0,110.0,145.0,255.0,28,Fysiken AK
+Majlyftet 2023 Göteborg,2023-05-27,male -89kg,Zaid MORALES MARTINEZ,83.5,70.0,-80.0,-80.0,100.0,-110.0,-110.0,70.0,100.0,170.0,32,Fysiken AK
+Majlyftet 2023 Göteborg,2023-05-27,male -89kg,Ted OLSSON GUNHAMN,88.4,-108.0,-108.0,-112.0,-135.0,-135.0,-135.0,0.0,0.0,0.0,29,Mossebergs AK
+Majlyftet 2023 Göteborg,2023-05-27,male -96kg,Jan CHMURA,94.0,-87.0,-90.0,91.0,107.0,-112.0,-117.0,91.0,107.0,198.0,27,Fysiken AK
+Majlyftet 2023 Göteborg,2023-05-27,male -109kg,Shian AMEDI,104.2,105.0,-110.0,-115.0,0.0,-0.0,-0.0,105.0,0.0,0.0,29,Fysiken AK
+Majlyftet 2023 Göteborg,2023-05-27,male +109kg,Hampus LITHÉN,149.6,152.0,-158.0,-158.0,190.0,-200.0,-207.0,152.0,190.0,342.0,31,HAK Greppet
+Majlyftet 2023 Göteborg,2023-05-27,male +109kg,Mikael LENNEFORS,114.7,106.0,-110.0,-113.0,135.0,141.0,-145.0,106.0,141.0,247.0,28,Fysiken AK
+Majlyftet 2023 Göteborg,2023-05-27,female -59kg,Alva LARSSON,58.5,58.0,-62.0,-62.0,75.0,80.0,-82.0,58.0,80.0,138.0,21,Mossebergs AK
+Majlyftet 2023 Göteborg,2023-05-27,female -64kg,Fanny HEDBERG,63.6,65.0,70.0,-72.0,83.0,88.0,90.0,70.0,90.0,160.0,38,Fysiken AK
+Majlyftet 2023 Göteborg,2023-05-27,female -64kg,Shindy LEONG,59.1,50.0,53.0,55.0,65.0,70.0,73.0,55.0,73.0,128.0,23,Mossebergs AK
+Majlyftet 2023 Göteborg,2023-05-27,female -71kg,Annika BERNTSSON,67.1,60.0,64.0,-67.0,70.0,75.0,80.0,64.0,80.0,144.0,46,Mossebergs AK
+Majlyftet 2023 Göteborg,2023-05-27,female -76kg,Ingrid STRANDBERG,71.3,58.0,-60.0,-61.0,70.0,73.0,75.0,58.0,75.0,133.0,32,Fysiken AK
+Majlyftet 2023 Göteborg,2023-05-27,female -81kg,Klara MODIN,80.2,-63.0,65.0,67.0,88.0,-94.0,-98.0,67.0,88.0,155.0,26,Fysiken AK

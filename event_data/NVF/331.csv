@@ -1,8 +1,40 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn,Arnes Hrnjic,999,114,117,-120,141,-147,147,117,147,264
-Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Veteran Menn over 45,Børge Aadland,109,100,104,-107,140,145,-150,104,145,249
-Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn,Lars Espedal,96,95,100,-105,115,0,0,100,115,215
-Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn,Ragnar Holme,999,160,164,-167,198,205,0,164,205,369
-Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn,Simen Vik,81,-88,88,-96,-108,-108,-108,88,0.0,0.0
-Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn,Sindre K. Nesheim,102,-102,102,-107,138,142,146,102,146,248
-Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn,Vetle Andersen,999,115,120,-125,135,144,150,120,150,270
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn +109kg,Arnes Hrnjic,0,114,117,-120,141,-147,147,117,147,264,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Veteran Menn over 45 109kg,Børge Aadland,0,100,104,-107,140,145,-150,104,145,249,0,AK Bjørgvin,Veteran Menn over 45,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn 96kg,Lars Espedal,0,95,100,-105,115,0,0,100,115,215,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn +109kg,Ragnar Holme,0,160,164,-167,198,205,0,164,205,369,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn 102kg,Sindre K. Nesheim,0,-102,102,-107,138,142,146,102,146,248,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn +109kg,Vetle Andersen,0,115,120,-125,135,144,150,120,150,270,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Senior Menn 81kg,Simen Vik,0,-88,88,-96,-108,-108,-108,88,0.0,0.0,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 45kg,Nathalie Taigla Endestad,0,-26,26,29,34,37,39,29,39,68,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 40kg,Tina Sægrov,0,13,15,16,16,18,19,16,19,35,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 64kg,Hedda Stubhaug Bruflot,0,15,18,21,20,23,26,21,26,47,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 45kg,Live Thune Vaulen,0,13,15,17,17,19,21,17,21,38,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 64kg,Sandra Amundsen,0,43,46,-49,53,56,59,46,59,105,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 49kg,Heidi Nævdal,0,32,35,38,40,43,45,38,45,83,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 71kg,Mariell Endestad Hellevang,0,61,63,-65,75,79,-82,63,79,142,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,18,21,-23,23,26,28,21,28,49,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 40kg,Amanda Rønnekleiv Endestad,0,12,14,15,15,17,19,15,19,34,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 59kg,Eline Mundal Melle,0,48,51,54,63,66,-69,54,66,120,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Junior Kvinner 71kg,Malin Amundsen,0,56,59,61,73,76,-79,61,76,137,0,AK Bjørgvin,Junior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Junior Kvinner 64kg,Sandra Nævdal,0,68,71,74,83,87,90,74,90,164,0,AK Bjørgvin,Junior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Junior Kvinner 76kg,Tuva Loodtz,0,65,69,-72,88,92,-94,69,92,161,0,AK Bjørgvin,Junior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Junior Kvinner 76kg,Trine Endestad Hellevang,0,68,-71,-71,88,-91,-92,68,88,156,0,Tambarskjelvar IL,Junior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Ungdom Kvinner 59kg,Gulisara Panyarat,0,-35,35,39,50,-53,53,39,53,92,0,Breimsbygda IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Junior Kvinner 76kg,Laila Therese Bjørnarheim,0,73,-76,-78,94,-97,-97,73,94,167,0,Breimsbygda IL,Junior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Senior Kvinner 81kg,Kaia Arnøy Høyheim,0,50,54,58,70,74,-77,58,74,132,0,Bryggen AK,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Senior Kvinner 81kg,Maren Grøndahl,0,56,60,63,74,77,-80,63,77,140,0,Bryggen AK,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,female - Veteran Kvinner over 40 87kg,Ingeborg Endresen,0,63,-66,-66,76,80,83,63,83,146,0,AK Bjørgvin,Veteran Kvinner over 40,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 67kg,Aksel Svorstøl,0,60,65,70,80,90,100,70,100,170,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 73kg,Andreas Kvamsås Savland,0,50,53,55,-60,60,-65,55,60,115,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 73kg,Brede Lesto,0,65,68,70,85,90,-93,70,90,160,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 73kg,Erik A.F. Johansson,0,75,78,-81,85,90,93,78,93,171,0,AK Bjørgvin,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 67kg,Lyder Aamot,0,30,33,35,35,38,-40,35,38,73,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 67kg,Erik Orasmäe,0,-59,59,62,71,76,-79,62,76,138,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 89kg,Jonathan Gustavsen,0,60,63,-65,-75,75,80,63,80,143,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Veteran Menn over 60 89kg,Jørn Helgheim,0,50,53,-56,58,62,65,53,65,118,0,Tambarskjelvar IL,Veteran Menn over 60,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,86,90,94,110,115,118,94,118,212,0,AK Bjørgvin,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 89kg,Nima Berntsen,0,97,-102,-102,-115,115,121,97,121,218,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 73kg,Olai Aamot,0,66,70,72,82,90,95,72,95,167,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Junior Menn 73kg,Rasmus Heggvik Aune,0,97,-101,102,130,136,-140,102,136,238,0,Hitra VK,Junior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2023-06-10,male - Ungdom Menn 55kg,Nikolai Stubbhaug,0,22,24,25,30,33,-35,25,33,58,0,Tambarskjelvar IL,Ungdom Menn,Naustdal

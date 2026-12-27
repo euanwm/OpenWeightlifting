@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,female 45,Jarva Viivi,39.3,20.0,0,0,27.0,0,0,20.0,27.0,47.0,12,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,female 55,Rantonen Rita,50.7,35.0,0,0,50.0,0,0,35.0,50.0,85.0,16,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,female 76,Tuominen Marleena,75.3,40.0,0,0,50.0,0,0,40.0,50.0,90.0,38,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,male 55,Kohonen Arvo,25.3,10.0,0,0,10.0,0,0,10.0,10.0,20.0,7,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,male 67,Puurunen Eemeli,62.2,35.0,0,0,40.0,0,0,35.0,40.0,75.0,14,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,male 73,Hujanen Niko,68.7,47.0,0,0,60.0,0,0,47.0,60.0,107.0,29,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,male 81,Mäkinen Mika,77.0,45.0,0,0,65.0,0,0,45.0,65.0,110.0,44,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,male 102,Poutamo Janne,97.9,90.0,0,0,110.0,0,0,90.0,110.0,200.0,37,HWJ,jv
+Jäsentenvälinen kilpailu (HWJ),2024-04-23,male 102,Juntti Eero,99.5,72.0,0,0,95.0,0,0,72.0,95.0,167.0,23,HWJ,jv

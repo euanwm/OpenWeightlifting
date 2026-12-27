@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tysvær VK Seriestevne,2024-05-29,female - Veteran Kvinner over 45,Christine Berge Christiansen,87,-30,35,36,40,45,50,36,50,86
-Tysvær VK Seriestevne,2024-05-29,male - Veteran Menn over 55,Dag Rønnevik,109,75,-80,-83,-100,100,-108,75,100,175
-Tysvær VK Seriestevne,2024-05-29,female - Ungdom Kvinner,Emma Aurora Hansen,76,-58,60,-62,75,77,-80,60,77,137
-Tysvær VK Seriestevne,2024-05-29,female - Ungdom Kvinner,Martine Nordal Hetland,64,20,22,24,28,30,-34,24,30,54
-Tysvær VK Seriestevne,2024-05-29,female - Veteran Kvinner over 40,Merete Ree,76,45,50,-53,55,65,-68,50,65,115
-Tysvær VK Seriestevne,2024-05-29,female - Veteran Kvinner over 45,Monika Zakrzewska,87,44,46,48,60,64,-67,48,64,112
-Tysvær VK Seriestevne,2024-05-29,female - Ungdom Kvinner,Veslemøy Susort Toskedal,59,-40,40,43,55,57,-60,43,57,100
-Tysvær VK Seriestevne,2024-05-29,male - Ungdom Menn,William Kyvik,81,-70,70,78,-87,92,-95,78,92,170
-Tysvær VK Seriestevne,2024-05-29,male - Veteran Menn over 40,Ørjan Østhus,89,105,110,-115,128,133,-138,110,133,243
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Seriestevne,2024-05-29,female - Veteran Kvinner over 45 87kg,Christine Berge Christiansen,0,-30,35,36,40,45,50,36,50,86,0,Tysvær VK,Veteran Kvinner over 45,Tysværtunet
+Tysvær VK Seriestevne,2024-05-29,male - Veteran Menn over 55 109kg,Dag Rønnevik,0,75,-80,-83,-100,100,-108,75,100,175,0,Tysvær VK,Veteran Menn over 55,Tysværtunet
+Tysvær VK Seriestevne,2024-05-29,female - Ungdom Kvinner 76kg,Emma Aurora Hansen,0,-58,60,-62,75,77,-80,60,77,137,0,Tysvær VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2024-05-29,female - Ungdom Kvinner 64kg,Martine Nordal Hetland,0,20,22,24,28,30,-34,24,30,54,0,Tysvær VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2024-05-29,female - Veteran Kvinner over 40 76kg,Merete Ree,0,45,50,-53,55,65,-68,50,65,115,0,Tysvær VK,Veteran Kvinner over 40,Tysværtunet
+Tysvær VK Seriestevne,2024-05-29,female - Veteran Kvinner over 45 87kg,Monika Zakrzewska,0,44,46,48,60,64,-67,48,64,112,0,Tysvær VK,Veteran Kvinner over 45,Tysværtunet
+Tysvær VK Seriestevne,2024-05-29,female - Ungdom Kvinner 59kg,Veslemøy Susort Toskedal,0,-40,40,43,55,57,-60,43,57,100,0,Tysvær VK,Ungdom Kvinner,Tysværtunet
+Tysvær VK Seriestevne,2024-05-29,male - Veteran Menn over 40 89kg,Ørjan Østhus,0,105,110,-115,128,133,-138,110,133,243,0,Tysvær VK,Veteran Menn over 40,Tysværtunet
+Tysvær VK Seriestevne,2024-05-29,male - Ungdom Menn 81kg,William Kyvik,0,-70,70,78,-87,92,-95,78,92,170,0,Tysvær VK,Ungdom Menn,Tysværtunet

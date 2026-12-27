@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,2014-04-19,female 53 kg,Hrefna H. Guðlaugardóttir,51.0,40.0,43.0,46.0,50.0,54.0,58.0,46.0,58.0,104.0,28,LFR,S
+Íslandsmeistaramót,2014-04-19,female 53 kg,Íris Dröfn Johansen,52.36,36.0,38.0,-41.0,47.0,49.0,-51.0,38.0,49.0,87.0,37,MAS,M35
+Íslandsmeistaramót,2014-04-19,female 53 kg,Hafdís Huld Sigurðardóttir,53.0,35.0,-40.0,-41.0,45.0,-50.0,51.0,35.0,51.0,86.0,26,ARM,S
+Íslandsmeistaramót,2014-04-19,female 58 kg,Oddrún Eik Gylfadóttir,56.54,50.0,54.0,58.0,70.0,74.0,77.0,58.0,77.0,135.0,26,ARM,S
+Íslandsmeistaramót,2014-04-19,female 63 kg,Björk Óðinsdóttir,61.3,-70.0,71.0,75.0,93.0,96.0,-100.0,75.0,96.0,171.0,26,KFA,S
+Íslandsmeistaramót,2014-04-19,female 63 kg,Þuríður Erla Helgadóttir,60.6,70.0,73.0,-76.0,87.0,90.0,94.0,73.0,94.0,167.0,23,ARM,U23
+Íslandsmeistaramót,2014-04-19,female 63 kg,Anna Hulda Ólafsdóttir,60.15,70.0,-73.0,-75.0,88.0,93.0,95.0,70.0,95.0,165.0,29,LFR,S
+Íslandsmeistaramót,2014-04-19,female 69 kg,Erna Héðinsdóttir,67.4,52.0,57.0,-62.0,65.0,70.0,73.0,57.0,73.0,130.0,38,ARM,M35
+Íslandsmeistaramót,2014-04-19,female 69 kg,Freyja Mist Ólafsdóttir,68.4,50.0,55.0,58.0,60.0,67.0,71.0,58.0,71.0,129.0,18,LFR,U20
+Íslandsmeistaramót,2014-04-19,female 69 kg,Herdís Birta Bragadóttir,68.45,48.0,52.0,-56.0,60.0,-66.0,66.0,52.0,66.0,118.0,17,LFR,U17
+Íslandsmeistaramót,2014-04-19,female 75 kg,Ragnheiður Sara Sigmundsdóttir,70.5,71.0,-74.0,74.0,91.0,94.0,-96.0,74.0,94.0,168.0,22,MAS,U23
+Íslandsmeistaramót,2014-04-19,female 75 kg,Auður Ása Maríasdóttir,73.9,-55.0,-57.0,-57.0,0.0,0.0,0.0,0.0,0.0,0.0,20,LFG,U20
+Íslandsmeistaramót,2014-04-19,female 75+ kg,Lilja Lind Helgadóttir,79.05,70.0,-73.0,75.0,82.0,87.0,90.0,75.0,90.0,165.0,18,LFG,U20
+Íslandsmeistaramót,2014-04-19,female 75+ kg,Elísabet Sóley Stefánsdóttir,97.45,-40.0,40.0,-44.0,50.0,54.0,58.0,40.0,58.0,98.0,37,LFR,M35
+Íslandsmeistaramót,2014-04-19,male 69 kg,Stefán Ernir Rossen,67.2,77.0,80.0,-85.0,98.0,-103.0,-103.0,80.0,98.0,178.0,20,KFA,U20
+Íslandsmeistaramót,2014-04-19,male 77 kg,Davíð Björnsson,76.0,85.0,90.0,-95.0,108.0,-113.0,113.0,90.0,113.0,203.0,19,ARM,U20
+Íslandsmeistaramót,2014-04-19,male 77 kg,Snorri Björnsson,75.75,80.0,85.0,-90.0,100.0,105.0,110.0,85.0,110.0,195.0,20,LFR,U20
+Íslandsmeistaramót,2014-04-19,male 85 kg,Björgvin Karl Guðmundsson,83.6,110.0,115.0,120.0,135.0,141.0,145.0,120.0,145.0,265.0,22,LFR,U23
+Íslandsmeistaramót,2014-04-19,male 85 kg,Daníel Róbertsson,82.85,90.0,100.0,110.0,120.0,130.0,135.0,110.0,135.0,245.0,23,ARM,U23
+Íslandsmeistaramót,2014-04-19,male 85 kg,Guðmundur Högni Hilmarsson,82.5,90.0,95.0,99.0,116.0,123.0,128.0,99.0,128.0,227.0,18,ARM,U20
+Íslandsmeistaramót,2014-04-19,male 85 kg,Hinrik Ingi Óskarsson,83.7,92.0,97.0,101.0,-122.0,123.0,-126.0,101.0,123.0,224.0,20,LFR,U20
+Íslandsmeistaramót,2014-04-19,male 85 kg,Högni Hjálmtýr Kristjánsson,83.5,-91.0,92.0,97.0,-116.0,116.0,123.0,97.0,123.0,220.0,20,LFR,U20
+Íslandsmeistaramót,2014-04-19,male 94 kg,Sigurður Bjarki Einarsson,93.25,-110.0,113.0,117.0,140.0,144.0,147.0,117.0,147.0,264.0,29,FH,S
+Íslandsmeistaramót,2014-04-19,male 94 kg,Erlendur Helgi Jóhannesson,93.55,113.0,-118.0,-120.0,137.0,-141.0,141.0,113.0,141.0,254.0,23,KFA,U23
+Íslandsmeistaramót,2014-04-19,male 94 kg,Bjarmi Hreinsson,93.8,94.0,102.0,110.0,130.0,-136.0,-140.0,110.0,130.0,240.0,22,LFR,U23
+Íslandsmeistaramót,2014-04-19,male 94 kg,Vignir Valgeirsson,88.7,-70.0,70.0,75.0,105.0,-107.0,0.0,75.0,105.0,180.0,20,LFG,U20
+Íslandsmeistaramót,2014-04-19,male 94 kg,Árni Freyr Bjarnason,91.85,-105.0,-105.0,-111.0,0.0,0.0,0.0,0.0,0.0,0.0,26,ARM,S
+Íslandsmeistaramót,2014-04-19,male 105 kg,Árni Björn Kristjánsson,104.3,100.0,-110.0,110.0,130.0,140.0,0.0,110.0,140.0,250.0,27,LFG,S
+Íslandsmeistaramót,2014-04-19,male 105+ kg,Gísli Kristjánsson,114.8,140.0,145.0,150.0,160.0,-165.0,165.0,150.0,165.0,315.0,50,LFR,M50
+Íslandsmeistaramót,2014-04-19,male 105+ kg,Bjarki Garðarsson,126.7,-120.0,-120.0,120.0,140.0,150.0,-160.0,120.0,150.0,270.0,26,KFA,S

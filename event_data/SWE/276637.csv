@@ -1,0 +1,91 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+SM 2022 Landskrona,2022-06-17,male -55kg,Casper PELINDER,53.34,54.0,-58.0,58.0,65.0,-70.0,72.0,58.0,72.0,130.0,15,Trelleborgs ABK
+SM 2022 Landskrona,2022-06-17,male -55kg,Carl LODIN,54.68,-93.0,-93.0,-93.0,100.0,-108.0,-0.0,0.0,100.0,0.0,26,Fyshuset klubb Gefle
+SM 2022 Landskrona,2022-06-17,male -61kg,Andy TOHA,60.63,94.0,-100.0,100.0,120.0,-130.0,-130.0,100.0,120.0,220.0,21,Jönköpings AK
+SM 2022 Landskrona,2022-06-17,male -61kg,Malte SANDBERG,60.0,57.0,60.0,-63.0,73.0,-77.0,77.0,60.0,77.0,137.0,15,HAK Greppet
+SM 2022 Landskrona,2022-06-17,male -67kg,Marcus NILSSON,66.12,95.0,98.0,102.0,125.0,129.0,-132.0,102.0,129.0,231.0,30,Stockholms AK
+SM 2022 Landskrona,2022-06-17,male -67kg,Simon LANG,65.5,92.0,96.0,-99.0,115.0,120.0,-125.0,96.0,120.0,216.0,15,HAK Greppet
+SM 2022 Landskrona,2022-06-17,male -67kg,David ENGLUND GRASS,66.44,85.0,88.0,-90.0,110.0,113.0,116.0,88.0,116.0,204.0,40,Nordic AK
+SM 2022 Landskrona,2022-06-17,male -67kg,Jesper VALRYGG,66.73,85.0,-89.0,-90.0,105.0,110.0,115.0,85.0,115.0,200.0,23,Norrköpings AK
+SM 2022 Landskrona,2022-06-17,male -73kg,Victor AHLM,72.8,112.0,-116.0,116.0,-140.0,140.0,-145.0,116.0,140.0,256.0,25,HAK Greppet
+SM 2022 Landskrona,2022-06-17,male -73kg,Emil JOHANSSON,72.4,106.0,110.0,-113.0,131.0,-135.0,-137.0,110.0,131.0,241.0,26,Become an Athlete SS
+SM 2022 Landskrona,2022-06-17,male -73kg,Kari EINARSSON,72.1,105.0,-110.0,-111.0,130.0,-135.0,136.0,105.0,136.0,241.0,21,Atletakademin TK
+SM 2022 Landskrona,2022-06-17,male -73kg,Sebastian BRAMEFJORD,71.3,-101.0,102.0,-107.0,121.0,126.0,131.0,102.0,131.0,233.0,24,Fyshuset klubb Gefle
+SM 2022 Landskrona,2022-06-17,male -73kg,Linus HAGSTRÖM,72.5,95.0,101.0,-106.0,125.0,132.0,-136.0,101.0,132.0,233.0,29,Falu AK
+SM 2022 Landskrona,2022-06-17,male -81kg,David BÖRJESSON,80.6,125.0,-133.0,135.0,160.0,171.0,-0.0,135.0,171.0,306.0,28,Mossebergs AK
+SM 2022 Landskrona,2022-06-17,male -81kg,Felix HENRIKSSON,80.1,110.0,115.0,120.0,135.0,140.0,145.0,120.0,145.0,265.0,26,Mossebergs AK
+SM 2022 Landskrona,2022-06-17,male -81kg,Gustav FRÖDEBERG,80.0,105.0,-110.0,110.0,125.0,133.0,-140.0,110.0,133.0,243.0,24,Väsby AK
+SM 2022 Landskrona,2022-06-17,male -89kg,Ivar OLSSON,88.62,125.0,130.0,133.0,-160.0,160.0,165.0,133.0,165.0,298.0,28,Mossebergs AK
+SM 2022 Landskrona,2022-06-17,male -89kg,Jan-philip PÅLSSON,88.95,130.0,137.0,-141.0,155.0,-165.0,-165.0,137.0,155.0,292.0,29,Väsby AK
+SM 2022 Landskrona,2022-06-17,male -89kg,Victor SUNDH,88.01,125.0,130.0,134.0,150.0,-158.0,-161.0,134.0,150.0,284.0,19,Spårvägens TLK
+SM 2022 Landskrona,2022-06-17,male -89kg,Alvin BROMAN,86.41,125.0,-131.0,-131.0,148.0,155.0,-158.0,125.0,155.0,280.0,19,Landskrona AK
+SM 2022 Landskrona,2022-06-17,male -89kg,Per MAGNUSSON,88.45,122.0,125.0,-128.0,143.0,-146.0,-148.0,125.0,143.0,268.0,29,C4 KS
+SM 2022 Landskrona,2022-06-17,male -89kg,Thomas LUNDSTRÖM,87.8,-122.0,-123.0,-125.0,140.0,-146.0,-151.0,0.0,140.0,0.0,26,HAK Greppet
+SM 2022 Landskrona,2022-06-17,male -96kg,Joen VIKINGSSON SJÖBLOM,95.1,145.0,148.0,151.0,-175.0,175.0,-185.0,151.0,175.0,326.0,19,C4 KS
+SM 2022 Landskrona,2022-06-17,male -96kg,Klas EKBERG,95.49,129.0,-134.0,135.0,159.0,-167.0,-167.0,135.0,159.0,294.0,26,Falu AK
+SM 2022 Landskrona,2022-06-17,male -96kg,Kristoffer GLAAD,93.32,117.0,-122.0,122.0,-150.0,150.0,158.0,122.0,158.0,280.0,31,Värnamo AK
+SM 2022 Landskrona,2022-06-17,male -96kg,Ivar STENBERG,94.54,115.0,120.0,127.0,145.0,-150.0,152.0,127.0,152.0,279.0,29,Skara AK
+SM 2022 Landskrona,2022-06-17,male -96kg,Martin HOLM,93.87,120.0,126.0,-128.0,147.0,-152.0,-154.0,126.0,147.0,273.0,33,Karlstads AK
+SM 2022 Landskrona,2022-06-17,male -96kg,Albin ERIKSSON,91.7,110.0,115.0,-118.0,140.0,150.0,153.0,115.0,153.0,268.0,25,Örebro KK
+SM 2022 Landskrona,2022-06-17,male -102kg,Stefan ÅGREN,102.0,-145.0,148.0,-156.0,178.0,-193.0,-193.0,148.0,178.0,326.0,33,Fyshuset klubb Gefle
+SM 2022 Landskrona,2022-06-17,male -102kg,Christopher VILAGI,98.0,135.0,141.0,144.0,162.0,169.0,173.0,144.0,173.0,317.0,27,Falu AK
+SM 2022 Landskrona,2022-06-17,male -102kg,Hugo OTTOSSON,100.6,140.0,-144.0,-145.0,-170.0,171.0,-179.0,140.0,171.0,311.0,20,Örebro City´s TK
+SM 2022 Landskrona,2022-06-17,male -102kg,Hugo OTTOSSON,100.6,140.0,-144.0,-145.0,-170.0,171.0,-179.0,140.0,171.0,311.0,20,Örebro City´s TK
+SM 2022 Landskrona,2022-06-17,male -102kg,Robin RIDELL,101.4,125.0,-130.0,-133.0,151.0,157.0,-161.0,125.0,157.0,282.0,27,HAK Greppet
+SM 2022 Landskrona,2022-06-17,male -102kg,Pontus LIND,98.7,112.0,118.0,-122.0,145.0,-153.0,-158.0,118.0,145.0,263.0,27,Visby AK
+SM 2022 Landskrona,2022-06-17,male -102kg,Olle HELLGREN,98.0,-115.0,115.0,-125.0,-140.0,140.0,-150.0,115.0,140.0,255.0,27,Örebro KK
+SM 2022 Landskrona,2022-06-17,male -102kg,Robin KARLSSON,100.2,-130.0,-130.0,-132.0,160.0,-165.0,-165.0,0.0,160.0,0.0,30,Atletakademin TK
+SM 2022 Landskrona,2022-06-17,male -109kg,Kristoffer NILSSON,103.1,120.0,-130.0,130.0,142.0,-155.0,-155.0,130.0,142.0,272.0,28,Fyshuset klubb Gefle
+SM 2022 Landskrona,2022-06-17,male -109kg,Ludwig ERIKSSON,106.4,90.0,98.0,103.0,125.0,135.0,-141.0,103.0,135.0,238.0,22,Karlstads AK
+SM 2022 Landskrona,2022-06-17,male +109kg,Jonathan BERGKVIST,117.5,-137.0,137.0,-143.0,166.0,-0.0,-0.0,137.0,166.0,303.0,21,Allmänna SK
+SM 2022 Landskrona,2022-06-17,male +109kg,Marcus BUNDAJEV,160.0,120.0,125.0,-131.0,-160.0,160.0,165.0,125.0,165.0,290.0,28,Trosa AIF
+SM 2022 Landskrona,2022-06-17,male +109kg,Anton ERIKSSON,125.2,125.0,130.0,133.0,-152.0,152.0,156.0,133.0,156.0,289.0,27,Karlstads AK
+SM 2022 Landskrona,2022-06-17,female -45kg,Nasrin MOSAWI,44.33,48.0,50.0,-55.0,-63.0,63.0,-76.0,50.0,63.0,113.0,32,Mossebergs AK
+SM 2022 Landskrona,2022-06-17,female -45kg,Caroline LAGERBORG,44.8,44.0,-46.0,-46.0,40.0,-0.0,-0.0,44.0,40.0,84.0,36,Spårvägens TLK
+SM 2022 Landskrona,2022-06-17,female -49  kg,Surya SUNDQVIST,47.75,-62.0,62.0,66.0,73.0,76.0,-78.0,66.0,76.0,142.0,28,Karlstads AK
+SM 2022 Landskrona,2022-06-17,female -49  kg,Anna YANG,48.76,52.0,55.0,58.0,70.0,-76.0,-78.0,58.0,70.0,128.0,26,AK Nilas
+SM 2022 Landskrona,2022-06-17,female -49  kg,Lottie BORGKVIST,48.2,-52.0,-52.0,52.0,62.0,64.0,-68.0,52.0,64.0,116.0,31,Klippans KK
+SM 2022 Landskrona,2022-06-17,female -49  kg,Jenny RUNDGREN,48.95,-40.0,40.0,-44.0,57.0,60.0,-63.0,40.0,60.0,100.0,45,Spårvägens TLK
+SM 2022 Landskrona,2022-06-17,female -55kg,Sofia ENOCSSON-RITO,54.85,67.0,69.0,-70.0,82.0,-84.0,85.0,69.0,85.0,154.0,36,Allmänna SK
+SM 2022 Landskrona,2022-06-17,female -55kg,Elina ISELSJÖ,54.73,64.0,68.0,-70.0,82.0,-87.0,-87.0,68.0,82.0,150.0,28,Allmänna SK
+SM 2022 Landskrona,2022-06-17,female -55kg,Katarina VUORENSYRJÄ EMILSSON,54.22,58.0,61.0,64.0,73.0,76.0,-78.0,64.0,76.0,140.0,28,Kalmar AK
+SM 2022 Landskrona,2022-06-17,female -55kg,Matilda GRAHN,53.19,55.0,-58.0,60.0,74.0,78.0,-81.0,60.0,78.0,138.0,22,Allmänna SK
+SM 2022 Landskrona,2022-06-17,female -59kg,Donna BERGLUND,58.22,75.0,-79.0,-80.0,95.0,98.0,-109.0,75.0,98.0,173.0,24,Allmänna SK
+SM 2022 Landskrona,2022-06-17,female -59kg,Tilde MUHRMAN,58.12,71.0,74.0,77.0,91.0,95.0,-98.0,77.0,95.0,172.0,17,Falu AK
+SM 2022 Landskrona,2022-06-17,female -59kg,Susanne JOHANSSON,58.33,71.0,76.0,79.0,85.0,88.0,-91.0,79.0,88.0,167.0,25,Jönköpings AK
+SM 2022 Landskrona,2022-06-17,female -59kg,Moa HENRIKSSON,58.36,75.0,-78.0,-78.0,88.0,-91.0,-93.0,75.0,88.0,163.0,23,Kalmar AK
+SM 2022 Landskrona,2022-06-17,female -59kg,Josefin ANDERSSON,58.38,72.0,-74.0,74.0,85.0,-88.0,-88.0,74.0,85.0,159.0,18,Falköpings AIK
+SM 2022 Landskrona,2022-06-17,female -59kg,Nerma SARKIS KRIKOR,58.09,65.0,71.0,-73.0,80.0,-85.0,86.0,71.0,86.0,157.0,26,Mossebergs AK
+SM 2022 Landskrona,2022-06-17,female -59kg,Helena NELSON,57.94,60.0,-63.0,-63.0,75.0,-78.0,78.0,60.0,78.0,138.0,30,Become an Athlete SS
+SM 2022 Landskrona,2022-06-17,female -59kg,Margareta HAMMER,58.8,-56.0,-58.0,58.0,-76.0,76.0,-80.0,58.0,76.0,134.0,34,Sörby BoIS
+SM 2022 Landskrona,2022-06-17,female -59kg,Amanda TÖRNQVIST,58.48,65.0,70.0,-77.0,-80.0,-0.0,-0.0,70.0,0.0,0.0,30,Mossebergs AK
+SM 2022 Landskrona,2022-06-17,female -64kg,Jennifer ANDERSSON,62.48,69.0,73.0,76.0,91.0,94.0,96.0,76.0,96.0,172.0,20,AK Nilas
+SM 2022 Landskrona,2022-06-17,female -64kg,Hanna STILLMAN,63.26,74.0,77.0,80.0,91.0,-94.0,-95.0,80.0,91.0,171.0,25,Visby AK
+SM 2022 Landskrona,2022-06-17,female -64kg,Marica MERKEL JOHANSSON,62.73,73.0,76.0,-78.0,-90.0,91.0,-95.0,76.0,91.0,167.0,31,Stockholms AK
+SM 2022 Landskrona,2022-06-17,female -64kg,Julia PETTERSSON,63.03,71.0,74.0,-76.0,92.0,-96.0,-97.0,74.0,92.0,166.0,23,Falu AK
+SM 2022 Landskrona,2022-06-17,female -64kg,Melissa KAHILAINEN,62.62,68.0,71.0,-74.0,90.0,-93.0,-95.0,71.0,90.0,161.0,24,Stockholms AK
+SM 2022 Landskrona,2022-06-17,female -64kg,Erika GREEN,63.43,-70.0,70.0,-73.0,-90.0,91.0,-94.0,70.0,91.0,161.0,28,Mossebergs AK
+SM 2022 Landskrona,2022-06-17,female -64kg,Filippa STRANDBERG,63.8,-72.0,72.0,75.0,85.0,-89.0,-89.0,75.0,85.0,160.0,20,Klippans KK
+SM 2022 Landskrona,2022-06-17,female -64kg,Nellie VIKSTRÖM,60.72,65.0,68.0,70.0,86.0,89.0,-93.0,70.0,89.0,159.0,15,Falu AK
+SM 2022 Landskrona,2022-06-17,female -64kg,Liv ORTIZ ANDERSON,62.25,62.0,65.0,-70.0,-83.0,83.0,-87.0,65.0,83.0,148.0,26,Växjö AK
+SM 2022 Landskrona,2022-06-17,female -64kg,Fanny HEDBERG,62.62,63.0,-66.0,-66.0,80.0,-83.0,83.0,63.0,83.0,146.0,37,Fysiken AK
+SM 2022 Landskrona,2022-06-17,female -71kg,Daniella GHERMAN,64.91,95.0,-99.0,-100.0,113.0,-119.0,-120.0,95.0,113.0,208.0,24,Sörby BoIS
+SM 2022 Landskrona,2022-06-17,female -71kg,Wilma ANTFOLK,67.58,78.0,-83.0,83.0,-100.0,-101.0,105.0,83.0,105.0,188.0,21,AK Nilas
+SM 2022 Landskrona,2022-06-17,female -71kg,Linnea LEJON,66.69,79.0,-83.0,84.0,97.0,101.0,103.0,84.0,103.0,187.0,26,Crossfit Gårda AK
+SM 2022 Landskrona,2022-06-17,female -71kg,Alva CEDERHOLM,70.06,80.0,83.0,-86.0,95.0,98.0,-103.0,83.0,98.0,181.0,22,Nordic AK
+SM 2022 Landskrona,2022-06-17,female -71kg,Anna VIGGEDAL,66.8,-75.0,75.0,-78.0,95.0,-98.0,-99.0,75.0,95.0,170.0,35,Nordic AK
+SM 2022 Landskrona,2022-06-17,female -71kg,Ida MELIN SJÖ,69.04,69.0,74.0,-78.0,85.0,91.0,-93.0,74.0,91.0,165.0,17,Jönköpings AK
+SM 2022 Landskrona,2022-06-17,female -71kg,Lotta CORNELIUSSON,70.61,67.0,71.0,73.0,85.0,88.0,91.0,73.0,91.0,164.0,31,Falkenbergs KK
+SM 2022 Landskrona,2022-06-17,female -71kg,Sigrid JARTUN,69.82,68.0,-71.0,72.0,-85.0,85.0,88.0,72.0,88.0,160.0,24,Crossfit Gårda AK
+SM 2022 Landskrona,2022-06-17,female -76kg,Ida LARSSON,75.29,78.0,81.0,-84.0,98.0,101.0,103.0,81.0,103.0,184.0,31,Allmänna SK
+SM 2022 Landskrona,2022-06-17,female -76kg,Åsa MÅRTENSSON,73.3,74.0,79.0,-82.0,97.0,101.0,-106.0,79.0,101.0,180.0,37,AK Nilas
+SM 2022 Landskrona,2022-06-17,female -76kg,Mimmi LIWENDAHL,75.43,-78.0,79.0,82.0,96.0,-100.0,-101.0,82.0,96.0,178.0,22,Stockholms AK
+SM 2022 Landskrona,2022-06-17,female -76kg,Isabelle CARLSTRÖM,75.9,-69.0,-69.0,72.0,87.0,-92.0,-95.0,72.0,87.0,159.0,27,Värnamo AK
+SM 2022 Landskrona,2022-06-17,female -76kg,Matilda HJÄLTERYD,73.61,-80.0,80.0,-85.0,-98.0,-101.0,-101.0,80.0,0.0,0.0,29,Fysiken AK
+SM 2022 Landskrona,2022-06-17,female -81kg,Lisa ANDERSSON,77.55,81.0,84.0,-86.0,100.0,106.0,-111.0,84.0,106.0,190.0,24,AK Nilas
+SM 2022 Landskrona,2022-06-17,female -81kg,Elin SANDGREN,79.8,80.0,82.0,85.0,-100.0,101.0,-105.0,85.0,101.0,186.0,30,Sundbybergs TK
+SM 2022 Landskrona,2022-06-17,female -81kg,Ida RÖNN,78.89,-90.0,-95.0,-100.0,110.0,120.0,-130.0,0.0,120.0,0.0,25,Fyshuset klubb Gefle
+SM 2022 Landskrona,2022-06-17,female -87kg,Paula JUNHOV RINDBERG,84.68,87.0,91.0,94.0,105.0,110.0,-115.0,94.0,110.0,204.0,34,Stockholms AK
+SM 2022 Landskrona,2022-06-17,female -87kg,Fanny GUSTAD PETTERSSON,82.11,71.0,74.0,-77.0,90.0,93.0,96.0,74.0,96.0,170.0,27,Crossfit Gårda AK
+SM 2022 Landskrona,2022-06-17,female -87kg,Josefin ERIKSSON,82.73,-74.0,75.0,78.0,-91.0,91.0,-95.0,78.0,91.0,169.0,24,Fyshuset klubb Gefle
+SM 2022 Landskrona,2022-06-17,female -87kg,Josefine HASSESSON,82.73,70.0,-73.0,-74.0,88.0,-92.0,-92.0,70.0,88.0,158.0,32,Ronneby AK

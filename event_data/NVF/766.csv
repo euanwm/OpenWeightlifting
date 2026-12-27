@@ -1,4 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Oslo AK Seriestevne,2024-09-18,male - Veteran Menn over 40,Andreas Nordmo Skauen,96,75,80,-83,90,95,100,80,100,180
-Oslo AK Seriestevne,2024-09-18,male - Veteran Menn over 55,Lars-Thomas Grønlien,96,70,-75,-80,90,-95,0,70,90,160
-Oslo AK Seriestevne,2024-09-18,male - Veteran Menn over 65,Pål Andersen,102,45,50,-55,55,60,-65,50,60,110
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Oslo AK Seriestevne,2024-09-18,male - Veteran Menn over 40 96kg,Andreas Nordmo Skauen,0,75,80,-83,90,95,100,80,100,180,0,Oslo AK,Veteran Menn over 40,"Økern, Oslo"
+Oslo AK Seriestevne,2024-09-18,male - Veteran Menn over 55 96kg,Lars-Thomas Grønlien,0,70,-75,-80,90,-95,0,70,90,160,0,Oslo AK,Veteran Menn over 55,"Økern, Oslo"
+Oslo AK Seriestevne,2024-09-18,male - Veteran Menn over 65 102kg,Pål Andersen,0,45,50,-55,55,60,-65,50,60,110,0,Oslo AK,Veteran Menn over 65,"Økern, Oslo"
+Oslo AK Seriestevne,2024-09-18,female - Senior Kvinner 71kg,Frida Baade,0,64,67,-69,0,0,0,67,0.0,0.0,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2024-09-18,female - Senior Kvinner 64kg,Ragnhild Haug Lillegård,0,66,69,71,86,90,93,71,93,164,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2024-09-18,female - Senior Kvinner 64kg,Serine Pedersen,0,60,-63,64,78,80,83,64,83,147,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2024-09-18,female - Senior Kvinner 81kg,Victoria Wille Waage,0,60,63,68,80,84,87,68,87,155,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2024-09-18,female - Senior Kvinner 59kg,Andrine Teigland,0,58,60,62,69,-72,-72,62,69,131,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2024-09-18,female - Senior Kvinner 76kg,Lisbet Mølmann Lervik,0,60,65,69,75,80,83,69,83,152,0,Oslo AK,Senior Kvinner,"Økern, Oslo"

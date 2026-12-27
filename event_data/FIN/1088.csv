@@ -1,0 +1,9 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters MM-kilpailut,2018-08-25,female 69,Savolainen Sanna,67.9,70.0,0,0,88.0,0,0,70.0,88.0,158.0,38,OP,MM
+Masters MM-kilpailut,2018-08-25,female 69,Jääskeläinen Anni,68.58,0.0,0,0,0.0,0,0,0.0,0.0,0.0,39,Bodonos,MM
+Masters MM-kilpailut,2018-08-25,female 75,Hirttiö Tiina,72.39,65.0,0,0,80.0,0,0,65.0,80.0,145.0,35,PuKa,MM
+Masters MM-kilpailut,2018-08-25,female 75,Myllykangas Heli,73.08,63.0,0,0,73.0,0,0,63.0,73.0,136.0,37,PorPa,MM
+Masters MM-kilpailut,2018-08-25,female 90,Rantakare Heidi,86.57,65.0,0,0,100.0,0,0,65.0,100.0,165.0,37,KBC,MM
+Masters MM-kilpailut,2018-08-25,male 89,Kotilainen Tero,84.63,101.0,0,0,130.0,0,0,101.0,130.0,231.0,36,Bodonos,MM
+Masters MM-kilpailut,2018-08-25,male 94,Khajeheian Mohammad B.,89.0,98.0,0,0,132.0,0,0,98.0,132.0,230.0,37,RCFT,MM
+Masters MM-kilpailut,2018-08-25,male 105,Savolainen Risto,97.48,100.0,0,0,0.0,0,0,100.0,0.0,0.0,36,SaWo,MM

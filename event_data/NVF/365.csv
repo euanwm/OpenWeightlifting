@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2023-08-30,female - Veteran Kvinner over 45,Larisa Izumrudova,76,42,44,46,55,57,59,46,59,105
-Vigrestad IK Seriestevne,2023-08-30,male - Ungdom Menn,Anton Bruntland Gustavson,96,80,-85,85,98,-101,-101,85,98,183
-Vigrestad IK Seriestevne,2023-08-30,male - Ungdom Menn,Kristian Ege,73,57,60,-62,65,-68,-68,60,65,125
-Vigrestad IK Seriestevne,2023-08-30,male - Ungdom Menn,Sondre K. Friestad,89,58,62,65,77,-82,82,65,82,147
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2023-08-30,female - Veteran Kvinner over 45 76kg,Larisa Izumrudova,0,42,44,46,55,57,59,46,59,105,0,Vigrestad IK,Veteran Kvinner over 45,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-08-30,male - Ungdom Menn 96kg,Anton Bruntland Gustavson,0,80,-85,85,98,-101,-101,85,98,183,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-08-30,male - Ungdom Menn 73kg,Kristian Ege,0,57,60,-62,65,-68,-68,60,65,125,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2023-08-30,male - Ungdom Menn 89kg,Sondre K. Friestad,0,58,62,65,77,-82,82,65,82,147,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

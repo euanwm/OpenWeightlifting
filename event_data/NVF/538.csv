@@ -1,15 +1,73 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 55,Alexander Bahmanyar,102,-87,87,90,120,125,-128,90,125,215
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 40,Andreas Nordmo Skauen,96,70,74,77,90,94,98,77,98,175
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 60,Atle Rønning Kauppinen,73,82,85,0,100,0,0,85,100,185
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 60,Bjørnar Olsen,81,90,93,95,107,115,-117,95,115,210
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 65,Geir Hestmann,102,78,82,-84,85,-96,-96,82,85,167
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 70,Johan Thonerud,96,60,-62,62,70,75,77,62,77,139
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 55,Lars-Thomas Grønlien,96,-80,-80,-80,0,0,0,0.0,0.0,0.0
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 35,Mauricio Kjeldner,73,85,90,95,110,115,121,95,121,216
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 80,Ole Kolbjørn Bjerkholt,96,46,48,50,61,63,-65,50,63,113
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 45,Robert Grønland,81,77,80,-83,100,-106,-111,80,100,180
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 50,Roy Arne Bysveen,67,40,43,45,55,60,-62,45,60,105
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 60,Terje Gulvik,89,70,75,-78,92,97,-100,75,97,172
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 55,Tom Danielsen,81,70,-73,73,85,91,-93,73,91,164
-Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 35,Tor Kristoffer Klethagen,999,120,125,-130,-145,145,155,125,155,280
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 45 81kg,Robert Grønland,0,77,80,-83,100,-106,-111,80,100,180,0,Elverum AK,Veteran Menn over 45,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 40 96kg,Andreas Nordmo Skauen,0,70,74,77,90,94,98,77,98,175,0,Oslo AK,Veteran Menn over 40,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 55 96kg,Lars-Thomas Grønlien,0,-80,-80,-80,0,0,0,0.0,0.0,0.0,0,Oslo AK,Veteran Menn over 55,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 70 96kg,Johan Thonerud,0,60,-62,62,70,75,77,62,77,139,0,Spydeberg Atletene,Veteran Menn over 70,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 60 81kg,Bjørnar Olsen,0,90,93,95,107,115,-117,95,115,210,0,Grenland AK,Veteran Menn over 60,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 60 89kg,Terje Gulvik,0,70,75,-78,92,97,-100,75,97,172,0,Larvik AK,Veteran Menn over 60,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 55 81kg,Tom Danielsen,0,70,-73,73,85,91,-93,73,91,164,0,Larvik AK,Veteran Menn over 55,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 35 73kg,Mauricio Kjeldner,0,85,90,95,110,115,121,95,121,216,0,Christiania AK,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,40,43,45,55,60,-62,45,60,105,0,T&IL National,Veteran Menn over 50,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 65 102kg,Geir Hestmann,0,78,82,-84,85,-96,-96,82,85,167,0,Oslo AK,Veteran Menn over 65,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 35 +109kg,Tor Kristoffer Klethagen,0,120,125,-130,-145,145,155,125,155,280,0,Mjøsa FFAK,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 80 96kg,Ole Kolbjørn Bjerkholt,0,46,48,50,61,63,-65,50,63,113,0,Larvik AK,Veteran Menn over 80,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 55 102kg,Alexander Bahmanyar,0,-87,87,90,120,125,-128,90,125,215,0,Spydeberg Atletene,Veteran Menn over 55,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Veteran Menn over 60 73kg,Atle Rønning Kauppinen,0,82,85,0,100,0,0,85,100,185,0,Grenland AK,Veteran Menn over 60,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 35 55kg,Kine Krøs,0,54,57,-61,73,-76,-79,57,73,130,0,Spydeberg Atletene,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 45 71kg,Hege E. Grønland,0,32,34,36,45,48,51,36,51,87,0,Elverum AK,Veteran Kvinner over 45,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 35 59kg,Mia S. Mobæk,0,32,34,36,47,50,-53,36,50,86,0,Elverum AK,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 35 87kg,Rebecca Tiffin,0,50,52,54,63,66,69,54,69,123,0,Oslo AK,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 40 71kg,Aurora Foss,0,38,40,42,-52,-52,52,42,52,94,0,Oslo AK,Veteran Kvinner over 40,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 35 55kg,Vibeke Carlsen,0,51,54,-56,60,63,65,54,65,119,0,Tønsberg-Kam.,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 40 64kg,Camilla Pedersen,0,-48,48,51,62,65,-68,51,65,116,0,Christiania AK,Veteran Kvinner over 40,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 35 64kg,Karoline Merli,0,-62,-64,-64,0,0,0,0.0,0.0,0.0,0,Oslo AK,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Veteran Kvinner over 35 59kg,Nicole Aßmann,0,40,0,0,55,58,61,40,61,101,0,Oslo AK,Veteran Kvinner over 35,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Senior Menn 81kg,Fredrik Kvist Gyllensten,0,95,-100,101,110,115,120,101,120,221,0,Christiania AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Senior Menn 81kg,Jonas Grønstad,0,-105,105,-109,125,-130,-134,105,125,230,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Junior Menn 89kg,Ulrik Lie-Haugen,0,90,-95,-98,112,117,122,90,122,212,0,Larvik AK,Junior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Junior Menn 96kg,William A. Christiansen,0,105,109,-112,135,139,145,109,145,254,0,Larvik AK,Junior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Senior Menn 73kg,Simen Nerkvern,0,77,-82,-82,-100,100,-108,77,100,177,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Senior Menn 81kg,Håkon E. Bekkevold,0,-115,115,121,145,150,155,121,155,276,0,Elverum AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 61kg,Jørgen Bysveen,0,50,55,57,70,-74,-75,57,70,127,0,T&IL National,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 89kg,Oliver Mitseim-Haugan,0,80,84,87,108,112,-115,87,112,199,0,Tønsberg-Kam.,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 67kg,Noah Mathias R. Svanholm,0,63,65,67,78,82,86,67,86,153,0,Gjøvik AK,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Junior Menn 61kg,Emil Viktor Sveum,0,73,80,-83,90,100,103,80,103,183,0,Gjøvik AK,Junior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Senior Menn 81kg,Nikolaj Bache Ruud,0,-80,-80,80,95,100,105,80,105,185,0,Grenland AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 55kg,Jacob T. Sverdrup,0,35,38,41,43,46,48,41,48,89,0,Larvik AK,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 55kg,Cornelis Belsby,0,22,24,26,31,34,37,26,37,63,0,T&IL National,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,male - Ungdom Menn 61kg,Marius Karagiannis,0,45,48,50,54,58,61,50,61,111,0,T&IL National,Ungdom Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Senior Kvinner 59kg,Ragnhild Haug Lillegård,0,70,-73,74,-90,90,92,74,92,166,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Senior Kvinner 64kg,Celine Mariell Båtnes,0,65,69,-72,90,95,-99,69,95,164,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,75,78,-80,103,-106,106,78,106,184,0,Larvik AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Senior Kvinner 64kg,Sara Broe Østvold,0,-64,64,-68,-79,79,-82,64,79,143,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Junior Kvinner 76kg,Linn Christina Larssen,0,67,-70,72,85,90,-94,72,90,162,0,Larvik AK,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 81kg,Mille Østli Dekke,0,40,43,45,53,-56,57,45,57,102,0,Spydeberg Atletene,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Junior Kvinner +87kg,Maria-Isabel Velasquez Lie,0,60,64,-66,-75,75,-80,64,75,139,0,Spydeberg Atletene,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 64kg,Elnaz Tajik,0,33,36,38,43,46,48,38,48,86,0,Tønsberg-Kam.,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Senior Kvinner 59kg,Serine Pedersen,0,57,59,62,75,78,-81,62,78,140,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Junior Kvinner 64kg,Hannah-Emilie D. Iversen,0,37,40,43,52,56,60,43,60,103,0,Gjøvik AK,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Senior Kvinner 64kg,Evelina Galaibo,0,56,59,-62,-73,73,-75,59,73,132,0,Christiania AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Senior Kvinner 64kg,Andrine Teigland,0,58,60,62,68,71,-73,62,71,133,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Ungdom Kvinner 59kg,Julie Rahbeck Eriksen,0,37,39,41,41,44,47,41,47,88,0,Larvik AK,Ungdom Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-20,female - Junior Kvinner 59kg,Hanna Maroofi,0,63,66,69,76,79,82,69,82,151,0,Christiania AK,Junior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner +87kg,Maren Matsson,0,70,73,-75,-89,90,92,73,92,165,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 87kg,Eva Kristin Erikson,0,65,68,70,85,-90,-90,70,85,155,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 71kg,Julie Kristine Brotangen,0,56,60,63,80,84,87,63,87,150,0,Lørenskog AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 81kg,Louisa Hjelmås,0,70,-75,-75,80,85,-89,70,85,155,0,Gjøvik AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner +87kg,Linnea Johanssen,0,35,-38,-40,51,54,-57,35,54,89,0,Spydeberg Atletene,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 71kg,Asta Rønning Fjærli,0,61,63,-65,77,80,-83,63,80,143,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 76kg,Mia Mundal,0,77,-79,81,103,107,-109,81,107,188,0,Tønsberg-Kam.,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 81kg,Tuva Stephens Fjell,0,54,-57,-59,74,78,-80,54,78,132,0,Christiania AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 87kg,Heidi Johansen,0,-63,63,-66,82,-85,86,63,86,149,0,Tønsberg-Kam.,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 71kg,Ina-Kristin Aasvang,0,-62,62,66,82,86,-89,66,86,152,0,Christiania AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 81kg,Victoria Wille Waage,0,65,68,70,85,88,-91,70,88,158,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 81kg,Ada Warderud,0,53,-55,57,64,-68,68,57,68,125,0,Christiania AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,female - Senior Kvinner 76kg,Lisbet Mølmann Lervik,0,65,68,-70,78,83,86,68,86,154,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,male - Senior Menn +109kg,Jørgen Kjellevand,0,-130,130,135,160,167,-173,135,167,302,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,male - Senior Menn 109kg,Tom-Erik Lysenstøen,0,80,85,-90,100,105,110,85,110,195,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,male - Senior Menn 102kg,Dennis Åkre Danielsen,0,95,100,-102,140,145,-150,100,145,245,0,Grenland AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,male - Senior Menn 109kg,Ole Christiansen,0,105,110,115,135,140,145,115,145,260,0,Grenland AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,male - Senior Menn 102kg,Øystein Bekkavik Pettersen,0,90,96,101,122,127,133,101,133,234,0,Christiania AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,male - Senior Menn 102kg,Victor Boquetale Gomez,0,110,120,-126,-140,140,145,120,145,265,0,Grenland AK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,male - Senior Menn +109kg,Marius Ryan Halvorsen,0,90,-95,-96,110,120,-125,90,120,210,0,Mjøsa FFAK,Senior Menn,Spydeberghallen
+Spydeberg Atletene Landsdelsmesterskap,2024-01-21,male - Senior Menn 89kg,Gard Bahmanyar,0,85,-90,-90,105,110,115,85,115,200,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

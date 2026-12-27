@@ -1,0 +1,52 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg Cup,2008-09-27,male -56kg,Jimmie Petersen,49.9,-52.0,52.0,55.0,64.0,-68.0,68.0,55.0,68.0,123.0,12,AK Viking
+Aalborg Cup,2008-09-27,male -56kg,Jakob Gram Hohwy,53.7,37.0,41.0,-44.0,50.0,54.0,-56.0,41.0,54.0,95.0,13,AK Jyden
+Aalborg Cup,2008-09-27,male -56kg,Albert Petersen,39.4,27.0,30.0,33.0,34.0,38.0,40.0,33.0,40.0,73.0,11,IK 99
+Aalborg Cup,2008-09-27,male -56kg,Hjalte Petersen,32.8,25.0,27.0,-29.0,32.0,34.0,36.0,27.0,36.0,63.0,11,AK Viking
+Aalborg Cup,2008-09-27,male -56kg,Anton Bugge Larsen,42.8,24.0,-27.0,-27.0,32.0,34.0,-36.0,24.0,34.0,58.0,11,AK Viking
+Aalborg Cup,2008-09-27,male -62kg,Kris Suckow-Breum,58.6,56.0,60.0,63.0,72.0,76.0,80.0,63.0,80.0,143.0,13,AK Atlas
+Aalborg Cup,2008-09-27,male -62kg,Kasper Hansen,60.2,54.0,57.0,58.0,-64.0,-66.0,66.0,58.0,66.0,124.0,13,AK Viking
+Aalborg Cup,2008-09-27,male -69kg,Pietro Annuzzi,64.0,66.0,70.0,73.0,80.0,84.0,87.0,73.0,87.0,160.0,14,IK 99
+Aalborg Cup,2008-09-27,male -69kg,Kasper Mikkelsen,65.2,53.0,55.0,-57.0,68.0,73.0,-80.0,55.0,73.0,128.0,14,AK Atlas
+Aalborg Cup,2008-09-27,male -69kg,Christian Lind,65.6,42.0,-46.0,46.0,70.0,75.0,80.0,46.0,80.0,126.0,28,Sportshøjskolen
+Aalborg Cup,2008-09-27,male -77kg,Tim Kring,74.0,108.0,113.0,116.0,-137.0,137.0,-140.0,116.0,137.0,253.0,18,IK 99
+Aalborg Cup,2008-09-27,male -77kg,Mads Thøgersø,76.3,58.0,61.0,63.0,85.0,90.0,95.0,63.0,95.0,158.0,24,AK Atlas
+Aalborg Cup,2008-09-27,male -77kg,Stefan Lykke,70.9,61.0,-65.0,65.0,82.0,87.0,90.0,65.0,90.0,155.0,18,Bagsværd VK
+Aalborg Cup,2008-09-27,male -77kg,Oskar Petersen,69.9,60.0,64.0,-68.0,79.0,84.0,88.0,64.0,88.0,152.0,14,IK 99
+Aalborg Cup,2008-09-27,male -85kg,Joen Funder,77.7,97.0,102.0,105.0,125.0,130.0,-132.0,105.0,130.0,235.0,20,Ålholm IF
+Aalborg Cup,2008-09-27,male -85kg,Kim Therkelsen,78.6,87.0,92.0,95.0,110.0,115.0,120.0,95.0,120.0,215.0,28,AK Jyden
+Aalborg Cup,2008-09-27,male -85kg,Stefan Holst,77.4,88.0,93.0,-96.0,-105.0,105.0,-110.0,93.0,105.0,198.0,26,Jönköping AK
+Aalborg Cup,2008-09-27,male -85kg,Frode Ueland,79.0,82.0,87.0,-90.0,102.0,107.0,-111.0,87.0,107.0,194.0,32,Vigrestad IK
+Aalborg Cup,2008-09-27,male -85kg,Rene Therkelsen,77.8,-80.0,80.0,85.0,95.0,100.0,-103.0,85.0,100.0,185.0,20,AK Jyden
+Aalborg Cup,2008-09-27,male -85kg,Lasse M. Schaldemose,79.4,56.0,60.0,62.0,70.0,75.0,78.0,62.0,78.0,140.0,15,Bagsværd VK
+Aalborg Cup,2008-09-27,male -85kg,Sturle Myrmel,78.6,45.0,50.0,55.0,56.0,60.0,65.0,55.0,65.0,120.0,21,AK Bjørgvin
+Aalborg Cup,2008-09-27,male -85kg,Jasper Westhof,80.3,-45.0,45.0,47.0,56.0,60.0,65.0,47.0,65.0,112.0,22,AK Bjørgvin
+Aalborg Cup,2008-09-27,male -85kg,Niels Jacobsen,83.7,-98.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,48,AK Jyden
+Aalborg Cup,2008-09-27,male -94           kg,Maciej Makinia,88.8,135.0,-140.0,140.0,170.0,175.0,-178.0,140.0,175.0,315.0,32,AK Atlas
+Aalborg Cup,2008-09-27,male -94           kg,Alex Engell Thomsen,86.7,100.0,110.0,117.0,145.0,150.0,155.0,117.0,155.0,272.0,25,AK Atlas
+Aalborg Cup,2008-09-27,male -94           kg,Lasse Møller,89.6,111.0,116.0,118.0,140.0,-145.0,150.0,118.0,150.0,268.0,26,Ålholm IF
+Aalborg Cup,2008-09-27,male -94           kg,Jesper Bojsen,92.0,105.0,-110.0,112.0,136.0,142.0,146.0,112.0,146.0,258.0,24,VK 49
+Aalborg Cup,2008-09-27,male -94           kg,Simon Dinesen,85.9,95.0,102.0,105.0,125.0,132.0,137.0,105.0,137.0,242.0,24,HG Vægtløftning/Styrkeløft
+Aalborg Cup,2008-09-27,male -94           kg,Hans Bagge,93.6,90.0,-95.0,-100.0,120.0,-126.0,126.0,90.0,126.0,216.0,14,Ålholm IF
+Aalborg Cup,2008-09-27,male -94           kg,Allan Flittner,90.9,90.0,95.0,-100.0,115.0,120.0,-125.0,95.0,120.0,215.0,32,AK Atlas
+Aalborg Cup,2008-09-27,male -105          kg,Vladimir Tatarnikov,95.5,120.0,-130.0,135.0,155.0,165.0,-173.0,135.0,165.0,300.0,29,VK 49
+Aalborg Cup,2008-09-27,male -105          kg,Børge Aadland,104.1,120.0,124.0,-127.0,172.0,-177.0,-177.0,124.0,172.0,296.0,32,AK Bjørgvin
+Aalborg Cup,2008-09-27,male -105          kg,Lars Bojsen,100.0,120.0,128.0,134.0,143.0,150.0,155.0,134.0,155.0,289.0,20,VK 49
+Aalborg Cup,2008-09-27,male -105          kg,Kim Lynge Pedersen,104.9,90.0,-105.0,-110.0,130.0,140.0,150.0,90.0,150.0,240.0,43,Sportshøjskolen
+Aalborg Cup,2008-09-27,male -105          kg,Michael Knudsen,100.0,100.0,105.0,110.0,120.0,125.0,-0.0,110.0,125.0,235.0,41,IK 99
+Aalborg Cup,2008-09-27,male -105          kg,Mathias Kristiansen,99.5,90.0,95.0,100.0,120.0,130.0,-135.0,100.0,130.0,230.0,23,Sportshøjskolen
+Aalborg Cup,2008-09-27,male -105          kg,Espen Rørstadbotten,94.6,97.0,102.0,-107.0,127.0,-135.0,-141.0,102.0,127.0,229.0,21,Tambarskjelvar IL
+Aalborg Cup,2008-09-27,male -105          kg,Rene Petersen,96.7,90.0,100.0,106.0,107.0,-0.0,-0.0,106.0,107.0,213.0,42,Ålholm IF
+Aalborg Cup,2008-09-27,male -105          kg,Nicki Buchholtz,95.9,70.0,77.0,82.0,92.0,100.0,105.0,82.0,105.0,187.0,17,VK 49
+Aalborg Cup,2008-09-27,male +105kg,Ove Hordnes,109.2,112.0,117.0,-120.0,147.0,152.0,156.0,117.0,156.0,273.0,19,AK Bjørgvin
+Aalborg Cup,2008-09-27,male +105kg,Jon Petter Ueland,106.3,105.0,-110.0,110.0,135.0,140.0,-145.0,110.0,140.0,250.0,19,Vigrestad IK
+Aalborg Cup,2008-09-27,male +105kg,Paw Møller,106.7,105.0,-110.0,112.0,125.0,130.0,-133.0,112.0,130.0,242.0,18,Bagsværd VK
+Aalborg Cup,2008-09-27,male +105kg,Leif Söderlind,107.1,90.0,94.0,-96.0,108.0,-113.0,-0.0,94.0,108.0,202.0,47,Jönköping AK
+Aalborg Cup,2008-09-27,male +105kg,Klaus Bak,110.1,70.0,75.0,-0.0,100.0,120.0,-123.0,75.0,120.0,195.0,29,Sportshøjskolen
+Aalborg Cup,2008-09-27,female -58           kg,Christina Trier Ejstrup,56.2,63.0,66.0,-68.0,75.0,78.0,80.0,66.0,80.0,146.0,23,IK 99
+Aalborg Cup,2008-09-27,female -58           kg,Anna Czerminska,53.4,55.0,58.0,-60.0,70.0,75.0,77.0,58.0,77.0,135.0,32,AK Atlas
+Aalborg Cup,2008-09-27,female -58           kg,Lea Hofby,56.8,48.0,51.0,54.0,58.0,61.0,64.0,54.0,64.0,118.0,19,IK 99
+Aalborg Cup,2008-09-27,female -58           kg,Laura Hammelstrup,57.4,43.0,47.0,-50.0,53.0,-58.0,-58.0,47.0,53.0,100.0,18,AK Atlas
+Aalborg Cup,2008-09-27,female -63           kg,Matilda Samuelsson,63.0,65.0,70.0,-72.0,75.0,80.0,85.0,70.0,85.0,155.0,19,Jönköping AK
+Aalborg Cup,2008-09-27,female -63           kg,Sarah Hammelstrup,59.5,27.0,30.0,-33.0,33.0,38.0,-40.0,30.0,38.0,68.0,18,AK Atlas
+Aalborg Cup,2008-09-27,female -75           kg,Anne Pedersen,71.9,33.0,37.0,-40.0,52.0,56.0,60.0,37.0,60.0,97.0,20,Sportshøjskolen

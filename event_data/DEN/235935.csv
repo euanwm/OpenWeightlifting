@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Ålholm Cup 2015,2015-09-12,male -35kg,Noah Mortensen,32.0,11.0,12.0,13.0,15.0,17.0,18.0,13.0,18.0,31.0,9,AK Viking
+Ålholm Cup 2015,2015-09-12,male -35kg,Nakha Phromsuri Larsen,19.0,10.0,11.0,-12.0,11.0,-12.0,13.0,11.0,13.0,24.0,7,AK Viking
+Ålholm Cup 2015,2015-09-12,male -40kg,Mangkon Phromsuri Larsen,38.7,19.0,21.0,-23.0,21.0,23.0,-25.0,21.0,23.0,44.0,10,AK Viking
+Ålholm Cup 2015,2015-09-12,male -40kg,Christian Petersen,39.2,13.0,15.0,-16.0,16.0,-18.0,18.0,15.0,18.0,33.0,9,AK Viking
+Ålholm Cup 2015,2015-09-12,male -40kg,Alex Hertler,39.8,10.0,12.0,14.0,12.0,14.0,16.0,14.0,16.0,30.0,10,Landskrona Atletklubb
+Ålholm Cup 2015,2015-09-12,male -45kg,Paul Kroll,44.0,17.0,19.0,20.0,20.0,23.0,-25.0,20.0,23.0,43.0,12,Herrnburger Athletenverein 77
+Ålholm Cup 2015,2015-09-12,male -45kg,Noah Nicolai Espersen,40.5,10.0,13.0,16.0,-15.0,15.0,-18.0,16.0,15.0,31.0,13,AK Gotha
+Ålholm Cup 2015,2015-09-12,male -50kg,Eric Svensson,49.0,27.0,30.0,33.0,36.0,40.0,-44.0,33.0,40.0,73.0,11,Trelleborgs ABK
+Ålholm Cup 2015,2015-09-12,male -50kg,Benjamin Oved,49.8,23.0,26.0,-29.0,28.0,31.0,34.0,26.0,34.0,60.0,12,Bagsværd VK
+Ålholm Cup 2015,2015-09-12,male -50kg,Maximilian Mette,50.0,20.0,23.0,25.0,27.0,31.0,33.0,25.0,33.0,58.0,11,Herrnburger Athletenverein 77
+Ålholm Cup 2015,2015-09-12,male -56           kg,Hamza Hassan,52.3,37.0,40.0,42.0,50.0,53.0,-56.0,42.0,53.0,95.0,14,AK Viking
+Ålholm Cup 2015,2015-09-12,male -56           kg,Ludvig Edelman,54.9,33.0,35.0,-38.0,-45.0,45.0,-48.0,35.0,45.0,80.0,12,Forum
+Ålholm Cup 2015,2015-09-12,male -56           kg,Alvin Broman,53.5,31.0,-33.0,-33.0,34.0,36.0,39.0,31.0,39.0,70.0,12,Landskrona Atletklubb
+Ålholm Cup 2015,2015-09-12,male -62           kg,Dion Wibling,61.6,57.0,60.0,64.0,75.0,80.0,85.0,64.0,85.0,149.0,17,AK Viking
+Ålholm Cup 2015,2015-09-12,male -69           kg,Marcus Paulson,62.7,50.0,53.0,-55.0,63.0,66.0,-69.0,53.0,66.0,119.0,15,Trelleborgs ABK
+Ålholm Cup 2015,2015-09-12,male -69           kg,Sebastian Schmidt,66.5,31.0,34.0,35.0,34.0,-36.0,36.0,35.0,36.0,71.0,13,AK Viking
+Ålholm Cup 2015,2015-09-12,male -77           kg,Omed Alam,69.5,91.0,95.0,100.0,105.0,110.0,116.0,100.0,116.0,216.0,16,Ålholm IF
+Ålholm Cup 2015,2015-09-12,male -77           kg,Kevin Nielsen,77.0,-90.0,90.0,94.0,110.0,-115.0,-115.0,94.0,110.0,204.0,16,AK Jyden
+Ålholm Cup 2015,2015-09-12,male -77           kg,Phillipp-Tom Wende,74.3,72.0,75.0,77.0,98.0,103.0,105.0,77.0,105.0,182.0,17,Herrnburger Athletenverein 77
+Ålholm Cup 2015,2015-09-12,male -77           kg,Magnus Wedfald,75.9,77.0,81.0,-83.0,98.0,-101.0,-101.0,81.0,98.0,179.0,16,AK Jyden
+Ålholm Cup 2015,2015-09-12,male -77           kg,Magnus Pedersen,77.0,60.0,64.0,-68.0,-75.0,78.0,-81.0,64.0,78.0,142.0,15,AK Jyden
+Ålholm Cup 2015,2015-09-12,male -77           kg,Anders Warberg Johansen,73.0,51.0,54.0,57.0,63.0,67.0,70.0,57.0,70.0,127.0,14,AK Viking
+Ålholm Cup 2015,2015-09-12,male -77           kg,Sandy Lehnert,76.4,52.0,-55.0,55.0,-70.0,-0.0,-0.0,55.0,0.0,0.0,16,Herrnburger Athletenverein 77
+Ålholm Cup 2015,2015-09-12,male -85           kg,Mads Hørsholt,80.3,-70.0,75.0,80.0,87.0,95.0,-100.0,80.0,95.0,175.0,18,Ålholm IF
+Ålholm Cup 2015,2015-09-12,male -85           kg,Natthawut Buasai Mikkelsen,83.4,-73.0,73.0,77.0,90.0,95.0,-100.0,77.0,95.0,172.0,15,Bagsværd VK
+Ålholm Cup 2015,2015-09-12,male -85           kg,Leo Albin,77.6,62.0,65.0,68.0,73.0,77.0,-80.0,68.0,77.0,145.0,15,Landskrona Atletklubb
+Ålholm Cup 2015,2015-09-12,male -85           kg,Emil Kringel,81.8,55.0,-60.0,-60.0,75.0,-79.0,-79.0,55.0,75.0,130.0,14,AK Jyden
+Ålholm Cup 2015,2015-09-12,male -105kg,Karl Bajorat,97.0,75.0,80.0,-85.0,100.0,-105.0,-0.0,80.0,100.0,180.0,16,Herrnburger Athletenverein 77
+Ålholm Cup 2015,2015-09-12,female -35kg,Hanna Brodin,34.0,-22.0,22.0,24.0,28.0,30.0,31.0,24.0,31.0,55.0,11,Landskrona Atletklubb
+Ålholm Cup 2015,2015-09-12,female -40kg,Hanna Paulsson,39.7,16.0,17.0,18.0,22.0,24.0,-26.0,18.0,24.0,42.0,12,Trelleborgs ABK
+Ålholm Cup 2015,2015-09-12,female -44kg,Siff Wibling,43.0,35.0,38.0,41.0,43.0,45.0,47.0,41.0,47.0,88.0,12,AK Viking
+Ålholm Cup 2015,2015-09-12,female -44kg,Samia Danris,41.7,27.0,-29.0,29.0,-36.0,36.0,-39.0,29.0,36.0,65.0,13,AK Viking
+Ålholm Cup 2015,2015-09-12,female -44kg,Madeleine Örtegren,42.0,18.0,19.0,-20.0,19.0,20.0,21.0,19.0,21.0,40.0,11,Landskrona Atletklubb
+Ålholm Cup 2015,2015-09-12,female -48           kg,Jasmin Agertoft,45.9,17.0,19.0,21.0,30.0,32.0,-34.0,21.0,32.0,53.0,13,Napoleon Complex Barbell Club
+Ålholm Cup 2015,2015-09-12,female -58kg,Freja Obel Rosendahl,56.7,55.0,58.0,-60.0,63.0,66.0,68.0,58.0,68.0,126.0,15,AK Viking
+Ålholm Cup 2015,2015-09-12,female -69kg,Jessie Sarah Larsen,66.7,57.0,-61.0,61.0,75.0,80.0,83.0,61.0,83.0,144.0,16,Ålholm IF

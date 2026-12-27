@@ -17,6 +17,10 @@ func (e Lift) WithinWeightClass(gender string, catData WeightClass) bool {
 	if catData.Gender == enum.ALLCATS {
 		return true
 	}
+	// unknown bodyweight (0) only belongs on the all-weights boards, not the lightest class
+	if e.Bodyweight.IsZero() && !catData.Upper.Equal(NewFixedFloat(enum.MaximumBodyweight)) {
+		return false
+	}
 	if catData.Gender == gender && catData.Upper.GreaterThanOrEqual(e.Bodyweight) && catData.Lower.LessThanOrEqual(e.Bodyweight) {
 		return true
 	}

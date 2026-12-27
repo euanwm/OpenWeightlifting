@@ -1,0 +1,21 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+MM Nationalliga Finale,2020-10-31,male -81,Ritzer Armin,79.4,115.0,0,0,150.0,0,0,115.0,150.0,265.0,22,KSC Bad Häring,T,yes
+MM Nationalliga Finale,2020-10-31,male -81,Descher Hubert,80.3,95.0,0,0,122.0,0,0,95.0,122.0,217.0,27,AK Innsbruck,T,yes
+MM Nationalliga Finale,2020-10-31,female -76,Steiner Victoria,73.7,85.0,0,0,108.0,0,0,85.0,108.0,193.0,17,KSV Rum,T,yes
+MM Nationalliga Finale,2020-10-31,female -71,Lamparter Anna,64.2,65.0,0,0,81.0,0,0,65.0,81.0,146.0,16,KSV Rum,T,yes
+MM Nationalliga Finale,2020-10-31,female -64,Fürle Britta,60.1,56.0,0,0,76.0,0,0,56.0,76.0,132.0,30,KSV Rum,T,yes
+MM Nationalliga Finale,2020-10-31,male -89,Misakian Amagiak,81.8,140.0,0,0,160.0,0,0,140.0,160.0,300.0,18,SK Vöest,OÖ,yes
+MM Nationalliga Finale,2020-10-31,male -109,Shahabi Alireza,106.1,115.0,0,0,150.0,0,0,115.0,150.0,265.0,38,SK Vöest,OÖ,yes
+MM Nationalliga Finale,2020-10-31,male -81,Certov Dominik,80.6,125.0,0,0,142.0,0,0,125.0,142.0,267.0,26,SK Vöest,OÖ,yes
+MM Nationalliga Finale,2020-10-31,male -102,Hofwimmer Florian,98.2,122.0,0,0,144.0,0,0,122.0,144.0,266.0,23,SK Vöest,OÖ,yes
+MM Nationalliga Finale,2020-10-31,male -61,Modrey Luca,61.0,80.0,0,0,105.0,0,0,80.0,105.0,185.0,15,SK Vöest,OÖ,yes
+MM Nationalliga Finale,2020-10-31,male -81,Grielenberger Erik,76.8,123.0,0,0,145.0,0,0,123.0,145.0,268.0,20,SC Harland,NÖ,yes
+MM Nationalliga Finale,2020-10-31,male -55,Sadat Sayed Hilal,52.1,58.0,0,0,75.0,0,0,58.0,75.0,133.0,15,SC Harland,NÖ,yes
+MM Nationalliga Finale,2020-10-31,male -81,Molterer Michael,80.2,110.0,0,0,128.0,0,0,110.0,128.0,238.0,31,SC Harland,NÖ,yes
+MM Nationalliga Finale,2020-10-31,female -64,Zelaya Claraso Rocio,63.7,70.0,0,0,85.0,0,0,70.0,85.0,155.0,17,SC Harland,NÖ,yes
+MM Nationalliga Finale,2020-10-31,female -45,Steidl Anja,44.6,46.0,0,0,55.0,0,0,46.0,55.0,101.0,17,SC Harland,NÖ,yes
+MM Nationalliga Finale,2020-10-31,male -96,Ostermann Philipp,95.2,98.0,0,0,128.0,0,0,98.0,128.0,226.0,30,Badener AC,NÖ,yes
+MM Nationalliga Finale,2020-10-31,male -96,Music Ensar,92.9,120.0,0,0,155.0,0,0,120.0,155.0,275.0,30,Badener AC,NÖ,yes
+MM Nationalliga Finale,2020-10-31,male +109,Habibovic Admir,110.1,125.0,0,0,150.0,0,0,125.0,150.0,275.0,36,Badener AC,NÖ,yes
+MM Nationalliga Finale,2020-10-31,male -73,Bekric Arnel,72.9,98.0,0,0,122.0,0,0,98.0,122.0,220.0,29,Badener AC,NÖ,yes
+MM Nationalliga Finale,2020-10-31,male -81,Kornfeld Alexander,77.5,98.0,0,0,125.0,0,0,98.0,125.0,223.0,32,Badener AC,NÖ,yes

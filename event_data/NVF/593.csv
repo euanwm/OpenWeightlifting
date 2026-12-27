@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2024-02-25,female - Ungdom Kvinner,Gina Risdal,59,22,24,26,-30,30,33,26,33,59
-Vigrestad IK Seriestevne,2024-02-25,female - Ungdom Kvinner,Ingrid Emilie Haugland,40,27,29,-31,26,-28,28,29,28,57
-Vigrestad IK Seriestevne,2024-02-25,female - Ungdom Kvinner,Nora Kristine Haugland,55,36,38,40,45,48,50,40,50,90
-Vigrestad IK Seriestevne,2024-02-25,male - Ungdom Menn,Thor Engelsvoll,73,23,25,27,28,30,34,27,34,61
-Vigrestad IK Seriestevne,2024-02-25,male - Ungdom Menn,Tord Risdal,55,25,-27,-27,30,32,-34,25,32,57
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2024-02-25,female - Ungdom Kvinner 59kg,Gina Risdal,0,22,24,26,-30,30,33,26,33,59,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-02-25,female - Ungdom Kvinner 40kg,Ingrid Emilie Haugland,0,27,29,-31,26,-28,28,29,28,57,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-02-25,female - Ungdom Kvinner 55kg,Nora Kristine Haugland,0,36,38,40,45,48,50,40,50,90,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-02-25,male - Ungdom Menn 73kg,Thor Engelsvoll,0,23,25,27,28,30,34,27,34,61,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-02-25,male - Ungdom Menn 55kg,Tord Risdal,0,25,-27,-27,30,32,-34,25,32,57,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

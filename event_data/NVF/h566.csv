@@ -1,0 +1,24 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National NM Lag,2002-05-26,male - Junior Menn 94kg,Morten Gjersvik,0,95.0,0,0,120.0,0,0,95.0,120.0,215.0,0,Vigrestad IK,Junior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Ungdom Menn 62kg,Roy Kenneth Salte,0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,0,Vigrestad IK,Ungdom Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Ungdom Menn 62kg,Kenneth Vold,0,62.5,0,0,77.5,0,0,62.5,77.5,140.0,0,Vigrestad IK,Ungdom Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 105kg,Enrico Vassdal,0,120.0,0,0,150.0,0,0,120.0,150.0,270.0,0,Tønsberg-Kam.,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 94kg,Lars Vegard Jahnsen,0,117.5,0,0,155.0,0,0,117.5,155.0,272.5,0,Tønsberg-Kam.,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 105kg,Richard Foyn Markeng,0,132.5,0,0,157.5,0,0,132.5,157.5,290.0,0,Tønsberg-Kam.,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Veteran Menn M0 105kg,Alexander Bahmanyar,0,115.0,0,0,155.0,0,0,115.0,155.0,270.0,0,T&IL National,Veteran Menn M0,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 85kg,Samuel Bjørk,0,115.0,0,0,147.5,0,0,115.0,147.5,262.5,0,T&IL National,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn +105kg,Geir Johansen,0,130.0,0,0,177.5,0,0,130.0,177.5,307.5,0,T&IL National,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Veteran Menn M1 77kg,Gunnar Reiakvam,0,90.0,0,0,115.0,0,0,90.0,115.0,205.0,0,Tambarskjelvar IL,Veteran Menn M1,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn +105kg,Stian Grimseth,0,162.5,0,0,180.0,0,0,162.5,180.0,342.5,0,Tambarskjelvar IL,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 105kg,Geir Grønnevik,0,145.0,0,0,180.0,0,0,145.0,180.0,325.0,0,Tambarskjelvar IL,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Junior Menn 69kg,Christer Ersland,0,80.0,0,0,95.0,0,0,80.0,95.0,175.0,0,Tønsberg-Kam.,Junior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 85kg,Per Arne Marstad,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Tønsberg-Kam.,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 77kg,Jan Robert Solli,0,112.5,0,0,157.5,0,0,112.5,157.5,270.0,0,Tønsberg-Kam.,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Junior Menn 105kg,Thomas Solheim,0,110.0,0,0,132.5,0,0,110.0,132.5,242.5,0,Tambarskjelvar IL,Junior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 77kg,Steinar Kvame,0,115.0,0,0,135.0,0,0,115.0,135.0,250.0,0,Tambarskjelvar IL,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Veteran Menn M1 +105kg,Hans Bjørnar Hagenes,0,110.0,0,0,140.0,0,0,110.0,140.0,250.0,0,Vigrestad IK,Veteran Menn M1,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn 77kg,Ronny Matnisdal,0,100.0,0,0,117.5,0,0,100.0,117.5,217.5,0,Vigrestad IK,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Veteran Menn M1 85kg,Vidar Sæland,0,90.0,0,0,110.0,0,0,90.0,110.0,200.0,0,Vigrestad IK,Veteran Menn M1,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Senior Menn +105kg,Bård Roos Svendsen,0,107.5,0,0,150.0,0,0,107.5,150.0,257.5,0,T&IL National,Senior Menn,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Veteran Menn M0 94kg,Ole Jakob Aas,0,112.5,0,0,142.5,0,0,112.5,142.5,255.0,0,T&IL National,Veteran Menn M0,Sarpsborg
+T&IL National NM Lag,2002-05-26,male - Veteran Menn M0 +105kg,Terje Bjerke,0,130.0,0,0,160.0,0,0,130.0,160.0,290.0,0,T&IL National,Veteran Menn M0,Sarpsborg

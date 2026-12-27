@@ -1,0 +1,85 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Aalborg Cup,2023-10-07,male -61kg,Thomas Vinther Nielsen,58.0,80.0,83.0,85.0,100.0,104.0,-107.0,85.0,104.0,189.0,18,Århus Atlet Klub
+Aalborg Cup,2023-10-07,male -67kg,Niels Áki Mørk,62.8,90.0,-95.0,95.0,108.0,113.0,118.0,95.0,118.0,213.0,21,AK Atlas
+Aalborg Cup,2023-10-07,male -67kg,Jesper Nordentoft Jespersen,65.7,75.0,78.0,81.0,95.0,99.0,-103.0,81.0,99.0,180.0,35,AK Jyden
+Aalborg Cup,2023-10-07,male -73kg,Pól Hendrikur Andreasen,68.0,88.0,92.0,95.0,111.0,115.0,118.0,95.0,118.0,213.0,28,AK Atlas
+Aalborg Cup,2023-10-07,male -73kg,Aron Sussman,71.1,80.0,85.0,91.0,102.0,-110.0,-110.0,91.0,102.0,193.0,21,Stavanger VK
+Aalborg Cup,2023-10-07,male -73kg,Lucas Versluis,72.8,80.0,90.0,-100.0,100.0,-111.0,-120.0,90.0,100.0,190.0,22,Sportshøjskolen
+Aalborg Cup,2023-10-07,male -81kg,Gustav Wang,77.6,114.0,118.0,-122.0,145.0,150.0,-155.0,118.0,150.0,268.0,21,Holstebro styrkesport
+Aalborg Cup,2023-10-07,male -81kg,William Hichmann Madsen,80.6,100.0,-103.0,-103.0,110.0,115.0,-0.0,100.0,115.0,215.0,15,IK 99
+Aalborg Cup,2023-10-07,male -81kg,Arne Skou Pedersen,77.6,80.0,-84.0,84.0,107.0,112.0,116.0,84.0,116.0,200.0,26,Århus Atlet Klub
+Aalborg Cup,2023-10-07,male -81kg,Christian Jørgensen,78.0,78.0,80.0,-82.0,92.0,-95.0,95.0,80.0,95.0,175.0,20,Holstebro styrkesport
+Aalborg Cup,2023-10-07,male -81kg,Andreas Viken,78.5,65.0,-68.0,70.0,88.0,89.0,-95.0,70.0,89.0,159.0,30,Stavanger VK
+Aalborg Cup,2023-10-07,male -89kg,Omed Alam,88.1,135.0,140.0,-145.0,170.0,180.0,-0.0,140.0,180.0,320.0,24,IK 99
+Aalborg Cup,2023-10-07,male -89kg,Benjamin Bennetzen,88.7,-120.0,120.0,125.0,145.0,-150.0,-150.0,125.0,145.0,270.0,23,AK Jyden
+Aalborg Cup,2023-10-07,male -89kg,Eskil Engelsgjerd Andersen,89.0,106.0,112.0,-116.0,125.0,132.0,136.0,112.0,136.0,248.0,24,Tambarskjelvar IL
+Aalborg Cup,2023-10-07,male -89kg,Stefan Hovaldt,88.4,103.0,107.0,-111.0,133.0,137.0,-140.0,107.0,137.0,244.0,31,AK Jyden
+Aalborg Cup,2023-10-07,male -89kg,Marcus Kjærgaard Andersen,87.9,-104.0,104.0,-109.0,125.0,130.0,135.0,104.0,135.0,239.0,18,IK 99
+Aalborg Cup,2023-10-07,male -89kg,Christian Madsen,89.0,100.0,104.0,-108.0,126.0,131.0,-136.0,104.0,131.0,235.0,29,Århus Atlet Klub
+Aalborg Cup,2023-10-07,male -89kg,Waqas Farooqui,84.1,93.0,96.0,-98.0,117.0,122.0,-126.0,96.0,122.0,218.0,33,Bagsværd VK
+Aalborg Cup,2023-10-07,male -89kg,Valdemar Faurholt,87.1,97.0,102.0,-106.0,110.0,114.0,-117.0,102.0,114.0,216.0,20,Ålholm IF
+Aalborg Cup,2023-10-07,male -89kg,Rasmus Brøgger,87.9,95.0,-0.0,-0.0,110.0,115.0,-0.0,95.0,115.0,210.0,22,Sportshøjskolen
+Aalborg Cup,2023-10-07,male -89kg,Sylvester Hede-Toftdal,84.1,93.0,97.0,-100.0,-105.0,105.0,-110.0,97.0,105.0,202.0,20,Ålholm IF
+Aalborg Cup,2023-10-07,male -89kg,Johannes Bjørn Schwerin,87.3,80.0,85.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,18,IK 99
+Aalborg Cup,2023-10-07,male -89kg,Jonas Hebnes,87.2,85.0,-87.0,87.0,110.0,-115.0,-115.0,87.0,110.0,197.0,24,Stavanger VK
+Aalborg Cup,2023-10-07,male -89kg,Benjamin Bach,84.4,80.0,-83.0,83.0,100.0,105.0,108.0,83.0,108.0,191.0,21,AK Jyden
+Aalborg Cup,2023-10-07,male -96kg,Sebastian Agersø,93.2,123.0,-128.0,130.0,140.0,147.0,154.0,130.0,154.0,284.0,26,Bagsværd VK
+Aalborg Cup,2023-10-07,male -96kg,Marcus Bang,91.2,110.0,114.0,116.0,139.0,-144.0,144.0,116.0,144.0,260.0,22,AK Atlas
+Aalborg Cup,2023-10-07,male -96kg,Sofus Bech,92.7,110.0,115.0,-118.0,139.0,143.0,-146.0,115.0,143.0,258.0,28,AK Atlas
+Aalborg Cup,2023-10-07,male -96kg,Mathias Kjeldsen,92.5,100.0,104.0,-108.0,128.0,133.0,137.0,104.0,137.0,241.0,30,Bagsværd VK
+Aalborg Cup,2023-10-07,male -96kg,Lasse Holk Madsen,94.3,112.0,-116.0,-116.0,-122.0,122.0,126.0,112.0,126.0,238.0,22,Århus Atlet Klub
+Aalborg Cup,2023-10-07,male -96kg,Jeppe Egholm,89.9,89.0,-92.0,92.0,119.0,122.0,125.0,92.0,125.0,217.0,20,AK Jyden
+Aalborg Cup,2023-10-07,male -102kg,Kristian Hans Behrenthz Frederiksen,98.2,117.0,120.0,123.0,145.0,-150.0,-150.0,123.0,145.0,268.0,30,AK Jyden
+Aalborg Cup,2023-10-07,male -102kg,Martin Murmann Voldby,97.9,105.0,111.0,116.0,127.0,-133.0,-133.0,116.0,127.0,243.0,22,Sportshøjskolen
+Aalborg Cup,2023-10-07,male -102kg,Andreas Giessing Nielsen,101.1,91.0,95.0,-96.0,115.0,120.0,-124.0,95.0,120.0,215.0,22,Århus Atlet Klub
+Aalborg Cup,2023-10-07,male -102kg,Simon Kastbjerg Darville,100.3,125.0,-0.0,-0.0,0.0,-0.0,-0.0,125.0,0.0,0.0,30,Bagsværd VK
+Aalborg Cup,2023-10-07,male -102kg,Mads William Rasmussen,101.9,86.0,-91.0,91.0,-124.0,-129.0,-129.0,91.0,0.0,0.0,30,Århus Atlet Klub
+Aalborg Cup,2023-10-07,male -109kg,Bora Batur,108.1,-123.0,-123.0,123.0,140.0,145.0,150.0,123.0,150.0,273.0,24,Ålholm IF
+Aalborg Cup,2023-10-07,male -109kg,Mick Thimes Kristiansen,107.9,105.0,110.0,115.0,145.0,150.0,-159.0,115.0,150.0,265.0,33,Sportshøjskolen
+Aalborg Cup,2023-10-07,male -109kg,Mathias Feraran Agersø,103.2,125.0,131.0,-136.0,-155.0,-155.0,-162.0,131.0,0.0,0.0,28,Bagsværd VK
+Aalborg Cup,2023-10-07,male +109kg,Anders Laursen Rindom,113.9,106.0,110.0,113.0,-122.0,122.0,-127.0,113.0,122.0,235.0,26,Århus Atlet Klub
+Aalborg Cup,2023-10-07,female -45kg,Alberte Saugmann Schmidt,39.9,40.0,43.0,-45.0,-53.0,55.0,-58.0,43.0,55.0,98.0,13,AK Viking
+Aalborg Cup,2023-10-07,female -49  kg,Elin Franzen Nilsson,48.3,47.0,50.0,52.0,58.0,61.0,64.0,52.0,64.0,116.0,13,AK Viking
+Aalborg Cup,2023-10-07,female -55kg,Diana Brogaard,54.3,64.0,66.0,-68.0,85.0,88.0,-90.0,66.0,88.0,154.0,28,Århus Atlet Klub
+Aalborg Cup,2023-10-07,female -55kg,Simone von Linstow,54.5,51.0,54.0,56.0,64.0,68.0,73.0,56.0,73.0,129.0,29,Ålholm IF
+Aalborg Cup,2023-10-07,female -55kg,Sine Ho Shun Olsen,55.0,52.0,-55.0,55.0,68.0,71.0,73.0,55.0,73.0,128.0,26,Århus Atlet Klub
+Aalborg Cup,2023-10-07,female -55kg,Maya Bjørnvik,55.0,-54.0,-54.0,54.0,62.0,65.0,69.0,54.0,69.0,123.0,20,Bagsværd VK
+Aalborg Cup,2023-10-07,female -55kg,Hadia Soria,51.6,47.0,50.0,-53.0,57.0,61.0,-65.0,50.0,61.0,111.0,38,Bagsværd VK
+Aalborg Cup,2023-10-07,female -59kg,Emilie Bøgholm Hansen,59.0,65.0,-68.0,-70.0,86.0,-91.0,91.0,65.0,91.0,156.0,17,Onshore WL Club
+Aalborg Cup,2023-10-07,female -59kg,Line Burmølle Knudsen,58.6,66.0,69.0,71.0,84.0,-88.0,-88.0,71.0,84.0,155.0,27,AK Jyden
+Aalborg Cup,2023-10-07,female -59kg,Etna Jøker Dohn,58.2,61.0,64.0,-67.0,82.0,-86.0,87.0,64.0,87.0,151.0,22,Sportshøjskolen
+Aalborg Cup,2023-10-07,female -59kg,Ida Caroline Mørck,56.4,60.0,65.0,-68.0,80.0,85.0,-88.0,65.0,85.0,150.0,16,Bagsværd VK
+Aalborg Cup,2023-10-07,female -59kg,Thorkatala Fridriksdottir,58.2,59.0,62.0,65.0,74.0,77.0,80.0,65.0,80.0,145.0,18,Holstebro styrkesport
+Aalborg Cup,2023-10-07,female -59kg,Asta Egilstoft Nielsen,59.0,54.0,57.0,60.0,70.0,75.0,-77.0,60.0,75.0,135.0,19,AK Atlas
+Aalborg Cup,2023-10-07,female -59kg,Serine Pedersen,58.1,54.0,57.0,-60.0,70.0,74.0,77.0,57.0,77.0,134.0,25,Oslo Atletklubb
+Aalborg Cup,2023-10-07,female -59kg,Samia Danris,59.0,55.0,-58.0,-60.0,63.0,-66.0,-66.0,55.0,63.0,118.0,21,AK Viking
+Aalborg Cup,2023-10-07,female -59kg,Camilla Eianen Larsen,57.2,43.0,46.0,-50.0,56.0,59.0,63.0,46.0,63.0,109.0,21,Stavanger VK
+Aalborg Cup,2023-10-07,female -59kg,Anna Barta,59.0,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,26,Århus Atlet Klub
+Aalborg Cup,2023-10-07,female -64kg,Josephine Rehl,64.0,71.0,74.0,76.0,90.0,92.0,-0.0,76.0,92.0,168.0,22,AK Atlas
+Aalborg Cup,2023-10-07,female -64kg,Emilia Wodzka,63.1,74.0,77.0,-80.0,85.0,-90.0,90.0,77.0,90.0,167.0,29,Bagsværd VK
+Aalborg Cup,2023-10-07,female -64kg,Siff Wibling,63.0,70.0,-72.0,72.0,88.0,-91.0,-91.0,72.0,88.0,160.0,20,AK Viking
+Aalborg Cup,2023-10-07,female -64kg,Agnete Andreassen,62.1,65.0,-68.0,68.0,75.0,-80.0,81.0,68.0,81.0,149.0,22,VK Heden
+Aalborg Cup,2023-10-07,female -64kg,Signe Ravnholt Gram,62.4,53.0,-56.0,57.0,72.0,75.0,-77.0,57.0,75.0,132.0,22,Sportshøjskolen
+Aalborg Cup,2023-10-07,female -64kg,Nhu Tran,60.7,47.0,50.0,53.0,68.0,72.0,-74.0,53.0,72.0,125.0,40,Stavanger VK
+Aalborg Cup,2023-10-07,female -64kg,Signe Thomsen,62.6,54.0,-57.0,-57.0,64.0,67.0,-70.0,54.0,67.0,121.0,25,AK Thor
+Aalborg Cup,2023-10-07,female -71kg,Maibrit Reynheim Petersen,71.0,75.0,78.0,81.0,95.0,100.0,102.0,81.0,102.0,183.0,26,AK Atlas
+Aalborg Cup,2023-10-07,female -71kg,Sandra Sørensen,66.1,-79.0,79.0,82.0,94.0,98.0,100.0,82.0,100.0,182.0,22,AK Jyden
+Aalborg Cup,2023-10-07,female -71kg,Emily lykke Nielsen,70.5,72.0,-75.0,76.0,95.0,-99.0,-101.0,76.0,95.0,171.0,16,AK Viking
+Aalborg Cup,2023-10-07,female -71kg,Arey Rakel Guðnadóttir,67.5,72.0,75.0,-77.0,-90.0,91.0,-101.0,75.0,91.0,166.0,21,AK Jyden
+Aalborg Cup,2023-10-07,female -71kg,Celine Lythje,67.5,-70.0,-70.0,70.0,85.0,90.0,-93.0,70.0,90.0,160.0,18,AK Jyden
+Aalborg Cup,2023-10-07,female -71kg,Kirstine Mose Schade,71.0,63.0,-66.0,66.0,78.0,-81.0,81.0,66.0,81.0,147.0,28,AK Thor
+Aalborg Cup,2023-10-07,female -71kg,Ida Lodal,65.9,57.0,60.0,63.0,78.0,80.0,82.0,63.0,82.0,145.0,18,Ålholm IF
+Aalborg Cup,2023-10-07,female -71kg,Clara Sloth Jørgensen,69.9,58.0,62.0,-66.0,75.0,78.0,-81.0,62.0,78.0,140.0,23,Sportshøjskolen
+Aalborg Cup,2023-10-07,female -71kg,Alberte Norlyk,68.0,56.0,59.0,62.0,67.0,70.0,73.0,62.0,73.0,135.0,20,Århus Atlet Klub
+Aalborg Cup,2023-10-07,female -76kg,Maja Feil,74.4,78.0,-82.0,-85.0,97.0,-101.0,-104.0,78.0,97.0,175.0,22,IK 99
+Aalborg Cup,2023-10-07,female -76kg,Caroline Gernsøe,75.5,68.0,71.0,74.0,75.0,82.0,-0.0,74.0,82.0,156.0,24,Bagsværd VK
+Aalborg Cup,2023-10-07,female -76kg,Maja Bjørn,73.9,60.0,62.0,64.0,79.0,81.0,83.0,64.0,83.0,147.0,17,IK 99
+Aalborg Cup,2023-10-07,female -76kg,Sørine Blinkenberg Rossing,75.0,60.0,-63.0,-63.0,70.0,74.0,-79.0,60.0,74.0,134.0,26,Bagsværd VK
+Aalborg Cup,2023-10-07,female -76kg,Johanne Østerlund Jørgensen,76.0,50.0,53.0,56.0,70.0,-75.0,-75.0,56.0,70.0,126.0,26,Ålholm IF
+Aalborg Cup,2023-10-07,female -81kg,Mette Fasmila Pedersen,76.5,77.0,80.0,82.0,93.0,97.0,100.0,82.0,100.0,182.0,30,IK 99
+Aalborg Cup,2023-10-07,female -81kg,Anne Doile Jensen,76.6,-65.0,67.0,-70.0,82.0,-86.0,86.0,67.0,86.0,153.0,30,VK Heden
+Aalborg Cup,2023-10-07,female -81kg,Julia Jacobsen,78.7,63.0,66.0,69.0,75.0,78.0,-81.0,69.0,78.0,147.0,19,AK Atlas
+Aalborg Cup,2023-10-07,female -87kg,Nanna Nibe Boldt,85.1,74.0,77.0,80.0,93.0,97.0,-101.0,80.0,97.0,177.0,24,Sportshøjskolen
+Aalborg Cup,2023-10-07,female +87kg,Frederikke Emilie Bach,87.4,70.0,-74.0,-74.0,93.0,97.0,100.0,70.0,100.0,170.0,26,AK Jyden
+Aalborg Cup,2023-10-07,female +87kg,Aurelia Rebekka Pedersen,108.4,67.0,-70.0,73.0,88.0,92.0,95.0,73.0,95.0,168.0,19,AK Atlas
+Aalborg Cup,2023-10-07,female +87kg,Laura Albrecht Møller Nielsen,104.7,64.0,-68.0,-69.0,80.0,-85.0,-86.0,64.0,80.0,144.0,18,AK Atlas

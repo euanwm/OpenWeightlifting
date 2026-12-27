@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+Wiener LEM 2018,2018-11-10,male -62,Baumgartner Michael,60.7,65.0,0,0,80.0,0,0,65.0,80.0,145.0,44,KSK Eiche Wien Ottakring,W,no
+Wiener LEM 2018,2018-11-10,male -69,Grieshofer Franz,62.6,38.0,0,0,47.0,0,0,38.0,47.0,85.0,76,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -69,Stepke Jakob,68.0,67.0,0,0,76.0,0,0,67.0,76.0,143.0,17,Intelligent Strength Schwerathletik,W,no
+Wiener LEM 2018,2018-11-10,male -77,Abdalla Hannes,76.1,73.0,0,0,93.0,0,0,73.0,93.0,166.0,32,KSK Eiche Wien Ottakring,W,no
+Wiener LEM 2018,2018-11-10,male -77,Gössl Herbert,75.1,70.0,0,0,98.0,0,0,70.0,98.0,168.0,42,KSK Eiche Wien Ottakring,W,no
+Wiener LEM 2018,2018-11-10,male -77,Latschenberger Philipp,76.4,88.0,0,0,117.0,0,0,88.0,117.0,205.0,39,FAK Goliath,W,no
+Wiener LEM 2018,2018-11-10,male -77,Malkowsky Mario,76.1,93.0,0,0,126.0,0,0,93.0,126.0,219.0,25,Intelligent Strength Schwerathletik,W,no
+Wiener LEM 2018,2018-11-10,male -77,Steger Tobias,76.1,90.0,0,0,114.0,0,0,90.0,114.0,204.0,19,Intelligent Strength Schwerathletik,W,no
+Wiener LEM 2018,2018-11-10,male -77,Strecha Hannes,76.2,67.0,0,0,82.0,0,0,67.0,82.0,149.0,44,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -77,Strauss Daniel,71.0,40.0,0,0,50.0,0,0,40.0,50.0,90.0,32,KSK Eiche Wien Ottakring,W,no
+Wiener LEM 2018,2018-11-10,male -85,Asik Cüneyt,84.7,71.0,0,0,90.0,0,0,71.0,90.0,161.0,39,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -85,Rauter Marcus,82.7,107.0,0,0,131.0,0,0,107.0,131.0,238.0,24,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -85,Hajek Florian,82.8,87.0,0,0,113.0,0,0,87.0,113.0,200.0,22,Intelligent Strength Schwerathletik,W,no
+Wiener LEM 2018,2018-11-10,male -85,Schröder Victor,83.6,115.0,0,0,140.0,0,0,115.0,140.0,255.0,22,Intelligent Strength Schwerathletik,W,no
+Wiener LEM 2018,2018-11-10,male -85,Schwarz Felix,78.8,60.0,0,0,80.0,0,0,60.0,80.0,140.0,25,Polizei SV,W,no
+Wiener LEM 2018,2018-11-10,male -94,Baumann Constantin,86.9,96.0,0,0,111.0,0,0,96.0,111.0,207.0,27,Polizei SV,W,no
+Wiener LEM 2018,2018-11-10,male -94,Cozzoli Marco,92.1,97.0,0,0,125.0,0,0,97.0,125.0,222.0,23,Polizei SV,W,no
+Wiener LEM 2018,2018-11-10,male -94,Fessl Patrick,89.3,93.0,0,0,115.0,0,0,93.0,115.0,208.0,31,AK Nord Wien,W,no
+Wiener LEM 2018,2018-11-10,male -94,Geiger Florian,90.0,85.0,0,0,105.0,0,0,85.0,105.0,190.0,30,FAK Goliath,W,no
+Wiener LEM 2018,2018-11-10,male -94,Ströck Lukas,91.7,118.0,0,0,135.0,0,0,118.0,135.0,253.0,29,KSK Eiche Wien Ottakring,W,no
+Wiener LEM 2018,2018-11-10,male -94,Worring Martin,91.2,113.0,0,0,143.0,0,0,113.0,143.0,256.0,39,AK Leopoldau,W,no
+Wiener LEM 2018,2018-11-10,male -94,Mühleder Pascal,85.8,102.0,0,0,133.0,0,0,102.0,133.0,235.0,27,Polizei SV,W,no
+Wiener LEM 2018,2018-11-10,male -94,El-Fekei Karim,85.7,80.0,0,0,90.0,0,0,80.0,90.0,170.0,18,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -94,Genc Orhan,90.0,112.0,0,0,140.0,0,0,112.0,140.0,252.0,21,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -105,Genc Kerim,94.2,50.0,0,0,57.0,0,0,50.0,57.0,107.0,17,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -105,Zarewicz  Peter,99.6,43.0,0,0,58.0,0,0,43.0,58.0,101.0,75,Polizei SV,W,no
+Wiener LEM 2018,2018-11-10,male -105,Zdrojewski Marcin,101.7,90.0,0,0,124.0,0,0,90.0,124.0,214.0,24,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -105,Stoyanov Slav,95.9,112.0,0,0,125.0,0,0,112.0,125.0,237.0,26,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male +105,Schinhan Roman,106.9,83.0,0,0,100.0,0,0,83.0,100.0,183.0,54,KSK Eiche Wien Ottakring,W,no
+Wiener LEM 2018,2018-11-10,male +105,Hoda Hans,117.3,85.0,0,0,101.0,0,0,85.0,101.0,186.0,42,KSK Eiche Wien Ottakring,W,no
+Wiener LEM 2018,2018-11-10,male +105,Slawitz Markus,108.8,88.0,0,0,120.0,0,0,88.0,120.0,208.0,25,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male +105,"Byrgazov Konstantin, Dr.",141.5,80.0,0,0,112.0,0,0,80.0,112.0,192.0,33,Post SV Wien,W,no
+Wiener LEM 2018,2018-11-10,male -105,Genc Kerim,94.2,50.0,0,0,57.0,0,0,50.0,57.0,107.0,17,Post SV Wien,W,no

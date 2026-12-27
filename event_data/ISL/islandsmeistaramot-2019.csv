@@ -1,0 +1,36 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Íslandsmeistaramót,2019-02-24,female 55 kg,Tinna María Stefnisdóttir,53.75,46.0,50.0,51.0,55.0,60.0,62.0,51.0,62.0,113.0,14,LFR,U15
+Íslandsmeistaramót,2019-02-24,female 59 kg,Rakel Ragnheiður Jónsdóttir,58.3,60.0,63.0,66.0,65.0,75.0,-80.0,66.0,75.0,141.0,20,LFG,U20
+Íslandsmeistaramót,2019-02-24,female 59 kg,Úlfhildur Arna Unnarsdóttir,58.7,50.0,-52.0,-52.0,60.0,65.0,-67.0,50.0,65.0,115.0,14,LFR,U15
+Íslandsmeistaramót,2019-02-24,female 64 kg,Amalía Ósk Sigurðardóttir,61.5,60.0,-65.0,66.0,80.0,87.0,91.0,66.0,91.0,157.0,22,LFK,U23
+Íslandsmeistaramót,2019-02-24,female 64 kg,Birna Aradóttir,60.55,70.0,-75.0,-75.0,80.0,84.0,-87.0,70.0,84.0,154.0,20,LFR,U20
+Íslandsmeistaramót,2019-02-24,female 64 kg,Ingibjörg Antonsdóttir,59.55,52.0,-55.0,55.0,65.0,68.0,-72.0,55.0,68.0,123.0,30,LFK,S
+Íslandsmeistaramót,2019-02-24,female 64 kg,Lilja Ósk Guðmundsdóttir,60.95,45.0,-48.0,-48.0,55.0,59.0,-63.0,45.0,59.0,104.0,18,LFR,U20
+Íslandsmeistaramót,2019-02-24,female 71 kg,Aþena Eir Jónsdóttir,70.0,62.0,66.0,-68.0,82.0,86.0,89.0,66.0,89.0,155.0,21,MAS,U23
+Íslandsmeistaramót,2019-02-24,female 71 kg,Fanney Rós Magnúsdóttir,69.05,66.0,70.0,71.0,83.0,83.0,-85.0,71.0,83.0,154.0,30,LFK,S
+Íslandsmeistaramót,2019-02-24,female 71 kg,Margrét Þórhildur Jóhannsdóttir,64.75,-63.0,63.0,66.0,75.0,78.0,81.0,66.0,81.0,147.0,22,LFK,U23
+Íslandsmeistaramót,2019-02-24,female 71 kg,Thelma Hrund Hermannsdóttir,66.1,67.0,60.0,62.0,74.0,75.0,78.0,67.0,78.0,145.0,22,MAS,U23
+Íslandsmeistaramót,2019-02-24,female 71 kg,Eygló Fanndal Sturludóttir,70.95,55.0,60.0,-63.0,70.0,75.0,78.0,60.0,78.0,138.0,18,LFK,U20
+Íslandsmeistaramót,2019-02-24,female 71 kg,Andrea Rún Þorvaldsdóttir,68.65,55.0,-58.0,60.0,72.0,76.0,-80.0,60.0,76.0,136.0,19,LFR,U20
+Íslandsmeistaramót,2019-02-24,female 71 kg,Þórhildur Kristbjörnsdóttir,66.6,42.0,46.0,50.0,55.0,60.0,63.0,50.0,63.0,113.0,18,LFR,U20
+Íslandsmeistaramót,2019-02-24,female 71 kg,Sólveig Þórðardóttir,66.35,40.0,44.0,-46.0,50.0,56.0,58.0,44.0,58.0,102.0,15,LFK,U15
+Íslandsmeistaramót,2019-02-24,female 71 kg,Ástrós Einarsdóttir,67.75,30.0,32.0,-35.0,40.0,-44.0,44.0,32.0,44.0,76.0,25,ARM,S
+Íslandsmeistaramót,2019-02-24,female 76 kg,Soffía Bergsdóttir,71.45,63.0,66.0,-70.0,80.0,-83.0,-85.0,66.0,80.0,146.0,32,ARM,S
+Íslandsmeistaramót,2019-02-24,female 76 kg,Kristín Dóra Sigurðardóttir,71.2,46.0,50.0,52.0,57.0,62.0,65.0,52.0,65.0,117.0,18,LFM,U20
+Íslandsmeistaramót,2019-02-24,male 73 kg,Árni Rúnar Baldursson,72.95,-112.0,-113.0,114.0,-130.0,130.0,-137.0,114.0,130.0,244.0,24,STJ,S
+Íslandsmeistaramót,2019-02-24,male 73 kg,Snorri Stefnisson,69.3,-85.0,85.0,-89.0,115.0,119.0,-122.0,85.0,119.0,204.0,20,LFR,U20
+Íslandsmeistaramót,2019-02-24,male 73 kg,Guðbjartur Daníelsson,71.1,57.0,-61.0,64.0,80.0,87.0,93.0,64.0,93.0,157.0,17,ARM,U17
+Íslandsmeistaramót,2019-02-24,male 81 kg,Róbert Þór Guðmarsson,76.0,85.0,90.0,-95.0,115.0,120.0,122.0,90.0,122.0,212.0,18,LFG,U20
+Íslandsmeistaramót,2019-02-24,male 81 kg,Árni Olsen Jóhannesson,77.65,87.0,-93.0,93.0,112.0,-116.0,-117.0,93.0,112.0,205.0,22,LFG,U23
+Íslandsmeistaramót,2019-02-24,male 89 kg,Birkir Örn Jónsson,84.7,104.0,-114.0,-115.0,137.0,-145.0,145.0,104.0,145.0,249.0,24,LFG,S
+Íslandsmeistaramót,2019-02-24,male 89 kg,Sveinn Atli Árnason,82.1,95.0,100.0,105.0,125.0,130.0,135.0,105.0,135.0,240.0,24,LFK,S
+Íslandsmeistaramót,2019-02-24,male 89 kg,Guðmundur Jökull Ármannsson,87.0,-98.0,98.0,-105.0,117.0,122.0,-127.0,98.0,122.0,220.0,21,LFG,U23
+Íslandsmeistaramót,2019-02-24,male 89 kg,Magni Mar Magnason,81.75,90.0,-95.0,95.0,100.0,109.0,113.0,95.0,113.0,208.0,20,ARM,U20
+Íslandsmeistaramót,2019-02-24,male 89 kg,Símon Gestur Ragnarsson,88.7,90.0,-95.0,95.0,-110.0,-110.0,-110.0,95.0,0.0,0.0,18,UFS,U20
+Íslandsmeistaramót,2019-02-24,male 89 kg,Axel Máni Hilmarsson,85.0,-117.0,-117.0,-117.0,-130.0,-130.0,-130.0,0.0,0.0,0.0,20,LFR,U20
+Íslandsmeistaramót,2019-02-24,male 96 kg,Andri Ásgeirsson,90.2,100.0,105.0,-110.0,115.0,-120.0,-120.0,105.0,115.0,220.0,21,LFH,U23
+Íslandsmeistaramót,2019-02-24,male 102 kg,Bjarmi Hreinsson,101.55,130.0,-136.0,-140.0,158.0,-171.0,-171.0,130.0,158.0,288.0,27,LFR,S
+Íslandsmeistaramót,2019-02-24,male 109 kg,Sigurjón Guðnason,104.55,100.0,105.0,-110.0,128.0,133.0,-135.0,105.0,133.0,238.0,20,LFR,U20
+Íslandsmeistaramót,2019-02-24,male 109 kg,Jökull Guðjónsson,103.2,77.0,82.0,-88.0,100.0,110.0,-117.0,82.0,110.0,192.0,18,LFK,U20
+Íslandsmeistaramót,2019-02-24,male 109 kg,Ingólfur Þór Ævarsson,108.3,-130.0,-130.0,-130.0,155.0,165.0,-176.0,0.0,165.0,0.0,28,STJ,S
+Íslandsmeistaramót,2019-02-24,male 109 kg,Gísli Kristjánsson,104.0,-130.0,-136.0,-136.0,-140.0,-140.0,-140.0,0.0,0.0,0.0,55,LFR,M55

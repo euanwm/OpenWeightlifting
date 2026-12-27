@@ -1,0 +1,14 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansallinen kilpailu (TAK),2018-06-19,female 58,Keskitalo Asta,56.55,56.0,0,0,70.0,0,0,56.0,70.0,126.0,33,TAK,ks
+Kansallinen kilpailu (TAK),2018-06-19,female 58,Kauppi Monica,57.4,51.0,0,0,61.0,0,0,51.0,61.0,112.0,18,TAK,ks
+Kansallinen kilpailu (TAK),2018-06-19,female 58,Perez Susan,55.8,47.0,0,0,59.0,0,0,47.0,59.0,106.0,34,TAK,ks
+Kansallinen kilpailu (TAK),2018-06-19,female 63,Laaksonen Saara,62.5,78.0,0,0,93.0,0,0,78.0,93.0,171.0,36,RCFT,ks
+Kansallinen kilpailu (TAK),2018-06-19,female 63,Aamurusko Annastiina,63.0,59.0,0,0,70.0,0,0,59.0,70.0,129.0,36,RCFT,ks
+Kansallinen kilpailu (TAK),2018-06-19,female 63,Lehtonen Elina,60.3,45.0,0,0,59.0,0,0,45.0,59.0,104.0,17,TAK,ks
+Kansallinen kilpailu (TAK),2018-06-19,female 69,Ketola Monaliisa,66.8,60.0,0,0,75.0,0,0,60.0,75.0,135.0,43,RCFT,ks
+Kansallinen kilpailu (TAK),2018-06-19,male 62,Niemelä Timi,61.25,63.0,0,0,81.0,0,0,63.0,81.0,144.0,15,PuKa,ks
+Kansallinen kilpailu (TAK),2018-06-19,male 77,Vainio Akseli,71.55,95.0,0,0,117.0,0,0,95.0,117.0,212.0,22,TAK,ks
+Kansallinen kilpailu (TAK),2018-06-19,male 77,Kujanen Nico,69.7,60.0,0,0,76.0,0,0,60.0,76.0,136.0,20,TAK,ks
+Kansallinen kilpailu (TAK),2018-06-19,male 85,Parkkali Konsta,84.85,110.0,0,0,126.0,0,0,110.0,126.0,236.0,19,TAK,ks
+Kansallinen kilpailu (TAK),2018-06-19,male 94,Svartberg Oliver,90.8,110.0,0,0,136.0,0,0,110.0,136.0,246.0,19,TAK,ks
+Kansallinen kilpailu (TAK),2018-06-19,male 94,Khajeheian Mohammad B.,90.55,100.0,0,0,132.0,0,0,100.0,132.0,232.0,37,RCFT,ks

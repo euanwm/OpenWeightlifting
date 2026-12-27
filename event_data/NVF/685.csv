@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Seriestevne,2024-06-26,male - Ungdom Menn,Emil Røvik,55,27,30,34,37,40,45,34,45,79
-Hitra VK Seriestevne,2024-06-26,male - Senior Menn,Kim Aleksander Kværnø,67,87,92,-95,110,-115,-116,92,110,202
-Hitra VK Seriestevne,2024-06-26,male - Ungdom Menn,Lennart Hafsmo Vitsø,67,40,43,45,44,47,-50,45,47,92
-Hitra VK Seriestevne,2024-06-26,male - Senior Menn,Marius Haranes,81,-96,98,102,115,120,-125,102,120,222
-Hitra VK Seriestevne,2024-06-26,male - Ungdom Menn,Martin Christoffer Nordgård,67,36,39,41,-50,50,-52,41,50,91
-Hitra VK Seriestevne,2024-06-26,male - Ungdom Menn,Rene A. Rand Djupå,81,75,78,80,95,-98,-98,80,95,175
-Hitra VK Seriestevne,2024-06-26,male - Veteran Menn over 50,Roar Aune,89,38,41,43,45,48,52,43,52,95
-Hitra VK Seriestevne,2024-06-26,female - Ungdom Kvinner,Sigrid Johanne Røvik,64,38,41,43,48,-52,53,43,53,96
-Hitra VK Seriestevne,2024-06-26,female - Ungdom Kvinner,Solveig Olsen,45,25,27,29,31,33,35,29,35,64
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Seriestevne,2024-06-26,male - Senior Menn 67kg,Kim Aleksander Kværnø,0,87,92,-95,110,-115,-116,92,110,202,0,Hitra VK,Senior Menn,Hitra
+Hitra VK Seriestevne,2024-06-26,male - Ungdom Menn 67kg,Lennart Hafsmo Vitsø,0,40,43,45,44,47,-50,45,47,92,0,Hitra VK,Ungdom Menn,Hitra
+Hitra VK Seriestevne,2024-06-26,male - Ungdom Menn 67kg,Martin Christoffer Nordgård,0,36,39,41,-50,50,-52,41,50,91,0,Hitra VK,Ungdom Menn,Hitra
+Hitra VK Seriestevne,2024-06-26,male - Veteran Menn over 50 89kg,Roar Aune,0,38,41,43,45,48,52,43,52,95,0,Hitra VK,Veteran Menn over 50,Hitra
+Hitra VK Seriestevne,2024-06-26,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,38,41,43,48,-52,53,43,53,96,0,Hitra VK,Ungdom Kvinner,Hitra
+Hitra VK Seriestevne,2024-06-26,female - Ungdom Kvinner 45kg,Solveig Olsen,0,25,27,29,31,33,35,29,35,64,0,Hitra VK,Ungdom Kvinner,Hitra
+Hitra VK Seriestevne,2024-06-26,male - Senior Menn 81kg,Marius Haranes,0,-96,98,102,115,120,-125,102,120,222,0,Hitra VK,Senior Menn,Hitra
+Hitra VK Seriestevne,2024-06-26,male - Ungdom Menn 81kg,Rene A. Rand Djupå,0,75,78,80,95,-98,-98,80,95,175,0,Hitra VK,Ungdom Menn,Hitra
+Hitra VK Seriestevne,2024-06-26,male - Ungdom Menn 55kg,Emil Røvik,0,27,30,34,37,40,45,34,45,79,0,Hitra VK,Ungdom Menn,Hitra

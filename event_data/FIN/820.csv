@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Helsingin kuukausikilpailut,2017-08-03,female 69,Saarman-Bartholdi Niina,68.1,48.0,0,0,70.0,0,0,48.0,70.0,118.0,40,Herakles,pk
+Helsingin kuukausikilpailut,2017-08-03,male 56,Kääriäinen Jesse,54.3,28.0,0,0,39.0,0,0,28.0,39.0,67.0,14,Herakles,pk
+Helsingin kuukausikilpailut,2017-08-03,male 85,Huovinen Jukka,84.9,95.0,0,0,0.0,0,0,95.0,0.0,0.0,47,TiKa,jv
+Helsingin kuukausikilpailut,2017-08-03,male 105+,Tuulinen Juuso,123.2,96.0,0,0,126.0,0,0,96.0,126.0,222.0,22,Herakles,jv

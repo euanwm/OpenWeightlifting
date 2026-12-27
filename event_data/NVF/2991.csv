@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2025-02-16,female - Junior Kvinner,Melissa Magnes,64,40,43,-45,58,-62,63,43,63,106
-Spydeberg Atletene Seriestevne,2025-02-16,male - Senior Menn,Julius Ellertsson,89,110,-115,-115,140,145,-150,110,145,255
-Spydeberg Atletene Seriestevne,2025-02-16,male - Senior Menn,Erlend Kraggerud,102,87,91,0,100,111,0,91,111,202
-Spydeberg Atletene Seriestevne,2025-02-16,male - Senior Menn,Jørgen Kjellevand,999,133,138,-143,165,173,-180,138,173,311
-Spydeberg Atletene Seriestevne,2025-02-16,male - Veteran Menn over 70,Egon Vee-Haugen,73,-60,60,0,65,73,-80,60,73,133
-Spydeberg Atletene Seriestevne,2025-02-16,male - Veteran Menn over 70,Johan Thonerud,96,45,0,0,60,0,0,45,60,105
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2025-02-16,female - Junior Kvinner 64kg,Melissa Magnes,0,40,43,-45,58,-62,63,43,63,106,0,Spydeberg Atletene,Junior Kvinner,Gym Thonerud
+Spydeberg Atletene Seriestevne,2025-02-16,male - Senior Menn 89kg,Julius Ellertsson,0,110,-115,-115,140,145,-150,110,145,255,0,Spydeberg Atletene,Senior Menn,Gym Thonerud
+Spydeberg Atletene Seriestevne,2025-02-16,male - Senior Menn 102kg,Erlend Kraggerud,0,87,91,0,100,111,0,91,111,202,0,Spydeberg Atletene,Senior Menn,Gym Thonerud
+Spydeberg Atletene Seriestevne,2025-02-16,male - Senior Menn +109kg,Jørgen Kjellevand,0,133,138,-143,165,173,-180,138,173,311,0,Spydeberg Atletene,Senior Menn,Gym Thonerud
+Spydeberg Atletene Seriestevne,2025-02-16,male - Veteran Menn over 70 73kg,Egon Vee-Haugen,0,-60,60,0,65,73,-80,60,73,133,0,Grenland AK,Veteran Menn over 70,Gym Thonerud
+Spydeberg Atletene Seriestevne,2025-02-16,male - Veteran Menn over 70 96kg,Johan Thonerud,0,45,0,0,60,0,0,45,60,105,0,Spydeberg Atletene,Veteran Menn over 70,Gym Thonerud

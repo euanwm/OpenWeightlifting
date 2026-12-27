@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v2
       - name: Move event_data
         run: |
-          cp -r event_data/ backend/
+          make copy_event_data
       - name: Install & Configure Railway CLI
         shell: bash
         run: |

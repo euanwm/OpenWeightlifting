@@ -1,19 +1,19 @@
-event,date,gender,lifter,body_weight_(kg),snatch_lift_1,snatch_lift_2,snatch_lift_3,c&j_lift_1,c&j_lift_2,c&j_lift_3,best_snatch,best_c&j,total
-Inner West Barbell Open Competition,2019-06-23,female - F55,Irene Eng,51.70,40,44,-47,50,55,57,44,57,101
-Inner West Barbell Open Competition,2019-06-23,female - F64,Jaida Price,60.30,40,45,50,60,65,70,50,70,120
-Inner West Barbell Open Competition,2019-06-23,female - F71,Charlotte Stenning,70.00,-65,65,-70,-83,-83,-83,65,0,0
-Inner West Barbell Open Competition,2019-06-23,female - F81,Stefanie Fernandez Preiksa,76.20,68,72,75,-91,96,-101,75,96,171
-Inner West Barbell Open Competition,2019-06-23,female - F87,Dimitra Tsiliaskopoulos,86.70,76,78,0,102,-105,106,78,106,184
-Inner West Barbell Open Competition,2019-06-23,female - F87,Katrina Stewart,81.40,42,45,47,52,55,60,47,60,107
-Inner West Barbell Open Competition,2019-06-23,female - F87,Rachel Brown,83.90,30,35,-40,50,55,-60,35,55,90
-Inner West Barbell Open Competition,2019-06-23,male - M61,Nelson Cheng,55.70,40,43,46,50,55,60,46,60,106
-Inner West Barbell Open Competition,2019-06-23,male - M67,Alexander Lim,66.30,88,-92,-93,110,-128,-128,88,110,198
-Inner West Barbell Open Competition,2019-06-23,male - M67,Khalil Saniago Saniago,64.70,66,70,-73,98,102,-107,70,102,172
-Inner West Barbell Open Competition,2019-06-23,male - M67,James Liu,66.10,-50,52,56,67,72,-75,56,72,128
-Inner West Barbell Open Competition,2019-06-23,male - M67,Lawrence D'Mello,63.90,45,49,52,60,64,67,52,67,119
-Inner West Barbell Open Competition,2019-06-23,male - M73,Bouachanh Thongvilu,72.70,-68,68,-73,80,-87,-87,68,80,148
-Inner West Barbell Open Competition,2019-06-23,male - M73,Alan Ji,68.20,50,54,57,67,73,79,57,79,136
-Inner West Barbell Open Competition,2019-06-23,male - M81,Daniel Hutley,79.00,65,-70,70,90,92,94,70,94,164
-Inner West Barbell Open Competition,2019-06-23,male - M89,Mihir Marathe,84.90,47,50,55,67,72,-75,55,72,127
-Inner West Barbell Open Competition,2019-06-23,male - M102,Jesse Austin,99.00,85,89,-93,107,111,117,89,117,206
-Inner West Barbell Open Competition,2019-06-23,male - M109+,Martin Mcgrath,111.40,88,93,96,135,142,-146,96,142,238
+event,date,gender,lifter,body_weight_(kg),snatch_lift_1,snatch_lift_2,snatch_lift_3,c&j_lift_1,c&j_lift_2,c&j_lift_3,best_snatch,best_c&j,total,age_on_day,state,club
+Inner West Barbell Open Competition,2019-06-23,female - F55,Irene Eng,51.70,40,44,-47,50,55,57,44,57,101,35,NSW,AKL
+Inner West Barbell Open Competition,2019-06-23,female - F64,Jaida Price,60.30,40,45,50,60,65,70,50,70,120,16,NSW,
+Inner West Barbell Open Competition,2019-06-23,female - F71,Charlotte Stenning,70.00,-65,65,-70,-83,-83,-83,65,0,0,27,NSW,HDK
+Inner West Barbell Open Competition,2019-06-23,female - F81,Stefanie Fernandez Preiksa,76.20,68,72,75,-91,96,-101,75,96,171,32,NSW,
+Inner West Barbell Open Competition,2019-06-23,female - F87,Dimitra Tsiliaskopoulos,86.70,76,78,0,102,-105,106,78,106,184,35,NSW,TTN
+Inner West Barbell Open Competition,2019-06-23,female - F87,Katrina Stewart,81.40,42,45,47,52,55,60,47,60,107,48,NSW,
+Inner West Barbell Open Competition,2019-06-23,female - F87,Rachel Brown,83.90,30,35,-40,50,55,-60,35,55,90,48,ACT,PTC
+Inner West Barbell Open Competition,2019-06-23,male - M61,Nelson Cheng,55.70,40,43,46,50,55,60,46,60,106,14,NSW,SYD
+Inner West Barbell Open Competition,2019-06-23,male - M67,Alexander Lim,66.30,88,-92,-93,110,-128,-128,88,110,198,25,NSW,HDK
+Inner West Barbell Open Competition,2019-06-23,male - M67,Khalil Saniago Saniago,64.70,66,70,-73,98,102,-107,70,102,172,27,NSW,
+Inner West Barbell Open Competition,2019-06-23,male - M67,James Liu,66.10,-50,52,56,67,72,-75,56,72,128,16,NSW,SYD
+Inner West Barbell Open Competition,2019-06-23,male - M67,Lawrence D'Mello,63.90,45,49,52,60,64,67,52,67,119,16,NSW,SYD
+Inner West Barbell Open Competition,2019-06-23,male - M73,Bouachanh Thongvilu,72.70,-68,68,-73,80,-87,-87,68,80,148,58,NSW,UPL
+Inner West Barbell Open Competition,2019-06-23,male - M73,Alan Ji,68.20,50,54,57,67,73,79,57,79,136,17,NSW,SYD
+Inner West Barbell Open Competition,2019-06-23,male - M81,Daniel Hutley,79.00,65,-70,70,90,92,94,70,94,164,40,ACT,PTC
+Inner West Barbell Open Competition,2019-06-23,male - M89,Mihir Marathe,84.90,47,50,55,67,72,-75,55,72,127,16,NSW,SYD
+Inner West Barbell Open Competition,2019-06-23,male - M102,Jesse Austin,99.00,85,89,-93,107,111,117,89,117,206,31,NSW,
+Inner West Barbell Open Competition,2019-06-23,male - M109+,Martin Mcgrath,111.40,88,93,96,135,142,-146,96,142,238,33,NSW,

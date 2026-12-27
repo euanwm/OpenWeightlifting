@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2022 Växjö,2022-09-09,male -55kg,Caspian RASMUSSEN,52.2,35.0,39.0,-42.0,47.0,50.0,-53.0,39.0,50.0,89.0,12,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,male -55kg,Izack KOSKELA,38.25,21.0,23.0,25.0,32.0,34.0,36.0,25.0,36.0,61.0,12,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,male -67kg,Fredrik LJUNGDAHL,63.55,-55.0,55.0,60.0,75.0,80.0,83.0,60.0,83.0,143.0,30,Värnamo AK
+Serie 3 2022 Växjö,2022-09-09,male -73kg,Tolga MOL,71.4,95.0,100.0,103.0,120.0,125.0,-130.0,103.0,125.0,228.0,37,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,male -73kg,Roy ANDERSSON,72.85,60.0,63.0,66.0,70.0,75.0,80.0,66.0,80.0,146.0,51,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,male -81kg,Ville STYRLIND,80.55,75.0,80.0,-83.0,95.0,-100.0,100.0,80.0,100.0,180.0,19,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,male -81kg,Linus ALVEHEIM,75.85,65.0,68.0,72.0,75.0,80.0,83.0,72.0,83.0,155.0,22,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,male -81kg,Henrik ANDERSSON,80.8,66.0,68.0,70.0,78.0,81.0,84.0,70.0,84.0,154.0,44,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,male -89kg,Per KARLSSON,85.65,68.0,71.0,-75.0,80.0,-87.0,87.0,71.0,87.0,158.0,23,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,male -89kg,Bastian SELANDER LARSSON,85.3,32.0,34.0,36.0,35.0,38.0,40.0,36.0,40.0,76.0,12,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,male -96kg,Kristoffer GLAAD,94.75,120.0,125.0,130.0,150.0,155.0,160.0,130.0,160.0,290.0,32,Värnamo AK
+Serie 3 2022 Växjö,2022-09-09,male -96kg,Max BONA,90.4,95.0,100.0,103.0,120.0,125.0,131.0,103.0,131.0,234.0,18,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,male -96kg,Jimmy LUND,90.8,-96.0,96.0,104.0,118.0,123.0,126.0,104.0,126.0,230.0,46,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,male -96kg,Elias LUNDQVIST,90.55,90.0,95.0,-100.0,115.0,-120.0,-120.0,95.0,115.0,210.0,22,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,male -96kg,Piotr ANDRUKIEWICZ,92.95,80.0,85.0,88.0,105.0,110.0,115.0,88.0,115.0,203.0,43,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,male -96kg,Max INGVARSSON,95.85,55.0,60.0,-64.0,75.0,80.0,83.0,60.0,83.0,143.0,17,Värnamo AK
+Serie 3 2022 Växjö,2022-09-09,male -96kg,Milton ARVIDSSON,91.35,52.0,55.0,57.0,64.0,68.0,70.0,57.0,70.0,127.0,14,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,male -96kg,Jerker KARLSSON,95.75,-95.0,-95.0,-95.0,125.0,-131.0,-131.0,0.0,125.0,0.0,43,Värnamo AK
+Serie 3 2022 Växjö,2022-09-09,male -102kg,Elias AXELSSON,98.45,95.0,-100.0,100.0,115.0,-120.0,-120.0,100.0,115.0,215.0,18,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,male -109kg,Daniel SANDBERG,105.6,70.0,75.0,81.0,90.0,96.0,101.0,81.0,101.0,182.0,52,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,male +109kg,Elvis PERSSON,113.1,83.0,-85.0,85.0,110.0,116.0,-120.0,85.0,116.0,201.0,16,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,female -49  kg,Saga HEISKANEN,46.45,34.0,36.0,38.0,42.0,44.0,46.0,38.0,46.0,84.0,13,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,female -59kg,Millie KARLSSON,58.4,45.0,48.0,51.0,65.0,68.0,70.0,51.0,70.0,121.0,15,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,female -64kg,Freya KOSKELA,59.45,58.0,61.0,64.0,77.0,79.0,83.0,64.0,83.0,147.0,13,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,female -64kg,Sara LUNDGREN,59.1,50.0,53.0,-55.0,65.0,68.0,73.0,53.0,73.0,126.0,26,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,female -71kg,Liv ORTIZ ANDERSON,64.2,60.0,65.0,-70.0,80.0,85.0,-87.0,65.0,85.0,150.0,26,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,female -71kg,Wilma SAMUELSSON OLSSON,68.6,37.0,40.0,-44.0,58.0,63.0,-66.0,40.0,63.0,103.0,20,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,female -71kg,Matilda MATTSSON,65.95,43.0,45.0,-48.0,52.0,-54.0,54.0,45.0,54.0,99.0,23,Olofströms FK
+Serie 3 2022 Växjö,2022-09-09,female -76kg,Sabina HJELMBERG,75.35,65.0,70.0,75.0,80.0,85.0,90.0,75.0,90.0,165.0,30,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,female -76kg,Maria HJALMARSSON,74.25,57.0,62.0,65.0,75.0,79.0,82.0,65.0,82.0,147.0,31,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,female -76kg,Alice ENGSTRÖM,75.55,53.0,-56.0,56.0,63.0,67.0,71.0,56.0,71.0,127.0,16,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,female -76kg,Anna ROSÉN,73.4,43.0,45.0,48.0,50.0,52.0,55.0,48.0,55.0,103.0,39,Växjö AK
+Serie 3 2022 Växjö,2022-09-09,female -81kg,Emmie OLSSON,77.15,43.0,46.0,-49.0,-53.0,53.0,-57.0,46.0,53.0,99.0,18,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,female -87kg,Josefine HASSESSON,81.95,66.0,69.0,72.0,-85.0,86.0,-90.0,72.0,86.0,158.0,32,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,female -87kg,Rebecca AHLENIUS,86.2,55.0,59.0,61.0,72.0,76.0,78.0,61.0,78.0,139.0,29,Ronneby AK
+Serie 3 2022 Växjö,2022-09-09,female +87kg,Elina BÖRJESSON,87.65,-64.0,65.0,68.0,82.0,86.0,90.0,68.0,90.0,158.0,19,Ronneby AK

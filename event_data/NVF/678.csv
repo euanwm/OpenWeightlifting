@@ -1,6 +1,14 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Regionsmesterskap,2024-06-08,male - Junior Menn,Emil Martin Harcourt,89,80,85,90,105,110,-115,90,110,200
-Larvik AK Regionsmesterskap,2024-06-08,male - Ungdom Menn,Leonardo Løvenfalck,89,48,50,53,55,58,60,53,60,113
-Larvik AK Regionsmesterskap,2024-06-08,male - Ungdom Menn,Oliver Mitseim-Haugan,81,75,80,86,105,110,115,86,115,201
-Larvik AK Regionsmesterskap,2024-06-08,male - Junior Menn,Ulrik Lie-Haugen,96,94,98,-102,120,124,-128,98,124,222
-Larvik AK Regionsmesterskap,2024-06-08,male - Junior Menn,William A. Christiansen,102,111,-115,117,138,-144,-144,117,138,255
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Regionsmesterskap,2024-06-08,male - Junior Menn 89kg,Emil Martin Harcourt,0,80,85,90,105,110,-115,90,110,200,0,Tønsberg-Kam.,Junior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,male - Ungdom Menn 89kg,Leonardo Løvenfalck,0,48,50,53,55,58,60,53,60,113,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,male - Junior Menn 96kg,Ulrik Lie-Haugen,0,94,98,-102,120,124,-128,98,124,222,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,male - Junior Menn 102kg,William A. Christiansen,0,111,-115,117,138,-144,-144,117,138,255,0,Larvik AK,Junior Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,male - Ungdom Menn 81kg,Oliver Mitseim-Haugan,0,75,80,86,105,110,115,86,115,201,0,Tønsberg-Kam.,Ungdom Menn,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 64kg,Elnaz Tajik,0,35,39,41,48,51,-53,41,51,92,0,Tønsberg-Kam.,Ungdom Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,female - Senior Kvinner 76kg,Fride Olsen Mork,0,55,58,-61,73,77,-80,58,77,135,0,Grenland AK,Senior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 59kg,Ingvild Holm,0,42,-45,45,-54,-54,-54,45,0.0,0.0,0,Grenland AK,Ungdom Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,female - Senior Kvinner 71kg,Lotte Marie Gule Andervik,0,55,58,60,70,73,75,60,75,135,0,Grenland AK,Senior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,female - Senior Kvinner 64kg,Martina Elise Gregersen,0,55,58,62,70,75,78,62,78,140,0,Grenland AK,Senior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,female - Senior Kvinner 76kg,Mia Mundal,0,80,85,-87,-110,-115,-115,85,0.0,0.0,0,Tønsberg-Kam.,Senior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,female - Senior Kvinner 59kg,Rebekka Tao Jacobsen,0,76,78,-79,101,104,-107,78,104,182,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Regionsmesterskap,2024-06-08,female - Senior Kvinner 87kg,Solfrid Koanda,0,105,110,0,135,0,0,110,135,245,0,Larvik AK,Senior Kvinner,Stavernhallen

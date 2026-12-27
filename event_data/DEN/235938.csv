@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+EM U23,2015-10-03,male -94           kg,Simon Kastbjerg Darville,93.95,126.0,131.0,136.0,-160.0,-165.0,-165.0,136.0,0.0,0.0,22,Bagsværd VK
+EM U23,2015-10-03,female -63           kg,Sara Ellegaard,61.65,65.0,68.0,-70.0,84.0,88.0,90.0,68.0,90.0,158.0,22,AK Jyden
+EM U23,2015-10-03,female -69           kg,Mette Fasmila Pedersen,68.35,69.0,73.0,75.0,80.0,-83.0,84.0,75.0,84.0,159.0,22,AK Viking

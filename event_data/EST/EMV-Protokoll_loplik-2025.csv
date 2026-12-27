@@ -1,0 +1,47 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Eesti meistrivõistlused,2025-03-08,female N -55kg,Ann Helen Eelmets,54.1,-50.0,-50.0,50.0,68.0,-72.0,72.0,50.0,72.0,122.0,19,Sparta
+Eesti meistrivõistlused,2025-03-08,female N -59kg,Marta Tõnurist,58.3,48.0,-50.0,-51.0,57.0,-59.0,-60.0,48.0,57.0,105.0,15,EDU
+Eesti meistrivõistlused,2025-03-08,female N -59kg,Claudia Casagrande / va,56.3,52.0,54.0,-56.0,69.0,-73.0,-73.0,54.0,69.0,123.0,29,Sparta
+Eesti meistrivõistlused,2025-03-08,female N -64kg,Jekaterina Gritsinina,63.0,54.0,56.0,-58.0,80.0,85.0,-88.0,56.0,85.0,141.0,30,individuaal
+Eesti meistrivõistlused,2025-03-08,female N -64kg,Jevgenia Aršavskaja,62.4,-58.0,58.0,-61.0,70.0,-75.0,75.0,58.0,75.0,133.0,40,Albatros
+Eesti meistrivõistlused,2025-03-08,female N -76kg,Maigi Kaljuste,73.5,45.0,-51.0,-51.0,75.0,-80.0,83.0,45.0,83.0,128.0,41,SK +35
+Eesti meistrivõistlused,2025-03-08,female N -76kg,Mona Saar,73.9,73.0,78.0,-81.0,85.0,90.0,95.0,78.0,95.0,173.0,23,Mäksa SK
+Eesti meistrivõistlused,2025-03-08,female N -81kg,Liisbeth Rosenstein,81.0,55.0,-60.0,-60.0,70.0,0.0,0.0,55.0,70.0,125.0,20,Mäksa SK
+Eesti meistrivõistlused,2025-03-08,female N -81kg,Alice Trei,80.5,61.0,64.0,-66.0,-76.0,-76.0,76.0,64.0,76.0,140.0,17,Sparta
+Eesti meistrivõistlused,2025-03-08,female N -87kg,Kerli Puusepp,85.4,68.0,73.0,-76.0,79.0,-83.0,-83.0,73.0,79.0,152.0,33,individuaal
+Eesti meistrivõistlused,2025-03-08,female N +87kg,Heleri Kolkkanen,88.9,-70.0,70.0,73.0,85.0,90.0,93.0,73.0,93.0,166.0,28,individuaal
+Eesti meistrivõistlused,2025-03-08,female N +87kg,Inger Iris Prants,96.2,-68.0,68.0,-71.0,82.0,-87.0,-87.0,68.0,82.0,150.0,16,Vargamäe
+Eesti meistrivõistlused,2025-03-08,female N +87kg,Adelle Ader,99.4,86.0,-89.0,-90.0,90.0,95.0,100.0,86.0,100.0,186.0,22,individuaal
+Eesti meistrivõistlused,2025-03-08,male M -55kg,Daniel Purk,46.1,45.0,-50.0,-50.0,0.0,0.0,0.0,45.0,0.0,0.0,15,Vargamäe
+Eesti meistrivõistlused,2025-03-08,male M -55kg,Nikita Silin,54.4,57.0,-60.0,60.0,-77.0,77.0,80.0,60.0,80.0,140.0,15,Jõud Junior
+Eesti meistrivõistlused,2025-03-08,male M -61kg,Mark Fljaum,56.6,81.0,0.0,0.0,98.0,-102.0,-105.0,81.0,98.0,179.0,17,Jõud Junior
+Eesti meistrivõistlused,2025-03-08,male M -67kg,Nikita Merkurjev,66.6,88.0,-92.0,-92.0,100.0,105.0,0.0,88.0,105.0,193.0,15,Jõud Junior
+Eesti meistrivõistlused,2025-03-08,male M -73kg,Mattias Mättik,71.6,79.0,84.0,-90.0,95.0,101.0,105.0,84.0,105.0,189.0,22,SK Olustvere
+Eesti meistrivõistlused,2025-03-08,male M -73kg,Artur Špalov,70.5,88.0,-92.0,-92.0,100.0,-105.0,-105.0,88.0,100.0,188.0,17,SK Olümpionik
+Eesti meistrivõistlused,2025-03-08,male M -73kg,Ivan Vorobjov,71.9,90.0,95.0,97.0,-108.0,111.0,-115.0,97.0,111.0,208.0,0,EDU
+Eesti meistrivõistlused,2025-03-08,male M -73kg,Maiko Sepp,79.2,105.0,-112.0,-115.0,127.0,135.0,0.0,105.0,135.0,240.0,28,Mäksa SK
+Eesti meistrivõistlused,2025-03-08,male M -73kg,Aleksei Kolotkov,81.0,75.0,-77.0,-77.0,-95.0,-95.0,95.0,75.0,95.0,170.0,40,Albatros
+Eesti meistrivõistlused,2025-03-08,male M -89kg,Alexander Moiseenko,84.5,122.0,127.0,0.0,145.0,150.0,-154.0,127.0,150.0,277.0,22,Jõud Junior
+Eesti meistrivõistlused,2025-03-08,male M -89kg,Lauri Naarits,81.1,-95.0,-97.0,100.0,-127.0,-129.0,-129.0,100.0,0.0,0.0,34,EDU
+Eesti meistrivõistlused,2025-03-08,male M -89kg,Vjatšeslav Sas,84.7,80.0,-83.0,-83.0,100.0,105.0,110.0,80.0,110.0,190.0,25,Albatros
+Eesti meistrivõistlused,2025-03-08,male M -89kg,Richard Maala,87.8,-105.0,105.0,110.0,120.0,127.0,-132.0,110.0,127.0,237.0,25,EDU
+Eesti meistrivõistlused,2025-03-08,male M -89kg,Artjom Jeršov,86.5,78.0,-81.0,-81.0,-98.0,98.0,-100.0,78.0,98.0,176.0,18,EDU
+Eesti meistrivõistlused,2025-03-08,male M -89kg,Leon Kann,82.5,-90.0,-90.0,-90.0,0.0,0.0,0.0,0.0,0.0,0.0,28,EDU
+Eesti meistrivõistlused,2025-03-08,male M -89kg,Henry Tikut,86.0,-81.0,85.0,-95.0,-100.0,100.0,-110.0,85.0,100.0,185.0,19,SK Olustvere
+Eesti meistrivõistlused,2025-03-08,male M -89kg,Kait Viks,88.2,-95.0,95.0,-98.0,110.0,116.0,120.0,95.0,120.0,215.0,18,Vargamäe
+Eesti meistrivõistlused,2025-03-08,male M -96kg,Aleksei Kuzmin,95.6,128.0,-132.0,0.0,-158.0,-158.0,-163.0,128.0,0.0,0.0,18,EDU
+Eesti meistrivõistlused,2025-03-08,male M -96kg,Leho Pent,90.3,135.0,145.0,-150.0,164.0,180.0,-185.0,145.0,180.0,325.0,35,Vargamäe
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Andres Viksi,98.0,130.0,135.0,140.0,150.0,157.0,165.0,140.0,165.0,305.0,36,SK Olustvere
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Teet Karbus,99.4,111.0,117.0,-122.0,146.0,152.0,156.0,117.0,156.0,273.0,27,Vargamäe
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Miko Lilleorg,98.4,125.0,132.0,-137.0,-150.0,-155.0,-155.0,132.0,0.0,0.0,27,Sparta
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Gabriel Künnapuu,98.6,85.0,92.0,100.0,110.0,118.0,125.0,100.0,125.0,225.0,22,SK Olustvere
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Mati Karbus,102.1,105.0,110.0,115.0,130.0,140.0,-146.0,115.0,140.0,255.0,29,Vargamäe
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Kerto Pärl,104.3,106.0,111.0,-116.0,131.0,-145.0,-146.0,111.0,131.0,242.0,32,Mäksa SK
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Jaanus Hiiemäe,103.5,96.0,102.0,107.0,115.0,129.0,133.0,107.0,133.0,240.0,51,.+35
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Dmitri Mill,102.7,-95.0,-95.0,-95.0,-115.0,-115.0,-115.0,0.0,0.0,0.0,17,EDU
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Johannes Muru,108.4,100.0,-105.0,-105.0,-130.0,130.0,-141.0,100.0,130.0,230.0,30,Sparta
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Lauri Rant,110.0,105.0,110.0,115.0,-130.0,135.0,-141.0,115.0,135.0,250.0,35,Sparta
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Roomet Väli,123.7,105.0,110.0,115.0,125.0,135.0,140.0,115.0,140.0,255.0,20,Vargamäe
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Matjus Mäger,112.5,100.0,-105.0,-105.0,120.0,-126.0,128.0,100.0,128.0,228.0,36,Sparta
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Kevin Martihhin,135.3,-101.0,103.0,106.0,126.0,131.0,136.0,106.0,136.0,242.0,32,Mäksa SK
+Eesti meistrivõistlused,2025-03-08,male M -102kg,Valdemar Verner Okspuu,122.5,100.0,105.0,-111.0,0.0,0.0,0.0,105.0,0.0,0.0,26,Sparta SK

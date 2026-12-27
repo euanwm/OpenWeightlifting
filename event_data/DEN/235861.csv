@@ -1,0 +1,56 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+AL-Bank Cup 2013,2013-10-05,male,Tim Kring,74.8,118.0,124.0,127.0,149.0,154.0,-157.0,127.0,154.0,281.0,23,IK 99
+AL-Bank Cup 2013,2013-10-05,male,Jeppe Nørgaard,92.7,135.0,140.0,143.0,160.0,-169.0,-169.0,143.0,160.0,303.0,25,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,male,Bahador Maleki,101.3,136.0,141.0,144.0,160.0,-0.0,-0.0,144.0,160.0,304.0,23,Ålholm IF
+AL-Bank Cup 2013,2013-10-05,male,Chris Gejl Gregersen,82.5,110.0,115.0,-120.0,126.0,131.0,-136.0,115.0,131.0,246.0,22,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,male,Peter Banke,86.0,100.0,110.0,-115.0,115.0,-125.0,130.0,110.0,130.0,240.0,44,VK 49
+AL-Bank Cup 2013,2013-10-05,male,Hans Bagge,106.0,100.0,105.0,110.0,140.0,150.0,-160.0,110.0,150.0,260.0,19,Ålholm IF
+AL-Bank Cup 2013,2013-10-05,male,Timmy Wæxfeldt,81.3,97.0,102.0,107.0,125.0,-130.0,-130.0,107.0,125.0,232.0,24,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,male,Nikolaj Vincentzen,87.5,100.0,-105.0,105.0,125.0,130.0,135.0,105.0,135.0,240.0,23,Ålholm IF
+AL-Bank Cup 2013,2013-10-05,male,Klaus Uggerhøj,82.1,100.0,105.0,-107.0,125.0,-130.0,-130.0,105.0,125.0,230.0,22,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Max Hildebrand,92.4,107.0,112.0,-115.0,125.0,130.0,-135.0,112.0,130.0,242.0,24,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,male,Samuel Smidt,107.2,120.0,-125.0,-130.0,135.0,-140.0,-140.0,120.0,135.0,255.0,29,Ålholm IF
+AL-Bank Cup 2013,2013-10-05,male,Morten Hannesbo,90.4,100.0,-105.0,107.0,125.0,130.0,-135.0,107.0,130.0,237.0,24,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,male,Morten Jakobsen,83.0,100.0,-103.0,103.0,118.0,122.0,-125.0,103.0,122.0,225.0,23,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Steffen Andersen,79.3,95.0,98.0,-101.0,115.0,120.0,-122.0,98.0,120.0,218.0,27,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Anders Galaly,94.2,-100.0,103.0,110.0,125.0,-133.0,-133.0,110.0,125.0,235.0,25,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,David Havmand,69.0,80.0,-85.0,88.0,105.0,110.0,-115.0,88.0,110.0,198.0,29,IK 99
+AL-Bank Cup 2013,2013-10-05,male,Nicolai Mainz,85.0,90.0,95.0,-100.0,115.0,120.0,125.0,95.0,125.0,220.0,25,IK 99
+AL-Bank Cup 2013,2013-10-05,male,Jens Aslak Hansen,93.3,102.0,-106.0,-106.0,-125.0,-125.0,125.0,102.0,125.0,227.0,25,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Jacob Heiner Søndergaard,59.4,75.0,80.0,-85.0,95.0,-100.0,-105.0,80.0,95.0,175.0,28,VK Kono
+AL-Bank Cup 2013,2013-10-05,male,Mads Fabricius,90.4,93.0,96.0,98.0,115.0,-120.0,-0.0,98.0,115.0,213.0,26,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Jesper Bruun Pedersen,89.7,-90.0,90.0,95.0,105.0,110.0,115.0,95.0,115.0,210.0,27,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,male,Christian Madsen,75.8,80.0,86.0,-90.0,106.0,-112.0,-0.0,86.0,106.0,192.0,19,VK Kono
+AL-Bank Cup 2013,2013-10-05,male,Kristian Juul,76.2,-75.0,75.0,-80.0,105.0,108.0,112.0,75.0,112.0,187.0,22,VK Kono
+AL-Bank Cup 2013,2013-10-05,male,Søren Damgaard,77.0,70.0,74.0,81.0,95.0,-102.0,102.0,81.0,102.0,183.0,27,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,male,Rasmus Nissen,61.9,65.0,68.0,-70.0,90.0,-94.0,-94.0,68.0,90.0,158.0,24,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Emil Larsen,93.7,-80.0,80.0,87.0,100.0,-107.0,107.0,87.0,107.0,194.0,21,HG Vægtløftning/Styrkeløft
+AL-Bank Cup 2013,2013-10-05,male,Kevin Nielsen,63.5,60.0,65.0,67.0,74.0,78.0,82.0,67.0,82.0,149.0,14,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Christoffer Jørgensen,58.2,50.0,55.0,-58.0,72.0,77.0,80.0,55.0,80.0,135.0,16,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Mads Cortz Andreasen,87.2,50.0,55.0,60.0,72.0,77.0,81.0,60.0,81.0,141.0,25,HG Vægtløftning/Styrkeløft
+AL-Bank Cup 2013,2013-10-05,male,William Pedersen,46.4,35.0,38.0,40.0,45.0,50.0,52.0,40.0,52.0,92.0,13,Forum
+AL-Bank Cup 2013,2013-10-05,male,Michael Kragh,91.2,53.0,56.0,60.0,72.0,77.0,81.0,60.0,81.0,141.0,33,HG Vægtløftning/Styrkeløft
+AL-Bank Cup 2013,2013-10-05,male,Thor Jensen,86.9,44.0,47.0,50.0,60.0,66.0,-70.0,50.0,66.0,116.0,13,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Oskar Hamborg Rosenkvist,62.4,37.0,-40.0,-40.0,54.0,-56.0,56.0,37.0,56.0,93.0,16,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Magnus Pedersen,71.1,38.0,-41.0,41.0,48.0,51.0,53.0,41.0,53.0,94.0,13,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Kim Lynge Pedersen,111.3,105.0,-115.0,-121.0,0.0,-0.0,-0.0,105.0,0.0,0.0,48,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,male,Nicolai Engtoft Mark,84.0,-100.0,-100.0,-100.0,100.0,110.0,-115.0,0.0,110.0,0.0,24,AK Jyden
+AL-Bank Cup 2013,2013-10-05,male,Frederik Rønne Pachler,92.6,-95.0,-95.0,-95.0,108.0,112.0,-115.0,0.0,112.0,0.0,25,AK Jyden
+AL-Bank Cup 2013,2013-10-05,female,Karina Hauge,66.7,-73.0,73.0,-79.0,87.0,90.0,-0.0,73.0,90.0,163.0,25,IK 99
+AL-Bank Cup 2013,2013-10-05,female,Ine Andersson,61.3,63.0,66.0,68.0,75.0,80.0,85.0,68.0,85.0,153.0,24,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,female,Sarah Troelsen Krarup,67.2,68.0,71.0,-73.0,-87.0,87.0,90.0,71.0,90.0,161.0,34,IK 99
+AL-Bank Cup 2013,2013-10-05,female,Sara Ellegaard,60.0,60.0,64.0,66.0,75.0,78.0,80.0,66.0,80.0,146.0,20,AK Jyden
+AL-Bank Cup 2013,2013-10-05,female,Pernille Sølund Wahlgren,70.6,65.0,-70.0,-70.0,85.0,-90.0,90.0,65.0,90.0,155.0,23,VK Kono
+AL-Bank Cup 2013,2013-10-05,female,Julie Brændsgaard,56.7,-55.0,55.0,-60.0,65.0,70.0,73.0,55.0,73.0,128.0,25,AK Jyden
+AL-Bank Cup 2013,2013-10-05,female,Helene Bach Kjær,53.8,48.0,51.0,-55.0,68.0,71.0,-74.0,51.0,71.0,122.0,22,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,female,Kristina Laugesen,46.2,46.0,-50.0,-50.0,57.0,-61.0,-61.0,46.0,57.0,103.0,29,AK Jyden
+AL-Bank Cup 2013,2013-10-05,female,Sandra Høgfeldt Jensen,54.9,51.0,-54.0,-54.0,60.0,64.0,-66.0,51.0,64.0,115.0,19,Løfteriet Vægtløftning
+AL-Bank Cup 2013,2013-10-05,female,Pernille Laursen,78.3,58.0,-61.0,61.0,75.0,-78.0,78.0,61.0,78.0,139.0,27,AK Jyden
+AL-Bank Cup 2013,2013-10-05,female,Cecilie Claville Christiansen,58.0,50.0,-53.0,53.0,63.0,-67.0,-67.0,53.0,63.0,116.0,21,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,female,Line Leth Nielsen,75.5,45.0,50.0,55.0,60.0,65.0,-72.0,55.0,65.0,120.0,21,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,female,Susanne Sørensen,69.7,-52.0,-52.0,52.0,60.0,-63.0,63.0,52.0,63.0,115.0,28,AK Jyden
+AL-Bank Cup 2013,2013-10-05,female,Anette Thomsen,57.5,-40.0,40.0,43.0,50.0,54.0,57.0,43.0,57.0,100.0,24,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,female,Maria Schmidt,40.3,26.0,29.0,30.0,40.0,43.0,45.0,30.0,45.0,75.0,12,Forum
+AL-Bank Cup 2013,2013-10-05,female,Nanna Filippa Habekost Berny,50.9,35.0,-37.0,37.0,45.0,-50.0,-50.0,37.0,45.0,82.0,13,Forum
+AL-Bank Cup 2013,2013-10-05,female,Nicole Kaare Frømming,81.2,43.0,46.0,49.0,53.0,57.0,-60.0,49.0,57.0,106.0,24,Sportshøjskolen
+AL-Bank Cup 2013,2013-10-05,female,Nathasja Elise Johnsen,41.1,20.0,22.0,24.0,-30.0,30.0,-33.0,24.0,30.0,54.0,10,Forum

@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Heimsmeistaramót IWF,1979-01-01,male 100 kg,Birgir Þór Borgþórsson,98.8,140.0,0.0,0.0,180.0,0.0,0.0,140.0,180.0,320.0,21,ICE,U23
+Heimsmeistaramót IWF,1979-01-01,male 100 kg,Guðmundur Sigurðsson,97.4,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,33,ICE,S
+Heimsmeistaramót IWF,1979-01-01,male 110 kg,Gústaf Agnarsson,109.0,162.5,0.0,0.0,195.0,0.0,0.0,162.5,195.0,357.5,27,ICE,S

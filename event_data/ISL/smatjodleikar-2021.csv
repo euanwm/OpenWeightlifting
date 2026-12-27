@@ -1,0 +1,28 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Smáþjóðleikar,2021-10-16,female 49 kg,Mara Strzykala,48.62,-58.0,58.0,-62.0,78.0,-81.0,82.0,58.0,82.0,140.0,29,LUX,S
+Smáþjóðleikar,2021-10-16,female 55 kg,Noemi Nanna,54.75,60.0,63.0,66.0,75.0,-78.0,-80.0,66.0,75.0,141.0,20,RSM,U20
+Smáþjóðleikar,2021-10-16,female 59 kg,Demetra Ioannou,57.32,60.0,-64.0,-64.0,75.0,78.0,82.0,60.0,82.0,142.0,28,CYP,S
+Smáþjóðleikar,2021-10-16,female 64 kg,Amalía Ósk Sigurðardóttir,62.2,77.0,-80.0,81.0,-100.0,-101.0,101.0,81.0,101.0,182.0,24,ICE,S
+Smáþjóðleikar,2021-10-16,female 64 kg,Lilia Kiriakidou,63.31,55.0,58.0,-60.0,65.0,-68.0,68.0,58.0,68.0,126.0,25,CYP,S
+Smáþjóðleikar,2021-10-16,female 71 kg,Eygló Fanndal Sturludóttir,68.81,82.0,86.0,90.0,103.0,106.0,-112.0,90.0,106.0,196.0,20,ICE,U20
+Smáþjóðleikar,2021-10-16,female 71 kg,Roberta Tabone,69.22,78.0,81.0,84.0,100.0,103.0,105.0,84.0,105.0,189.0,27,MLT,S
+Smáþjóðleikar,2021-10-16,female 71 kg,Yasmin Zammit Stevens,65.07,83.0,-85.0,85.0,102.0,-105.0,-105.0,85.0,102.0,187.0,28,MLT,S
+Smáþjóðleikar,2021-10-16,female 71 kg,Jennifer Pasta,65.95,55.0,60.0,-65.0,78.0,83.0,86.0,60.0,86.0,146.0,29,MON,S
+Smáþjóðleikar,2021-10-16,female 71 kg,Carlotta Bulzoni,67.11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22,RSM,U23
+Smáþjóðleikar,2021-10-16,female 81 kg,Emanuelle Terrisse,77.34,50.0,53.0,55.0,57.0,61.0,65.0,55.0,65.0,120.0,41,MON,M40
+Smáþjóðleikar,2021-10-16,male 73 kg,Árni Rúnar Baldursson,71.99,110.0,-113.0,-115.0,-135.0,-135.0,135.0,110.0,135.0,245.0,26,ICE,S
+Smáþjóðleikar,2021-10-16,male 73 kg,Pantelis Papadopoulos,70.18,90.0,95.0,100.0,120.0,125.0,-128.0,100.0,125.0,225.0,17,CYP,U17
+Smáþjóðleikar,2021-10-16,male 73 kg,Jean Cenestrier,69.91,70.0,80.0,83.0,100.0,105.0,110.0,83.0,110.0,193.0,55,MON,M55
+Smáþjóðleikar,2021-10-16,male 73 kg,Einar Ingi Jónsson,71.22,100.0,106.0,-108.0,-125.0,-125.0,-125.0,106.0,0.0,0.0,25,ICE,S
+Smáþjóðleikar,2021-10-16,male 81 kg,Daníel Róbertsson,80.0,110.0,116.0,-121.0,130.0,135.0,-140.0,116.0,135.0,251.0,30,ICE,S
+Smáþjóðleikar,2021-10-16,male 81 kg,Shaun Ciantar,78.26,100.0,105.0,-109.0,118.0,-123.0,-125.0,105.0,118.0,223.0,28,MLT,S
+Smáþjóðleikar,2021-10-16,male 81 kg,Para Simone,76.14,75.0,78.0,-81.0,-100.0,100.0,105.0,78.0,105.0,183.0,30,RSM,S
+Smáþjóðleikar,2021-10-16,male 81 kg,Jonathan Rolando,79.72,-70.0,70.0,75.0,-90.0,90.0,95.0,75.0,95.0,170.0,31,MON,S
+Smáþjóðleikar,2021-10-16,male 81 kg,Riccardo Incenito,74.27,-65.0,-65.0,65.0,-80.0,80.0,85.0,65.0,85.0,150.0,24,RSM,S
+Smáþjóðleikar,2021-10-16,male 89 kg,Antonis Martasidis,88.84,135.0,140.0,-145.0,170.0,180.0,0.0,140.0,180.0,320.0,29,CYP,S
+Smáþjóðleikar,2021-10-16,male 89 kg,Andreas Constantiniou,82.21,107.0,-112.0,117.0,135.0,-142.0,145.0,117.0,145.0,262.0,34,CYP,S
+Smáþjóðleikar,2021-10-16,male 89 kg,Anton Micallef,83.69,107.0,112.0,-117.0,130.0,135.0,-138.0,112.0,135.0,247.0,30,MLT,S
+Smáþjóðleikar,2021-10-16,male 89 kg,Julien Ramos,81.93,-85.0,85.0,0.0,-115.0,-115.0,-115.0,85.0,0.0,0.0,32,MON,S
+Smáþjóðleikar,2021-10-16,male 96 kg,Alexios Kaarakat Sonis,92.22,115.0,119.0,-122.0,-140.0,-143.0,146.0,119.0,146.0,265.0,22,LUX,U23
+Smáþjóðleikar,2021-10-16,male 102 kg,Augustin Gianni,99.91,95.0,-100.0,-100.0,-125.0,-125.0,125.0,95.0,125.0,220.0,36,RSM,M35
+Smáþjóðleikar,2021-10-16,male 109 kg,Vlad Baldacchino,104.03,125.0,126.0,-135.0,150.0,157.0,-162.0,126.0,157.0,283.0,26,MLT,S

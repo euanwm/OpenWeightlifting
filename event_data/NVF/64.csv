@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Oslo AK Seriestevne,2023-01-12,male - Veteran Menn over 35,Andreas Nordmo Skauen,96,75,78,-80,88,93,98,78,98,176
-Oslo AK Seriestevne,2023-01-12,female - Senior Kvinner,Asta Rønning Fjærli,64,58,61,-63,-77,80,0,61,80,141
-Oslo AK Seriestevne,2023-01-12,male - Veteran Menn over 50,Lars-Thomas Grønlien,96,-80,80,-82,100,-102,-102,80,100,180
-Oslo AK Seriestevne,2023-01-12,male - Veteran Menn over 65,Pål Andersen,102,55,-57,57,67,-70,-70,57,67,124
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Oslo AK Seriestevne,2023-01-12,male - Veteran Menn over 35 96kg,Andreas Nordmo Skauen,0,75,78,-80,88,93,98,78,98,176,0,Oslo AK,Veteran Menn over 35,Økernveien
+Oslo AK Seriestevne,2023-01-12,female - Senior Kvinner 64kg,Asta Rønning Fjærli,0,58,61,-63,-77,80,0,61,80,141,0,Oslo AK,Senior Kvinner,Økernveien
+Oslo AK Seriestevne,2023-01-12,male - Veteran Menn over 50 96kg,Lars-Thomas Grønlien,0,-80,80,-82,100,-102,-102,80,100,180,0,Oslo AK,Veteran Menn over 50,Økernveien
+Oslo AK Seriestevne,2023-01-12,male - Veteran Menn over 65 102kg,Pål Andersen,0,55,-57,57,67,-70,-70,57,67,124,0,Oslo AK,Veteran Menn over 65,Økernveien

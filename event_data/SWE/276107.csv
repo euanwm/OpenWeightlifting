@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 2019 Göteborg,2019-03-31,male,Ivar OLSSON,91.7,115.0,122.0,130.0,145.0,155.0,160.0,130.0,160.0,290.0,25,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Mathias BERGMAN,111.4,120.0,127.0,-132.0,140.0,153.0,160.0,127.0,160.0,287.0,30,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Emil VIGREN,88.2,100.0,108.0,-115.0,130.0,140.0,150.0,108.0,150.0,258.0,27,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,male,Alexander EDQVIST,71.2,95.0,100.0,104.0,-120.0,120.0,125.0,104.0,125.0,229.0,24,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Charlie KARLSSON,85.9,100.0,105.0,110.0,130.0,135.0,-138.0,110.0,135.0,245.0,26,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Ted OLSSON GUNHAMN,88.2,102.0,107.0,-110.0,133.0,140.0,-143.0,107.0,140.0,247.0,25,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Viktor MUNCK-LARSSON,94.7,100.0,108.0,115.0,130.0,138.0,-145.0,115.0,138.0,253.0,22,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,male,Felix HENRIKSSON,80.5,95.0,100.0,104.0,120.0,125.0,130.0,104.0,130.0,234.0,23,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Anäs MUHIADDIN,66.4,84.0,88.0,-91.0,115.0,-120.0,-120.0,88.0,115.0,203.0,28,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Björn JOHANSSON,75.3,90.0,96.0,-102.0,105.0,110.0,-120.0,96.0,110.0,206.0,30,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,male,Daniel VIGREN,91.0,90.0,98.0,-103.0,120.0,-127.0,-132.0,98.0,120.0,218.0,31,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,male,Simon LARSSON,81.6,90.0,-95.0,-98.0,105.0,112.0,-117.0,90.0,112.0,202.0,26,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,male,Anton JOHANSSON,95.1,80.0,85.0,-90.0,95.0,100.0,-105.0,85.0,100.0,185.0,23,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,male,Viggo BJÖRK,44.0,40.0,43.0,46.0,50.0,54.0,58.0,46.0,58.0,104.0,14,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Manh NGUYEN,61.8,-55.0,55.0,60.0,70.0,75.0,-78.0,60.0,75.0,135.0,29,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,male,Alexander TALJEGÅRD,88.6,-112.0,-112.0,-113.0,-135.0,-0.0,-0.0,0.0,0.0,0.0,30,Fysiken AK
+Serie 2 2019 Göteborg,2019-03-31,female,Louise WICKSTRÖM,69.0,75.0,79.0,-82.0,95.0,100.0,104.0,79.0,104.0,183.0,28,Falu AK
+Serie 2 2019 Göteborg,2019-03-31,female,Julia PETTERSSON,63.4,72.0,-75.0,-77.0,-92.0,93.0,97.0,72.0,97.0,169.0,20,Falu AK
+Serie 2 2019 Göteborg,2019-03-31,female,Lovisa BUNDGAARD,74.9,77.0,81.0,85.0,85.0,90.0,95.0,85.0,95.0,180.0,27,Falu AK
+Serie 2 2019 Göteborg,2019-03-31,female,Mimi PELLING,73.4,70.0,75.0,-81.0,90.0,95.0,-100.0,75.0,95.0,170.0,26,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,female,Kaitlynne RAHNER,84.8,-75.0,75.0,79.0,95.0,100.0,-105.0,79.0,100.0,179.0,26,Falu AK
+Serie 2 2019 Göteborg,2019-03-31,female,Nerma SARKIS KRIKOR,58.7,60.0,65.0,69.0,73.0,-78.0,78.0,69.0,78.0,147.0,23,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,female,Matilda HJÄLTERYD,75.6,72.0,75.0,-77.0,-90.0,90.0,-93.0,75.0,90.0,165.0,26,Fysiken AK
+Serie 2 2019 Göteborg,2019-03-31,female,Linnea DAHLIN,63.5,63.0,67.0,-70.0,-83.0,83.0,-86.0,67.0,83.0,150.0,28,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,female,Tilde MUHRMAN,57.6,50.0,53.0,56.0,69.0,73.0,-76.0,56.0,73.0,129.0,14,Falu AK
+Serie 2 2019 Göteborg,2019-03-31,female,Julia GUTMAN,56.8,47.0,50.0,53.0,65.0,70.0,73.0,53.0,73.0,126.0,27,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,female,Lotta CORNELIUSSON,73.9,-60.0,60.0,64.0,78.0,82.0,-86.0,64.0,82.0,146.0,28,Fysiken AK
+Serie 2 2019 Göteborg,2019-03-31,female,Sascha Andreasson Johannisson,62.7,50.0,53.0,-58.0,70.0,75.0,80.0,53.0,80.0,133.0,38,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,female,Ida WALLIN,53.6,45.0,50.0,-53.0,63.0,69.0,-71.0,50.0,69.0,119.0,14,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,female,Cecilia ISAKSSON,73.5,65.0,-70.0,-72.0,-78.0,78.0,-84.0,65.0,78.0,143.0,33,Fysiken AK
+Serie 2 2019 Göteborg,2019-03-31,female,Maria LÄNGFORS,73.2,50.0,55.0,62.0,75.0,80.0,-86.0,62.0,80.0,142.0,22,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,female,Emelie SENGENBJERG,54.2,-55.0,55.0,-60.0,63.0,-70.0,-70.0,55.0,63.0,118.0,28,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,female,Sanna LINDBLOM,59.6,48.0,52.0,56.0,62.0,65.0,67.0,56.0,67.0,123.0,28,Crossfit Gårda AK
+Serie 2 2019 Göteborg,2019-03-31,female,Helena ÅHLEN,56.6,45.0,50.0,52.0,55.0,60.0,-63.0,52.0,60.0,112.0,22,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,female,Nasrin MOSAWI,44.1,-38.0,-40.0,40.0,50.0,-55.0,-55.0,40.0,50.0,90.0,29,Mossebergs AK
+Serie 2 2019 Göteborg,2019-03-31,female,Zara HEDLUND,74.9,55.0,-60.0,-60.0,68.0,73.0,-77.0,55.0,73.0,128.0,29,Fysiken AK
+Serie 2 2019 Göteborg,2019-03-31,female,Lisa JOHNSSON,58.7,45.0,47.0,-49.0,-60.0,-60.0,60.0,47.0,60.0,107.0,32,Fysiken AK
+Serie 2 2019 Göteborg,2019-03-31,female,Agnes ERIKSSON,67.1,18.0,20.0,-22.0,23.0,26.0,30.0,20.0,30.0,50.0,10,Östersunds AK

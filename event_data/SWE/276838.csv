@@ -1,0 +1,30 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2023 Kristianstad,2023-09-03,male -55kg,Enzo PEDERSEN,49.86,36.0,38.0,40.0,45.0,47.0,-49.0,40.0,47.0,87.0,14,C4 KS
+Serie 3 2023 Kristianstad,2023-09-03,male -55kg,Ensio RAMQUIST,51.88,-33.0,33.0,35.0,38.0,40.0,42.0,35.0,42.0,77.0,12,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -73kg,Ronald SANDERBERG,71.31,55.0,60.0,63.0,71.0,74.0,76.0,63.0,76.0,139.0,72,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -81kg,Oliver PERSSON,78.83,95.0,-102.0,103.0,110.0,116.0,125.0,103.0,125.0,228.0,16,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -81kg,Max ADERSJÖ,75.9,80.0,83.0,-86.0,105.0,-109.0,112.0,83.0,112.0,195.0,21,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -89kg,Benny PERSSON,88.54,90.0,95.0,98.0,120.0,128.0,-131.0,98.0,128.0,226.0,46,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -96kg,Linus PERSSON,94.9,95.0,-102.0,-103.0,125.0,135.0,142.0,95.0,142.0,237.0,18,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -102kg,Victor GÖRANSSON MÖLLER,97.14,88.0,90.0,93.0,119.0,125.0,131.0,93.0,131.0,224.0,19,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -102kg,Rickard PERSSON,101.69,85.0,-90.0,90.0,115.0,120.0,123.0,90.0,123.0,213.0,52,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -102kg,Carl-gunnar NILSSON,101.65,48.0,-51.0,51.0,60.0,63.0,65.0,51.0,65.0,116.0,73,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male -109kg,Joen VIKINGSSON SJÖBLOM,102.22,125.0,130.0,135.0,145.0,153.0,161.0,135.0,161.0,296.0,20,C4 KS
+Serie 3 2023 Kristianstad,2023-09-03,male -109kg,Anders BRORSSON,106.02,103.0,105.0,108.0,123.0,-127.0,128.0,108.0,128.0,236.0,36,C4 KS
+Serie 3 2023 Kristianstad,2023-09-03,male +109kg,Eddie FOGELBERG,116.84,90.0,100.0,110.0,120.0,130.0,141.0,110.0,141.0,251.0,17,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,male +109kg,Ulf INGVERT,112.06,70.0,75.0,80.0,95.0,100.0,105.0,80.0,105.0,185.0,61,C4 KS
+Serie 3 2023 Kristianstad,2023-09-03,female -45kg,Wilma ARVIDSSON,42.17,38.0,41.0,42.0,47.0,50.0,51.0,42.0,51.0,93.0,11,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -49  kg,Lovisa HAMMER,45.03,18.0,20.0,22.0,25.0,28.0,31.0,22.0,31.0,53.0,12,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -59kg,Greta ANDERSSON,56.75,-34.0,34.0,38.0,42.0,45.0,47.0,38.0,47.0,85.0,14,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -59kg,Miranda MALMBERG,56.08,32.0,34.0,36.0,37.0,41.0,-44.0,36.0,41.0,77.0,15,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -59kg,Lily AXELSSON,57.89,29.0,31.0,33.0,38.0,-41.0,-42.0,33.0,38.0,71.0,14,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -64kg,Margareta HAMMER,62.47,53.0,56.0,-60.0,73.0,76.0,-79.0,56.0,76.0,132.0,36,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -64kg,Åsa KALDERSTAM,60.21,40.0,41.0,42.0,50.0,55.0,0.0,42.0,55.0,97.0,43,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -71kg,Dajana BÖRJESSON,66.31,58.0,62.0,-65.0,75.0,-78.0,78.0,62.0,78.0,140.0,38,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -71kg,Sandra MÅRTENSSON,66.91,56.0,59.0,-63.0,75.0,78.0,81.0,59.0,81.0,140.0,41,C4 KS
+Serie 3 2023 Kristianstad,2023-09-03,female -71kg,Sofie ERIKSSON,64.07,53.0,57.0,59.0,63.0,67.0,71.0,59.0,71.0,130.0,19,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -71kg,Cecilia JÖNSSON,64.99,26.0,28.0,-30.0,33.0,-35.0,35.0,28.0,35.0,63.0,52,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -76kg,Wenche MALMGREN,73.42,67.0,72.0,78.0,85.0,88.0,92.0,78.0,92.0,170.0,32,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -76kg,Helene SVENSSON,75.31,55.0,60.0,63.0,68.0,-73.0,73.0,63.0,73.0,136.0,30,Sörby BoIS
+Serie 3 2023 Kristianstad,2023-09-03,female -76kg,Johanna BAGER-BJÖRZÉN,72.8,37.0,39.0,41.0,47.0,51.0,54.0,41.0,54.0,95.0,34,C4 KS
+Serie 3 2023 Kristianstad,2023-09-03,female -81kg,Siri FOGELBERG,78.0,54.0,58.0,60.0,65.0,70.0,74.0,60.0,74.0,134.0,15,Sörby BoIS

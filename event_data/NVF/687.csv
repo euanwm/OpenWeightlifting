@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2024-06-29,female - Senior Kvinner,Kjersti Skarvang Olsen,71,52,55,-60,62,65,-68,55,65,120
-Grenland AK Seriestevne,2024-06-29,male - Senior Menn,Mats Olsen,96,110,0,0,130,140,0,110,140,250
-Grenland AK Seriestevne,2024-06-29,male - Senior Menn,Victor Boquetale Gomez,102,100,110,115,120,130,140,115,140,255
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2024-06-29,female - Senior Kvinner 71kg,Kjersti Skarvang Olsen,0,52,55,-60,62,65,-68,55,65,120,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-06-29,male - Senior Menn 96kg,Mats Olsen,0,110,0,0,130,140,0,110,140,250,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2024-06-29,male - Senior Menn 102kg,Victor Boquetale Gomez,0,100,110,115,120,130,140,115,140,255,0,Grenland AK,Senior Menn,Porsgrunn

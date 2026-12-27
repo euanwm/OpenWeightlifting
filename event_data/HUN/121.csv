@@ -1,0 +1,48 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 60 kg,Molnár Botond,59.55,93.0,98.0,-100.0,110.0,115.0,121.0,98.0,121.0,219.0,19,Soroksári Súlyemelő és Szabadidősport Egyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 60 kg,Láng András Árpád,59.85,68.0,72.0,75.0,88.0,92.0,-95.0,75.0,92.0,167.0,18,Scarbantia Súlyemelő Egyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 60 kg,Lukács Szabolcs,56.95,63.0,66.0,-69.0,82.0,-85.0,-85.0,66.0,82.0,148.0,16,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 60 kg,Parádi Kende Márk,59.95,53.0,57.0,60.0,65.0,70.0,73.0,60.0,73.0,133.0,14,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 65 kg,Fekécs Noel,60.85,76.0,80.0,85.0,108.0,118.0,-129.0,85.0,118.0,203.0,18,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 65 kg,Orsós Dominik,64.35,-80.0,80.0,83.0,95.0,100.0,-105.0,83.0,100.0,183.0,15,ZTE Súlyemelő Klub,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 70 kg,Fekécs Gergő,69.95,-80.0,-80.0,80.0,100.0,-0.0,-0.0,80.0,100.0,180.0,19,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 75 kg,Bunász Gábor,71.25,110.0,-120.0,120.0,130.0,-143.0,-143.0,120.0,130.0,250.0,19,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 75 kg,Dani József Dávid,71.55,90.0,94.0,-96.0,110.0,113.0,116.0,94.0,116.0,210.0,18,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 75 kg,Gál Dávid Miklós,71.85,75.0,80.0,85.0,90.0,-101.0,101.0,85.0,101.0,186.0,19,Tatabányai Sport Club,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 85 kg,Lepkó Bence,83.35,121.0,-126.0,-130.0,151.0,155.0,-160.0,121.0,155.0,276.0,20,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 85 kg,Országh Botond,82.05,110.0,114.0,116.0,133.0,136.0,140.0,116.0,140.0,256.0,18,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 85 kg,Kovács Tamás Bálint,83.75,107.0,-112.0,112.0,138.0,-145.0,-145.0,112.0,138.0,250.0,20,Pécsi Súlyemelő Egyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 85 kg,Tamtom Áron,84.25,90.0,-95.0,95.0,120.0,-125.0,-128.0,95.0,120.0,215.0,17,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 85 kg,Boros Barnabás,82.25,92.0,97.0,-100.0,100.0,-0.0,-0.0,97.0,100.0,197.0,17,Győri Atlétikai Club – II. kerület Dózsa,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 85 kg,Gao Rui,82.15,80.0,-85.0,-85.0,90.0,97.0,-104.0,80.0,97.0,177.0,16,Soroksári Súlyemelő és Szabadidősport Egyesület,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 95 kg,Torma Szabolcs,91.75,85.0,88.0,91.0,110.0,115.0,-121.0,91.0,115.0,206.0,18,Soroksári Súlyemelő és Szabadidősport Egyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 95 kg,Túri Tamás,91.65,78.0,83.0,-86.0,98.0,103.0,107.0,83.0,107.0,190.0,16,Szegedi Lelkesedés SK,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 110 kg,Tamtom Péter Marcell,96.15,125.0,130.0,-135.0,160.0,165.0,-170.0,130.0,165.0,295.0,19,Veszprémi Egyetemi és Diák Atlétikai Club,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 110 kg,Simai Attila Kende,97.45,110.0,-115.0,-115.0,130.0,135.0,-0.0,110.0,135.0,245.0,16,Rákospalotai Egyetértés Atlétikai Club Sportiskola,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 110 kg,Mikovics Barnabás,109.95,82.0,-90.0,90.0,115.0,-126.0,-126.0,90.0,115.0,205.0,18,Nyíregyházi Vasutas Sport Club,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi 110 kg,Garai Balázs,109.55,75.0,-78.0,-78.0,95.0,-100.0,100.0,75.0,100.0,175.0,19,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,male férfi + 110 kg,Horváth Márk,142.15,110.0,116.0,-123.0,144.0,145.0,-156.0,116.0,145.0,261.0,19,Pécsi Súlyemelő Egyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 49 kg,Ari Éva Olivia,48.75,61.0,64.0,-0.0,72.0,76.0,80.0,64.0,80.0,144.0,19,Veszprémi Egyetemi és Diák Atlétikai Club,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 49 kg,Lóránt Jázmin Regina,39.75,52.0,56.0,-58.0,-70.0,70.0,-74.0,56.0,70.0,126.0,14,BKV Előre Sport Club Közhasznú Szervezet,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,female női 49 kg,Binszki Lili,48.55,37.0,40.0,42.0,50.0,53.0,55.0,42.0,55.0,97.0,15,Soroksári Súlyemelő és Szabadidősport Egyesület,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,female női 49 kg,Szopkó Eszter,48.25,38.0,40.0,-42.0,50.0,-53.0,-53.0,40.0,50.0,90.0,16,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,female női 53 kg,Garamvölgyi Kasszandra Míra,51.85,58.0,62.0,-0.0,73.0,77.0,80.0,62.0,80.0,142.0,18,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 53 kg,Gazda Leila,52.65,46.0,50.0,-53.0,55.0,-58.0,-58.0,50.0,55.0,105.0,14,Soroksári Súlyemelő és Szabadidősport Egyesület,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,female női 57 kg,Varga Hanga,55.45,50.0,53.0,56.0,65.0,68.0,72.0,56.0,72.0,128.0,18,BKV Előre Sport Club Közhasznú Szervezet,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 57 kg,Nagy Letícia,54.05,45.0,48.0,51.0,63.0,66.0,69.0,51.0,69.0,120.0,17,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,female női 57 kg,Nagy Korina,55.75,44.0,47.0,49.0,56.0,62.0,65.0,49.0,65.0,114.0,19,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 57 kg,Danics Boglárka,56.85,40.0,43.0,-45.0,54.0,-57.0,57.0,43.0,57.0,100.0,19,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 57 kg,Pusztai Kata,56.35,-43.0,43.0,45.0,52.0,54.0,-56.0,45.0,54.0,99.0,16,Győri Atlétikai Club – II. kerület Dózsa,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,female női 57 kg,Burai Anna,56.35,37.0,41.0,-44.0,49.0,52.0,57.0,41.0,57.0,98.0,13,Tatabányai Sport Club,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,female női 57 kg,Patai MIra,55.55,39.0,42.0,44.0,45.0,49.0,-52.0,44.0,49.0,93.0,14,KTE Súlyemelő és Birkózó Egyesület Kecskemét,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,female női 57 kg,Kelemen Vivien Julianna,56.15,-43.0,43.0,-0.0,50.0,-0.0,-0.0,43.0,50.0,93.0,13,Oroszlányi Szabadidő Egyesület,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,female női 61 kg,Tomasovszki Franciska,59.25,63.0,-70.0,-70.0,80.0,85.0,-0.0,63.0,85.0,148.0,20,Testvériség-Újpalota SE,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 61 kg,Töltl Jázmin,59.55,42.0,45.0,-48.0,52.0,-55.0,-55.0,45.0,52.0,97.0,17,Scarbantia Súlyemelő Egyesület,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,female női 61 kg,Kiss Panna,60.75,-64.0,-64.0,-64.0,-0.0,-0.0,-0.0,0.0,0.0,0.0,18,Veszprémi Egyetemi és Diák Atlétikai Club,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 69 kg,Mózes Hanna,68.95,55.0,60.0,66.0,71.0,76.0,81.0,66.0,81.0,147.0,14,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Serdülő
+Junior(U20) Országos Bajnokság,2026-10-24,female női 69 kg,Horváth Luca,61.85,-45.0,45.0,-50.0,65.0,70.0,-72.0,45.0,70.0,115.0,19,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 77 kg,Keresztes Dóra,70.95,72.0,75.0,78.0,95.0,99.0,-0.0,78.0,99.0,177.0,20,Baranyai Sportegyesület Tata,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női 86 kg,Fábián Léna,82.95,73.0,77.0,80.0,95.0,-102.0,103.0,80.0,103.0,183.0,20,Szerencs Város Sportegyesülete,Junior
+Junior(U20) Országos Bajnokság,2026-10-24,female női + 86 kg,Nagy Korina,123.55,66.0,68.0,71.0,-88.0,88.0,-91.0,71.0,88.0,159.0,17,Kisbér Város Sport és Szabadidő Sportegyesülete,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,female női + 86 kg,Gégény Anna Léna,112.05,60.0,-65.0,66.0,-80.0,84.0,-90.0,66.0,84.0,150.0,17,Szerencs Város Sportegyesülete,Ifjúsági
+Junior(U20) Országos Bajnokság,2026-10-24,female női + 86 kg,Márkus Kinga,89.35,50.0,52.0,54.0,60.0,63.0,67.0,54.0,67.0,121.0,15,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Serdülő

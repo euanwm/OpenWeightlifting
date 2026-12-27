@@ -1,12 +1,40 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn,Alexander Stormoen Bruun,65,67,69,-71,-78,78,81,69,81,150
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn,Lennart Hafsmo Vitsø,71,65,-68,68,84,87,-90,68,87,155
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn,Erik Orasmäe,71,75,-78,78,90,95,-98,78,95,173
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn,Samuel Dantas De Sousa Juliussen,71,80,-84,-87,98,103,108,80,108,188
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn,Andreas Kvame,71,73,76,78,-82,82,88,78,88,166
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn,Rene A. Rand Djupå,79,90,-92,92,105,108,0,92,108,200
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn,Jørgen Bysveen,79,-95,-95,95,117,-122,123,95,123,218
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn,Sindre Snekkestad-Bjønness,79,73,-78,78,95,100,104,78,104,182
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn,Tomack Sand,79,93,-96,97,120,125,-130,97,125,222
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn,Herman Wedvik,79,73,77,80,93,97,101,80,101,181
-Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn,Aksel Lykkebø Svorstøl,79,97,101,104,121,125,-131,104,125,229
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn 65kg,Alexander Stormoen Bruun,0,67,69,-71,-78,78,81,69,81,150,0,Nidelv IL,Ungdom Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn 71kg,Lennart Hafsmo Vitsø,0,65,-68,68,84,87,-90,68,87,155,0,Hitra VK,Ungdom Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 71kg,Erik Orasmäe,0,75,-78,78,90,95,-98,78,95,173,0,Tambarskjelvar IL,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 71kg,Samuel Dantas De Sousa Juliussen,0,80,-84,-87,98,103,108,80,108,188,0,Larvik AK,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn 71kg,Andreas Kvame,0,73,76,78,-82,82,88,78,88,166,0,Tambarskjelvar IL,Ungdom Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 79kg,Rene A. Rand Djupå,0,90,-92,92,105,108,0,92,108,200,0,Hitra VK,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn 79kg,Jørgen Bysveen,0,-95,-95,95,117,-122,123,95,123,218,0,T&IL National,Ungdom Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 79kg,Sindre Snekkestad-Bjønness,0,73,-78,78,95,100,104,78,104,182,0,Tønsberg-Kam.,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 79kg,Tomack Sand,0,93,-96,97,120,125,-130,97,125,222,0,Hitra VK,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn 79kg,Herman Wedvik,0,73,77,80,93,97,101,80,101,181,0,Nidelv IL,Ungdom Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 79kg,Aksel Lykkebø Svorstøl,0,97,101,104,121,125,-131,104,125,229,0,Tambarskjelvar IL,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 58kg,Heidi Nævdal,0,56,59,62,66,70,-74,62,70,132,0,AK Bjørgvin,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 63kg,Sandra Viktoria N. Amundsen,0,64,67,-69,78,80,82,67,82,149,0,AK Bjørgvin,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 63kg,Lea Berge Jensen,0,62,65,-68,-75,78,81,65,81,146,0,Vigrestad IK,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 63kg,Melissa Magnes,0,45,-48,48,60,63,-66,48,63,111,0,Spydeberg Atletene,Junior Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 48kg,Emine Tefre Grønnevik,0,44,47,-49,58,61,-63,47,61,108,0,Tambarskjelvar IL,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 48kg,Ingrid Skag Skjefstad,0,42,-45,45,55,59,62,45,62,107,0,AK Bjørgvin,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 53kg,Anine Sofie Fritz Almås,0,32,35,37,39,42,44,37,44,81,0,Nidelv IL,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 53kg,Marie Ravnestad Mykland,0,33,-35,35,48,51,54,35,54,89,0,Breimsbygda IL,Junior Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 58kg,Milla Bøckman,0,36,39,41,40,44,-47,41,44,85,0,Vigrestad IK,Junior Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 58kg,Vilma Kornelie Hetle,0,56,59,62,71,73,75,62,75,137,0,Trondheim AK,Junior Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn 88kg,Lyder Slagstad Aamot,0,77,81,83,97,101,104,83,104,187,0,Tambarskjelvar IL,Ungdom Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 88kg,Kristian Ege,0,100,103,105,-120,120,123,105,123,228,0,Vigrestad IK,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 88kg,Aaron Jensen Fauske,0,88,91,-94,108,112,115,91,115,206,0,Tambarskjelvar IL,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Ungdom Menn 88kg,Sondre Elias Fredriksen,0,95,100,103,113,118,-123,103,118,221,0,Nidelv IL,Ungdom Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 88kg,Alvolai Myrvang Røyseth,0,110,115,117,135,-140,140,117,140,257,0,Tambarskjelvar IL,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 88kg,Andreas Kvamsås Savland,0,84,88,-91,97,-101,-101,88,97,185,0,Tambarskjelvar IL,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 88kg,Jakub Ragnar Szigeti,0,75,-80,80,107,-110,-110,80,107,187,0,Stavanger AK,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 94kg,Olai Slagstad Aamot,0,90,94,97,120,-126,126,97,126,223,0,Tambarskjelvar IL,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 94kg,Jakub Karol Kudyba,0,98,103,-108,123,130,-133,103,130,233,0,Tambarskjelvar IL,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,male - Junior Menn 110kg,Nikolai K. Aadland,0,116,120,-124,150,-158,-158,120,150,270,0,AK Bjørgvin,Junior Menn,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 69kg,Mille Østli Dekke,0,45,48,51,62,66,-69,51,66,117,0,Spydeberg Atletene,Junior Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 69kg,Sigrid Johanne Røvik,0,-55,55,-61,-64,64,-68,55,64,119,0,Hitra VK,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 69kg,Elnaz Tajik,0,46,49,51,-55,63,-67,51,63,114,0,Tønsberg-Kam.,Junior Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 77kg,Ingeborg Liland,0,60,63,-65,73,77,-80,63,77,140,0,Vigrestad IK,Junior Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 77kg,Arwen Olea Dagsland Ravneng,0,34,36,38,50,53,-55,38,53,91,0,T&IL National,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Ungdom Kvinner 86kg,Vipawdee Meemhodjob,0,37,40,-44,48,52,57,40,57,97,0,Spydeberg Atletene,Ungdom Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 86kg,Hedda Øverli,0,82,-85,85,102,106,110,85,110,195,0,Tromsø AK,Junior Kvinner,Trivselshallen
+Breimsbygda IL Norgesmesterskap Junior,2026-04-25,female - Junior Kvinner 86kg,Nora Riiber,0,51,54,-57,63,67,-70,54,67,121,0,Nidelv IL,Junior Kvinner,Trivselshallen

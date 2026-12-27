@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Ålholm cup 2024,2024-09-21,male -44kg,Jacob Holmsten,39.8,20.0,22.0,-24.0,26.0,28.0,30.0,22.0,30.0,52.0,11,AK Viking
+Ålholm cup 2024,2024-09-21,male -44kg,Mathias Fløjstrup Lage,39.6,14.0,16.0,-18.0,18.0,20.0,22.0,16.0,22.0,38.0,11,AK Viking
+Ålholm cup 2024,2024-09-21,male -55kg,Jens Juul Lønqvist,54.3,30.0,33.0,35.0,38.0,41.0,45.0,35.0,45.0,80.0,12,AK Heros
+Ålholm cup 2024,2024-09-21,male -55kg,Frederik per Christiani,54.8,28.0,30.0,33.0,36.0,38.0,-40.0,33.0,38.0,71.0,12,AK Viking
+Ålholm cup 2024,2024-09-21,male -67kg,Jens Ole Frederiksen,64.6,40.0,-43.0,43.0,47.0,49.0,53.0,43.0,53.0,96.0,14,Bagsværd VK
+Ålholm cup 2024,2024-09-21,male -81kg,Jorge Nicolas Awwad Kokaly,75.9,72.0,-75.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,16,Bagsværd VK
+Ålholm cup 2024,2024-09-21,male -81kg,Markus Eduard Nielsen,76.2,50.0,53.0,56.0,67.0,72.0,77.0,56.0,77.0,133.0,17,Ålholm IF
+Ålholm cup 2024,2024-09-21,male -89kg,William Hichmann Madsen,86.6,115.0,120.0,-125.0,145.0,-0.0,-0.0,120.0,145.0,265.0,16,IK 99
+Ålholm cup 2024,2024-09-21,male -89kg,Emil Damgaard Lauridsen,87.6,45.0,50.0,-55.0,50.0,57.0,65.0,50.0,65.0,115.0,13,AK Heros
+Ålholm cup 2024,2024-09-21,male +102kg,Vitus Walløe Povlsen,121.7,50.0,55.0,63.0,65.0,72.0,-80.0,63.0,72.0,135.0,14,AK Heros
+Ålholm cup 2024,2024-09-21,female -35kg,Agnete Nissen,28.0,-18.0,18.0,20.0,23.0,25.0,-26.0,20.0,25.0,45.0,10,AK Viking
+Ålholm cup 2024,2024-09-21,female -40kg,Ida Marie Bjørnstrup,39.4,36.0,39.0,41.0,49.0,51.0,53.0,41.0,53.0,94.0,13,Ålholm IF
+Ålholm cup 2024,2024-09-21,female -40kg,Erika Holmsteen,39.6,16.0,18.0,-20.0,22.0,24.0,-26.0,18.0,24.0,42.0,9,AK Viking
+Ålholm cup 2024,2024-09-21,female -45kg,Eleanor Nørløv,42.0,19.0,21.0,-23.0,25.0,27.0,30.0,21.0,30.0,51.0,9,AK Viking
+Ålholm cup 2024,2024-09-21,female -49kg,Alberte Saugmann Schmidt,46.0,43.0,46.0,48.0,60.0,63.0,-66.0,48.0,63.0,111.0,14,AK Viking
+Ålholm cup 2024,2024-09-21,female -55kg,Dicte Aviaaja Bech,54.6,40.0,43.0,45.0,52.0,54.0,56.0,45.0,56.0,101.0,14,IK 99
+Ålholm cup 2024,2024-09-21,female -59kg,Leyla Muratov,58.5,64.0,68.0,-70.0,75.0,-79.0,-82.0,68.0,75.0,143.0,16,Ålholm IF
+Ålholm cup 2024,2024-09-21,female -59kg,Elin Franzen Nilsson,56.1,50.0,53.0,-56.0,60.0,65.0,70.0,53.0,70.0,123.0,14,AK Viking
+Ålholm cup 2024,2024-09-21,female -59kg,Smilla Dines Nørgaard,55.2,-42.0,42.0,44.0,53.0,55.0,57.0,44.0,57.0,101.0,12,AK Viking
+Ålholm cup 2024,2024-09-21,female -59kg,Edith Ilsøe Simmelkjær,56.6,39.0,42.0,-44.0,50.0,53.0,56.0,42.0,56.0,98.0,13,Bagsværd VK
+Ålholm cup 2024,2024-09-21,female -64kg,Rikke Christiani,62.7,62.0,-65.0,-65.0,73.0,-76.0,-76.0,62.0,73.0,135.0,15,AK Viking
+Ålholm cup 2024,2024-09-21,female -71kg,Emily lykke Nielsen,69.1,73.0,76.0,78.0,93.0,-97.0,-97.0,78.0,93.0,171.0,17,AK Viking
+Ålholm cup 2024,2024-09-21,female -71kg,Freja Stenbakken,69.4,71.0,-75.0,-79.0,85.0,90.0,-93.0,71.0,90.0,161.0,17,AK Jyden
+Ålholm cup 2024,2024-09-21,female -71kg,Ida Lodal,66.2,65.0,69.0,-71.0,82.0,-88.0,88.0,69.0,88.0,157.0,19,Ålholm IF
+Ålholm cup 2024,2024-09-21,female -76kg,Vibe Stendell Bøgedal,73.7,57.0,60.0,64.0,67.0,71.0,75.0,64.0,75.0,139.0,19,AK Atlas
+Ålholm cup 2024,2024-09-21,female +81kg,Aurelia Rebekka Pedersen,124.9,77.0,-81.0,-82.0,0.0,-0.0,-0.0,77.0,0.0,0.0,20,AK Atlas

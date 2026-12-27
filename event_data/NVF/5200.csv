@@ -1,8 +1,33 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner,Anine Sofie Fritz Almås,48,28,30,32,33,35,37,32,37,69
-Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner,Vilma Kornelie Hetle,58,51,54,56,63,66,68,56,68,124
-Nidelv IL Regionsmesterskap,2025-06-21,female - Senior Kvinner,Ronja Lenvik,63,-80,-80,-80,0,0,0,0.0,0.0,0.0
-Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner,Christel Svebak Mastad,44,10,12,13,-12,12,14,13,14,27
-Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner,Solveig Olsen,44,30,33,-34,40,44,46,33,46,79
-Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner,Sigrid Johanne Røvik,69,48,51,-54,58,-60,0,51,58,109
-Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner,Natali Siska,44,24,27,-29,34,37,40,27,40,67
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 48kg,Anine Sofie Fritz Almås,0,28,30,32,33,35,37,32,37,69,0,Nidelv IL,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 58kg,Vilma Kornelie Hetle,0,51,54,56,63,66,68,56,68,124,0,Trondheim AK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,female - Senior Kvinner 63kg,Ronja Lenvik,0,-80,-80,-80,0,0,0,0.0,0.0,0.0,0,Hitra VK,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 44kg,Christel Svebak Mastad,0,10,12,13,-12,12,14,13,14,27,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 44kg,Solveig Olsen,0,30,33,-34,40,44,46,33,46,79,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 69kg,Sigrid Johanne Røvik,0,48,51,-54,58,-60,0,51,58,109,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,female - Ungdom Kvinner 44kg,Natali Siska,0,24,27,-29,34,37,40,27,40,67,0,Hitra VK,Ungdom Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Brage Aurheim,0,14,16,18,20,-23,23,18,23,41,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 71kg,Lennart Hafsmo Vitsø,0,-60,60,-65,-78,-78,-78,60,0.0,0.0,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Steffen Svebak Mastad,0,20,23,-25,27,-30,-30,23,27,50,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Casper Moe-Akselsen,0,-18,18,20,25,27,29,20,29,49,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Kevin Moe-Akselsen,0,22,24,-26,28,-30,30,24,30,54,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Naser Mohammed,0,32,35,-37,43,45,47,35,47,82,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 79kg,Martin Christoffer Nordgård,0,55,-58,-58,-69,70,74,55,74,129,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 65kg,Emil Røvik,0,45,48,50,63,-66,-66,50,63,113,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 65kg,Alexander Stormoen Bruun,0,54,56,58,66,-68,68,58,68,126,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Junior Menn 88kg,Rene A. Rand Djupå,0,92,95,97,110,114,118,97,118,215,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 88kg,Sondre Elias Fredriksen,0,90,94,-96,105,-110,110,94,110,204,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Junior Menn 79kg,Rasmus Heggvik Aune,0,104,107,109,140,146,-149,109,146,255,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Junior Menn 79kg,Tomack Sand,0,88,92,-96,114,118,-122,92,118,210,0,Hitra VK,Junior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 56kg,Roland Siska,0,58,61,63,73,-76,76,63,76,139,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Ungdom Menn 79kg,Sindre Lysø Sletvold,0,40,43,-45,54,-57,57,43,57,100,0,Hitra VK,Ungdom Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,female - Senior Kvinner 77kg,Hanna Sletvold,0,56,59,62,72,76,78,62,78,140,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,female - Senior Kvinner 58kg,Sol Anette Waaler,0,-78,-78,-79,95,98,100,0.0,100,0.0,0,Trondheim AK,Senior Kvinner,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Senior Menn 110kg,Mikal Akseth,0,116,-121,-121,145,-150,-155,116,145,261,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Senior Menn 88kg,Marius Haranes,0,95,98,100,119,-122,125,100,125,225,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Senior Menn 88kg,Remy Heggvik Aune,0,-114,-115,-120,0,0,0,0.0,0.0,0.0,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Senior Menn 94kg,Sigurd Haug Korsvoll,0,125,-130,-130,155,-163,163,125,163,288,0,Trondheim AK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Senior Menn 65kg,Kim Alexander Kvernø,0,96,99,-102,-120,122,-126,99,122,221,0,Hitra VK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Senior Menn 88kg,Vegard Vikane,0,103,107,112,125,130,-135,112,130,242,0,Leangen AK,Senior Menn,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 45 65kg,Arve Kristoffersen,0,75,-80,80,90,-100,100,80,100,180,0,Nidelv IL,Veteran Menn over 45,Tempebanen
+Nidelv IL Regionsmesterskap,2025-06-21,male - Veteran Menn over 40 79kg,Jakob Ciljan Skjelbred,0,78,83,-85,98,103,-105,83,103,186,0,Leangen AK,Veteran Menn over 40,Tempebanen

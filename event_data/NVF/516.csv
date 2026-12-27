@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2024-01-11,male - Veteran Menn over 40,Arvid Belsby,89,44,-47,47,57,60,62,47,62,109
-T&IL National Seriestevne,2024-01-11,male - Ungdom Menn,John Martin Torres Eriksen,73,25,28,30,30,33,35,30,35,65
-T&IL National Seriestevne,2024-01-11,male - Veteran Menn over 35,Leik Simon Aas,89,75,80,84,90,100,111,84,111,195
-T&IL National Seriestevne,2024-01-11,male - Veteran Menn over 35,Ole Martin Aas,89,60,65,0,90,100,0,65,100,165
-T&IL National Seriestevne,2024-01-11,male - Veteran Menn over 50,Roy Arne Bysveen,67,40,42,44,50,55,58,44,58,102
-T&IL National Seriestevne,2024-01-11,male - Senior Menn,Steinar A. Aas,999,93,-97,-97,115,120,0,93,120,213
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2024-01-11,male - Veteran Menn over 40 89kg,Arvid Belsby,0,44,-47,47,57,60,62,47,62,109,0,T&IL National,Veteran Menn over 40,Sarpsborg
+T&IL National Seriestevne,2024-01-11,male - Ungdom Menn 73kg,John Martin Torres Eriksen,0,25,28,30,30,33,35,30,35,65,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Seriestevne,2024-01-11,male - Veteran Menn over 35 89kg,Leik Simon Aas,0,75,80,84,90,100,111,84,111,195,0,T&IL National,Veteran Menn over 35,Sarpsborg
+T&IL National Seriestevne,2024-01-11,male - Veteran Menn over 35 89kg,Ole Martin Aas,0,60,65,0,90,100,0,65,100,165,0,T&IL National,Veteran Menn over 35,Sarpsborg
+T&IL National Seriestevne,2024-01-11,male - Veteran Menn over 50 67kg,Roy Arne Bysveen,0,40,42,44,50,55,58,44,58,102,0,T&IL National,Veteran Menn over 50,Sarpsborg
+T&IL National Seriestevne,2024-01-11,male - Senior Menn +109kg,Steinar A. Aas,0,93,-97,-97,115,120,0,93,120,213,0,T&IL National,Senior Menn,Sarpsborg

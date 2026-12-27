@@ -1,0 +1,42 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM ungdom 2025,2025-02-15,male -35kg,Sigurd Vigsø Gade,31.9,14.0,-16.0,-17.0,17.0,19.0,-22.0,14.0,19.0,33.0,10,Århus Crossfit Vægtløftning
+DM ungdom 2025,2025-02-15,male -39kg,Elias Riis,36.3,15.0,16.0,17.0,23.0,25.0,27.0,17.0,27.0,44.0,9,Alfa Omega
+DM ungdom 2025,2025-02-15,male -44kg,Mathias Fløjstrup Lage,41.9,22.0,24.0,25.0,28.0,30.0,32.0,25.0,32.0,57.0,11,AK Viking
+DM ungdom 2025,2025-02-15,male -49kg,Aksel Vigsø Gade,46.3,27.0,29.0,31.0,37.0,40.0,-43.0,31.0,40.0,71.0,13,Århus Crossfit Vægtløftning
+DM ungdom 2025,2025-02-15,male -49kg,Jacob Holmsten,46.6,24.0,26.0,-27.0,33.0,35.0,-36.0,26.0,35.0,61.0,12,AK Viking
+DM ungdom 2025,2025-02-15,male -49kg,Nicolai Lindvig Nielsen,47.0,10.0,12.0,-14.0,12.0,15.0,18.0,12.0,18.0,30.0,12,AK Heros
+DM ungdom 2025,2025-02-15,male -55kg,Frederik per Christiani,55.0,32.0,-35.0,-35.0,38.0,41.0,43.0,32.0,43.0,75.0,12,AK Viking
+DM ungdom 2025,2025-02-15,male -61kg,Aron Traber,59.1,55.0,62.0,-70.0,75.0,80.0,-85.0,62.0,80.0,142.0,16,VK Esbern Snare
+DM ungdom 2025,2025-02-15,male -61kg,Anton Tran,59.3,45.0,-50.0,-50.0,65.0,70.0,-75.0,45.0,70.0,115.0,14,Svendborg Atlet Club
+DM ungdom 2025,2025-02-15,male -61kg,Jens Juul Lønqvist,55.2,36.0,39.0,42.0,48.0,52.0,-55.0,42.0,52.0,94.0,12,AK Heros
+DM ungdom 2025,2025-02-15,male -61kg,Georg Krogsbøll,57.6,32.0,35.0,-38.0,36.0,38.0,40.0,35.0,40.0,75.0,14,Alfa Omega
+DM ungdom 2025,2025-02-15,male -67kg,Malthe Gehlert Povlsen,65.2,62.0,-65.0,66.0,72.0,75.0,78.0,66.0,78.0,144.0,15,AK Jyden
+DM ungdom 2025,2025-02-15,male -67kg,Frederik Francker,67.0,40.0,45.0,50.0,55.0,62.0,-67.0,50.0,62.0,112.0,14,VK Esbern Snare
+DM ungdom 2025,2025-02-15,male -73kg,Patrik Ørvad Tovgaard,67.9,68.0,71.0,74.0,-76.0,76.0,80.0,74.0,80.0,154.0,16,AK Jyden
+DM ungdom 2025,2025-02-15,male -73kg,Jens Ole Frederiksen,69.6,52.0,55.0,-57.0,63.0,67.0,-70.0,55.0,67.0,122.0,15,Bagsværd VK
+DM ungdom 2025,2025-02-15,male -81kg,Jorge Nicolas Awwad Kokaly,77.9,78.0,-81.0,-83.0,-95.0,-95.0,-0.0,78.0,0.0,0.0,16,Bagsværd VK
+DM ungdom 2025,2025-02-15,male -89kg,Emil Thers Gøttsche,84.6,93.0,97.0,100.0,112.0,116.0,125.0,100.0,125.0,225.0,15,Alfa Omega
+DM ungdom 2025,2025-02-15,male -89kg,Kristian Witthøft,86.5,55.0,60.0,-65.0,70.0,-80.0,-85.0,60.0,70.0,130.0,15,VK Esbern Snare
+DM ungdom 2025,2025-02-15,male -89kg,Emil Damgaard Lauridsen,87.1,53.0,-57.0,-57.0,65.0,70.0,73.0,53.0,73.0,126.0,14,AK Heros
+DM ungdom 2025,2025-02-15,male -89kg,Wilhelm Niels Juel Hansen,82.4,40.0,42.0,45.0,55.0,60.0,-65.0,45.0,60.0,105.0,15,Svendborg Atlet Club
+DM ungdom 2025,2025-02-15,male -96kg,Morten Hyldahl Nissen,92.4,70.0,-75.0,80.0,92.0,100.0,-106.0,80.0,100.0,180.0,14,Svendborg Atlet Club
+DM ungdom 2025,2025-02-15,male +102kg,Vitus Walløe Povlsen,120.8,62.0,-67.0,70.0,72.0,77.0,82.0,70.0,82.0,152.0,14,AK Heros
+DM ungdom 2025,2025-02-15,female -35kg,Agnete Nissen,31.5,20.0,22.0,24.0,25.0,27.0,29.0,24.0,29.0,53.0,10,AK Viking
+DM ungdom 2025,2025-02-15,female -35kg,Nova Gry Simonsen,34.3,18.0,20.0,-21.0,-23.0,23.0,25.0,20.0,25.0,45.0,8,AK Viking
+DM ungdom 2025,2025-02-15,female -35kg,Nora Larsen,32.1,13.0,15.0,17.0,17.0,20.0,23.0,17.0,23.0,40.0,10,AK Dan
+DM ungdom 2025,2025-02-15,female -35kg,Houdaa Ghaiby,34.2,12.0,14.0,16.0,-18.0,20.0,-23.0,16.0,20.0,36.0,9,Bagsværd VK
+DM ungdom 2025,2025-02-15,female -35kg,Asta Fuglsang,30.3,13.0,15.0,-16.0,18.0,20.0,-21.0,15.0,20.0,35.0,10,AK Viking
+DM ungdom 2025,2025-02-15,female -35kg,Asta Bay Jensen,29.7,10.0,12.0,-13.0,-10.0,10.0,-13.0,12.0,10.0,22.0,9,Alfa Omega
+DM ungdom 2025,2025-02-15,female -40kg,Sofie Vigsø Hallal,36.5,20.0,22.0,25.0,28.0,31.0,-34.0,25.0,31.0,56.0,11,Århus Crossfit Vægtløftning
+DM ungdom 2025,2025-02-15,female -45kg,Ida Marie Bjørnstrup,41.5,40.0,43.0,45.0,50.0,53.0,55.0,45.0,55.0,100.0,13,Ålholm IF
+DM ungdom 2025,2025-02-15,female -45kg,Eleanor Nørløv,43.9,22.0,24.0,25.0,28.0,30.0,32.0,25.0,32.0,57.0,10,AK Viking
+DM ungdom 2025,2025-02-15,female -45kg,Erika Holmsteen,44.4,18.0,20.0,21.0,23.0,26.0,28.0,21.0,28.0,49.0,10,AK Viking
+DM ungdom 2025,2025-02-15,female -45kg,Ea Folmann Finne,45.0,13.0,15.0,17.0,17.0,20.0,-23.0,17.0,20.0,37.0,10,AK Dan
+DM ungdom 2025,2025-02-15,female -45kg,Andrea Bøjle,43.5,12.0,-14.0,-14.0,13.0,-16.0,-16.0,12.0,13.0,25.0,7,Alfa Omega
+DM ungdom 2025,2025-02-15,female -49kg,Alberte Saugmann Schmidt,48.4,45.0,48.0,51.0,66.0,69.0,-72.0,51.0,69.0,120.0,15,AK Viking
+DM ungdom 2025,2025-02-15,female -59kg,Smilla Dines Nørgaard,58.2,47.0,50.0,52.0,55.0,58.0,-62.0,52.0,58.0,110.0,12,AK Viking
+DM ungdom 2025,2025-02-15,female -59kg,Edith Ilsøe Simmelkjær,56.8,43.0,45.0,-47.0,55.0,58.0,60.0,45.0,60.0,105.0,13,Bagsværd VK
+DM ungdom 2025,2025-02-15,female -64kg,Leyla Muratov,63.0,67.0,70.0,72.0,78.0,80.0,-82.0,72.0,80.0,152.0,16,Ålholm IF
+DM ungdom 2025,2025-02-15,female -64kg,Ellen Schroll,62.6,40.0,-43.0,-43.0,50.0,-55.0,-55.0,40.0,50.0,90.0,14,Århus Crossfit Vægtløftning
+DM ungdom 2025,2025-02-15,female -71kg,Rikke Christiani,66.6,57.0,60.0,-62.0,71.0,75.0,-78.0,60.0,75.0,135.0,15,AK Viking
+DM ungdom 2025,2025-02-15,female -71kg,Katrine Foged Lauritzen,69.4,40.0,43.0,-46.0,-47.0,47.0,-50.0,43.0,47.0,90.0,14,Århus Crossfit Vægtløftning

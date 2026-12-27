@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Seriestevne,2024-04-24,male - Senior Menn,Hans Gunnar Kvadsheim,999,120,125,-130,150,-156,-156,125,150,275
-Vigrestad IK Seriestevne,2024-04-24,male - Ungdom Menn,Kåre Jan Hansen,102,-45,50,-55,-60,-60,60,50,60,110
-Vigrestad IK Seriestevne,2024-04-24,male - Ungdom Menn,Nawat Mangmee,81,70,75,-80,90,93,-95,75,93,168
-Vigrestad IK Seriestevne,2024-04-24,male - Ungdom Menn,Oliver Andre Håland Stokkeland,998,55,-60,-60,55,-60,-60,55,55,110
-Vigrestad IK Seriestevne,2024-04-24,male - Ungdom Menn,Sondre K. Friestad,81,64,67,-70,75,80,-82,67,80,147
-Vigrestad IK Seriestevne,2024-04-24,male - Veteran Menn over 65,Vidar Sæland,89,-66,66,-72,85,92,-100,66,92,158
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Seriestevne,2024-04-24,male - Senior Menn +109kg,Hans Gunnar Kvadsheim,0,120,125,-130,150,-156,-156,125,150,275,0,Vigrestad IK,Senior Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-04-24,male - Ungdom Menn 102kg,Kåre Jan Hansen,0,-45,50,-55,-60,-60,60,50,60,110,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-04-24,male - Ungdom Menn +102kg,Oliver Andre Håland Stokkeland,0,55,-60,-60,55,-60,-60,55,55,110,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-04-24,male - Veteran Menn over 65 89kg,Vidar Sæland,0,-66,66,-72,85,92,-100,66,92,158,0,Vigrestad IK,Veteran Menn over 65,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-04-24,male - Ungdom Menn 81kg,Nawat Mangmee,0,70,75,-80,90,93,-95,75,93,168,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Seriestevne,2024-04-24,male - Ungdom Menn 81kg,Sondre K. Friestad,0,64,67,-70,75,80,-82,67,80,147,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

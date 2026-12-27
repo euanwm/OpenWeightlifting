@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+INT.DEUTSCHE JUGEND,2003-07-11,male,Lars Bojsen,74.0,95.0,0.0,0.0,115.0,0.0,0.0,95.0,115.0,210.0,15,VK 49
+INT.DEUTSCHE JUGEND,2003-07-11,male,Casper Andersen,158.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,17,AK Atlas
+INT.DEUTSCHE JUGEND,2003-07-11,male,Mark Lessel Nielsen,58.0,65.0,0.0,0.0,85.0,0.0,0.0,65.0,85.0,150.0,15,IK 99
+INT.DEUTSCHE JUGEND,2003-07-11,male,Kennie Dahlmann,48.0,52.5,0.0,0.0,70.0,0.0,0.0,52.5,70.0,122.5,14,Ringsted IF
+INT.DEUTSCHE JUGEND,2003-07-11,male,Jimmie Lund,67.0,67.5,0.0,0.0,85.0,0.0,0.0,67.5,85.0,152.5,17,AK Frem

@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kuukausikilpailut,2017-02-02,female 48,Granroth Eveliina,44.1,12.0,0,0,22.0,0,0,12.0,22.0,34.0,13,Herakles,jv
+Kuukausikilpailut,2017-02-02,female 48,Junnila Annika,35.8,12.0,0,0,22.0,0,0,12.0,22.0,34.0,13,Herakles,jv
+Kuukausikilpailut,2017-02-02,female 48,Uski Viola,35.4,0.0,0,0,27.0,0,0,0.0,27.0,0.0,14,Herakles,jv
+Kuukausikilpailut,2017-02-02,female 53,Hautamaa Nelli,51.5,14.0,0,0,20.0,0,0,14.0,20.0,34.0,13,Herakles,jv
+Kuukausikilpailut,2017-02-02,female 58,Huuskonen Terttu,53.5,30.0,0,0,40.0,0,0,30.0,40.0,70.0,73,Herakles,pk
+Kuukausikilpailut,2017-02-02,male 56,Mustonen Timo,26.5,15.0,0,0,21.0,0,0,15.0,21.0,36.0,10,Herakles,pk
+Kuukausikilpailut,2017-02-02,male 62,Carpelan Leon,56.7,34.0,0,0,47.0,0,0,34.0,47.0,81.0,14,Herakles,jv
+Kuukausikilpailut,2017-02-02,male 69,Huuskonen Jari,67.8,68.0,0,0,89.0,0,0,68.0,89.0,157.0,51,Herakles,pk
+Kuukausikilpailut,2017-02-02,male 77,Tiusanen Toivo,73.2,73.0,0,0,90.0,0,0,73.0,90.0,163.0,20,Herakles,jv
+Kuukausikilpailut,2017-02-02,male 85,Rastas Henri,77.3,86.0,0,0,101.0,0,0,86.0,101.0,187.0,29,Herakles,jv
+Kuukausikilpailut,2017-02-02,male 94,Villarreal Daniel,92.1,97.0,0,0,125.0,0,0,97.0,125.0,222.0,36,Herakles,jv
+Kuukausikilpailut,2017-02-02,male 94,Lietzén Martin,89.1,92.0,0,0,115.0,0,0,92.0,115.0,207.0,21,HeTa,pk
+Kuukausikilpailut,2017-02-02,male 94,Minkkinen Ilpo,93.0,81.0,0,0,100.0,0,0,81.0,100.0,181.0,64,Bodonos,pk
+Kuukausikilpailut,2017-02-02,male 94,Samuelsson Pekka,93.1,61.0,0,0,82.0,0,0,61.0,82.0,143.0,46,Herakles,jv
+Kuukausikilpailut,2017-02-02,male 105,Lantto Juha,100.7,80.0,0,0,110.0,0,0,80.0,110.0,190.0,58,Herakles,pk
+Kuukausikilpailut,2017-02-02,male 105,Vuorivirta Juha,104.3,50.0,0,0,75.0,0,0,50.0,75.0,125.0,64,Herakles,pk
+Kuukausikilpailut,2017-02-02,male 105+,Karjalainen Markku,111.6,75.0,0,0,100.0,0,0,75.0,100.0,175.0,53,Herakles,jv
+Kuukausikilpailut,2017-02-02,male 105+,Kasanen Heikki,113.1,55.0,0,0,75.0,0,0,55.0,75.0,130.0,62,Bodonos,jv

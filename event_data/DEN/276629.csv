@@ -1,0 +1,108 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Senior DM 2022,2022-05-13,male -55kg,Luka Tiago Jensen,54.4,66.0,69.0,-71.0,-72.0,72.0,-76.0,69.0,72.0,141.0,16,Alfa Omega
+Senior DM 2022,2022-05-13,male -61kg,Alexander Nyberg,61.0,82.0,85.0,87.0,104.0,108.0,-112.0,87.0,108.0,195.0,16,AK Atlas
+Senior DM 2022,2022-05-13,male -67kg,Gustav Wang,66.9,100.0,104.0,108.0,124.0,130.0,134.0,108.0,134.0,242.0,19,Holstebro styrkesport
+Senior DM 2022,2022-05-13,male -67kg,Niels Áki Mørk,66.6,90.0,-95.0,101.0,105.0,-110.0,-115.0,101.0,105.0,206.0,19,AK Atlas
+Senior DM 2022,2022-05-13,male -67kg,Lucas Versluis,66.2,75.0,78.0,80.0,90.0,95.0,-100.0,80.0,95.0,175.0,20,Sportshøjskolen
+Senior DM 2022,2022-05-13,male -67kg,Jesper Nordentoft Jespersen,65.5,73.0,-76.0,-76.0,-90.0,-90.0,-90.0,73.0,0.0,0.0,34,AK Jyden
+Senior DM 2022,2022-05-13,male -73kg,Hyo Cortzen,71.0,90.0,-95.0,95.0,110.0,115.0,120.0,95.0,120.0,215.0,31,Siam
+Senior DM 2022,2022-05-13,male -73kg,Pól Hendrikur Andreasen,72.6,91.0,-95.0,-96.0,111.0,116.0,-121.0,91.0,116.0,207.0,27,AK Atlas
+Senior DM 2022,2022-05-13,male -73kg,Søren Nissen,72.7,81.0,-84.0,-85.0,-105.0,105.0,112.0,81.0,112.0,193.0,47,Alfa Omega
+Senior DM 2022,2022-05-13,male -81kg,Tim Kring,77.3,115.0,117.0,130.0,138.0,145.0,160.0,130.0,160.0,290.0,31,Alfa Omega
+Senior DM 2022,2022-05-13,male -81kg,Lasse Yassine Bräuner,79.8,107.0,112.0,116.0,131.0,135.0,-140.0,116.0,135.0,251.0,27,AK Atlas
+Senior DM 2022,2022-05-13,male -81kg,Leif á Bøgarði,80.7,100.0,103.0,106.0,-129.0,130.0,-133.0,106.0,130.0,236.0,34,AK Atlas
+Senior DM 2022,2022-05-13,male -81kg,Magnus Brandt,79.7,-102.0,-102.0,102.0,128.0,-132.0,-132.0,102.0,128.0,230.0,25,VK Kono
+Senior DM 2022,2022-05-13,male -81kg,Buster Andreas Thorsen,79.0,93.0,97.0,100.0,122.0,126.0,-131.0,100.0,126.0,226.0,22,AK Jyden
+Senior DM 2022,2022-05-13,male -81kg,Esben Kjær Fuglbjerg,79.9,95.0,100.0,105.0,120.0,-125.0,-126.0,105.0,120.0,225.0,18,Århus Atlet Klub
+Senior DM 2022,2022-05-13,male -81kg,Frederik Jakobsen,80.1,95.0,-98.0,-100.0,120.0,125.0,-131.0,95.0,125.0,220.0,36,Århus Atlet Klub
+Senior DM 2022,2022-05-13,male -81kg,Jacob Steenberg,79.6,93.0,97.0,-100.0,-115.0,115.0,-121.0,97.0,115.0,212.0,21,AK Heros
+Senior DM 2022,2022-05-13,male -81kg,Arne Skou Pedersen,80.4,86.0,-91.0,-91.0,-110.0,113.0,118.0,86.0,118.0,204.0,24,Århus Atlet Klub
+Senior DM 2022,2022-05-13,male -81kg,Rasmus Brøgger,79.2,-86.0,89.0,-92.0,107.0,-111.0,112.0,89.0,112.0,201.0,20,Sportshøjskolen
+Senior DM 2022,2022-05-13,male -81kg,Christoffer Vind Allsø,79.3,84.0,-89.0,89.0,112.0,-118.0,-119.0,89.0,112.0,201.0,29,Bagsværd VK
+Senior DM 2022,2022-05-13,male -89kg,Omed Alam,86.1,143.0,148.0,153.0,178.0,-186.0,-186.0,153.0,178.0,331.0,22,IK 99
+Senior DM 2022,2022-05-13,male -89kg,Rasmus Knudsen,88.8,123.0,127.0,-131.0,150.0,156.0,161.0,127.0,161.0,288.0,25,AK Heros
+Senior DM 2022,2022-05-13,male -89kg,Martin Phuc Tran,85.7,110.0,115.0,119.0,130.0,-135.0,135.0,119.0,135.0,254.0,26,Sportshøjskolen
+Senior DM 2022,2022-05-13,male -89kg,Louis Strøier,89.0,105.0,109.0,-112.0,136.0,141.0,-146.0,109.0,141.0,250.0,27,Alfa Omega
+Senior DM 2022,2022-05-13,male -89kg,Marcus Bang,86.9,93.0,97.0,104.0,118.0,125.0,-131.0,104.0,125.0,229.0,21,AK Atlas
+Senior DM 2022,2022-05-13,male -89kg,Christian Madsen,86.7,95.0,99.0,-102.0,117.0,121.0,-125.0,99.0,121.0,220.0,29,Alfa Omega
+Senior DM 2022,2022-05-13,male -89kg,Waqas Farooqui,81.9,90.0,-95.0,-97.0,115.0,120.0,-125.0,90.0,120.0,210.0,32,Bagsværd VK
+Senior DM 2022,2022-05-13,male -96kg,Simon Kastbjerg Darville,95.8,130.0,138.0,142.0,160.0,170.0,179.0,142.0,179.0,321.0,28,Bagsværd VK
+Senior DM 2022,2022-05-13,male -96kg,Andreas Panayotis,96.0,114.0,119.0,-123.0,146.0,152.0,-156.0,119.0,152.0,271.0,22,Århus Atlet Klub
+Senior DM 2022,2022-05-13,male -96kg,Oliver Weigelt,94.1,112.0,118.0,-122.0,138.0,143.0,147.0,118.0,147.0,265.0,24,AK Heros
+Senior DM 2022,2022-05-13,male -96kg,Esben Bragason,95.0,118.0,122.0,-127.0,132.0,139.0,142.0,122.0,142.0,264.0,26,IK 99
+Senior DM 2022,2022-05-13,male -96kg,Benjamin Bennetzen,94.3,112.0,116.0,120.0,-135.0,138.0,142.0,120.0,142.0,262.0,21,AK Jyden
+Senior DM 2022,2022-05-13,male -96kg,Mathias Kjeldsen,92.3,102.0,-107.0,110.0,125.0,131.0,136.0,110.0,136.0,246.0,29,Bagsværd VK
+Senior DM 2022,2022-05-13,male -96kg,Morten Salling Gudnitz,94.4,-105.0,-105.0,105.0,125.0,-131.0,-137.0,105.0,125.0,230.0,39,Ålholm IF
+Senior DM 2022,2022-05-13,male -102kg,Jacob Alexander Panayotis Diakovasilis,101.9,137.0,-142.0,142.0,175.0,-185.0,185.0,142.0,185.0,327.0,25,Århus Atlet Klub
+Senior DM 2022,2022-05-13,male -102kg,Mathias Constantin Lindhardt,99.7,111.0,120.0,-127.0,130.0,136.0,-141.0,120.0,136.0,256.0,28,AK Atlas
+Senior DM 2022,2022-05-13,male -102kg,Gustav Jørgensen,96.1,110.0,-116.0,-116.0,130.0,137.0,145.0,110.0,145.0,255.0,24,Bagsværd VK
+Senior DM 2022,2022-05-13,male -102kg,Jacob Hansen,99.6,105.0,109.0,113.0,140.0,-145.0,-146.0,113.0,140.0,253.0,26,Sportshøjskolen
+Senior DM 2022,2022-05-13,male -102kg,Mick Thimes Kristiansen,100.9,95.0,102.0,107.0,140.0,145.0,-150.0,107.0,145.0,252.0,31,Sportshøjskolen
+Senior DM 2022,2022-05-13,male -102kg,Morten Trolle Ahrenkiel,100.2,110.0,114.0,120.0,130.0,-140.0,-142.0,120.0,130.0,250.0,44,AK Gotha
+Senior DM 2022,2022-05-13,male -102kg,Mads Blak Rønberg,99.1,105.0,-110.0,-112.0,130.0,-135.0,-138.0,105.0,130.0,235.0,24,Sportshøjskolen
+Senior DM 2022,2022-05-13,male -109kg,Mathias Feraran Agersø,102.5,125.0,-130.0,-131.0,145.0,150.0,155.0,125.0,155.0,280.0,26,Bagsværd VK
+Senior DM 2022,2022-05-13,male -109kg,Johannes Birk Poulsen,106.8,114.0,119.0,-124.0,-140.0,-143.0,143.0,119.0,143.0,262.0,24,VK Heden
+Senior DM 2022,2022-05-13,male -109kg,Bora Batur,104.1,117.0,-123.0,124.0,137.0,-141.0,-143.0,124.0,137.0,261.0,22,Ålholm IF
+Senior DM 2022,2022-05-13,male -109kg,Nicolaj Bogh Bøgelund,106.5,97.0,100.0,-105.0,125.0,-130.0,131.0,100.0,131.0,231.0,33,VK Kono
+Senior DM 2022,2022-05-13,male -109kg,Jonas Håkånsen,107.6,100.0,-103.0,-104.0,120.0,125.0,-128.0,100.0,125.0,225.0,28,VK Kono
+Senior DM 2022,2022-05-13,male +109kg,Martin Minkwitz,119.0,125.0,-130.0,131.0,155.0,162.0,-171.0,131.0,162.0,293.0,29,IK 99
+Senior DM 2022,2022-05-13,male +109kg,Natthawut Buasai Mikkelsen,109.2,116.0,-121.0,-126.0,145.0,153.0,160.0,116.0,160.0,276.0,21,Bagsværd VK
+Senior DM 2022,2022-05-13,male +109kg,Michael Buth Rasmussen,127.6,-110.0,110.0,-115.0,135.0,-142.0,142.0,110.0,142.0,252.0,40,AK Atlas
+Senior DM 2022,2022-05-13,female -49  kg,Rikke Jakobsen,48.3,46.0,49.0,-52.0,56.0,59.0,-61.0,49.0,59.0,108.0,47,Ålholm IF
+Senior DM 2022,2022-05-13,female -55kg,Katrine Bruhn,55.0,77.0,-80.0,83.0,97.0,101.0,105.0,83.0,105.0,188.0,30,AK Atlas
+Senior DM 2022,2022-05-13,female -55kg,Sandra Høgfeldt Jensen,55.0,72.0,75.0,-79.0,87.0,-90.0,-90.0,75.0,87.0,162.0,28,AK Atlas
+Senior DM 2022,2022-05-13,female -55kg,Diana Brogaard,54.4,60.0,-64.0,-64.0,81.0,84.0,-86.0,60.0,84.0,144.0,26,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female -55kg,Ida Caroline Mørck,53.7,58.0,61.0,-64.0,74.0,78.0,81.0,61.0,81.0,142.0,15,Bagsværd VK
+Senior DM 2022,2022-05-13,female -55kg,Luna Ohm Lydestad,54.3,58.0,-61.0,-61.0,70.0,73.0,76.0,58.0,76.0,134.0,17,AK Viking
+Senior DM 2022,2022-05-13,female -55kg,Simone von Linstow,54.4,59.0,-62.0,-62.0,70.0,-75.0,-78.0,59.0,70.0,129.0,28,Ålholm IF
+Senior DM 2022,2022-05-13,female -59kg,Amalie Løvind,58.4,75.0,80.0,-85.0,95.0,100.0,105.0,80.0,105.0,185.0,28,Ålholm IF
+Senior DM 2022,2022-05-13,female -59kg,Line Burmølle Knudsen,58.6,60.0,-63.0,63.0,75.0,80.0,83.0,63.0,83.0,146.0,25,AK Jyden
+Senior DM 2022,2022-05-13,female -59kg,Etna Jøker Dohn,58.1,50.0,54.0,-58.0,75.0,79.0,-82.0,54.0,79.0,133.0,20,Sportshøjskolen
+Senior DM 2022,2022-05-13,female -59kg,Agnete Andreassen,59.0,58.0,60.0,62.0,67.0,71.0,-73.0,62.0,71.0,133.0,20,VK Heden
+Senior DM 2022,2022-05-13,female -59kg,Maya Bjørnvik,58.3,56.0,-59.0,61.0,70.0,-74.0,-74.0,61.0,70.0,131.0,19,Bagsværd VK
+Senior DM 2022,2022-05-13,female -59kg,Sarah Oparah,58.5,-51.0,-51.0,51.0,69.0,72.0,75.0,51.0,75.0,126.0,27,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female -59kg,Lenny Crisostomo Thusholt,58.9,55.0,-58.0,-58.0,70.0,-73.0,-73.0,55.0,70.0,125.0,33,VK Kono
+Senior DM 2022,2022-05-13,female -64kg,Helena Isabell Zoffmann Rønnebæk,63.0,80.0,-83.0,84.0,102.0,105.0,-108.0,84.0,105.0,189.0,25,IK 99
+Senior DM 2022,2022-05-13,female -64kg,Emilia Wodzka,62.8,75.0,-79.0,81.0,89.0,-94.0,94.0,81.0,94.0,175.0,27,Bagsværd VK
+Senior DM 2022,2022-05-13,female -64kg,Jessie Sarah Larsen,62.5,68.0,-71.0,71.0,86.0,89.0,-91.0,71.0,89.0,160.0,23,Ålholm IF
+Senior DM 2022,2022-05-13,female -64kg,Melina Barhagh,63.9,-64.0,-64.0,64.0,87.0,92.0,95.0,64.0,95.0,159.0,27,AK Thor
+Senior DM 2022,2022-05-13,female -64kg,Sofie Amalie Møller Laugesen,63.5,71.0,75.0,-77.0,83.0,-87.0,-88.0,75.0,83.0,158.0,29,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female -64kg,Amalie Breiner Havmand,63.6,67.0,-70.0,72.0,-86.0,86.0,-90.0,72.0,86.0,158.0,27,IK 99
+Senior DM 2022,2022-05-13,female -64kg,Rikke Lund Hansen,61.7,62.0,65.0,67.0,78.0,82.0,86.0,67.0,86.0,153.0,21,Holstebro styrkesport
+Senior DM 2022,2022-05-13,female -64kg,Siff Wibling,62.0,70.0,-73.0,-73.0,-80.0,83.0,-85.0,70.0,83.0,153.0,19,AK Viking
+Senior DM 2022,2022-05-13,female -64kg,Emily lykke Nielsen,63.8,-64.0,-66.0,67.0,80.0,-84.0,-84.0,67.0,80.0,147.0,14,AK Viking
+Senior DM 2022,2022-05-13,female -64kg,Josephine Rehl,61.8,58.0,62.0,65.0,78.0,81.0,-84.0,65.0,81.0,146.0,20,AK Atlas
+Senior DM 2022,2022-05-13,female -64kg,Natascha Toft Simonsen,62.3,60.0,-62.0,-63.0,78.0,81.0,84.0,60.0,84.0,144.0,29,Bagsværd VK
+Senior DM 2022,2022-05-13,female -64kg,Anna Barta,61.4,-57.0,57.0,-60.0,80.0,83.0,-86.0,57.0,83.0,140.0,25,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female -64kg,Nanna Lüttermann Poulsen,62.9,57.0,-60.0,-60.0,71.0,74.0,-76.0,57.0,74.0,131.0,27,VK Heden
+Senior DM 2022,2022-05-13,female -64kg,Rigmor Emma Rømer,63.1,55.0,58.0,-62.0,69.0,-72.0,73.0,58.0,73.0,131.0,22,Sportshøjskolen
+Senior DM 2022,2022-05-13,female -64kg,Mie Lyborg,63.6,60.0,-62.0,-62.0,70.0,-73.0,-73.0,60.0,70.0,130.0,29,Alfa Omega
+Senior DM 2022,2022-05-13,female -64kg,Pauline Stenbak Jørgensen,61.4,54.0,-57.0,58.0,-70.0,-70.0,71.0,58.0,71.0,129.0,27,IK 99
+Senior DM 2022,2022-05-13,female -64kg,Amanda Novakowska Poulsen,63.2,82.0,84.0,86.0,-103.0,-103.0,-103.0,86.0,0.0,0.0,29,IK 99
+Senior DM 2022,2022-05-13,female -64kg,Pernille Birch,63.3,67.0,70.0,-73.0,-83.0,-84.0,-84.0,70.0,0.0,0.0,28,AK Thor
+Senior DM 2022,2022-05-13,female -71kg,Line Ravn Gude,69.8,89.0,92.0,95.0,110.0,115.0,120.0,95.0,120.0,215.0,24,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female -71kg,Mette Fasmila Pedersen,70.9,80.0,84.0,-86.0,-100.0,101.0,-104.0,84.0,101.0,185.0,29,IK 99
+Senior DM 2022,2022-05-13,female -71kg,Nina Babore Skyhøj,69.6,-75.0,76.0,78.0,95.0,97.0,100.0,78.0,100.0,178.0,37,Alfa Omega
+Senior DM 2022,2022-05-13,female -71kg,Maibrit Reynheim Petersen,68.3,72.0,75.0,77.0,91.0,96.0,99.0,77.0,99.0,176.0,25,AK Atlas
+Senior DM 2022,2022-05-13,female -71kg,Pernille Kold Munch,69.9,70.0,73.0,-75.0,90.0,-93.0,-94.0,73.0,90.0,163.0,31,Athlete Nation
+Senior DM 2022,2022-05-13,female -71kg,Kirstine Mose Schade,69.4,63.0,66.0,-69.0,77.0,80.0,-83.0,66.0,80.0,146.0,27,AK Thor
+Senior DM 2022,2022-05-13,female -71kg,Daniela Nicole Sørensen,70.7,61.0,63.0,66.0,76.0,79.0,-81.0,66.0,79.0,145.0,30,Alfa Omega
+Senior DM 2022,2022-05-13,female -71kg,Signe Ravnholt Gram,68.1,53.0,56.0,58.0,72.0,-76.0,76.0,58.0,76.0,134.0,21,Sportshøjskolen
+Senior DM 2022,2022-05-13,female -71kg,Ditte-Marie Schärfe Kjærgaard,67.8,-63.0,63.0,66.0,65.0,-70.0,-70.0,66.0,65.0,131.0,24,VK Kono
+Senior DM 2022,2022-05-13,female -71kg,Alberte Norlyk,64.4,53.0,-57.0,58.0,67.0,71.0,-73.0,58.0,71.0,129.0,19,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female -71kg,Louise Rossau Larsen,70.5,-48.0,50.0,53.0,73.0,76.0,-79.0,53.0,76.0,129.0,29,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female -76kg,Maya Marquard Nielsen,74.5,-84.0,-84.0,85.0,99.0,102.0,105.0,85.0,105.0,190.0,24,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female -76kg,Maiken Buch Christensen,74.1,80.0,-84.0,84.0,101.0,104.0,-107.0,84.0,104.0,188.0,23,IK 99
+Senior DM 2022,2022-05-13,female -76kg,Maja Feil,74.9,65.0,-69.0,70.0,85.0,90.0,-93.0,70.0,90.0,160.0,21,IK 99
+Senior DM 2022,2022-05-13,female -81kg,Clara Jul Andreasen,78.4,91.0,94.0,-96.0,108.0,112.0,-115.0,94.0,112.0,206.0,24,IK 99
+Senior DM 2022,2022-05-13,female -81kg,Caroline Gernsøe,76.1,72.0,77.0,-80.0,90.0,96.0,-102.0,77.0,96.0,173.0,23,Bagsværd VK
+Senior DM 2022,2022-05-13,female -81kg,Anne Doile Jensen,79.2,62.0,65.0,-68.0,78.0,82.0,86.0,65.0,86.0,151.0,28,VK Heden
+Senior DM 2022,2022-05-13,female -81kg,Clara Jarl Emborg,79.4,63.0,-65.0,65.0,73.0,75.0,-77.0,65.0,75.0,140.0,25,IK 99
+Senior DM 2022,2022-05-13,female -87kg,Veronika Storm,83.2,85.0,-89.0,-90.0,105.0,110.0,115.0,85.0,115.0,200.0,23,AK Atlas
+Senior DM 2022,2022-05-13,female -87kg,Simone Foged Mogensen,82.4,70.0,-74.0,75.0,85.0,-90.0,90.0,75.0,90.0,165.0,30,AK Heros
+Senior DM 2022,2022-05-13,female -87kg,Frederikke Emilie Bach,86.2,65.0,68.0,-71.0,89.0,-92.0,-92.0,68.0,89.0,157.0,25,AK Jyden
+Senior DM 2022,2022-05-13,female -87kg,Julie Wensien Andersen,84.8,70.0,-73.0,-73.0,-80.0,81.0,-83.0,70.0,81.0,151.0,28,VK Kono
+Senior DM 2022,2022-05-13,female +87kg,Louise Vennekilde,90.8,85.0,-90.0,92.0,105.0,110.0,115.0,92.0,115.0,207.0,36,AK Atlas
+Senior DM 2022,2022-05-13,female +87kg,Sarah Stilling Lahn,105.6,72.0,76.0,-78.0,-85.0,86.0,90.0,76.0,90.0,166.0,20,Århus Atlet Klub
+Senior DM 2022,2022-05-13,female +87kg,Anette Maria Christensen,93.8,63.0,67.0,-70.0,83.0,86.0,88.0,67.0,88.0,155.0,37,Bagsværd VK
+Senior DM 2022,2022-05-13,female +87kg,Laura Albrecht Møller Nielsen,104.5,64.0,67.0,-70.0,78.0,-82.0,-82.0,67.0,78.0,145.0,16,Hobro SVF

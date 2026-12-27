@@ -1,0 +1,49 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM hold 2018,2018-05-26,male,Tim Kring,76.4,129.0,134.0,-140.0,145.0,155.0,161.0,134.0,161.0,295.0,27,IK 99
+DM hold 2018,2018-05-26,male,Omed Alam,77.4,125.0,130.0,-0.0,160.0,-164.0,-165.0,130.0,160.0,290.0,19,Ålholm IF
+DM hold 2018,2018-05-26,male,Bahador Maleki,107.8,140.0,-150.0,150.0,170.0,-183.0,-0.0,150.0,170.0,320.0,27,Ålholm IF
+DM hold 2018,2018-05-26,male,Maciej Makinia,93.8,130.0,-135.0,135.0,155.0,160.0,165.0,135.0,165.0,300.0,41,AK Atlas
+DM hold 2018,2018-05-26,male,Tobias Spedtsberg,88.7,127.0,-132.0,132.0,155.0,-161.0,-167.0,132.0,155.0,287.0,26,IK 99
+DM hold 2018,2018-05-26,male,Thomas Kronborg Larsen,117.9,135.0,-140.0,140.0,160.0,-170.0,170.0,140.0,170.0,310.0,28,Sportshøjskolen
+DM hold 2018,2018-05-26,male,Sebastian Robert Skærlund,76.7,110.0,-115.0,-117.0,140.0,146.0,150.0,110.0,150.0,260.0,23,AK Atlas
+DM hold 2018,2018-05-26,male,Anders Holm Meiltoft,89.2,118.0,122.0,-126.0,145.0,152.0,-156.0,122.0,152.0,274.0,26,Århus Atlet Klub
+DM hold 2018,2018-05-26,male,Mathias Strøm,69.3,103.0,-108.0,108.0,125.0,130.0,-135.0,108.0,130.0,238.0,28,IK 99
+DM hold 2018,2018-05-26,male,Max Hildebrand,102.0,130.0,-135.0,135.0,-150.0,150.0,-153.0,135.0,150.0,285.0,28,Sportshøjskolen
+DM hold 2018,2018-05-26,male,Kris Suckow-Breum,85.1,115.0,120.0,124.0,140.0,-145.0,-147.0,124.0,140.0,264.0,23,AK Atlas
+DM hold 2018,2018-05-26,male,Magnus Roed Ostermann,76.7,105.0,110.0,115.0,130.0,-135.0,135.0,115.0,135.0,250.0,20,IK 99
+DM hold 2018,2018-05-26,male,Martin Phuc Tran,84.5,-115.0,-115.0,115.0,140.0,-147.0,147.0,115.0,147.0,262.0,22,Sportshøjskolen
+DM hold 2018,2018-05-26,male,Ole Lykke Thomsen,91.3,-120.0,120.0,-127.0,145.0,-0.0,-0.0,120.0,145.0,265.0,20,Bagsværd VK
+DM hold 2018,2018-05-26,male,Jacob Alexander Panayotis Diakovasilis,94.7,117.0,-121.0,-121.0,142.0,150.0,-156.0,117.0,150.0,267.0,21,Århus Atlet Klub
+DM hold 2018,2018-05-26,male,Mathias Constantin Lindhardt,95.1,115.0,120.0,125.0,135.0,140.0,-143.0,125.0,140.0,265.0,24,AK Atlas
+DM hold 2018,2018-05-26,male,Elias Meskouk Mathiesen,151.7,120.0,-130.0,130.0,150.0,159.0,-170.0,130.0,159.0,289.0,28,Bagsværd VK
+DM hold 2018,2018-05-26,male,Søren Larsen,98.2,110.0,-115.0,-115.0,140.0,147.0,-154.0,110.0,147.0,257.0,30,Sportshøjskolen
+DM hold 2018,2018-05-26,male,Phillip Heiberg,168.3,-135.0,-135.0,135.0,150.0,-0.0,-0.0,135.0,150.0,285.0,21,Ålholm IF
+DM hold 2018,2018-05-26,male,Thomas Holdersen,89.9,-105.0,105.0,110.0,126.0,132.0,136.0,110.0,136.0,246.0,24,Århus Atlet Klub
+DM hold 2018,2018-05-26,male,Natthawut Buasai Mikkelsen,93.1,105.0,110.0,-116.0,-134.0,134.0,-140.0,110.0,134.0,244.0,17,Bagsværd VK
+DM hold 2018,2018-05-26,male,Andreas Panayotis,94.0,103.0,110.0,-114.0,125.0,132.0,-140.0,110.0,132.0,242.0,18,Århus Atlet Klub
+DM hold 2018,2018-05-26,male,Gustav Jørgensen,91.9,95.0,100.0,-105.0,115.0,-120.0,120.0,100.0,120.0,220.0,20,Bagsværd VK
+DM hold 2018,2018-05-26,male,Nikolaj Vincentzen,88.6,-100.0,113.0,-118.0,-138.0,-142.0,-143.0,113.0,0.0,0.0,28,Ålholm IF
+DM hold 2018,2018-05-26,female,Amanda Novakowska Poulsen,61.6,70.0,74.0,78.0,92.0,98.0,103.0,78.0,103.0,181.0,25,AK Atlas
+DM hold 2018,2018-05-26,female,Katrine Bruhn,57.2,68.0,72.0,76.0,85.0,90.0,-96.0,76.0,90.0,166.0,26,AK Atlas
+DM hold 2018,2018-05-26,female,Louise Vennekilde,94.1,82.0,89.0,95.0,105.0,111.0,115.0,95.0,115.0,210.0,32,AK Atlas
+DM hold 2018,2018-05-26,female,Mette Fasmila Pedersen,69.0,79.0,-82.0,-83.0,90.0,-94.0,96.0,79.0,96.0,175.0,25,Bagsværd VK
+DM hold 2018,2018-05-26,female,Sandra Høgfeldt Jensen,57.5,67.0,72.0,-75.0,82.0,-88.0,-88.0,72.0,82.0,154.0,24,AK Atlas
+DM hold 2018,2018-05-26,female,Jeanett Dahl Nielsen,60.5,64.0,68.0,-71.0,82.0,86.0,90.0,68.0,90.0,158.0,27,Århus Crossfit Vægtløftning
+DM hold 2018,2018-05-26,female,Mille Celina Søgaard,57.8,65.0,-68.0,68.0,-83.0,-83.0,83.0,68.0,83.0,151.0,24,IK 99
+DM hold 2018,2018-05-26,female,Karina Hauge,68.7,67.0,71.0,75.0,85.0,90.0,-95.0,75.0,90.0,165.0,29,IK 99
+DM hold 2018,2018-05-26,female,Freja Obel Rosendahl,65.5,74.0,-76.0,-76.0,80.0,84.0,-0.0,74.0,84.0,158.0,18,AK Viking
+DM hold 2018,2018-05-26,female,Line Ravn Gude,67.5,67.0,-71.0,72.0,88.0,-92.0,-94.0,72.0,88.0,160.0,20,Århus Atlet Klub
+DM hold 2018,2018-05-26,female,Laura Vest Tolstrup,65.7,-60.0,60.0,63.0,79.0,84.0,87.0,63.0,87.0,150.0,20,Århus Atlet Klub
+DM hold 2018,2018-05-26,female,Katia Thanild,55.0,52.0,56.0,-60.0,77.0,-81.0,-81.0,56.0,77.0,133.0,26,IK 99
+DM hold 2018,2018-05-26,female,Frida Møller,70.5,62.0,67.0,-71.0,83.0,87.0,-91.0,67.0,87.0,154.0,22,Århus Crossfit Vægtløftning
+DM hold 2018,2018-05-26,female,Mette Brynjolf Jepsen,62.6,-61.0,61.0,-65.0,75.0,79.0,-82.0,61.0,79.0,140.0,48,Bagsværd VK
+DM hold 2018,2018-05-26,female,Emilie Birk Thode,66.5,60.0,-65.0,-65.0,-80.0,80.0,83.0,60.0,83.0,143.0,22,AK Viking
+DM hold 2018,2018-05-26,female,Maja Fjeldsøe Tønnesen,54.3,51.0,54.0,57.0,-64.0,66.0,68.0,57.0,68.0,125.0,26,Århus Atlet Klub
+DM hold 2018,2018-05-26,female,Siff Wibling,54.5,55.0,57.0,-59.0,65.0,-68.0,68.0,57.0,68.0,125.0,15,AK Viking
+DM hold 2018,2018-05-26,female,Maibritt Black,59.3,53.0,57.0,-60.0,67.0,72.0,75.0,57.0,75.0,132.0,28,IK 99
+DM hold 2018,2018-05-26,female,Maya Marquard Nielsen,66.9,63.0,-67.0,67.0,75.0,-79.0,-81.0,67.0,75.0,142.0,20,Århus Atlet Klub
+DM hold 2018,2018-05-26,female,Mette Nørgaard,72.5,63.0,66.0,69.0,-73.0,75.0,79.0,69.0,79.0,148.0,27,Århus Crossfit Vægtløftning
+DM hold 2018,2018-05-26,female,Anette Maria Christensen,93.5,67.0,-70.0,70.0,87.0,91.0,-95.0,70.0,91.0,161.0,33,Bagsværd VK
+DM hold 2018,2018-05-26,female,Erika Takala,78.5,58.0,61.0,-63.0,79.0,82.0,-85.0,61.0,82.0,143.0,22,Århus Crossfit Vægtløftning
+DM hold 2018,2018-05-26,female,Gudrun Holm Jacobsen,70.3,57.0,-60.0,-61.0,75.0,-78.0,78.0,57.0,78.0,135.0,25,AK Viking
+DM hold 2018,2018-05-26,female,Jasmin Agertoft,59.1,50.0,53.0,-56.0,63.0,66.0,-69.0,53.0,66.0,119.0,16,Bagsværd VK

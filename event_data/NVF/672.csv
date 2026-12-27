@@ -1,6 +1,15 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn,Emil Røvik,55,28,30,33,35,38,40,33,40,73
-Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn,Martin Christoffer Nordgård,67,34,38,-40,43,47,50,38,50,88
-Hitra VK Klubbmesterskap,2024-05-25,female - Ungdom Kvinner,Natali Siska,45,15,18,-20,25,-28,28,18,28,46
-Hitra VK Klubbmesterskap,2024-05-25,female - Ungdom Kvinner,Solveig Olsen,45,23,25,27,28,30,32,27,32,59
-Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn,Steffen Svebak Mastad,49,15,17,18,20,22,24,18,24,42
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn 67kg,Martin Christoffer Nordgård,0,34,38,-40,43,47,50,38,50,88,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,female - Ungdom Kvinner 45kg,Natali Siska,0,15,18,-20,25,-28,28,18,28,46,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,female - Ungdom Kvinner 45kg,Solveig Olsen,0,23,25,27,28,30,32,27,32,59,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn 55kg,Emil Røvik,0,28,30,33,35,38,40,33,40,73,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn 49kg,Steffen Svebak Mastad,0,15,17,18,20,22,24,18,24,42,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn 67kg,Tomack Sand,0,78,82,-85,105,-110,112,82,112,194,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn 61kg,Anders Lysø Sletvold,0,47,50,52,63,66,-68,52,66,118,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Veteran Menn over 55 109kg,Jøran Herfjord,0,90,-95,0,105,110,112,90,112,202,0,Hitra VK,Veteran Menn over 55,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Senior Menn 89kg,Remy Heggvik Aune,0,100,105,108,130,0,0,108,130,238,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,female - Ungdom Kvinner 64kg,Sigrid Johanne Røvik,0,37,39,41,48,-51,52,41,52,93,0,Hitra VK,Ungdom Kvinner,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Senior Menn 61kg,Kim Aleksander Kværnø,0,85,90,-92,110,115,-117,90,115,205,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn 81kg,Rene A. Rand Djupå,0,72,75,77,91,94,96,77,96,173,0,Hitra VK,Ungdom Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Senior Menn 81kg,Marius Haranes,0,95,100,-103,115,120,-125,100,120,220,0,Hitra VK,Senior Menn,Sandstad
+Hitra VK Klubbmesterskap,2024-05-25,male - Ungdom Menn 55kg,Roland Siska,0,-54,-55,55,68,73,-75,55,73,128,0,Hitra VK,Ungdom Menn,Sandstad

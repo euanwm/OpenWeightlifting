@@ -1,0 +1,29 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+"Bezirksturnier, Katzelsdorf",2018-08-25,female -48,Petscher Jasmin,26.6,16.0,0,0,23.0,0,0,16.0,23.0,39.0,10,AKH Vösendorf,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,female -48,Moule Emilie,29.0,16.0,0,0,20.0,0,0,16.0,20.0,36.0,10,SSV SportMS Tulln,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -56,Stoitzner Fabian,45.5,26.0,0,0,32.0,0,0,26.0,32.0,58.0,10,UAK Waldviertel,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -56,Morina Hasan,39.3,30.0,0,0,35.0,0,0,30.0,35.0,65.0,11,AKH Vösendorf,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,female -53,Harrauer Leonie,48.7,19.0,0,0,24.0,0,0,19.0,24.0,43.0,12,SSV SportMS Tulln,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -56,Morina Erdonit,36.5,29.0,0,0,32.0,0,0,29.0,32.0,61.0,13,AKH Vösendorf,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -69,Pöltl Philipp,67.5,57.0,0,0,68.0,0,0,57.0,68.0,125.0,13,HSV Langenlebarn-Kraftsport,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,female -69,Harrauer Angelina-Maria,64.5,27.0,0,0,35.0,0,0,27.0,35.0,62.0,14,SSV SportMS Tulln,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -62,Moulé Sebastian,59.1,43.0,0,0,53.0,0,0,43.0,53.0,96.0,15,HSV Langenlebarn-Kraftsport,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,female -90,"Fischer Anna, Ing. Bed.",78.9,29.0,0,0,42.0,0,0,29.0,42.0,71.0,52,UKJ Weinviertel,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -77,Boresch Phillip,76.5,101.0,0,0,0.0,0,0,101.0,0.0,0.0,25,Union KSV Pressbaum,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -85,Orth Pavol,82.6,93.0,0,0,120.0,0,0,93.0,120.0,213.0,29,Union KSC Wolkersdorf,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -85,Parmetler Rüdiger,80.0,60.0,0,0,75.0,0,0,60.0,75.0,135.0,47,KSV Klosterneuburg,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -94,Baumann Matthias,87.5,101.0,0,0,122.0,0,0,101.0,122.0,223.0,25,KSK Milon St.Pölten,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,female -90,Hofmann Bettina,75.8,38.0,0,0,50.0,0,0,38.0,50.0,88.0,44,Badener AC,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -62,Bohatschek Kurt,61.7,41.0,0,0,47.0,0,0,41.0,47.0,88.0,83,STK Breitenfurt,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -62,Pinther Mario,61.0,72.0,0,0,78.0,0,0,72.0,78.0,150.0,31,AKH Vösendorf,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -85,Graf Franz,83.9,55.0,0,0,61.0,0,0,55.0,61.0,116.0,70,SVS OMV Schwechat,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -105,Weißinger Michael,94.7,75.0,0,0,100.0,0,0,75.0,100.0,175.0,23,UAK Waldviertel,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -105,Feiler Thomas,100.3,94.0,0,0,121.0,0,0,94.0,121.0,215.0,28,UAK Waldviertel,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -105,Tacho Harald,103.4,101.0,0,0,125.0,0,0,101.0,125.0,226.0,32,KSK Milon St.Pölten,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -105,Mann Roman,94.4,90.0,0,0,120.0,0,0,90.0,120.0,210.0,28,KSK Milon St.Pölten,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -105,Gill Alexander,100.3,92.0,0,0,115.0,0,0,92.0,115.0,207.0,25,KSK Milon St.Pölten,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male +105,Stütz Patrick,113.8,90.0,0,0,120.0,0,0,90.0,120.0,210.0,28,UAK Waldviertel,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -94,Studeny Andreas,91.2,70.0,0,0,95.0,0,0,70.0,95.0,165.0,34,STK Breitenfurt,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -105,Fischer Thomas,99.0,77.0,0,0,90.0,0,0,77.0,90.0,167.0,46,SVS OMV Schwechat,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -94,Schieber Friedrich,89.4,70.0,0,0,95.0,0,0,70.0,95.0,165.0,23,Badener AC,NÖ,no
+"Bezirksturnier, Katzelsdorf",2018-08-25,male -105,Lackner Hubert,99.4,70.0,0,0,90.0,0,0,70.0,90.0,160.0,57,SVS OMV Schwechat,NÖ,no

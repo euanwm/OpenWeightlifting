@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 1 2019 Falun,2019-02-02,male,Christopher VILAGI,94.4,125.0,130.0,136.0,150.0,157.0,164.0,136.0,164.0,300.0,23,Falu AK
+Serie 1 2019 Falun,2019-02-02,male,Simon JOHANSSON,95.2,-120.0,120.0,125.0,145.0,152.0,158.0,125.0,158.0,283.0,27,Falu AK
+Serie 1 2019 Falun,2019-02-02,male,Anton WIBERG,97.7,113.0,118.0,122.0,145.0,153.0,-157.0,122.0,153.0,275.0,22,Falu AK
+Serie 1 2019 Falun,2019-02-02,male,Jonathan PERSSON,66.8,85.0,-91.0,91.0,110.0,115.0,119.0,91.0,119.0,210.0,22,Mora AK
+Serie 1 2019 Falun,2019-02-02,male,Alexander ANTFOLK,90.6,-110.0,110.0,115.0,123.0,130.0,-135.0,115.0,130.0,245.0,20,AK Nilas
+Serie 1 2019 Falun,2019-02-02,male,Fredrik NORLANDER,70.5,85.0,90.0,95.0,115.0,-120.0,-120.0,95.0,115.0,210.0,25,AK Nilas
+Serie 1 2019 Falun,2019-02-02,male,Robert SAFAEI ASTOR,92.5,95.0,100.0,-106.0,-130.0,130.0,135.0,100.0,135.0,235.0,30,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,male,Anders BÜLOW,83.1,90.0,95.0,-100.0,120.0,-125.0,-125.0,95.0,120.0,215.0,40,AK Nilas
+Serie 1 2019 Falun,2019-02-02,male,Robert JACOBSSON,84.5,90.0,95.0,100.0,110.0,-115.0,115.0,100.0,115.0,215.0,31,AK Nilas
+Serie 1 2019 Falun,2019-02-02,male,Fredrik SALMI,72.1,75.0,80.0,85.0,106.0,111.0,-115.0,85.0,111.0,196.0,24,Falu AK
+Serie 1 2019 Falun,2019-02-02,male,Erik BERGLUND,84.1,90.0,95.0,-100.0,110.0,115.0,-118.0,95.0,115.0,210.0,35,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,male,Liam MAGNUSSON,59.6,75.0,-78.0,-78.0,95.0,-98.0,-98.0,75.0,95.0,170.0,17,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,male,Mohammad SAFI,96.3,94.0,100.0,-105.0,115.0,121.0,-126.0,100.0,121.0,221.0,19,Falu AK
+Serie 1 2019 Falun,2019-02-02,male,Mattias AITTAMA,74.8,68.0,72.0,76.0,90.0,95.0,100.0,76.0,100.0,176.0,25,AK Nilas
+Serie 1 2019 Falun,2019-02-02,male,Markus SVEDBERG,94.6,80.0,85.0,-90.0,107.0,112.0,-116.0,85.0,112.0,197.0,30,Falu AK
+Serie 1 2019 Falun,2019-02-02,male,Henrik KYLLÖNEN,81.0,-83.0,-83.0,83.0,95.0,-100.0,-100.0,83.0,95.0,178.0,22,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,male,Isac BACKMAN,44.6,41.0,48.0,-50.0,57.0,60.0,-61.0,48.0,60.0,108.0,16,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,male,Axel BJÖRK,61.3,52.0,-55.0,-56.0,73.0,-77.0,78.0,52.0,78.0,130.0,15,Falu AK
+Serie 1 2019 Falun,2019-02-02,male,Fredrik HERMANSSON,94.0,60.0,-63.0,-63.0,70.0,75.0,80.0,60.0,80.0,140.0,18,AK Nilas
+Serie 1 2019 Falun,2019-02-02,male,Felix ENGSTRÖM WALLMAN,78.7,35.0,38.0,40.0,46.0,48.0,50.0,40.0,50.0,90.0,13,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,male,Emil FORSMAN,101.9,100.0,-106.0,-106.0,-120.0,-121.0,-123.0,100.0,0.0,0.0,28,Falu AK
+Serie 1 2019 Falun,2019-02-02,female,Louise WICKSTRÖM,68.3,74.0,77.0,80.0,95.0,100.0,103.0,80.0,103.0,183.0,28,Falu AK
+Serie 1 2019 Falun,2019-02-02,female,Julia PETTERSSON,63.9,70.0,73.0,76.0,89.0,93.0,96.0,76.0,96.0,172.0,20,Falu AK
+Serie 1 2019 Falun,2019-02-02,female,Wilma ANTFOLK,64.6,70.0,73.0,76.0,88.0,91.0,94.0,76.0,94.0,170.0,18,AK Nilas
+Serie 1 2019 Falun,2019-02-02,female,Julia JAKOBSSON,66.7,65.0,68.0,70.0,80.0,85.0,87.0,70.0,87.0,157.0,18,AK Nilas
+Serie 1 2019 Falun,2019-02-02,female,Terese LIDÉN,63.6,63.0,66.0,-69.0,81.0,84.0,-87.0,66.0,84.0,150.0,26,Falu AK
+Serie 1 2019 Falun,2019-02-02,female,Dio RATSAMI,52.9,54.0,57.0,60.0,65.0,-68.0,-70.0,60.0,65.0,125.0,19,AK Nilas
+Serie 1 2019 Falun,2019-02-02,female,Sofie ANILIADIS,74.5,66.0,70.0,-73.0,81.0,83.0,-85.0,70.0,83.0,153.0,26,Falu AK
+Serie 1 2019 Falun,2019-02-02,female,Emelie SUESOM-SVENSSON,76.2,61.0,-66.0,-68.0,75.0,80.0,85.0,61.0,85.0,146.0,23,Falu AK
+Serie 1 2019 Falun,2019-02-02,female,Amanda JOHANSSON,73.9,55.0,58.0,61.0,65.0,70.0,73.0,61.0,73.0,134.0,20,AK Nilas
+Serie 1 2019 Falun,2019-02-02,female,Caroline JUNGLERT,51.9,-46.0,46.0,-50.0,58.0,60.0,-62.0,46.0,60.0,106.0,17,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,female,Jennifer ORRGÅRDE,59.3,46.0,48.0,50.0,60.0,63.0,65.0,50.0,65.0,115.0,18,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,female,Minna HELOAHO,70.3,-48.0,48.0,50.0,60.0,62.0,-64.0,50.0,62.0,112.0,13,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,female,Emilia HÄGG,46.8,32.0,35.0,37.0,38.0,41.0,-43.0,37.0,41.0,78.0,13,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,female,Emely PERSSON,42.1,27.0,-31.0,31.0,35.0,40.0,-45.0,31.0,40.0,71.0,12,Mora AK
+Serie 1 2019 Falun,2019-02-02,female,Rebecka BERNBLAD,55.7,35.0,38.0,40.0,-48.0,-48.0,48.0,40.0,48.0,88.0,17,Borlänge AK
+Serie 1 2019 Falun,2019-02-02,female,Lovisa LARSSON,53.3,30.0,33.0,-36.0,40.0,43.0,46.0,33.0,46.0,79.0,14,Vikmanshyttans AK
+Serie 1 2019 Falun,2019-02-02,female,Nellie HÖGBOM,43.3,25.0,28.0,30.0,29.0,32.0,35.0,30.0,35.0,65.0,11,Falu AK
+Serie 1 2019 Falun,2019-02-02,female,Allis BÜLOW,52.5,30.0,32.0,34.0,35.0,37.0,40.0,34.0,40.0,74.0,13,Falu AK
+Serie 1 2019 Falun,2019-02-02,female,Linn LINDSTRÖM,65.8,25.0,27.0,-29.0,35.0,28.0,40.0,27.0,40.0,67.0,15,Vikmanshyttans AK
+Serie 1 2019 Falun,2019-02-02,female,Irma GILLJAM,45.0,10.0,12.0,14.0,15.0,17.0,19.0,14.0,19.0,33.0,10,Mora AK
+Serie 1 2019 Falun,2019-02-02,female,Lovisa GEHLIN,72.3,-65.0,-65.0,-65.0,0.0,-0.0,-0.0,0.0,0.0,0.0,25,Borlänge AK

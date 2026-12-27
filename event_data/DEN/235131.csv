@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+TRELLEBORG CUP,1995-08-05,male,Peter Banke,88.0,125.0,0.0,0.0,165.0,0.0,0.0,125.0,165.0,290.0,26,VK 49
+TRELLEBORG CUP,1995-08-05,male,Gordon Lund,83.0,110.0,0.0,0.0,145.0,0.0,0.0,110.0,145.0,255.0,29,AK Gotha
+TRELLEBORG CUP,1995-08-05,male,Henrik Kaus,97.0,115.0,0.0,0.0,137.5,0.0,0.0,115.0,137.5,252.5,19,AK Viking
+TRELLEBORG CUP,1995-08-05,male,Jan Severinsen,74.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,15,AK Frem
+TRELLEBORG CUP,1995-08-05,female,Annitta Henriksen,62.0,55.0,0.0,0.0,67.5,0.0,0.0,55.0,67.5,122.5,28,AK Heros

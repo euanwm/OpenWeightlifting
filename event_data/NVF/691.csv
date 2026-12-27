@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-06-30,male - Senior Menn,Christian Lysenstøen,81,65,68,73,90,100,-110,73,100,173
-Spydeberg Atletene Seriestevne,2024-06-30,female - Senior Kvinner,Frida Baade,71,64,67,-70,82,-85,-85,67,82,149
-Spydeberg Atletene Seriestevne,2024-06-30,female - Senior Kvinner,Lisbet Mølmann Lervik,76,-50,50,55,55,60,62,55,62,117
-Spydeberg Atletene Seriestevne,2024-06-30,female - Senior Kvinner,Victoria Wille Waage,81,62,65,68,82,85,88,68,88,156
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-06-30,female - Senior Kvinner 71kg,Frida Baade,0,64,67,-70,82,-85,-85,67,82,149,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-30,female - Senior Kvinner 76kg,Lisbet Mølmann Lervik,0,-50,50,55,55,60,62,55,62,117,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-30,female - Senior Kvinner 81kg,Victoria Wille Waage,0,62,65,68,82,85,88,68,88,156,0,Oslo AK,Senior Kvinner,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-06-30,male - Senior Menn 81kg,Christian Lysenstøen,0,65,68,73,90,100,-110,73,100,173,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

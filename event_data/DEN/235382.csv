@@ -1,0 +1,18 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KM SENIOR,1999-11-06,male,Henrik Nobel,107.0,140.0,0.0,0.0,172.5,0.0,0.0,140.0,172.5,312.5,25,AK Gotha
+KM SENIOR,1999-11-06,male,Henrik Herr,94.0,125.0,0.0,0.0,160.0,0.0,0.0,125.0,160.0,285.0,34,AK Viking
+KM SENIOR,1999-11-06,male,Bo Hegnsborg,109.0,130.0,0.0,0.0,160.0,0.0,0.0,130.0,160.0,290.0,24,AK Viking
+KM SENIOR,1999-11-06,male,Morten Jacobsen,82.0,105.0,0.0,0.0,127.5,0.0,0.0,105.0,127.5,232.5,22,AK Gotha
+KM SENIOR,1999-11-06,male,David Troelsen,77.0,100.0,0.0,0.0,125.0,0.0,0.0,100.0,125.0,225.0,21,AK Gotha
+KM SENIOR,1999-11-06,male,Henrik Kaus,111.0,110.0,0.0,0.0,140.0,0.0,0.0,110.0,140.0,250.0,24,AK Viking
+KM SENIOR,1999-11-06,male,Gordon Lund,87.0,90.0,0.0,0.0,130.0,0.0,0.0,90.0,130.0,220.0,33,AK Gotha
+KM SENIOR,1999-11-06,male,Flemming Sandstrøm,89.0,97.5,0.0,0.0,122.5,0.0,0.0,97.5,122.5,220.0,34,AK Thor
+KM SENIOR,1999-11-06,male,Esben Madsen,76.0,80.0,0.0,0.0,110.0,0.0,0.0,80.0,110.0,190.0,31,AK Dan
+KM SENIOR,1999-11-06,male,Per Christensen,89.0,85.0,0.0,0.0,112.5,0.0,0.0,85.0,112.5,197.5,38,AK Thor
+KM SENIOR,1999-11-06,male,Hans Henriksen,74.0,72.5,0.0,0.0,100.0,0.0,0.0,72.5,100.0,172.5,16,AK Gotha
+KM SENIOR,1999-11-06,male,Arne Daugaard Nielsen,86.0,75.0,0.0,0.0,105.0,0.0,0.0,75.0,105.0,180.0,35,AK Thor
+KM SENIOR,1999-11-06,male,Tommy Andreasen,93.0,75.0,0.0,0.0,110.0,0.0,0.0,75.0,110.0,185.0,38,AK Viking
+KM SENIOR,1999-11-06,male,Kim Nielsen,65.0,60.0,0.0,0.0,85.0,0.0,0.0,60.0,85.0,145.0,42,AK Gotha
+KM SENIOR,1999-11-06,male,Jørn Herløv Jensen,61.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,51,AK Dan
+KM SENIOR,1999-11-06,male,Lasse Andersen,54.0,47.5,0.0,0.0,57.5,0.0,0.0,47.5,57.5,105.0,15,AK Viking
+KM SENIOR,1999-11-06,female,Tanja Pedersen,75.0,50.0,0.0,0.0,55.0,0.0,0.0,50.0,55.0,105.0,19,AK Gotha

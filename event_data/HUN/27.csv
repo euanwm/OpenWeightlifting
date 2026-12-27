@@ -1,0 +1,55 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 55 kg,Kocsi Gábor,54.25,55.0,58.0,60.0,75.0,80.0,85.0,60.0,85.0,145.0,15,Tamási Koppány Sportegyesület,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 55 kg,Szalai Csobán,53.5,-40.0,40.0,-44.0,50.0,-55.0,-55.0,40.0,50.0,90.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 67 kg,György János István,61.95,55.0,60.0,63.0,70.0,75.0,80.0,63.0,80.0,143.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 67 kg,Trinfa Lóránd,65.5,38.0,-41.0,41.0,48.0,52.0,55.0,41.0,55.0,96.0,14,Tatabányai Sport Club,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 67 kg,Haraszt Ferenc,65.0,27.0,-30.0,30.0,34.0,37.0,39.0,30.0,39.0,69.0,13,Oroszlányi Szabadidő Egyesület,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 81 kg,Szórád Zalán Zsolt,76.65,45.0,-53.0,-53.0,55.0,60.0,66.0,45.0,66.0,111.0,15,Tatabányai Sport Club,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 73 kg,Lombosi Titusz,68.15,78.0,83.0,85.0,95.0,101.0,103.0,85.0,103.0,188.0,16,Vállalkozók Sportegyesülete Kisbér,Ifjúsági
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 81 kg,Országh Botond,73.5,90.0,-95.0,-95.0,105.0,-110.0,112.0,90.0,112.0,202.0,17,Kecskeméti Testedző Egyesület,Ifjúsági
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 81 kg,Tamtom Áron,76.6,70.0,-75.0,-80.0,90.0,-100.0,-100.0,70.0,90.0,160.0,16,Vállalkozók Sportegyesülete Kisbér,Ifjúsági
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 96 kg,Gulyás Milán Attila,89.7,123.0,-128.0,130.0,154.0,160.0,164.0,130.0,164.0,294.0,16,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 81 kg,Stavarsz Ádám,81.0,110.0,115.0,120.0,135.0,140.0,-145.0,120.0,140.0,260.0,20,Tatabányai Sport Club,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 81 kg,Vindich Martin,78.35,-90.0,90.0,95.0,115.0,120.0,-122.0,95.0,120.0,215.0,20,Vállalkozók Sportegyesülete Kisbér,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 96 kg,Tamtom Péter Marcell,93.6,122.0,-127.0,-128.0,155.0,-162.0,-0.0,122.0,155.0,277.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi + 109 kg,Mánomics Gergő,123.1,-130.0,130.0,-135.0,-160.0,-160.0,160.0,130.0,160.0,290.0,20,Vállalkozók Sportegyesülete Kisbér,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi + 109 kg,Horváth Márk,139.6,105.0,111.0,-115.0,136.0,142.0,-145.0,111.0,142.0,253.0,18,Pécsi Súlyemelő Egyesület,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 67 kg,Pátrovics Géza,66.05,45.0,48.0,51.0,60.0,64.0,66.0,51.0,66.0,117.0,71,Kazincbarcikai Városi Sport Egyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 81 kg,Újvári Lajos,78.9,130.0,135.0,-140.0,-158.0,-158.0,158.0,135.0,158.0,293.0,21,Testvériség-Újpalota SE,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 81 kg,Gyömörei Marcell,78.75,90.0,95.0,100.0,115.0,120.0,-126.0,100.0,120.0,220.0,34,Vállalkozók Sportegyesülete Kisbér,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 81 kg,Török János,77.0,48.0,50.0,-52.0,60.0,63.0,65.0,50.0,65.0,115.0,81,Kecskeméti Testedző Egyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 89 kg,Fekécs Szilárd,89.0,130.0,-138.0,-0.0,160.0,165.0,-0.0,130.0,165.0,295.0,21,Tatabányai Sport Club,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 89 kg,Szabó Mihály,87.5,88.0,91.0,95.0,115.0,118.0,121.0,95.0,121.0,216.0,36,Szombathelyi MÁV Haladás Vasutas Sportegyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 89 kg,Balázs Szabolcs,86.4,75.0,78.0,-80.0,90.0,93.0,-0.0,78.0,93.0,171.0,52,Vállalkozók Sportegyesülete Kisbér,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 96 kg,Komonyi Norbert György,93.2,88.0,93.0,-95.0,108.0,113.0,-117.0,93.0,113.0,206.0,55,Győri Atlétikai Club – II. kerület Dózsa,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 96 kg,Horváth Gergely,96.0,80.0,85.0,-90.0,110.0,115.0,120.0,85.0,120.0,205.0,40,Firmitas Súlyemelő Club,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 96 kg,Gacsádi Ferenc,93.35,75.0,80.0,85.0,95.0,102.0,108.0,85.0,108.0,193.0,60,Testvériség-Újpalota SE,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 96 kg,Skuba Zsolt,95.55,60.0,65.0,70.0,80.0,85.0,90.0,70.0,90.0,160.0,46,Tatabányai Sport Club,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 96 kg,Lombosi János,90.5,48.0,51.0,53.0,55.0,60.0,63.0,53.0,63.0,116.0,73,Vállalkozók Sportegyesülete Kisbér,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 96 kg,Antal Botond,95.35,-112.0,-112.0,-0.0,-0.0,-0.0,-0.0,0.0,0.0,0.0,21,Pécsi Súlyemelő Egyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 102 kg,Lucz Levente,101.95,130.0,135.0,-0.0,165.0,170.0,-175.0,135.0,170.0,305.0,23,Tatabányai Sport Club,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi 109 kg,Egyed Jenő,107.95,65.0,-70.0,-0.0,95.0,-100.0,-0.0,65.0,95.0,160.0,59,Vállalkozók Sportegyesülete Kisbér,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,male férfi + 109 kg,Horváth László,112.8,70.0,-80.0,-80.0,80.0,90.0,-100.0,70.0,90.0,160.0,62,Testvériség-Újpalota SE,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 40 kg,Lóránt Jázmin Regina,37.85,40.0,43.0,45.0,52.0,55.0,57.0,45.0,57.0,102.0,13,BKV Előre Sport Club Közhasznú Szervezet,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 45 kg,Szopkó Eszter,42.75,30.0,32.0,33.0,40.0,41.0,-42.0,33.0,41.0,74.0,15,Vállalkozók Sportegyesülete Kisbér,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 45 kg,Ari Amanda Iringó,41.3,28.0,30.0,32.0,39.0,40.0,41.0,32.0,41.0,73.0,13,Vállalkozók Sportegyesülete Kisbér,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 55 kg,Nagy Bianka,49.15,21.0,23.0,25.0,26.0,30.0,33.0,25.0,33.0,58.0,13,Vállalkozók Sportegyesülete Kisbér,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 71 kg,Szabó Alícia Nikoletta,71.0,29.0,30.0,31.0,39.0,41.0,42.0,31.0,42.0,73.0,13,Oroszlányi Szabadidő Egyesület,Serdülő
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 59 kg,Garamvölgyi Kasszandra Mira,56.95,63.0,66.0,68.0,79.0,84.0,-88.0,68.0,84.0,152.0,17,Békéscsabai Súlyemelő és Szabadidő Sportegyesület,Ifjúsági
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női + 81 kg,Nagy Korina,123.45,60.0,-65.0,65.0,80.0,-85.0,-85.0,65.0,80.0,145.0,16,Vállalkozók Sportegyesülete Kisbér,Ifjúsági
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 55 kg,Ari Éva Olívia,51.3,55.0,-60.0,-60.0,70.0,-75.0,-75.0,55.0,70.0,125.0,18,Vállalkozók Sportegyesülete Kisbér,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 59 kg,Kecskés Karina,56.25,-70.0,70.0,75.0,90.0,94.0,-98.0,75.0,94.0,169.0,20,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 64 kg,Füzesi Anna,63.2,70.0,73.0,-76.0,89.0,91.0,93.0,73.0,93.0,166.0,20,Nyíregyházi Vasutas Sport Club,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 64 kg,Tomasovszki Franciska,61.55,55.0,-58.0,-60.0,75.0,78.0,80.0,55.0,80.0,135.0,19,Testvériség-Újpalota SE,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 81 kg,Fábián Léna,77.75,70.0,73.0,76.0,90.0,-97.0,-100.0,76.0,90.0,166.0,19,Szerencs Város Sportegyesülete,Junior
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 49 kg,Pósa Tamara Alexa,48.85,50.0,53.0,-55.0,65.0,70.0,73.0,53.0,73.0,126.0,22,Fiatalok Szövetsége az Egészséges Jövőért Közhasznú Sportegyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 55 kg,Árva Cintia Andrea,51.85,70.0,72.0,74.0,93.0,96.0,-98.0,74.0,96.0,170.0,23,Kecskeméti Testedző Egyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 55 kg,Renner Ibolya,52.75,38.0,41.0,43.0,45.0,50.0,-53.0,43.0,50.0,93.0,47,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 55 kg,Ronyecz Ákosné,54.1,30.0,33.0,35.0,46.0,49.0,52.0,35.0,52.0,87.0,55,Tatabányai Sport Club,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 59 kg,Janics Tímea,56.5,54.0,56.0,58.0,62.0,65.0,68.0,58.0,68.0,126.0,37,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 59 kg,Kovácsné Fábián Mária,58.0,45.0,48.0,50.0,60.0,64.0,-66.0,50.0,64.0,114.0,49,Kazincbarcikai Városi Sport Egyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 64 kg,Csillag Anett,63.85,-70.0,70.0,74.0,90.0,95.0,-100.0,74.0,95.0,169.0,36,BKV Előre Sport Club Közhasznú Szervezet,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 64 kg,Laczi Katalin,64.0,54.0,56.0,58.0,67.0,70.0,72.0,58.0,72.0,130.0,50,Kecskeméti Testedző Egyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 64 kg,Székely Lilla,62.45,47.0,-50.0,-50.0,68.0,70.0,73.0,47.0,73.0,120.0,43,Anima Core Súlyemelő Szabadidő és Tömegsport Egyesület,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női 64 kg,Szabóné Dósa Anna,62.05,41.0,43.0,-45.0,50.0,53.0,55.0,43.0,55.0,98.0,48,Gyömrő Városi Sport Klub,Felnőtt
+DRAT Kupa Schek Ferenc és Schek Richárd Emlékverseny,2025-06-07,female női + 87 kg,Danicser Anita Melinda,89.9,47.0,49.0,50.0,56.0,-60.0,-60.0,50.0,56.0,106.0,46,ZTE Súlyemelő Klub,Felnőtt

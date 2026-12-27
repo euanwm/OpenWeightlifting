@@ -1,0 +1,33 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL NM Lag,2004-12-04,female - Ungdom Kvinner 53kg,Camilla Carlsen,0,52.5,0,0,62.5,0,0,52.5,62.5,115.0,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,female - Ungdom Kvinner 63kg,Anja-Evelin Jordalen,0,60.0,0,0,82.5,0,0,60.0,82.5,142.5,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,female - Ungdom Kvinner 53kg,Tine Rasmussen,0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,0,T&IL National,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,female - Ungdom Kvinner 69kg,Ann Cecilie Viken,0,37.5,0,0,52.5,0,0,37.5,52.5,90.0,0,Dale IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Ungdom Menn 69kg,Sindre Rørstadbotnen,0,42.5,0,0,65.0,0,0,42.5,65.0,107.5,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Ungdom Menn +85kg,Gustav Hovland,0,90.0,0,0,107.5,0,0,90.0,107.5,197.5,0,Dale IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 105kg,Per Hordnes,0,135.0,0,0,177.5,0,0,135.0,177.5,312.5,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn +105kg,Børge Aadland,0,122.5,0,0,180.0,0,0,122.5,180.0,302.5,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Veteran Menn M2 77kg,Gunnar Reiakvam,0,87.5,0,0,115.0,0,0,87.5,115.0,202.5,0,Tambarskjelvar IL,Veteran Menn M2,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Junior Menn 69kg,Yngve Apneseth,0,87.5,0,0,105.0,0,0,87.5,105.0,192.5,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Ungdom Menn +85kg,Vegar Farsund,0,97.5,0,0,132.5,0,0,97.5,132.5,230.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 94kg,Odd Gunnar Røyseth,0,125.0,0,0,160.0,0,0,125.0,160.0,285.0,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 77kg,Steinar Kvame,0,120.0,0,0,140.0,0,0,120.0,140.0,260.0,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 105kg,Geir Grønnevik,0,0,0,0,190.0,0,0,0.0,190.0,0.0,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Junior Menn 85kg,Sune Hagen,0,70.0,0,0,90.0,0,0,70.0,90.0,160.0,0,Tønsberg-Kam.,Junior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,female - Senior Kvinner 63kg,Ruth Kasirye,0,75.0,0,0,100.0,0,0,75.0,100.0,175.0,0,Tønsberg-Kam.,Senior Kvinner,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Junior Menn +85kg,Per Andrew Lier,0,107.5,0,0,140.0,0,0,107.5,140.0,247.5,0,Tønsberg-Kam.,Junior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 105kg,Lars Vegard Jahnsen,0,115.0,0,0,150.0,0,0,115.0,150.0,265.0,0,Tønsberg-Kam.,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 77kg,Per Arne Marstad,0,100.0,0,0,120.0,0,0,100.0,120.0,220.0,0,Tønsberg-Kam.,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 105kg,Richard Foyn Markeng,0,140.0,0,0,180.0,0,0,140.0,180.0,320.0,0,Tønsberg-Kam.,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Veteran Menn M1 62kg,Bjørn Thore Olsen,0,55.0,0,0,70.0,0,0,55.0,70.0,125.0,0,T&IL National,Veteran Menn M1,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Veteran Menn M2 85kg,Roger Trones,0,100.0,0,0,125.0,0,0,100.0,125.0,225.0,0,Oslo AK,Veteran Menn M2,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 77kg,Marius Hovdum,0,90.0,0,0,105.0,0,0,90.0,105.0,195.0,0,T&IL National,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Veteran Menn M4 105kg,Johan Thonerud,0,95.0,0,0,115.0,0,0,95.0,115.0,210.0,0,T&IL National,Veteran Menn M4,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Veteran Menn M2 94kg,Ole Jakob Aas,0,110.0,0,0,0,0,0,110.0,0.0,0.0,0,T&IL National,Veteran Menn M2,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Junior Menn 94kg,Espen Espenes,0,0,0,0,0,0,0,0.0,0.0,0.0,0,T&IL National,Junior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Junior Menn 69kg,Edvin L. Jæger-Hansen,0,87.5,0,0,117.5,0,0,87.5,117.5,205.0,0,Haugesund VK,Junior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn +105kg,Dag Rønnevik,0,117.5,0,0,155.0,0,0,117.5,155.0,272.5,0,Haugesund VK,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 94kg,Kjetil Lindanger,0,120.0,0,0,160.0,0,0,120.0,160.0,280.0,0,Haugesund VK,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn +105kg,Per Olav Dagsland,0,130.0,0,0,170.0,0,0,130.0,170.0,300.0,0,Haugesund VK,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 105kg,Jarle Hammersvik,0,125.0,0,0,150.0,0,0,125.0,150.0,275.0,0,Haugesund VK,Senior Menn,Naustdal
+Tambarskjelvar IL NM Lag,2004-12-04,male - Senior Menn 94kg,Ørjan Østhus,0,140.0,0,0,175.0,0,0,140.0,175.0,315.0,0,Haugesund VK,Senior Menn,Naustdal

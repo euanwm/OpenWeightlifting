@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 77,Gabriela Köpfli,69.05,43,46,-50,55,59,63,46,63,109
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 77,Irina Rota,75.95,43,47,-50,55,60,-64,47,60,107
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 44,Emma Wierzbicki,38.65,23,-25,25,31,34,36,25,36,61
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 77,Patrizia Schumann,76.45,31,35,41,51,55,58,41,58,99
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 63,Yara Anderes De Oliveira,58.45,32,-35,36,40,44,47,36,47,83
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 69,Carolina Sofia Gonzalez Madrid,64.85,32,34,36,45,48,50,36,50,86
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 69,Livia Graber,65.25,25,29,-32,35,38,-40,29,38,67
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 44,Savannah Von Ah,38.85,10,15,17,15,18,20,17,20,37
-2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 36,Alamea Von Ah,33.25,7,9,11,10,12,13,11,13,24
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 77,Gabriela Köpfli,69.05,43,46,-50,55,59,63,46,63,109,34,GEWICHT LUZERN,1
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 77,Irina Rota,75.95,43,47,-50,55,60,-64,47,60,107,37,VZG ZURICH,2
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 44,Emma Wierzbicki,38.65,23,-25,25,31,34,36,25,36,61,11,VZG ZURICH,3
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 77,Patrizia Schumann,76.45,31,35,41,51,55,58,41,58,99,28,GK SCHWYZ,4
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 63,Yara Anderes De Oliveira,58.45,32,-35,36,40,44,47,36,47,83,17,VZG ZURICH,5
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 69,Carolina Sofia Gonzalez Madrid,64.85,32,34,36,45,48,50,36,50,86,49,GKS ZURICH,6
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 69,Livia Graber,65.25,25,29,-32,35,38,-40,29,38,67,18,AS RORSCHACH,7
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 44,Savannah Von Ah,38.85,10,15,17,15,18,20,17,20,37,11,VZG ZURICH,8
+2025/26 - R - Z4 - 2 - L3F,2026-02-08,female F 36,Alamea Von Ah,33.25,7,9,11,10,12,13,11,13,24,10,VZG ZURICH,9

@@ -1,0 +1,32 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Junior 2013,2013-03-09,male -56kg,Omed Alam,55.8,78.0,81.0,84.0,93.0,-97.0,-97.0,84.0,93.0,177.0,13,Ålholm IF
+DM Junior 2013,2013-03-09,male -56kg,Daniel Kristensen,52.1,72.0,-76.0,-76.0,86.0,-89.0,-89.0,72.0,86.0,158.0,15,Forum
+DM Junior 2013,2013-03-09,male -56kg,Christoffer Jørgensen,55.7,45.0,-48.0,48.0,-67.0,67.0,70.0,48.0,70.0,118.0,16,AK Jyden
+DM Junior 2013,2013-03-09,male -56kg,Thomas Hansen,53.9,45.0,49.0,52.0,59.0,63.0,65.0,52.0,65.0,117.0,17,VK Kono
+DM Junior 2013,2013-03-09,male -56kg,Tobias Hyttel,33.2,19.0,-21.0,22.0,30.0,33.0,34.0,22.0,34.0,56.0,11,Ålholm IF
+DM Junior 2013,2013-03-09,male -62kg,Mikkel Hallund Christensen,61.2,49.0,53.0,-55.0,62.0,-65.0,65.0,53.0,65.0,118.0,12,AK Jyden
+DM Junior 2013,2013-03-09,male -62kg,Dion Wibling,59.8,40.0,45.0,47.0,50.0,-55.0,-55.0,47.0,50.0,97.0,15,AK Viking
+DM Junior 2013,2013-03-09,male -62kg,Viktor Jankovic,58.6,-30.0,31.0,-33.0,40.0,43.0,-45.0,31.0,43.0,74.0,14,Ålholm IF
+DM Junior 2013,2013-03-09,male -69kg,Joachim Blix,68.9,-60.0,60.0,65.0,80.0,85.0,-89.0,65.0,85.0,150.0,17,AK Viking
+DM Junior 2013,2013-03-09,male -69kg,Morten Mattias Mikkelsen,65.4,44.0,48.0,51.0,61.0,65.0,69.0,51.0,69.0,120.0,13,AK Atlas
+DM Junior 2013,2013-03-09,male -77kg,David Jensen,71.3,81.0,85.0,88.0,104.0,108.0,111.0,88.0,111.0,199.0,17,AK Viking
+DM Junior 2013,2013-03-09,male -77kg,Christian Madsen,70.8,80.0,85.0,-87.0,-103.0,103.0,-111.0,85.0,103.0,188.0,19,VK Kono
+DM Junior 2013,2013-03-09,male -77kg,Kevin Nielsen,70.2,57.0,60.0,62.0,70.0,-75.0,-76.0,62.0,70.0,132.0,13,AK Jyden
+DM Junior 2013,2013-03-09,male -77kg,Mads Hørsholt,75.3,52.0,-55.0,-56.0,62.0,65.0,-68.0,52.0,65.0,117.0,15,Ålholm IF
+DM Junior 2013,2013-03-09,male -85kg,Mathias Fosbo,83.6,82.0,85.0,88.0,100.0,-104.0,104.0,88.0,104.0,192.0,19,IK 99
+DM Junior 2013,2013-03-09,male -85kg,Jonas Smidt,81.1,-80.0,81.0,-83.0,-100.0,100.0,-105.0,81.0,100.0,181.0,19,Ringsted IF
+DM Junior 2013,2013-03-09,male -85kg,Anders Pedersen,79.8,42.0,-45.0,48.0,62.0,65.0,68.0,48.0,68.0,116.0,17,AK Viking
+DM Junior 2013,2013-03-09,male -94           kg,Lasse Elster Skovgaard,89.2,75.0,79.0,82.0,95.0,100.0,-105.0,82.0,100.0,182.0,16,Ålholm IF
+DM Junior 2013,2013-03-09,male -105          kg,Mathias Nancke Nilsson,98.8,67.0,-71.0,73.0,85.0,90.0,95.0,73.0,95.0,168.0,19,AK Viking
+DM Junior 2013,2013-03-09,male -105          kg,Christian Bredahl,95.5,63.0,66.0,-68.0,84.0,-89.0,-90.0,66.0,84.0,150.0,17,AK Gotha
+DM Junior 2013,2013-03-09,male +105kg,Hans Bagge,107.3,95.0,100.0,105.0,130.0,137.0,145.0,105.0,145.0,250.0,19,Ålholm IF
+DM Junior 2013,2013-03-09,female -48kg,Freja Obel Rosendahl,44.7,38.0,41.0,43.0,46.0,49.0,51.0,43.0,51.0,94.0,13,AK Viking
+DM Junior 2013,2013-03-09,female -48kg,Sasha Suckow-Breum,43.6,29.0,31.0,33.0,37.0,39.0,41.0,33.0,41.0,74.0,12,AK Atlas
+DM Junior 2013,2013-03-09,female -53           kg,Victoria Obel Rosendahl,51.9,48.0,-51.0,-51.0,50.0,55.0,-60.0,48.0,55.0,103.0,16,AK Viking
+DM Junior 2013,2013-03-09,female -53           kg,Nanna Filippa Habekost Berny,49.9,-26.0,26.0,28.0,35.0,-38.0,38.0,28.0,38.0,66.0,12,Forum
+DM Junior 2013,2013-03-09,female -58           kg,Sara Ellegaard,57.1,53.0,56.0,-58.0,71.0,74.0,-76.0,56.0,74.0,130.0,20,AK Jyden
+DM Junior 2013,2013-03-09,female -58           kg,Jessie Sarah Larsen,57.2,51.0,-54.0,-54.0,62.0,65.0,68.0,51.0,68.0,119.0,14,Ålholm IF
+DM Junior 2013,2013-03-09,female -58           kg,Frederikke Jønsson,53.8,41.0,-44.0,44.0,53.0,-57.0,-60.0,44.0,53.0,97.0,16,Ringsted IF
+DM Junior 2013,2013-03-09,female -63           kg,Maria Pihl,62.3,45.0,48.0,-51.0,53.0,57.0,-60.0,48.0,57.0,105.0,16,Ringsted IF
+DM Junior 2013,2013-03-09,female -75           kg,Mette Fasmila Pedersen,69.9,47.0,50.0,52.0,58.0,61.0,64.0,52.0,64.0,116.0,19,AK Viking
+DM Junior 2013,2013-03-09,female +75kg,Tina Hansen,77.1,24.0,26.0,28.0,32.0,35.0,37.0,28.0,37.0,65.0,14,AK Atlas

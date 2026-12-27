@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Sinisen Miekan kutsukilpailu,2023-08-12,female 76,Selin Jutta,73.1,90.0,0,0,106.0,0,0,90.0,106.0,196.0,24,TP,kv
+Sinisen Miekan kutsukilpailu,2023-08-12,male 96,Suoniemi Konsta,95.8,137.0,0,0,171.0,0,0,137.0,171.0,308.0,19,OAK,kv
+Sinisen Miekan kutsukilpailu,2023-08-12,male 96,Peltokangas Antti,95.2,128.0,0,0,178.0,0,0,128.0,178.0,306.0,28,RoRe,kv
+Sinisen Miekan kutsukilpailu,2023-08-12,male 102,Nykänen Jesse,99.5,143.0,0,0,176.0,0,0,143.0,176.0,319.0,27,Atomi,kv

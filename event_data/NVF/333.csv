@@ -1,9 +1,9 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2023-06-17,male - Senior Menn,Jonas Hebnes,96,-90,90,-100,-115,115,120,90,120,210
-Stavanger AK Seriestevne,2023-06-17,male - Veteran Menn over 45,Juraj Szigeti,96,80,-85,-90,100,105,-110,80,105,185
-Stavanger AK Seriestevne,2023-06-17,male - Senior Menn,Sander Skjørestad,102,80,85,-90,110,-113,0,85,110,195
-Stavanger AK Seriestevne,2023-06-17,male - Senior Menn,Sondre Andersen Gysland,81,93,-101,-101,115,120,-125,93,120,213
-Stavanger AK Seriestevne,2023-06-17,male - Veteran Menn over 55,Dag A Klinkenberg,89,65,70,-73,80,87,0,70,87,157
-Stavanger AK Seriestevne,2023-06-17,male - Veteran Menn over 40,Edvin Eimstad Riisem,96,75,78,-82,100,105,0,78,105,183
-Stavanger AK Seriestevne,2023-06-17,female - Veteran Kvinner over 35,Nanuska Szigeti,71,55,58,60,65,68,-70,60,68,128
-Stavanger AK Seriestevne,2023-06-17,female - Veteran Kvinner over 50,Anita Kristoffersen,64,25,30,32,35,40,42,32,42,74
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2023-06-17,male - Senior Menn 96kg,Jonas Hebnes,0,-90,90,-100,-115,115,120,90,120,210,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2023-06-17,male - Veteran Menn over 45 96kg,Juraj Szigeti,0,80,-85,-90,100,105,-110,80,105,185,0,Stavanger AK,Veteran Menn over 45,Siddishallen
+Stavanger AK Seriestevne,2023-06-17,male - Senior Menn 102kg,Sander Skjørestad,0,80,85,-90,110,-113,0,85,110,195,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2023-06-17,male - Veteran Menn over 55 89kg,Dag A Klinkenberg,0,65,70,-73,80,87,0,70,87,157,0,Stavanger AK,Veteran Menn over 55,Siddishallen
+Stavanger AK Seriestevne,2023-06-17,male - Veteran Menn over 40 96kg,Edvin Eimstad Riisem,0,75,78,-82,100,105,0,78,105,183,0,Stavanger AK,Veteran Menn over 40,Siddishallen
+Stavanger AK Seriestevne,2023-06-17,female - Veteran Kvinner over 35 71kg,Nanuska Szigeti,0,55,58,60,65,68,-70,60,68,128,0,Stavanger AK,Veteran Kvinner over 35,Siddishallen
+Stavanger AK Seriestevne,2023-06-17,female - Veteran Kvinner over 50 64kg,Anita Kristoffersen,0,25,30,32,35,40,42,32,42,74,0,Stavanger AK,Veteran Kvinner over 50,Siddishallen
+Stavanger AK Seriestevne,2023-06-17,male - Senior Menn 81kg,Sondre Andersen Gysland,0,93,-101,-101,115,120,-125,93,120,213,0,Stavanger AK,Senior Menn,Siddishallen

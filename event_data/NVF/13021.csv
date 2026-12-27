@@ -1,13 +1,46 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Natali Siska,45,33,-37,37,43,47,-50,37,47,84
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,June Danielsen,49,20,-22,22,29,32,34,22,34,56
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Emine Tefre Grønnevik,49,47,49,51,65,67,-69,51,67,118
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Ingrid Skag Skjefstad,49,47,49,51,63,-66,66,51,66,117
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Regine Hansen Hole,53,30,32,-34,35,37,40,32,40,72
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Solveig Olsen,53,41,44,-46,-55,55,60,44,60,104
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Live Sveinsvoll,53,29,31,33,35,37,39,33,39,72
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Anine Sofie Fritz Almås,57,41,44,-46,48,51,-53,44,51,95
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Eline Waland Arnø,57,13,15,17,21,23,25,17,25,42
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Marielle Hestmann Bruland,57,20,22,24,28,31,33,24,33,57
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Mathilde Louise Hauge Bru,61,24,26,29,32,35,-40,29,35,64
-Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner,Heidi Nævdal,61,60,-63,63,69,-72,-72,63,69,132
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 45kg,Natali Siska,0,33,-37,37,43,47,-50,37,47,84,0,Hitra VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 49kg,June Danielsen,0,20,-22,22,29,32,34,22,34,56,0,Nidelv IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,47,49,51,65,67,-69,51,67,118,0,Tambarskjelvar IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 49kg,Ingrid Skag Skjefstad,0,47,49,51,63,-66,66,51,66,117,0,AK Bjørgvin,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 53kg,Regine Hansen Hole,0,30,32,-34,35,37,40,32,40,72,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 53kg,Solveig Olsen,0,41,44,-46,-55,55,60,44,60,104,0,Hitra VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 53kg,Live Sveinsvoll,0,29,31,33,35,37,39,33,39,72,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 57kg,Anine Sofie Fritz Almås,0,41,44,-46,48,51,-53,44,51,95,0,Nidelv IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 57kg,Eline Waland Arnø,0,13,15,17,21,23,25,17,25,42,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 57kg,Marielle Hestmann Bruland,0,20,22,24,28,31,33,24,33,57,0,Høybråten og Stovner IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 61kg,Mathilde Louise Hauge Bru,0,24,26,29,32,35,-40,29,35,64,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 61kg,Heidi Nævdal,0,60,-63,63,69,-72,-72,63,69,132,0,AK Bjørgvin,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 55kg,Troy Aleksander Paulsen,0,41,43,45,50,54,58,45,58,103,0,Larvik AK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 60kg,Matias Søgnebotnen Herstad,0,55,58,59,67,70,72,59,72,131,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 60kg,Thomas Kongsvik Vihovde,0,44,48,50,54,58,-60,50,58,108,0,Haugesund VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 65kg,Matteus Espedal,0,47,50,-53,50,53,56,50,56,106,0,Stavanger AK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 65kg,Leo-Alander Fjelløve,0,40,-43,43,47,50,53,43,53,96,0,Larvik AK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 65kg,Sigurd Kvame,0,50,53,-55,60,-64,64,53,64,117,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 65kg,Naser Mohammed,0,50,53,55,72,75,76,55,76,131,0,Nidelv IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 65kg,Emil Røvik,0,63,66,-69,-82,82,86,66,86,152,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 65kg,Henrik Unneland,0,65,69,-73,88,91,-95,69,91,160,0,AK Bjørgvin,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 70kg,Alexander Stormoen Bruun,0,75,78,-81,85,88,90,78,90,168,0,Nidelv IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 70kg,Pål-Steinar Pedersen Kure,0,32,36,38,48,52,-54,38,52,90,0,T&IL National,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 70kg,Andreas Kvame,0,77,81,84,95,-99,101,84,101,185,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Sandra Viktoria N. Amundsen,0,68,71,74,86,89,92,74,92,166,0,AK Bjørgvin,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Karoline Gjerstad,0,-64,-66,66,83,-88,-88,66,83,149,0,Oslo AK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Malin Hansen Hole,0,35,39,-45,45,50,-55,39,50,89,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Lea Berge Jensen,0,63,66,-68,78,-83,83,66,83,149,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Siri Loftheim,0,14,-16,17,-21,21,24,17,24,41,0,Voll IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Josefine Skjeltorp Nyborg,0,25,-28,28,-37,37,40,28,40,68,0,Høybråten og Stovner IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Arwen Olea Dagsland Ravneng,0,34,-36,36,-45,49,-53,36,49,85,0,T&IL National,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Sigrid Johanne Røvik,0,47,50,53,57,-60,60,53,60,113,0,Hitra VK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 69kg,Lilje Kristine M. Røyseth,0,53,56,-58,67,-70,-70,56,67,123,0,Tambarskjelvar IL,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner 77kg,Klara H. Høyland,0,35,38,40,45,50,53,40,53,93,0,Vigrestad IK,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner +77kg,Vipawdee Meemhodjob,0,-44,44,-48,-58,-58,-58,44,0.0,0.0,0,Spydeberg Atletene,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,female - Ungdom Kvinner +77kg,Frøya Sofie Fjelland Mikkelsen,0,45,-49,-50,63,67,70,45,70,115,0,AK Bjørgvin,Ungdom Kvinner,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 75kg,Jacob T. Sverdrup,0,57,61,64,75,78,82,64,82,146,0,Larvik AK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 75kg,Lennart Hafsmo Vitsø,0,68,72,-75,89,95,-100,72,95,167,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 75kg,Herman Wedvik,0,80,83,86,101,-107,107,86,107,193,0,Nidelv IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 85kg,Sondre Elias Fredriksen,0,98,102,106,118,122,126,106,126,232,0,Nidelv IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 85kg,Anton Rivera,0,54,58,62,67,-72,72,62,72,134,0,AK Bjørgvin,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 75kg,Jørgen Bysveen,0,95,101,105,117,-126,126,105,126,231,0,T&IL National,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 85kg,Sindre Lysø Sletvold,0,-56,56,60,70,74,76,60,76,136,0,Hitra VK,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 85kg,Lyder Slagstad Aamot,0,80,84,86,-105,-105,105,86,105,191,0,Tambarskjelvar IL,Ungdom Menn,Vigrestadhallen
+Vigrestad IK Norgesmesterskap Ungdom,2026-11-07,male - Ungdom Menn 95kg,Thor Engelsvoll,0,60,64,67,-75,75,-81,67,75,142,0,Vigrestad IK,Ungdom Menn,Vigrestadhallen

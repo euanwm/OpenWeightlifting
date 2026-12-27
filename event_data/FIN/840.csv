@@ -1,0 +1,5 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Yleisen sarjan PM-kilpailut,2017-09-03,male 85,Johansson Jere,84.6,126.0,0,0,151.0,0,0,126.0,151.0,277.0,30,TP,PM
+Yleisen sarjan PM-kilpailut,2017-09-03,male 94,Lehtikangas Kimmo,93.55,145.0,0,0,164.0,0,0,145.0,164.0,309.0,25,PuKa,PM
+Yleisen sarjan PM-kilpailut,2017-09-03,male 105,Pirkkiö Robert,95.45,133.0,0,0,155.0,0,0,133.0,155.0,288.0,24,RoRe,PM
+Yleisen sarjan PM-kilpailut,2017-09-03,male 105+,Lindfors Petri,116.4,136.0,0,0,165.0,0,0,136.0,165.0,301.0,24,KPK,PM

@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Sinisen Miekan kutsukilpailu,2022-10-01,female 64,Retulainen Saara,60.2,93.0,0,0,115.0,0,0,93.0,115.0,208.0,29,TAK,kv
+Sinisen Miekan kutsukilpailu,2022-10-01,female 76,Selin Jutta,73.6,92.0,0,0,115.0,0,0,92.0,115.0,207.0,23,TP,kv
+Sinisen Miekan kutsukilpailu,2022-10-01,male 109,Keskitalo Hannes,108.7,150.0,0,0,200.0,0,0,150.0,200.0,350.0,26,OAK,kv

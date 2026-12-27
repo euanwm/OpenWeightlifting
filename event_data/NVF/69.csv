@@ -1,10 +1,60 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Edle Eik Litland,71,67,70,-73,88,92,-96,70,92,162
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Eline Mundal Melle,59,44,47,-49,-53,53,56,47,56,103
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Eline Svendsen,64,45,49,-53,55,61,63,49,63,112
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Heidi Nævdal,49,27,30,-32,34,-37,-37,30,34,64
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Ingrid Emilie Haugland,40,16,-18,-18,16,18,20,16,20,36
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Ingrid Skag Skjefstad,40,17,20,-22,20,23,-25,20,23,43
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Lea B. Jensen,55,40,43,46,51,55,-58,46,55,101
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Mariell Endestad Hellevang,71,54,56,58,67,70,-72,58,70,128
-Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner,Nora Kristin Haugland,49,28,31,33,38,42,45,33,45,78
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 71kg,Mariell Endestad Hellevang,0,54,56,58,67,70,-72,58,70,128,0,Tambarskjelvar IL,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 64kg,Eline Svendsen,0,45,49,-53,55,61,63,49,63,112,0,Tysvær VK,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 49kg,Nora Kristin Haugland,0,28,31,33,38,42,45,33,45,78,0,Vigrestad IK,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 71kg,Edle Eik Litland,0,67,70,-73,88,92,-96,70,92,162,0,AK Bjørgvin,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 55kg,Lea B. Jensen,0,40,43,46,51,55,-58,46,55,101,0,Vigrestad IK,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 49kg,Heidi Nævdal,0,27,30,-32,34,-37,-37,30,34,64,0,AK Bjørgvin,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 40kg,Ingrid Skag Skjefstad,0,17,20,-22,20,23,-25,20,23,43,0,AK Bjørgvin,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 40kg,Ingrid Emilie Haugland,0,16,-18,-18,16,18,20,16,20,36,0,Vigrestad IK,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Ungdom Kvinner 59kg,Eline Mundal Melle,0,44,47,-49,-53,53,56,47,56,103,0,AK Bjørgvin,Ungdom Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 67kg,William Kyvik,0,47,-53,53,65,71,-73,53,71,124,0,Tysvær VK,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Aksel Svorstøl,0,70,74,78,95,103,105,78,105,183,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 61kg,Erik Orasmäe,0,51,-53,53,62,64,-66,53,64,117,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Brede Lesto,0,56,59,61,72,75,78,61,78,139,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Andreas Kvamsås Savland,0,-49,49,51,56,-58,-59,51,56,107,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 55kg,Ruben Skjørestad,0,29,32,-36,35,38,40,32,40,72,0,Vigrestad IK,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 67kg,Thor Engelsvoll,0,22,24,-26,28,30,-32,24,30,54,0,Vigrestad IK,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Aaron Jensen Fauske,0,50,53,55,65,68,70,55,70,125,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Olai Aamot,0,57,-60,-61,73,77,-83,57,77,134,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 55kg,Svein Surdal,0,24,-26,27,30,-33,33,27,33,60,0,Vigrestad IK,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Erik A. F. Johansson,0,75,-80,80,92,96,100,80,100,180,0,AK Bjørgvin,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Junior Menn 96kg,Reinert Travieso Olsen,0,80,-86,86,105,110,113,86,113,199,0,Haugesund VK,Junior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 81kg,Nikolai K. Aadland,0,83,-87,-87,97,102,-105,83,102,185,0,AK Bjørgvin,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Junior Menn 102kg,Alexander Eide,0,-106,-108,110,-128,-128,128,110,128,238,0,Haugesund VK,Junior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Junior Menn 73kg,Stefan Rønnevik,0,95,101,105,125,133,-140,105,133,238,0,Tysvær VK,Junior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 81kg,Jonathan Gustavsen,0,62,65,68,-78,78,-83,68,78,146,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 96kg,Jakub Kubyda,0,72,75,76,95,-100,-101,76,95,171,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn +102kg,Ove Berge Christiansen,0,41,-47,-50,58,-64,-64,41,58,99,0,Tysvær VK,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 89kg,Henrik Svorstøl,0,46,48,-50,60,63,65,48,65,113,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 73kg,Sean Elliot Paudel,0,55,61,-66,75,81,90,61,90,151,0,Tysvær VK,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Ungdom Menn 89kg,Nima Berntsen,0,-95,-95,95,-115,115,120,95,120,215,0,Tambarskjelvar IL,Ungdom Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,male - Junior Menn 81kg,Even Matnisdal,0,90,94,96,107,111,115,96,115,211,0,Vigrestad IK,Junior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 64kg,Sandra Nævdal,0,73,-76,-76,90,93,-96,73,93,166,0,AK Bjørgvin,Junior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 76kg,Trine Endestad Hellevang,0,65,68,-70,76,81,-84,68,81,149,0,Tambarskjelvar IL,Junior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 59kg,Rina Tysse,0,32,35,37,40,43,-47,37,43,80,0,Tysvær VK,Junior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 76kg,Laila Therese Bjørnarheim,0,63,67,70,85,88,90,70,90,160,0,Breimsbygda IL,Junior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 81kg,Hanna Kongsvik Vihovde,0,68,-71,-71,79,-83,0,68,79,147,0,Haugesund VK,Junior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-21,female - Junior Kvinner 64kg,Siv-Helene Haaland,0,37,40,-45,40,43,47,40,47,87,0,Tysvær VK,Junior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 45 102kg,Sigurd Vedøy,0,70,73,77,92,-96,-97,77,92,169,0,Bryggen AK,Veteran Menn over 45,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 45 109kg,Børge Aadland,0,104,108,112,144,152,-157,112,152,264,0,AK Bjørgvin,Veteran Menn over 45,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 55 102kg,Dag Rønnevik,0,65,72,-75,90,100,105,72,105,177,0,Tysvær VK,Veteran Menn over 55,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 35 109kg,Jon Peter Ueland,0,110,115,-121,137,144,-149,115,144,259,0,Vigrestad IK,Veteran Menn over 35,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 60 96kg,Petter N. Sæterdal,0,75,80,-85,95,100,105,80,105,185,0,AK Bjørgvin,Veteran Menn over 60,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Veteran Menn over 50 89kg,Endre Dolata Gundersen,0,65,70,-75,85,90,-95,70,90,160,0,Bryggen AK,Veteran Menn over 50,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 89kg,Adrian Henneli,0,108,113,-118,126,133,140,113,140,253,0,AK Bjørgvin,Senior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Senior Menn +109kg,Hans Gunnar Kvadsheim,0,110,114,118,-142,-142,142,118,142,260,0,Vigrestad IK,Senior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 89kg,Bjarne Bergheim,0,63,71,75,80,86,90,75,90,165,0,Breimsbygda IL,Senior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 81kg,Andreas Viken,0,60,62,70,90,93,96,70,96,166,0,Stavanger AK,Senior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Senior Menn 89kg,Andreas Klinkenberg,0,95,100,103,127,134,141,103,141,244,0,Stavanger AK,Senior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,male - Senior Menn +109kg,Arnes Hrnjic,0,110,115,118,142,145,-148,118,145,263,0,AK Bjørgvin,Senior Menn,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 40 +87kg,Ingeborg Endresen,0,-60,60,65,70,74,-77,65,74,139,0,AK Bjørgvin,Veteran Kvinner over 40,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 71kg,Julia Jordanger Loen,0,80,-83,-84,-99,99,-102,80,99,179,0,Breimsbygda IL,Senior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 45 76kg,Larisa Izumrudova,0,-43,43,46,58,61,-64,46,61,107,0,Vigrestad IK,Veteran Kvinner over 45,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 40 76kg,Merete Ree,0,50,54,56,-65,65,70,56,70,126,0,Tysvær VK,Veteran Kvinner over 40,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 64kg,Sara Vestvik,0,44,46,-50,-53,53,-58,46,53,99,0,Vigrestad IK,Senior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 64kg,Sofie Solli Løseth,0,55,61,64,-75,77,80,64,80,144,0,Bryggen AK,Senior Kvinner,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 45 81kg,Monika Zakrzewska,0,43,-47,-47,60,65,-67,43,65,108,0,Tysvær VK,Veteran Kvinner over 45,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 55 81kg,Margit Skjervheim,0,46,-49,51,56,59,-62,51,59,110,0,AK Bjørgvin,Veteran Kvinner over 55,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Veteran Kvinner over 35 59kg,Tinna Marina Jonsdottir,0,50,-55,57,65,71,-76,57,71,128,0,Tysvær VK,Veteran Kvinner over 35,Tysværhallen
+Tysvær VK Landsdelsmesterskap,2023-01-22,female - Senior Kvinner 64kg,Hilde Meinert Odland,0,52,-61,-61,72,-75,-75,52,72,124,0,Bryggen AK,Senior Kvinner,Tysværhallen

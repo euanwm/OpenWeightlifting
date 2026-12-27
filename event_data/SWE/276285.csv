@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 4 2019 Stockholm,2019-10-20,male,Emanuel PIERONG,69.7,90.0,93.0,-95.0,110.0,116.0,-120.0,93.0,116.0,209.0,35,Sigtuna AK
+Serie 4 2019 Stockholm,2019-10-20,male,Sebastian WESTERLUND,77.4,90.0,94.0,96.0,112.0,117.0,121.0,96.0,121.0,217.0,21,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,male,Marcus STRIDFÄLT,95.9,95.0,102.0,107.0,120.0,-130.0,130.0,107.0,130.0,237.0,24,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,male,David ENGLUND GRASS,67.65,80.0,83.0,85.0,105.0,110.0,113.0,85.0,113.0,198.0,38,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,male,Niclas SKARNES,92.25,100.0,105.0,108.0,-120.0,-120.0,120.0,108.0,120.0,228.0,31,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,male,Marcus STOLT,74.65,-72.0,72.0,-77.0,91.0,96.0,-100.0,72.0,96.0,168.0,24,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,male,Melker LUNDIN,48.9,50.0,52.0,55.0,64.0,67.0,69.0,55.0,69.0,124.0,14,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,male,Malte FRIGGHE,60.95,47.0,-50.0,50.0,60.0,62.0,-64.0,50.0,62.0,112.0,13,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,female,Anna HERNANDELIUS,55.35,62.0,65.0,67.0,80.0,84.0,87.0,67.0,87.0,154.0,30,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Kristin MEHLE,59.85,67.0,70.0,72.0,85.0,87.0,-89.0,72.0,87.0,159.0,30,Örebro KK
+Serie 4 2019 Stockholm,2019-10-20,female,Anna KIIPSAAR,74.75,78.0,-81.0,81.0,90.0,-95.0,-95.0,81.0,90.0,171.0,23,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Jenny ENGLUND GRASS,64.1,-68.0,-68.0,68.0,82.0,84.0,-86.0,68.0,84.0,152.0,27,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Lina BACKLUND,66.2,63.0,66.0,-68.0,76.0,80.0,-83.0,66.0,80.0,146.0,17,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Claudia HANSEN,77.15,65.0,68.0,70.0,80.0,84.0,-87.0,70.0,84.0,154.0,26,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,My BJERREGAARD,72.55,65.0,-68.0,-70.0,-80.0,80.0,82.0,65.0,82.0,147.0,25,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Lina MATÉRNE,76.65,60.0,63.0,66.0,78.0,81.0,84.0,66.0,84.0,150.0,23,Örebro KK
+Serie 4 2019 Stockholm,2019-10-20,female,Amanda SCHERDIN,76.6,-63.0,-63.0,63.0,80.0,-83.0,83.0,63.0,83.0,146.0,27,Örebro KK
+Serie 4 2019 Stockholm,2019-10-20,female,Ulrika EKSTRÖM,88.9,62.0,-64.0,-64.0,75.0,78.0,80.0,62.0,80.0,142.0,37,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Wilda QUIST,52.05,40.0,43.0,45.0,52.0,55.0,57.0,45.0,57.0,102.0,13,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,female,Anna KARLSSON,78.6,51.0,55.0,-58.0,68.0,-70.0,72.0,55.0,72.0,127.0,27,Örebro KK
+Serie 4 2019 Stockholm,2019-10-20,female,Cecilia ENGVALL,68.4,45.0,48.0,51.0,60.0,-65.0,65.0,51.0,65.0,116.0,54,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Carola HANSEN,68.55,45.0,-48.0,48.0,63.0,66.0,-68.0,48.0,66.0,114.0,55,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Helen BJÖRNSDOTTER,70.3,45.0,48.0,-50.0,63.0,-67.0,-68.0,48.0,63.0,111.0,53,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Maria AXNÉR,71.25,45.0,-50.0,-50.0,63.0,65.0,-68.0,45.0,65.0,110.0,42,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Nike KELBEL,74.65,46.0,49.0,-53.0,57.0,-60.0,61.0,49.0,61.0,110.0,21,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,female,Jenny ATMER,72.4,-45.0,45.0,-47.0,60.0,-62.0,-63.0,45.0,60.0,105.0,42,Nordic AK
+Serie 4 2019 Stockholm,2019-10-20,female,Leah HELLER,66.7,42.0,45.0,-47.0,48.0,52.0,55.0,45.0,55.0,100.0,11,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,female,Elsa ÖRNEBLAD,56.7,-35.0,35.0,38.0,45.0,47.0,50.0,38.0,50.0,88.0,14,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,female,Moa METZNER,82.7,40.0,43.0,-45.0,45.0,48.0,52.0,43.0,52.0,95.0,14,Spårvägens TLK
+Serie 4 2019 Stockholm,2019-10-20,female,Elin BEJKER,53.45,18.0,21.0,23.0,22.0,-25.0,25.0,23.0,25.0,48.0,12,Spårvägens TLK

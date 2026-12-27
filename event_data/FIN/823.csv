@@ -1,0 +1,4 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-2017,2017-08-12,female 53,Huuskonen Terttu,52.74,29.0,0,0,41.0,0,0,29.0,41.0,70.0,73,Herakles,EM
+Masters EM-2017,2017-08-12,female 58,Sankamo Maija,54.49,33.0,0,0,42.0,0,0,33.0,42.0,75.0,61,KuKisa,EM
+Masters EM-2017,2017-08-12,male 85,Salo Pekka,83.42,55.0,0,0,70.0,0,0,55.0,70.0,125.0,76,RiKi,EM

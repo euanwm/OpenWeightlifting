@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Stavanger AK Seriestevne,2024-06-29,female - Veteran Kvinner over 40,Anna Szigeti,71,60,-63,-63,65,-67,-68,60,65,125
-Stavanger AK Seriestevne,2024-06-29,male - Senior Menn,Aron Süssmann,81,-96,96,102,108,116,121,102,121,223
-Stavanger AK Seriestevne,2024-06-29,male - Veteran Menn over 40,Edvin Eimstad Riisem,89,85,-88,88,-105,-105,105,88,105,193
-Stavanger AK Seriestevne,2024-06-29,male - Veteran Menn over 55,Jan Gunnar Reke,89,55,58,-60,70,75,-78,58,75,133
-Stavanger AK Seriestevne,2024-06-29,male - Senior Menn,Sondre Andersen Gysland,89,-95,95,-100,120,-126,-126,95,120,215
-Stavanger AK Seriestevne,2024-06-29,female - Veteran Kvinner over 35,Thu Tran,64,-52,52,55,75,80,-83,55,80,135
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Stavanger AK Seriestevne,2024-06-29,female - Veteran Kvinner over 40 71kg,Anna Szigeti,0,60,-63,-63,65,-67,-68,60,65,125,0,Stavanger AK,Veteran Kvinner over 40,Siddishallen
+Stavanger AK Seriestevne,2024-06-29,male - Veteran Menn over 40 89kg,Edvin Eimstad Riisem,0,85,-88,88,-105,-105,105,88,105,193,0,Stavanger AK,Veteran Menn over 40,Siddishallen
+Stavanger AK Seriestevne,2024-06-29,male - Veteran Menn over 55 89kg,Jan Gunnar Reke,0,55,58,-60,70,75,-78,58,75,133,0,Stavanger AK,Veteran Menn over 55,Siddishallen
+Stavanger AK Seriestevne,2024-06-29,male - Senior Menn 89kg,Sondre Andersen Gysland,0,-95,95,-100,120,-126,-126,95,120,215,0,Stavanger AK,Senior Menn,Siddishallen
+Stavanger AK Seriestevne,2024-06-29,female - Veteran Kvinner over 35 64kg,Thu Tran,0,-52,52,55,75,80,-83,55,80,135,0,Stavanger AK,Veteran Kvinner over 35,Siddishallen
+Stavanger AK Seriestevne,2024-06-29,male - Senior Menn 81kg,Aron Süssmann,0,-96,96,102,108,116,121,102,121,223,0,Stavanger AK,Senior Menn,Siddishallen

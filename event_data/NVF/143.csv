@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2023-03-18,male - Veteran Menn over 55,Alexander Bahmanyar,109,88,92,-93,120,125,128,92,128,220
-Spydeberg Atletene Seriestevne,2023-03-18,male - Senior Menn,Christian Lysenstøen,81,75,-80,80,106,-111,-111,80,106,186
-Spydeberg Atletene Seriestevne,2023-03-18,male - Veteran Menn over 70,Johan Thonerud,96,-60,60,0,70,0,0,60,70,130
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2023-03-18,male - Veteran Menn over 55 109kg,Alexander Bahmanyar,0,88,92,-93,120,125,128,92,128,220,0,Spydeberg Atletene,Veteran Menn over 55,Spydeberghallen
+Spydeberg Atletene Seriestevne,2023-03-18,male - Veteran Menn over 70 96kg,Johan Thonerud,0,-60,60,0,70,0,0,60,70,130,0,Spydeberg Atletene,Veteran Menn over 70,Spydeberghallen
+Spydeberg Atletene Seriestevne,2023-03-18,male - Senior Menn 81kg,Christian Lysenstøen,0,75,-80,80,106,-111,-111,80,106,186,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

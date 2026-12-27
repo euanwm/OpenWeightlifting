@@ -1,0 +1,70 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Al Bank Cup 2015,2015-10-03,male -69kg,Samuel Krogh,68.3,-67.0,67.0,-70.0,85.0,89.0,-92.0,67.0,89.0,156.0,25,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -69kg,Arne Skou Pedersen,64.2,68.0,-72.0,-72.0,82.0,-85.0,-85.0,68.0,82.0,150.0,18,Forum
+Al Bank Cup 2015,2015-10-03,male -77kg,Ronni Bærentsen,76.3,95.0,100.0,-103.0,120.0,127.0,132.0,100.0,132.0,232.0,41,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -77kg,Mathias Strøm,69.5,93.0,98.0,102.0,120.0,125.0,130.0,102.0,130.0,232.0,25,IK 99
+Al Bank Cup 2015,2015-10-03,male -77kg,Rune Refsgaard,76.3,90.0,95.0,-100.0,110.0,-115.0,-116.0,95.0,110.0,205.0,25,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -77kg,Kevin Nielsen,76.5,-90.0,-90.0,90.0,110.0,113.0,-115.0,90.0,113.0,203.0,16,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -77kg,Magnus Wedfald,77.0,-80.0,-80.0,80.0,100.0,103.0,105.0,80.0,105.0,185.0,16,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -77kg,Michael Sørensen,75.6,68.0,-71.0,-71.0,-90.0,-90.0,90.0,68.0,90.0,158.0,17,Forum
+Al Bank Cup 2015,2015-10-03,male -85kg,Maciej Makinia,84.0,130.0,135.0,137.0,155.0,160.0,165.0,137.0,165.0,302.0,39,AK Atlas
+Al Bank Cup 2015,2015-10-03,male -85kg,Frederik Jakobsen,82.6,100.0,-105.0,-110.0,130.0,135.0,-140.0,100.0,135.0,235.0,30,Århus Atlet Klub
+Al Bank Cup 2015,2015-10-03,male -85kg,Matt Mizienski,77.6,-98.0,98.0,-100.0,-127.0,-127.0,127.0,98.0,127.0,225.0,25,Weightlifting by the Mill
+Al Bank Cup 2015,2015-10-03,male -85kg,Christian Madsen,83.9,95.0,-100.0,-103.0,120.0,124.0,127.0,95.0,127.0,222.0,21,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -85kg,Allan Flittner,83.6,90.0,-96.0,-98.0,112.0,117.0,-122.0,90.0,117.0,207.0,39,HG Vægtløftning/Styrkeløft
+Al Bank Cup 2015,2015-10-03,male -85kg,Jonas Smidt,81.8,90.0,-95.0,-97.0,110.0,116.0,-122.0,90.0,116.0,206.0,21,Ringsted IF
+Al Bank Cup 2015,2015-10-03,male -85kg,Thomas Stig Jacobsen,79.4,85.0,90.0,-94.0,110.0,-114.0,-115.0,90.0,110.0,200.0,24,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,male -85kg,Bjørn Christiansen,84.4,-85.0,85.0,88.0,105.0,-109.0,110.0,88.0,110.0,198.0,26,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -85kg,Ioan Lazar,83.0,82.0,87.0,92.0,100.0,105.0,-110.0,92.0,105.0,197.0,40,AK Gotha
+Al Bank Cup 2015,2015-10-03,male -85kg,Jakob Nielsson,77.7,65.0,70.0,73.0,95.0,100.0,103.0,73.0,103.0,176.0,24,Århus Atlet Klub
+Al Bank Cup 2015,2015-10-03,male -85kg,Mads Tarp,84.2,75.0,-80.0,80.0,95.0,-100.0,-100.0,80.0,95.0,175.0,31,Ålholm IF
+Al Bank Cup 2015,2015-10-03,male -85kg,Magnus Pedersen,78.6,61.0,65.0,-68.0,-75.0,78.0,-81.0,65.0,78.0,143.0,15,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -85kg,Emil Kringel,82.0,55.0,58.0,60.0,-75.0,77.0,-80.0,60.0,77.0,137.0,14,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -94           kg,Stefan Petersen,90.3,110.0,120.0,-125.0,140.0,145.0,150.0,120.0,150.0,270.0,23,HG Vægtløftning/Styrkeløft
+Al Bank Cup 2015,2015-10-03,male -94           kg,Jesper Weng,93.0,105.0,-110.0,112.0,140.0,145.0,150.0,112.0,150.0,262.0,27,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,male -94           kg,Mathias Nancke Nilsson,91.6,108.0,112.0,-116.0,135.0,140.0,-145.0,112.0,140.0,252.0,21,AK Viking
+Al Bank Cup 2015,2015-10-03,male -94           kg,Søren Larsen,92.5,-110.0,110.0,-113.0,135.0,140.0,-145.0,110.0,140.0,250.0,27,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,male -94           kg,Nikolaj Vincentzen,88.5,103.0,-108.0,108.0,127.0,132.0,-138.0,108.0,132.0,240.0,25,Ålholm IF
+Al Bank Cup 2015,2015-10-03,male -94           kg,Rasmus Horslev,92.7,96.0,101.0,103.0,125.0,130.0,135.0,103.0,135.0,238.0,23,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,male -94           kg,Frederik Hess Andersen,87.7,100.0,103.0,-105.0,125.0,128.0,-132.0,103.0,128.0,231.0,22,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -94           kg,Morten Salling Gudnitz,94.0,100.0,105.0,110.0,120.0,-130.0,-135.0,110.0,120.0,230.0,33,Ålholm IF
+Al Bank Cup 2015,2015-10-03,male -94           kg,Anders Frodo Mikkelsen,92.2,97.0,101.0,103.0,120.0,126.0,-131.0,103.0,126.0,229.0,31,Århus Atlet Klub
+Al Bank Cup 2015,2015-10-03,male -94           kg,Jesper Rejnholdt Hansen,93.5,95.0,100.0,-105.0,115.0,120.0,125.0,100.0,125.0,225.0,29,Weightlifting by the Mill
+Al Bank Cup 2015,2015-10-03,male -94           kg,Sigurd Velling,92.9,91.0,96.0,100.0,105.0,-110.0,110.0,100.0,110.0,210.0,24,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -94           kg,Kasper Skovmann,92.8,83.0,88.0,-92.0,110.0,116.0,120.0,88.0,120.0,208.0,25,IK 99
+Al Bank Cup 2015,2015-10-03,male -94           kg,Mathias Klitskov,85.4,95.0,-99.0,-101.0,105.0,110.0,-114.0,95.0,110.0,205.0,22,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,male -94           kg,Claus Skallerup,87.7,90.0,-95.0,-95.0,-110.0,-110.0,110.0,90.0,110.0,200.0,25,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -94           kg,Nikolaj Melph,85.7,75.0,80.0,-85.0,101.0,106.0,-110.0,80.0,106.0,186.0,24,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,male -94           kg,Jesper Bruun Pedersen,87.7,-96.0,96.0,-0.0,0.0,-0.0,-0.0,96.0,0.0,0.0,29,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,male -94           kg,Kristian Hans Behrenthz Frederiksen,85.2,-90.0,-90.0,-90.0,115.0,-119.0,-119.0,0.0,115.0,0.0,22,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -105          kg,Mikkel Andersen,103.1,125.0,130.0,133.0,147.0,152.0,155.0,133.0,155.0,288.0,26,AK Viking
+Al Bank Cup 2015,2015-10-03,male -105          kg,Jonas Guldbæk,96.3,-105.0,105.0,-110.0,-135.0,135.0,138.0,105.0,138.0,243.0,30,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -105          kg,Kim Huynh,103.7,95.0,-100.0,-100.0,125.0,128.0,130.0,95.0,130.0,225.0,32,AK Jyden
+Al Bank Cup 2015,2015-10-03,male -105          kg,Nicky Larsen,104.2,85.0,-90.0,-90.0,105.0,109.0,113.0,85.0,113.0,198.0,22,Ringsted IF
+Al Bank Cup 2015,2015-10-03,male +105kg,Mick Thimes Kristiansen,105.3,90.0,95.0,-100.0,101.0,110.0,115.0,95.0,115.0,210.0,25,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,male +105kg,Søren Neergaard,116.2,60.0,-67.0,67.0,-91.0,91.0,95.0,67.0,95.0,162.0,19,Forum
+Al Bank Cup 2015,2015-10-03,female -53           kg,Christina Trier Ejstrup,52.6,62.0,65.0,-67.0,77.0,79.0,81.0,65.0,81.0,146.0,30,AK Viking
+Al Bank Cup 2015,2015-10-03,female -53           kg,Tina Himmelstrup Jensen,52.7,54.0,57.0,-59.0,67.0,71.0,74.0,57.0,74.0,131.0,32,IK 99
+Al Bank Cup 2015,2015-10-03,female -53           kg,Charlotte Balle,52.4,52.0,55.0,-57.0,67.0,-71.0,-71.0,55.0,67.0,122.0,23,AK Jyden
+Al Bank Cup 2015,2015-10-03,female -53           kg,Rikke Jakobsen,50.8,40.0,43.0,-46.0,48.0,51.0,54.0,43.0,54.0,97.0,41,Ålholm IF
+Al Bank Cup 2015,2015-10-03,female -53           kg,Birgitte Bundgaard,53.0,-50.0,-50.0,-50.0,60.0,-63.0,63.0,0.0,63.0,0.0,49,Ålholm IF
+Al Bank Cup 2015,2015-10-03,female -58           kg,Sandra Trædal,57.7,68.0,71.0,-73.0,88.0,-91.0,-91.0,71.0,88.0,159.0,22,Tambarskjelvar IL
+Al Bank Cup 2015,2015-10-03,female -58           kg,Kristina Larsen,57.0,63.0,65.0,-67.0,84.0,87.0,89.0,65.0,89.0,154.0,27,IK 99
+Al Bank Cup 2015,2015-10-03,female -58           kg,Cecilie Claville Christiansen,57.3,63.0,67.0,-68.0,79.0,83.0,-85.0,67.0,83.0,150.0,23,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -58           kg,Fie Cecilie Holmberg Hansen,57.5,58.0,61.0,-63.0,78.0,81.0,-83.0,61.0,81.0,142.0,20,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -58           kg,Marina Andersen,55.8,60.0,-62.0,62.0,72.0,74.0,-76.0,62.0,74.0,136.0,23,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -58           kg,Hanna Andersen,58.0,55.0,-57.0,-57.0,65.0,68.0,-70.0,55.0,68.0,123.0,24,AK Jyden
+Al Bank Cup 2015,2015-10-03,female -58           kg,Ida Marie Wellendorph Bertram,58.0,50.0,-53.0,-53.0,68.0,72.0,-75.0,50.0,72.0,122.0,25,Ålholm IF
+Al Bank Cup 2015,2015-10-03,female -63           kg,Ine Andersson,61.5,78.0,-82.0,-84.0,95.0,100.0,-103.0,78.0,100.0,178.0,26,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -63           kg,Mimmie Liwendahl,63.0,62.0,-65.0,65.0,75.0,78.0,-80.0,65.0,78.0,143.0,15,Stockholms AK
+Al Bank Cup 2015,2015-10-03,female -63           kg,Christine Klug,58.3,53.0,55.0,-57.0,61.0,65.0,-68.0,55.0,65.0,120.0,26,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -63           kg,Malene Kjær Larsen,61.5,50.0,53.0,-56.0,54.0,57.0,60.0,53.0,60.0,113.0,19,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -63           kg,Josephine Bunch Jensen,58.5,42.0,-45.0,45.0,65.0,68.0,-70.0,45.0,68.0,113.0,21,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -63           kg,Ina Ibro,60.0,39.0,41.0,-43.0,49.0,-52.0,52.0,41.0,52.0,93.0,29,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -69           kg,Anne Marie Søndergaard,68.7,65.0,69.0,-71.0,75.0,78.0,83.0,69.0,83.0,152.0,25,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -75           kg,Ruth Kasirye,70.3,95.0,100.0,-105.0,122.0,-127.0,-127.0,100.0,122.0,222.0,33,Tønsberg
+Al Bank Cup 2015,2015-10-03,female -75           kg,Karina Hauge,70.3,70.0,73.0,-76.0,92.0,96.0,-99.0,73.0,96.0,169.0,27,IK 99
+Al Bank Cup 2015,2015-10-03,female -75           kg,Line Leth Nielsen,74.1,66.0,69.0,71.0,84.0,88.0,-90.0,71.0,88.0,159.0,23,Sportshøjskolen
+Al Bank Cup 2015,2015-10-03,female -75           kg,Maja Thomassen,74.5,65.0,-70.0,-70.0,73.0,-78.0,78.0,65.0,78.0,143.0,25,Århus Crossfit Vægtløftning
+Al Bank Cup 2015,2015-10-03,female +75kg,Nicole Kaare Frømming,80.9,58.0,61.0,-63.0,68.0,72.0,-75.0,61.0,72.0,133.0,26,IK 99
+Al Bank Cup 2015,2015-10-03,female +75kg,Regitze Madsen,75.2,50.0,-54.0,-54.0,65.0,69.0,71.0,50.0,71.0,121.0,21,AK Jyden

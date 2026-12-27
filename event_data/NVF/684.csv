@@ -1,13 +1,44 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 45,Børge Aadland,109,97,101,103,130,135,140,103,140,243
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Emine Tefre Grønnevik,49,35,38,40,50,53,55,40,55,95
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Veteran Kvinner over 35,Ine Andersson,64,82,84,85,104,108,110,85,110,195
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Veteran Kvinner over 35,Iris Luna Millstein,64,50,52,54,70,73,-75,54,73,127
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 60,Jørn Helgheim,89,51,54,57,62,67,71,57,71,128
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Lilje Kristine M. Røyseth,59,40,43,45,55,60,63,45,63,108
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Live Thune Vaulen,49,23,-26,-26,31,33,35,23,35,58
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner,Lone Kalland,87,77,-80,-80,100,-105,-105,77,100,177
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner,Marit Årdalsbakke,71,78,82,85,95,100,105,85,105,190
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Oline Mella,40,17,19,20,19,21,22,20,22,42
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Sandra Viktoria N. Amundsen,59,61,63,65,73,75,78,65,78,143
-Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner,Tina Sægrov,40,20,22,-23,24,26,28,22,28,50
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 71kg,Marit Årdalsbakke,0,78,82,85,95,100,105,85,105,190,0,Tambarskjelvar IL,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 87kg,Lone Kalland,0,77,-80,-80,100,-105,-105,77,100,177,0,Tambarskjelvar IL,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 45 109kg,Børge Aadland,0,97,101,103,130,135,140,103,140,243,0,AK Bjørgvin,Veteran Menn over 45,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Veteran Menn over 60 89kg,Jørn Helgheim,0,51,54,57,62,67,71,57,71,128,0,Tambarskjelvar IL,Veteran Menn over 60,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Veteran Kvinner over 35 64kg,Iris Luna Millstein,0,50,52,54,70,73,-75,54,73,127,0,Tambarskjelvar IL,Veteran Kvinner over 35,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 49kg,Live Thune Vaulen,0,23,-26,-26,31,33,35,23,35,58,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Veteran Kvinner over 35 64kg,Ine Andersson,0,82,84,85,104,108,110,85,110,195,0,Tambarskjelvar IL,Veteran Kvinner over 35,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 59kg,Lilje Kristine M. Røyseth,0,40,43,45,55,60,63,45,63,108,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 59kg,Sandra Viktoria N. Amundsen,0,61,63,65,73,75,78,65,78,143,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 49kg,Emine Tefre Grønnevik,0,35,38,40,50,53,55,40,55,95,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 40kg,Oline Mella,0,17,19,20,19,21,22,20,22,42,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 40kg,Tina Sægrov,0,20,22,-23,24,26,28,22,28,50,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 89kg,Nikolai K. Aadland,0,101,105,-109,132,-137,-137,105,132,237,0,AK Bjørgvin,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Junior Menn 81kg,Alvolai Myrvang Røyseth,0,95,100,105,115,120,125,105,125,230,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 76kg,Mariell Endestad Hellevang,0,62,65,68,80,85,90,68,90,158,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 61kg,Andreas Kvame,0,44,47,-50,-55,55,-58,47,55,102,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 89kg,Mathias Birkeland,0,-65,67,70,-80,-81,-81,70,0.0,0.0,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 81kg,Andreas Kvamsås Savland,0,71,74,-77,81,-85,-88,74,81,155,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Senior Menn +109kg,Ragnar G. Holme,0,135,140,145,170,180,185,145,185,330,0,Tambarskjelvar IL,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 81kg,Olai Slagstad Aamot,0,78,81,84,100,107,-110,84,107,191,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Ungdom Kvinner 55kg,Heidi Nævdal,0,40,43,45,48,51,-53,45,51,96,0,AK Bjørgvin,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 73kg,Lyder Slagstad Aamot,0,-60,-60,60,70,74,-78,60,74,134,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Junior Kvinner 64kg,Sandra Nævdal,0,69,72,74,85,-90,90,74,90,164,0,AK Bjørgvin,Junior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 55kg,Sarah Hovden Øvsthus,0,72,-75,75,-90,90,-95,75,90,165,0,AK Bjørgvin,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Junior Kvinner 81kg,Trine Endestad Hellevang,0,40,45,50,55,60,65,50,65,115,0,Tambarskjelvar IL,Junior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 71kg,Julia Jordanger Loen,0,-85,85,88,-108,108,-112,88,108,196,0,Breimsbygda IL,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 71kg,Caroline Røsbø,0,62,65,68,82,-85,-85,68,82,150,0,AK Bjørgvin,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 71kg,Ida Johannessen,0,48,51,-54,68,-71,73,51,73,124,0,AK Bjørgvin,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 81kg,Lilly Småland,0,60,63,-67,84,87,90,63,90,153,0,AK Bjørgvin,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Junior Kvinner 76kg,Laila Therese K. Bjørnarheim,0,71,74,-77,94,-97,-97,74,94,168,0,Breimsbygda IL,Junior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,female - Senior Kvinner 71kg,Tuva Loodtz,0,-67,67,-70,92,95,97,67,97,164,0,AK Bjørgvin,Senior Kvinner,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Senior Menn 89kg,Adrian Henneli,0,120,125,-130,145,150,-155,125,150,275,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Senior Menn 73kg,Robert Andre Moldestad,0,90,95,98,111,115,-120,98,115,213,0,Breimsbygda IL,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Senior Menn 96kg,Lars Espedal,0,100,103,-105,122,126,130,103,130,233,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Junior Menn 73kg,Aksel Lykkebø Svorstøl,0,90,-94,-97,120,-125,-125,90,120,210,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Senior Menn +109kg,Sindre K. Nesheim,0,-122,-122,-122,157,-163,-165,0.0,157,0.0,0,AK Bjørgvin,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 67kg,Erik Orasmäe,0,73,76,78,87,92,95,78,95,173,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Junior Menn 96kg,Jakub Karol Kudyba,0,94,-97,-97,120,-125,-125,94,120,214,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Junior Menn 81kg,Brede Tengel Lesto,0,-75,75,78,95,100,-105,78,100,178,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 61kg,Lars Erik Jordanger,0,30,-35,-35,37,-42,45,30,45,75,0,Breimsbygda IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Senior Menn 89kg,Bent André Midtbø,0,108,-112,112,138,145,150,112,150,262,0,Breimsbygda IL,Senior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Junior Menn 89kg,Nima Berntsen Lama,0,102,-105,-105,125,130,-133,102,130,232,0,Tambarskjelvar IL,Junior Menn,Naustdal
+Tambarskjelvar IL Regionsmesterskap,2024-06-08,male - Ungdom Menn 73kg,Lukas Haukefær,0,57,60,-62,65,68,71,60,71,131,0,AK Bjørgvin,Ungdom Menn,Naustdal

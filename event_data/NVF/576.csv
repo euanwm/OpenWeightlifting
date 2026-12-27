@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2024-02-10,female - Senior Kvinner,Kjersti Skarvang Olsen,71,47,50,53,55,60,65,53,65,118
-Grenland AK Seriestevne,2024-02-10,male - Senior Menn,Mats Olsen,96,110,114,-117,136,142,-146,114,142,256
-Grenland AK Seriestevne,2024-02-10,male - Veteran Menn over 40,Pavel Petukhov,96,77,82,86,92,97,-101,86,97,183
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2024-02-10,female - Senior Kvinner 71kg,Kjersti Skarvang Olsen,0,47,50,53,55,60,65,53,65,118,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-02-10,male - Senior Menn 96kg,Mats Olsen,0,110,114,-117,136,142,-146,114,142,256,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2024-02-10,male - Veteran Menn over 40 96kg,Pavel Petukhov,0,77,82,86,92,97,-101,86,97,183,0,Grenland AK,Veteran Menn over 40,Porsgrunn

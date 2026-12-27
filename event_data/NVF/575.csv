@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Seriestevne,2024-02-04,male - Veteran Menn over 70,Egon Vee-Haugen,73,60,-65,-65,70,75,0,60,75,135
-Spydeberg Atletene Seriestevne,2024-02-04,male - Senior Menn,Erlend Kraggerud,102,75,80,82,100,103,105,82,105,187
-Spydeberg Atletene Seriestevne,2024-02-04,male - Veteran Menn over 70,Johan Thonerud,96,60,0,0,73,0,0,60,73,133
-Spydeberg Atletene Seriestevne,2024-02-04,male - Veteran Menn over 35,Jonas Nord,89,90,-95,-95,117,-125,125,90,125,215
-Spydeberg Atletene Seriestevne,2024-02-04,male - Senior Menn,Tom-Erik Lysenstøen,109,85,-87,-87,100,-103,-103,85,100,185
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Seriestevne,2024-02-04,male - Veteran Menn over 70 73kg,Egon Vee-Haugen,0,60,-65,-65,70,75,0,60,75,135,0,Grenland AK,Veteran Menn over 70,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-04,male - Senior Menn 102kg,Erlend Kraggerud,0,75,80,82,100,103,105,82,105,187,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-04,male - Veteran Menn over 70 96kg,Johan Thonerud,0,60,0,0,73,0,0,60,73,133,0,Spydeberg Atletene,Veteran Menn over 70,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-04,male - Veteran Menn over 35 89kg,Jonas Nord,0,90,-95,-95,117,-125,125,90,125,215,0,Spydeberg Atletene,Veteran Menn over 35,Spydeberghallen
+Spydeberg Atletene Seriestevne,2024-02-04,male - Senior Menn 109kg,Tom-Erik Lysenstøen,0,85,-87,-87,100,-103,-103,85,100,185,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

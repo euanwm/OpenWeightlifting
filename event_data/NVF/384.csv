@@ -1,6 +1,6 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Namsos VK Seriestevne,2023-08-23,male - Senior Menn,Patrik Hals,102,65,-70,-70,75,80,84,65,84,149
-Namsos VK Seriestevne,2023-08-23,male - Veteran Menn over 50,Robert Finnanger,81,50,55,58,70,75,-78,58,75,133
-Namsos VK Seriestevne,2023-08-23,male - Veteran Menn over 50,Bjørn Tore Wiik,89,80,85,-88,94,100,0,85,100,185
-Namsos VK Seriestevne,2023-08-23,female - Senior Kvinner,Heidi Johansen,997,55,60,-63,77,81,-85,60,81,141
-Namsos VK Seriestevne,2023-08-23,male - Veteran Menn over 75,Leif Hepsø,109,50,55,58,70,75,78,58,78,136
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Namsos VK Seriestevne,2023-08-23,male - Senior Menn 102kg,Patrik Hals,0,65,-70,-70,75,80,84,65,84,149,0,Namsos VK,Senior Menn,Namsoshallen
+Namsos VK Seriestevne,2023-08-23,male - Veteran Menn over 50 89kg,Bjørn Tore Wiik,0,80,85,-88,94,100,0,85,100,185,0,Namsos VK,Veteran Menn over 50,Namsoshallen
+Namsos VK Seriestevne,2023-08-23,female - Senior Kvinner +87kg,Heidi Johansen,0,55,60,-63,77,81,-85,60,81,141,0,Tønsberg-Kam.,Senior Kvinner,Namsoshallen
+Namsos VK Seriestevne,2023-08-23,male - Veteran Menn over 75 109kg,Leif Hepsø,0,50,55,58,70,75,78,58,78,136,0,Namsos VK,Veteran Menn over 75,Namsoshallen
+Namsos VK Seriestevne,2023-08-23,male - Veteran Menn over 50 81kg,Robert Finnanger,0,50,55,58,70,75,-78,58,75,133,0,Namsos VK,Veteran Menn over 50,Namsoshallen

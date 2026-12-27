@@ -1,0 +1,12 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,region,team_match
+KLM KSV Rum,2019-12-21,male -55,Stöckl Josef,37.5,27.0,0,0,35.0,0,0,27.0,35.0,62.0,11,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,male -55,Ostheimer Manuel,30.1,8.0,0,0,12.0,0,0,8.0,12.0,20.0,9,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,female -76,Steiner Victoria,71.7,80.0,0,0,100.0,0,0,80.0,100.0,180.0,16,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,female -64,Lamparter Anna,61.5,64.0,0,0,79.0,0,0,64.0,79.0,143.0,15,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,male -81,Uran Christoph,73.6,78.0,0,0,98.0,0,0,78.0,98.0,176.0,18,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,male -73,Uran Maximilian,71.1,63.0,0,0,76.0,0,0,63.0,76.0,139.0,15,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,male -96,Uran Hermann,91.8,100.0,0,0,111.0,0,0,100.0,111.0,211.0,49,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,male -102,Mörth Gerhard,98.7,85.0,0,0,110.0,0,0,85.0,110.0,195.0,62,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,male -89,Khaschabi Dominik,84.4,74.0,0,0,101.0,0,0,74.0,101.0,175.0,32,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,male -102,Uran Werner,99.3,76.0,0,0,101.0,0,0,76.0,101.0,177.0,51,KSV Rum,T,no
+KLM KSV Rum,2019-12-21,male -81,Descher Hubert,78.8,90.0,0,0,117.0,0,0,90.0,117.0,207.0,26,AK Innsbruck,T,no

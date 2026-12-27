@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tønsberg-Kam. Seriestevne,2023-08-04,male - Ungdom Menn,Even R. Kaasa,89,50,53,55,73,75,-78,55,75,130
-Tønsberg-Kam. Seriestevne,2023-08-04,female - Senior Kvinner,Isabell B. Thorberg,59,42,45,47,55,60,0,47,60,107
-Tønsberg-Kam. Seriestevne,2023-08-04,male - Ungdom Menn,Oliver Haugan,89,70,75,80,95,100,105,80,105,185
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tønsberg-Kam. Seriestevne,2023-08-04,male - Ungdom Menn 89kg,Even R. Kaasa,0,50,53,55,73,75,-78,55,75,130,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-08-04,female - Senior Kvinner 59kg,Isabell B. Thorberg,0,42,45,47,55,60,0,47,60,107,0,Tønsberg-Kam.,Senior Kvinner,Tønsberg
+Tønsberg-Kam. Seriestevne,2023-08-04,male - Ungdom Menn 89kg,Oliver Haugan,0,70,75,80,95,100,105,80,105,185,0,Tønsberg-Kam.,Ungdom Menn,Tønsberg

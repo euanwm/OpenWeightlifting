@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Tambarskjelvar IL Seriestevne,2025-01-28,male - Ungdom Menn,Oskar Kvame,49,12,14,15,15,18,20,15,20,35
-Tambarskjelvar IL Seriestevne,2025-01-28,female - Ungdom Kvinner,Elna Erdal Glittun,40,12,14,-15,13,15,17,14,17,31
-Tambarskjelvar IL Seriestevne,2025-01-28,female - Ungdom Kvinner,Isabel Jensen Fauske,49,12,14,15,15,18,20,15,20,35
-Tambarskjelvar IL Seriestevne,2025-01-28,female - Ungdom Kvinner,Lisa Nøstdal Lending,49,20,23,25,25,28,30,25,30,55
-Tambarskjelvar IL Seriestevne,2025-01-28,female - Ungdom Kvinner,Thea Sofie Veiesund,76,12,14,15,15,18,20,15,20,35
-Tambarskjelvar IL Seriestevne,2025-01-28,male - Ungdom Menn,Lars Slagstad Aamot,55,-20,20,23,23,25,27,23,27,50
-Tambarskjelvar IL Seriestevne,2025-01-28,male - Ungdom Menn,Leander Halland Vonen,49,12,14,15,-15,15,18,15,18,33
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Tambarskjelvar IL Seriestevne,2025-01-28,female - Ungdom Kvinner 40kg,Elna Erdal Glittun,0,12,14,-15,13,15,17,14,17,31,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2025-01-28,female - Ungdom Kvinner 49kg,Isabel Jensen Fauske,0,12,14,15,15,18,20,15,20,35,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2025-01-28,female - Ungdom Kvinner 49kg,Lisa Nøstdal Lending,0,20,23,25,25,28,30,25,30,55,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2025-01-28,female - Ungdom Kvinner 76kg,Thea Sofie Veiesund,0,12,14,15,15,18,20,15,20,35,0,Tambarskjelvar IL,Ungdom Kvinner,Naustdal
+Tambarskjelvar IL Seriestevne,2025-01-28,male - Ungdom Menn 49kg,Oskar Kvame,0,12,14,15,15,18,20,15,20,35,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2025-01-28,male - Ungdom Menn 55kg,Lars Slagstad Aamot,0,-20,20,23,23,25,27,23,27,50,0,Tambarskjelvar IL,Ungdom Menn,Naustdal
+Tambarskjelvar IL Seriestevne,2025-01-28,male - Ungdom Menn 49kg,Leander Halland Vonen,0,12,14,15,-15,15,18,15,18,33,0,Tambarskjelvar IL,Ungdom Menn,Naustdal

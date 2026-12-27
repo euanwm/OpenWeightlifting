@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters EM-2017,2017-08-14,female 58,Rautiainen Anne,56.72,35.0,0,0,48.0,0,0,35.0,48.0,83.0,52,NuVo,EM
+Masters EM-2017,2017-08-14,female 63,Kuusisto Mervi,62.79,46.0,0,0,54.0,0,0,46.0,54.0,100.0,51,Herakles,EM
+Masters EM-2017,2017-08-14,female 69,Pitkänen Kirsi,67.58,34.0,0,0,47.0,0,0,34.0,47.0,81.0,59,TP,EM
+Masters EM-2017,2017-08-14,male 56,Nuutinen Kalervo,55.72,55.0,0,0,63.0,0,0,55.0,63.0,118.0,61,KuKisa,EM
+Masters EM-2017,2017-08-14,male 62,Korpelainen Urpo,61.79,64.0,0,0,78.0,0,0,64.0,78.0,142.0,63,JoPuPo,EM

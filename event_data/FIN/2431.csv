@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset kilpailut (JoPuPo),2023-11-26,female 49,Mustonen Elli,49.0,54.0,0,0,71.0,0,0,54.0,71.0,125.0,38,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,female 55,Heikkinen Eveliina,54.75,53.0,0,0,63.0,0,0,53.0,63.0,116.0,27,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,female 71,Kortelainen Teija,65.65,42.0,0,0,50.0,0,0,42.0,50.0,92.0,70,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,female 76,Lehtonen Aksana,72.8,64.0,0,0,77.0,0,0,64.0,77.0,141.0,23,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,female 76,Loppukaarre Inka,75.7,55.0,0,0,71.0,0,0,55.0,71.0,126.0,32,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,female 81,Väänänen Roosa,77.9,67.0,0,0,81.0,0,0,67.0,81.0,148.0,25,KiurU,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,female 87,Pietarinen Sanni,86.1,81.0,0,0,97.0,0,0,81.0,97.0,178.0,23,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 55,Pölönen Eino,46.6,15.0,0,0,22.0,0,0,15.0,22.0,37.0,12,JoPuPo,jv
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 67,Pölönen Vilho,65.4,42.0,0,0,50.0,0,0,42.0,50.0,92.0,13,JoPuPo,jv
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 73,Tuomisto Reino,72.45,88.0,0,0,126.0,0,0,88.0,126.0,214.0,24,PaU,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 81,Kuosmanen Arto,74.4,70.0,0,0,85.0,0,0,70.0,85.0,155.0,58,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 81,Nihtinen Olavi,76.0,55.0,0,0,76.0,0,0,55.0,76.0,131.0,57,JoKu,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 81,Ryynänen Tuomo,76.6,46.0,0,0,66.0,0,0,46.0,66.0,112.0,69,KiurU,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 89,Hartikainen Iiro,88.15,116.0,0,0,132.0,0,0,116.0,132.0,248.0,45,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 89,Lappalainen Mika,82.8,70.0,0,0,90.0,0,0,70.0,90.0,160.0,51,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 96,Turunen Antti,90.05,105.0,0,0,133.0,0,0,105.0,133.0,238.0,34,JoPuPo,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 96,Mielikäinen Janne,92.15,65.0,0,0,86.0,0,0,65.0,86.0,151.0,50,SaJy,ks
+Kansalliset kilpailut (JoPuPo),2023-11-26,male 109,Selenius Joonas,103.55,90.0,0,0,125.0,0,0,90.0,125.0,215.0,41,JoKu,ks

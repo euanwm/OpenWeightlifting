@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+serie 1 2020 Vinslöv,2020-02-08,male,Anton MALMROS,108.9,110.0,115.0,120.0,140.0,145.0,150.0,120.0,150.0,270.0,24,C4 KS
+serie 1 2020 Vinslöv,2020-02-08,male,Joen VIKINGSSON SJÖBLOM,89.7,108.0,112.0,-115.0,135.0,-138.0,-138.0,112.0,135.0,247.0,16,C4 KS
+serie 1 2020 Vinslöv,2020-02-08,male,Benny PERSSON,85.5,100.0,105.0,-110.0,135.0,-141.0,-141.0,105.0,135.0,240.0,43,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,male,Linus PERSSON,60.85,70.0,75.0,-80.0,90.0,95.0,101.0,75.0,101.0,176.0,15,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,male,Anders BRORSSON,101.5,95.0,-100.0,100.0,120.0,125.0,128.0,100.0,128.0,228.0,32,C4 KS
+serie 1 2020 Vinslöv,2020-02-08,male,Pontus PRAMLE,74.85,75.0,80.0,-82.0,105.0,-110.0,-110.0,80.0,105.0,185.0,32,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,male,Ulf INGVERT,112.15,87.0,92.0,-97.0,112.0,117.0,123.0,92.0,123.0,215.0,57,C4 KS
+serie 1 2020 Vinslöv,2020-02-08,male,Victor GÖRANSSON MÖLLER,74.85,60.0,65.0,70.0,80.0,85.0,-90.0,70.0,85.0,155.0,15,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,male,Ronald SANDERBERG,71.25,-60.0,62.0,-66.0,75.0,80.0,-83.0,62.0,80.0,142.0,69,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,male,Lazlo KATO,86.55,50.0,55.0,60.0,60.0,65.0,-70.0,60.0,65.0,125.0,73,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,male,Oliver PERSSON,52.52,38.0,40.0,-42.0,45.0,48.0,50.0,40.0,50.0,90.0,13,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,male,Carl-gunnar NILSSON,97.15,50.0,-55.0,55.0,65.0,68.0,70.0,55.0,70.0,125.0,69,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,male,Per MAGNUSSON,97.35,120.0,-125.0,130.0,-147.0,-147.0,-152.0,130.0,0.0,0.0,27,C4 KS
+serie 1 2020 Vinslöv,2020-02-08,female,Anna FOMINA,66.45,-83.0,-83.0,83.0,100.0,-105.0,-105.0,83.0,100.0,183.0,21,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Wenche MALMGREN,74.3,60.0,65.0,-0.0,70.0,80.0,-0.0,65.0,80.0,145.0,28,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Elin ALMROTH,59.14,54.0,-56.0,-57.0,67.0,70.0,73.0,54.0,73.0,127.0,20,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Tilde REINHOLDS,53.28,46.0,48.0,-50.0,55.0,57.0,-59.0,48.0,57.0,105.0,18,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Alma REINHOLDS,49.84,40.0,42.0,-44.0,-50.0,50.0,55.0,42.0,55.0,97.0,16,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Siri FOGELBERG,69.1,50.0,-52.0,-53.0,-59.0,59.0,62.0,50.0,62.0,112.0,11,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Sofie ERIKSSON,62.85,40.0,-42.0,42.0,53.0,55.0,57.0,42.0,57.0,99.0,15,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Viktoria ETZERODT,54.28,37.0,-40.0,-40.0,47.0,50.0,-53.0,37.0,50.0,87.0,15,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Ellen WINBERG LARSSON,59.38,24.0,25.0,26.0,40.0,43.0,45.0,26.0,45.0,71.0,14,C4 KS
+serie 1 2020 Vinslöv,2020-02-08,female,Vera ALLSTEN,62.5,28.0,30.0,32.0,35.0,38.0,40.0,32.0,40.0,72.0,15,C4 KS
+serie 1 2020 Vinslöv,2020-02-08,female,Kajsa ENROTH,42.28,20.0,22.0,24.0,24.0,26.0,28.0,24.0,28.0,52.0,11,Sörby BoIS
+serie 1 2020 Vinslöv,2020-02-08,female,Märta CARLING,72.6,24.0,25.0,26.0,28.0,30.0,32.0,26.0,32.0,58.0,14,C4 KS
+serie 1 2020 Vinslöv,2020-02-08,female,Daniella GHERMAN,62.4,93.0,-97.0,-97.0,-110.0,-110.0,-110.0,93.0,0.0,0.0,22,Sörby BoIS

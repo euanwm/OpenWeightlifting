@@ -1,7 +1,7 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Seriestevne,2024-04-12,female - Ungdom Kvinner,Anine Sofie Fritz Almås,45,18,19,20,21,23,25,20,25,45
-Nidelv IL Seriestevne,2024-04-12,male - Ungdom Menn,Casper Moe-Akselsen,55,14,15,16,19,21,-22,16,21,37
-Nidelv IL Seriestevne,2024-04-12,male - Veteran Menn over 60,Iver Klingenberg,96,50,-55,-55,65,70,-72,50,70,120
-Nidelv IL Seriestevne,2024-04-12,male - Ungdom Menn,Kevin Moe-Akselsen,61,-16,16,18,22,24,-25,18,24,42
-Nidelv IL Seriestevne,2024-04-12,male - Ungdom Menn,Naser Mohammed,55,18,21,-24,29,32,-34,21,32,53
-Nidelv IL Seriestevne,2024-04-12,male - Senior Menn,Vegard Engerness Haugberg,89,32,35,38,42,45,48,38,48,86
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Seriestevne,2024-04-12,female - Ungdom Kvinner 45kg,Anine Sofie Fritz Almås,0,18,19,20,21,23,25,20,25,45,0,Nidelv IL,Ungdom Kvinner,Tempebanen
+Nidelv IL Seriestevne,2024-04-12,male - Veteran Menn over 60 96kg,Iver Klingenberg,0,50,-55,-55,65,70,-72,50,70,120,0,Nidelv IL,Veteran Menn over 60,Tempebanen
+Nidelv IL Seriestevne,2024-04-12,male - Ungdom Menn 61kg,Kevin Moe-Akselsen,0,-16,16,18,22,24,-25,18,24,42,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-04-12,male - Senior Menn 89kg,Vegard Engerness Haugberg,0,32,35,38,42,45,48,38,48,86,0,Nidelv IL,Senior Menn,Tempebanen
+Nidelv IL Seriestevne,2024-04-12,male - Ungdom Menn 55kg,Casper Moe-Akselsen,0,14,15,16,19,21,-22,16,21,37,0,Nidelv IL,Ungdom Menn,Tempebanen
+Nidelv IL Seriestevne,2024-04-12,male - Ungdom Menn 55kg,Naser Mohammed,0,18,21,-24,29,32,-34,21,32,53,0,Nidelv IL,Ungdom Menn,Tempebanen

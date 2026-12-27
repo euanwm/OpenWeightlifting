@@ -1,0 +1,30 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 4 2022 Stockholm II,2022-10-09,male -73kg,Jesper ERIKSSON,71.5,70.0,75.0,80.0,90.0,100.0,110.0,80.0,110.0,190.0,33,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,male -81kg,Emshad ISMAILOV,73.3,85.0,90.0,95.0,105.0,115.0,-120.0,95.0,115.0,210.0,37,Väsby AK
+Serie 4 2022 Stockholm II,2022-10-09,male -81kg,Olof SVENSSON,77.52,80.0,86.0,89.0,100.0,108.0,111.0,89.0,111.0,200.0,38,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,male -81kg,Sipan LENNEVALD-CALLI,80.8,76.0,79.0,86.0,98.0,103.0,110.0,86.0,110.0,196.0,42,Rosenlunds AF
+Serie 4 2022 Stockholm II,2022-10-09,male -81kg,Johan BERG,76.32,60.0,63.0,-66.0,70.0,75.0,77.0,63.0,77.0,140.0,42,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,male -89kg,Samir UPPUGUNDURI,85.6,70.0,74.0,78.0,90.0,-95.0,95.0,78.0,95.0,173.0,29,Become an Athlete SS
+Serie 4 2022 Stockholm II,2022-10-09,male -89kg,Daniel ENGMAN,88.8,69.0,-74.0,75.0,80.0,85.0,88.0,75.0,88.0,163.0,39,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,male -89kg,Tuomas PYHÄJÄRVI,81.34,70.0,-73.0,-75.0,80.0,90.0,92.0,70.0,92.0,162.0,48,Väsby AK
+Serie 4 2022 Stockholm II,2022-10-09,male -89kg,Alexander TORGÉ,87.62,55.0,-65.0,65.0,70.0,80.0,87.0,65.0,87.0,152.0,23,Väsby AK
+Serie 4 2022 Stockholm II,2022-10-09,male -89kg,Lars-henrik BERGSTRÖM,83.78,46.0,49.0,51.0,66.0,69.0,73.0,51.0,73.0,124.0,49,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,male -96kg,Adam MOHAMMADI,92.3,95.0,100.0,105.0,117.0,123.0,-126.0,105.0,123.0,228.0,42,Spårvägens TLK
+Serie 4 2022 Stockholm II,2022-10-09,male -96kg,Wilhelm SCHILKE,94.4,86.0,90.0,93.0,98.0,102.0,106.0,93.0,106.0,199.0,28,Rosenlunds AF
+Serie 4 2022 Stockholm II,2022-10-09,male -96kg,Mika RAUKKO,89.18,65.0,70.0,-73.0,90.0,95.0,100.0,70.0,100.0,170.0,38,Rosenlunds AF
+Serie 4 2022 Stockholm II,2022-10-09,male -102kg,Wouissem GAIB,99.4,80.0,85.0,-90.0,100.0,-0.0,-0.0,85.0,100.0,185.0,47,Crossfit Gårda AK
+Serie 4 2022 Stockholm II,2022-10-09,male +109kg,Kjell PALMBERG,118.6,90.0,-95.0,-95.0,115.0,120.0,-126.0,90.0,120.0,210.0,57,Vallentuna TK
+Serie 4 2022 Stockholm II,2022-10-09,female -55kg,Malin FAHLANDER,53.26,-55.0,55.0,-58.0,63.0,65.0,68.0,55.0,68.0,123.0,33,Become an Athlete SS
+Serie 4 2022 Stockholm II,2022-10-09,female -59kg,Olivia BJURLING,55.68,54.0,57.0,-60.0,62.0,-65.0,-65.0,57.0,62.0,119.0,27,Rosenlunds AF
+Serie 4 2022 Stockholm II,2022-10-09,female -64kg,Helena NELSON,61.0,59.0,61.0,-64.0,78.0,80.0,-83.0,61.0,80.0,141.0,30,Become an Athlete SS
+Serie 4 2022 Stockholm II,2022-10-09,female -64kg,Kitty THAI,63.08,47.0,50.0,53.0,-63.0,63.0,-67.0,53.0,63.0,116.0,24,Rosenlunds AF
+Serie 4 2022 Stockholm II,2022-10-09,female -64kg,Angelika PÄRLHAMN,61.74,40.0,42.0,44.0,47.0,50.0,52.0,44.0,52.0,96.0,27,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,female -64kg,Eszter MÁCSÁR,64.0,28.0,30.0,32.0,35.0,-38.0,38.0,32.0,38.0,70.0,38,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,female -71kg,Sumeia ASSENAI,64.8,53.0,55.0,-56.0,67.0,69.0,71.0,55.0,71.0,126.0,33,Rosenlunds AF
+Serie 4 2022 Stockholm II,2022-10-09,female -71kg,Lise PEDERSEN,66.78,48.0,50.0,-53.0,59.0,61.0,65.0,50.0,65.0,115.0,42,Lagrets Lyftare AK
+Serie 4 2022 Stockholm II,2022-10-09,female -71kg,Martina SCHRIWER,66.6,42.0,45.0,47.0,55.0,58.0,61.0,47.0,61.0,108.0,33,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,female -71kg,Emelie BÄCK,66.2,43.0,45.0,48.0,50.0,54.0,-56.0,48.0,54.0,102.0,25,Become an Athlete SS
+Serie 4 2022 Stockholm II,2022-10-09,female -76kg,Elvira SÖDERBÄCK,71.78,-64.0,64.0,-67.0,75.0,78.0,-82.0,64.0,78.0,142.0,29,Become an Athlete SS
+Serie 4 2022 Stockholm II,2022-10-09,female -76kg,Fanny SCHRIWER,73.54,-47.0,-48.0,-48.0,60.0,64.0,67.0,0.0,67.0,0.0,32,Hägerstens TK
+Serie 4 2022 Stockholm II,2022-10-09,female -81kg,Erika HANSES,77.56,58.0,61.0,-64.0,68.0,-71.0,-71.0,61.0,68.0,129.0,29,Rosenlunds AF
+Serie 4 2022 Stockholm II,2022-10-09,female -87kg,Lisa JOHANSSON,85.36,33.0,35.0,37.0,45.0,47.0,50.0,37.0,50.0,87.0,51,Lagrets Lyftare AK

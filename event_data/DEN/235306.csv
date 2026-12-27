@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Hans Jørgensen,85.0,125.0,0.0,0.0,160.0,0.0,0.0,125.0,160.0,285.0,38,Ålholm IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Jan Nissen,84.0,115.0,0.0,0.0,150.0,0.0,0.0,115.0,150.0,265.0,24,Ålholm IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Peter Petersen,90.0,120.0,0.0,0.0,135.0,0.0,0.0,120.0,135.0,255.0,39,HG Vægtløftning/Styrkeløft
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Martin Faber,70.0,95.0,0.0,0.0,127.5,0.0,0.0,95.0,127.5,222.5,26,Ålholm IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Rene Petersen,94.0,115.0,0.0,0.0,135.0,0.0,0.0,115.0,135.0,250.0,31,Ålholm IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Henrik Høst,76.0,95.0,0.0,0.0,122.5,0.0,0.0,95.0,122.5,217.5,37,Ålholm IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Frank Petersen,68.0,80.0,0.0,0.0,107.5,0.0,0.0,80.0,107.5,187.5,31,AK Atlas
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Allan Flittner,75.0,87.5,0.0,0.0,105.0,0.0,0.0,87.5,105.0,192.5,21,HG Vægtløftning/Styrkeløft
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Danny Petersen,74.0,77.5,0.0,0.0,97.5,0.0,0.0,77.5,97.5,175.0,18,AK Atlas
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Rasmus Haak,76.0,77.5,0.0,0.0,100.0,0.0,0.0,77.5,100.0,177.5,17,Ringsted IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Ole Carstensen,81.0,72.5,0.0,0.0,97.5,0.0,0.0,72.5,97.5,170.0,54,VK Esbern Snare
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Eigil Storm Olsen,88.0,80.0,0.0,0.0,90.0,0.0,0.0,80.0,90.0,170.0,51,AK Atlas
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Preben Bejlegård Petersen,86.0,70.0,0.0,0.0,97.5,0.0,0.0,70.0,97.5,167.5,58,Ringsted IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Erling Hansen,75.0,65.0,0.0,0.0,90.0,0.0,0.0,65.0,90.0,155.0,59,VK Esbern Snare
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Alex Petersen,66.0,60.0,0.0,0.0,80.0,0.0,0.0,60.0,80.0,140.0,15,AK Atlas
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,David Mumm Brodersen,60.0,55.0,0.0,0.0,72.5,0.0,0.0,55.0,72.5,127.5,18,HG Vægtløftning/Styrkeløft
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Lars Damgaard,59.0,55.0,0.0,0.0,70.0,0.0,0.0,55.0,70.0,125.0,14,AK Atlas
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Rene Dress Madsen,65.0,52.5,0.0,0.0,72.5,0.0,0.0,52.5,72.5,125.0,16,Freja VF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Anders Mortensen,90.0,62.5,0.0,0.0,82.5,0.0,0.0,62.5,82.5,145.0,22,Ringsted IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Jens Rasmussen,59.0,47.5,0.0,0.0,62.5,0.0,0.0,47.5,62.5,110.0,15,Freja VF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Dennis Sørensen,50.0,37.5,0.0,0.0,55.0,0.0,0.0,37.5,55.0,92.5,16,HG Vægtløftning/Styrkeløft
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Martin Møller,74.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,15,Freja VF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Kristoffer Storm Olsen,33.0,25.0,0.0,0.0,32.5,0.0,0.0,25.0,32.5,57.5,10,AK Atlas
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Niels Laursen,81.0,45.0,0.0,0.0,72.5,0.0,0.0,45.0,72.5,117.5,1997,HG Vægtløftning/Styrkeløft
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Martin Iversen,62.0,42.5,0.0,0.0,55.0,0.0,0.0,42.5,55.0,97.5,14,Ringsted IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Martin Kirstein,71.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,15,Freja VF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Anker Christian Aabavn,98.0,50.0,0.0,0.0,70.0,0.0,0.0,50.0,70.0,120.0,26,VK Esbern Snare
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Per Bomholt,60.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,16,Freja VF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,John Mathiasen,83.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,16,Freja VF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Nhat Anh Dang,56.0,35.0,0.0,0.0,45.0,0.0,0.0,35.0,45.0,80.0,17,Freja VF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Asger L. Christoffersen,59.0,32.5,0.0,0.0,42.5,0.0,0.0,32.5,42.5,75.0,13,Ringsted IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Kristian Witthøft,62.0,27.5,0.0,0.0,40.0,0.0,0.0,27.5,40.0,67.5,-12,VK Esbern Snare
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Faud Cehajic,90.0,102.5,0.0,0.0,0.0,0.0,0.0,102.5,0.0,0.0,37,HG Vægtløftning/Styrkeløft
+ØVF BEG.+HG FØD+LIGA,1998-04-18,male,Jan Jørgensen,78.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,37,AK Atlas
+ØVF BEG.+HG FØD+LIGA,1998-04-18,female,Claudia Mues Jørgensen,92.0,85.0,0.0,0.0,102.5,0.0,0.0,85.0,102.5,187.5,23,Ålholm IF
+ØVF BEG.+HG FØD+LIGA,1998-04-18,female,Marga Jørgensen,55.0,50.0,0.0,0.0,65.0,0.0,0.0,50.0,65.0,115.0,42,Ringsted IF

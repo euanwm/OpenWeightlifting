@@ -1,0 +1,60 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Evrópumeistaramótið (EWF),2016-04-16,female 48 kg,Sini Kukkonen,47.8,63.0,-65.0,65.0,80.0,-83.0,83.0,65.0,83.0,148.0,30,FIN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 53 kg,Sarah Hovden Övsthus,51.6,71.0,74.0,-75.0,87.0,-90.0,90.0,74.0,90.0,164.0,22,NOR,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 53 kg,Pauliina Utoslahti,52.73,69.0,72.0,-74.0,-86.0,-86.0,86.0,72.0,86.0,158.0,27,FIN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 53 kg,Christina Trier Ejstrup,52.22,64.0,66.0,68.0,82.0,85.0,-87.0,68.0,85.0,153.0,31,DEN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 53 kg,Rebekka Tao Jacobsen,52.76,66.0,-68.0,-68.0,84.0,86.0,-88.0,66.0,86.0,152.0,20,NOR,U20
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Boyanka Minkova Kostova,57.41,95.0,100.0,105.0,120.0,130.0,0.0,105.0,130.0,235.0,23,AZE,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Irina-Lacramioara Lepsa,57.68,88.0,-91.0,-91.0,111.0,117.0,0.0,88.0,117.0,205.0,24,ROM,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Joanna Lochowska,57.41,-90.0,-90.0,90.0,110.0,112.0,114.0,90.0,114.0,204.0,28,POL,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Veronika Ivasiuk,57.3,88.0,90.0,-93.0,105.0,108.0,-110.0,90.0,108.0,198.0,21,UKR,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Angelica Roos,57.5,85.0,-87.0,87.0,-110.0,110.0,-114.0,87.0,110.0,197.0,27,SWE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Dora Meiriama Tchakounte,56.15,84.0,-88.0,88.0,100.0,103.0,106.0,88.0,106.0,194.0,21,FRA,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Sarah Davies,57.61,83.0,86.0,-88.0,-106.0,106.0,-109.0,86.0,106.0,192.0,24,GBR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Mouna Skandi,57.49,82.0,84.0,-86.0,102.0,105.0,107.0,84.0,107.0,191.0,24,ESP,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Jennifer Lombardo,56.46,83.0,84.0,-87.0,106.0,-110.0,-110.0,84.0,106.0,190.0,25,ITA,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Izabella Yaylyan,57.18,85.0,-89.0,-89.0,105.0,-110.0,-110.0,85.0,105.0,190.0,21,ARM,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Konstantina Benteli,57.58,82.0,-85.0,85.0,101.0,-104.0,-104.0,85.0,101.0,186.0,23,GRE,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Alba Sanchez Ferrer,57.69,80.0,-83.0,-83.0,102.0,105.0,-107.0,80.0,105.0,185.0,18,ESP,U20
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Nuray Levent,57.28,81.0,83.0,-84.0,98.0,101.0,-103.0,83.0,101.0,184.0,16,TUR,U17
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Þuríður Erla Helgadóttir,57.54,76.0,80.0,-83.0,98.0,103.0,-105.0,80.0,103.0,183.0,25,ICE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Jenni Puputti,57.4,-83.0,83.0,-85.0,96.0,-100.0,-100.0,83.0,96.0,179.0,31,FIN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Tea Sojat,56.86,-76.0,76.0,-80.0,88.0,91.0,-95.0,76.0,91.0,167.0,25,CRO,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Zekiye Nyland,57.3,67.0,-70.0,70.0,85.0,90.0,95.0,70.0,95.0,165.0,26,NOR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Cecilie De Claville Christians,57.53,67.0,70.0,72.0,82.0,85.0,88.0,72.0,88.0,160.0,25,DEN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Luliya Butkova,55.76,63.0,-66.0,66.0,80.0,-82.0,-83.0,66.0,80.0,146.0,26,ISR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Aleksandra Jadwiga Klejnowska-Krzywanska,57.72,-86.0,-86.0,-86.0,106.0,111.0,-114.0,0.0,111.0,0.0,34,POL,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Anastasila Kelar,57.14,-79.0,-80.0,-80.0,100.0,-105.0,107.0,0.0,107.0,0.0,25,UKR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 58 kg,Rachel Hayes,55.39,-67.0,67.0,-70.0,-82.0,-82.0,-82.0,67.0,0.0,0.0,28,ISR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Natalia Khlestina,60.75,-99.0,-99.0,99.0,115.0,120.0,123.0,99.0,123.0,222.0,24,RUS,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Diana Akhmetova,62.18,98.0,100.0,-102.0,116.0,-119.0,119.0,100.0,119.0,219.0,22,RUS,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Giorgia Bordignon,62.21,94.0,98.0,99.0,115.0,-120.0,120.0,99.0,120.0,219.0,29,ITA,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Zoe Smith,62.04,93.0,96.0,-98.0,116.0,-119.0,119.0,96.0,119.0,215.0,22,GBR,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Kristine Petrosyan,62.34,90.0,93.0,-95.0,108.0,111.0,114.0,93.0,114.0,207.0,24,ARM,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Emily Godley,62.57,89.0,-92.0,-93.0,110.0,-114.0,-114.0,89.0,110.0,199.0,27,GBR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Katarzyna Kraska,58.02,-83.0,83.0,-86.0,108.0,111.0,114.0,83.0,114.0,197.0,23,POL,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Anni Vuohijoki,62.29,-86.0,86.0,88.0,-106.0,106.0,-111.0,88.0,106.0,194.0,28,FIN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Irene Martinez Santiago,62.59,-90.0,-90.0,90.0,104.0,-108.0,-108.0,90.0,104.0,194.0,23,ESP,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Anna Tokola,62.24,85.0,-88.0,-88.0,106.0,-109.0,-109.0,85.0,106.0,191.0,29,FIN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Sabine Beate Kusterer,62.49,82.0,-85.0,85.0,101.0,104.0,-105.0,85.0,104.0,189.0,25,GER,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Ine Andersson,62.03,80.0,82.0,84.0,97.0,101.0,104.0,84.0,104.0,188.0,27,NOR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Maria Emma Lopez Crespo,62.87,82.0,85.0,-87.0,100.0,103.0,-105.0,85.0,103.0,188.0,20,ESP,U20
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Maria Panagiotidou,62.63,80.0,83.0,-84.0,100.0,104.0,-106.0,83.0,104.0,187.0,31,GRE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Elnura Abbasova,59.6,75.0,-79.0,79.0,98.0,102.0,-109.0,79.0,102.0,181.0,19,AZE,U20
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Lisa Marie Schweizer,61.53,77.0,80.0,83.0,93.0,96.0,98.0,83.0,98.0,181.0,21,GER,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Marina Ohman,62.88,82.0,-85.0,-85.0,-95.0,95.0,-97.0,82.0,95.0,177.0,33,ISR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Marit Årdalsbakke,62.09,-80.0,80.0,83.0,93.0,-97.0,-100.0,83.0,93.0,176.0,24,NOR,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Hjördís Ósk Óskarsdóttir,62.58,72.0,-76.0,-76.0,96.0,100.0,104.0,72.0,104.0,176.0,32,ICE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Anna Hulda Ólafsdóttir,61.56,75.0,-81.0,81.0,90.0,92.0,-94.0,81.0,92.0,173.0,31,ICE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Maria Macneill,61.92,68.0,71.0,-74.0,90.0,-94.0,-94.0,71.0,90.0,161.0,31,IRL,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Laura Lozova,61.96,65.0,69.0,-72.0,85.0,89.0,92.0,69.0,92.0,161.0,28,CZE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Line Holst Larsen,62.63,-73.0,-73.0,74.0,87.0,-91.0,-91.0,74.0,87.0,161.0,30,DEN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Monique Kleinstapel,62.16,-74.0,74.0,-78.0,84.0,-86.0,-86.0,74.0,84.0,158.0,34,HOL,S
+Evrópumeistaramótið (EWF),2016-04-16,female 63 kg,Patricia Strenius,62.31,-88.0,88.0,91.0,-118.0,-118.0,-120.0,91.0,0.0,0.0,27,SWE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 69 kg,Carita Angelica Thoren,68.39,98.0,-101.0,-101.0,119.0,-122.0,-124.0,98.0,119.0,217.0,25,SWE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 69 kg,Karina Hauge,68.32,-70.0,70.0,0.0,90.0,0.0,0.0,70.0,90.0,160.0,28,DEN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 75 kg,Meri Ilmarinen,74.44,-93.0,93.0,96.0,114.0,117.0,-121.0,96.0,117.0,213.0,25,FIN,S
+Evrópumeistaramótið (EWF),2016-04-16,female 75 kg,Josefin Reiser,74.53,74.0,77.0,-79.0,97.0,-100.0,100.0,77.0,100.0,177.0,26,SWE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 75+ kg,Marianne Saarhelo,75.23,-87.0,-88.0,88.0,106.0,110.0,-113.0,88.0,110.0,198.0,22,FIN,U23
+Evrópumeistaramótið (EWF),2016-04-16,female 75+ kg,Paula Junhov-Rindberg,97.29,82.0,85.0,-87.0,102.0,107.0,-111.0,85.0,107.0,192.0,28,SWE,S
+Evrópumeistaramótið (EWF),2016-04-16,female 75+ kg,Angelica Bengtsson,75.04,-67.0,67.0,72.0,80.0,85.0,-90.0,72.0,85.0,157.0,30,SWE,S

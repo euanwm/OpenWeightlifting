@@ -1,0 +1,39 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Södra Götaland Kalmar,2019-05-25,male -55kg,Lukas SVENSSON,49.0,42.0,47.0,-50.0,53.0,60.0,-65.0,47.0,60.0,107.0,14,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,male -67kg,Noa FRANZÉN,66.0,-53.0,53.0,-60.0,70.0,78.0,-83.0,53.0,78.0,131.0,16,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,male -67kg,Gustav UNNERBRANT,64.0,40.0,43.0,-0.0,48.0,51.0,-0.0,43.0,51.0,94.0,15,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,male -73kg,Max BONA,69.7,57.0,62.0,66.0,77.0,83.0,-86.0,66.0,83.0,149.0,14,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -81kg,Johan PETERSSON,80.6,80.0,87.0,-94.0,105.0,-110.0,-110.0,87.0,105.0,192.0,22,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -81kg,Stefan HOLST,80.2,78.0,81.0,-88.0,92.0,97.0,102.0,81.0,102.0,183.0,36,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,male -81kg,Magnus SCHÖN,79.7,70.0,-75.0,75.0,80.0,-85.0,85.0,75.0,85.0,160.0,39,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,male -81kg,Ville STYRLIND,75.2,52.0,57.0,60.0,70.0,-75.0,75.0,60.0,75.0,135.0,16,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -81kg,Per KARLSSON,77.0,55.0,60.0,63.0,62.0,-0.0,-0.0,63.0,62.0,125.0,19,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -81kg,Jesper SVENSSON,73.4,50.0,55.0,-60.0,70.0,-75.0,-75.0,55.0,70.0,125.0,16,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,male -81kg,Casper ANDERSSON,73.9,30.0,35.0,-40.0,40.0,45.0,50.0,35.0,50.0,85.0,17,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -89kg,Oskar HINNERSSON,87.1,95.0,100.0,-105.0,120.0,-125.0,-125.0,100.0,120.0,220.0,23,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,male -89kg,Fredrik JOHANSSON,88.9,75.0,85.0,90.0,95.0,105.0,115.0,90.0,115.0,205.0,28,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -89kg,Carl MELIN,87.5,66.0,71.0,75.0,96.0,100.0,103.0,75.0,103.0,178.0,18,Värnamo AK
+DM Södra Götaland Kalmar,2019-05-25,male -89kg,John BROLIN,86.2,60.0,65.0,70.0,70.0,75.0,80.0,70.0,80.0,150.0,22,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,male -96kg,Fredrik IVARSSON,93.3,92.0,-95.0,95.0,110.0,113.0,117.0,95.0,117.0,212.0,24,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -96kg,Johan TAPPER,94.2,95.0,100.0,-105.0,110.0,-115.0,-115.0,100.0,110.0,210.0,27,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,male -96kg,Max INGVARSSON,95.4,50.0,55.0,58.0,58.0,-62.0,-65.0,58.0,58.0,116.0,14,Värnamo AK
+DM Södra Götaland Kalmar,2019-05-25,male -102kg,Jesper EMILSSON,96.2,100.0,105.0,-110.0,140.0,145.0,150.0,105.0,150.0,255.0,29,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,male -102kg,Tommy FORS,97.6,105.0,110.0,114.0,135.0,140.0,-146.0,114.0,140.0,254.0,28,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,male -102kg,Björn ANDERSSON,99.4,90.0,-100.0,-100.0,110.0,-120.0,-125.0,90.0,110.0,200.0,51,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,male -102kg,Andreas PETTERSSON,100.3,70.0,-75.0,77.0,-105.0,107.0,-110.0,77.0,107.0,184.0,32,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -102kg,Richard STRÖM,98.3,70.0,75.0,-81.0,90.0,95.0,-100.0,75.0,95.0,170.0,27,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,male -102kg,Elias AXELSSON,99.4,67.0,72.0,75.0,85.0,90.0,95.0,75.0,95.0,170.0,15,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,male -102kg,Svante RAGNARSSON,96.6,65.0,70.0,-75.0,85.0,90.0,-95.0,70.0,90.0,160.0,71,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,male -109kg,Johan BÖRJESSON,106.1,95.0,100.0,-105.0,120.0,125.0,-131.0,100.0,125.0,225.0,23,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,female -49  kg,Lina NGUYEN,48.1,41.0,45.0,-49.0,55.0,-56.0,-0.0,45.0,55.0,100.0,18,Värnamo AK
+DM Södra Götaland Kalmar,2019-05-25,female -59kg,Lisa NYSTRÖM,58.6,-60.0,60.0,-63.0,75.0,-80.0,-80.0,60.0,75.0,135.0,29,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,female -59kg,Linda GRÄNNÖ,58.3,-38.0,38.0,41.0,-53.0,55.0,-60.0,41.0,55.0,96.0,27,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,female -64kg,Lisa NEIGART,61.1,53.0,55.0,57.0,62.0,65.0,67.0,57.0,67.0,124.0,21,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,female -64kg,Rebecca AHLENIUS,63.0,53.0,-56.0,-56.0,-65.0,65.0,70.0,53.0,70.0,123.0,26,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,female -64kg,Hannah KARLSSON,61.6,45.0,-49.0,-49.0,55.0,-60.0,60.0,45.0,60.0,105.0,20,Värnamo AK
+DM Södra Götaland Kalmar,2019-05-25,female -64kg,Ida MELIN SJÖ,63.0,33.0,37.0,40.0,51.0,56.0,-60.0,40.0,56.0,96.0,14,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,female -71kg,Josefin GUSTAFSSON,65.0,-49.0,49.0,-52.0,58.0,-60.0,-60.0,49.0,58.0,107.0,29,Kalmar AK
+DM Södra Götaland Kalmar,2019-05-25,female -71kg,Alice EKHOLM,66.2,35.0,37.0,-40.0,51.0,-56.0,56.0,37.0,56.0,93.0,18,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,female -76kg,Matilda MODIN,74.9,66.0,70.0,72.0,83.0,88.0,-93.0,72.0,88.0,160.0,29,Jönköpings AK
+DM Södra Götaland Kalmar,2019-05-25,female -76kg,Josefine HASSESSON,75.6,63.0,67.0,-69.0,78.0,-83.0,83.0,67.0,83.0,150.0,29,Ronneby AK
+DM Södra Götaland Kalmar,2019-05-25,female -76kg,Jenni SUNDIN,72.9,50.0,55.0,58.0,63.0,67.0,70.0,58.0,70.0,128.0,28,Kalmar AK

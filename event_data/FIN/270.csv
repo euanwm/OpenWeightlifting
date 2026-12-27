@@ -1,0 +1,10 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Kansalliset kilpailut,2014-01-31,female 48,Mukkala Kirsi-Marja,39.2,39.0,0,0,53.0,0,0,39.0,53.0,92.0,15,RoRe,ks
+Kansalliset kilpailut,2014-01-31,male 62,Ollonen Erkka,61.8,68.0,0,0,97.0,0,0,68.0,97.0,165.0,19,OAK,ks
+Kansalliset kilpailut,2014-01-31,male 69,Lintula Toni,63.6,100.0,0,0,120.0,0,0,100.0,120.0,220.0,25,RoRe,ks
+Kansalliset kilpailut,2014-01-31,male 69,Kenttämaa Jari,62.1,70.0,0,0,90.0,0,0,70.0,90.0,160.0,28,RoRe,jv
+Kansalliset kilpailut,2014-01-31,male 77,Mukkala Jussi,70.3,82.0,0,0,102.0,0,0,82.0,102.0,184.0,27,RoRe,ks
+Kansalliset kilpailut,2014-01-31,male 77,Saapunki Sami,76.7,0.0,0,0,115.0,0,0,0.0,115.0,0.0,20,OAK,ks
+Kansalliset kilpailut,2014-01-31,male 94,Pirkkiö Rikhard,90.7,132.0,0,0,156.0,0,0,132.0,156.0,288.0,20,RoRe,ks
+Kansalliset kilpailut,2014-01-31,male 94,Korpi Mika,93.0,65.0,0,0,80.0,0,0,65.0,80.0,145.0,37,RoRe,jv
+Kansalliset kilpailut,2014-01-31,male 105,Vesterinen Juho,103.2,136.0,0,0,164.0,0,0,136.0,164.0,300.0,26,RoRe,ks

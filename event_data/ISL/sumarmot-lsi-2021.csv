@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Sumarmót LSÍ,2021-06-26,female 59 kg,Heiðrún Stella Þorvaldsdóttir,57.4,65.0,72.0,77.0,82.0,87.0,-92.0,77.0,87.0,164.0,28,HEN,S
+Sumarmót LSÍ,2021-06-26,female 64 kg,Amalía Ósk Sigurðardóttir,62.9,75.0,-80.0,-80.0,-100.0,103.0,-105.0,75.0,103.0,178.0,24,LFM,S
+Sumarmót LSÍ,2021-06-26,female 64 kg,Katla Björk Ketilsdóttir,62.9,76.0,80.0,-83.0,92.0,-99.0,-99.0,80.0,92.0,172.0,21,MAS,U23
+Sumarmót LSÍ,2021-06-26,female 64 kg,Íris Rut Jónsdóttir,62.7,68.0,72.0,-74.0,95.0,100.0,-102.0,72.0,100.0,172.0,30,MAS,S
+Sumarmót LSÍ,2021-06-26,female 64 kg,Tinna María Stefnisdóttir,64.0,55.0,60.0,-65.0,70.0,-75.0,-75.0,60.0,70.0,130.0,16,LFR,U17
+Sumarmót LSÍ,2021-06-26,female 64 kg,Snædís Líf P. Dison,62.15,50.0,-55.0,57.0,70.0,-75.0,-75.0,57.0,70.0,127.0,21,LFR,U23
+Sumarmót LSÍ,2021-06-26,female 64 kg,Erna Freydís Traustadóttir,61.7,45.0,48.0,53.0,63.0,68.0,73.0,53.0,73.0,126.0,22,LFR,U23
+Sumarmót LSÍ,2021-06-26,female 64 kg,Heiða Mist Kristjánsdóttir,60.3,46.0,-49.0,51.0,-56.0,56.0,-61.0,51.0,56.0,107.0,24,LFK,S
+Sumarmót LSÍ,2021-06-26,female 64 kg,Bríet Anna Heiðarsdóttir,62.2,30.0,35.0,-40.0,50.0,55.0,-60.0,35.0,55.0,90.0,16,HEN,U17
+Sumarmót LSÍ,2021-06-26,female 71 kg,Helena Pétursdóttir,67.05,-72.0,-72.0,75.0,95.0,-100.0,-100.0,75.0,95.0,170.0,25,HEN,S
+Sumarmót LSÍ,2021-06-26,female 71 kg,Úlfhildur Arna Unnarsdóttir,68.0,70.0,75.0,80.0,83.0,88.0,-93.0,80.0,88.0,168.0,16,LFR,U17
+Sumarmót LSÍ,2021-06-26,female 71 kg,Svandís Viðja Víðisdóttir,66.85,-55.0,58.0,62.0,72.0,78.0,82.0,62.0,82.0,144.0,23,UFS,U23
+Sumarmót LSÍ,2021-06-26,female 71 kg,Auður Arna Eyþórsdóttir,69.35,57.0,62.0,66.0,75.0,-79.0,-80.0,66.0,75.0,141.0,23,LFG,U23
+Sumarmót LSÍ,2021-06-26,female 71 kg,Tinna Marín Sigurðardóttir,65.1,56.0,60.0,-65.0,75.0,80.0,-83.0,60.0,80.0,140.0,21,LFR,U23
+Sumarmót LSÍ,2021-06-26,female 71 kg,Sólveig Þórðardóttir,66.6,56.0,59.0,62.0,67.0,71.0,73.0,62.0,73.0,135.0,17,LFR,U17
+Sumarmót LSÍ,2021-06-26,female 71 kg,Hildur Guðbjarnadóttir,69.55,52.0,55.0,-58.0,62.0,-66.0,-70.0,55.0,62.0,117.0,17,LFR,U17
+Sumarmót LSÍ,2021-06-26,female 71 kg,Valdís María Sigurðardóttir,64.5,45.0,48.0,-51.0,-55.0,-58.0,-58.0,48.0,0.0,0.0,17,LFR,U17
+Sumarmót LSÍ,2021-06-26,female 76 kg,Sólveig Sara Samúelsdóttir,72.2,65.0,70.0,75.0,90.0,95.0,-100.0,75.0,95.0,170.0,31,LFR,S
+Sumarmót LSÍ,2021-06-26,female 76 kg,Kristín Dóra Sigurðardóttir,73.2,-71.0,71.0,-75.0,85.0,90.0,-95.0,71.0,90.0,161.0,20,LFM,U20
+Sumarmót LSÍ,2021-06-26,female 76 kg,Guðný Björk Stefánsdóttir,74.05,63.0,65.0,70.0,73.0,77.0,80.0,70.0,80.0,150.0,20,LFG,U20
+Sumarmót LSÍ,2021-06-26,female 81 kg,Valdís Bjarnadóttir,80.2,-68.0,70.0,74.0,90.0,-95.0,98.0,74.0,98.0,172.0,27,LFR,S
+Sumarmót LSÍ,2021-06-26,female 81 kg,Anna Guðrún Halldórsdóttir,80.0,53.0,56.0,-58.0,-72.0,72.0,75.0,56.0,75.0,131.0,52,HEN,M50
+Sumarmót LSÍ,2021-06-26,female 87 kg,Friðný Jónsdóttir,85.85,70.0,75.0,81.0,88.0,92.0,96.0,81.0,96.0,177.0,24,HEN,S
+Sumarmót LSÍ,2021-06-26,female 87+ kg,Kolbrún Katla Jónsdóttir,111.7,40.0,45.0,50.0,-60.0,-60.0,65.0,50.0,65.0,115.0,20,UFS,U20
+Sumarmót LSÍ,2021-06-26,female 87+ kg,Ragna Helgadóttir,103.2,50.0,55.0,-60.0,-70.0,-70.0,-73.0,55.0,0.0,0.0,28,LFK,S
+Sumarmót LSÍ,2021-06-26,male 73 kg,Bjarki Breiðfjörð,72.4,95.0,-100.0,100.0,105.0,110.0,115.0,100.0,115.0,215.0,18,UFS,U20
+Sumarmót LSÍ,2021-06-26,male 73 kg,Tryggvi Freyr Magnússon,69.45,65.0,70.0,-75.0,85.0,-92.0,-92.0,70.0,85.0,155.0,17,UFS,U17
+Sumarmót LSÍ,2021-06-26,male 81 kg,Brynjar Logi Halldórsson,77.15,115.0,-119.0,122.0,135.0,138.0,-143.0,122.0,138.0,260.0,19,LFR,U20
+Sumarmót LSÍ,2021-06-26,male 89 kg,Gerald Brimir Einarsson,84.4,100.0,107.0,113.0,132.0,138.0,143.0,113.0,143.0,256.0,23,LFG,U23
+Sumarmót LSÍ,2021-06-26,male 89 kg,Hjalti Gunnlaugur Skúlason,88.7,-85.0,86.0,-88.0,105.0,110.0,-113.0,86.0,110.0,196.0,27,STJ,S
+Sumarmót LSÍ,2021-06-26,male 89 kg,Sveinn Ómar Sigurðsson,85.95,75.0,80.0,83.0,92.0,98.0,103.0,83.0,103.0,186.0,19,LFM,U20
+Sumarmót LSÍ,2021-06-26,male 89 kg,Jóhann Valur Jónsson,83.75,-95.0,-100.0,-100.0,110.0,115.0,122.0,0.0,122.0,0.0,19,LFG,U20
+Sumarmót LSÍ,2021-06-26,male 109 kg,Marel Bent Björgvinsson,107.3,80.0,-85.0,85.0,100.0,105.0,110.0,85.0,110.0,195.0,26,UFS,S

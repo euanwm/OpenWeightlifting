@@ -1,0 +1,38 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2021 Norrköping,2021-09-04,male -61kg,Andy TOHA,60.8,85.0,90.0,92.0,117.0,-121.0,121.0,92.0,121.0,213.0,20,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -73kg,Jesper VALRYGG,67.2,80.0,-85.0,-90.0,100.0,-107.0,107.0,80.0,107.0,187.0,22,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -73kg,Alfred GRABAR,67.9,40.0,45.0,50.0,57.0,60.0,63.0,50.0,63.0,113.0,14,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -73kg,Tihm WARDAH-LILJEGREN,67.7,32.0,34.0,36.0,40.0,42.0,-45.0,36.0,42.0,78.0,13,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -81kg,Johan PETERSSON,80.7,80.0,87.0,-92.0,100.0,110.0,-115.0,87.0,110.0,197.0,24,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -81kg,Joakim NILSSON,77.8,80.0,-85.0,85.0,100.0,105.0,110.0,85.0,110.0,195.0,32,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -81kg,Magnus SCHÖN,80.9,85.0,87.0,92.0,95.0,100.0,-107.0,92.0,100.0,192.0,41,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,male -81kg,Bernard JOHNSEN,79.8,30.0,33.0,35.0,45.0,50.0,53.0,35.0,53.0,88.0,15,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -89kg,Albin SVÄRD,81.4,95.0,-100.0,-100.0,125.0,132.0,-137.0,95.0,132.0,227.0,27,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -89kg,Wiktor WARDHOFF,85.6,75.0,-80.0,80.0,-100.0,100.0,106.0,80.0,106.0,186.0,19,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -96kg,Jesper EMILSSON,93.0,100.0,-105.0,-105.0,130.0,142.0,150.0,100.0,150.0,250.0,31,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,male -96kg,Robin EVERITT,93.7,103.0,110.0,-113.0,125.0,-130.0,-130.0,110.0,125.0,235.0,32,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -96kg,Tommy FORS,94.8,-100.0,100.0,-108.0,130.0,135.0,-141.0,100.0,135.0,235.0,31,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -96kg,Patrik BERGGREN,90.9,88.0,93.0,95.0,110.0,116.0,-120.0,95.0,116.0,211.0,34,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -96kg,Mohammad MUSAVI,91.1,92.0,-95.0,-95.0,112.0,116.0,118.0,92.0,118.0,210.0,16,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -96kg,Pontus WILK,89.5,75.0,80.0,85.0,85.0,90.0,100.0,85.0,100.0,185.0,35,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,male -102kg,Johan TAPPER,100.9,-95.0,95.0,100.0,115.0,120.0,-125.0,100.0,120.0,220.0,29,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,male -102kg,Johan DAHLSTEDT,101.0,80.0,-85.0,85.0,110.0,115.0,120.0,85.0,120.0,205.0,34,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,male -102kg,Anton ROLSETH,101.2,85.0,90.0,-95.0,106.0,110.0,112.0,90.0,112.0,202.0,27,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -102kg,Svante RAGNARSSON,96.6,60.0,-65.0,-65.0,80.0,-0.0,-0.0,60.0,80.0,140.0,73,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,male -109kg,Erik GRAHN LJUSBERG,105.8,80.0,-90.0,90.0,90.0,100.0,110.0,90.0,110.0,200.0,44,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,male -109kg,Emil ANDERSSON,106.6,60.0,65.0,70.0,70.0,75.0,82.0,70.0,82.0,152.0,23,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,male +109kg,Pontus BERGVALL,120.2,105.0,110.0,-114.0,131.0,136.0,141.0,110.0,141.0,251.0,21,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -55kg,Zara KARLSSON,51.9,61.0,64.0,-66.0,72.0,-75.0,75.0,64.0,75.0,139.0,26,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -59kg,Katarina VUORENSYRJÄ EMILSSON,58.4,60.0,65.0,68.0,-75.0,75.0,78.0,68.0,78.0,146.0,27,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,female -59kg,Ellen LIBERG,56.7,-38.0,38.0,41.0,47.0,-51.0,-51.0,41.0,47.0,88.0,18,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -64kg,Moa HENRIKSSON,61.2,69.0,72.0,75.0,82.0,85.0,88.0,75.0,88.0,163.0,22,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,female -64kg,Lisa NEIGART,63.9,48.0,51.0,53.0,61.0,64.0,66.0,53.0,66.0,119.0,23,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,female -64kg,Emelie SVENSSON,59.7,45.0,48.0,51.0,50.0,55.0,58.0,51.0,58.0,109.0,20,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -64kg,Rebecca GUNNARSSON,62.5,25.0,30.0,34.0,37.0,40.0,45.0,34.0,45.0,79.0,20,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -64kg,Zahra HOSSEINI,62.0,25.0,29.0,-32.0,34.0,38.0,40.0,29.0,40.0,69.0,14,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -71kg,Ida MELIN SJÖ,67.1,61.0,65.0,-68.0,75.0,80.0,-83.0,65.0,80.0,145.0,16,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -71kg,Olivia WÄRNEHULT,65.2,55.0,-60.0,-61.0,70.0,73.0,-75.0,55.0,73.0,128.0,15,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -71kg,Josefin GUSTAFSSON,65.5,50.0,-53.0,-53.0,60.0,-63.0,-64.0,50.0,60.0,110.0,31,Kalmar AK
+Serie 3 2021 Norrköping,2021-09-04,female -71kg,Mira HÄGGDAHL,64.7,-45.0,45.0,48.0,55.0,59.0,-61.0,48.0,59.0,107.0,18,Norrköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -76kg,Matilda MODIN,73.5,60.0,63.0,66.0,75.0,80.0,-82.0,66.0,80.0,146.0,32,Jönköpings AK
+Serie 3 2021 Norrköping,2021-09-04,female -76kg,Lena BLOMQVIST,75.4,45.0,50.0,-53.0,60.0,-65.0,66.0,50.0,66.0,116.0,41,Norrköpings AK

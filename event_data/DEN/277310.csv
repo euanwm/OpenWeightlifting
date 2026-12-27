@@ -1,0 +1,42 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+CWC senior 2026,2026-01-24,male,Joen Vikingsson Sjöblom,111.05,160.0,165.0,168.0,195.0,202.0,205.0,168.0,205.0,373.0,22,Swedish Weightlifting Federation
+CWC senior 2026,2026-01-24,male,Victor Sundh,108.25,145.0,151.0,153.0,185.0,195.0,-202.0,153.0,195.0,348.0,22,Swedish Weightlifting Federation
+CWC senior 2026,2026-01-24,male,Eddie Berglund,71.75,127.0,-132.0,-135.0,145.0,-153.0,-153.0,127.0,145.0,272.0,31,Andre
+CWC senior 2026,2026-01-24,male,Johannes Bjørn Schwerin,88.35,122.0,128.0,133.0,147.0,-153.0,155.0,133.0,155.0,288.0,20,IK 99
+CWC senior 2026,2026-01-24,male,Marcus Kjærgaard Andersen,101.25,134.0,139.0,-141.0,157.0,164.0,167.0,139.0,167.0,306.0,21,IK 99
+CWC senior 2026,2026-01-24,male,Louis Strøier,85.15,115.0,-122.0,-122.0,145.0,-151.0,151.0,115.0,151.0,266.0,31,Bagsværd VK
+CWC senior 2026,2026-01-24,male,Allen Brindley,90.75,-115.0,115.0,120.0,145.0,-150.0,150.0,120.0,150.0,270.0,28,Andre
+CWC senior 2026,2026-01-24,male,Natthawut Buasai Mikkelsen,112.75,123.0,128.0,-134.0,155.0,160.0,165.0,128.0,165.0,293.0,25,Bagsværd VK
+CWC senior 2026,2026-01-24,male,Oliver Byllemos,76.85,95.0,100.0,105.0,120.0,125.0,130.0,105.0,130.0,235.0,22,Butchers lab
+CWC senior 2026,2026-01-24,male,Omed Alam,89.95,105.0,110.0,114.0,130.0,135.0,139.0,114.0,139.0,253.0,26,IK 99
+CWC senior 2026,2026-01-24,male,Ignacio Pregnan Johannesen,87.45,105.0,-110.0,-112.0,130.0,135.0,-140.0,105.0,135.0,240.0,31,IK 99
+CWC senior 2026,2026-01-24,male,Eldon Achara,89.45,-111.0,111.0,-115.0,117.0,121.0,-126.0,111.0,121.0,232.0,31,Alfa Omega
+CWC senior 2026,2026-01-24,male,Sylvester Torp,102.85,-103.0,103.0,-106.0,140.0,-145.0,-145.0,103.0,140.0,243.0,24,Alfa Omega
+CWC senior 2026,2026-01-24,male,Daniel Christensen,145.15,108.0,-113.0,-115.0,150.0,-155.0,160.0,108.0,160.0,268.0,35,VK Heden
+CWC senior 2026,2026-01-24,male,Jonas Koczubal,92.85,105.0,-110.0,114.0,110.0,115.0,-122.0,114.0,115.0,229.0,25,Holstebro styrkesport
+CWC senior 2026,2026-01-24,male,Gustav Bendix Beiter,108.65,102.0,106.0,-110.0,128.0,133.0,-137.0,106.0,133.0,239.0,22,IK 99
+CWC senior 2026,2026-01-24,male,Alexander Kjærgaard Mogensen,86.65,84.0,88.0,92.0,115.0,121.0,-125.0,92.0,121.0,213.0,33,AK Atlas
+CWC senior 2026,2026-01-24,male,Eike Laurits Piehorsch,85.35,-95.0,95.0,98.0,110.0,-115.0,-115.0,98.0,110.0,208.0,25,IK 99
+CWC senior 2026,2026-01-24,male,Alexander de Ferranti,65.35,75.0,80.0,-83.0,95.0,-100.0,-100.0,80.0,95.0,175.0,22,IK 99
+CWC senior 2026,2026-01-24,male,Jesper Nordentoft Jespersen,67.55,70.0,74.0,-76.0,90.0,95.0,98.0,74.0,98.0,172.0,38,AK Jyden
+CWC senior 2026,2026-01-24,male,Eric ODonnell,100.95,48.0,51.0,54.0,77.0,-81.0,-81.0,54.0,77.0,131.0,64,Andre
+CWC senior 2026,2026-01-24,male,Valdemar Faurholt,80.15,-100.0,-100.0,-100.0,105.0,-110.0,-110.0,0.0,105.0,0.0,22,Bagsværd VK
+CWC senior 2026,2026-01-24,female,Susanne Johansson,63.45,85.0,88.0,90.0,101.0,107.0,109.0,90.0,109.0,199.0,29,Andre
+CWC senior 2026,2026-01-24,female,Helena Isabell Zoffmann Rønnebæk,62.45,76.0,80.0,-84.0,100.0,105.0,-108.0,80.0,105.0,185.0,29,IK 99
+CWC senior 2026,2026-01-24,female,Alva Cederholm,73.15,82.0,-86.0,87.0,102.0,-107.0,108.0,87.0,108.0,195.0,29,Swedish Weightlifting Federation
+CWC senior 2026,2026-01-24,female,Aurelia Rebekka Pedersen,138.75,95.0,100.0,105.0,116.0,122.0,127.0,105.0,127.0,232.0,21,AK Atlas
+CWC senior 2026,2026-01-24,female,Olivia Bjurling,52.05,67.0,70.0,72.0,84.0,-87.0,87.0,72.0,87.0,159.0,31,Swedish Weightlifting Federation
+CWC senior 2026,2026-01-24,female,Julie Kissow,68.35,77.0,79.0,81.0,-93.0,93.0,100.0,81.0,100.0,181.0,31,Alfa Omega
+CWC senior 2026,2026-01-24,female,Siff Wibling,60.25,71.0,74.0,76.0,87.0,-90.0,-91.0,76.0,87.0,163.0,22,AK Viking
+CWC senior 2026,2026-01-24,female,Diana Brogaard,55.15,63.0,66.0,-68.0,83.0,-86.0,86.0,66.0,86.0,152.0,30,Sportshøjskolen
+CWC senior 2026,2026-01-24,female,Thorkatala Fridriksdottir,61.05,-66.0,67.0,70.0,84.0,87.0,90.0,70.0,90.0,160.0,21,Århus Atlet Klub
+CWC senior 2026,2026-01-24,female,Pernille Birch,66.25,68.0,70.0,72.0,81.0,85.0,90.0,72.0,90.0,162.0,32,AK Thor
+CWC senior 2026,2026-01-24,female,Caroline Rinfeldt,70.95,67.0,71.0,-75.0,93.0,96.0,-98.0,71.0,96.0,167.0,29,IK 99
+CWC senior 2026,2026-01-24,female,Katarzyna Moszyk,58.95,63.0,66.0,68.0,75.0,78.0,81.0,68.0,81.0,149.0,30,Andre
+CWC senior 2026,2026-01-24,female,Victoria Meulengracht,67.95,68.0,71.0,74.0,82.0,-86.0,-86.0,74.0,82.0,156.0,26,Butchers lab
+CWC senior 2026,2026-01-24,female,Katrine M. Pedersen,64.65,61.0,64.0,-66.0,-76.0,76.0,-79.0,64.0,76.0,140.0,23,AK Viking
+CWC senior 2026,2026-01-24,female,Emilie Mikkelsen Severinsen,70.15,60.0,-64.0,65.0,-78.0,80.0,-83.0,65.0,80.0,145.0,21,Boxen Athlete Club
+CWC senior 2026,2026-01-24,female,Clara Holm,73.15,60.0,64.0,-67.0,73.0,77.0,-81.0,64.0,77.0,141.0,25,IK 99
+CWC senior 2026,2026-01-24,female,Isla Hoe,74.15,51.0,53.0,-55.0,63.0,65.0,67.0,53.0,67.0,120.0,31,Capital strength
+CWC senior 2026,2026-01-24,female,Maria Egelund Kristensen,107.15,53.0,56.0,-60.0,63.0,-67.0,-67.0,56.0,63.0,119.0,34,IK 99
+CWC senior 2026,2026-01-24,female,Line Burmølle Knudsen,57.55,-68.0,68.0,71.0,0.0,-0.0,-0.0,71.0,0.0,0.0,29,Holstebro styrkesport

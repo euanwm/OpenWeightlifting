@@ -1,0 +1,34 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Bosselyftet Borlänge,2022-05-21,male -61kg,Liam MAGNUSSON,60.7,0.0,-0.0,-0.0,0.0,-0.0,-0.0,0.0,0.0,0.0,21,Borlänge AK
+Bosselyftet Borlänge,2022-05-21,male -61kg,Filip ALMGREN,59.2,-63.0,63.0,-66.0,-88.0,-88.0,-0.0,63.0,0.0,0.0,37,Fyshuset klubb Gefle
+Bosselyftet Borlänge,2022-05-21,male -67kg,Jonathan PERSSON,66.75,84.0,88.0,92.0,100.0,106.0,112.0,92.0,112.0,204.0,25,Falu AK
+Bosselyftet Borlänge,2022-05-21,male -67kg,Viktor SÖDERBERG,63.3,43.0,46.0,49.0,53.0,57.0,60.0,49.0,60.0,109.0,13,Lugnet och Kristinegymnasiets IF
+Bosselyftet Borlänge,2022-05-21,male -73kg,Josef ROSSÄNG,67.35,67.0,-70.0,70.0,80.0,83.0,85.0,70.0,85.0,155.0,17,Lugnet och Kristinegymnasiets IF
+Bosselyftet Borlänge,2022-05-21,male -81kg,Noah VIKLUND,80.1,100.0,106.0,-110.0,120.0,-129.0,-129.0,106.0,120.0,226.0,19,Falu AK
+Bosselyftet Borlänge,2022-05-21,male -81kg,Kent-olof SVENSSON,78.5,-40.0,40.0,43.0,-50.0,50.0,55.0,43.0,55.0,98.0,18,Lugnet och Kristinegymnasiets IF
+Bosselyftet Borlänge,2022-05-21,male -96kg,Matti KUHA,90.95,50.0,55.0,-60.0,62.0,67.0,71.0,55.0,71.0,126.0,14,Vikmanshyttans AK
+Bosselyftet Borlänge,2022-05-21,male -102kg,Christopher VILAGI,98.5,125.0,135.0,-145.0,150.0,160.0,-170.0,135.0,160.0,295.0,27,Falu AK
+Bosselyftet Borlänge,2022-05-21,female -45kg,Smilla BERG,41.8,25.0,-26.0,26.0,33.0,35.0,36.0,26.0,36.0,62.0,14,Lugnet och Kristinegymnasiets IF
+Bosselyftet Borlänge,2022-05-21,female -45kg,Ester ANDERSSON,40.75,16.0,18.0,19.0,24.0,25.0,26.0,19.0,26.0,45.0,13,Lugnet och Kristinegymnasiets IF
+Bosselyftet Borlänge,2022-05-21,female -55kg,Malin FAHLANDER,53.65,-57.0,57.0,-60.0,66.0,-70.0,-73.0,57.0,66.0,123.0,33,Become an Athlete SS
+Bosselyftet Borlänge,2022-05-21,female -55kg,Amanda LJUNGGREN,51.4,40.0,43.0,-45.0,51.0,55.0,58.0,43.0,58.0,101.0,13,Örebro KK
+Bosselyftet Borlänge,2022-05-21,female -55kg,Polly BELFIORE,50.15,19.0,20.0,21.0,30.0,-32.0,32.0,21.0,32.0,53.0,14,Lugnet och Kristinegymnasiets IF
+Bosselyftet Borlänge,2022-05-21,female -55kg,Olivia BJURLING,53.75,57.0,-60.0,-60.0,-63.0,-63.0,-63.0,57.0,0.0,0.0,27,Rosenlunds AF
+Bosselyftet Borlänge,2022-05-21,female -59kg,Stina BERGREN,57.9,-45.0,45.0,48.0,57.0,60.0,-62.0,48.0,60.0,108.0,16,Lugnet och Kristinegymnasiets IF
+Bosselyftet Borlänge,2022-05-21,female -59kg,Tindra PERSSON,55.2,37.0,39.0,41.0,40.0,42.0,44.0,41.0,44.0,85.0,13,Borlänge AK
+Bosselyftet Borlänge,2022-05-21,female -59kg,Ella ÖSTMAN,57.55,-38.0,-38.0,-38.0,0.0,-0.0,-0.0,0.0,0.0,0.0,14,Borlänge AK
+Bosselyftet Borlänge,2022-05-21,female -64kg,Ebba LINDGREN,61.0,56.0,59.0,-61.0,73.0,76.0,78.0,59.0,78.0,137.0,18,Borlänge AK
+Bosselyftet Borlänge,2022-05-21,female -71kg,Louise WICKSTRÖM,68.85,71.0,75.0,78.0,91.0,95.0,100.0,78.0,100.0,178.0,31,Falu AK
+Bosselyftet Borlänge,2022-05-21,female -71kg,Lovisa LARSSON,68.9,55.0,60.0,64.0,75.0,80.0,83.0,64.0,83.0,147.0,17,Vikmanshyttans AK
+Bosselyftet Borlänge,2022-05-21,female -71kg,Linda SKAVSJÖ,70.75,51.0,54.0,-57.0,67.0,70.0,73.0,54.0,73.0,127.0,32,Dönje AK
+Bosselyftet Borlänge,2022-05-21,female -71kg,Linnea LARSSON,69.65,50.0,-53.0,-53.0,60.0,63.0,-65.0,50.0,63.0,113.0,16,Vikmanshyttans AK
+Bosselyftet Borlänge,2022-05-21,female -71kg,Vendela MEHTÄLÄ,69.8,33.0,35.0,37.0,45.0,48.0,-50.0,37.0,48.0,85.0,18,Lugnet och Kristinegymnasiets IF
+Bosselyftet Borlänge,2022-05-21,female -76kg,Mimmi LIWENDAHL,75.05,77.0,81.0,83.0,95.0,100.0,-102.0,83.0,100.0,183.0,22,Stockholms AK
+Bosselyftet Borlänge,2022-05-21,female -76kg,Emilia HÄGG,73.0,67.0,-70.0,-70.0,-76.0,76.0,80.0,67.0,80.0,147.0,16,Borlänge AK
+Bosselyftet Borlänge,2022-05-21,female -76kg,Elvira SÖDERBÄCK,73.55,68.0,72.0,-75.0,-81.0,-81.0,-81.0,72.0,0.0,0.0,29,Become an Athlete SS
+Bosselyftet Borlänge,2022-05-21,female -81kg,Minna HELOAHO,78.2,62.0,65.0,-67.0,76.0,-78.0,78.0,65.0,78.0,143.0,17,Borlänge AK
+Bosselyftet Borlänge,2022-05-21,female -81kg,Alva BYLUND NYSTRÖM,79.15,52.0,56.0,-60.0,70.0,75.0,77.0,56.0,77.0,133.0,18,Dönje AK
+Bosselyftet Borlänge,2022-05-21,female -81kg,Ida LARSSON,79.0,52.0,55.0,58.0,70.0,74.0,-77.0,58.0,74.0,132.0,27,Dönje AK
+Bosselyftet Borlänge,2022-05-21,female -87kg,Petra ERIKSSON,84.25,70.0,-74.0,-74.0,85.0,-90.0,-95.0,70.0,85.0,155.0,27,Falu AK
+Bosselyftet Borlänge,2022-05-21,female -87kg,Sofie FROM,82.55,35.0,39.0,43.0,58.0,62.0,-65.0,43.0,62.0,105.0,24,Dönje AK
+Bosselyftet Borlänge,2022-05-21,female +87kg,Stina HALVARSSON,103.9,61.0,64.0,-66.0,-82.0,82.0,86.0,64.0,86.0,150.0,31,Falu AK

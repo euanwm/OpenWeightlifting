@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-T&IL National Seriestevne,2024-02-12,female - Ungdom Kvinner,Arwen Olea D. Ravneng,64,17,19,21,23,25,-28,21,25,46
-T&IL National Seriestevne,2024-02-12,male - Ungdom Menn,Emil Marberg,55,20,22,-24,25,28,30,22,30,52
-T&IL National Seriestevne,2024-02-12,male - Veteran Menn over 35,Erlend Nordrum,89,-50,50,60,80,-90,-90,60,80,140
-T&IL National Seriestevne,2024-02-12,male - Veteran Menn over 45,Harald Borgebund,67,60,63,65,75,77,79,65,79,144
-T&IL National Seriestevne,2024-02-12,male - Ungdom Menn,John Martin Torres Eriksen,73,28,30,-32,34,-37,37,30,37,67
-T&IL National Seriestevne,2024-02-12,female - Ungdom Kvinner,Luna Wangberg Møgster,49,16,17,18,21,23,25,18,25,43
-T&IL National Seriestevne,2024-02-12,male - Senior Menn,Roy Sømme Ommedal,96,105,110,115,140,145,0,115,145,260
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+T&IL National Seriestevne,2024-02-12,female - Ungdom Kvinner 64kg,Arwen Olea D. Ravneng,0,17,19,21,23,25,-28,21,25,46,0,T&IL National,Ungdom Kvinner,Sarpsborg
+T&IL National Seriestevne,2024-02-12,male - Veteran Menn over 35 89kg,Erlend Nordrum,0,-50,50,60,80,-90,-90,60,80,140,0,T&IL National,Veteran Menn over 35,Sarpsborg
+T&IL National Seriestevne,2024-02-12,male - Veteran Menn over 45 67kg,Harald Borgebund,0,60,63,65,75,77,79,65,79,144,0,T&IL National,Veteran Menn over 45,Sarpsborg
+T&IL National Seriestevne,2024-02-12,male - Ungdom Menn 73kg,John Martin Torres Eriksen,0,28,30,-32,34,-37,37,30,37,67,0,T&IL National,Ungdom Menn,Sarpsborg
+T&IL National Seriestevne,2024-02-12,female - Ungdom Kvinner 49kg,Luna Wangberg Møgster,0,16,17,18,21,23,25,18,25,43,0,T&IL National,Ungdom Kvinner,Sarpsborg
+T&IL National Seriestevne,2024-02-12,male - Senior Menn 96kg,Roy Sømme Ommedal,0,105,110,115,140,145,0,115,145,260,0,Vigrestad IK,Senior Menn,Sarpsborg
+T&IL National Seriestevne,2024-02-12,male - Ungdom Menn 55kg,Emil Marberg,0,20,22,-24,25,28,30,22,30,52,0,T&IL National,Ungdom Menn,Sarpsborg

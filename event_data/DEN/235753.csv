@@ -1,0 +1,71 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Malte Morten Dau,54.9,45.0,48.0,50.0,57.0,61.0,-64.0,50.0,61.0,111.0,14,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Oliver Nissen,49.8,40.0,43.0,46.0,52.0,54.0,-58.0,46.0,54.0,100.0,14,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Daniel Kristensen,38.5,35.0,-38.0,38.0,44.0,48.0,51.0,38.0,51.0,89.0,12,VK 49
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Omed Alam,36.0,35.0,39.0,-41.0,42.0,46.0,49.0,39.0,49.0,88.0,10,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Albert Petersen,47.0,35.0,38.0,40.0,41.0,44.0,-47.0,40.0,44.0,84.0,12,IK 99
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Nicolai H. Andersen,44.9,28.0,30.0,33.0,39.0,43.0,45.0,33.0,45.0,78.0,13,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Mathias Stark,49.6,30.0,32.0,34.0,36.0,39.0,43.0,34.0,43.0,77.0,13,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Hjalte Petersen,40.1,-31.0,31.0,33.0,38.0,42.0,43.0,33.0,43.0,76.0,12,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Casper Bagge Jensen,54.0,30.0,33.0,-37.0,40.0,42.0,-45.0,33.0,42.0,75.0,14,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Lars Rørbæk,52.3,25.0,27.0,30.0,38.0,40.0,41.0,30.0,41.0,71.0,15,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Patrick Petersen,55.7,30.0,33.0,-37.0,-38.0,38.0,-43.0,33.0,38.0,71.0,14,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Oliver Hendriksen,42.4,24.0,27.0,30.0,32.0,35.0,38.0,30.0,38.0,68.0,12,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Mark Schmidt,35.6,25.0,27.0,29.0,35.0,37.0,-40.0,29.0,37.0,66.0,11,VK 49
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Kasper Bredahl,47.0,22.0,26.0,-29.0,37.0,40.0,-42.0,26.0,40.0,66.0,13,VK 49
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Lukas Rasmussen,52.8,27.0,29.0,31.0,29.0,32.0,35.0,31.0,35.0,66.0,12,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Isah Gyldenris,42.3,25.0,28.0,-31.0,33.0,35.0,-40.0,28.0,35.0,63.0,12,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Martin Andersen,31.8,23.0,25.0,-27.0,32.0,34.0,36.0,25.0,36.0,61.0,11,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Morten Mattias Mikkelsen,39.1,20.0,22.0,26.0,28.0,30.0,-35.0,26.0,30.0,56.0,10,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Magnus Kampman Brun,40.9,-23.0,23.0,-25.0,31.0,33.0,-35.0,23.0,33.0,56.0,11,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Jalal A el Awkawi,34.2,20.0,22.0,25.0,27.0,30.0,-33.0,25.0,30.0,55.0,13,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Phillip Chor,41.2,21.0,23.0,25.0,28.0,-31.0,-34.0,25.0,28.0,53.0,11,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Jonas Petersen,34.9,21.0,-23.0,-23.0,28.0,29.0,30.0,21.0,30.0,51.0,11,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -56kg,Samuel Gyldenris,32.2,17.0,19.0,22.0,22.0,25.0,28.0,22.0,28.0,50.0,9,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -62kg,Jimmie Petersen,61.5,80.0,83.0,85.0,102.0,106.0,-111.0,85.0,106.0,191.0,14,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -62kg,David Jensen,56.8,60.0,-64.0,-64.0,-75.0,75.0,78.0,60.0,78.0,138.0,14,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -62kg,Simon Nielsen,62.0,40.0,43.0,46.0,53.0,-57.0,59.0,46.0,59.0,105.0,15,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -62kg,Mico Rohrberg,57.8,38.0,42.0,-47.0,52.0,57.0,-63.0,42.0,57.0,99.0,13,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -62kg,Carol Podjaska,61.2,33.0,37.0,42.0,45.0,-48.0,50.0,42.0,50.0,92.0,13,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -69kg,Kris Suckow-Breum,67.2,75.0,80.0,85.0,100.0,105.0,110.0,85.0,110.0,195.0,15,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -69kg,Mark Lund Olesen,64.7,70.0,-74.0,74.0,85.0,93.0,100.0,74.0,100.0,174.0,18,VK 49
+DM Ungdom/Junior 2010,2010-03-27,male -69kg,Jens Arne Stenkjær,66.9,65.0,-70.0,70.0,-80.0,80.0,83.0,70.0,83.0,153.0,19,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -69kg,Daniel Pablo Martinus Høybye,67.3,-63.0,-63.0,63.0,80.0,-83.0,-83.0,63.0,80.0,143.0,15,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -69kg,Steven Nielsen,65.2,57.0,60.0,-63.0,70.0,-75.0,-75.0,60.0,70.0,130.0,15,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -69kg,Christian Madsen,64.1,45.0,48.0,51.0,65.0,70.0,-73.0,51.0,70.0,121.0,16,VK Kono
+DM Ungdom/Junior 2010,2010-03-27,male -69kg,Edis Adilovic,67.5,27.0,30.0,32.0,45.0,48.0,-50.0,32.0,48.0,80.0,18,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -77kg,Tim Kring,73.8,112.0,117.0,-120.0,140.0,147.0,153.0,117.0,153.0,270.0,19,IK 99
+DM Ungdom/Junior 2010,2010-03-27,male -77kg,Simon Kastbjerg Darville,76.6,100.0,111.0,-0.0,130.0,-140.0,-0.0,111.0,130.0,241.0,16,Bagsværd VK
+DM Ungdom/Junior 2010,2010-03-27,male -77kg,Pietro Annuzzi,70.2,92.0,97.0,-100.0,110.0,115.0,120.0,97.0,120.0,217.0,15,IK 99
+DM Ungdom/Junior 2010,2010-03-27,male -77kg,Mads Held,72.5,85.0,90.0,-95.0,-115.0,115.0,120.0,90.0,120.0,210.0,16,VK Kono
+DM Ungdom/Junior 2010,2010-03-27,male -77kg,Dennis Pedersen,72.1,70.0,75.0,80.0,90.0,97.0,102.0,80.0,102.0,182.0,15,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -77kg,Emil Nielsen,70.5,45.0,-48.0,48.0,57.0,60.0,63.0,48.0,63.0,111.0,12,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -77kg,Daniel Munk,72.9,-35.0,-35.0,35.0,-50.0,50.0,-55.0,35.0,50.0,85.0,19,AK Viking
+DM Ungdom/Junior 2010,2010-03-27,male -77kg,Thias Hejlskov,75.8,23.0,26.0,-30.0,29.0,33.0,37.0,26.0,37.0,63.0,14,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -85kg,Stefan Petersen,77.5,90.0,95.0,-98.0,115.0,-120.0,-122.0,95.0,115.0,210.0,17,HG Vægtløftning/Styrkeløft
+DM Ungdom/Junior 2010,2010-03-27,male -85kg,Mikkel Thomsen,83.1,85.0,90.0,-96.0,110.0,-115.0,115.0,90.0,115.0,205.0,20,AK Dan
+DM Ungdom/Junior 2010,2010-03-27,male -85kg,Oskar Petersen,81.5,80.0,84.0,87.0,100.0,105.0,109.0,87.0,109.0,196.0,15,IK 99
+DM Ungdom/Junior 2010,2010-03-27,male -85kg,Kasper Mikkelsen,77.1,78.0,83.0,-86.0,97.0,105.0,-110.0,83.0,105.0,188.0,15,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male -85kg,Lasse Elster Skovgaard,84.7,56.0,60.0,63.0,72.0,75.0,77.0,63.0,77.0,140.0,13,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -85kg,Mathias Fosbo,77.5,50.0,55.0,60.0,65.0,70.0,75.0,60.0,75.0,135.0,16,IK 99
+DM Ungdom/Junior 2010,2010-03-27,male -85kg,Jeff Larsen,82.3,50.0,-53.0,53.0,67.0,70.0,-72.0,53.0,70.0,123.0,14,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -94           kg,Hans Bagge,92.8,105.0,-111.0,111.0,-138.0,138.0,-141.0,111.0,138.0,249.0,16,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,male -94           kg,Christian Bredahl,89.9,43.0,-50.0,-50.0,56.0,62.0,-65.0,43.0,62.0,105.0,14,AK Gotha
+DM Ungdom/Junior 2010,2010-03-27,male -105          kg,Peter Lerche,103.0,65.0,70.0,-74.0,80.0,85.0,90.0,70.0,90.0,160.0,15,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male +105kg,Paw Møller,114.9,115.0,-120.0,120.0,142.0,-148.0,-148.0,120.0,142.0,262.0,19,Bagsværd VK
+DM Ungdom/Junior 2010,2010-03-27,male +105kg,Lars Refsgaard,105.9,73.0,77.0,-83.0,80.0,86.0,92.0,77.0,92.0,169.0,16,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,male +105kg,Morten John Mikkelsen,121.5,30.0,34.0,38.0,45.0,52.0,-57.0,38.0,52.0,90.0,17,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,female -48kg,Jessie Sarah Larsen,39.6,23.0,25.0,28.0,32.0,34.0,35.0,28.0,35.0,63.0,11,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,female -48kg,Sasha Suckow-Breum,27.3,15.0,17.0,19.0,18.0,20.0,23.0,19.0,23.0,42.0,9,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,female -48kg,Asta Hendriksen,28.0,15.0,17.0,-19.0,18.0,21.0,24.0,17.0,24.0,41.0,9,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,female -48kg,Sadimah Ishaq,34.8,15.0,-17.0,-18.0,22.0,-24.0,-24.0,15.0,22.0,37.0,10,Ålholm IF
+DM Ungdom/Junior 2010,2010-03-27,female -48kg,Malene Rasmussen,27.3,10.0,11.0,12.0,10.0,-11.0,11.0,12.0,11.0,23.0,10,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,female -53           kg,Sofie Garsdal,51.0,18.0,21.0,23.0,25.0,-30.0,-30.0,23.0,25.0,48.0,14,AK Gotha
+DM Ungdom/Junior 2010,2010-03-27,female -58           kg,Laura Hammelstrup,57.7,59.0,62.0,64.0,73.0,76.0,78.0,64.0,78.0,142.0,19,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,female -58           kg,Line Jacobsen,58.0,-43.0,43.0,-46.0,55.0,-59.0,-59.0,43.0,55.0,98.0,17,AK Jyden
+DM Ungdom/Junior 2010,2010-03-27,female -58           kg,Zabrina Møller Petersen,54.1,42.0,-44.0,-44.0,-50.0,50.0,53.0,42.0,53.0,95.0,16,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,female -58           kg,Mathilde Aagaard,55.7,25.0,27.0,28.0,30.0,35.0,-37.0,28.0,35.0,63.0,12,Bokseklubben Limfjord
+DM Ungdom/Junior 2010,2010-03-27,female -63           kg,Sarah Hammelstrup,61.6,59.0,-61.0,61.0,67.0,70.0,-73.0,61.0,70.0,131.0,19,AK Atlas
+DM Ungdom/Junior 2010,2010-03-27,female -63           kg,Sofie Held,58.5,23.0,25.0,-28.0,28.0,31.0,34.0,25.0,34.0,59.0,13,VK Kono
+DM Ungdom/Junior 2010,2010-03-27,female -69           kg,Stine Petersen,63.4,23.0,-26.0,26.0,35.0,37.0,39.0,26.0,39.0,65.0,16,VK Kono
+DM Ungdom/Junior 2010,2010-03-27,female -75           kg,Mette Louise Nielsen,73.5,35.0,37.0,-39.0,45.0,50.0,-53.0,37.0,50.0,87.0,18,HG Vægtløftning/Styrkeløft

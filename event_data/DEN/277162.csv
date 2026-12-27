@@ -1,0 +1,107 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM masters 2025,2025-02-22,male 35-39år  -67kg,Jesper Nordentoft Jespersen,66.0,-75.0,75.0,78.0,90.0,-94.0,94.0,78.0,94.0,172.0,37,AK Jyden
+DM masters 2025,2025-02-22,male 35-39år  -73kg,Tim Kring,70.6,117.0,120.0,-0.0,125.0,135.0,-0.0,120.0,135.0,255.0,34,Alfa Omega
+DM masters 2025,2025-02-22,male 35-39år  -81kg,Danni Persson,78.3,90.0,94.0,-98.0,114.0,117.0,-120.0,94.0,117.0,211.0,36,Alfa Omega
+DM masters 2025,2025-02-22,male 35-39år  -81kg,Kristian Walther,80.0,93.0,97.0,-100.0,110.0,115.0,-119.0,97.0,115.0,212.0,35,IK 99
+DM masters 2025,2025-02-22,male 35-39år  -89kg,Lennert Schultz,86.3,76.0,81.0,85.0,-107.0,107.0,120.0,85.0,120.0,205.0,38,Alfa Omega
+DM masters 2025,2025-02-22,male 35-39år  -89kg,Jesper Marker,83.0,30.0,35.0,40.0,-43.0,43.0,-46.0,40.0,43.0,83.0,37,VK 49
+DM masters 2025,2025-02-22,male 35-39år  -96kg,Mikkel Rosenløv Bondo,95.4,85.0,90.0,93.0,115.0,120.0,-125.0,93.0,120.0,213.0,39,Bagsværd VK
+DM masters 2025,2025-02-22,male 35-39år  -96kg,Glen Douglas-Pedersen,94.3,74.0,77.0,-80.0,-60.0,60.0,-0.0,77.0,60.0,137.0,36,Alfa Omega
+DM masters 2025,2025-02-22,male 35-39år  -109kg,Nicolaj Bogh Bøgelund,104.7,65.0,88.0,-95.0,100.0,112.0,-120.0,88.0,112.0,200.0,36,VK Kono
+DM masters 2025,2025-02-22,male 35-39år  +109kg,Daniel Christensen,142.7,108.0,-113.0,113.0,148.0,153.0,158.0,113.0,158.0,271.0,34,VK Heden
+DM masters 2025,2025-02-22,male 40-44år  -67kg,Silviu Calin,65.0,-75.0,75.0,-79.0,88.0,-92.0,96.0,75.0,96.0,171.0,40,Alfa Omega
+DM masters 2025,2025-02-22,male 40-44år  -89kg,Alex Engell Thomsen,87.7,90.0,95.0,100.0,120.0,125.0,-130.0,100.0,125.0,225.0,41,HG Vægtløftning/Styrkeløft
+DM masters 2025,2025-02-22,male 40-44år  -96kg,Lars Ottesen,89.4,87.0,-91.0,91.0,110.0,115.0,-120.0,91.0,115.0,206.0,41,Alfa Omega
+DM masters 2025,2025-02-22,male 40-44år  -102kg,Jacob Midtgaard,101.5,-92.0,92.0,-95.0,-115.0,115.0,-120.0,92.0,115.0,207.0,40,VL365
+DM masters 2025,2025-02-22,male 45-49år  -73kg,David Mumm Brodersen,71.5,-45.0,45.0,-48.0,60.0,-64.0,65.0,45.0,65.0,110.0,45,HG Vægtløftning/Styrkeløft
+DM masters 2025,2025-02-22,male 45-49år  -81kg,Jakob Frandsen,78.2,-66.0,66.0,70.0,82.0,86.0,-90.0,70.0,86.0,156.0,48,Alfa Omega
+DM masters 2025,2025-02-22,male 45-49år  -81kg,Walther Bjerre,80.1,45.0,48.0,51.0,55.0,60.0,65.0,51.0,65.0,116.0,46,Alfa Omega
+DM masters 2025,2025-02-22,male 45-49år  -89kg,Morten Enevoldsen,81.4,-68.0,68.0,72.0,-90.0,90.0,95.0,72.0,95.0,167.0,48,Bagsværd VK
+DM masters 2025,2025-02-22,male 45-49år  -96kg,Kim Henriksen,94.3,67.0,71.0,-75.0,85.0,90.0,-94.0,71.0,90.0,161.0,46,Alfa Omega
+DM masters 2025,2025-02-22,male 45-49år  -96kg,Brian Nielsen,93.7,70.0,73.0,75.0,80.0,85.0,-88.0,75.0,85.0,160.0,45,AK Jyden
+DM masters 2025,2025-02-22,male 45-49år  -96kg,Jesper Kristensen,92.4,-57.0,-60.0,-60.0,-50.0,50.0,55.0,0.0,55.0,0.0,44,Alfa Omega
+DM masters 2025,2025-02-22,male 45-49år  -102kg,Stefan Daugaard Poulsen,96.6,53.0,56.0,-59.0,73.0,-77.0,79.0,56.0,79.0,135.0,44,Århus Atlet Klub
+DM masters 2025,2025-02-22,male 45-49år  -109kg,Mikkel Agerup,104.0,-80.0,80.0,-90.0,95.0,100.0,103.0,80.0,103.0,183.0,44,Gladsaxe Crossfit
+DM masters 2025,2025-02-22,male 45-49år  +109kg,Jacob Jensen,120.4,90.0,-95.0,-95.0,110.0,120.0,-0.0,90.0,120.0,210.0,46,VK 49
+DM masters 2025,2025-02-22,male 50-54år  -73kg,Ulrich Thomsen,71.6,59.0,-61.0,61.0,71.0,74.0,78.0,61.0,78.0,139.0,53,Butchers lab
+DM masters 2025,2025-02-22,male 50-54år  -73kg,Robert Gylling,69.7,70.0,-73.0,73.0,-90.0,-90.0,-93.0,73.0,0.0,0.0,52,Alfa Omega
+DM masters 2025,2025-02-22,male 50-54år  -81kg,Henrik Eriksen,74.7,65.0,72.0,76.0,85.0,91.0,96.0,76.0,96.0,172.0,51,VK 49
+DM masters 2025,2025-02-22,male 50-54år  -89kg,Daniel Dokkedal,81.6,85.0,-93.0,93.0,100.0,107.0,-112.0,93.0,107.0,200.0,49,Onshore WL Club
+DM masters 2025,2025-02-22,male 50-54år  -96kg,Tomas Holm Pilsborg,94.6,82.0,-86.0,86.0,109.0,-115.0,-115.0,86.0,109.0,195.0,51,Alfa Omega
+DM masters 2025,2025-02-22,male 50-54år  -96kg,Anders Richardt Møller Madsen,94.2,65.0,68.0,-71.0,80.0,85.0,88.0,68.0,88.0,156.0,52,Alfa Omega
+DM masters 2025,2025-02-22,male 50-54år  -102kg,Steffen Aarøe,98.1,63.0,-66.0,-66.0,-85.0,85.0,-88.0,63.0,85.0,148.0,51,AK Jyden
+DM masters 2025,2025-02-22,male 50-54år  -109kg,Jan Struck,105.7,50.0,60.0,-65.0,70.0,77.0,83.0,60.0,83.0,143.0,50,VK 49
+DM masters 2025,2025-02-22,male 55-59år  -67kg,Jan Toft,66.6,55.0,60.0,64.0,65.0,71.0,-0.0,64.0,71.0,135.0,55,Bagsværd VK
+DM masters 2025,2025-02-22,male 55-59år  -73kg,Lars Dreymann,72.1,54.0,56.0,58.0,-72.0,72.0,75.0,58.0,75.0,133.0,56,AK Heros
+DM masters 2025,2025-02-22,male 55-59år  -81kg,Esben Madsen,77.8,60.0,64.0,66.0,80.0,84.0,87.0,66.0,87.0,153.0,56,AK Dan
+DM masters 2025,2025-02-22,male 55-59år  -89kg,Hans Sanderson,87.7,55.0,60.0,-62.0,80.0,85.0,-90.0,60.0,85.0,145.0,56,Bagsværd VK
+DM masters 2025,2025-02-22,male 55-59år  -96kg,Alex Nielsen,94.8,73.0,78.0,-82.0,90.0,-96.0,-100.0,78.0,90.0,168.0,54,Ålholm IF
+DM masters 2025,2025-02-22,male 55-59år  -102kg,Claus Kappel,96.4,70.0,75.0,77.0,87.0,-93.0,93.0,77.0,93.0,170.0,58,VK 49
+DM masters 2025,2025-02-22,male 55-59år  +109kg,Niels Juel Arge,126.9,66.0,76.0,-86.0,98.0,108.0,-118.0,76.0,108.0,184.0,58,AK Atlas
+DM masters 2025,2025-02-22,male 60-64år  -81kg,Henrik Baun,74.3,68.0,72.0,76.0,80.0,85.0,89.0,76.0,89.0,165.0,59,Alfa Omega
+DM masters 2025,2025-02-22,male 60-64år  -81kg,Peter Ursus,80.9,-60.0,62.0,-66.0,80.0,83.0,85.0,62.0,85.0,147.0,63,AK Heros
+DM masters 2025,2025-02-22,male 60-64år  -81kg,Klaus Lambæk,74.9,57.0,-59.0,59.0,70.0,-73.0,74.0,59.0,74.0,133.0,63,Gladsaxe Crossfit
+DM masters 2025,2025-02-22,male 60-64år  -102kg,Thomas Sandager,101.0,70.0,75.0,-0.0,90.0,95.0,102.0,75.0,102.0,177.0,62,HG Vægtløftning/Styrkeløft
+DM masters 2025,2025-02-22,male 65-69år  -73kg,Hans Henrik Jensen,72.0,35.0,-40.0,42.0,-44.0,46.0,52.0,42.0,52.0,94.0,64,AK Gotha
+DM masters 2025,2025-02-22,male 65-69år  -81kg,Hans Jørgensen,75.6,60.0,63.0,65.0,75.0,80.0,-85.0,65.0,80.0,145.0,64,Ålholm IF
+DM masters 2025,2025-02-22,male 65-69år  -81kg,Michael Vinther,79.1,55.0,58.0,61.0,65.0,70.0,-75.0,61.0,70.0,131.0,65,AK Viking
+DM masters 2025,2025-02-22,male 65-69år  -89kg,Søren Lind Jensen,88.2,40.0,45.0,48.0,70.0,75.0,-77.0,48.0,75.0,123.0,65,VK Herkules
+DM masters 2025,2025-02-22,male 65-69år  -109kg,Per Hansen,105.6,45.0,50.0,-53.0,55.0,60.0,63.0,50.0,63.0,113.0,67,VK 49
+DM masters 2025,2025-02-22,male 65-69år  +109kg,Tom O. Jensen,111.6,-74.0,75.0,-79.0,90.0,95.0,-101.0,75.0,95.0,170.0,65,VK 49
+DM masters 2025,2025-02-22,male 70-74år  -81kg,Keld Petersen,76.8,35.0,-40.0,-40.0,40.0,44.0,48.0,35.0,48.0,83.0,70,AK Teutonia
+DM masters 2025,2025-02-22,male 70-74år  -81kg,Michael Bræmer,79.7,32.0,34.0,-36.0,40.0,46.0,-50.0,34.0,46.0,80.0,70,Alfa Omega
+DM masters 2025,2025-02-22,male 70-74år  -89kg,Niels Yde,88.4,37.0,-40.0,41.0,38.0,40.0,45.0,41.0,45.0,86.0,73,Alfa Omega
+DM masters 2025,2025-02-22,male 70-74år  -96kg,Jan Borgholt,90.7,35.0,-38.0,38.0,50.0,-53.0,-53.0,38.0,50.0,88.0,72,Bagsværd VK
+DM masters 2025,2025-02-22,male 70-74år  -109kg,Jørgen Carstensen,104.4,30.0,33.0,35.0,44.0,-50.0,-50.0,35.0,44.0,79.0,73,Alfa Omega
+DM masters 2025,2025-02-22,male 75-79år  -73kg,Bo Dokkedal,68.3,30.0,35.0,37.0,30.0,-35.0,-35.0,37.0,30.0,67.0,75,VK 49
+DM masters 2025,2025-02-22,male 75-79år  -81kg,Erik Lennett,74.9,45.0,48.0,50.0,58.0,62.0,65.0,50.0,65.0,115.0,75,Ringsted IF
+DM masters 2025,2025-02-22,male 80-84år  -81kg,Erling Johansen,81.0,50.0,-53.0,55.0,60.0,65.0,-70.0,55.0,65.0,120.0,80,HG Vægtløftning/Styrkeløft
+DM masters 2025,2025-02-22,male 80-84år  -96kg,Rene Hansen,92.1,44.0,-45.0,46.0,-44.0,44.0,-45.0,46.0,44.0,90.0,80,AK Viking
+DM masters 2025,2025-02-22,female 35-39år  -59kg,Lenny Crisostomo Thusholt,59.0,50.0,53.0,-56.0,63.0,66.0,-68.0,53.0,66.0,119.0,36,VK Kono
+DM masters 2025,2025-02-22,female 35-39år  -59kg,Kamilla Müller,58.5,47.0,-50.0,-50.0,60.0,65.0,-68.0,47.0,65.0,112.0,35,Alfa Omega
+DM masters 2025,2025-02-22,female 35-39år  -64kg,Barba Jansdóttir Andreasen,62.6,57.0,61.0,65.0,77.0,81.0,-86.0,65.0,81.0,146.0,35,AK Atlas
+DM masters 2025,2025-02-22,female 35-39år  -64kg,Janany Jeyasingam,62.9,50.0,-54.0,54.0,70.0,73.0,75.0,54.0,75.0,129.0,38,AK Dan
+DM masters 2025,2025-02-22,female 35-39år  -64kg,Emine Dogan,62.4,20.0,22.0,24.0,25.0,28.0,30.0,24.0,30.0,54.0,37,Alfa Omega
+DM masters 2025,2025-02-22,female 35-39år  -71kg,Tanja Venborg,68.6,65.0,68.0,71.0,85.0,89.0,-93.0,71.0,89.0,160.0,38,Butchers lab
+DM masters 2025,2025-02-22,female 35-39år  -71kg,Christine Marie Brenfelt,67.8,50.0,-54.0,54.0,65.0,70.0,-74.0,54.0,70.0,124.0,35,IK 99
+DM masters 2025,2025-02-22,female 35-39år  -71kg,Lise Morgils,67.7,43.0,46.0,48.0,54.0,57.0,60.0,48.0,60.0,108.0,39,Gladsaxe Crossfit
+DM masters 2025,2025-02-22,female 35-39år  -71kg,Camilla Kruse Søgaard Hedevang,69.5,42.0,45.0,47.0,60.0,-63.0,63.0,47.0,63.0,110.0,34,VK Heden
+DM masters 2025,2025-02-22,female 35-39år  -76kg,Camilla Christensen,73.8,55.0,-58.0,59.0,82.0,86.0,-90.0,59.0,86.0,145.0,38,Århus Atlet Klub
+DM masters 2025,2025-02-22,female 35-39år  -76kg,Rebekka Holmbom,71.2,60.0,63.0,-65.0,76.0,-80.0,-80.0,63.0,76.0,139.0,34,AK Gotha
+DM masters 2025,2025-02-22,female 35-39år  -81kg,My Holm Vu,80.6,57.0,60.0,-62.0,72.0,76.0,78.0,60.0,78.0,138.0,36,VL365
+DM masters 2025,2025-02-22,female 35-39år  -81kg,Karina Riemenschneider,81.0,47.0,-50.0,50.0,68.0,-72.0,-73.0,50.0,68.0,118.0,37,Butchers lab
+DM masters 2025,2025-02-22,female 40-44år  -55kg,Tina Himmelstrup Jensen,54.6,53.0,-56.0,56.0,70.0,73.0,-76.0,56.0,73.0,129.0,41,Alfa Omega
+DM masters 2025,2025-02-22,female 40-44år  -55kg,Tabita Grønvold,54.4,29.0,32.0,35.0,40.0,43.0,46.0,35.0,46.0,81.0,43,AK Atlas
+DM masters 2025,2025-02-22,female 40-44år  -59kg,Eline Thorn,57.4,54.0,-57.0,57.0,67.0,-69.0,70.0,57.0,70.0,127.0,40,Alfa Omega
+DM masters 2025,2025-02-22,female 40-44år  -71kg,Nina Babore Skyhøj,67.2,57.0,60.0,63.0,74.0,76.0,78.0,63.0,78.0,141.0,40,Alfa Omega
+DM masters 2025,2025-02-22,female 40-44år  -71kg,Ida Maagaard,68.0,60.0,63.0,-65.0,70.0,73.0,-0.0,63.0,73.0,136.0,40,VK 49
+DM masters 2025,2025-02-22,female 40-44år  -71kg,Line Marie Daugaard Poulsen,66.8,34.0,37.0,41.0,45.0,48.0,-52.0,41.0,48.0,89.0,43,Århus Atlet Klub
+DM masters 2025,2025-02-22,female 40-44år  -81kg,Louisa Simonsen,80.4,72.0,75.0,-78.0,90.0,94.0,-97.0,75.0,94.0,169.0,43,AK Jyden
+DM masters 2025,2025-02-22,female 45-49år  -59kg,Kristina Hauge Smith Hansen,58.1,55.0,-57.0,-57.0,68.0,-70.0,-70.0,55.0,68.0,123.0,46,Alfa Omega
+DM masters 2025,2025-02-22,female 45-49år  -64kg,Sun Nicolaisen,61.3,49.0,-51.0,51.0,-68.0,68.0,-71.0,51.0,68.0,119.0,46,Butchers lab
+DM masters 2025,2025-02-22,female 45-49år  -64kg,Arijana Stajbel Klindt,62.3,42.0,44.0,46.0,55.0,58.0,-61.0,46.0,58.0,104.0,44,Århus Atlet Klub
+DM masters 2025,2025-02-22,female 45-49år  -71kg,Cristina Gonzalez,70.0,64.0,66.0,-68.0,-76.0,78.0,81.0,66.0,81.0,147.0,44,Ålholm IF
+DM masters 2025,2025-02-22,female 45-49år  -71kg,Mie Kruse Skaaning,67.5,42.0,45.0,48.0,53.0,-57.0,57.0,48.0,57.0,105.0,44,Alfa Omega
+DM masters 2025,2025-02-22,female 45-49år  -76kg,Birgitte Johansen,74.3,45.0,50.0,54.0,73.0,-77.0,79.0,54.0,79.0,133.0,45,Butchers lab
+DM masters 2025,2025-02-22,female 45-49år  -76kg,Jeanette Uhrig,75.2,53.0,56.0,-60.0,75.0,78.0,-81.0,56.0,78.0,134.0,45,Århus Crossfit Vægtløftning
+DM masters 2025,2025-02-22,female 45-49år  -81kg,Carina Steen,79.0,31.0,36.0,-38.0,45.0,-51.0,51.0,36.0,51.0,87.0,46,VK 49
+DM masters 2025,2025-02-22,female 45-49år  -87kg,Gitte Büchmann-Møller,86.6,-63.0,64.0,68.0,78.0,-82.0,84.0,68.0,84.0,152.0,44,AK Heros
+DM masters 2025,2025-02-22,female 45-49år  +87kg,Line Kristine Petersen,99.8,-46.0,-46.0,46.0,56.0,-62.0,-67.0,46.0,56.0,102.0,44,Alfa Omega
+DM masters 2025,2025-02-22,female 50-54år  -71kg,Sarah Møller,69.7,35.0,37.0,40.0,48.0,53.0,-56.0,40.0,53.0,93.0,49,Alfa Omega
+DM masters 2025,2025-02-22,female 50-54år  -71kg,Line Bornemann,67.6,35.0,38.0,-41.0,45.0,49.0,-53.0,38.0,49.0,87.0,50,Alfa Omega
+DM masters 2025,2025-02-22,female 50-54år  -87kg,May Mogensen,82.9,47.0,-49.0,-50.0,68.0,71.0,-73.0,47.0,71.0,118.0,53,Butchers lab
+DM masters 2025,2025-02-22,female 50-54år  +87kg,Vivian Olesen,91.1,35.0,38.0,-40.0,42.0,-46.0,-50.0,38.0,42.0,80.0,51,AK Gotha
+DM masters 2025,2025-02-22,female 55-59år  -59kg,Mette Brynjolf Jepsen,58.9,58.0,61.0,64.0,69.0,73.0,76.0,64.0,76.0,140.0,54,Gladsaxe Crossfit
+DM masters 2025,2025-02-22,female 55-59år  -64kg,Lis Glasdam Jensen,62.5,37.0,-40.0,40.0,50.0,52.0,-54.0,40.0,52.0,92.0,56,Alfa Omega
+DM masters 2025,2025-02-22,female 55-59år  -64kg,Sofia Denoux Newson,61.6,25.0,27.0,29.0,-30.0,30.0,32.0,29.0,32.0,61.0,54,AK Viking
+DM masters 2025,2025-02-22,female 55-59år  -71kg,Rikke Therese larsen,65.4,37.0,39.0,41.0,53.0,55.0,-58.0,41.0,55.0,96.0,55,AK Atlas
+DM masters 2025,2025-02-22,female 55-59år  -76kg,Henriette Davidsen,73.5,42.0,44.0,46.0,52.0,54.0,56.0,46.0,56.0,102.0,57,Gladsaxe Crossfit
+DM masters 2025,2025-02-22,female 60-64år  -64kg,Amanda Obel Rosendahl,63.1,38.0,40.0,41.0,50.0,52.0,-54.0,41.0,52.0,93.0,62,AK Viking
+DM masters 2025,2025-02-22,female 60-64år  -76kg,Alice Darville,76.0,27.0,30.0,-33.0,37.0,41.0,-44.0,30.0,41.0,71.0,60,Bagsværd VK
+DM masters 2025,2025-02-22,female 65-69år  -64kg,Maibritt Jacobsen,61.9,17.0,-19.0,19.0,20.0,23.0,-25.0,19.0,23.0,42.0,64,Alfa Omega
+DM masters 2025,2025-02-22,female 70-74år  -59kg,Marga Jørgensen,55.5,25.0,28.0,30.0,35.0,38.0,-40.0,30.0,38.0,68.0,69,Ringsted IF
+DM masters 2025,2025-02-22,female 70-74år  -64kg,Kirsten Krebs Hansen,60.8,19.0,-20.0,-20.0,20.0,-23.0,-23.0,19.0,20.0,39.0,72,Alfa Omega
+DM masters 2025,2025-02-22,female 70-74år  -71kg,Lene Dorit Larsen,67.2,23.0,25.0,26.0,30.0,32.0,34.0,26.0,34.0,60.0,70,Ringsted IF
+DM masters 2025,2025-02-22,female 75-79år  -59kg,Else Dokkedal,56.2,10.0,13.0,-16.0,16.0,20.0,-23.0,13.0,20.0,33.0,75,VK 49
+DM masters 2025,2025-02-22,female 75-79år  -64kg,Kirsten Skyhøj,63.1,-19.0,19.0,20.0,20.0,-23.0,-23.0,20.0,20.0,40.0,74,Alfa Omega
+DM masters 2025,2025-02-22,female 75-79år  -64kg,Anita Lorenz Lützhøft,62.7,16.0,17.0,18.0,-18.0,18.0,19.0,18.0,19.0,37.0,76,AK Viking

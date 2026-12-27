@@ -17,7 +17,8 @@ func (e *RulesChecker) PassesRules(lift *structs.Lift) bool {
 	if !lift.Total.GreaterThanOrEqual(structs.NewFixedFloat(0)) {
 		return false
 	}
-	return lift.Total.LessThan(e.MaxTotal) && lift.Bodyweight.GreaterThan(e.MinBodyweight)
+	// a bodyweight of 0 means the source doesn't publish one: the result still counts
+	return lift.Total.LessThan(e.MaxTotal) && (lift.Bodyweight.IsZero() || lift.Bodyweight.GreaterThan(e.MinBodyweight))
 }
 
 func LoadRules() *RulesChecker {

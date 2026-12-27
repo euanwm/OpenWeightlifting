@@ -1,0 +1,17 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Sumarmótið,2016-06-04,female 58 kg,Hrafnhildur Finnbogadóttir,57.45,43.0,47.0,-50.0,53.0,58.0,62.0,47.0,62.0,109.0,16,ARM,U17
+Sumarmótið,2016-06-04,female 63 kg,Katrín Vilhjálmsdóttir,61.25,56.0,62.0,65.0,81.0,86.0,90.0,65.0,90.0,155.0,30,KFA,S
+Sumarmótið,2016-06-04,female 63 kg,Katla Björk Ketilsdóttir,59.65,60.0,-63.0,-64.0,66.0,71.0,74.0,60.0,74.0,134.0,16,MAS,U17
+Sumarmótið,2016-06-04,female 69 kg,Brynja Maren Ingólfsdóttir,68.55,43.0,47.0,-50.0,55.0,60.0,65.0,47.0,65.0,112.0,17,ARM,U17
+Sumarmótið,2016-06-04,female 69 kg,Vigdís Hind Gísladóttir,67.6,40.0,-42.0,-43.0,45.0,47.0,-53.0,40.0,47.0,87.0,17,LFG,U17
+Sumarmótið,2016-06-04,female 75 kg,Sesselja Sigurðardóttir,73.8,55.0,-61.0,62.0,71.0,76.0,81.0,62.0,81.0,143.0,26,KFA,S
+Sumarmótið,2016-06-04,female 75 kg,Hafdís Ósk Pétursdóttir,71.05,57.0,61.0,-64.0,72.0,76.0,79.0,61.0,79.0,140.0,25,MAS,S
+Sumarmótið,2016-06-04,female 75 kg,Rakel Hlynsdóttir,74.65,-55.0,55.0,-60.0,70.0,75.0,80.0,55.0,80.0,135.0,23,HEN,U23
+Sumarmótið,2016-06-04,female 75+ kg,Hildur Björk Þórðardóttir,110.55,48.0,50.0,-53.0,58.0,-59.0,-60.0,50.0,58.0,108.0,31,LFR,S
+Sumarmótið,2016-06-04,male 62 kg,Jóel Páll Viðarsson,61.1,55.0,60.0,-65.0,60.0,65.0,-70.0,60.0,65.0,125.0,14,KFA,U15
+Sumarmótið,2016-06-04,male 77 kg,Árni Rúnar Baldursson,72.6,100.0,-105.0,-107.0,120.0,-125.0,-127.0,100.0,120.0,220.0,21,HEN,U23
+Sumarmótið,2016-06-04,male 85 kg,Birkir Örn Jónsson,83.45,95.0,-100.0,-101.0,125.0,131.0,137.0,95.0,137.0,232.0,21,KFA,U23
+Sumarmótið,2016-06-04,male 94 kg,Daníel Andri Jansson Fredriksen,91.15,90.0,-100.0,101.0,120.0,125.0,130.0,101.0,130.0,231.0,20,ARM,U20
+Sumarmótið,2016-06-04,male 94 kg,Þórður Daníel Ólafsson,91.75,101.0,-106.0,-107.0,121.0,-126.0,-127.0,101.0,121.0,222.0,37,ARM,M35
+Sumarmótið,2016-06-04,male 94 kg,Þórhallur Andri Guðnason,89.25,95.0,100.0,-105.0,115.0,120.0,-123.0,100.0,120.0,220.0,26,KFA,S
+Sumarmótið,2016-06-04,male 105 kg,Ingólfur Þór Ævarsson,103.7,120.0,-130.0,-131.0,150.0,-160.0,161.0,120.0,161.0,281.0,25,KFA,S

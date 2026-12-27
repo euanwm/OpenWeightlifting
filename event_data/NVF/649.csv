@@ -1,8 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Christiania AK Seriestevne,2024-04-28,female - Veteran Kvinner over 40,Mirjana Milosevic,71,31,-33,-33,36,39,41,31,41,72
-Christiania AK Seriestevne,2024-04-28,female - Veteran Kvinner over 55,Rita Alnes,87,-48,50,53,60,-66,66,53,66,119
-Christiania AK Seriestevne,2024-04-28,female - Veteran Kvinner over 40,Camilla Pedersen,64,46,48,50,60,-65,-66,50,60,110
-Christiania AK Seriestevne,2024-04-28,male - Senior Menn,Emil André Sætran,96,71,74,-76,89,93,-95,74,93,167
-Christiania AK Seriestevne,2024-04-28,female - Senior Kvinner,Evelina Galaibo,59,56,59,-62,73,76,-80,59,76,135
-Christiania AK Seriestevne,2024-04-28,male - Senior Menn,Julius Ellertsson,96,117,-121,-121,147,-152,152,117,152,269
-Christiania AK Seriestevne,2024-04-28,male - Veteran Menn over 35,Mauricio Kjeldner,73,-87,-92,-92,110,-115,-115,0.0,110,0.0
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Christiania AK Seriestevne,2024-04-28,female - Veteran Kvinner over 40 71kg,Mirjana Milosevic,0,31,-33,-33,36,39,41,31,41,72,0,Christiania AK,Veteran Kvinner over 40,Christiania AK
+Christiania AK Seriestevne,2024-04-28,female - Veteran Kvinner over 55 87kg,Rita Alnes,0,-48,50,53,60,-66,66,53,66,119,0,Christiania AK,Veteran Kvinner over 55,Christiania AK
+Christiania AK Seriestevne,2024-04-28,female - Veteran Kvinner over 40 64kg,Camilla Pedersen,0,46,48,50,60,-65,-66,50,60,110,0,Christiania AK,Veteran Kvinner over 40,Christiania AK
+Christiania AK Seriestevne,2024-04-28,male - Senior Menn 96kg,Emil André Sætran,0,71,74,-76,89,93,-95,74,93,167,0,Christiania AK,Senior Menn,Christiania AK
+Christiania AK Seriestevne,2024-04-28,female - Senior Kvinner 59kg,Evelina Galaibo,0,56,59,-62,73,76,-80,59,76,135,0,Christiania AK,Senior Kvinner,Christiania AK
+Christiania AK Seriestevne,2024-04-28,male - Senior Menn 96kg,Julius Ellertsson,0,117,-121,-121,147,-152,152,117,152,269,0,IL Kraftsport,Senior Menn,Christiania AK
+Christiania AK Seriestevne,2024-04-28,male - Veteran Menn over 35 73kg,Mauricio Kjeldner,0,-87,-92,-92,110,-115,-115,0.0,110,0.0,0,Christiania AK,Veteran Menn over 35,Christiania AK

@@ -1,4 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Oslo AK Seriestevne,2023-04-19,male - Veteran Menn over 50,Lars-Thomas Grønlien,96,80,82,-84,100,102,-104,82,102,184
-Oslo AK Seriestevne,2023-04-19,male - Senior Menn,Magnus Nymoen Lund,81,60,70,75,85,95,-102,75,95,170
-Oslo AK Seriestevne,2023-04-19,male - Veteran Menn over 35,Andreas Nordmo Skauen,96,77,80,-83,93,97,101,80,101,181
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Oslo AK Seriestevne,2023-04-19,male - Veteran Menn over 50 96kg,Lars-Thomas Grønlien,0,80,82,-84,100,102,-104,82,102,184,0,Oslo AK,Veteran Menn over 50,"Økern, Oslo"
+Oslo AK Seriestevne,2023-04-19,male - Veteran Menn over 35 96kg,Andreas Nordmo Skauen,0,77,80,-83,93,97,101,80,101,181,0,Oslo AK,Veteran Menn over 35,"Økern, Oslo"
+Oslo AK Seriestevne,2023-04-19,male - Senior Menn 81kg,Magnus Nymoen Lund,0,60,70,75,85,95,-102,75,95,170,0,Christiania AK,Senior Menn,"Økern, Oslo"
+Oslo AK Seriestevne,2023-04-19,female - Senior Kvinner 71kg,Asta Rønning Fjærli,0,-65,65,-70,82,-85,-90,65,82,147,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-04-19,female - Senior Kvinner 71kg,Frida Baade,0,60,63,66,78,82,-86,66,82,148,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-04-19,female - Senior Kvinner 71kg,Karoline Merli,0,62,-65,-66,72,76,-80,62,76,138,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-04-19,female - Senior Kvinner 81kg,Marthine Drange Nesland,0,60,-63,-63,85,88,-91,60,88,148,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-04-19,female - Senior Kvinner 64kg,Ragnhild Haug Lillegård,0,67,70,74,87,-91,-92,74,87,161,0,Oslo AK,Senior Kvinner,"Økern, Oslo"
+Oslo AK Seriestevne,2023-04-19,female - Veteran Kvinner over 40 71kg,Camilla Pedersen,0,50,52,-54,65,-68,-68,52,65,117,0,Christiania AK,Veteran Kvinner over 40,"Økern, Oslo"

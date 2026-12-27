@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Nidelv IL Seriestevne,2024-09-30,male - Veteran Menn over 50,Jonny Block,89,60,0,0,75,0,0,60,75,135
-Nidelv IL Seriestevne,2024-09-30,female - Senior Kvinner,Lovisa Hansen Dadadottir,87,28,30,0,45,47,50,30,50,80
-Nidelv IL Seriestevne,2024-09-30,female - Senior Kvinner,Natasha-Anne Robson Moe,81,30,32,34,40,44,47,34,47,81
-Nidelv IL Seriestevne,2024-09-30,male - Veteran Menn over 60,Trond Kvilhaug,89,40,45,0,50,55,0,45,55,100
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Nidelv IL Seriestevne,2024-09-30,male - Veteran Menn over 50 89kg,Jonny Block,0,60,0,0,75,0,0,60,75,135,0,Nidelv IL,Veteran Menn over 50,Tempebanen
+Nidelv IL Seriestevne,2024-09-30,female - Senior Kvinner 87kg,Lovisa Hansen Dadadottir,0,28,30,0,45,47,50,30,50,80,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Seriestevne,2024-09-30,female - Senior Kvinner 81kg,Natasha-Anne Robson Moe,0,30,32,34,40,44,47,34,47,81,0,Nidelv IL,Senior Kvinner,Tempebanen
+Nidelv IL Seriestevne,2024-09-30,male - Veteran Menn over 60 89kg,Trond Kvilhaug,0,40,45,0,50,55,0,45,55,100,0,Nidelv IL,Veteran Menn over 60,Tempebanen

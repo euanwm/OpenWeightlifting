@@ -1,0 +1,27 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Nordiske mesterskaber 2024,2024-10-18,male -73kg,Pól Hendrikur Andreasen,71.8,85.0,93.0,96.0,111.0,116.0,-121.0,96.0,116.0,212.0,29,AK Atlas
+Nordiske mesterskaber 2024,2024-10-18,male -73kg,Niels Áki Mørk,61.0,92.0,-97.0,-98.0,110.0,-116.0,-121.0,92.0,110.0,202.0,22,AK Atlas
+Nordiske mesterskaber 2024,2024-10-18,male 73 - 81kg,Marcus Traber,80.3,110.0,-115.0,-115.0,140.0,150.0,-155.0,110.0,150.0,260.0,23,VK Esbern Snare
+Nordiske mesterskaber 2024,2024-10-18,male 81 - 89kg,Louis Strøier,88.6,115.0,-120.0,-120.0,146.0,149.0,155.0,115.0,155.0,270.0,30,Bagsværd VK
+Nordiske mesterskaber 2024,2024-10-18,male 81 - 89kg,Thomas Strøier,87.0,125.0,-130.0,-130.0,-145.0,-145.0,145.0,125.0,145.0,270.0,28,IK 99
+Nordiske mesterskaber 2024,2024-10-18,male 81 - 89kg,Marcus Bang,88.5,119.0,-123.0,-123.0,149.0,-154.0,-158.0,119.0,149.0,268.0,23,Sportshøjskolen
+Nordiske mesterskaber 2024,2024-10-18,male 81 - 89kg,Sofus Bech,87.8,108.0,113.0,-118.0,-138.0,140.0,-143.0,113.0,140.0,253.0,29,AK Atlas
+Nordiske mesterskaber 2024,2024-10-18,male 89 - 96kg,Omed Alam,91.4,143.0,150.0,-155.0,183.0,-190.0,-190.0,150.0,183.0,333.0,25,IK 99
+Nordiske mesterskaber 2024,2024-10-18,male 89 - 96kg,Sebastian Agersø,92.4,123.0,127.0,131.0,145.0,150.0,-155.0,131.0,150.0,281.0,27,Bagsværd VK
+Nordiske mesterskaber 2024,2024-10-18,male 89 - 96kg,Andreas Panayotis,95.2,116.0,-120.0,120.0,149.0,-153.0,-155.0,120.0,149.0,269.0,24,Århus Atlet Klub
+Nordiske mesterskaber 2024,2024-10-18,male 96 - 102kg,Jacob Alexander Panayotis Diakovasilis,102.0,145.0,-149.0,150.0,185.0,189.0,-192.0,150.0,189.0,339.0,27,Århus Atlet Klub
+Nordiske mesterskaber 2024,2024-10-18,male 96 - 102kg,Simon Kastbjerg Darville,101.2,135.0,140.0,144.0,163.0,-0.0,-0.0,144.0,163.0,307.0,31,Bagsværd VK
+Nordiske mesterskaber 2024,2024-10-18,male +102kg,Mathias Feraran Agersø,109.0,120.0,-125.0,125.0,-150.0,-150.0,-161.0,125.0,0.0,0.0,29,Bagsværd VK
+Nordiske mesterskaber 2024,2024-10-18,female -55kg,Diana Brogaard,54.1,-67.0,67.0,70.0,85.0,-88.0,-91.0,70.0,85.0,155.0,29,Århus Atlet Klub
+Nordiske mesterskaber 2024,2024-10-18,female 55 - 59kg,Amalie Løvind,59.0,-79.0,-79.0,-79.0,0.0,-0.0,-0.0,0.0,0.0,0.0,30,Ålholm IF
+Nordiske mesterskaber 2024,2024-10-18,female 59 - 64kg,Helena Isabell Zoffmann Rønnebæk,62.9,-78.0,-78.0,78.0,100.0,104.0,-108.0,78.0,104.0,182.0,28,IK 99
+Nordiske mesterskaber 2024,2024-10-18,female 64 - 71kg,Line Ravn Gude,69.7,90.0,95.0,100.0,117.0,123.0,127.0,100.0,127.0,227.0,26,Århus Atlet Klub
+Nordiske mesterskaber 2024,2024-10-18,female 64 - 71kg,Emilia Wodzka,66.2,80.0,84.0,87.0,97.0,-101.0,102.0,87.0,102.0,189.0,30,Bagsværd VK
+Nordiske mesterskaber 2024,2024-10-18,female 64 - 71kg,Josephine Rehl,68.3,80.0,-85.0,-85.0,102.0,107.0,-111.0,80.0,107.0,187.0,23,AK Atlas
+Nordiske mesterskaber 2024,2024-10-18,female 64 - 71kg,Jenny Persson,70.3,70.0,-75.0,75.0,90.0,-95.0,-95.0,75.0,90.0,165.0,33,AK Atlas
+Nordiske mesterskaber 2024,2024-10-18,female 71 - 81kg,Laura Vest Tolstrup,74.7,87.0,91.0,-94.0,-117.0,-117.0,119.0,91.0,119.0,210.0,27,Århus Atlet Klub
+Nordiske mesterskaber 2024,2024-10-18,female 71 - 81kg,Caroline Gernsøe,79.9,83.0,-85.0,-86.0,105.0,-111.0,-112.0,83.0,105.0,188.0,25,Bagsværd VK
+Nordiske mesterskaber 2024,2024-10-18,female 71 - 81kg,Maibrit Reynheim Petersen,72.0,79.0,82.0,-85.0,95.0,100.0,-105.0,82.0,100.0,182.0,27,AK Atlas
+Nordiske mesterskaber 2024,2024-10-18,female 71 - 81kg,Mette Fasmila Pedersen,71.3,77.0,80.0,-82.0,92.0,-95.0,95.0,80.0,95.0,175.0,31,IK 99
+Nordiske mesterskaber 2024,2024-10-18,female 71 - 81kg,Julia Jacobsen,79.6,64.0,-67.0,71.0,78.0,83.0,88.0,71.0,88.0,159.0,20,AK Atlas
+Nordiske mesterskaber 2024,2024-10-18,female +81kg,Anne Sofie Vejsgaard Jensen,86.5,100.0,104.0,-110.0,115.0,119.0,-0.0,104.0,119.0,223.0,26,Hobro SVF

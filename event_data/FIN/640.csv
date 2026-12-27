@@ -1,0 +1,6 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,level
+Masters-MM,2016-10-02,female 58,Harju Heidi,57.45,77.0,0,0,88.0,0,0,77.0,88.0,165.0,35,KaVo,kv
+Masters-MM,2016-10-02,female 63,Savolainen Sanna,62.2,72.0,0,0,88.0,0,0,72.0,88.0,160.0,36,OP,kv
+Masters-MM,2016-10-02,female 63,Holappa Tuula,62.3,48.0,0,0,63.0,0,0,48.0,63.0,111.0,38,TP,kv
+Masters-MM,2016-10-02,female 75,Samuelsson Susanna,74.4,68.0,0,0,85.0,0,0,68.0,85.0,153.0,43,RiKi,kv
+Masters-MM,2016-10-02,female 75+,Paukkala Karoliina,88.1,63.0,0,0,81.0,0,0,63.0,81.0,144.0,42,Herakles,kv

@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Spydeberg Atletene Nasjonalt stevne,2023-10-29,male - Senior Menn,Christian Lysenstøen,81,-75,-75,75,100,-108,0,75,100,175
-Spydeberg Atletene Nasjonalt stevne,2023-10-29,male - Senior Menn,Jonas Grønstad,81,95,100,0,0,0,0,100,0.0,0.0
-Spydeberg Atletene Nasjonalt stevne,2023-10-29,male - Senior Menn,Nikolai Gobel,89,93,97,101,120,125,128,101,128,229
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Spydeberg Atletene Nasjonalt stevne,2023-10-29,male - Senior Menn 89kg,Nikolai Gobel,0,93,97,101,120,125,128,101,128,229,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Nasjonalt stevne,2023-10-29,male - Senior Menn 81kg,Christian Lysenstøen,0,-75,-75,75,100,-108,0,75,100,175,0,Spydeberg Atletene,Senior Menn,Spydeberghallen
+Spydeberg Atletene Nasjonalt stevne,2023-10-29,male - Senior Menn 81kg,Jonas Grønstad,0,95,100,0,0,0,0,100,0.0,0.0,0,Spydeberg Atletene,Senior Menn,Spydeberghallen

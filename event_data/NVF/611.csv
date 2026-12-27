@@ -1,10 +1,10 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Trondheim AK Klubbmesterskap,2024-03-21,male - Senior Menn,Elias Langseth,96,68,72,-76,80,85,-90,72,85,157
-Trondheim AK Klubbmesterskap,2024-03-21,male - Ungdom Menn,Hauk Gulbrandsen,61,28,31,35,38,43,47,35,47,82
-Trondheim AK Klubbmesterskap,2024-03-21,male - Veteran Menn over 65,Ketil Wiik Johnsen,89,56,58,60,72,76,77,60,77,137
-Trondheim AK Klubbmesterskap,2024-03-21,male - Senior Menn,Lukas Baldauf,96,97,-100,100,113,117,120,100,120,220
-Trondheim AK Klubbmesterskap,2024-03-21,male - Veteran Menn over 40,Magnus Mikalsen,109,67,71,76,85,90,95,76,95,171
-Trondheim AK Klubbmesterskap,2024-03-21,male - Ungdom Menn,Marlon Gulbrandsen,49,20,22,-25,25,28,-30,22,28,50
-Trondheim AK Klubbmesterskap,2024-03-21,female - Veteran Kvinner over 40,Renate Overholdt,81,33,35,37,45,48,51,37,51,88
-Trondheim AK Klubbmesterskap,2024-03-21,male - Ungdom Menn,Viktor Steiro,55,23,25,27,30,32,35,27,35,62
-Trondheim AK Klubbmesterskap,2024-03-21,female - Ungdom Kvinner,Vilma Kornelie Hetle,55,42,44,46,53,55,57,46,57,103
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Trondheim AK Klubbmesterskap,2024-03-21,male - Senior Menn 96kg,Elias Langseth,0,68,72,-76,80,85,-90,72,85,157,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Klubbmesterskap,2024-03-21,male - Ungdom Menn 61kg,Hauk Gulbrandsen,0,28,31,35,38,43,47,35,47,82,0,Trondheim AK,Ungdom Menn,Lademoen skole
+Trondheim AK Klubbmesterskap,2024-03-21,male - Veteran Menn over 65 89kg,Ketil Wiik Johnsen,0,56,58,60,72,76,77,60,77,137,0,Trondheim AK,Veteran Menn over 65,Lademoen skole
+Trondheim AK Klubbmesterskap,2024-03-21,male - Senior Menn 96kg,Lukas Baldauf,0,97,-100,100,113,117,120,100,120,220,0,Trondheim AK,Senior Menn,Lademoen skole
+Trondheim AK Klubbmesterskap,2024-03-21,male - Veteran Menn over 40 109kg,Magnus Mikalsen,0,67,71,76,85,90,95,76,95,171,0,Trondheim AK,Veteran Menn over 40,Lademoen skole
+Trondheim AK Klubbmesterskap,2024-03-21,female - Veteran Kvinner over 40 81kg,Renate Overholdt,0,33,35,37,45,48,51,37,51,88,0,Trondheim AK,Veteran Kvinner over 40,Lademoen skole
+Trondheim AK Klubbmesterskap,2024-03-21,female - Ungdom Kvinner 55kg,Vilma Kornelie Hetle,0,42,44,46,53,55,57,46,57,103,0,Trondheim AK,Ungdom Kvinner,Lademoen skole
+Trondheim AK Klubbmesterskap,2024-03-21,male - Ungdom Menn 49kg,Marlon Gulbrandsen,0,20,22,-25,25,28,-30,22,28,50,0,Trondheim AK,Ungdom Menn,Lademoen skole
+Trondheim AK Klubbmesterskap,2024-03-21,male - Ungdom Menn 55kg,Viktor Steiro,0,23,25,27,30,32,35,27,35,62,0,Trondheim AK,Ungdom Menn,Lademoen skole

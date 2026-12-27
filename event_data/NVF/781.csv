@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Grenland AK Seriestevne,2024-09-28,male - Senior Menn,Danny Duy Vo,81,90,95,98,110,115,-120,98,115,213
-Grenland AK Seriestevne,2024-09-28,male - Senior Menn,Dennis Åkre Danielsen,109,100,0,0,140,0,0,100,140,240
-Grenland AK Seriestevne,2024-09-28,female - Senior Kvinner,Fride Olsen Mork,76,-60,60,-64,75,80,0,60,80,140
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Grenland AK Seriestevne,2024-09-28,male - Senior Menn 109kg,Dennis Åkre Danielsen,0,100,0,0,140,0,0,100,140,240,0,Grenland AK,Senior Menn,Porsgrunn
+Grenland AK Seriestevne,2024-09-28,female - Senior Kvinner 76kg,Fride Olsen Mork,0,-60,60,-64,75,80,0,60,80,140,0,Grenland AK,Senior Kvinner,Porsgrunn
+Grenland AK Seriestevne,2024-09-28,male - Senior Menn 81kg,Danny Duy Vo,0,90,95,98,110,115,-120,98,115,213,0,Grenland AK,Senior Menn,Porsgrunn

@@ -1,5 +1,8 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Haugesund VK Seriestevne,2025-12-27,male - Veteran Menn over 50,Frode Vihovde,88,50,55,-61,70,75,80,55,80,135
-Haugesund VK Seriestevne,2025-12-27,male - Senior Menn,Heine Martin Hauge Junge,88,75,80,-87,95,100,103,80,103,183
-Haugesund VK Seriestevne,2025-12-27,male - Senior Menn,Mats Brakedal,110,115,120,-130,150,-155,155,120,155,275
-Haugesund VK Seriestevne,2025-12-27,male - Senior Menn,Alexander Eide,110,123,128,-130,145,-150,-153,128,145,273
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Haugesund VK Seriestevne,2025-12-27,male - Veteran Menn over 50 88kg,Frode Vihovde,0,50,55,-61,70,75,80,55,80,135,0,Haugesund VK,Veteran Menn over 50,Haugesund
+Haugesund VK Seriestevne,2025-12-27,male - Senior Menn 88kg,Heine Martin Hauge Junge,0,75,80,-87,95,100,103,80,103,183,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK Seriestevne,2025-12-27,male - Senior Menn 110kg,Mats Brakedal,0,115,120,-130,150,-155,155,120,155,275,0,Bryggen AK,Senior Menn,Haugesund
+Haugesund VK Seriestevne,2025-12-27,male - Senior Menn 110kg,Alexander Eide,0,123,128,-130,145,-150,-153,128,145,273,0,Haugesund VK,Senior Menn,Haugesund
+Haugesund VK Seriestevne,2025-12-27,female - Senior Kvinner 69kg,Andrine Hveding,0,-53,-53,-53,65,68,72,0.0,72,0.0,0,Tysvær VK,Senior Kvinner,Haugesund
+Haugesund VK Seriestevne,2025-12-27,female - Senior Kvinner 77kg,Siren Tjensvoll Kverme,0,63,67,70,85,-88,-88,70,85,155,0,Stavanger AK,Senior Kvinner,Haugesund
+Haugesund VK Seriestevne,2025-12-27,female - Senior Kvinner 77kg,Hilde Meinert Odland,0,50,53,56,70,73,-76,56,73,129,0,Bryggen AK,Senior Kvinner,Haugesund

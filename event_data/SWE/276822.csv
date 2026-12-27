@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2023 Lidköping,2023-09-02,male -55kg,Adam HJERPE,54.85,-24.0,26.0,29.0,28.0,32.0,-35.0,29.0,32.0,61.0,13,TLK Lidköping
+Serie 3 2023 Lidköping,2023-09-02,male -67kg,Eric JOHANSSON,64.95,24.0,27.0,30.0,28.0,32.0,36.0,30.0,36.0,66.0,14,TLK Lidköping
+Serie 3 2023 Lidköping,2023-09-02,male -73kg,Julius WIKLUND,68.45,54.0,58.0,62.0,71.0,76.0,-80.0,62.0,76.0,138.0,16,Falköpings AIK
+Serie 3 2023 Lidköping,2023-09-02,male -73kg,Mattis THORSBERG,69.65,40.0,45.0,-50.0,50.0,55.0,60.0,45.0,60.0,105.0,14,TLK Lidköping
+Serie 3 2023 Lidköping,2023-09-02,male -81kg,Andy CHRIS BASUKO,80.85,-102.0,102.0,-107.0,125.0,130.0,136.0,102.0,136.0,238.0,17,Falköpings AIK
+Serie 3 2023 Lidköping,2023-09-02,male -81kg,Martin TRAN,79.75,100.0,-105.0,105.0,-130.0,-130.0,-130.0,105.0,0.0,0.0,24,Borås AK
+Serie 3 2023 Lidköping,2023-09-02,male -89kg,Simon WERJEFELT THROPP,81.05,90.0,95.0,100.0,120.0,125.0,130.0,100.0,130.0,230.0,35,Skara AK
+Serie 3 2023 Lidköping,2023-09-02,male -89kg,Robert LEPISTÖ,87.15,68.0,70.0,72.0,102.0,106.0,-109.0,72.0,106.0,178.0,33,Härryda KK
+Serie 3 2023 Lidköping,2023-09-02,male -89kg,Samuel JOHANSSON,85.95,48.0,53.0,58.0,66.0,72.0,78.0,58.0,78.0,136.0,42,TLK Lidköping
+Serie 3 2023 Lidköping,2023-09-02,male -102kg,Anders HÄGERSTRÖM,97.55,-85.0,85.0,90.0,100.0,110.0,-115.0,90.0,110.0,200.0,40,Borås AK
+Serie 3 2023 Lidköping,2023-09-02,male -102kg,Pelle ANDERSSON,98.35,85.0,90.0,-95.0,105.0,-105.0,-117.0,90.0,105.0,195.0,23,Skara AK
+Serie 3 2023 Lidköping,2023-09-02,male -109kg,Tomas PETTERSSON,108.45,55.0,60.0,-63.0,70.0,-75.0,75.0,60.0,75.0,135.0,64,Borås AK
+Serie 3 2023 Lidköping,2023-09-02,male +109kg,Jimmy AHLNER,116.05,87.0,92.0,97.0,110.0,115.0,120.0,97.0,120.0,217.0,27,Skara AK
+Serie 3 2023 Lidköping,2023-09-02,male +109kg,Kjell LINDHOLM,109.35,55.0,60.0,65.0,70.0,76.0,85.0,65.0,85.0,150.0,61,Skara AK
+Serie 3 2023 Lidköping,2023-09-02,female -64kg,Klara WESTBERG,63.45,-57.0,57.0,60.0,67.0,70.0,-73.0,60.0,70.0,130.0,22,Skara AK
+Serie 3 2023 Lidköping,2023-09-02,female -71kg,Anette NORDGREN,68.25,28.0,31.0,34.0,38.0,41.0,44.0,34.0,44.0,78.0,60,Härryda KK
+Serie 3 2023 Lidköping,2023-09-02,female -76kg,Jackie LEPISTÖ,72.85,30.0,33.0,36.0,45.0,-48.0,50.0,36.0,50.0,86.0,31,Härryda KK
+Serie 3 2023 Lidköping,2023-09-02,female -87kg,Fanny KÖHLER,81.05,76.0,80.0,-84.0,89.0,94.0,96.0,80.0,96.0,176.0,17,Falköpings AIK

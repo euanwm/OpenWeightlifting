@@ -1,5 +1,5 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-2025/26 - R - Z4 - 2 - L2F,2026-02-08,female F 77,Madlaina Hirsbrunner,69.45,53,57,60,70,75,78,60,78,138
-2025/26 - R - Z4 - 2 - L2F,2026-02-08,female F 77,Michaela Wicki,71.55,57,61,64,68,71,74,64,74,138
-2025/26 - R - Z4 - 2 - L2F,2026-02-08,female F 63,Nadine Müller,61.35,42,46,50,58,62,67,50,67,117
-2025/26 - R - Z4 - 2 - L2F,2026-02-08,female F 77,Sina Schuler,70.95,45,48,50,65,68,72,50,72,122
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,place
+2025/26 - R - Z4 - 2 - L2F,2026-02-08,female F 77,Madlaina Hirsbrunner,69.45,53,57,60,70,75,78,60,78,138,33,AS RORSCHACH,1
+2025/26 - R - Z4 - 2 - L2F,2026-02-08,female F 77,Michaela Wicki,71.55,57,61,64,68,71,74,64,74,138,34,GEWICHT LUZERN,2
+2025/26 - R - Z4 - 2 - L2F,2026-02-08,female F 63,Nadine Müller,61.35,42,46,50,58,62,67,50,67,117,33,GEWICHT LUZERN,3
+2025/26 - R - Z4 - 2 - L2F,2026-02-08,female F 77,Sina Schuler,70.95,45,48,50,65,68,72,50,72,122,28,GK SCHWYZ,4

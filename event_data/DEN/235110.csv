@@ -1,0 +1,16 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+KM VETERAN,1995-03-04,male,Christian Bærensen,105.0,100.0,0.0,0.0,130.0,0.0,0.0,100.0,130.0,230.0,46,AK Viking
+KM VETERAN,1995-03-04,male,Svend Hansen,81.0,85.0,0.0,0.0,107.5,0.0,0.0,85.0,107.5,192.5,51,AK Gotha
+KM VETERAN,1995-03-04,male,Keld Petersen,84.0,85.0,0.0,0.0,110.0,0.0,0.0,85.0,110.0,195.0,40,AK Gotha
+KM VETERAN,1995-03-04,male,Carsten Poder,57.0,70.0,0.0,0.0,77.5,0.0,0.0,70.0,77.5,147.5,42,AK Viking
+KM VETERAN,1995-03-04,male,Erling Langtved,120.0,90.0,0.0,0.0,110.0,0.0,0.0,90.0,110.0,200.0,40,AK Viking
+KM VETERAN,1995-03-04,male,Benny Jensen,75.0,72.5,0.0,0.0,90.0,0.0,0.0,72.5,90.0,162.5,37,AK Viking
+KM VETERAN,1995-03-04,male,Kaj Helmer Madsen,80.0,75.0,0.0,0.0,90.0,0.0,0.0,75.0,90.0,165.0,51,IK 99
+KM VETERAN,1995-03-04,male,Per Lindstrøm,72.0,65.0,0.0,0.0,87.5,0.0,0.0,65.0,87.5,152.5,54,IK 99
+KM VETERAN,1995-03-04,male,Bjarne Pedersen,77.0,70.0,0.0,0.0,87.5,0.0,0.0,70.0,87.5,157.5,42,IK 99
+KM VETERAN,1995-03-04,male,Henrik Jensen,106.0,80.0,0.0,0.0,100.0,0.0,0.0,80.0,100.0,180.0,34,AK Gotha
+KM VETERAN,1995-03-04,male,Rene Hansen,90.0,77.5,0.0,0.0,90.0,0.0,0.0,77.5,90.0,167.5,50,AK Viking
+KM VETERAN,1995-03-04,male,Erik B. Pedersen,90.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,69,AK Viking
+KM VETERAN,1995-03-04,male,Flemming Sarup,80.0,60.0,0.0,0.0,67.5,0.0,0.0,60.0,67.5,127.5,60,AK Dan
+KM VETERAN,1995-03-04,male,Mogens Oettinger,93.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,50,AK Dan
+KM VETERAN,1995-03-04,female,Eva T. Hansen,80.0,45.0,0.0,0.0,57.5,0.0,0.0,45.0,57.5,102.5,47,AK Gotha

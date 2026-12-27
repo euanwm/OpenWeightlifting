@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 4 2024 Kalmar,2024-10-05,male -67kg,Fredrik LJUNGDAHL,62.85,62.0,-65.0,-65.0,75.0,0.0,0.0,62.0,75.0,137.0,32,Värnamo AK
+Serie 4 2024 Kalmar,2024-10-05,male -73kg,Magnus SCHÖN,72.25,85.0,88.0,90.0,98.0,101.0,106.0,90.0,106.0,196.0,44,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -73kg,Sumedh VARTAK,71.75,55.0,58.0,-60.0,65.0,69.0,-71.0,58.0,69.0,127.0,34,Värnamo AK
+Serie 4 2024 Kalmar,2024-10-05,male -81kg,Martin BERGSTRÖM,80.2,-100.0,100.0,-107.0,121.0,126.0,-131.0,100.0,126.0,226.0,32,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -81kg,Oskar ERKKI,76.6,81.0,87.0,-92.0,-95.0,95.0,103.0,87.0,103.0,190.0,16,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -89kg,Daniel PERSSON,83.75,70.0,80.0,0.0,80.0,0.0,0.0,80.0,80.0,160.0,35,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -89kg,Clas BJÖRKLUND,86.8,57.0,60.0,-63.0,90.0,93.0,96.0,60.0,96.0,156.0,29,Värnamo AK
+Serie 4 2024 Kalmar,2024-10-05,male -96kg,Jesper EMILSSON,92.2,97.0,-102.0,-102.0,140.0,-146.0,-146.0,97.0,140.0,237.0,34,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -96kg,Jerker KARLSSON,95.65,90.0,-95.0,-95.0,120.0,-125.0,-125.0,90.0,120.0,210.0,45,Värnamo AK
+Serie 4 2024 Kalmar,2024-10-05,male -96kg,Thony RAGNARSSON,91.0,72.0,75.0,-77.0,90.0,95.0,-100.0,75.0,95.0,170.0,55,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -96kg,Svante RAGNARSSON,92.5,63.0,66.0,-68.0,-75.0,75.0,0.0,66.0,75.0,141.0,76,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -96kg,Thomas SANDBERG,94.55,45.0,51.0,56.0,75.0,80.0,-85.0,56.0,80.0,136.0,65,Värnamo AK
+Serie 4 2024 Kalmar,2024-10-05,male -96kg,Tommie LUNDSTEDT,93.3,32.0,35.0,-37.0,40.0,45.0,-52.0,35.0,45.0,80.0,76,Värnamo AK
+Serie 4 2024 Kalmar,2024-10-05,male -102kg,Andreas FRANSSON,100.85,110.0,115.0,120.0,145.0,150.0,160.0,120.0,160.0,280.0,34,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -102kg,Filip RUDBRATT,100.7,105.0,110.0,114.0,133.0,137.0,-141.0,114.0,137.0,251.0,30,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -102kg,Johan TAPPER,96.25,-95.0,95.0,100.0,112.0,117.0,-120.0,100.0,117.0,217.0,32,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male -109kg,Karl ROSENQUIST,103.1,105.0,108.0,-112.0,130.0,135.0,138.0,108.0,138.0,246.0,29,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,male +109kg,Emil ANDERSSON,128.35,110.0,115.0,-120.0,130.0,135.0,140.0,115.0,140.0,255.0,26,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -55kg,Emma VO,51.5,43.0,46.0,-49.0,62.0,65.0,68.0,46.0,68.0,114.0,17,Värnamo AK
+Serie 4 2024 Kalmar,2024-10-05,female -59kg,Tuwa FRENNESSON,56.1,43.0,45.0,47.0,48.0,-51.0,-51.0,47.0,48.0,95.0,17,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -59kg,Clara SIGVARDSSON,57.55,-30.0,32.0,35.0,40.0,44.0,-47.0,35.0,44.0,79.0,14,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -64kg,Katarina VUORENSYRJÄ EMILSSON,61.8,71.0,74.0,-76.0,85.0,90.0,95.0,74.0,95.0,169.0,30,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -64kg,Emilia MUHR,63.25,58.0,62.0,65.0,72.0,76.0,79.0,65.0,79.0,144.0,27,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -71kg,Emilia SVÄRD,70.15,60.0,-65.0,65.0,70.0,75.0,-80.0,65.0,75.0,140.0,31,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -71kg,Stina KARLSSON,67.45,40.0,43.0,46.0,50.0,53.0,-56.0,46.0,53.0,99.0,17,Värnamo AK
+Serie 4 2024 Kalmar,2024-10-05,female -81kg,Saga BREDMAR,79.5,-53.0,53.0,56.0,65.0,69.0,72.0,56.0,72.0,128.0,17,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -81kg,Astrid KARLSSON,78.3,38.0,42.0,-45.0,48.0,-50.0,50.0,42.0,50.0,92.0,16,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -81kg,Enya FREDIN,76.2,30.0,32.0,38.0,38.0,-41.0,41.0,38.0,41.0,79.0,15,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female -87kg,Moa PETERSÉN,83.4,70.0,-75.0,75.0,-90.0,90.0,92.0,75.0,92.0,167.0,25,Kalmar AK
+Serie 4 2024 Kalmar,2024-10-05,female +87kg,Elisa BENNEKOV,109.95,52.0,55.0,-58.0,63.0,66.0,-68.0,55.0,66.0,121.0,24,Värnamo AK

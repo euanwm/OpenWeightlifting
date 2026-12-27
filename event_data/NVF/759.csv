@@ -1,4 +1,4 @@
-event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total
-Larvik AK Seriestevne,2024-09-05,female - Senior Kvinner,Eliza Andersen,64,43,45,47,51,54,56,47,56,103
-Larvik AK Seriestevne,2024-09-05,male - Ungdom Menn,Jacob T. Sverdrup,61,-39,39,42,43,46,50,42,50,92
-Larvik AK Seriestevne,2024-09-05,male - Ungdom Menn,Mikkel Lynum Refsdal,61,-33,33,35,39,42,46,35,46,81
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group,venue
+Larvik AK Seriestevne,2024-09-05,female - Senior Kvinner 64kg,Eliza Andersen,0,43,45,47,51,54,56,47,56,103,0,Larvik AK,Senior Kvinner,Stavernhallen
+Larvik AK Seriestevne,2024-09-05,male - Ungdom Menn 61kg,Jacob T. Sverdrup,0,-39,39,42,43,46,50,42,50,92,0,Larvik AK,Ungdom Menn,Stavernhallen
+Larvik AK Seriestevne,2024-09-05,male - Ungdom Menn 61kg,Mikkel Lynum Refsdal,0,-33,33,35,39,42,46,35,46,81,0,Larvik AK,Ungdom Menn,Stavernhallen

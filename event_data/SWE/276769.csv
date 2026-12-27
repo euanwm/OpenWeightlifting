@@ -1,0 +1,19 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 2 2023 Klippan,2023-03-25,male -55kg,Sixten SVÄRDH MOLIN,45.1,26.0,29.0,31.0,32.0,-34.0,36.0,31.0,36.0,67.0,13,Klippans KK
+Serie 2 2023 Klippan,2023-03-25,male -55kg,Alexandr PLOTNIKOV,47.3,26.0,29.0,31.0,30.0,-32.0,34.0,31.0,34.0,65.0,13,Klippans KK
+Serie 2 2023 Klippan,2023-03-25,male -67kg,Andy TOHA,62.6,102.0,-106.0,106.0,125.0,-129.0,-129.0,106.0,125.0,231.0,22,KK ELEIKO
+Serie 2 2023 Klippan,2023-03-25,male -67kg,Otis NILSSON,61.1,30.0,34.0,37.0,40.0,43.0,-46.0,37.0,43.0,80.0,11,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -73kg,Simon LANG,71.5,70.0,80.0,85.0,90.0,102.0,-109.0,85.0,102.0,187.0,16,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -73kg,Malte SANDBERG,69.7,70.0,73.0,75.0,88.0,-92.0,95.0,75.0,95.0,170.0,16,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -73kg,Tor PERSSON,71.8,42.0,46.0,-50.0,50.0,54.0,54.0,46.0,54.0,100.0,13,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -81kg,Johan BARKENTIN,80.7,85.0,90.0,95.0,110.0,116.0,-122.0,95.0,116.0,211.0,56,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -81kg,Lucas AXELSSON,76.0,58.0,63.0,66.0,79.0,83.0,85.0,66.0,85.0,151.0,21,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -81kg,Ronnie ISAKSSON,76.7,50.0,55.0,-60.0,70.0,78.0,-82.0,55.0,78.0,133.0,64,Fyshuset klubb Gefle
+Serie 2 2023 Klippan,2023-03-25,male -89kg,Alexander LEYTON,83.3,103.0,107.0,111.0,123.0,-128.0,133.0,111.0,133.0,244.0,18,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -89kg,Thomas LUNDSTRÖM,88.2,110.0,115.0,-120.0,-128.0,128.0,-135.0,115.0,128.0,243.0,27,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -89kg,Adrian ÖSTER,82.2,100.0,106.0,-112.0,126.0,132.0,-140.0,106.0,132.0,238.0,22,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male -96kg,Samuel LUNDBERG,92.5,113.0,117.0,120.0,145.0,-150.0,153.0,120.0,153.0,273.0,24,Skellefteå TK
+Serie 2 2023 Klippan,2023-03-25,male -109kg,Henrik NORBERG,108.8,78.0,-83.0,-85.0,102.0,-108.0,113.0,78.0,113.0,191.0,58,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,male +109kg,Andreas DYBERG,113.7,122.0,128.0,-131.0,145.0,155.0,-162.0,128.0,155.0,283.0,28,HAK Greppet
+Serie 2 2023 Klippan,2023-03-25,female -71kg,Filippa STRANDBERG,70.3,72.0,-75.0,75.0,87.0,91.0,-94.0,75.0,91.0,166.0,21,Klippans KK
+Serie 2 2023 Klippan,2023-03-25,female -76kg,Sigridur JÓNSDÓTTIR,75.9,-52.0,52.0,54.0,65.0,68.0,-70.0,54.0,68.0,122.0,55,HAK Greppet

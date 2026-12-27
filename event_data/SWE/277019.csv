@@ -1,0 +1,43 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+Serie 3 2024 Ronneby,2024-08-31,male -55kg,Alfred FREDRIKSSON,53.45,25.0,28.0,30.0,25.0,30.0,35.0,30.0,35.0,65.0,12,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,male -61kg,Viggo TANNERSTEDT,58.6,42.0,46.0,50.0,55.0,60.0,-65.0,50.0,60.0,110.0,15,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -67kg,Edvin AXELSSON,66.3,31.0,-34.0,-35.0,38.0,42.0,-45.0,31.0,42.0,73.0,13,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,male -67kg,Gabriel TRISÉN,66.65,30.0,32.0,34.0,30.0,33.0,36.0,34.0,36.0,70.0,12,Växjö AK
+Serie 3 2024 Ronneby,2024-08-31,male -73kg,Magnus SCHÖN,71.85,85.0,-87.0,88.0,98.0,-101.0,101.0,88.0,101.0,189.0,44,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -81kg,Oskar ERKKI,76.2,75.0,80.0,-85.0,90.0,95.0,-100.0,80.0,95.0,175.0,16,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -89kg,Ted OLSSON GUNHAMN,86.9,103.0,107.0,110.0,-130.0,130.0,-136.0,110.0,130.0,240.0,30,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -89kg,Martin BERGSTRÖM,82.55,98.0,103.0,-109.0,125.0,130.0,-134.0,103.0,130.0,233.0,32,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -89kg,Andreas JOHANESSON,86.5,78.0,-81.0,-83.0,105.0,-110.0,-112.0,78.0,105.0,183.0,27,Växjö AK
+Serie 3 2024 Ronneby,2024-08-31,male -89kg,Daniel PERSSON,83.15,75.0,-80.0,80.0,95.0,100.0,-105.0,80.0,100.0,180.0,35,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -89kg,Ville STYRLIND,83.15,75.0,-80.0,-80.0,95.0,98.0,-101.0,75.0,98.0,173.0,21,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,male -89kg,Mikael ANDERSSON,84.7,60.0,65.0,70.0,80.0,90.0,95.0,70.0,95.0,165.0,42,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,male -89kg,Henrik ANDERSSON,81.4,70.0,-73.0,-73.0,80.0,85.0,90.0,70.0,90.0,160.0,46,Växjö AK
+Serie 3 2024 Ronneby,2024-08-31,male -96kg,Jesper EMILSSON,93.75,95.0,100.0,106.0,135.0,141.0,150.0,106.0,150.0,256.0,34,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -96kg,Thony RAGNARSSON,90.85,77.0,-81.0,-81.0,100.0,-105.0,-105.0,77.0,100.0,177.0,55,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -96kg,Per KARLSSON,91.0,62.0,67.0,-71.0,82.0,90.0,-93.0,67.0,90.0,157.0,24,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,male -96kg,Svante RAGNARSSON,92.8,55.0,60.0,62.0,75.0,-80.0,-80.0,62.0,75.0,137.0,76,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -102kg,Filip RUDBRATT,99.85,104.0,110.0,-113.0,130.0,135.0,-140.0,110.0,135.0,245.0,30,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -102kg,Johan TAPPER,97.75,93.0,-98.0,100.0,112.0,-117.0,-120.0,100.0,112.0,212.0,32,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -102kg,Björn ANDERSSON,96.35,75.0,-80.0,-80.0,90.0,-100.0,-100.0,75.0,90.0,165.0,57,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -109kg,Max BONA,103.0,-117.0,117.0,-122.0,-137.0,142.0,148.0,117.0,148.0,265.0,20,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,male -109kg,Karl ROSENQUIST,102.25,103.0,107.0,110.0,130.0,135.0,-140.0,110.0,135.0,245.0,29,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,male -109kg,Elias AXELSSON,106.85,99.0,102.0,106.0,115.0,-120.0,122.0,106.0,122.0,228.0,20,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,male +109kg,Emil ANDERSSON,127.7,107.0,112.0,117.0,-128.0,128.0,-133.0,117.0,128.0,245.0,26,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -59kg,Chanica NORD,56.5,46.0,48.0,-50.0,63.0,66.0,68.0,48.0,68.0,116.0,47,Växjö AK
+Serie 3 2024 Ronneby,2024-08-31,female -59kg,Linn JANSSON,56.95,37.0,40.0,42.0,52.0,55.0,57.0,42.0,57.0,99.0,32,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,female -59kg,Tuwa FRENNESSON,55.85,43.0,45.0,-48.0,50.0,53.0,-55.0,45.0,53.0,98.0,16,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -59kg,Nomi LUNDIN,58.05,22.0,25.0,-30.0,25.0,28.0,30.0,25.0,30.0,55.0,11,Växjö AK
+Serie 3 2024 Ronneby,2024-08-31,female -59kg,Maya ANDERSSON,58.2,15.0,18.0,-20.0,22.0,25.0,-28.0,18.0,25.0,43.0,10,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,female -64kg,Moa HENRIKSSON,59.5,85.0,88.0,-90.0,-103.0,106.0,-0.0,88.0,106.0,194.0,25,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -64kg,Katarina VUORENSYRJÄ EMILSSON,61.5,-65.0,65.0,69.0,79.0,84.0,-89.0,69.0,84.0,153.0,30,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -64kg,Sara LUNDGREN,61.8,57.0,-60.0,60.0,70.0,74.0,77.0,60.0,77.0,137.0,28,Växjö AK
+Serie 3 2024 Ronneby,2024-08-31,female -71kg,Emilia MUHR,64.05,54.0,57.0,60.0,68.0,72.0,75.0,60.0,75.0,135.0,27,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -71kg,Josefin GUSTAFSSON,66.9,50.0,52.0,-54.0,60.0,-0.0,-0.0,52.0,60.0,112.0,34,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -76kg,Emilia SVÄRD,71.25,58.0,61.0,65.0,70.0,75.0,78.0,65.0,78.0,143.0,31,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -76kg,Maria HJALMARSSON,72.8,57.0,61.0,-63.0,70.0,75.0,-80.0,61.0,75.0,136.0,33,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,female -76kg,Annie MALM,74.0,55.0,-59.0,60.0,-68.0,68.0,-71.0,60.0,68.0,128.0,32,Växjö AK
+Serie 3 2024 Ronneby,2024-08-31,female -81kg,Emmie OLSSON,80.4,-51.0,52.0,55.0,62.0,65.0,-68.0,55.0,65.0,120.0,20,Ronneby AK
+Serie 3 2024 Ronneby,2024-08-31,female -81kg,Saga BREDMAR,78.45,45.0,48.0,50.0,55.0,60.0,65.0,50.0,65.0,115.0,17,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -81kg,Astrid KARLSSON,78.85,35.0,38.0,40.0,48.0,-50.0,50.0,40.0,50.0,90.0,16,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female -87kg,Moa PETERSÉN,82.9,68.0,71.0,-75.0,85.0,-90.0,90.0,71.0,90.0,161.0,25,Kalmar AK
+Serie 3 2024 Ronneby,2024-08-31,female +87kg,Elina BÖRJESSON,98.15,70.0,74.0,-78.0,95.0,-100.0,-100.0,74.0,95.0,169.0,21,Ronneby AK

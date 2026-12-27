@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club,age_group
+Haustmót LSÍ,2021-09-18,female 64 kg,Íris Rut Jónsdóttir,63.25,68.0,71.0,73.0,95.0,-100.0,100.0,73.0,100.0,173.0,30,MAS,S
+Haustmót LSÍ,2021-09-18,female 64 kg,Tinna María Stefnisdóttir,63.65,57.0,60.0,63.0,70.0,75.0,-80.0,63.0,75.0,138.0,16,LFR,U17
+Haustmót LSÍ,2021-09-18,female 64 kg,Erna Freydís Traustadóttir,61.1,55.0,60.0,-65.0,70.0,75.0,-80.0,60.0,75.0,135.0,22,LFR,U23
+Haustmót LSÍ,2021-09-18,female 64 kg,Bríet Anna Heiðarsdóttir,60.7,45.0,48.0,52.0,65.0,68.0,-70.0,52.0,68.0,120.0,16,HEN,U17
+Haustmót LSÍ,2021-09-18,female 64 kg,Elísa Mist Benediktsdóttir,60.5,45.0,47.0,50.0,60.0,63.0,66.0,50.0,66.0,116.0,16,HEN,U17
+Haustmót LSÍ,2021-09-18,female 64 kg,Snædís Líf P. Dison,61.0,-58.0,-60.0,-60.0,73.0,78.0,-83.0,0.0,78.0,0.0,21,LFR,U23
+Haustmót LSÍ,2021-09-18,female 71 kg,Hjördís Ósk Óskarsdóttir,64.7,70.0,75.0,80.0,100.0,105.0,-110.0,80.0,105.0,185.0,37,LFG,M35
+Haustmót LSÍ,2021-09-18,female 71 kg,Bergrós Björnsdóttir,69.7,67.0,71.0,75.0,-80.0,82.0,91.0,75.0,91.0,166.0,14,UFS,U15
+Haustmót LSÍ,2021-09-18,female 71 kg,Tinna Marín Sigurðardóttir,65.0,60.0,65.0,-70.0,80.0,85.0,-88.0,65.0,85.0,150.0,21,LFR,U23
+Haustmót LSÍ,2021-09-18,female 71 kg,Auður Arna Eyþórsdóttir,69.9,58.0,63.0,67.0,71.0,77.0,-80.0,67.0,77.0,144.0,23,LFG,U23
+Haustmót LSÍ,2021-09-18,female 71 kg,Helga Húnfjörð Jósepsdóttir,67.9,60.0,-65.0,-65.0,78.0,83.0,-88.0,60.0,83.0,143.0,22,LFK,U23
+Haustmót LSÍ,2021-09-18,female 71 kg,Sólveig Þórðardóttir,66.95,60.0,65.0,-67.0,-73.0,73.0,-80.0,65.0,73.0,138.0,17,LFR,U17
+Haustmót LSÍ,2021-09-18,female 71 kg,Valdís María Sigurðardóttir,66.6,50.0,-53.0,54.0,60.0,-63.0,-63.0,54.0,60.0,114.0,17,LFR,U17
+Haustmót LSÍ,2021-09-18,female 71 kg,Guðlaug Li Smáradóttir,65.8,42.0,-46.0,46.0,52.0,56.0,-60.0,46.0,56.0,102.0,19,LFK,U20
+Haustmót LSÍ,2021-09-18,female 71 kg,Hildur Guðbjarnadóttir,70.9,-55.0,-58.0,-58.0,60.0,67.0,-73.0,0.0,67.0,0.0,17,LFR,U17
+Haustmót LSÍ,2021-09-18,female 76 kg,Guðbjörg Valdimarsdóttir,73.1,-67.0,70.0,76.0,89.0,96.0,100.0,76.0,100.0,176.0,25,HEN,S
+Haustmót LSÍ,2021-09-18,female 76 kg,Guðný Björk Stefánsdóttir,73.55,67.0,-70.0,72.0,75.0,78.0,82.0,72.0,82.0,154.0,20,LFG,U20
+Haustmót LSÍ,2021-09-18,female 87 kg,Erika M. Jónsdóttir,85.95,70.0,75.0,79.0,90.0,-95.0,100.0,79.0,100.0,179.0,22,HEN,U23
+Haustmót LSÍ,2021-09-18,female 87 kg,Unnur Sjöfn Jónasdóttir,86.55,45.0,50.0,-55.0,-65.0,-72.0,-72.0,50.0,0.0,0.0,17,LFG,U17
+Haustmót LSÍ,2021-09-18,female 87+ kg,Friðný Jónsdóttir,88.0,70.0,75.0,82.0,90.0,94.0,99.0,82.0,99.0,181.0,24,HEN,S
+Haustmót LSÍ,2021-09-18,female 87+ kg,Indíana Lind Gylfadóttir,97.1,75.0,79.0,-82.0,88.0,-92.0,-95.0,79.0,88.0,167.0,21,LFG,U23
+Haustmót LSÍ,2021-09-18,female 87+ kg,Erla Ágústsdóttir,94.9,-65.0,65.0,70.0,80.0,85.0,90.0,70.0,90.0,160.0,20,LFK,U20
+Haustmót LSÍ,2021-09-18,female 87+ kg,Ragna Helgadóttir,102.7,-55.0,60.0,-65.0,70.0,-76.0,80.0,60.0,80.0,140.0,28,LFK,S
+Haustmót LSÍ,2021-09-18,male 73 kg,Bjarki Breiðfjörð,72.2,-97.0,97.0,102.0,110.0,115.0,-120.0,102.0,115.0,217.0,18,UFS,U20
+Haustmót LSÍ,2021-09-18,male 73 kg,Tryggvi Freyr Magnússon,69.75,70.0,-75.0,-75.0,90.0,95.0,-100.0,70.0,95.0,165.0,17,UFS,U17
+Haustmót LSÍ,2021-09-18,male 73 kg,Gunnar Karl Gunnarsson,72.45,58.0,64.0,-70.0,85.0,-90.0,-90.0,64.0,85.0,149.0,22,HEN,U23
+Haustmót LSÍ,2021-09-18,male 81 kg,Óliver Andri Gunnarsson,80.15,-88.0,88.0,93.0,110.0,-115.0,115.0,93.0,115.0,208.0,21,LFK,U23
+Haustmót LSÍ,2021-09-18,male 89 kg,Emil Ragnar Ægisson,88.0,120.0,125.0,130.0,-150.0,155.0,160.0,130.0,160.0,290.0,27,MAS,S
+Haustmót LSÍ,2021-09-18,male 89 kg,Brynjar Logi Halldórsson,81.4,115.0,-118.0,120.0,135.0,140.0,-142.0,120.0,140.0,260.0,19,LFR,U20
+Haustmót LSÍ,2021-09-18,male 89 kg,Gerald Brimir Einarsson,82.75,-105.0,-105.0,110.0,135.0,140.0,146.0,110.0,146.0,256.0,23,LFG,U23
+Haustmót LSÍ,2021-09-18,male 89 kg,Haraldur Holgeirsson,87.6,110.0,-115.0,-116.0,140.0,145.0,-150.0,110.0,145.0,255.0,23,LFG,U23
+Haustmót LSÍ,2021-09-18,male 89 kg,Alex Daði Reynisson,88.75,-108.0,110.0,-115.0,144.0,-153.0,-153.0,110.0,144.0,254.0,23,LFG,U23
+Haustmót LSÍ,2021-09-18,male 89 kg,Jóhann Valur Jónsson,82.4,93.0,97.0,100.0,112.0,116.0,123.0,100.0,123.0,223.0,19,LFG,U20
+Haustmót LSÍ,2021-09-18,male 89 kg,Karl Viðar Pétursson,84.35,-75.0,75.0,-80.0,110.0,115.0,-120.0,75.0,115.0,190.0,22,LFK,U23
+Haustmót LSÍ,2021-09-18,male 89 kg,Bjarki Þórðarson,87.55,65.0,70.0,-75.0,90.0,95.0,-100.0,70.0,95.0,165.0,15,LFK,U15
+Haustmót LSÍ,2021-09-18,male 102 kg,Guðmundur Sigurðsson,100.6,63.0,67.0,-71.0,-91.0,91.0,96.0,67.0,96.0,163.0,75,LFM,M75

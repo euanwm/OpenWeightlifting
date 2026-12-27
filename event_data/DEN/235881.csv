@@ -1,0 +1,31 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+DM Junior 2014,2014-03-08,male -56kg,Daniel Kristensen,55.0,70.0,74.0,77.0,88.0,95.0,97.0,77.0,97.0,174.0,16,VK 49
+DM Junior 2014,2014-03-08,male -56kg,Anders Warberg Johansen,53.6,35.0,-37.0,-37.0,45.0,47.0,-50.0,35.0,47.0,82.0,12,AK Viking
+DM Junior 2014,2014-03-08,male -56kg,Hamza Hassan,45.2,28.0,31.0,34.0,41.0,44.0,46.0,34.0,46.0,80.0,13,AK Viking
+DM Junior 2014,2014-03-08,male -56kg,Silas Danris,34.0,31.0,32.0,34.0,37.0,41.0,-43.0,34.0,41.0,75.0,13,AK Viking
+DM Junior 2014,2014-03-08,male -56kg,Rasmus Nancke Nilsson,46.3,23.0,25.0,27.0,-32.0,32.0,34.0,27.0,34.0,61.0,11,AK Viking
+DM Junior 2014,2014-03-08,male -62kg,Omed Alam,62.0,82.0,86.0,90.0,100.0,105.0,110.0,90.0,110.0,200.0,14,Ålholm IF
+DM Junior 2014,2014-03-08,male -62kg,Samuel Gyldenris,58.2,47.0,50.0,53.0,52.0,56.0,-60.0,53.0,56.0,109.0,13,AK Atlas
+DM Junior 2014,2014-03-08,male -69kg,Casper Dokkedal,65.9,60.0,65.0,70.0,80.0,-85.0,85.0,70.0,85.0,155.0,14,VK 49
+DM Junior 2014,2014-03-08,male -69kg,Kevin Nielsen,65.6,65.0,-68.0,68.0,82.0,87.0,-88.0,68.0,87.0,155.0,14,AK Jyden
+DM Junior 2014,2014-03-08,male -69kg,Oskar Toldam Schneider,64.7,65.0,68.0,-70.0,83.0,-85.0,85.0,68.0,85.0,153.0,15,Roskilde AK
+DM Junior 2014,2014-03-08,male -69kg,Viktor Jankovic,65.6,-57.0,57.0,60.0,77.0,-80.0,80.0,60.0,80.0,140.0,15,Ålholm IF
+DM Junior 2014,2014-03-08,male -69kg,Arrash Karimi,66.6,56.0,-59.0,59.0,76.0,-79.0,-79.0,59.0,76.0,135.0,15,Ålholm IF
+DM Junior 2014,2014-03-08,male -69kg,Dion Wibling,63.0,50.0,-54.0,54.0,-60.0,60.0,64.0,54.0,64.0,118.0,16,AK Viking
+DM Junior 2014,2014-03-08,male -69kg,Magnus Pedersen,67.8,40.0,43.0,46.0,53.0,57.0,-60.0,46.0,57.0,103.0,14,AK Jyden
+DM Junior 2014,2014-03-08,male -77kg,David Jensen,70.5,78.0,-83.0,83.0,95.0,-100.0,100.0,83.0,100.0,183.0,18,AK Viking
+DM Junior 2014,2014-03-08,male -77kg,Lasse Boelck Paulsen,76.8,64.0,67.0,-70.0,85.0,89.0,92.0,67.0,92.0,159.0,20,Bagsværd VK
+DM Junior 2014,2014-03-08,male -77kg,Natthawut Buasai Mikkelsen,73.7,46.0,50.0,53.0,55.0,60.0,63.0,53.0,63.0,116.0,13,Bagsværd VK
+DM Junior 2014,2014-03-08,male -85kg,Kris Suckow-Breum,80.6,100.0,105.0,110.0,125.0,130.0,135.0,110.0,135.0,245.0,19,AK Atlas
+DM Junior 2014,2014-03-08,male -85kg,Jonas Smidt,80.7,85.0,-90.0,-91.0,-105.0,105.0,-115.0,85.0,105.0,190.0,20,Ringsted IF
+DM Junior 2014,2014-03-08,male -85kg,Mads Hørsholt,81.0,-70.0,-73.0,-73.0,85.0,-90.0,-92.0,0.0,85.0,0.0,16,Ålholm IF
+DM Junior 2014,2014-03-08,male -94           kg,Kasper Bredahl,85.1,90.0,95.0,-100.0,112.0,117.0,119.0,95.0,119.0,214.0,17,VK 49
+DM Junior 2014,2014-03-08,male -94           kg,Daniel Pablo Martinus Høybye,88.2,86.0,91.0,95.0,110.0,115.0,118.0,95.0,118.0,213.0,19,Ålholm IF
+DM Junior 2014,2014-03-08,male -94           kg,Simon Bredum,89.0,85.0,90.0,92.0,-115.0,115.0,-121.0,92.0,115.0,207.0,19,Ringsted IF
+DM Junior 2014,2014-03-08,male -94           kg,Thor Jensen,89.7,45.0,49.0,53.0,60.0,66.0,70.0,53.0,70.0,123.0,14,AK Jyden
+DM Junior 2014,2014-03-08,male +105kg,Phillip Heiberg,154.4,115.0,120.0,-0.0,130.0,-140.0,140.0,120.0,140.0,260.0,17,IK 99
+DM Junior 2014,2014-03-08,male +105kg,Christian Bredahl,111.3,-68.0,-68.0,68.0,-90.0,-90.0,90.0,68.0,90.0,158.0,18,AK Gotha
+DM Junior 2014,2014-03-08,female -48kg,Siff Wibling,41.2,28.0,31.0,-33.0,30.0,32.0,-34.0,31.0,32.0,63.0,10,AK Viking
+DM Junior 2014,2014-03-08,female -53           kg,Freja Obel Rosendahl,52.9,47.0,50.0,52.0,55.0,59.0,62.0,52.0,62.0,114.0,14,AK Viking
+DM Junior 2014,2014-03-08,female -58           kg,Victoria Obel Rosendahl,56.5,-50.0,50.0,-55.0,55.0,60.0,-63.0,50.0,60.0,110.0,16,AK Viking
+DM Junior 2014,2014-03-08,female -63           kg,Jessie Sarah Larsen,60.5,53.0,56.0,-59.0,72.0,75.0,-78.0,56.0,75.0,131.0,15,Ålholm IF

@@ -1,0 +1,37 @@
+event,date,category,lifter_name,bodyweight,snatch_1,snatch_2,snatch_3,cj_1,cj_2,cj_3,best_snatch,best_cj,total,age_on_day,club
+ÅLHOLM CUP,2000-09-16,male,Kristian Kofod,78.0,95.0,0.0,0.0,125.0,0.0,0.0,95.0,125.0,220.0,17,Bagsværd VK
+ÅLHOLM CUP,2000-09-16,male,Svend Pedersen,56.0,75.0,0.0,0.0,92.5,0.0,0.0,75.0,92.5,167.5,16,Ålholm IF
+ÅLHOLM CUP,2000-09-16,male,Hans Henriksen,75.0,87.5,0.0,0.0,107.5,0.0,0.0,87.5,107.5,195.0,17,AK Gotha
+ÅLHOLM CUP,2000-09-16,male,Alexey Boubnov,62.0,65.0,0.0,0.0,82.5,0.0,0.0,65.0,82.5,147.5,15,IK 99
+ÅLHOLM CUP,2000-09-16,male,Henrik Jensen,53.0,50.0,0.0,0.0,72.5,0.0,0.0,50.0,72.5,122.5,16,Ålholm IF
+ÅLHOLM CUP,2000-09-16,male,Naveed Akhtar,74.0,70.0,0.0,0.0,82.5,0.0,0.0,70.0,82.5,152.5,16,AK Gotha
+ÅLHOLM CUP,2000-09-16,male,Lasse Andersen,56.0,52.5,0.0,0.0,70.0,0.0,0.0,52.5,70.0,122.5,16,AK Viking
+ÅLHOLM CUP,2000-09-16,male,Stefan Down,54.0,52.5,0.0,0.0,65.0,0.0,0.0,52.5,65.0,117.5,15,AK Jyden
+ÅLHOLM CUP,2000-09-16,male,Asger L. Christoffersen,70.0,60.0,0.0,0.0,75.0,0.0,0.0,60.0,75.0,135.0,15,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Theis Larsen,65.0,52.5,0.0,0.0,75.0,0.0,0.0,52.5,75.0,127.5,14,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Casper Andersen,140.0,75.0,0.0,0.0,87.5,0.0,0.0,75.0,87.5,162.5,15,AK Atlas
+ÅLHOLM CUP,2000-09-16,male,Jacob Larsen,56.0,45.0,0.0,0.0,60.0,0.0,0.0,45.0,60.0,105.0,13,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Kristoffer Storm Olsen,41.0,35.0,0.0,0.0,42.5,0.0,0.0,35.0,42.5,77.5,12,AK Atlas
+ÅLHOLM CUP,2000-09-16,male,Jakob Ege Sørensen,52.0,40.0,0.0,0.0,50.0,0.0,0.0,40.0,50.0,90.0,11,Ålholm IF
+ÅLHOLM CUP,2000-09-16,male,Simon Petersen,52.0,37.5,0.0,0.0,47.5,0.0,0.0,37.5,47.5,85.0,13,AK Atlas
+ÅLHOLM CUP,2000-09-16,male,Brian Steffen,107.0,45.0,0.0,0.0,65.0,0.0,0.0,45.0,65.0,110.0,15,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Dennis Pedersen,27.0,15.0,0.0,0.0,22.5,0.0,0.0,15.0,22.5,37.5,10,AK Viking
+ÅLHOLM CUP,2000-09-16,male,Joen Funder,34.0,17.5,0.0,0.0,30.0,0.0,0.0,17.5,30.0,47.5,12,Ålholm IF
+ÅLHOLM CUP,2000-09-16,male,Jerry Andersen,38.0,22.5,0.0,0.0,30.0,0.0,0.0,22.5,30.0,52.5,13,AK Viking
+ÅLHOLM CUP,2000-09-16,male,Matthias Down,35.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,11,AK Jyden
+ÅLHOLM CUP,2000-09-16,male,Stefan Lykke,32.0,17.5,0.0,0.0,25.0,0.0,0.0,17.5,25.0,42.5,10,Ålholm IF
+ÅLHOLM CUP,2000-09-16,male,Kennie Dahlmann,34.0,15.0,0.0,0.0,27.5,0.0,0.0,15.0,27.5,42.5,11,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Jon Pedersen,52.0,22.5,0.0,0.0,40.0,0.0,0.0,22.5,40.0,62.5,12,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Sebastian Jensen,39.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,10,AK Viking
+ÅLHOLM CUP,2000-09-16,male,Michael Simonsen,46.0,22.5,0.0,0.0,32.5,0.0,0.0,22.5,32.5,55.0,12,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Søren Mortensen,56.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,14,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Michael Andersen,48.0,25.0,0.0,0.0,30.0,0.0,0.0,25.0,30.0,55.0,13,AK Viking
+ÅLHOLM CUP,2000-09-16,male,Jacob Kupferberg,46.0,20.0,0.0,0.0,27.5,0.0,0.0,20.0,27.5,47.5,13,AK Jyden
+ÅLHOLM CUP,2000-09-16,male,Kenneth Hansen,71.0,27.5,0.0,0.0,35.0,0.0,0.0,27.5,35.0,62.5,13,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Ruben Haastrup,38.0,15.0,0.0,0.0,20.0,0.0,0.0,15.0,20.0,35.0,10,IK 99
+ÅLHOLM CUP,2000-09-16,male,Mads Simonsen,34.0,12.5,0.0,0.0,17.5,0.0,0.0,12.5,17.5,30.0,10,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Bo Karlsen,56.0,20.0,0.0,0.0,25.0,0.0,0.0,20.0,25.0,45.0,14,AK Jyden
+ÅLHOLM CUP,2000-09-16,male,Rasmus Cramer,45.0,17.5,0.0,0.0,20.0,0.0,0.0,17.5,20.0,37.5,9,Ålholm IF
+ÅLHOLM CUP,2000-09-16,male,Lass Esbensen,50.0,17.5,0.0,0.0,20.0,0.0,0.0,17.5,20.0,37.5,11,AK Jyden
+ÅLHOLM CUP,2000-09-16,male,Bjarne Nielsen,53.0,15.0,0.0,0.0,22.5,0.0,0.0,15.0,22.5,37.5,13,Ringsted IF
+ÅLHOLM CUP,2000-09-16,male,Patrik Andreasen,66.0,20.0,0.0,0.0,22.5,0.0,0.0,20.0,22.5,42.5,11,AK Viking
