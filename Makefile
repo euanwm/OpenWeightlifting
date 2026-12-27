@@ -1,10 +1,19 @@
 # OpenWeightlifting Makefile
 # Shortcuts to the most common tools should be implemented here.
 
+# Federations kept in event_data but left out of the build (non-Latin names, awaiting a translation step)
+EXCLUDED_FEDS := KOR SRB
+
+# Copies event_data into the backend for embedding, minus EXCLUDED_FEDS. CI and deploy use this too.
+.PHONY: copy_event_data
+copy_event_data:
+	mkdir -p backend/event_data
+	cp -R event_data/. backend/event_data/
+	rm -rf $(addprefix backend/event_data/,$(EXCLUDED_FEDS))
+
 # Builds the backend server executable
 .PHONY: build_backend
-build_backend:
-	cp -r event_data/ backend/event_data/
+build_backend: copy_event_data
 	cd backend && go build -o backend
 
 # Builds the frontend files

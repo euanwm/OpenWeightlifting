@@ -192,7 +192,7 @@ func Test_getFedDirs(t *testing.T) {
 		name        string
 		wantFedDirs []string
 	}{
-		{name: "FedDirs", wantFedDirs: []string{"AUS", "AUT", "CH", "DEN", "EST", "EWF", "FFH", "FIN", "HUN", "IRE", "ISL", "IWF", "KOR", "NVF", "OTHER", "SRB", "SWE", "TUR", "UK", "US", "UZB"}},
+		{name: "FedDirs", wantFedDirs: []string{"AUS", "AUT", "CH", "DEN", "EST", "EWF", "FFH", "FIN", "HUN", "IRE", "ISL", "IWF", "NVF", "OTHER", "SWE", "TUR", "UK", "US", "UZB"}},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
